@@ -1,4 +1,4 @@
-﻿# -*- coding: utf-8 -*-
+# -*- coding: utf-8 -*-
 """
 Support data for Section 4 (Exodontia and Minor Oral Surgical Procedures): original inline SVG schematics,
 flashcards, classification presets, comparison pairs and cheat-sheet rows.
@@ -565,4 +565,358 @@ EXO_CHEAT_SECTIONS["ch19"] = {
 | Compression dressing | Tie-over sutures, **2-3 days** `[p309]` |
 | Pressure dressing for dead space | **12-18 hours** `[p310]` |
 | Extensive intraoral wound feeding | **Ryle's tube** until healing `[p310]` |""",
+}
+
+
+# ================================================================ Chapter 20 (impacted teeth)
+def _svg_causes():
+    body = _t(14, 18, "Causes of impaction (OMS Reference p313-p314)", 11, "#0f172a", weight="bold")
+    body += '<line x1="20" y1="120" x2="520" y2="120" stroke="#334155" stroke-width="3"/>'
+    body += _b(520, 100, 110, 40, ["Impacted", "tooth"], _RED, 10)
+    tops = [(100, "Local causes"), (250, "Systemic causes"), (400, "Theories")]
+    for x, hd in tops:
+        body += f'<line x1="{x+40}" y1="120" x2="{x}" y2="62" stroke="#475569" stroke-width="1.6"/>'
+        body += _b(x - 50, 36, 110, 26, [hd], _AMB, 9.5)
+    y0 = 158
+    body += _t(20, y0, "Local: adjacent tooth, dense bone, crowding or supernumerary teeth, ankylosis, retained primary teeth, cysts, tumors", 8.5)
+    body += _t(20, y0 + 14, "Systemic: heredity, rickets, anemia, TB, syphilis, malnutrition, endocrine, Down's, cleidocranial dysostosis, Gardner", 8.5)
+    body += _t(20, y0 + 28, "Theories: Durbeck (small jaw), Phylogenic 1943 / Disuse (soft diet), Mendelian (small jaw + large teeth)", 8.5)
+    body += _t(20, y0 + 50, "Most significant: insufficient space distal to the second molar", 9, "#92400e", weight="bold")
+    return _svg(640, 236, body, 640)
+
+
+def _svg_supernumerary():
+    body = _t(14, 18, "Supernumerary teeth: positions (OMS Reference p312)", 11, "#0f172a", weight="bold")
+    body += '<path d="M60,170 Q320,-10 580,170" fill="none" stroke="#94a3b8" stroke-width="22" stroke-linecap="round"/>'
+    for i in range(7):
+        x = 215 + i * 35
+        body += f'<rect x="{x}" y="42" width="14" height="22" rx="4" fill="#fff" stroke="#475569"/>'
+    body += '<circle cx="320" cy="76" r="8" fill="#fbbf24" stroke="#b45309" stroke-width="2"/>'
+    body += _t(320, 100, "Mesiodens", 9.5, "#92400e", "middle", "bold") + _t(320, 112, "between / behind central incisors", 8.5, "#334155", "middle")
+    body += '<circle cx="118" cy="132" r="8" fill="#bfdbfe" stroke="#0369a1" stroke-width="2"/>'
+    body += _t(132, 140, "Paramolar", 9.5, "#0369a1", "start", "bold") + _t(60, 164, "buccal / palatal to molars", 8.5)
+    body += '<circle cx="540" cy="146" r="8" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/>'
+    body += _t(548, 172, "Distomolar", 9.5, "#15803d", "end", "bold") + _t(548, 184, "distal to third molars", 8.5, "#334155", "end")
+    body += _t(14, 204, "Order of frequency: mesiodens, upper central incisors, premolars, upper lateral incisors, fourth molars", 9)
+    body += _t(14, 218, "Prevalence 0.1-3.8% permanent; single 76-86%; male 2:1; premaxilla 79.0-88.9%", 9)
+    return _svg(640, 228, body, 640)
+
+
+def _svg_pericoronitis():
+    body = _t(14, 18, "Pericoronitis around a partially erupted lower third molar", 11, "#0f172a", weight="bold")
+    body += '<rect x="30" y="120" width="300" height="60" fill="#fde68a" stroke="#b45309"/>'
+    body += '<rect x="120" y="70" width="46" height="60" rx="10" fill="#fff" stroke="#475569" stroke-width="2"/>'
+    body += '<g transform="translate(205,98) rotate(-25)"><rect x="-22" y="-28" width="44" height="56" rx="10" fill="#fff" stroke="#475569" stroke-width="2"/></g>'
+    body += '<path d="M170,86 Q215,60 240,94 L232,112 Z" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.5"/>'
+    body += _t(238, 62, "Operculum", 9.5, "#b91c1c", weight="bold") + _line(236, 66, 222, 84)
+    body += _t(30, 62, "Second molar", 9) + _t(250, 134, "Food entrapment", 9, "#92400e", weight="bold")
+    body += _t(350, 50, "Clinical features", 10, "#0369a1", weight="bold")
+    for k, s in enumerate(["Pain, tenderness, redness", "Retromolar swelling", "Trismus, difficulty chewing", "Halitosis, radiating pain", "Lymphadenopathy, fever"]):
+        body += _t(350, 66 + k * 13, s, 8.5)
+    body += _t(350, 148, "Spread: abscess, cellulitis, Ludwig's angina", 8.5, "#b91c1c", weight="bold")
+    body += _t(350, 164, "Treat: antibiotics, irrigation, chlorhexidine / H2O2,", 8.5) + _t(350, 176, "operculectomy, extraction if recurrent", 8.5)
+    body += _t(14, 204, "Frequency by type: vertical 23%, mesioangular 15%, distoangular 8%, horizontal 3%", 9)
+    body += _t(14, 218, "Source: OMS Reference p316", 8, "#64748b")
+    return _svg(640, 226, body, 640)
+
+
+def _svg_winter_classes():
+    body = _t(14, 18, "Winter's angulations and Pell and Gregory classes", 11, "#0f172a", weight="bold")
+    names = [("Mesioangular", -35), ("Horizontal", -90), ("Vertical", 0), ("Distoangular", 35), ("Transverse", 0), ("Inverted", 180)]
+    for i, (n, ang) in enumerate(names):
+        cx = 60 + i * 100
+        body += f'<rect x="{cx-44}" y="26" width="88" height="96" rx="6" fill="#fff" stroke="#cbd5e1"/>'
+        body += f'<rect x="{cx-30}" y="58" width="20" height="40" rx="6" fill="#f1f5f9" stroke="#64748b"/>'
+        if n == "Transverse":
+            body += f'<ellipse cx="{cx+14}" cy="78" rx="20" ry="9" fill="#fde68a" stroke="#b45309" stroke-width="2"/>'
+            body += f'<text x="{cx+14}" y="82" font-size="7" fill="#334155" text-anchor="middle">buccolingual</text>'
+        else:
+            body += f'<g transform="translate({cx+14},78) rotate({ang})"><rect x="-10" y="-22" width="20" height="44" rx="6" fill="#fde68a" stroke="#b45309" stroke-width="2"/></g>'
+        body += _t(cx, 116, n, 8.5, "#0369a1", "middle", "bold")
+    body += _t(14, 146, "Depth: A at/above occlusal line; B below occlusal plane, above cervical level; C below cervical level of second molar", 8.5)
+    body += _b(14, 158, 190, 40, ["Class I", "sufficient ramus space"], _GRN, 9)
+    body += _b(224, 158, 190, 40, ["Class II", "space less than crown width"], _AMB, 9)
+    body += _b(434, 158, 190, 40, ["Class III", "embedded in the ramus"], _RED, 9)
+    body += _t(14, 216, "Source: OMS Reference p317-p318 (Winter 1926; Pell and Gregory 1933)", 8, "#64748b")
+    return _svg(640, 224, body, 640)
+
+
+def _svg_winter_lines():
+    body = _t(14, 18, "Winter's lines (OMS Reference p328)", 11, "#0f172a", weight="bold")
+    body += '<rect x="40" y="70" width="40" height="70" rx="8" fill="#fff" stroke="#475569" stroke-width="2"/>'
+    body += '<rect x="100" y="70" width="40" height="70" rx="8" fill="#fff" stroke="#475569" stroke-width="2"/>'
+    body += '<g transform="translate(205,120) rotate(-30)"><rect x="-22" y="-30" width="44" height="60" rx="9" fill="#fde68a" stroke="#b45309" stroke-width="2"/></g>'
+    body += '<rect x="30" y="140" width="320" height="50" fill="#e2e8f0" stroke="#94a3b8"/>'
+    body += '<line x1="30" y1="68" x2="320" y2="68" stroke="#64748b" stroke-width="3"/>' + _t(326, 72, "White: occlusal plane", 9, "#334155")
+    body += '<line x1="96" y1="142" x2="320" y2="142" stroke="#d97706" stroke-width="3"/>' + _t(326, 146, "Amber: bone level", 9, "#b45309", weight="bold")
+    body += '<line x1="205" y1="142" x2="205" y2="108" stroke="#dc2626" stroke-width="3"/>' + _t(212, 160, "Red: perpendicular to the", 9, "#b91c1c", weight="bold") + _t(212, 172, "point of elevator application", 9, "#b91c1c")
+    body += _t(380, 70, "Red line over 5 mm: difficult", 9.5, "#92400e", weight="bold")
+    body += _t(380, 86, "Each extra mm: 3 times harder", 9) + _t(380, 100, "Over 9 mm: below the apices of 2nd molar", 9)
+    body += _t(380, 124, "Difficulty index (Table 20.5)", 9.5, "#0369a1", weight="bold")
+    for k, s in enumerate(["7-10 very difficult", "5-7 moderately difficult", "3-4 minimally difficult"]):
+        body += _t(380, 140 + k * 13, s, 9)
+    body += _t(380, 188, "Example: 4 + 2 + 2 = 8 (very difficult)", 9, "#b91c1c", weight="bold")
+    return _svg(640, 206, body, 640)
+
+
+def _svg_flap_bone():
+    body = _t(14, 18, "Flap, collar and sectioning: lower third molar", 11, "#0f172a", weight="bold")
+    body += '<rect x="30" y="40" width="330" height="120" rx="8" fill="#fef9c3" stroke="#b45309"/>'
+    for k in range(3):
+        body += f'<rect x="{50+k*34}" y="70" width="26" height="40" rx="7" fill="#fff" stroke="#475569"/>'
+    body += '<rect x="160" y="66" width="34" height="46" rx="8" fill="#fde68a" stroke="#b45309" stroke-width="2"/>'
+    body += '<path d="M56,60 L56,40" stroke="#b91c1c" stroke-width="2.5"/>'
+    body += '<path d="M56,60 L200,60 L230,90" fill="none" stroke="#b91c1c" stroke-width="2.5"/>' + '<path d="M230,90 L260,50" stroke="#b91c1c" stroke-width="2.5"/>'
+    body += _t(64, 52, "anterior release", 8.5, "#b91c1c") + _t(236, 50, "distal release (buccal side, over", 8.5, "#b91c1c") + _t(236, 61, "external oblique ridge)", 8.5, "#b91c1c")
+    body += '<path d="M150,118 Q177,134 204,118" fill="none" stroke="#0369a1" stroke-width="3"/>' + _t(130, 148, "Buccal gutter (collar)", 8.5, "#0369a1", weight="bold")
+    body += '<line x1="177" y1="66" x2="177" y2="112" stroke="#dc2626" stroke-width="2" stroke-dasharray="4,3"/>'
+    body += _t(380, 50, "Do NOT take the distal incision lingually:", 9, "#b91c1c", weight="bold") + _t(380, 63, "lingual nerve above crest in about 17%", 8.5)
+    body += _t(380, 86, "Bur: no 7/8 round, 702/703 fissure,", 8.5) + _t(380, 98, "12,000-20,000 rpm, copious saline", 8.5)
+    body += _t(380, 118, "Sectioning: 1/2 to 3/4 with bur, rest", 8.5) + _t(380, 130, "with elevator; top segment larger", 8.5)
+    body += _t(380, 150, "Closure: 3-0 black silk, 7 days,", 8.5) + _t(380, 162, "suture distal to 2nd molar first", 8.5)
+    body += _t(14, 188, "Source: OMS Reference p330-p337", 8, "#64748b")
+    return _svg(640, 196, body, 640)
+
+
+def _svg_coronectomy():
+    body = _t(14, 18, "Coronectomy (intentional partial odontectomy)", 11, "#0f172a", weight="bold")
+    for i, ttl in enumerate(["Before: roots near the IAN canal", "Crown cut 45 degrees below CEJ", "Roots 2-4 mm below the crest"]):
+        x = 14 + i * 208
+        body += f'<rect x="{x}" y="30" width="196" height="150" rx="6" fill="#fff" stroke="#cbd5e1"/>'
+        body += f'<rect x="{x+10}" y="60" width="176" height="90" fill="#fde68a" stroke="#b45309"/>'
+        body += f'<path d="M{x+10},138 Q{x+98},150 {x+186},138" fill="none" stroke="#2563eb" stroke-width="6"/>'
+        if i == 0:
+            body += f'<rect x="{x+70}" y="40" width="60" height="42" rx="10" fill="#fff" stroke="#475569" stroke-width="2"/>'
+            body += f'<path d="M{x+80},82 L{x+84},128 M{x+120},82 L{x+116},128" stroke="#475569" stroke-width="7" fill="none"/>'
+        elif i == 1:
+            body += f'<g transform="translate({x+100},60) rotate(-45)"><rect x="-40" y="-26" width="80" height="26" rx="8" fill="#fca5a5" stroke="#b91c1c" stroke-width="2"/></g>'
+            body += f'<line x1="{x+60}" y1="86" x2="{x+142}" y2="64" stroke="#dc2626" stroke-width="2" stroke-dasharray="4,3"/>'
+            body += f'<path d="M{x+80},84 L{x+84},128 M{x+120},84 L{x+116},128" stroke="#475569" stroke-width="7" fill="none"/>'
+        else:
+            body += f'<path d="M{x+80},68 L{x+84},128 M{x+120},68 L{x+116},128" stroke="#475569" stroke-width="7" fill="none"/>'
+        body += _t(x + 98, 170, ttl, 8.5, "#334155", "middle")
+    body += _t(14, 204, "Healthy patients 40 years and above. Special consent: infection risk, root walkout, root migration (14-81%)", 9)
+    body += _t(14, 218, "Source: OMS Reference p338, p342 (blue = IAN canal)", 8, "#64748b")
+    return _svg(640, 226, body, 640)
+
+
+EXO_SCHEMATICS.update({
+    "exo_ch20_impaction_definitions_etiology": _svg_causes(),
+    "exo_ch20_supernumerary_teeth_frequency": _svg_supernumerary(),
+    "exo_ch20_indications_pericoronitis_risk_benefit": _svg_pericoronitis(),
+    "exo_ch20_classification_impacted_teeth": _svg_winter_classes(),
+    "exo_ch20_radiology_difficulty_indices": _svg_winter_lines(),
+    "exo_ch20_surgical_removal_technique": _svg_flap_bone(),
+    "exo_ch20_germectomy_coronectomy_complications": _svg_coronectomy(),
+})
+
+EXO_FLASHCARDS.update({
+    "exo_ch20_impaction_definitions_etiology": _fc([
+        ("WHO definition of an impacted tooth?", "A tooth unable to fully erupt in its normal functional occlusion/location by its expected age of eruption, blocked by overlying soft tissue, bone or another tooth (OMS Reference [p311])."),
+        ("Meaning of impaction?", "Latin impactus, wedged (OMS Reference [p311])."),
+        ("Most significant cause of third molar impaction?", "Insufficient space distal to the second molar (OMS Reference [p313])."),
+        ("Three theories of impaction?", "Durbeck orthodontic, Phylogenic (Nodine 1943)/Disuse, Mendelian (OMS Reference [p313])."),
+        ("Hellman's theory?", "Female jaws stop growing when third molars begin to erupt; male jaws keep growing (OMS Reference [p313])."),
+        ("Dodson 2012?", "12% disease and symptomatic; 0.6% symptomatic no disease; 51% asymptomatic with disease; 37% asymptomatic no disease (OMS Reference [p314])."),
+        ("Systemic causes?", "Heredity, rickets, anemia, TB, syphilis, malnutrition, endocrine disorders, syndromes such as Down's and cleidocranial dysostosis (OMS Reference [p314])."),
+    ]),
+    "exo_ch20_supernumerary_teeth_frequency": _fc([
+        ("Mesiodens?", "Supernumerary tooth between or just posterior to the central incisors (OMS Reference [p312])."),
+        ("Paramolar and distomolar?", "Buccal or palatal to molars; distal to third molars (OMS Reference [p312])."),
+        ("Most accepted theory?", "Epithelial remnants of the dental lamina (OMS Reference [p312])."),
+        ("Sex and site?", "Males 2:1; premaxilla 79.0-88.9% (OMS Reference [p312])."),
+        ("Order of impacted supernumeraries?", "Mesiodens, upper central incisors, premolars, upper lateral incisors, fourth molars (OMS Reference [p312-p313])."),
+        ("Incidence of impacted mandibular third molars and maxillary canines?", "17-32% and 3.58-8.80% (OMS Reference [p313])."),
+    ]),
+    "exo_ch20_indications_pericoronitis_risk_benefit": _fc([
+        ("Define pericoronitis.", "Inflammation/infection of the gingiva (operculum) around the crown of a partially erupted tooth (OMS Reference [p314, p316])."),
+        ("Pericoronitis by angulation?", "Vertical 23%, mesioangular 15%, distoangular 8%, horizontal 3% (OMS Reference [p316])."),
+        ("Microbes?", "Peptostreptococcus, Fusobacterium, Bacteroides (Porphyromonas) (OMS Reference [p316])."),
+        ("Pericoronitis treatment?", "Antibiotics, anti-inflammatory drugs, irrigation, chlorhexidine or hydrogen peroxide gargles; operculectomy or extraction of the impinging maxillary third molar; surgical removal if recurrent (OMS Reference [p316])."),
+        ("When before sagittal split are lower third molars removed?", "At least 1 to 2 months before (OMS Reference [p315])."),
+        ("Cyst and tumor chance?", "Cystic change 1-5%; tumors 0.1-0.2% from the follicle under 40 years (OMS Reference [p315])."),
+        ("Major risks of intervention?", "Altered sensation, vital organ infection, mandibular or tuberosity fracture, litigation (OMS Reference [p316])."),
+    ]),
+    "exo_ch20_classification_impacted_teeth": _fc([
+        ("Winter's angulations?", "Mesioangular, horizontal, vertical, distoangular, transverse, inverted (OMS Reference [p317])."),
+        ("Winter depth positions?", "A at/above the occlusal line; B below the occlusal plane but above the cervical level; C below the cervical level of the second molar (OMS Reference [p318])."),
+        ("Pell and Gregory classes?", "I sufficient space; II less than crown width; III totally embedded in the ramus (OMS Reference [p318])."),
+        ("Quek angulation ranges?", "Vertical 10 to -10; mesioangular 11-79; horizontal 80-100; distoangular -11 to -79; others 111 to -80 degrees (OMS Reference [p319])."),
+        ("SA and NSA?", "Sinus approximation: no or thin bone; no sinus approximation: 2 mm or more bone (OMS Reference [p319])."),
+        ("Maxillary canine classes?", "I palatal, II labial, III both, IV between incisors and first premolar, V edentulous maxilla (OMS Reference [p319-p322])."),
+        ("Modified AAOMS classes?", "Soft-tissue, partial bony, complete bony, complete bony with unusual complication (OMS Reference [p317])."),
+    ]),
+    "exo_ch20_radiology_difficulty_indices": _fc([
+        ("Winter's three lines?", "White (occlusal plane), amber (bone level), red (perpendicular to the point of elevator application) (OMS Reference [p328])."),
+        ("Red line rule?", "Over 5 mm is difficult; each extra millimeter makes removal three times more difficult (OMS Reference [p328])."),
+        ("Difficulty index grades?", "7-10 very difficult; 5-7 moderately difficult; 3-4 minimally difficult (OMS Reference [p328])."),
+        ("Which imaging shows the IAN exactly?", "CBCT (OMS Reference [p322])."),
+        ("Signs of IAN risk?", "Darkening, narrowing, deflection of the root; loss of tram lines; hour-glass or diverted canal (OMS Reference [p324])."),
+        ("WHARFE and Parant?", "WHARFE: MacGregor 1985; Parant: levels I forceps only to IV complex with root section (OMS Reference [p328-p329])."),
+        ("Factors making removal easier?", "Large follicular sac, fused conical roots, young pliable bone (OMS Reference [p322, p326])."),
+    ]),
+    "exo_ch20_surgical_removal_technique": _fc([
+        ("Who first described surgical access?", "John Tomes, 1849 (OMS Reference [p330])."),
+        ("Why no lingual distal incision?", "The lingual nerve may lie at or above the crest in about 17% (OMS Reference [p330-p331])."),
+        ("Burs and speed?", "No 7/8 round or 702/703 fissure carbide bur; 12,000-20,000 rpm with copious saline (OMS Reference [p332])."),
+        ("Moore Gillbe collar?", "Buccal gutter in cancellous bone to the cervical level, distal aspect cleared, lingual plate not cut (OMS Reference [p333])."),
+        ("Lingual split technique?", "Sir William Kelsey Fry 1933, popularized by Ward; saucerization reduces the blood clot (OMS Reference [p334])."),
+        ("Sectioning rule?", "Bur one-half to three-fourths then elevator; top segment bigger than bottom; 1.5 mm fissure bur (OMS Reference [p335])."),
+        ("Closure?", "3-0 black silk, interrupted, 7 days; distal suture first and watertight (OMS Reference [p336-p337])."),
+        ("Most difficult impaction?", "Distoangular (OMS Reference [p336])."),
+    ]),
+    "exo_ch20_germectomy_coronectomy_complications": _fc([
+        ("Germectomy?", "Removal of an unerupted wisdom tooth with under one-third root formation at 9-16 years; lateral trephination by Bowdler Henry (OMS Reference [p337])."),
+        ("Coronectomy?", "Intentional partial odontectomy for lower third molars near the IAN, healthy patients 40 and above (OMS Reference [p338])."),
+        ("Coronectomy technique?", "Bur at 45 degrees below the CEJ; roots reduced 2-4 mm below the cortical crest (OMS Reference [p338])."),
+        ("Who proposed coronectomy?", "Ecuyer and Debien, 1984 (OMS Reference [p338])."),
+        ("Special consent?", "New method, infection risk, root walkout needing removal with nerve injury risk (OMS Reference [p342])."),
+        ("Root migration?", "14-81% in some studies; 3% migrate away from the IAN within 24 months (OMS Reference [p338, p342])."),
+    ]),
+})
+
+EXO_PRESETS.update({
+    "exo_ch20_impaction_definitions_etiology": {
+        "title": "Impaction Etiology Explorer",
+        "types": [
+            {"name": "Definitions", "badge": "WHO, Durbeck, Archer", "hemodynamics": "Blocked eruption | Eruption potential lost",
+             "summary": "Impaction (Latin impactus, wedged) means failure to erupt in normal position by the expected age because of a barrier (p311)."},
+            {"name": "Theories", "badge": "Three theories", "hemodynamics": "Orthodontic | Phylogenic | Mendelian",
+             "summary": "Durbeck orthodontic; Phylogenic (Nodine 1943) with disuse; Mendelian (small jaw, large teeth) (p313)."},
+            {"name": "Local causes", "badge": "Archer 1975", "hemodynamics": "Space | Bone | Ankylosis",
+             "summary": "Adjacent tooth, dense bone, crowding, supernumerary teeth, ankylosis, overretained primary teeth, cysts, tumors (p314)."},
+            {"name": "Systemic causes", "badge": "Prenatal, postnatal, endocrine", "hemodynamics": "Syndromes | Rickets | Hypothyroidism",
+             "summary": "Heredity, rickets, anemia, TB, syphilis, malnutrition, endocrine disorders and syndromes with multiple impacted teeth (p314)."},
+        ],
+    },
+    "exo_ch20_supernumerary_teeth_frequency": {
+        "title": "Supernumerary Teeth Explorer",
+        "types": [
+            {"name": "Mesiodens", "badge": "Premaxilla", "hemodynamics": "Between central incisors",
+             "summary": "Most frequent impacted supernumerary; often between or just posterior to the central incisors (p312)."},
+            {"name": "Paramolar and distomolar", "badge": "Molar region", "hemodynamics": "Buccal/palatal | Distal",
+             "summary": "Paramolars erupt buccally or palatally to molars; distomolars lie distal to the third molars (p312)."},
+            {"name": "Shapes", "badge": "Conical, tuberculate", "hemodynamics": "Peg | Barrel | Eumorphic",
+             "summary": "Conical is peg shaped, tuberculate barrel shaped; eumorphic extra teeth are supplementary (p312)."},
+            {"name": "Epidemiology", "badge": "0.1-3.8%", "hemodynamics": "Male 2:1 | Single 76-86%",
+             "summary": "Prevalence 0.1-3.8% in permanent dentition; premaxilla 79.0-88.9% (p312)."},
+        ],
+    },
+    "exo_ch20_indications_pericoronitis_risk_benefit": {
+        "title": "Third Molar Removal and Pericoronitis Explorer",
+        "types": [
+            {"name": "Pericoronitis", "badge": "27-34%", "hemodynamics": "Operculum | Food entrapment",
+             "summary": "Acute infection of the gingiva over a partially erupted third molar; Peptostreptococcus, Fusobacterium, Bacteroides (p316)."},
+            {"name": "Indications", "badge": "Recurrent infection, caries, resorption", "hemodynamics": "5 mm pocket | Cyst 1-5%",
+             "summary": "Pericoronitis, periodontal defect, caries 3-28%, resorption 7-24%, cysts and tumors, orthognathic and orthodontic planning (p314-p315)."},
+            {"name": "Risks of intervention", "badge": "Transient, permanent, major", "hemodynamics": "Nerve | Alveolitis | Fracture",
+             "summary": "Sensory alteration, alveolitis, trismus; periodontal, adjacent tooth and TMJ injury; major nerve, infection, fracture (p316)."},
+            {"name": "Treatment ladder", "badge": "Medical then surgical", "hemodynamics": "Antibiotics | Operculectomy | Extraction",
+             "summary": "Antibiotics, irrigation, gargles, operculectomy or maxillary third molar extraction, surgical removal if recurrent (p316)."},
+        ],
+    },
+    "exo_ch20_classification_impacted_teeth": {
+        "title": "Impaction Classification Explorer",
+        "types": [
+            {"name": "Winter", "badge": "1926", "hemodynamics": "Angulation | Depth A, B, C",
+             "summary": "Six angulations (mesioangular, horizontal, vertical, distoangular, transverse, inverted) and depth positions A to C (p317-p318)."},
+            {"name": "Pell and Gregory", "badge": "1933", "hemodynamics": "Class I, II, III",
+             "summary": "Space between the ramus and the second molar: sufficient, less than crown width, absent (p318)."},
+            {"name": "Quek", "badge": "2003", "hemodynamics": "Protractor degrees",
+             "summary": "Vertical 10 to -10; mesioangular 11-79; horizontal 80-100; distoangular -11 to -79; others 111 to -80 (p319)."},
+            {"name": "Canines and maxillary third molars", "badge": "Class I to V; SA/NSA", "hemodynamics": "Palatal | Labial | Sinus",
+             "summary": "Maxillary canine Class I palatal to Class V edentulous; third molar sinus approximation versus 2 mm or more bone (p319-p322)."},
+        ],
+    },
+    "exo_ch20_radiology_difficulty_indices": {
+        "title": "Surgical Difficulty Explorer",
+        "types": [
+            {"name": "Winter's lines", "badge": "White, amber, red", "hemodynamics": "Red over 5 mm",
+             "summary": "White occlusal plane, amber bone level, red perpendicular to the elevator point; over 5 mm difficult, each mm three times harder (p328)."},
+            {"name": "Difficulty index", "badge": "3-4, 5-7, 7-10", "hemodynamics": "Angulation + depth + ramus",
+             "summary": "Distoangular 4 + Level B 2 + Class II 2 = 8, very difficult (p328)."},
+            {"name": "Scales", "badge": "Pell, WHARFE, Pederson, Parant, Malik", "hemodynamics": "1933 | 1985 | 1988 | 1974 | 2016",
+             "summary": "Several scoring systems, each with limits; combine clinical and radiological data (p328-p330)."},
+            {"name": "IAN signs", "badge": "Table 20.4", "hemodynamics": "Root | Canal changes",
+             "summary": "Root darkening, narrowing, deflection; loss of tram lines; hour-glass and diverted canal (p324)."},
+        ],
+    },
+    "exo_ch20_surgical_removal_technique": {
+        "title": "Surgical Removal Technique Explorer",
+        "types": [
+            {"name": "Flap", "badge": "No 15 blade", "hemodynamics": "Anterior release | Sulcular | Distal release",
+             "summary": "Distal incision over the external oblique ridge, never lingual; avoid very high extension (p330-p331)."},
+            {"name": "Bone removal", "badge": "Bur or chisel", "hemodynamics": "Moore Gillbe collar | Lingual split",
+             "summary": "No 7/8 round or 702/703 fissure bur with irrigation; buccal gutter; Fry's lingual split technique (p332-p334)."},
+            {"name": "Sectioning", "badge": "Odontectomy", "hemodynamics": "Top segment larger",
+             "summary": "Bur one-half to three-fourths then elevator; method differs by impaction type (p335-p336)."},
+            {"name": "Closure", "badge": "3-0 black silk", "hemodynamics": "7 days | Distal suture first",
+             "summary": "Interrupted sutures, watertight distal to the second molar, few sutures, papilla sutured for palatal canines (p336-p337)."},
+        ],
+    },
+    "exo_ch20_germectomy_coronectomy_complications": {
+        "title": "Germectomy, Coronectomy and Complications Explorer",
+        "types": [
+            {"name": "Germectomy", "badge": "9-16 years", "hemodynamics": "Under one-third root | S-shaped incision",
+             "summary": "Bowdler Henry lateral trephination of the wisdom tooth crypt with a round bur (p337-p338)."},
+            {"name": "Coronectomy", "badge": "Age 40 and above", "hemodynamics": "45 degrees | 2-4 mm below crest",
+             "summary": "Crown removed, vital roots left to avoid IAN injury; Ecuyer and Debien 1984 (p338)."},
+            {"name": "Intraoperative complications", "badge": "By stage", "hemodynamics": "Incision | Bone | Elevation | Debridement",
+             "summary": "Vessel and nerve injury, bur breakage, fractures, tooth displacement, elevator breakage, TMJ dislocation (p342)."},
+            {"name": "Postoperative complications", "badge": "Pain to fistula", "hemodynamics": "Trismus | Hypoesthesia | Fistula",
+             "summary": "Pain, swelling, trismus, hypoesthesia, hemorrhage, infection, pocket, sinus tract, oroantral and oronasal fistula (p342)."},
+        ],
+    },
+})
+
+EXO_COMPARISONS.extend([
+    {
+        "id": "comp_pell_gregory_classes",
+        "title": "Pell and Gregory Class I versus II versus III",
+        "table": [
+            ["Space between ramus and second molar", "Sufficient", "Less than crown width", "Absolute lack"],
+            ["Third molar", "Crown accommodated", "Distal crown covered by ramus bone", "Totally embedded in ramus"],
+        ],
+    },
+    {
+        "id": "comp_germectomy_coronectomy",
+        "title": "Germectomy versus Coronectomy",
+        "table": [
+            ["Aim", "Early removal of the tooth germ", "Avoid IAN injury"],
+            ["Stage", "Under one-third root, 9-16 years", "Healthy impacted molar, 40 years and above"],
+            ["Procedure", "S-shaped incision, trephine crypt", "Crown cut at 45 degrees, roots left 2-4 mm below crest"],
+        ],
+    },
+])
+
+EXO_CHEAT_KEY_POINTS.append(
+    "Impacted teeth (Ch 20): WHO definition, Winter and Pell and Gregory classes, Winter's lines (red over 5 mm), index 7-10/5-7/3-4, coronectomy at 45 degrees (OMS Reference, p311-p342)."
+)
+
+EXO_CHEAT_SECTIONS["ch20"] = {
+    "title": "Impacted Teeth (Ch 20): Classifications, Indices, Technique & Coronectomy",
+    "content": """| Item | Exact Value / Fact (`OMS Reference`) |
+|---|---|
+| Impaction origin | Latin **impactus** (wedged) `[p311]` |
+| Third molar impaction | **16.7% to 68.6%** (Queck 2003) `[p311]` |
+| Eruption of mandibular third molar | **17 to 25 years** `[p313]` |
+| Dodson 2012 | 12% / 0.6% / **51%** / 37% `[p314]` |
+| Pericoronitis | **27-34%** of patients; vertical 23%, mesioangular 15%, distoangular 8%, horizontal 3% `[p314, p316]` |
+| Winter angulations | Mesioangular, horizontal, vertical, distoangular, transverse, inverted `[p317]` |
+| Winter depth | **A** at/above occlusal line; **B** below plane above cervical; **C** below cervical `[p318]` |
+| Pell and Gregory | **I** sufficient space; **II** less than crown width; **III** in ramus `[p318]` |
+| Quek angles | Vertical **10 to -10**; mesioangular **11-79**; horizontal **80-100**; distoangular **-11 to -79** `[p319]` |
+| Maxillary third molar | **SA** no/thin bone; **NSA** 2 mm or more bone `[p319]` |
+| Winter's lines | **White** occlusal plane; **amber** bone level; **red** to elevator point; over **5 mm** difficult `[p328]` |
+| Difficulty index | **7-10** very; **5-7** moderate; **3-4** minimal `[p328]` |
+| Painting solutions | Povidone-iodine **5%** skin, **1%** mucosa; chlorhexidine **7.5%** skin, **0.2%** rinse `[p330]` |
+| Flap blade | **No 15** `[p330]` |
+| Lingual nerve | Above crest in about **17%**; normally **2 mm** below crest, **0.5 mm** lingual `[p330-p331]` |
+| Bur and speed | No 7/8 round or **702/703** fissure; **12,000-20,000 rpm** `[p332]` |
+| Lingual split | **Kelsey Fry 1933**, popularized by Ward `[p334]` |
+| Sectioning | **1/2 to 3/4** with the bur; fissure bur **1.5 mm**, head at least **7 mm** `[p335]` |
+| Closure | **3-0 black silk**, **7 days**; needle 21 or 22 mm half circle `[p336]` |
+| Germectomy | Under **one-third** root, **9-16 years**, Bowdler Henry `[p337]` |
+| Coronectomy | **45 degrees** below CEJ; roots **2-4 mm** below crest; age **40+**; Ecuyer and Debien **1984** `[p338]` |
+| Difficult extractions in studies | **4.1 to 44.5%** `[p327]` |""",
 }

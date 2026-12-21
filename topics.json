@@ -266,18 +266,151 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
-    "title": "Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 12,
-    "readingTime": "12 min read",
+    "id": "impacted-teeth-definitions-terminology-etiology-theories-of-impaction",
+    "title": "Impacted Teeth: Definitions, Terminology, Etiology & Theories of Impaction",
+    "category": "Exodontia and Minor Oral Surgery",
+    "readMinutes": 9,
+    "readingTime": "9 min read",
     "portal": "omfs",
     "portalName": "Oral and Maxillofacial Surgery Pro",
     "paper": "Year IV \u00b7 OMFS",
     "chapter": 15,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/impacted-teeth-definitions-terminology-etiology-theories-of-impaction",
+    "order": 15,
+    "tags": [
+      "Exodontia and Minor Oral Surgery",
+      "omfs",
+      "impacted-teeth-definitions-terminology-etiology-theories-of-impaction"
+    ]
+  },
+  {
+    "id": "supernumerary-teeth-frequency-of-impacted-teeth",
+    "title": "Supernumerary Teeth & Frequency of Impacted Teeth",
+    "category": "Exodontia and Minor Oral Surgery",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 16,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/supernumerary-teeth-frequency-of-impacted-teeth",
+    "order": 16,
+    "tags": [
+      "Exodontia and Minor Oral Surgery",
+      "omfs",
+      "supernumerary-teeth-frequency-of-impacted-teeth"
+    ]
+  },
+  {
+    "id": "indications-for-removal-of-impacted-third-molars-pericoronitis-risk-benefit",
+    "title": "Indications for Removal of Impacted Third Molars, Pericoronitis & Risk-Benefit",
+    "category": "Exodontia and Minor Oral Surgery",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 17,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/indications-for-removal-of-impacted-third-molars-pericoronitis-risk-benefit",
+    "order": 17,
+    "tags": [
+      "Exodontia and Minor Oral Surgery",
+      "omfs",
+      "indications-for-removal-of-impacted-third-molars-pericoronitis-risk-benefit"
+    ]
+  },
+  {
+    "id": "classification-of-impacted-teeth-aaoms-winter-pell-and-gregory-quek-maxillary-third-molar-canine-classes",
+    "title": "Classification of Impacted Teeth: AAOMS, Winter, Pell and Gregory, Quek, Maxillary Third Molar & Canine Classes",
+    "category": "Exodontia and Minor Oral Surgery",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 18,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/classification-of-impacted-teeth-aaoms-winter-pell-and-gregory-quek-maxillary-third-molar-canine-classes",
+    "order": 18,
+    "tags": [
+      "Exodontia and Minor Oral Surgery",
+      "omfs",
+      "classification-of-impacted-teeth-aaoms-winter-pell-and-gregory-quek-maxillary-third-molar-canine-classes"
+    ]
+  },
+  {
+    "id": "radiological-examination-factors-of-surgical-difficulty-difficulty-indices",
+    "title": "Radiological Examination, Factors of Surgical Difficulty & Difficulty Indices",
+    "category": "Exodontia and Minor Oral Surgery",
+    "readMinutes": 16,
+    "readingTime": "16 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 19,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/radiological-examination-factors-of-surgical-difficulty-difficulty-indices",
+    "order": 19,
+    "tags": [
+      "Exodontia and Minor Oral Surgery",
+      "omfs",
+      "radiological-examination-factors-of-surgical-difficulty-difficulty-indices"
+    ]
+  },
+  {
+    "id": "surgical-removal-of-impacted-teeth-isolation-anesthesia-flaps-bone-removal-sectioning-closure",
+    "title": "Surgical Removal of Impacted Teeth: Isolation, Anesthesia, Flaps, Bone Removal, Sectioning & Closure",
+    "category": "Exodontia and Minor Oral Surgery",
+    "readMinutes": 14,
+    "readingTime": "14 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 20,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/surgical-removal-of-impacted-teeth-isolation-anesthesia-flaps-bone-removal-sectioning-closure",
+    "order": 20,
+    "tags": [
+      "Exodontia and Minor Oral Surgery",
+      "omfs",
+      "surgical-removal-of-impacted-teeth-isolation-anesthesia-flaps-bone-removal-sectioning-closure"
+    ]
+  },
+  {
+    "id": "germectomy-coronectomy-complications-of-impacted-tooth-surgery",
+    "title": "Germectomy, Coronectomy & Complications of Impacted Tooth Surgery",
+    "category": "Exodontia and Minor Oral Surgery",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 21,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/germectomy-coronectomy-complications-of-impacted-tooth-surgery",
+    "order": 21,
+    "tags": [
+      "Exodontia and Minor Oral Surgery",
+      "omfs",
+      "germectomy-coronectomy-complications-of-impacted-tooth-surgery"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
+    "title": "Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 14,
+    "readingTime": "14 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 22,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/oral-surgery/#/topic/rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
-    "order": 15,
+    "order": 22,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "omfs",

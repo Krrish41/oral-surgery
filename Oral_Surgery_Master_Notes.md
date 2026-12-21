@@ -17,7 +17,14 @@
 12. [Transalveolar (Open) Extraction: Indications, Pre-extraction Assessment, Multiple Extractions & Postage Stamp Technique](#exo_ch19_transalveolar_extraction_assessment_postage_stamp) - *Exodontia and Minor Oral Surgery*
 13. [Incisions and Flap Design in Oral Surgery](#exo_ch19_incisions_flap_design) - *Exodontia and Minor Oral Surgery*
 14. [Tissue Handling, Hemostasis, Dead Space, Decontamination & Debridement](#exo_ch19_tissue_handling_hemostasis_dead_space_debridement) - *Exodontia and Minor Oral Surgery*
-15. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+15. [Impacted Teeth: Definitions, Terminology, Etiology & Theories of Impaction](#exo_ch20_impaction_definitions_etiology) - *Exodontia and Minor Oral Surgery*
+16. [Supernumerary Teeth & Frequency of Impacted Teeth](#exo_ch20_supernumerary_teeth_frequency) - *Exodontia and Minor Oral Surgery*
+17. [Indications for Removal of Impacted Third Molars, Pericoronitis & Risk-Benefit](#exo_ch20_indications_pericoronitis_risk_benefit) - *Exodontia and Minor Oral Surgery*
+18. [Classification of Impacted Teeth: AAOMS, Winter, Pell and Gregory, Quek, Maxillary Third Molar & Canine Classes](#exo_ch20_classification_impacted_teeth) - *Exodontia and Minor Oral Surgery*
+19. [Radiological Examination, Factors of Surgical Difficulty & Difficulty Indices](#exo_ch20_radiology_difficulty_indices) - *Exodontia and Minor Oral Surgery*
+20. [Surgical Removal of Impacted Teeth: Isolation, Anesthesia, Flaps, Bone Removal, Sectioning & Closure](#exo_ch20_surgical_removal_technique) - *Exodontia and Minor Oral Surgery*
+21. [Germectomy, Coronectomy & Complications of Impacted Tooth Surgery](#exo_ch20_germectomy_coronectomy_complications) - *Exodontia and Minor Oral Surgery*
+22. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -3168,6 +3175,1485 @@ Draw in exam: a ladder from pressure (20-30 s small vessels, 5-10 min large vess
 
 ---
 
+<a id='exo_ch20_impaction_definitions_etiology'></a>
+## Impacted Teeth: Definitions, Terminology, Etiology & Theories of Impaction
+**Category:** Exodontia and Minor Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Impaction comes from the Latin impactus (wedged); the third molar is the most frequently impacted tooth, 16.7% to 68.6% (Queck et al. 2003) (OMS Reference, p311).
+- WHO: an impacted tooth is unable to fully erupt in its normal functional occlusion/location by its expected age of eruption, because it is blocked by overlying soft tissue or bone or another tooth (p311).
+- Durbeck (1943), Archer (1975): cessation of eruption by a physical barrier or ectopic position; failed to erupt completely with eruption potential lost (p311).
+- Insufficient space distal to the second molar is currently the most significant reason; theories: Durbeck orthodontic, Phylogenic (Nodine 1943), Disuse, Mendelian (p313).
+- Archer (1975) divides causes into local and systemic (Table 20.2) (p314).
+- Mandibular third molars erupt at 17 to 25 years (wisdom teeth); impaction more frequent in the mandible and in females (Hellman's theory) (p313).
+- Dodson (2012): 12% disease and symptomatic; 0.6% symptomatic no disease; 51% asymptomatic with disease; 37% asymptomatic no disease (p314).
+
+> [!TIP]
+> **Clinical Pearl:** The universal recommendation is to weigh each impacted third molar on its own merits and demerits; if a non-extraction strategy is chosen, educate the patient and keep long-term clinical and radiographic follow-up so surgery can be done as soon as pathology starts.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Define an impacted tooth. Discuss the etiology and the theories of impaction of the mandibular third molar.
+2. **[Predicted]** Discuss the local and systemic causes of impaction with the commonly used terminologies.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** WHO definition of impacted tooth; Durbeck and Archer definitions.
+2. **[Predicted]** Phylogenic, Mendelian and orthodontic theories of impaction.
+3. **[Predicted]** Ectopic eruption, transmigration, ankylosed tooth.
+4. **[Predicted]** Hellman's theory.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Meaning of impaction (Latin).
+2. **[Predicted]** Fully impacted versus partially impacted tooth.
+3. **[Predicted]** Age at eruption of mandibular third molar.
+
+
+#### 2. Definitions (Verbatim)
+
+### Impaction: origin and prevalence (`OMS Reference` [p311])
+> The term "impaction" originates from a Latin word "impactus" (wedged).
+
+> The third molar is the most frequently impacted tooth, with a frequency of occurrence generally reported to be from 16.7% to 68.6% (Queck et al. 2003). The incidence of impacted teeth, excluding third molars, has been reported to vary between 5.6% and 18.8% (Grover et al. 1985). Impacted teeth do not fully erupt in the oral cavity. They are retained for the patient's lifetime, unless surgically removed or exposed and brought into alignment by orthodontics.
+
+### WHO definition (`OMS Reference` [p311])
+> According to World Health Organization (WHO), an impacted tooth is the one that is unable to fully erupt in its normal functional occlusion/location by its expected age of eruption, because it is blocked by overlying soft tissue or bone or another tooth.
+
+### Durbeck (1943) (`OMS Reference` [p311])
+> Durbeck WE (1943) defined impaction of a tooth as a cessation of its eruption caused by a physical barrier (detectable by a clinical or radiological examination) in the eruption path or by an ectopic position of a tooth. A physical barrier can be neighboring tooth, dense bone, fibrous tissue or any other pathology or lack of space, or abnormal eruption path.
+
+### Archer (1975) (`OMS Reference` [p311])
+> Archer (1975) proposed that an impacted tooth or an embedded tooth is the tooth that has failed to erupt completely to its correct normal position in the dental arch, and its eruption potential has been lost.
+
+### Fully and partially impacted (`OMS Reference` [p311])
+> Fully impacted tooth is completely encased in the jaw bone.
+
+> Partially impacted tooth is the one, which is not completely encased in the jaw bone and has communication in the oral cavity.
+
+
+#### 3. Commonly Used Terminologies
+
+(`OMS Reference` [p311-p312])
+
+| Term | Definition as given |
+|---|---|
+| **Unerupted tooth** | A tooth that is in the process of eruption and is likely to erupt, based on clinical and radiographic findings |
+| **Malposed tooth** | A tooth unerupted or erupted, which is in an abnormal position in the maxillary or mandibular dental arch |
+| **Ankylosed tooth** | Normal periodontal ligament between cementum and alveolar bone is absent and the tooth is fused to alveolar bone (associated with genetics and systemic factors) (Fig 20.1: ankylosed upper third molar extraction ending in maxillary tuberosity fracture) |
+| **Ectopic eruption** | The tooth erupted away from its normal location, possibly in the position of another tooth or malposed in an abnormal location. Commonly seen in the palate and maxillary sinus; also reported at unusual sites such as the mandibular condyle, coronoid process, orbit and nasal cavity. Probable causes: trauma, pathology, congenital factors and genetics |
+| **Transmigration** | Movement of a tooth from its normal position to another abnormal location |
+| **Supernumerary tooth** | An extra tooth in addition to the normal permanent or deciduous teeth series |
+| **Prenatal teeth** | Extra teeth seen in infants |
+| **Hyperdontia** | The condition of having supernumerary teeth in addition to the regular number; may appear in any area of the dental arch and can affect any dental organ |
+
+**Eruption background (`OMS Reference` [p311]):** eruption of permanent teeth is a complex series of events, mostly genetically based, with eruptive movements of the tooth germ at a predetermined time and route so the tooth finds its antagonist at a predetermined occlusal plane. Successful permanent dentition also needs synchronized forward and lateral growth of both the maxilla and mandible. Failure of eruption of permanent teeth is a common dental anomaly: when one or several teeth are clinically absent and not extracted, partial anodontia or impaction should be considered; radiographs may reveal impacted or supernumerary teeth. Developmental disturbances can be genetic or environmental (physical and biological).
+
+
+#### 4. Etiology: Causes and Theories of Impaction
+
+### Overview (`OMS Reference` [p313])
+The causes are not clearly understood and appear **multifactorial.** Currently **insufficient space in the jaw distal to the second molar** is considered the most significant reason. Other factors: delayed third molar mineralization, premature loss of primary teeth with subsequent partial space closure, rotation/abnormal positioning of tooth buds, obstacles in the eruptive path, an aberrant path of eruption, late eruption sequence.
+
+### Theories (especially third molar) (`OMS Reference` [p313])
+| Theory | Statement |
+|---|---|
+| **Durbeck orthodontic theory** (inadequate space in the dental arch) | Growth of the jaw and teeth occurs in a forward direction; any interference in the growth pattern causes impaction because of a small jaw with decreased space |
+| **Phylogenic theory (Nodine 1943)** | Over centuries the human jaw has become smaller than our ape-like ancestors; the third molar erupts last so there may be no room. Modern cooked/processed food needs less forceful mastication and gives less stimulation for jaw growth (**Disuse theory**) |
+| **Mendelian theory** | Genetics play a major role: a small jaw from one parent and/or large teeth from the other give "lack of space" |
+
+### Local and systemic causes, Table 20.2 (Archer 1975) (`OMS Reference` [p314])
+| Local causes | Systemic causes |
+|---|---|
+| Irregularity in position and presence of an adjacent tooth (obstruction to eruption) | **Prenatal:** heredity |
+| Density of the overlying and surrounding bone; condensing osteitis | **Postnatal:** rickets, anemia, tuberculosis, congenital syphilis, malnutrition |
+| Lack of space in the dental arch: crowding, supernumerary teeth, micrognathia or retrognathia | **Endocrine/metabolic disorders** of thyroid, parathyroid, pituitary: hypothyroidism, hypopituitarism, achondroplasia, mucopolysaccharidoses; primary retention of teeth due to lack of osteoclastic activity, so the bone over the developing tooth is not resorbed |
+| Ankylosis of primary or permanent teeth | **Hereditary-linked disorders:** Down's syndrome, Hurler's syndrome, osteopetrosis, cleidocranial dysostosis, cleft palate, Treacher-Collins syndrome, occipitomandibular syndrome, Gardner syndrome, Yunis-Varon syndrome, etc.; failure of the overlying bone to resorb and develop an eruption pathway, so multiple impacted teeth are often found in syndromic patients |
+| Nonabsorbing, overretained deciduous teeth | Secondary retention: ankylosis of teeth; infraocclusion due to arrested eruption after initial emergence without any obvious barrier such as a tooth, tissue or habit |
+| Nonabsorbing alveolar bone; ectopic position of the tooth bud; dilaceration of roots (trauma); associated soft tissue or bony lesions: cysts, tumors | |
+
+
+#### 5. Mandibular Third Molar Facts and the Retain-or-Remove Decision
+
+(`OMS Reference` [p313-p314])
+- Mandibular third molars erupt at **17 to 25 years,** hence "**wisdom teeth**"; eruption can continue beyond 25, even into the 3rd decade. In **9-25%** they never erupt.
+- Impaction is **more frequent in the mandible than maxilla,** with significantly **higher frequency in females.** **Hellman's theory:** the jaws of females stop growing when third molars just begin to erupt, whereas in males jaw growth continues beyond the eruption time.
+- **80%** of adolescents and young adults have four third molars; **19.7-25.9%** of third molars show **agenesis.** **One out of four** individuals has a maxillary third molar impacted.
+- Many impacted third molars stay asymptomatic for years but are often extracted to prevent future complications. **The universal recommendation is to consider each case on its individual merits and demerits, to balance the benefits and risks of retention versus extraction.** With a non-extraction strategy, educate the patient and advise long-term clinical and radiographic follow-up so surgery can be done as soon as pathology starts.
+
+### Dodson (2012): impacted third molars, symptoms and disease (`OMS Reference` [p314])
+| Group | Percentage |
+|---|---|
+| Disease and symptomatic | 12% |
+| Symptomatic but no disease | 0.6% |
+| Asymptomatic and disease present | 51% |
+| Asymptomatic and no disease | 37% |
+
+
+#### High-Yield Viva Pearls: Examiner Q&A
+
+* **Meaning of the word impaction?** Latin impactus, wedged `[p311]`.
+* **Most commonly impacted tooth and its frequency?** Third molar, 16.7% to 68.6% (Queck et al. 2003) `[p311]`.
+* **WHO definition?** Unable to fully erupt in its normal functional occlusion/location by its expected age of eruption, blocked by overlying soft tissue, bone or another tooth `[p311]`.
+* **Most significant cause of third molar impaction?** Insufficient space distal to the second molar `[p313]`.
+* **Phylogenic theory by whom?** Nodine, 1943; disuse theory: soft processed diet `[p313]`.
+* **Hellman's theory?** Female jaws stop growing when third molars begin to erupt, males grow beyond that `[p313]`.
+* **Why wisdom teeth?** They erupt at 17 to 25 years `[p313]`.
+
+
+#### Rapid-Fire One-Liners (Viva Drill)
+
+* **Impacted teeth other than third molars?** *5.6% to 18.8% (Grover et al. 1985)* `[p311]`.
+* **Durbeck year and Archer year?** *1943 and 1975* `[p311]`.
+* **Fully impacted?** *Completely encased in jaw bone* `[p311]`.
+* **Ankylosed tooth?** *Periodontal ligament absent, tooth fused to alveolar bone* `[p311]`.
+* **Transmigration?** *Movement of a tooth to another abnormal location* `[p312]`.
+* **Sites of ectopic teeth?** *Palate, maxillary sinus, condyle, coronoid, orbit, nasal cavity* `[p312]`.
+* **Third molars never erupting?** *9-25%* `[p313]`.
+* **Third molar agenesis?** *19.7-25.9%* `[p313]`.
+* **Maxillary third molar impacted?** *One in four individuals* `[p313]`.
+* **Dodson: asymptomatic with disease?** *51%* `[p314]`.
+* **Mendelian theory?** *Small jaw from one parent, large teeth from the other* `[p313]`.
+* **Cleidocranial dysostosis, Gardner, Down's: relevance?** *Hereditary-linked disorders causing multiple impacted teeth* `[p314]`.
+
+
+#### Must-Draw Diagram: Causes of Impaction
+
+Draw in exam: a fishbone (cause-effect) diagram with Impacted tooth at the head and branches for Local causes, Systemic causes (prenatal, postnatal, endocrine, hereditary syndromes) and the three theories (Durbeck orthodontic, Phylogenic/Disuse, Mendelian). View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Fully versus Partially Impacted Tooth
+
+| Feature | Fully impacted | Partially impacted |
+| --- | --- | --- |
+| Encasement | Completely encased in the jaw bone | Not completely encased |
+| Oral communication | None | Has communication with the oral cavity |
+| Pericoronitis risk | Low | At risk (operculum, food entrapment) |
+| Source | OMS Reference [p311] | OMS Reference [p311, p316] |
+
+
+##### Theories of Third Molar Impaction
+
+| Theory | Author / year | Concept |
+| --- | --- | --- |
+| Orthodontic | Durbeck | Growth interference gives a small jaw and decreased space |
+| Phylogenic / Disuse | Nodine 1943 | Jaws smaller than ape-like ancestors; soft processed food gives less stimulation |
+| Mendelian | n/a | Small jaw from one parent, large teeth from the other |
+| Source | OMS Reference [p313] | OMS Reference [p313] |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Draw a fishbone diagram of the causes of impaction: local causes, systemic causes (prenatal, postnatal, endocrine, hereditary syndromes) and the Durbeck, Phylogenic/Disuse and Mendelian theories.
+
+
+### High-Yield Viva Voce Pearls
+- What does impaction mean etymologically? (Answer: From the Latin impactus, wedged. [p311])
+- Which tooth is most frequently impacted and how often? (Answer: The third molar, 16.7% to 68.6% (Queck et al. 2003); other teeth 5.6% to 18.8% (Grover et al. 1985). [p311])
+- State the WHO definition of an impacted tooth. (Answer: One unable to fully erupt in its normal functional occlusion/location by its expected age of eruption, because it is blocked by overlying soft tissue or bone or another tooth. [p311])
+- State Durbeck's and Archer's definitions. (Answer: Durbeck 1943: cessation of eruption by a physical barrier in the eruption path or an ectopic position; Archer 1975: failed to erupt completely to its correct position with eruption potential lost. [p311])
+- Differentiate fully and partially impacted teeth. (Answer: Fully impacted is completely encased in jaw bone; partially impacted is not completely encased and communicates with the oral cavity. [p311])
+- Define unerupted, malposed and ankylosed tooth. (Answer: Unerupted is in the process of eruption and likely to erupt; malposed is in an abnormal position in the arch; ankylosed has no periodontal ligament and is fused to alveolar bone. [p311])
+- Define ectopic eruption and transmigration. (Answer: Ectopic: erupted away from its normal location, e.g. palate, sinus, condyle; transmigration: movement of a tooth from its normal position to another abnormal location. [p312])
+- What is the most significant cause of third molar impaction? (Answer: Insufficient space in the jaw distal to the second molar; multifactorial. [p313])
+- Describe the Durbeck, Phylogenic and Mendelian theories. (Answer: Orthodontic: growth interference and small jaw; Phylogenic (Nodine 1943): smaller jaws and disuse from soft diet; Mendelian: small jaw plus large teeth inherited. [p313])
+- List the local causes of impaction (Archer 1975). (Answer: Adjacent tooth or irregular position, dense bone/condensing osteitis, lack of space (crowding, supernumerary teeth, micro/retrognathia), ankylosis, overretained deciduous teeth, nonabsorbing bone, ectopic tooth bud, root dilaceration, cysts and tumors. [p314])
+- List the systemic causes of impaction. (Answer: Prenatal heredity; postnatal rickets, anemia, TB, congenital syphilis, malnutrition; endocrine disorders; hereditary syndromes such as Down's, Hurler's, osteopetrosis, cleidocranial dysostosis, Gardner. [p314])
+- What is Hellman's theory? (Answer: Female jaws stop growing when third molars begin to erupt, while male jaw growth continues, explaining more impaction in females. [p313])
+- Give the Dodson (2012) figures. (Answer: 12% disease and symptomatic; 0.6% symptomatic no disease; 51% asymptomatic with disease; 37% asymptomatic no disease. [p314])
+- What is the universal recommendation for asymptomatic impacted third molars? (Answer: Consider each case on individual merits and demerits, balancing benefits and risks; if retained, educate the patient and follow up clinically and radiographically. [p313-p314])
+
+
+---
+
+<a id='exo_ch20_supernumerary_teeth_frequency'></a>
+## Supernumerary Teeth & Frequency of Impacted Teeth
+**Category:** Exodontia and Minor Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- Supernumerary: extra tooth beyond the normal permanent or deciduous series; hyperdontia is the condition (OMS Reference, p312).
+- Mesiodens between or just posterior to central incisors; paramolars buccal or palatal to molars; distomolars distal to third molars (p312).
+- Prevalence 0.1-3.8% permanent, 0.3-0.6% deciduous; single in 76-86%, double 12-23%, multiple under 1%; premaxilla 79.0-88.9%; male predominance 2:1 (p312).
+- Most accepted theory: development from epithelial remnants of the dental lamina (p312).
+- Order of frequency of impacted supernumeraries: mesiodens, upper central incisors, premolars, upper lateral incisors, fourth molars/paramolars (p312-p313).
+- Table 20.1: mandibular third molars 17-32%; maxillary canine 3.58-8.80%; mandibular premolar 2.0-2.7%; mandibular canine 0.3% (p313).
+
+> [!TIP]
+> **Clinical Pearl:** Conical supernumeraries are peg shaped and tuberculate ones are barrel shaped; eumorphic (normal morphology) extra teeth are supplementary teeth, while dysmorphic ones are rudimentary or differently shaped.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Define supernumerary teeth. Describe their classification, etiology and the indications for their extraction.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Mesiodens, paramolar, distomolar.
+2. **[Predicted]** Conical and tuberculate supernumerary teeth.
+3. **[Predicted]** Order of frequency of impacted teeth.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Define hyperdontia.
+2. **[Predicted]** Prevalence and sex predilection of supernumerary teeth.
+3. **[Predicted]** Most accepted theory for supernumerary teeth.
+
+
+#### 2. Definitions and Features (Verbatim)
+
+> A supernumerary tooth: It is an extratooth in addition to the normal permanent or deciduous teeth series. (`OMS Reference` [p312])
+
+> Hyperdontia: It is a condition of having supernumerary teeth, which appear in addition to regular number of teeth. They appear in any area of the dental arch and can affect any dental organ. (`OMS Reference` [p312])
+
+> Prenatal teeth: Extrateeth seen in infants. (`OMS Reference` [p312])
+
+### Features (`OMS Reference` [p312])
+They may be erupted or unerupted or assume an abnormal path of eruption and either resemble or are unlike the other teeth in the group to which they belong; single or multiple, unilateral or bilateral. Those with **normal morphology (eumorphic)** are known as **supplementary teeth;** those that are **rudimentary/smaller** with different morphology are **dysmorphic** (Figs 20.2A to D: inverted mesiodens with cystic lesion on CBCT).
+
+
+#### 3. Classification, Prevalence and Etiology
+
+### Classification (`OMS Reference` [p312])
+Classified by location, number, form, shape, etc.; **conical** supernumerary is **peg shaped,** **tuberculate** is **barrel shaped.** They can be associated with various syndromes but are also found in non-syndromic patients.
+
+**By position in the dental arch:**
+| Type | Position |
+|---|---|
+| **Mesiodens** | Between or just posterior to the central incisors |
+| **Paramolars** | Erupt buccally or palatally to molars |
+| **Distomolars** | Situated distal to the third molars |
+
+### Prevalence and distribution (`OMS Reference` [p312])
+| Feature | Value |
+|---|---|
+| Permanent dentition | 0.1-3.8% |
+| Deciduous dentition | 0.3-0.6% |
+| Single | 76-86% |
+| Double | 12-23% |
+| Multiple | Less than 1% |
+| Location | More frequent in the premaxilla than mandible, 79.0-88.9%; most frequent in the maxillary anterior and molar region |
+| Sex | Predominance in males (2:1) |
+
+### Etiology (`OMS Reference` [p312])
+Genetic plus environmental factors; **atavism, dichotomy, dental lamina hyperactivity** may be instrumental. **Most accepted theory: development from epithelial remnants of the dental lamina.**
+
+
+#### 4. Order of Frequency and Indications for Extraction of Supernumerary Teeth
+
+### Impacted supernumerary teeth in order of frequency (`OMS Reference` [p312-p313])
+Multiple supernumeraries appear in the premolar or premaxillary zone:
+1. Mesiodens
+2. Upper central incisors
+3. Premolars
+4. Upper lateral incisors
+5. Fourth molars/paramolars
+Fifth, sixth and seventh molars are also mentioned in the literature but are rare.
+
+### Clinical problems / indications for extraction (`OMS Reference` [p313])
+1. Prevention or delay of eruption, displacement or rotation, retention/ectopic eruption of adjacent teeth.
+2. Crowding/malocclusion.
+3. Incomplete space closure during orthodontic treatment.
+4. Dilaceration, delayed or abnormal root development, root resorption of adjacent teeth (root resorption of the lateral incisor may be seen with an impacted maxillary or mandibular canine).
+5. Migration into the nasal cavity, hard palate, maxillary sinus, etc.
+6. Cyst formation.
+7. Compromised esthetics.
+8. Development of traumatic bite, caries, periodontal problems.
+9. Multiple supernumeraries associated with developmental disorders needing treatment.
+
+
+#### 5. Frequency of Other Impacted Teeth (Table 20.1)
+
+(`OMS Reference` [p313], order of frequency)
+
+| Tooth | Incidence (%) |
+|---|---|
+| Mandibular third molars | 17-32 |
+| Maxillary third molars | not given (--) |
+| Maxillary canine | 3.58-8.80 |
+| Mandibular premolar | 2.0-2.7 |
+| Maxillary premolar | not given (--) |
+| Mandibular canine | 0.3 |
+| Maxillary central incisors | not given (--) |
+| Maxillary lateral incisors | not given (--) |
+| Mandibular second molar (rare) | 0.10-0.06 (as printed) |
+
+
+#### High-Yield Viva Pearls: Examiner Q&A
+
+* **Define a mesiodens.** A supernumerary tooth between or just posterior to the central incisors `[p312]`.
+* **Most accepted theory for supernumerary teeth?** Development from epithelial remnants of the dental lamina `[p312]`.
+* **Commonest site and sex?** Premaxilla (79.0-88.9%); males 2:1 `[p312]`.
+* **Commonest impacted supernumerary?** Mesiodens `[p312]`.
+* **Which impacted tooth is commonest after the third molar in Table 20.1?** Maxillary canine, 3.58-8.80% `[p313]`.
+
+
+#### Rapid-Fire One-Liners (Viva Drill)
+
+* **Peg-shaped supernumerary?** *Conical* `[p312]`.
+* **Barrel-shaped supernumerary?** *Tuberculate* `[p312]`.
+* **Supplementary tooth?** *Supernumerary with normal morphology (eumorphic)* `[p312]`.
+* **Prenatal teeth?** *Extra teeth seen in infants* `[p312]`.
+* **Number in 76-86%?** *Single supernumerary* `[p312]`.
+* **Theories listed?** *Atavism, dichotomy, dental lamina hyperactivity* `[p312]`.
+* **Paramolar versus distomolar?** *Buccal or palatal to molars versus distal to third molars* `[p312]`.
+* **Mandibular canine incidence?** *0.3%* `[p313]`.
+* **Mandibular premolar incidence?** *2.0-2.7%* `[p313]`.
+
+
+#### Must-Draw Diagram: Supernumerary Teeth Types and Order of Frequency
+
+Draw in exam: an upper dental arch showing mesiodens, paramolar and distomolar positions, with an arrow list of the order of frequency (mesiodens, upper central incisors, premolars, upper lateral incisors, fourth molars). View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Mesiodens, Paramolar and Distomolar
+
+| Type | Position | Note |
+| --- | --- | --- |
+| Mesiodens | Between or just posterior to the central incisors | Commonest impacted supernumerary |
+| Paramolar | Buccal or palatal to molars | Maxillary molar region frequent |
+| Distomolar | Distal to the third molars | Fourth molar |
+| Source | OMS Reference [p312] | OMS Reference [p312-p313] |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Draw the maxillary arch with mesiodens, paramolar and distomolar positions and the order of frequency of impacted supernumeraries.
+
+
+### High-Yield Viva Voce Pearls
+- Define a supernumerary tooth and hyperdontia. (Answer: An extra tooth in addition to the normal series; hyperdontia is the condition of having supernumerary teeth in any area of the arch. [p312])
+- What are supplementary and dysmorphic supernumerary teeth? (Answer: Eumorphic with normal morphology are supplementary; rudimentary or smaller with different morphology are dysmorphic. [p312])
+- Classify supernumerary teeth by position. (Answer: Mesiodens, paramolars and distomolars. [p312])
+- What are conical and tuberculate supernumeraries? (Answer: Conical is peg shaped; tuberculate is barrel shaped. [p312])
+- State the prevalence in permanent and deciduous dentition. (Answer: 0.1-3.8% permanent; 0.3-0.6% deciduous. [p312])
+- Give the number distribution. (Answer: Single 76-86%, double 12-23%, multiple less than 1%. [p312])
+- Where and in whom are they commonest? (Answer: Premaxilla (79.0-88.9%), maxillary anterior and molar region; males 2:1. [p312])
+- State the etiology. (Answer: Genetic and environmental; atavism, dichotomy, dental lamina hyperactivity; most accepted: epithelial remnants of the dental lamina. [p312])
+- State the order of frequency of impacted supernumerary teeth. (Answer: Mesiodens, upper central incisors, premolars, upper lateral incisors, fourth molars/paramolars. [p312-p313])
+- List the indications for extraction of supernumerary teeth. (Answer: Delayed or ectopic eruption of adjacent teeth, crowding, incomplete orthodontic space closure, root resorption/dilaceration, migration to nose/palate/sinus, cyst, esthetics, traumatic bite/caries/periodontal problems, developmental disorders. [p313])
+- Give the incidence of impacted mandibular third molars and maxillary canines. (Answer: 17-32% and 3.58-8.80%. [p313])
+- What are prenatal teeth? (Answer: Extra teeth seen in infants. [p312])
+
+
+---
+
+<a id='exo_ch20_indications_pericoronitis_risk_benefit'></a>
+## Indications for Removal of Impacted Third Molars, Pericoronitis & Risk-Benefit
+**Category:** Exodontia and Minor Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- Pericoronitis develops in 27-34% of patients with impacted third molars (OMS Reference, p314).
+- Distal pocket of 5 mm or more with a partially erupted third molar is difficult to manage; 25% of asymptomatic third molars show increased probing depth and attachment loss (p314).
+- Caries of the impacted crown/adjacent tooth 3-28%; root resorption of the second molar distal root 7-24% at 21-30 years (p314-p315).
+- Cystic change 1-5%; tumors 0.1-0.2% from dental follicle under 40 years (p315).
+- Sagittal split: lower third molars out at least 1 to 2 months before; maxillary third molars removed with LeFort I (p315).
+- Pericoronitis frequency by angulation: vertical 23%, mesioangular 15%, distoangular 8%, horizontal 3%; microbes Peptostreptococcus, Fusobacterium, Bacteroides (Porphyromonas) (p316).
+- Pericoronitis treatment: antibiotics, anti-inflammatory drugs, irrigation, chlorhexidine/hydrogen peroxide gargles; operculectomy or extraction of impinging maxillary third molar; surgical removal if recurrent (p316).
+
+> [!TIP]
+> **Clinical Pearl:** Third molars with pericoronitis are removed either to prevent recurrent episodes or as treatment; in medically compromised patients recurrent infection can lead to cellulitis, abscess and periapical pathology, so the indication is stronger.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Enumerate the indications for removal of impacted mandibular third molars. Describe pericoronitis: etiology, clinical features, complications and treatment.
+2. **[Predicted]** Discuss the risks and benefits of intervention versus nonintervention for impacted third molars.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Pericoronitis.
+2. **[Predicted]** Prophylactic removal of impacted third molars.
+3. **[Predicted]** Third molar extraction before orthognathic surgery.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Define pericoronitis and operculum.
+2. **[Predicted]** Microbes responsible for pericoronitis.
+3. **[Predicted]** Name two major risks of intervention.
+
+
+#### 2. Definition of Pericoronitis (Verbatim)
+
+> Pericoronitis is the inflammation/infection of the gingiva surrounding a crown of a partially erupted tooth. (`OMS Reference` [p314])
+
+> It is an acute infection with associated inflammation of gingival and contiguous soft tissue, covering the crown of the partially erupted impacted mandibular third molar and its associated follicle (the gingival tissue covering is also called as operculum). (`OMS Reference` [p316])
+
+
+#### 3. Indications for Removal of Impacted Third Molars
+
+(`OMS Reference` [p314-p316])
+
+| Indication | Details |
+|---|---|
+| **Recurrent pericoronitis/pain/infection** | 27-34% of patients develop pericoronitis; removed to prevent recurrence or as treatment. Recurrent infection may lead to cellulitis, abscess and periapical pathology, especially in medically compromised patients |
+| **Periodontal defect** | Impacted third molar may reduce bone on the distal of the second molar; **25%** of patients with asymptomatic third molars had increased probing depth and attachment loss, periodontal pathogen colonization and inflammatory mediators; a deep pocket of **5 mm or more** distal to a partially erupted third molar is often difficult to manage |
+| **Prevention of root resorption and caries** | Caries of the impacted crown and the adjacent tooth at the cervical area (**3-28%**) from biofilm accumulation and inability to clean or restore; **root resorption of the distal root of the second molar** (**7-24%**, usually at **21-30 years**) probably from eruptive pressure and chemical mediators from reduced enamel epithelium; prophylactic removal benefits |
+| **Prior to orthodontic treatment** | To control mandibular crowding or prevent obstruction to orthodontic treatment |
+| **Cysts and tumors** | Odontogenic tissue around the impacted tooth can differentiate into various tissues: **1-5%** chance of cystic change, tumors **0.1-0.2%** from the dental follicle (under 40 years), decreasing with age |
+| **Prevention of pathological or angle fracture** | Impacted or submerged third molar decreases bone support and weakens the angle of the mandible (Sinn et al.); contact-sport patients (football, rugby, martial arts) may have them removed |
+| **Preparation for orthognathic surgery** | Before sagittal split osteotomy, lower third molars are extracted **at least 1 month or 2 months** before major surgery to avoid a bad split/inadvertent fracture; maxillary third molars are removed during LeFort I |
+| **Preprosthetic concerns** | An impacted tooth in the residual ridge may obstruct a partial or complete denture; remove before prosthesis when covered by only soft tissue or **1 to 2 mm of bone,** otherwise ulceration or mucosal dehiscence under the denture |
+| **Impacted teeth in the line of fracture** | Listed as an indication |
+| **Buccoversion of partially erupted molars** | Constant cheek trauma: ulceration, frictional keratosis or irritational fibroma |
+| **Hindrance** | To normal eruption of adjoining permanent teeth |
+| **Transplantation** | A soft-tissue impacted mandibular third molar can be transplanted to an accidental or planned first molar extraction region |
+| **Pain of unexplained origin** | When other causes are ruled out and pain persists, inform the patient that pain may not be relieved after surgery |
+| **Prophylactic removal in medical/surgical conditions** | Organ transplants, alloplastic implants, chemotherapy, radiation therapy, etc. |
+| **Trauma or reconstructive surgery** | To facilitate management |
+
+Figs 20.3A to G: caries in second molar and distal periodontal pocket; supraerupted upper third molar with caries; resorption of second molar; follicular space around an impacted lower third molar; periodontal pocket between second and third molars.
+
+
+#### 4. Pericoronitis: Features, Complications and Treatment
+
+### Etiology (`OMS Reference` [p316])
+A partial or submucosal impacted third molar is at risk because of **constant food entrapment in the operculum;** a supraerupted maxillary third molar may aggravate it by constant trauma. **Frequency by impaction type:** vertical **23%,** mesioangular **15%,** distoangular **8%,** horizontal **3%.** **Microbes:** multiple facultative anaerobes: **Peptostreptococcus, Fusobacterium, Bacteroides (Porphyromonas).**
+
+### Clinical features (`OMS Reference` [p316])
+Pain, tenderness, redness, swelling of retromolar tissue, difficulty in mastication, trismus; pain may radiate to the ear, throat and floor of mouth; halitosis; extraoral swelling at the angle of the jaw, lymphadenopathy and raised body temperature may be present.
+
+### Complications
+Spread of pericoronal abscess, cellulitis, **Ludwig's angina,** etc.
+
+### Treatment (`OMS Reference` [p316])
+- **Antibiotics, anti-inflammatory drugs,** debridement of the area with irrigation, **chlorhexidine/hydrogen peroxide mouthwash** (frequent gargles).
+- **Extraction of the opposing impinging maxillary third molar,** or **operculectomy** if only soft-tissue impaction.
+- If recurrent episodes of acute pericoronitis: **surgical extraction of the impacted lower third molar.**
+
+(No specific drug names or doses are given in the source for pericoronitis.)
+
+
+#### 5. Risk and Benefit of Nonintervention versus Intervention
+
+(`OMS Reference` [p316-p317])
+
+| Category | Items |
+|---|---|
+| **Risk of nonintervention** | Crowding of dentition based on growth prediction; resorption of the adjacent tooth and periodontal status; development of pathological conditions: infection, cyst, tumor |
+| **Risk of intervention: minor transient** | Sensory nerve alteration, alveolitis, trismus and infection; hemorrhage, dentoalveolar fracture, displacement of tooth |
+| **Risk of intervention: minor permanent** | Periodontal injury, adjacent tooth injury, temporomandibular joint injury |
+| **Risk of intervention: major** | Altered sensation, vital organ infection, fracture of the mandible/maxillary tuberosity, injury and litigation |
+| **Benefits of nonintervention** | Avoidance of risk; preservation of functional teeth; preservation of residual ridge |
+| **Benefits of intervention** | In relation to age: in young patients less morbidity; in relation to therapeutic measures: local measures against alveolitis, pain, swelling and trismus, etc. |
+
+
+#### High-Yield Viva Pearls: Examiner Q&A
+
+* **What proportion develop pericoronitis?** 27-34% `[p314]`.
+* **Which angulation is commonest in pericoronitis?** Vertical, 23%; then mesioangular 15%, distoangular 8%, horizontal 3% `[p316]`.
+* **What is the operculum?** The gingival tissue covering the crown of a partially erupted third molar `[p316]`.
+* **How long before sagittal split should lower third molars be removed?** At least 1 to 2 months `[p315]`.
+* **Chance of cyst or tumor from the follicle?** Cystic change 1-5%; tumors 0.1-0.2% `[p315]`.
+* **Bone thickness over an impacted tooth that makes removal before dentures necessary?** Covered by only soft tissue or 1 to 2 mm of bone `[p315]`.
+
+
+#### Rapid-Fire One-Liners (Viva Drill)
+
+* **Periodontal depth distal to third molar considered difficult?** *5 mm or more* `[p314]`.
+* **Caries incidence at the cervical area of the second molar?** *3-28%* `[p314]`.
+* **Root resorption of the second molar?** *7-24%, at 21-30 years* `[p315]`.
+* **Cause of resorption?** *Eruptive pressure and mediators from reduced enamel epithelium* `[p315]`.
+* **Who reported angle weakening?** *Sinn et al.* `[p315]`.
+* **Sports for prophylactic removal?** *Football, rugby, martial arts* `[p315]`.
+* **When are maxillary third molars removed in orthognathic surgery?** *During LeFort I* `[p315]`.
+* **Buccoversion causes?** *Cheek ulceration, frictional keratosis, irritational fibroma* `[p315]`.
+* **Pericoronitis spreads to?** *Pericoronal abscess, cellulitis, Ludwig's angina* `[p316]`.
+* **Microbes?** *Peptostreptococcus, Fusobacterium, Bacteroides (Porphyromonas)* `[p316]`.
+* **Pericoronitis mouthwash?** *Chlorhexidine or hydrogen peroxide gargles* `[p316]`.
+* **Major risks of intervention?** *Altered sensation, vital organ infection, mandibular or tuberosity fracture, litigation* `[p316]`.
+
+
+#### Must-Draw Diagram: Pericoronitis and the Operculum
+
+Draw in exam: a sagittal section of a partially erupted mandibular third molar with the operculum, food entrapment, the retromolar swelling and the spread routes (abscess, cellulitis, Ludwig's angina); beside it list the treatment steps. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Risks of Intervention for Impacted Third Molars
+
+| Category | Examples | Source |
+| --- | --- | --- |
+| Minor transient | Sensory nerve alteration, alveolitis, trismus, infection, hemorrhage, dentoalveolar fracture, tooth displacement | OMS Reference [p316] |
+| Minor permanent | Periodontal injury, adjacent tooth injury, TMJ injury | OMS Reference [p316] |
+| Major | Altered sensation, vital organ infection, mandibular/tuberosity fracture, injury and litigation | OMS Reference [p316] |
+
+
+##### Nonintervention versus Intervention
+
+| Feature | Nonintervention | Intervention |
+| --- | --- | --- |
+| Risks | Crowding, resorption/periodontal problems, infection, cyst, tumor | Transient, permanent and major complications |
+| Benefits | Avoids risk, preserves functional teeth and residual ridge | Less morbidity in the young; local measures against alveolitis, pain, swelling, trismus |
+| Source | OMS Reference [p316-p317] | OMS Reference [p316-p317] |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Draw a partially erupted mandibular third molar with the operculum and food entrapment, the clinical features of pericoronitis and its spread (abscess, cellulitis, Ludwig's angina) with the treatment ladder.
+
+
+### High-Yield Viva Voce Pearls
+- Define pericoronitis and operculum. (Answer: Inflammation/infection of the gingiva surrounding the crown of a partially erupted tooth; the covering gingival tissue is the operculum. [p314, p316])
+- Why do partial and submucosal impacted third molars develop pericoronitis? (Answer: Constant food entrapment under the operculum, aggravated by trauma from a supraerupted maxillary third molar. [p316])
+- Give the frequency of pericoronitis by angulation. (Answer: Vertical 23%, mesioangular 15%, distoangular 8%, horizontal 3%. [p316])
+- Which microbes are responsible? (Answer: Peptostreptococcus, Fusobacterium and Bacteroides (Porphyromonas). [p316])
+- Describe the clinical features. (Answer: Pain, tenderness, redness, retromolar swelling, difficult mastication, trismus, radiating pain, halitosis, extraoral angle swelling, lymphadenopathy, fever. [p316])
+- What are the complications? (Answer: Pericoronal abscess, cellulitis, Ludwig's angina. [p316])
+- How is pericoronitis treated? (Answer: Antibiotics, anti-inflammatory drugs, irrigation and debridement, chlorhexidine/hydrogen peroxide gargles; extraction of the impinging maxillary third molar or operculectomy; surgical extraction of the lower third molar if recurrent. [p316])
+- List the indications for removal of impacted third molars. (Answer: Recurrent pericoronitis, periodontal defect, caries and root resorption, before orthodontics, cyst/tumor, angle fracture prevention, orthognathic surgery, preprosthetic, buccoversion trauma, transplantation, unexplained pain, prophylaxis in transplant/chemotherapy/radiation patients. [p314-p316])
+- What are the periodontal figures for impacted third molars? (Answer: 25% of asymptomatic third molars show increased probing depth and attachment loss; a pocket of 5 mm or more distal to a partially erupted tooth is hard to manage. [p314])
+- Give the incidence of caries and resorption related to impacted third molars. (Answer: Cervical caries 3-28%; second molar distal root resorption 7-24%, at 21-30 years. [p314-p315])
+- What is the chance of cyst and tumor formation? (Answer: 1-5% cystic change; 0.1-0.2% tumors from the follicle, under 40 years. [p315])
+- When are third molars removed in orthognathic surgery? (Answer: Lower third molars at least 1 to 2 months before sagittal split; maxillary third molars during LeFort I. [p315])
+- Which preprosthetic impacted teeth should be removed? (Answer: Those covered by only soft tissue or 1 to 2 mm of bone, to avoid ulceration or dehiscence under the denture. [p315])
+- Summarize the risks of nonintervention and intervention. (Answer: Nonintervention: crowding, resorption/periodontal change, infection, cyst, tumor; intervention: minor transient, minor permanent and major complications. [p316])
+
+
+---
+
+<a id='exo_ch20_classification_impacted_teeth'></a>
+## Classification of Impacted Teeth: AAOMS, Winter, Pell and Gregory, Quek, Maxillary Third Molar & Canine Classes
+**Category:** Exodontia and Minor Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 15 min read
+
+### High-Yield Key Points
+- Modified AAOMS: soft-tissue impaction, partial bony impaction, complete bony impaction, complete bony impaction with unusual surgical complication (OMS Reference, p317).
+- Winter (1926) angulation: mesioangular, horizontal, vertical, distoangular, transverse, inverted; with buccal version, lingual version, torsoversion (p317).
+- Winter depth: Position A, B, C relative to the occlusal line and cervical level of the second molar (p318).
+- Pell and Gregory (1933): Class I, II, III by space between the ascending ramus and the distal of the second molar (p318).
+- Quek (2003) angulation: vertical 10 to -10 degrees; mesioangular 11-79; horizontal 80-100; distoangular -11 to -79; others 111 to -80 (p319).
+- Maxillary third molar: sinus approximation (SA) versus no sinus approximation (NSA, 2 mm or more bone) (p319).
+- Maxillary canine: labial or palatal; Class I palatal, II labial, III both, IV alveolar process between incisors and first premolar, V edentulous maxilla (p319-p322).
+
+> [!TIP]
+> **Clinical Pearl:** The deeper the impacted tooth, the more overlying bone and the more its angulation deviates from parallel to the long axis of the adjacent tooth, the more difficult its removal; classifications help communication, record keeping, diagnostic coding, billing and treatment planning.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Classify impacted mandibular third molars (Winter, Pell and Gregory). Discuss the factors that determine the difficulty of removal.
+2. **[Predicted]** Classify impacted maxillary canines and third molars.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Winter's classification of angulation and depth.
+2. **[Predicted]** Pell and Gregory classification.
+3. **[Predicted]** Quek et al. classification of angulation.
+4. **[Predicted]** Sinus approximation of maxillary third molars.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Modified AAOMS classification.
+2. **[Predicted]** Which impaction is most difficult?
+3. **[Predicted]** Classes of impacted maxillary canines.
+
+
+#### 2. General (Modified AAOMS) Classification of All Impacted Teeth
+
+Classifications into categories help in **communication, record keeping, diagnostic coding and billing** as well as treatment planning (`OMS Reference` [p317]).
+
+| Category | Description and management (`OMS Reference` [p317]) |
+|---|---|
+| **Soft-tissue impaction** | Normal eruption is prevented by overlying fibrous tissue; more often permanent central incisors or supernumerary teeth. Excision of overlying tissue and, if required, exposing the permanent tooth, or extraction of supernumerary teeth |
+| **Partial bony impaction** | Incision, flap elevation, bone cutting, possibly tooth sectioning and extraction |
+| **Complete bony impaction** | Normal eruption prevented by complete encasement of the tooth by overlying bone; seen in lower third molars, maxillary canines, transmigrated mandibular canines, paramolars, etc.; same surgical procedure as partial bony impaction |
+| **Complete bony impaction with unusual surgical complication (not anticipated)** | Lingual plate fracture, slippage of the tooth into the lingual pouch, tuberosity fracture, mandible fracture, excessive bleeding, etc. |
+
+
+#### 3. Classification of Impacted Third Molars: Winter (1926)
+
+Maxillary and mandibular impacted third molars are traditionally classified radiographically by **angulation, depth and arch length,** or (mandibular) by the relationship to the anterior aspect of the ascending ramus, from periapical or more commonly panoramic radiographs (`OMS Reference` [p317]).
+
+### Angulation (`OMS Reference` [p317], Figs 20.5A to G)
+According to the position of the impacted third molar to the **long axis of the second molar:**
+1. **Mesioangular**
+2. **Horizontal**
+3. **Vertical**
+4. **Distoangular**
+5. **Transverse**
+6. **Inverted**
+
+These may occur simultaneously with: **a. buccal version, b. lingual version, c. torsoversion.**
+
+### Depth (`OMS Reference` [p318], Figs 20.6A to C)
+Relationship to the occlusal surface of the adjoining second molar:
+| Position | Highest position of the tooth |
+|---|---|
+| **A** | On a level with or above the occlusal line |
+| **B** | Below the occlusal plane but above the cervical level of the second molar |
+| **C** | Below the cervical level of the second molar |
+
+**The deeper the impacted tooth, the more overlying bone is present, and the more the angulation of impaction deviates from parallel to the long axis of the adjacent tooth, the more difficult it is to remove** (`[p318]`).
+
+
+#### 4. Pell and Gregory (1933) and Depth from the Point of Elevation
+
+### Pell and Gregory classification (`OMS Reference` [p318], Figs 20.7A and B)
+Relationship of the impacted lower third molar to the **ramus of the mandible and the second molar** (space available distal to the second molar):
+| Class | Description |
+|---|---|
+| **Class I** | Sufficient space between the anterior border of the ascending ramus and the distal side of the second molar for eruption of the third molar |
+| **Class II** | Space available is less than the mesiodistal width of the crown of the third molar; the distal portion of the third molar crown is covered by bone from the ascending ramus |
+| **Class III** | Third molar totally embedded in the bone of the ascending ramus, because of absolute lack of space |
+
+Pell and Gregory also use depth as in Winter's classification (Position A, B, C) and angulation as in Winter's classification (`[p319]`).
+
+### Depth of impaction from the point of elevation (`OMS Reference` [p319])
+**Santamaria and Arteagatia et al. (1997)** and **Ghotolorun et al. (2007)** added depth from the **point of elevation** as an indicator of difficulty, based on lines originally described by **Ward (1953).** It is estimated from the length of a **perpendicular drawn from the distal CEJ of the second molar** distally to the **point of application of the elevator.** The point of elevation for **mesioangular and horizontal** impactions is at the **mesial CEJ of the third molar;** for **vertical and distoangular** it is at the **bifurcation.** Fig 20.8 assessment: coronal one-third easy; middle one-third moderate; apical one-third difficult.
+
+
+#### 5. Quek et al. (2003) Angulation and Maxillary Third Molar Classification
+
+### Quek et al. (2003): measurement of angulation (`OMS Reference` [p319], Fig 20.9)
+The angle formed between the intersected long axes of the second and third molars is measured with a protractor:
+| Type | Angle (degrees) |
+|---|---|
+| **Vertical** | 10 to -10 (printed as 10-10; the figure shows 10 to -10) |
+| **Mesioangular** | 11-79 |
+| **Horizontal** | 80-100 |
+| **Distoangular** | -11 to -79 |
+| **Others** (distoangular/mesioangular/horizontally inverted) | 111 to -80 |
+
+**Combination of Winter and Quek classification:** measure the angulation and place it into the classifications while predicting the difficulty (Figs 20.10A to D).
+
+### Maxillary third molars (`OMS Reference` [p319])
+- Angulation and depth classification is the **same as mandibular third molars** (Figs 20.11A to G).
+- **In relation to the floor of the maxillary sinus (Figs 20.12A to D):**
+ - **Sinus approximation (SA):** no bone or a thin bony partition between the impacted maxillary third molar and the floor of the maxillary sinus.
+ - **No sinus approximation (NSA):** **2 mm or more** of bone between the sinus floor and the impacted maxillary third molar.
+
+
+#### 6. Classification of Impacted Maxillary and Mandibular Canines
+
+### Maxillary canines (`OMS Reference` [p319-p322], Figs 20.13A to E, 20.14A to H)
+- **Labial or palatal** placement.
+- **Intermediate position:** crown between the lateral incisor and premolar; crown above the root tip with labial/palatal orientation of the lateral incisor or premolar.
+- **Aberrant position:** impacted maxillary canines lying in the maxillary sinus or nasal cavity.
+
+| Class | Description |
+|---|---|
+| **Class I** | Palatally placed maxillary canine: horizontal, vertical or semivertical |
+| **Class II** | Labially or buccally placed maxillary canine: horizontal, vertical or semivertical |
+| **Class III** | Involving both buccal and palatal bone, e.g. crown on the palatal aspect and root toward the buccal alveolar process |
+| **Class IV** | Impacted in the alveolar process between the incisors and first premolar |
+| **Class V** | Impacted in the edentulous maxilla |
+
+Fig 13: impacted canine positions: palatally placed; labially placed; partly labial and partly palatal; canine locked between roots of adjacent teeth; canine in the edentulous maxilla.
+
+### Mandibular canines, Table 20.3 (`OMS Reference` [p322])
+| Labial | Aberrant |
+|---|---|
+| Vertical | At inferior border |
+| Oblique | On the opposite side |
+| Horizontal | n/a |
+
+
+#### High-Yield Viva Pearls: Examiner Q&A
+
+* **Winter's six angulations?** Mesioangular, horizontal, vertical, distoangular, transverse, inverted `[p317]`.
+* **Which impaction is most difficult to remove?** Distoangular (delivery into the ascending ramus) `[p336]`.
+* **Position A, B, C?** A: at or above the occlusal line; B: below the occlusal plane but above the cervical level of the second molar; C: below the cervical level `[p318]`.
+* **Pell and Gregory classes?** I sufficient space; II less than crown width; III totally embedded in ramus `[p318]`.
+* **Quek vertical angle?** 10 to -10 degrees `[p319]`.
+* **SA versus NSA?** No/thin bone versus 2 mm or more bone between third molar and sinus floor `[p319]`.
+* **Maxillary canine Class V?** Impacted in the edentulous maxilla `[p322]`.
+
+
+#### Rapid-Fire One-Liners (Viva Drill)
+
+* **Winter's year?** *1926* `[p317]`.
+* **Pell and Gregory year?** *1933* `[p318]`.
+* **Quek year?** *2003* `[p319]`.
+* **Ward's year for the lines?** *1953* `[p319]`.
+* **Mesioangular Quek range?** *11-79 degrees* `[p319]`.
+* **Horizontal Quek range?** *80-100 degrees* `[p319]`.
+* **Distoangular Quek range?** *-11 to -79 degrees* `[p319]`.
+* **Point of elevation for vertical and distoangular?** *The bifurcation* `[p319]`.
+* **Point of elevation for mesioangular and horizontal?** *Mesial CEJ of the third molar* `[p319]`.
+* **Soft-tissue impaction typical teeth?** *Permanent central incisors, supernumerary teeth* `[p317]`.
+* **Complete bony impaction examples?** *Lower third molars, maxillary canines, transmigrated mandibular canines, paramolars* `[p317]`.
+* **Classification purposes?** *Communication, record keeping, coding, billing, treatment planning* `[p317]`.
+
+
+#### Must-Draw Diagram: Winter's Angulations and Pell and Gregory Classes
+
+Draw in exam: six small mandibular molar sketches for Winter's angulations (mesioangular, horizontal, vertical, distoangular, transverse, inverted) and a diagram of the ramus-to-second-molar space for Pell and Gregory Class I, II and III with Position A, B, C depth lines. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Pell and Gregory Classes
+
+| Class | Space between ramus and second molar | Third molar |
+| --- | --- | --- |
+| I | Sufficient for eruption | Crown fully accommodated |
+| II | Less than the mesiodistal crown width | Distal crown covered by ramus bone |
+| III | Absolute lack of space | Totally embedded in ramus bone |
+| Source | OMS Reference [p318] | OMS Reference [p318] |
+
+
+##### Winter Depth Positions
+
+| Position | Highest position of the tooth |
+| --- | --- |
+| A | At or above the occlusal line |
+| B | Below the occlusal plane, above the cervical level of the second molar |
+| C | Below the cervical level of the second molar |
+
+
+##### Maxillary Canine Classification
+
+| Class | Position |
+| --- | --- |
+| I | Palatal: horizontal, vertical, semivertical |
+| II | Labial/buccal: horizontal, vertical, semivertical |
+| III | Both buccal and palatal bone |
+| IV | Alveolar process between incisors and first premolar |
+| V | Edentulous maxilla |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Draw Winter's six angulations of the mandibular third molar and the Pell and Gregory classes (I, II, III) with the depth positions A, B, C.
+
+
+### High-Yield Viva Voce Pearls
+- Why are impacted teeth classified? (Answer: For communication, record keeping, diagnostic coding, billing and treatment planning. [p317])
+- State the modified AAOMS classification. (Answer: Soft-tissue impaction, partial bony impaction, complete bony impaction, and complete bony impaction with unusual surgical complication. [p317])
+- State Winter's classification by angulation. (Answer: Mesioangular, horizontal, vertical, distoangular, transverse, inverted; with buccal version, lingual version or torsoversion. [p317])
+- State Winter's classification by depth. (Answer: Position A at/above occlusal line; B below the occlusal plane but above the cervical level of the second molar; C below the cervical level. [p318])
+- State the Pell and Gregory classification. (Answer: Class I sufficient space; Class II space less than crown width with distal crown covered by ramus; Class III totally embedded in ramus. [p318])
+- What is depth from the point of elevation? (Answer: Length of the perpendicular from the distal CEJ of the second molar to the point of elevator application; mesial CEJ for mesioangular/horizontal, bifurcation for vertical/distoangular; coronal third easy, middle moderate, apical difficult. [p319])
+- State Quek et al.'s angulation measurement. (Answer: Protractor angle between long axes of second and third molars: vertical 10 to -10; mesioangular 11-79; horizontal 80-100; distoangular -11 to -79; others 111 to -80. [p319])
+- Classify the maxillary third molar in relation to the sinus. (Answer: Sinus approximation (no or thin bone) and no sinus approximation (2 mm or more bone). [p319])
+- Classify impacted maxillary canines. (Answer: Labial/palatal; intermediate; aberrant; Class I palatal, II labial, III both, IV between incisors and first premolar, V edentulous maxilla. [p319-p322])
+- Classify impacted mandibular canines. (Answer: Labial (vertical, oblique, horizontal) and aberrant (at the inferior border, on the opposite side). [p322])
+- Which factors make an impacted tooth more difficult? (Answer: Greater depth, more overlying bone, angulation deviating from parallel to the adjacent tooth. [p318])
+- Give examples of complete bony impaction. (Answer: Lower third molars, maxillary canines, transmigrated mandibular canines, paramolars. [p317])
+
+
+---
+
+<a id='exo_ch20_radiology_difficulty_indices'></a>
+## Radiological Examination, Factors of Surgical Difficulty & Difficulty Indices
+**Category:** Exodontia and Minor Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 20 min read
+
+### High-Yield Key Points
+- Intraoral X-rays need adequate mouth opening and no gagging; extraoral (OPG, lateral oblique, PA Water's, occlusal) for trismus, gagging, aberrant position, associated pathology, IAN or sinus relation; CBCT shows exact proximity of the IAN (OMS Reference, p322).
+- Winter's lines: white (occlusal plane), amber (bone level), red (perpendicular from amber line to the point of elevator application); red line over 5 mm means difficult, each extra mm three times more difficult (p328).
+- Difficulty index (Table 20.5): very difficult 7-10, moderately difficult 5-7, minimally difficult 3-4; example distoangular 4 + level B 2 + class II 2 = 8 (p328).
+- Pell and Gregory 1933, MacGregor WHARFE 1985, Pederson 1988, Parant 1974/1997 scales, Neelima Malik index 2016 (p328-p330).
+- Range of difficult extractions in studies: 4.1 to 44.5% (p327).
+- Larger follicular sac makes extraction easier; tight contact with the second molar needs sectioning (p326).
+- Radiological signs of IAN injury risk: darkening, narrowing, deflection of the root; interruption of canal lines; narrowing or diversion of the canal (Table 20.4) (p324).
+
+> [!TIP]
+> **Clinical Pearl:** Large bulbous crown, long, curved or divergent roots, root development under one-third (ball in socket), thin or hypercementosed roots, sclerosed bone, narrow follicle and tight contact with the second molar all increase difficulty; fused conical roots and a large follicular sac make removal easier.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss the radiological evaluation of an impacted mandibular third molar and the factors that influence the difficulty of its removal.
+2. **[Predicted]** Describe Winter's lines and the indices used to predict surgical difficulty of impacted third molars.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Winter's lines.
+2. **[Predicted]** Radiological prediction of inferior alveolar nerve injury.
+3. **[Predicted]** WHARFE assessment.
+4. **[Predicted]** Value of preoperative assessment of surgical difficulty.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Name three extraoral radiographs for mandibular impactions.
+2. **[Predicted]** Red line length significance.
+3. **[Predicted]** Advantages of CBCT.
+
+
+#### 2. Radiological Examination of Impacted Teeth
+
+### Intraoral X-ray (`OMS Reference` [p322])
+- Possible if the tooth is in the alveolus and not in the ramus; possible if oral opening is adequate; if there is no gagging.
+- Useful to study the relation with the adjoining tooth, the configuration of roots and status of the crown (caries, size, etc.), and the relationship with the inferior alveolar canal.
+- **Tube shift or buccal object rule** should be followed for periapical X-rays; for **buccoversion or linguoversion** use the tube shift method or take an **occlusal film.**
+
+### Extraoral X-rays (`OMS Reference` [p322])
+| Jaw | Views |
+|---|---|
+| **Mandibular teeth** (Figs 20.15, 20.16A to G, 20.17A to D) | Orthopantomogram (OPG), lateral oblique view, mandible views |
+| **Maxillary teeth** | Orthopantomogram, posteroanterior (PA) view Water's position, occlusal view of the maxilla |
+
+**Indicated in:** restricted oral opening/trismus/excessive gagging; impacted tooth in an aberrant position; to rule out associated pathology; to study the relationship of the tooth to the **inferior alveolar nerve (IAN)** (Figs 20.18A to G, 20.19A to N) and for maxillary teeth the relationship to the **maxillary sinus** (Figs 20.12A to C).
+
+### Cone-beam computed tomography (`OMS Reference` [p322])
+**Superior in showing tooth and root shape, crown/root relationship, tooth inclination** and, more importantly, gives the **exact idea of the proximity of the IAN and canal to the roots** (Table 20.4, Figs 20.18A to G, 20.19A to N, 20.20A to E, 20.21A to E).
+
+
+#### 3. Radiological Prediction of Injury to the Inferior Alveolar Nerve (Table 20.4)
+
+Depends on the relationship of the root to the canal (`OMS Reference` [p324], Figs 20.18 to 20.21).
+
+| Related, but not involving the canal | Related to changes in the root | Related with changes in the canal |
+|---|---|---|
+| Close proximity of the root to the canal, but intervening bone separates them: (i) separated, (ii) adjacent, (iii) superimposed. Trace the outline of the root and the canal: no disturbance | **i. Darkening of the root (radiolucent); ii. Dark and bifid root; iii. Narrowing of the root; iv. Deflected root** | **Interruption (loss of lines):** the dense roof and floor of the canal seen as two white radiopaque lines (tram lines) |
+| | **a.** Density of the root is altered when the root impinges on the canal | Either or both lines may be disrupted to indicate **deep grooving** of the roots |
+| | **b.** When the canal crosses the root apex it can be identified by the double periodontal membrane shadow of the bifid root apex | **Converging (narrowing) canal:** when the canal crosses the root apex its diameter reduces; **hour-glass appearance** indicates partial encirclement of the canal |
+| | **c.** Sudden narrowing of the root where the canal crosses indicates deep grooving or perforation of the root or involvement of the root with the canal | **Diverted canal:** the canal changes direction because of an upward displacement of the canal passing through the root |
+| | **d.** The root may be seen deflected buccally, lingually or mesially/distally when it reaches the canal | |
+
+**CBCT relation of root apex to IAN (Figs 20.20A to E, 20.21A to E):** (A) root apex and canal separated; (B) root in contact with the canal; (C) lingual aspect of the root grooved by the canal; (D) root apex grooved by the canal; (E) root tunnel through the canal. Proximity of roots to the neurovascular bundle increases the possibility of nerve damage; temporary altered lower-lip sensation (paresthesia/anesthesia) can last days to months; a dental scan or CBCT shows the exact location of the nerve (`[p326-p327]`).
+
+
+#### 4. Factors Increasing the Difficulty of Removal
+
+(`OMS Reference` [p322, p326-p327])
+| Factor | Effect |
+|---|---|
+| Angulation | See classifications (distoangular most difficult) |
+| Depth | Deeper is harder |
+| Space available for eruption | Less space is harder |
+| **Crown size** | Large bulbous crown increases difficulty |
+| **Length of roots** | Longer roots, more difficult |
+| **Root development** | Less than one-third root development: the tooth moves like a ball in the socket and is difficult to elevate |
+| **Curvature of roots** | Dilacerated, curved, divergent roots are difficult; **fused conical roots are easy** |
+| **Root size** | Thin, slender roots are difficult; stout, bulbous, hypercementosed roots also increase difficulty (Figs 20.22A to C) |
+| **Bone texture and density** | Depends on age, sex and systemic problems; younger patients have spongy, elastic, pliable bone; older patients may have sclerosed bone |
+| **Size of the follicular sac** | A large follicular sac makes extraction easier (less bone removal); a nonexistent or narrow sac needs bone cutting around the crown |
+| **Contact with mandibular second molar** | If locked against the crown with no space for elevation, plan tooth sectioning (Figs 20.23A to D) |
+| **Relation to the inferior alveolar neurovascular bundle** | Proximity raises the chance of injury |
+| **Nature of covering tissue** | Soft-tissue impaction; partial bony impaction (soft tissue and partly bone); fully bony impaction |
+| **Access** | Inability to open the mouth wide, a large uncontrollable tongue, small orbicularis oris muscle (oral sphincter) |
+| **Severe gag reflex** | Increases difficulty |
+
+
+#### 5. Value and Principle of Preoperative Assessment of Difficulty
+
+Surgical extraction of an impacted mandibular third molar is one of the commonest procedures of oral and maxillofacial surgeons and can be done atraumatically under LA, sedation or GA with training and experience; some cases are more difficult than anticipated: **the range of difficult extractions in studies is 4.1 to 44.5%** (`OMS Reference` [p327]).
+
+**Value of preoperative assessment (`OMS Reference` [p327]):**
+1. Helps draw a custom-made treatment plan for the individual patient.
+2. Decision about referral to specialist care.
+3. Decision about the choice of anesthesia.
+4. Decision about day-care set-up or hospitalization.
+5. Estimation of approximate surgery time and appointment scheduling.
+6. To provide evidence-based information about the degree of difficulty to the patient (equally important for the operator).
+7. To explain the possible complications with the expected difficulty and obtain informed consent.
+
+It is of prime importance for an optimal plan with minimum or no complications; a compilation of **both clinical and radiological information** is a must for a tentative estimate of difficulty and time required (`[p327-p328]`).
+
+
+#### 6. Winter's Lines and the Classic Difficulty Indices (Tables 20.5 to 20.9)
+
+### Winter's lines (`OMS Reference` [p328], Fig 20.24)
+**George Winter (1926)** described three imaginary lines on a standard intraoral periapical X-ray (paralleling technique or positioning devices to avoid distortion, as recommended by **Howe in 1971**). **Howe (1971)** popularized them to determine the difficulty index and introduced them in teaching to determine the position and depth of impaction; they can also be traced on lateral extraoral X-ray or OPG.
+
+| Line | Description |
+|---|---|
+| **1. White line** | Corresponds to the **occlusal plane:** touches the occlusal surfaces of the first and second molar and extends posteriorly over the third molar region; shows the difference in occlusal level of second and third molars |
+| **2. Amber line** | Represents the **bone level:** drawn from the crest of the interdental septum between the molars, extended posteriorly distal to the third molar or to the ascending ramus; denotes the alveolar bone covering the impacted tooth and the portion of tooth not covered by bone |
+| **3. Red line** | Drawn **perpendicular from the amber line to an imaginary point of application of the elevator;** indicates the amount of bone to be removed before elevation (depth in bone and difficulty) |
+
+**If the red line is more than 5 mm the extraction is difficult; every additional millimeter makes removal three times more difficult (more than 9 mm: below the level of the apices of the second molar).** Some authors say the method has only historical value, since periapical films may not be standardized (change in film angulation changes the red line length significantly).
+
+### Table 20.5: difficulty index of surgical extraction of impacted third molar (`OMS Reference` [p328])
+| Difficulty index | Grade |
+|---|---|
+| 7-10 | Very difficult |
+| 5-7 | Moderately difficult |
+| 3-4 | Minimally difficult |
+
+**Worked example:** distoangular impaction 4 + Level B 2 + Class II 2 = **8, the total difficulty score: very difficult extraction.**
+
+### Table 20.6: Pell and Gregory difficulty index (1933) (`OMS Reference` [p329])
+Pell and Gregory used dental radiographic features; used for many years but proved an unreliable indicator (Renton et al. 2001).
+| Parameter | Score |
+|---|---|
+| **Angulation** | Mesioangular 1 (easiest to remove); vertical 2; horizontal/transverse 3; distoangular 4 |
+| **Depth** | Level A 1; Level B 2; Level C 3 |
+| **Ramus relationship/space** | Class I 1; Class II 2; Class III 3 |
+
+### Table 20.7: WHARFE assessment, MacGregor (1985) (`OMS Reference` [p329])
+MacGregor expanded the model to **WHARFE,** which includes Winter's lines with other factors.
+| Category | Score |
+|---|---|
+| **Winter's classification** | Horizontal 2; distoangular 2; mesioangular 1; vertical 0 |
+| **Height of the mandible** | 1-30 mm: 0; 31-34 mm: 1; 35-39 mm: 2 |
+| **Angulation of the third molar** | 1-50 degrees: 0; 60-69: 1; 70-79: 2; 80-89: 3; 90 degrees and more: 4 |
+| **Root shape** | Favorable curvature 1; complex 2; unfavorable curvature 3 |
+| **Follicles** | Normal 0; possibly enlarged 1; enlarged 2 |
+| **Exit path** | Space available 0; distal cusps covered 1; mesial cusps covered 2; both cusps covered 3 |
+| **Total** | 33 (as printed in the source) |
+
+### Table 20.8: Pederson (1988) (`OMS Reference` [p329])
+Widely cited; found inadequate clinically by Edwards et al. (1998), Yuasa et al. (2002) and Akadiri et al. (2009).
+| Parameter | Value |
+|---|---|
+| **Spatial relationship** | Mesioangular 1; horizontal/transverse 2; vertical 3; distoangular 4 |
+| **Depth** | Level A (high occlusal level) 1; Level B (medium) 2; Level C (deep) 3 |
+| **Ramus relationship/space** | Class 1 (sufficient space) 1; Class 2 (reduced) 2; Class 3 (no space) 3 |
+| **Difficulty index** | Very difficult 7-10; moderately difficult 5-7; slightly difficult 3-4 |
+
+**Source difference kept:** Table 20.6 scores vertical 2 and horizontal/transverse 3, while Table 20.8 scores horizontal/transverse 2 and vertical 3. Both are printed as such in `OMS Reference`; check with the textbook before relying on either.
+
+### Table 20.9: modified Parant scale (1974, modified 1997) (`OMS Reference` [p329])
+Takes into account the technique required for extraction and the difficulty met intraoperatively; compared with the preoperative assessment.
+| Level | Criteria |
+|---|---|
+| **Easy, level I** | Extraction requiring forceps only |
+| **Level II** | Extraction requiring osteotomy |
+| **Level III** | Extraction requiring osteotomy and coronal section |
+| **Level IV** | Complex extractions including root section |
+
+
+#### 7. New Index Proposed by Neelima Malik (2016), Table 20.10
+
+(`OMS Reference` [p330, p339-p342])
+
+Predicting difficulty with traditional scales is useful to a certain extent but not universally applicable; the proposed index uses many **clinical and radiologic variables** and the **surgeon factors,** and is described as a valuable teaching tool so that emphasis moves away from dental variables alone.
+
+### Radiographic variables (periapical X-ray or OPG), scores (`[p339-p341]`)
+| Variable | Scores |
+|---|---|
+| **1A. Angulation (Pederson's modified)** | Vertical 1; mesioangular 2; horizontal 3; distoangular 4 |
+| **1B. Depth (occlusal level vs second molar)** | Level A 1; B 2; C 3 |
+| **1C. Ramus/retromolar space** | Class I (sufficient space, ratio 1 or more) 1; Class II (ratio under 1, over 0.5) 2; Class III (no space, ratio under 0.5) 3 (the source prints the last class as "Class I" in one place) |
+| **1D. Follicular space** | Present 1; absent 2 |
+| **1E. Relative horizontal position** | Center 1; buccal deflection 2; lingual deflection 3 |
+| **1F. Angulation of impaction (Gbotolorun 2007)** | Vertical 10 to -10 degrees 1; mesioangular 11-79 2; horizontal 80-100 3; distoangular -11 to -79 4; others 111 to -80 5 |
+| **2. Depth from point of elevation** (Santamaria Arteagatia 1997; Gbotolorun 2007) | Slightly difficult 0-3 mm 1; moderately difficult 4-6 mm 2; very difficult over 6 mm 3 |
+| **3A. Crown status** | Intact/slightly carious 1; extensively carious 2 |
+| **3B. Crown locked under second molar** | Absent 1; present 2 to 3 |
+| **3C. Shape of locked crown** | Small 1; big/bulbous 2 |
+| **4A. Root width (Kharma 2014)** | Thin (A >= B), slender/short, easy 1; bulbous (B > A), moderately difficult 2; thick multiple roots (B > A, B > thickness of all roots combined) 3; hypercementosis/ankylosed 4 |
+| **4B. Number of roots** | One 1; two 2; three or more 3 |
+| **4C. Root development** | Complete 1; incomplete 2; less than one-third root formation (ball and socket type) 4 |
+| **4D. Curvature to the long axis of the second molar** | Straight (favorable) 1; convergent (favorable) 2; divergent (unfavorable) 3; dilacerated (unfavorable) 4. Favorable = curved in the direction and toward the path of elevation; unfavorable = opposite and against the path |
+| **5A. Root-periodontal ligament space** | All around clear 1; partly clear 2; nil/sclerosed/not clear 3 to 4 |
+| **5B. Contact of third molar with second molar** | No contact 1; crown only 2; crown and root 3; root only 4; overlap 5 |
+| **6. Root proximity to IAN canal** | No contact (more than 2 mm) 0; approximation (under 2 mm, no direct contact) 1; contact/impinging/overlap/touching 2; nerve passing between the roots 3 |
+| **7. Bone density** | Normal 1; thick sclerotic 2 to 3 |
+
+### Clinical assessment: patient variables (`[p341-p342]`)
+| Variable | Scores |
+|---|---|
+| **Age** | 16-24 years 1; 25-35 years 3; above 35 years 3 |
+| **Ethnic background** | Bone density differs; crown width and unfavorable root formation seen more in Black American groups |
+| **Gender** | Male 1; female 2 (Nakagawa 2007: lesser mandibular bone thickness in females) |
+| **BMI (kg/m2; overweight above 25)** | Below 18: 1; 18 to under 25: 2; 25 to under 30: 3; above 30: 4 |
+| **Maximum mouth opening (interincisal with prop, mean 42 mm)** | 42-50 mm 1; 35-40 mm 2; below 30 mm 3 |
+| **Cheek flexibility/retractability** | Adequate 1; less than 5 mm 2 to 3 |
+| **Oral commissure** | Normal 0; macrostomia 0; microstomia 2 to 3 |
+| **Tongue size** | Normal 1; macroglossia 2 to 3 |
+| **Gag reflex/vomiting reflex** | Absent 0; present 2 to 3 |
+| **Patient fear factor** | Cooperative 1; uncooperative 2 to 3 |
+| **Preexisting TMJ disorders** (pain on opening, subluxation, dislocation) | Absent 0; present 2 to 3 |
+| **Developmental jaw disorders** | Retrognathia 1; micrognathia 2 to 3 |
+
+### Surgical variables (`[p342]`)
+Type of anesthesia; surgeon (senior/junior/trainee); surgeon's skill, experience and speed; competency of the assistant; total surgery time.
+
+
+#### High-Yield Viva Pearls: Examiner Q&A
+
+* **What are Winter's three lines?** White (occlusal plane), amber (bone level), red (perpendicular from amber to the point of elevator application) `[p328]`.
+* **Red line over what length means difficult?** More than 5 mm; each extra mm is three times more difficult `[p328]`.
+* **Total difficulty score in the example?** Distoangular 4 + Level B 2 + Class II 2 = 8, very difficult `[p328]`.
+* **Which radiograph shows the IAN exactly?** CBCT `[p322]`.
+* **Hour-glass canal sign?** Converging canal with partial encirclement of the canal by the root `[p324]`.
+* **Which roots are easy to remove?** Fused conical roots `[p322]`.
+
+
+#### Rapid-Fire One-Liners (Viva Drill)
+
+* **Winter's lines year?** *1926; popularized by Howe in 1971* `[p328]`.
+* **Very difficult index?** *7-10* `[p328]`.
+* **Moderately difficult index?** *5-7* `[p328]`.
+* **Minimally difficult index?** *3-4* `[p328]`.
+* **Pell and Gregory unreliable per whom?** *Renton et al. 2001* `[p328]`.
+* **WHARFE by whom?** *MacGregor 1985* `[p328]`.
+* **Pederson year?** *1988* `[p328]`.
+* **Parant year?** *1974, modified 1997* `[p329]`.
+* **Malik index year?** *2016* `[p330]`.
+* **Tram lines?** *Two white lines of the roof and floor of the IAN canal* `[p324]`.
+* **Range of difficult extractions?** *4.1 to 44.5%* `[p327]`.
+* **Tube shift for?** *Periapical films; buccoversion or linguoversion* `[p322]`.
+* **Maxillary view for impacted teeth?** *OPG, PA Water's, occlusal* `[p322]`.
+* **Root development under what fraction is difficult?** *Less than one-third* `[p322]`.
+
+
+#### Must-Draw Diagram: Winter's Lines
+
+Draw in exam: a lateral view of the lower first, second and impacted third molar with the white line along the occlusal plane, the amber line along the bone level and the red line perpendicular from the amber line to the elevator point, labelled with the 5 mm and 9 mm rule. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Classic Difficulty Scales for Impacted Lower Third Molars
+
+| Scale | Year | Parameters | Note |
+| --- | --- | --- | --- |
+| Winter's lines | 1926 (Howe 1971) | White, amber, red lines | Red line over 5 mm difficult; historical value |
+| Pell and Gregory index | 1933 | Angulation, depth, ramus space | Unreliable (Renton 2001) |
+| WHARFE | MacGregor 1985 | Winter class, mandible height, angulation, root shape, follicle, exit path | Total 33 as printed |
+| Pederson | 1988 | Spatial relationship, depth, ramus space | Inadequate clinically (Edwards 1998, Yuasa 2002, Akadiri 2009) |
+| Parant (modified) | 1974 / 1997 | Technique: forceps, osteotomy, coronal section, root section | Intraoperative difficulty |
+| Malik index | 2016 | Radiographic, patient and surgical variables | Teaching tool |
+| Source | OMS Reference [p328-p330] |  |  |
+
+
+##### IAN Injury Radiological Signs by Location
+
+| Location | Signs |
+| --- | --- |
+| Not involving the canal | Root close to canal but intervening bone; no disturbance when outlines traced |
+| Changes in the root | Darkening, dark and bifid root, narrowing, deflection |
+| Changes in the canal | Interruption of tram lines, converging (hour-glass) canal, diverted canal |
+| Source | OMS Reference [p324] |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Draw Winter's lines (white, amber, red) on a mandibular molar region and tabulate the difficulty index (7-10, 5-7, 3-4) with the worked example.
+
+
+### High-Yield Viva Voce Pearls
+- What intraoral radiographic requirements and uses are there? (Answer: Tooth in the alveolus not ramus, adequate opening, no gagging; studies adjoining tooth, root configuration, crown status and IAN relation; tube shift rule or occlusal film for buccoversion/linguoversion. [p322])
+- Which extraoral films are used? (Answer: Mandibular: OPG, lateral oblique, mandible views; maxillary: OPG, PA Water's, occlusal; for trismus, gagging, aberrant position, pathology, IAN and sinus relations. [p322])
+- Why is CBCT superior? (Answer: Shows tooth and root shape, crown/root relationship, inclination and the exact proximity of IAN and canal to the roots. [p322])
+- What radiological signs predict IAN injury? (Answer: Darkening, narrowing, bifid or deflected root; interruption of tram lines; hour-glass converging canal; diverted canal. [p324])
+- List the factors that increase difficulty. (Answer: Angulation, depth, space, bulbous crown, long, curved, divergent, thin or hypercementosed roots, root development under one-third, sclerosed bone, narrow follicle, contact with second molar, IAN proximity, covering tissue, restricted access, large tongue, gag reflex. [p322, p326-p327])
+- What is the value of preoperative assessment? (Answer: Treatment plan, referral, choice of anesthesia, day care versus hospitalization, time estimate, evidence-based information and consent. [p327])
+- Describe Winter's lines. (Answer: White: occlusal plane; amber: bone level; red: perpendicular from amber to the elevator application point; red over 5 mm is difficult, each extra mm three times harder. [p328])
+- Give the difficulty index grades. (Answer: 7-10 very difficult; 5-7 moderately difficult; 3-4 minimally difficult. [p328])
+- Calculate the example score. (Answer: Distoangular 4 + Level B 2 + Class II 2 = 8, very difficult. [p328])
+- State the Pell and Gregory difficulty scoring. (Answer: Angulation mesioangular 1, vertical 2, horizontal/transverse 3, distoangular 4; depth A 1, B 2, C 3; ramus Class I 1, II 2, III 3. [p329])
+- State the WHARFE categories. (Answer: Winter's classification, height of mandible, angulation, root shape, follicles, exit path (MacGregor 1985). [p329])
+- State the Pederson scale and its criticism. (Answer: Spatial relationship, depth, ramus space; found inadequate by Edwards, Yuasa and Akadiri. [p328-p329])
+- What is the modified Parant scale? (Answer: Level I forceps only; II osteotomy; III osteotomy and coronal section; IV complex including root section. [p329])
+- What is the Neelima Malik index? (Answer: A 2016 index combining radiographic, clinical patient and surgeon variables to predict difficulty; a teaching tool. [p330])
+
+
+---
+
+<a id='exo_ch20_surgical_removal_technique'></a>
+## Surgical Removal of Impacted Teeth: Isolation, Anesthesia, Flaps, Bone Removal, Sectioning & Closure
+**Category:** Exodontia and Minor Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 20 min read
+
+### High-Yield Key Points
+- Tomes (1849) first described surgical access: asepsis, anesthesia, flap, bone removal, sectioning, elevation, extraction, debridement, bleeding control, closure, medication, follow-up (OMS Reference, p330).
+- Painting: povidone-iodine 5% skin, 1% oral mucosa; chlorhexidine 7.5% skin, 0.2% oral rinse (p330).
+- Flap incision with a no. 15 blade; distal releasing incision must not go on the lingual aspect (lingual nerve above the crest in about 17%; normally 2 mm below the crest and 0.5 mm lingual) (p330-p331).
+- Bur technique: no. 7/8 round or no. 702/703 fissure carbide bur, 12,000 to 20,000 rpm, with copious saline; Moore Gillbe collar technique makes a buccal gutter (p332-p333).
+- Lingual split bone technique: Sir William Kelsey Fry 1933, popularized by T Ward (p334).
+- Sectioning: bur one-half to three-fourths then elevator; top segment bigger than the bottom; fissure bur 1.5 mm diameter, at least 7 mm head length (p335).
+- Closure: 3-0 black silk, interrupted, 7 days; 21 or 22 mm half circle or 1.25 mm 5/8 circle cutting needle; distal-to-second-molar suture first, water tight (p336-p337).
+
+> [!TIP]
+> **Clinical Pearl:** Planned sectioning conserves bone, protects neighbouring teeth, avoids jaw fracture, shortens surgery and reduces edema; always section so that the segment at the top is bigger than at the bottom, or the lower segment obstructs elevation.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the surgical removal of an impacted mandibular third molar (flap, bone removal, sectioning, elevation, closure).
+2. **[Predicted]** Describe the methods of bone removal and tooth sectioning in the surgical removal of impacted teeth.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Moore Gillbe collar technique.
+2. **[Predicted]** Lingual split bone technique.
+3. **[Predicted]** Odontectomy: indications and technique.
+4. **[Predicted]** Incision and flap for impacted mandibular third molars.
+5. **[Predicted]** Isolation of the surgical site.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Burs used for bone removal.
+2. **[Predicted]** Suture material and needle for third molar closure.
+3. **[Predicted]** Precautions during elevation.
+
+
+#### 2. Steps of Surgical Removal and Isolation of the Site
+
+### Steps (John Tomes, 1849, first described the surgical access) (`OMS Reference` [p330])
+1. Asepsis and isolation.
+2. Local anesthesia/sedation or LA/general anesthesia.
+3. Incision: flap design.
+4. Reflection of the mucoperiosteal flap.
+5. Bone removal.
+6. Sectioning (division) of the tooth.
+7. Elevation.
+8. Extraction.
+9. Debridement and smoothening of bone.
+10. Control of bleeding.
+11. Closure: suturing.
+12. Medications: antibiotics, analgesics, etc.
+13. Follow-up.
+
+### Isolation of the surgical site (`OMS Reference` [p330])
+| Step | Solutions |
+|---|---|
+| **Scrubbing + painting of skin and oral mucosa.** Scrubbing solutions first on skin only | Cetrimide + absolute alcohol, or cetrimide + povidone + iodine; cetrimide + absolute alcohol + chlorhexidine |
+| **Cleaning solutions** (skin only, to remove residual soap) | Normal saline; alcohol (spirit) |
+| **Painting solutions** (act topically to inhibit further microbial growth) | **Povidone-iodine 5% for skin, 1% for oral mucosa;** **chlorhexidine gluconate 7.5% for skin, 0.2% for rinsing the oral cavity** |
+| **Draping** | Sterile drapes covering the upper part of the face to isolate the oral cavity |
+
+### Local anesthesia (`OMS Reference` [p330])
+| Tooth | Block |
+|---|---|
+| Mandibular molars and canines | Pterygomandibular nerve block |
+| Maxillary molars | Posterior superior alveolar nerve block and palatine nerve block or infiltration |
+| Maxillary canines | Infraorbital nerve block plus palatal infiltration of the incisive canal and bilateral palatine nerve blocks |
+
+Good infiltration is a must for **hemostasis and to define the tissue planes:** saline adrenaline 1:400,000; plain saline in hypertensive patients; LA solution with adrenaline.
+
+
+#### 3. Incision and Flap Design by Region
+
+### General (`OMS Reference` [p330])
+The flap must be designed for adequate access, visualization, placement of the retractor and drilling equipment, and removal of obstruction to the path of removal. The incision has an **anterior limb and a posterior limb** with or without an **intermediate limb,** made with a **no. 15 blade** (Figs 20.25A to D).
+
+### Mandibular molars (`OMS Reference` [p330-p332])
+- **Anterior releasing incision** begins from the vestibule upward toward midway of the CEJ of the second molar at an angle; if the third molar is deep and more bone removal is needed, place it **anterior to the second molar.** It continues in the gingival sulcus (over the alveolar crest if fully embedded) to the distal aspect of the third molar.
+- **Distal releasing incision** starts from the distal-most point of the third molar **across the external oblique ridge into the buccal mucosa.** **Not on the lingual aspect of the ridge:** the **lingual nerve** may lie at or above the crest in about **17%** of the population, immediately beneath the periosteum; its normal position is **2 mm inferior to the crest and 0.5 mm lingual to the lingual cortex** in the third molar region (Figs 20.26A and B). Protect it by careful elevation of the lingual flap with a sharp periosteal elevator and a suitable retractor.
+- Flap length and number of teeth depend on the exposure and the clinician's experience. **Do not extend the incision too far upward distally,** to avoid: brisk bleeding from buccal vessels and anastomosing branches of lingual and facial arteries; postoperative **trismus** from cutting temporalis fibers; **herniation of the buccal pad of fat** into the field.
+- **Elevation:** the sharp point of the periosteal elevator begins at the incision behind the second molar, goes forward around the second molar and down the releasing incision; the flatter end elevates the periosteum posteriorly to the ascending ramus. A **Minnesota retractor** is placed just lateral to the external oblique ridge, stabilized against the lateral mandible, held by a few fingers at its distal end so it does not block the operator's view.
+
+### Maxillary molars (`OMS Reference` [p332], Figs 20.27A to C)
+Anterior releasing incision starts anterior to the second molar from the vestibule to the mesial interdental papilla of the second molar; follows the gingival sulcus of the second molar and continues over the tuberosity from the distal-most point of the second molar.
+
+### Maxillary canines (`OMS Reference` [p332])
+- **Buccally placed:** flap with anterior releasing incision; trapezoidal flap; semilunar flap.
+- **Palatally placed:** incision in the gingival sulcus on the palatal side from the mesial of the first molar of the same side; releasing incision obliquely across the palate **deflected away from the palatine foramen;** unilateral: restricted to the canine region of the opposite side; bilateral: extended to the first molar of the opposite side.
+
+### Mandibular canines (`OMS Reference` [p332])
+Buccally placed: crevicular incision from the midline up to the first molar with an anterior releasing incision close to the midline; **protect the mental nerve.** Lingually placed: lingual envelope flap.
+
+
+#### 4. Bone Removal: Bur, Moore Gillbe Collar, Chisel and Mallet, Lingual Split
+
+### Aim and extent (`OMS Reference` [p332])
+Expose/uncover the crown by removing the overlying bone, and remove bone obstructing the path of removal; remove enough bone to elevate and deliver the tooth, but **minimize extensive bone removal by sectioning the tooth.**
+
+Two ways (Figs 20.28A to C): **high-speed, high-torque handpiece and bur** (micromotor **12,000 to 20,000 rpm** preferred for dentoalveolar surgery) and **chisel and mallet.**
+
+### Bur technique (`OMS Reference` [p332-p333])
+- **no. 7/8 round bur** or a straight **no. 702 or 703 carbide fissure bur** for bone removal or sectioning, always with **copious saline irrigation** to avoid thermal trauma to bone.
+- **First step:** sweeping motion around the occlusal, buccal and distal aspects of the mandibular third molar crown to expose it and its orientation.
+- **Second step: Moore Gillbe collar technique:** expose the buccal surface of the tooth to the cervical level of the crown contour and create a **buccal trough/gutter/collar in the cancellous bone,** adequate to remove any bony obstruction, especially around the **distal** aspect of the crown. Expose the **distolingual** portion **without cutting through the lingual plate,** to protect the lingual nerve.
+- **For canine removal:** the gutter is created around the crown free from contact with neighboring/overlying teeth, removing bone to the CEJ and exposing the crown beyond its greatest width.
+- **Precautions:** protect soft tissues with a Minnesota or Langenbeck retractor or periosteal elevator; continuous irrigation with **1% povidone-iodine or normal saline** to reduce thermal necrosis.
+
+### Chisel and mallet technique (`OMS Reference` [p333-p334])
+Historical importance; very rarely used; **less bone necrosis than the bur technique;** can cause inadvertent bone fracture; **support the jaw bone.**
+1. **Vertical stop cut:** a 3 mm or 5 mm chisel placed vertically at the distal aspect of the second molar, **bevel facing posteriorly (5-6 mm height),** to prevent force transmission anterior to the direction of bone removal.
+2. **Oblique cut:** at the base of the stop cut, chisel at **45 degrees, bevel facing upward/occlusally,** to the distal-most point of the third molar, removing a triangular piece of buccal plate distal to the second molar; additional triangular bone at the junction of the vertical and oblique cuts for entry of the elevator tip; finally remove distal bone so there is no obstruction at the distobuccal aspect.
+
+### Lingual split bone technique (`OMS Reference` [p334], Figs 20.29A to I)
+Described by **Sir William Kelsey Fry in 1933,** popularized by **T Ward;** quick and clean; **saucerization of the socket reduces residual blood clot;** used for mandibular third molars, especially lingually placed; support the mandible at the inferior border.
+1. Vertical stop cut with the chisel bevel facing posteriorly, distal to the second molar.
+2. With the bevel downward, a horizontal cut backward from the lower end of the stop cut.
+3. Remove the buccal bone plate above the horizontal cut.
+4. Fracture the distolingual bone inward with the chisel along the dotted line, bevel upward, cutting edge parallel to the external oblique ridge, chisel at 45 degrees to the bone surface.
+5. Excise the small wedge of bone remaining distal to the tooth between the buccal and lingual cuts.
+6. Apply a sharp straight elevator with minimum force; as the tooth moves upward and backward the lingual plate fractures and aids delivery.
+7. After removal, grasp the lingual plate with a hemostat, free it from soft tissue and remove it.
+8. Smooth edges with a bone file; irrigate and suture.
+
+
+#### 5. Tooth/Root Sectioning (Odontectomy)
+
+### Advantages (`OMS Reference` [p335], Figs 20.30, 20.31A to C)
+Reduces the amount of bone removal (conserves bone); reduces risk of damage to neighboring teeth/inadvertent luxation; avoids inadvertent jaw fracture; reduces total surgery time; reduces postoperative edema; planned sectioning lets parts be removed separately and atraumatically by creating space.
+
+### Technique points
+- The direction of sectioning depends on the **angulation** and the line of draw of the segments.
+- With a **bur** (preferable; mallet blows may cause psychological discomfort) or chisel, in a controlled fashion to protect vital structures, surrounding teeth and soft tissue.
+- Section **one-half to three-fourths with the bur,** then complete with the **elevator.**
+- **The segment at the top should be bigger than at the bottom** (incorrect sectioning leaves a segment bigger at the bottom, obstructing elevation).
+- **Purchase points** can be placed at the time of sectioning.
+- **Fissure bur 1.5 mm diameter, at least 7 mm head length.**
+
+### Indications for odontectomy (`OMS Reference` [p335])
+Deep impacted tooth with much bone coverage; large bulbous crown locked under the second molar; unfavorable root anatomy (divergent, dilacerated, hooked, curved, extra roots, hypercementosis); roots close to the IAN; extensively carious tooth; bulbous roots with mesiodistal diameter more than the tooth diameter at the cervical line; narrow periodontal ligament space (difficult elevator placement).
+
+### Sectioning by angulation (`OMS Reference` [p335-p336], Figs 20.32A to D)
+| Impaction | Method |
+|---|---|
+| **Horizontal** | Same as distoangular |
+| **Mesioangular** | Section off the distal half of the crown from the buccal groove to the CEJ, buccal to lingual, extending into the furcation; place a straight elevator in the cut and rotate to fracture the distal crown portion, remove it; place a straight elevator on the mesial aspect below the cervical area; a **purchase point** can be made at the mesiobuccal line angle with a small round bur if elevator access is poor; then a **Cryer or crane pick elevator** engages the purchase point |
+| **Vertical** | Sectioning similar to mesioangular disimpaction |
+| **Distoangular** | **Most difficult to remove** because the delivery path is into the ascending ramus; a large amount of distal bone removal; section the crown from the roots just above the cervical line after sufficient bone removal from the occlusal and distobuccal aspects, remove the entire crown for visibility; divergent roots are sectioned into two pieces and delivered individually; convergent roots need only a straight elevator |
+
+
+#### 6. Elevation, Debridement and Closure
+
+### Elevation (`OMS Reference` [p336])
+- **Coupland elevator** placed at the base of the crown.
+- **Winter Cryer's:** wedging action/buccal elevation; buccal elevation in molars and canines by drilling a purchase point in the roots just below the CEJ; wedging is useful when the molar crown is split vertically down to the bifurcation.
+
+**Important precautions:** support the **inferior border and lingual cortex** in mandibular impaction; support the **palatal bone** for maxillary third molar or canine impactions; support the neighboring tooth to prevent its luxation.
+
+### Debridement, decontamination and smoothening of bone margins (`OMS Reference` [p336])
+- Irrigate the socket; curette to remove remaining dental follicle and epithelium.
+- Look for pieces of the coronal portion (especially carious or sectioned teeth), remnants of bone/granulation tissue and bleeding points.
+- Inspect for fracture of the lingual plate or sharp lingual margin.
+- Check for caries (root/crown/erosion/damage) to adjacent teeth.
+- Round off the socket margins with a large vulcanite round bur or bone file; irrigate again and inspect again.
+- **Control bleeding before suturing.**
+
+### Closure with proper approximation (`OMS Reference` [p336-p337])
+- **3-0 black silk,** interrupted sutures, maintained for **7 days;** **21 mm or 22 mm half circle or 1.25 mm 5/8 circle cutting needle** (Figs 20.33A to G show the complete removal of a lower impacted third molar).
+- For molars, place the suture **distal to the second molar first** and make it **water tight to prevent pocket formation;** use as few sutures as possible.
+- For palatally impacted canines, suture the **incisive papilla** carefully to reduce postoperative bleeding.
+
+
+#### High-Yield Viva Pearls: Examiner Q&A
+
+* **Who first described surgical access for impacted tooth removal?** John Tomes, 1849 `[p330]`.
+* **Why not take the distal releasing incision on the lingual side?** The lingual nerve may be at or above the crest (about 17%) `[p330-p331]`.
+* **What are the dangers of an excessively high distal incision?** Brisk buccal vessel bleeding, trismus from temporalis, buccal fat pad herniation `[p331]`.
+* **Which burs and speed?** No. 7/8 round or no. 702/703 fissure bur; 12,000 to 20,000 rpm with copious saline `[p332]`.
+* **What is the Moore Gillbe collar technique?** A buccal gutter in cancellous bone to the cervical level, distal aspect cleared, distolingual exposed without cutting the lingual plate `[p333]`.
+* **Lingual split technique by whom?** Sir William Kelsey Fry 1933, popularized by Ward `[p334]`.
+* **Which impaction is most difficult?** Distoangular `[p336]`.
+* **Closure details?** 3-0 black silk interrupted, 7 days; suture distal to the second molar first, water tight `[p336-p337]`.
+
+
+#### Rapid-Fire One-Liners (Viva Drill)
+
+* **Blade for the flap?** *No. 15* `[p330]`.
+* **LA for lower molars/canines?** *Pterygomandibular nerve block* `[p330]`.
+* **LA for maxillary canines?** *Infraorbital block, incisive canal infiltration, bilateral palatine blocks* `[p330]`.
+* **Saline adrenaline dilution?** *1:400,000* `[p330]`.
+* **Retractor placed lateral to the external oblique ridge?** *Minnesota* `[p332]`.
+* **Retractors named?** *Minnesota, Langenbeck* `[p333]`.
+* **Chisel size for the stop cut?** *3 mm or 5 mm, 5-6 mm height, bevel posterior* `[p334]`.
+* **Chisel angle for the oblique cut?** *45 degrees, bevel upward* `[p334]`.
+* **Lingual split benefit?** *Saucerization reduces blood clot size* `[p334]`.
+* **Fissure bur size for sectioning?** *1.5 mm diameter, at least 7 mm head length* `[p335]`.
+* **Sectioning order?** *One-half to three-fourths with the bur, rest with the elevator* `[p335]`.
+* **Elevators for mesioangular tooth?** *Straight, then Cryer or crane pick* `[p336]`.
+* **Suture removal time?** *7 days* `[p336]`.
+* **Papilla in palatal canine closure?** *Suture the incisive papilla carefully* `[p337]`.
+* **Mouth wash during surgery?** *Irrigation with 1% povidone-iodine or normal saline* `[p333]`.
+
+
+#### Must-Draw Diagram: Flap and Bone Removal for an Impacted Mandibular Third Molar
+
+Draw in exam: an occlusal view of the lower molar region showing the anterior releasing incision, the sulcular incision, the distal releasing incision across the external oblique ridge (not lingual), the buccal gutter (Moore Gillbe collar) and the sectioning cut with the larger top segment. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Bur versus Chisel and Mallet Bone Removal
+
+| Feature | Bur and handpiece | Chisel and mallet |
+| --- | --- | --- |
+| Status | Standard | Historical importance; very rarely used |
+| Bone necrosis | Thermal trauma unless irrigated | Less than bur |
+| Risk | Heat, soft-tissue injury | Can cause inadvertent bone fracture; jaw must be supported |
+| Technique | No. 7/8 round or 702/703 fissure bur; Moore Gillbe collar | Vertical stop cut then oblique cut at 45 degrees; lingual split |
+| Source | OMS Reference [p332-p333] | OMS Reference [p333-p334] |
+
+
+##### Sectioning by Impaction Type
+
+| Impaction | Method | Elevator |
+| --- | --- | --- |
+| Horizontal | As distoangular | Per distoangular |
+| Mesioangular | Distal half of crown sectioned from the buccal groove to CEJ, into the furcation; purchase point at the mesiobuccal line angle | Straight, then Cryer or crane pick |
+| Vertical | As mesioangular | Straight, Cryer |
+| Distoangular | Most difficult; large distal bone removal; crown sectioned from the roots above the cervical line; divergent roots divided | Straight elevator for convergent roots |
+| Source | OMS Reference [p335-p336] | OMS Reference [p336] |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Draw the flap (anterior release, sulcular, distal release over the external oblique ridge) with the buccal gutter and the sectioning line (larger top segment) for an impacted mandibular third molar.
+
+
+### High-Yield Viva Voce Pearls
+- List the steps of surgical removal of an impacted tooth. (Answer: Asepsis, anesthesia, flap, bone removal, sectioning, elevation, extraction, debridement, bleeding control, closure, medication, follow-up (Tomes 1849). [p330])
+- How is the site isolated? (Answer: Scrub and paint: povidone-iodine 5% skin/1% mucosa, chlorhexidine 7.5% skin/0.2% oral rinse; saline or spirit cleaning; sterile drapes over the upper face. [p330])
+- What anesthesia is used for lower molars and maxillary canines? (Answer: Pterygomandibular block for lower molars/canines; infraorbital block, incisive canal infiltration and bilateral palatine blocks for maxillary canines; PSA and palatine for maxillary molars. [p330])
+- Describe the flap for a mandibular third molar. (Answer: Anterior releasing incision from the vestibule toward midway of the second molar CEJ, sulcular incision to the distal of the third molar, distal releasing incision across the external oblique ridge into the buccal mucosa; no 15 blade. [p330])
+- Why avoid a lingual distal incision? (Answer: The lingual nerve lies at or above the crest in about 17% (normally 2 mm below and 0.5 mm lingual to the cortex). [p330-p331])
+- What are the dangers of extending the incision too far upward? (Answer: Buccal vessel bleeding, postoperative trismus from temporalis fibers, buccal fat herniation. [p331])
+- Describe flap reflection and retractor placement. (Answer: Sharp end of the periosteal elevator behind the second molar forward and down the release, flat end posteriorly to the ramus; Minnesota retractor lateral to the external oblique ridge held at its distal end. [p332])
+- Describe flaps for maxillary and mandibular canines. (Answer: Maxillary buccal: releasing, trapezoidal or semilunar; palatal: sulcular from first molar with an oblique release away from the palatine foramen; mandibular buccal: crevicular from midline to first molar protecting the mental nerve; lingual: envelope flap. [p332])
+- How is bone removed with a bur? (Answer: No 7/8 round or 702/703 fissure bur at 12,000-20,000 rpm with copious saline; sweeping exposure then Moore Gillbe collar buccal gutter; protect soft tissue and the lingual plate. [p332-p333])
+- Describe the chisel and mallet technique. (Answer: Vertical stop cut 3 or 5 mm chisel, bevel posterior, 5-6 mm; oblique cut at 45 degrees; remove triangular buccal plate and distal bone. [p333-p334])
+- Describe the lingual split bone technique. (Answer: Stop cut, horizontal cut, remove buccal plate, fracture the distolingual bone inward at 45 degrees, excise the wedge, elevate, remove the lingual plate, smooth, irrigate, suture; Fry 1933. [p334])
+- State the advantages and indications of sectioning. (Answer: Conserves bone, protects adjacent teeth, avoids fracture, shortens surgery, reduces edema; deep impaction, bulbous crown locked under second molar, unfavorable roots, IAN proximity, caries, narrow ligament space. [p335])
+- How is each type of impaction sectioned? (Answer: Horizontal as distoangular; mesioangular distal half of crown with purchase point and Cryer/crane pick; vertical like mesioangular; distoangular crown removed above the cervical line, divergent roots divided. [p335-p336])
+- How are debridement and closure done? (Answer: Irrigate, curette follicle, remove fragments, smooth bone with file, control bleeding; 3-0 black silk interrupted for 7 days, distal suture first and watertight, incisive papilla sutured for palatal canines. [p336-p337])
+
+
+---
+
+<a id='exo_ch20_germectomy_coronectomy_complications'></a>
+## Germectomy, Coronectomy & Complications of Impacted Tooth Surgery
+**Category:** Exodontia and Minor Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Germectomy (lateral trephination, Bowdler Henry): removal of an unerupted wisdom tooth with less than one-third root formation at 9-16 years (OMS Reference, p337).
+- Coronectomy (intentional partial odontectomy): crown removed at 45 degrees below the CEJ, roots reduced 2-4 mm below the cortical crest, for lower third molars close to the IAN, healthy patients 40 years and above (p338).
+- First proposed by Ecuyer and Debien in 1984; renewed interest since 2005 (p338).
+- Root migration 14-81% in some studies; 3% migrate away from the IAN in the first 24 months; Pogrel and Renton: roots may erupt away in 2-5 years (p338, p342).
+- Special consent: relatively new method, risk of early or late infection, root walkout needing removal with nerve injury risk (p342).
+- Intraoperative complications by stage: incision, bone removal, elevation, debridement; postoperative: pain, swelling, trismus, hypoesthesia, hemorrhage, infection, pocket, fistula (p342).
+
+> [!TIP]
+> **Clinical Pearl:** When a lower third molar is in significantly close proximity to the IAN, coronectomy leaves vital roots untouched to avoid nerve injury; always obtain special consent because root walkout during the procedure forces root removal with a nerve injury risk.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe coronectomy of the impacted mandibular third molar: indications, procedure, advantages and complications.
+2. **[Predicted]** Enumerate the complications of surgical removal of impacted teeth with their stages.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Germectomy (lateral trephination technique).
+2. **[Predicted]** Coronectomy.
+3. **[Predicted]** Special consent for coronectomy.
+4. **[Predicted]** Intraoperative complications during bone removal.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Age and root formation for germectomy.
+2. **[Predicted]** Who proposed coronectomy?
+3. **[Predicted]** Name two postoperative complications.
+
+
+#### 2. Early Removal or Germectomy: Lateral Trephination Technique
+
+(`OMS Reference` [p337-p338], Figs 20.34A to C)
+- Described by **Bowdler Henry.**
+- **Removal of the unerupted wisdom tooth with less than one-third root formation (9-16 years of age).**
+- Advocated when interference with the proper development or eruption of the second molar is predicted.
+- A **modified S-shaped incision** from the retromolar fossa, across the external oblique ridge to the first molar, leaving a **5 mm cuff of attached gingiva.** A **round bur** is used to **trephine the crypt** of the third molar.
+- Advantages: lower complication rate; quick postoperative recovery; avoidance of future complications associated with an impacted third molar.
+
+
+#### 3. Coronectomy (Intentional Partial Odontectomy)
+
+(`OMS Reference` [p338], Figs 20.35A to C)
+
+**Definition and purpose:** the alternative surgical option for impacted mandibular third molars in **significantly close proximity to the IAN,** avoiding injury to the IAN. It involves **removal of the crown of a mandibular healthy impacted third molar from the roots, in healthy patients (40 years and above);** also termed **intentional partial odontectomy.**
+
+**Basis:** it is common practice for broken root fragments that are difficult to remove to be left in situ, and most heal uneventfully.
+
+**Procedure:** decoronate with a bur **at an angle of 45 degrees, below the CEJ;** roots are reduced **2-4 mm below the crest of the buccal and lingual cortical plates;** the crown is removed leaving the **vital roots in situ, untouched.**
+
+**History:** first proposed by **Ecuyer and Debien in 1984;** not popular because of concern that retained roots would become a source of infection; **since 2005** renewed interest, and many oral surgery departments in the UK and USA use it routinely in selected cases.
+
+**Follow-up evidence (`OMS Reference` [p338, p342]):** studies claim **14-81%** subsequent migration of the remaining roots; otherwise roots encased in bone can stay buried for years and rarely cause problems; in **3%** of cases the roots migrate away from the IAN within the first **24 months;** **Pogrel and Renton** state that within **2-5 years** roots may erupt away from the IAN, so the possibility of an additional surgical procedure should be intimated to the patient.
+
+**Special consent (`OMS Reference` [p342]):** the procedure is a relatively new preventive method to decrease the prevalence of IAN injury; there may be a risk of early or late infection following coronectomy; there can be a chance of **"root walkout"** during coronectomy, in which case the root has to be removed with a chance of nerve injury.
+
+
+#### 4. Complications of Impacted Tooth Surgery
+
+(`OMS Reference` [p342])
+
+### Intraoperative
+| Stage | Complications |
+|---|---|
+| **During incision** | Molars: facial or buccal vessel may be cut; injury to the lingual nerve if not careful. Lower canines: mental nerve vessels. Upper canines: incisive canal or greater palatine vessels |
+| **During bone removal** | Damage to the second molar; damage to the roots of overlying teeth; slipping of the bur into the soft tissues; breakage of the bur and getting embedded in the bone; extraoral mucosal burns; fracture of the mandible when using chisel and mallet |
+| **During elevation** | Luxation of neighboring/overlying tooth; fracture of the adjoining bone; fracture of the tuberosity; slipping of the tooth into pterygomandibular/temporal spaces, sublingual pouch and/or maxillary sinus; damage to the nasal wall, overlying teeth, lingual, inferior alveolar or mental nerve; fracture of the mandible; soft-tissue injury; breakage of the elevator tip; TMJ dislocation |
+| **During debridement** | Damage to the IAN/lingual nerve; damage to the maxillary sinus |
+
+### Postoperative
+- Pain, swelling, trismus, hypoesthesia, sensitivity, loss of vitality of neighboring teeth.
+- Hemorrhage, edema, infection, etc.
+- Pocket formation.
+- Sinus tract formation, oroantral fistula, oronasal fistula.
+
+Management of these complications is in the Appendix 1 material given in the exodontia topic on complications (Ch 18, Appendix 1, `OMS Reference` [p1111-p1126]).
+
+### Points to remember (chapter summary, `OMS Reference` [p342])
+Definition of impacted tooth; various theories of impaction; indications for extraction of impacted tooth; classifications of impacted teeth; factors responsible for increasing surgical difficulty; surgical procedure for removal of impacted tooth; complications.
+
+
+#### High-Yield Viva Pearls: Examiner Q&A
+
+* **Define germectomy and who described it?** Early removal of an unerupted wisdom tooth with under one-third root formation (9-16 years); lateral trephination by Bowdler Henry `[p337]`.
+* **Incision for germectomy?** Modified S-shaped from the retromolar fossa across the external oblique ridge to the first molar, leaving a 5 mm gingival cuff `[p338]`.
+* **What is coronectomy and its indication?** Intentional partial odontectomy for a lower third molar very close to the IAN, in healthy patients 40 and above `[p338]`.
+* **Technique of coronectomy?** Bur at 45 degrees below the CEJ; roots 2-4 mm below the cortical crest `[p338]`.
+* **Who proposed it?** Ecuyer and Debien, 1984 `[p338]`.
+* **Special consent includes?** New method, early or late infection risk, root walkout with nerve injury risk `[p342]`.
+
+
+#### Rapid-Fire One-Liners (Viva Drill)
+
+* **Germectomy age range?** *9-16 years* `[p337]`.
+* **Germectomy root formation?** *Less than one-third* `[p337]`.
+* **Bur for trephination?** *Round bur into the crypt* `[p338]`.
+* **Attached gingiva cuff left?** *5 mm* `[p338]`.
+* **Coronectomy other name?** *Intentional partial odontectomy* `[p338]`.
+* **Root migration after coronectomy?** *14-81% in some studies; 3% away from the IAN within 24 months* `[p338]`.
+* **Roots may erupt away from IAN in?** *2-5 years (Pogrel and Renton)* `[p342]`.
+* **Renewed interest since?** *2005* `[p338]`.
+* **Root walkout means?** *Root must be removed, with nerve injury risk* `[p342]`.
+* **Complications during debridement?** *IAN/lingual nerve damage, maxillary sinus damage* `[p342]`.
+* **Fistulae after impacted tooth surgery?** *Sinus tract, oroantral, oronasal* `[p342]`.
+* **Mental nerve vessels at risk for?** *Lower canine incision* `[p342]`.
+
+
+#### Must-Draw Diagram: Coronectomy
+
+Draw in exam: a mandibular third molar close to the IAN canal before treatment, the crown cut at 45 degrees below the CEJ, and the roots reduced 2-4 mm below the cortical crest left in situ, labelled with the IAN canal. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Germectomy versus Coronectomy
+
+| Feature | Germectomy | Coronectomy |
+| --- | --- | --- |
+| Aim | Early removal of the unerupted wisdom tooth germ | Avoid IAN injury in a lower third molar close to the nerve |
+| Tooth stage | Under one-third root formation, 9-16 years | Healthy impacted third molar, patients 40 and above |
+| Procedure | S-shaped incision, round bur trephines the crypt | Crown cut at 45 degrees below CEJ; roots reduced 2-4 mm below the crest, left in situ |
+| Key point | Lower complication rate, quick recovery | Special consent: infection risk, root walkout, migration |
+| Source | OMS Reference [p337-p338] | OMS Reference [p338, p342] |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Draw coronectomy: the lower third molar near the IAN canal, the 45 degree decoronation cut below the CEJ and the roots reduced 2-4 mm below the cortical crest left in situ.
+
+
+### High-Yield Viva Voce Pearls
+- What is germectomy? (Answer: Removal of an unerupted wisdom tooth with less than one-third root formation at 9-16 years, to prevent interference with second molar development; lateral trephination by Bowdler Henry. [p337])
+- Describe the germectomy incision and technique. (Answer: Modified S-shaped incision from the retromolar fossa over the external oblique ridge to the first molar leaving a 5 mm attached gingiva cuff; round bur trephines the crypt. [p338])
+- State the advantages of germectomy. (Answer: Lower complication rate, quick recovery, avoids future complications of an impacted third molar. [p338])
+- What is coronectomy and when is it done? (Answer: Intentional partial odontectomy; removal of the crown of a healthy lower impacted third molar very close to the IAN, in healthy patients 40 years and above, to avoid nerve injury. [p338])
+- Describe the coronectomy procedure. (Answer: Decoronate at 45 degrees below the CEJ; reduce roots 2-4 mm below the buccal and lingual cortical crest; leave vital roots untouched. [p338])
+- Give the history of coronectomy. (Answer: Proposed by Ecuyer and Debien 1984; unpopular for fear of infection; revived since 2005 in UK and USA. [p338])
+- What does follow-up show? (Answer: Root migration in 14-81% in some studies; 3% migrate away from the IAN within 24 months; roots may erupt away in 2-5 years (Pogrel and Renton); additional surgery may be needed. [p338, p342])
+- What special consent is needed? (Answer: New preventive method to decrease IAN injury, early or late infection risk, and root walkout requiring root removal with nerve injury risk. [p342])
+- List the complications during incision and bone removal. (Answer: Incision: facial/buccal vessels, lingual nerve, mental nerve vessels, incisive canal or greater palatine vessels; bone removal: second molar damage, bur slipping/breakage, mucosal burns, mandibular fracture with chisel and mallet. [p342])
+- List the complications during elevation and debridement. (Answer: Luxation of neighbouring tooth, bone/tuberosity/mandible fracture, tooth slipping into spaces or sinus, nerve damage, elevator tip breakage, TMJ dislocation; debridement: IAN/lingual nerve and sinus damage. [p342])
+- List the postoperative complications. (Answer: Pain, swelling, trismus, hypoesthesia, sensitivity or loss of vitality of neighboring teeth, hemorrhage, edema, infection, pocket formation, sinus tract, oroantral and oronasal fistula. [p342])
+
+
+---
+
 <a id='chap_rapid_revision_cheat_sheet'></a>
 ## Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications
 **Category:** Rapid Revision & Cheat Sheet | **Standard:** Rapid Revision Master Cheat Sheet | **Reading Time:** 15 min read
@@ -3183,6 +4669,7 @@ Draw in exam: a ladder from pressure (20-30 s small vessels, 5-10 min large vess
 - Forceps: maxillary 180 degrees, mandibular right angle; elevator wedge MA 2.5, wheel and axle MA 4.6; apical pressure first (p289-p300).
 - Extraction complications: hemorrhage types, dry socket (metronidazole 3-4 days), oroantral communication (2 mm threshold), pressure pack 30 minutes (p301, p1120-p1124).
 - Minor surgery (Ch 19): 30-minute rule, order of multiple extractions, flap length no more than twice the base, semilunar flap 5 mm, hemostasis pressure 20-30 s and 5-10 min (OMS Reference, p302-p310).
+- Impacted teeth (Ch 20): WHO definition, Winter and Pell and Gregory classes, Winter's lines (red over 5 mm), index 7-10/5-7/3-4, coronectomy at 45 degrees (OMS Reference, p311-p342).
 
 > [!TIP]
 > **Clinical Pearl:** Keep three number sets sharp: the nerve resting potential (-70 to -90 mV), the dose limits (4.4 or 7.0 mg/kg lignocaine; 0.2 or 0.04 mg epinephrine) and the injection depths (PSA 16 mm, Gow-Gates 25 mm, Vazirani-Akinosi 25-30 mm).
@@ -3330,6 +4817,34 @@ Draw in exam: a ladder from pressure (20-30 s small vessels, 5-10 min large vess
 | Compression dressing | Tie-over sutures, **2-3 days** `[p309]` |
 | Pressure dressing for dead space | **12-18 hours** `[p310]` |
 | Extensive intraoral wound feeding | **Ryle's tube** until healing `[p310]` |
+
+
+#### Impacted Teeth (Ch 20): Classifications, Indices, Technique & Coronectomy
+
+| Item | Exact Value / Fact (`OMS Reference`) |
+|---|---|
+| Impaction origin | Latin **impactus** (wedged) `[p311]` |
+| Third molar impaction | **16.7% to 68.6%** (Queck 2003) `[p311]` |
+| Eruption of mandibular third molar | **17 to 25 years** `[p313]` |
+| Dodson 2012 | 12% / 0.6% / **51%** / 37% `[p314]` |
+| Pericoronitis | **27-34%** of patients; vertical 23%, mesioangular 15%, distoangular 8%, horizontal 3% `[p314, p316]` |
+| Winter angulations | Mesioangular, horizontal, vertical, distoangular, transverse, inverted `[p317]` |
+| Winter depth | **A** at/above occlusal line; **B** below plane above cervical; **C** below cervical `[p318]` |
+| Pell and Gregory | **I** sufficient space; **II** less than crown width; **III** in ramus `[p318]` |
+| Quek angles | Vertical **10 to -10**; mesioangular **11-79**; horizontal **80-100**; distoangular **-11 to -79** `[p319]` |
+| Maxillary third molar | **SA** no/thin bone; **NSA** 2 mm or more bone `[p319]` |
+| Winter's lines | **White** occlusal plane; **amber** bone level; **red** to elevator point; over **5 mm** difficult `[p328]` |
+| Difficulty index | **7-10** very; **5-7** moderate; **3-4** minimal `[p328]` |
+| Painting solutions | Povidone-iodine **5%** skin, **1%** mucosa; chlorhexidine **7.5%** skin, **0.2%** rinse `[p330]` |
+| Flap blade | **No 15** `[p330]` |
+| Lingual nerve | Above crest in about **17%**; normally **2 mm** below crest, **0.5 mm** lingual `[p330-p331]` |
+| Bur and speed | No 7/8 round or **702/703** fissure; **12,000-20,000 rpm** `[p332]` |
+| Lingual split | **Kelsey Fry 1933**, popularized by Ward `[p334]` |
+| Sectioning | **1/2 to 3/4** with the bur; fissure bur **1.5 mm**, head at least **7 mm** `[p335]` |
+| Closure | **3-0 black silk**, **7 days**; needle 21 or 22 mm half circle `[p336]` |
+| Germectomy | Under **one-third** root, **9-16 years**, Bowdler Henry `[p337]` |
+| Coronectomy | **45 degrees** below CEJ; roots **2-4 mm** below crest; age **40+**; Ecuyer and Debien **1984** `[p338]` |
+| Difficult extractions in studies | **4.1 to 44.5%** `[p327]` |
 
 
 ### High-Yield Viva Voce Pearls
