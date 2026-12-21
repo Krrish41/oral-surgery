@@ -37,12 +37,13 @@ ACCENT_CONTRAST = _PORTAL_TOK['accentContrast']
 
 from content.la_local_anesthesia import CHAPTERS as c1
 from content.exo_exodontia import CHAPTERS as c_exo18
+from content.exo_minor_surgery import CHAPTERS as c_exo19
 from content.cheat_sheet import CHAPTERS as c_cheat
 from content.formatter import ICONS, FAVICON_SVG, clean_latex, parse_markdown_to_html
 from content.interactive_data import CLASSIFICATION_PRESETS, SPOTTER_HOTSPOTS, COMPARISON_PAIRS, EXAM_RUBRIC_CRITERIA
 from content.diagrams_data import generate_svg_schematic, LAYMAN_ANALOGIES, FLASHCARDS
 
-ALL_CHAPTERS = c1 + c_exo18 + c_cheat
+ALL_CHAPTERS = c1 + c_exo18 + c_exo19 + c_cheat
 
 def generate_markdown(chapters):
     md_lines = []

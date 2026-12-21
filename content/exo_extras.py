@@ -348,3 +348,221 @@ EXO_CHEAT_SECTIONS = {
 | Post-extraction pack | Moist pressure pack at least **30 minutes**; avoid hot food/alcohol **24 hours** `[p301]` |""",
     },
 }
+
+
+# ================================================================ Chapter 19 (minor oral surgery principles)
+def _svg_principles_oral():
+    body = _t(14, 18, "Principles of oral surgery (OMS Reference p302)", 11, "#0f172a", weight="bold")
+    names = ["1 Surgical diagnosis", "2 Basic necessities", "3 Aseptic technique", "4 Incision planning", "5 Flap design",
+             "6 Tissue handling", "7 Hemostasis", "8 Dead space", "9 Decontamination / debridement", "10 Suturing",
+             "11 Edema control", "12 Infection control", "13 Nutrition, follow-up"]
+    for i, n in enumerate(names):
+        col, row = i % 4, i // 4
+        pal = _AMB if i % 2 == 0 else _BLU
+        body += _b(12 + col * 158, 30 + row * 44, 148, 34, [n], pal, 9)
+    body += _b(12, 172, 300, 36, ["Three basic principles", "Access, unimpeded path of removal, controlled force"], _GRN, 9)
+    body += _b(330, 172, 300, 36, ["Purpose of surgery", "Eliminate / prevent disease, remove tissue, function and esthetics"], _SLT, 8.5)
+    body += _t(12, 226, "Minor oral surgery: completed by a dentist in not more than 30 minutes", 9, "#92400e", weight="bold")
+    return _svg(640, 236, body, 640)
+
+
+def _svg_postage():
+    body = _t(14, 18, "Postage stamp technique of transalveolar extraction", 11, "#0f172a", weight="bold")
+    labels = ["A. Flap and bur holes", "B. Holes joined into a window", "C. Roots exposed", "D. Crown and roots sectioned", "E. Roots delivered with elevator"]
+    for i, lb in enumerate(labels):
+        x = 12 + i * 122
+        body += f'<rect x="{x}" y="34" width="112" height="110" rx="6" fill="#fff" stroke="#cbd5e1"/>'
+        body += f'<rect x="{x+10}" y="44" width="92" height="30" fill="#fde68a" stroke="#b45309"/>'
+        if i == 0:
+            for k in range(6):
+                body += f'<circle cx="{x+20+k*14}" cy="100" r="3.5" fill="#475569"/>'
+        elif i == 1:
+            body += f'<rect x="{x+14}" y="92" width="84" height="16" fill="#e2e8f0" stroke="#475569" stroke-dasharray="3,2"/>'
+        elif i == 2:
+            body += f'<rect x="{x+14}" y="84" width="84" height="40" fill="#e2e8f0" stroke="#475569"/>'
+            body += f'<path d="M{x+36},86 L{x+30},122 M{x+76},86 L{x+82},122" stroke="#b45309" stroke-width="5" fill="none"/>'
+        elif i == 3:
+            body += f'<rect x="{x+14}" y="84" width="84" height="40" fill="#e2e8f0" stroke="#475569"/>'
+            body += f'<path d="M{x+36},86 L{x+30},122 M{x+76},86 L{x+82},122" stroke="#b45309" stroke-width="5" fill="none"/>'
+            body += f'<line x1="{x+22}" y1="104" x2="{x+90}" y2="104" stroke="#dc2626" stroke-width="2" stroke-dasharray="4,3"/>'
+        else:
+            body += f'<rect x="{x+14}" y="84" width="84" height="40" fill="#e2e8f0" stroke="#475569"/>'
+            body += f'<line x1="{x+56}" y1="132" x2="{x+56}" y2="96" stroke="#334155" stroke-width="5"/>'
+            body += _line(x + 56, 96, x + 56, 66)
+        body += _t(x + 56, 158, lb, 8, "#334155", "middle")
+    body += _t(14, 190, "Controlled bone removal, controlled sectioning, no uncontrolled fracture of the alveolar process", 9)
+    body += _t(14, 206, "Source: OMS Reference p305", 8, "#64748b")
+    return _svg(640, 214, body, 640)
+
+
+def _svg_flaps():
+    body = _t(14, 18, "Types of mucoperiosteal flaps", 11, "#0f172a", weight="bold")
+    titles = ["A. Envelope", "B. Two-sided triangular", "C. Three-sided rhomboid", "D. Semilunar"]
+    for i, ttl in enumerate(titles):
+        x = 12 + i * 158
+        body += f'<rect x="{x}" y="30" width="148" height="150" rx="6" fill="#fff" stroke="#cbd5e1"/>'
+        body += _t(x + 74, 46, ttl, 9, "#0369a1", "middle", "bold")
+        for k in range(5):
+            body += f'<rect x="{x+12+k*25}" y="58" width="18" height="26" rx="5" fill="#f1f5f9" stroke="#64748b"/>'
+        body += f'<line x1="{x+8}" y1="88" x2="{x+140}" y2="88" stroke="#b45309" stroke-width="2"/>'
+        if i == 1:
+            body += f'<line x1="{x+140}" y1="88" x2="{x+128}" y2="150" stroke="#b45309" stroke-width="2"/>'
+        elif i == 2:
+            body += f'<line x1="{x+140}" y1="88" x2="{x+128}" y2="150" stroke="#b45309" stroke-width="2"/>'
+            body += f'<line x1="{x+8}" y1="88" x2="{x+20}" y2="150" stroke="#b45309" stroke-width="2"/>'
+            body += _t(x + 74, 168, "base wider than apex", 8, "#475569", "middle")
+        elif i == 3:
+            body = body.replace(f'<line x1="{x+8}" y1="88" x2="{x+140}" y2="88" stroke="#b45309" stroke-width="2"/>', "")
+            body += f'<path d="M{x+22},118 Q{x+74},150 {x+126},118" fill="none" stroke="#b45309" stroke-width="2"/>'
+            body += _t(x + 74, 168, "at least 5 mm from margin", 8, "#475569", "middle")
+        if i == 0:
+            body += _t(x + 74, 168, "most common", 8, "#475569", "middle")
+        if i == 1:
+            body += _t(x + 74, 168, "one vertical release", 8, "#475569", "middle")
+    body += _t(14, 200, "Flap length no more than twice the width of the base; sutures over solid healthy bone", 9)
+    body += _t(14, 214, "Source: OMS Reference p307-p309", 8, "#64748b")
+    return _svg(640, 222, body, 640)
+
+
+def _svg_hemostasis():
+    body = _t(14, 18, "Hemostasis methods and dead space avoidance", 11, "#0f172a", weight="bold")
+    items = [("Pressure", "20-30 s small; 5-10 min large"), ("Electrocautery", "dry area, avoid burning"), ("Suture ligation", "nonabsorbable linen"),
+             ("Compression dressing", "tie-over sutures, 2-3 days"), ("Hemostatic agents", "epinephrine, thrombin, Gelfoam")]
+    for i, (a, b) in enumerate(items):
+        y = 32 + i * 34
+        body += _b(12, y, 120, 28, [a], _AMB, 9)
+        body += _t(140, y + 18, b, 9)
+    # wound cross-section
+    body += _t(380, 40, "Dead space closed by layers", 10, "#0369a1", weight="bold")
+    body += '<rect x="380" y="50" width="220" height="90" fill="#fde68a" stroke="#b45309"/>'
+    for k, (yy, lab) in enumerate([(70, "Layer 1 (deep)"), (95, "Layer 2"), (120, "Layer 3 (surface)")]):
+        body += f'<line x1="390" y1="{yy}" x2="590" y2="{yy}" stroke="#b91c1c" stroke-width="2" stroke-dasharray="6,3"/>'
+        body += _t(396, yy - 4, lab, 8.5)
+    body += _t(380, 160, "Also: pressure dressing 12-18 h,", 8.5) + _t(380, 172, "packing, suction / nonsuction drains", 8.5)
+    body += _t(14, 214, "Source: OMS Reference p309-p310", 8, "#64748b")
+    return _svg(640, 224, body, 640)
+
+
+EXO_SCHEMATICS.update({
+    "exo_ch19_principles_surgical_diagnosis_necessities": _svg_principles_oral(),
+    "exo_ch19_transalveolar_extraction_assessment_postage_stamp": _svg_postage(),
+    "exo_ch19_incisions_flap_design": _svg_flaps(),
+    "exo_ch19_tissue_handling_hemostasis_dead_space_debridement": _svg_hemostasis(),
+})
+
+EXO_FLASHCARDS.update({
+    "exo_ch19_principles_surgical_diagnosis_necessities": _fc([
+        ("First dictum of medicine and surgery?", "Primum Non Nocere: first do no harm (OMS Reference [p302])."),
+        ("Define minor oral surgery by time.", "Procedures a dentist can comfortably complete in not more than 30 minutes (OMS Reference [p302])."),
+        ("Basic purpose of surgery?", "Elimination of disease, prevention of disease, removal of damaged or redundant tissue, improvement of function and esthetics (OMS Reference [p302])."),
+        ("Three basic principles of surgical extraction?", "Adequate access, unimpeded path of removal, controlled force (OMS Reference [p305-p306])."),
+        ("Why call the oral cavity a barometer?", "It reflects general systemic health; oral abnormalities can manifest systemic disease (OMS Reference [p302])."),
+        ("What does adequate visibility depend on?", "Access, light source and a clean field free from excessive bleeding (OMS Reference [p306])."),
+        ("Surgeon and assistant precautions?", "Eye glasses, mask, surgical cap, gloves (OMS Reference [p306])."),
+    ]),
+    "exo_ch19_transalveolar_extraction_assessment_postage_stamp": _fc([
+        ("Define transalveolar extraction.", "Method for recovering roots fractured during routine extraction: remove some investing bone if required, then use forceps or elevators (OMS Reference [p303])."),
+        ("Order of multiple extractions?", "Maxillary posteriors except first molar, anteriors except canines, first molar, canine; then mandibular in the same order (OMS Reference [p304])."),
+        ("Handling a broken root?", "Reposition, visualize, irrigate, suction, probe with explorer/endo file/Apexo elevator; may leave a very small tip if the patient is informed (OMS Reference [p304])."),
+        ("Postage stamp technique advantages?", "Controlled bone removal, judicious elevator/forceps use, controlled sectioning instead of apical root fracture (OMS Reference [p305])."),
+        ("Radiographs are indicated when?", "Difficult history, resistant tooth, proximity to sinus/canal/mental nerve, trauma, unerupted or heavily restored teeth, bone disease (OMS Reference [p303])."),
+        ("What happens with a properly planned surgical extraction?", "It is always less traumatic and gives fewer surprises (OMS Reference [p304])."),
+    ]),
+    "exo_ch19_incisions_flap_design": _fc([
+        ("Define an incision.", "A cut or wound deliberately made in skin or mucosa with a sharp instrument so the underlying structures can be exposed (OMS Reference [p306])."),
+        ("Extraoral incisions follow?", "Langer's lines (OMS Reference [p306])."),
+        ("Most common flap?", "Envelope flap, raised to the apical one-third of the tooth (OMS Reference [p308])."),
+        ("Semilunar flap distance?", "At least 5 mm from the free gingival margin (OMS Reference [p307, p309])."),
+        ("Flap length to base?", "Length no more than twice the width of the base (OMS Reference [p307])."),
+        ("Flap complications?", "Tearing, necrosis and dehiscence (OMS Reference [p307-p308])."),
+        ("Where to avoid incisions?", "Canine prominence, mental nerve region (vertical), palate near greater palatine vessels, incisive papilla, bony lesions, freni, lingual mandible vertical (OMS Reference [p307])."),
+    ]),
+    "exo_ch19_tissue_handling_hemostasis_dead_space_debridement": _fc([
+        ("Why hemostasis?", "Less blood loss, better visibility, faster surgery, less hematoma (OMS Reference [p309])."),
+        ("Pressure duration?", "20-30 seconds for tiny vessels; 5-10 minutes continuous for large vessels (OMS Reference [p309])."),
+        ("Compression dressing?", "Cotton pad or ribbon gauze with tie-over sutures, left 2-3 days (OMS Reference [p309])."),
+        ("Define dead space.", "Area devoid of tissue after wound closure, usually filled with hematoma (OMS Reference [p309])."),
+        ("Avoiding dead space?", "Multilayer suturing, pressure dressing 12-18 hours, packing, drains (OMS Reference [p310])."),
+        ("Why is a hematoma harmful?", "It decreases vascularity, raises tension and acts as culture media (OMS Reference [p309])."),
+        ("Extensive intraoral wound feeding?", "Ryle's tube until healed (OMS Reference [p310])."),
+    ]),
+})
+
+EXO_PRESETS.update({
+    "exo_ch19_principles_surgical_diagnosis_necessities": {
+        "title": "Principles of Oral Surgery Explorer",
+        "types": [
+            {"name": "Purpose and definition", "badge": "30 minutes", "hemodynamics": "Primum Non Nocere",
+             "summary": "Minor oral surgery is completed by a dentist in not more than 30 minutes; purposes are eliminating or preventing disease, removing tissue, improving function and esthetics (p302)."},
+            {"name": "Surgical diagnosis", "badge": "History + lesion", "hemodynamics": "Clinical characteristics | Systemic link",
+             "summary": "Identify the problem, reason logically, relate the problems, gather examination, laboratory and imaging data and the history of the lesion (p302-p303)."},
+            {"name": "Three basic principles", "badge": "Access, path, force", "hemodynamics": "Visibility | Light | Dry field",
+             "summary": "Adequate access, unimpeded path of removal and controlled force (p305-p306)."},
+            {"name": "Preparation", "badge": "Patient, equipment, assistant", "hemodynamics": "Consent | Sterile kit | Four-handed",
+             "summary": "Comfort and informed consent, sterilized kit, light and suction, skilled assistant, universal precautions (p306)."},
+        ],
+    },
+    "exo_ch19_transalveolar_extraction_assessment_postage_stamp": {
+        "title": "Transalveolar Extraction Explorer",
+        "types": [
+            {"name": "Indications", "badge": "Ten groups", "hemodynamics": "Resistant | Retained roots | Brittle | Impacted",
+             "summary": "Resistant teeth, retained roots, failed extraction, root-filled brittle teeth, hypercementosis/ankylosis, geminated/dilacerated teeth, sclerosis, pathology, impacted teeth (p303)."},
+            {"name": "Radiographic assessment", "badge": "Vital structures, roots, bone", "hemodynamics": "Sinus | IAN | Mental nerve",
+             "summary": "Relation to sinus, inferior alveolar canal, mental nerve and adjacent roots; root number, width, curvature, length; bone density (p303-p304)."},
+            {"name": "Multiple extractions", "badge": "Fixed order", "hemodynamics": "Envelope flap | Alveoloplasty",
+             "summary": "Posteriors except first molar, anteriors except canines, first molar, canine; maxilla then mandible (p304)."},
+            {"name": "Postage stamp technique", "badge": "Controlled", "hemodynamics": "Bur holes | Window | Sectioning",
+             "summary": "Bur holes joined into a window with controlled sectioning to avoid alveolar or apical root fracture (p305)."},
+        ],
+    },
+    "exo_ch19_incisions_flap_design": {
+        "title": "Flap Design Explorer",
+        "types": [
+            {"name": "Envelope flap", "badge": "Most common", "hemodynamics": "Gingival margin | Apical one-third",
+             "summary": "Incision along the free gingival margin including papillae; raised to the apical one-third of the tooth (p308)."},
+            {"name": "Two-sided triangular", "badge": "One release", "hemodynamics": "Obtuse angle | Interproximal",
+             "summary": "Envelope plus one vertical releasing incision, never directly on the facial aspect of the tooth (p308-p309)."},
+            {"name": "Three-sided rhomboid", "badge": "Two releases", "hemodynamics": "Base wider than apex",
+             "summary": "Second vertical incision in the opposite direction to improve access (p309)."},
+            {"name": "Semilunar", "badge": "5 mm", "hemodynamics": "Periapical surgery",
+             "summary": "Curved incision at least 5 mm from the free gingival margin; spares papilla but often lies on the bony defect (p309)."},
+        ],
+    },
+    "exo_ch19_tissue_handling_hemostasis_dead_space_debridement": {
+        "title": "Hemostasis and Dead Space Explorer",
+        "types": [
+            {"name": "Pressure and cautery", "badge": "Hemostasis", "hemodynamics": "20-30 s | 5-10 min",
+             "summary": "Intermittent pressure for tiny vessels 20-30 seconds, large vessels 5-10 minutes; electrocautery on a dried field (p309)."},
+            {"name": "Ligation and dressing", "badge": "Large vessels", "hemodynamics": "Linen | Tie-over 2-3 days",
+             "summary": "Nonabsorbable linen ligature for a severed vessel; compression dressing with tie-over sutures for oozing (p309)."},
+            {"name": "Dead space", "badge": "Hematoma", "hemodynamics": "Multilayer | 12-18 h pressure",
+             "summary": "Avoid by multilayer closure, pressure dressing, packing and drains (p309-p310)."},
+            {"name": "Debridement", "badge": "Decontamination", "hemodynamics": "Irrigation | Antibiotic prophylaxis",
+             "summary": "Irrigate during and at the end of surgery, remove necrotic tissue and foreign bodies, medicated mouthwash after meals (p310)."},
+        ],
+    },
+})
+
+EXO_CHEAT_KEY_POINTS.append(
+    "Minor surgery (Ch 19): 30-minute rule, order of multiple extractions, flap length no more than twice the base, semilunar flap 5 mm, hemostasis pressure 20-30 s and 5-10 min (OMS Reference, p302-p310)."
+)
+
+EXO_CHEAT_SECTIONS["ch19"] = {
+    "title": "Minor Oral Surgery (Ch 19): Principles, Incisions, Flaps & Hemostasis",
+    "content": """| Item | Exact Value / Fact (`OMS Reference`) |
+|---|---|
+| First dictum | **Primum Non Nocere** `[p302]` |
+| Minor oral surgery | Completed in **not more than 30 minutes** `[p302]` |
+| Three basic principles | **Access, unimpeded path of removal, controlled force** `[p305-p306]` |
+| Order of multiple extractions | Max posteriors except first molar, anteriors except canines, first molar, canine; then mandible `[p304]` |
+| Extraoral incision lines | **Langer's lines** `[p306]` |
+| Grasps | **Pen grasp** intraoral; **table knife grasp** extraoral `[p306]` |
+| Flap length rule | **Length no more than twice the base width** `[p307]` |
+| Semilunar flap | Incision at least **5 mm** from the free gingival margin `[p307, p309]` |
+| Most common flap | **Envelope flap**, raised to apical one-third of the tooth `[p308]` |
+| Palatal pedicled flap | Based on the **greater palatine artery** `[p308]` |
+| Hemostasis by pressure | **20-30 s** tiny vessels; **5-10 min** large vessels `[p309]` |
+| Compression dressing | Tie-over sutures, **2-3 days** `[p309]` |
+| Pressure dressing for dead space | **12-18 hours** `[p310]` |
+| Extensive intraoral wound feeding | **Ryle's tube** until healing `[p310]` |""",
+}

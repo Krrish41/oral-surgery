@@ -190,18 +190,94 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
-    "title": "Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 11,
-    "readingTime": "11 min read",
+    "id": "minor-oral-surgery-purpose-principles-surgical-diagnosis-basic-necessities",
+    "title": "Minor Oral Surgery: Purpose, Principles, Surgical Diagnosis & Basic Necessities",
+    "category": "Exodontia and Minor Oral Surgery",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
     "portal": "omfs",
     "portalName": "Oral and Maxillofacial Surgery Pro",
     "paper": "Year IV \u00b7 OMFS",
     "chapter": 11,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/minor-oral-surgery-purpose-principles-surgical-diagnosis-basic-necessities",
+    "order": 11,
+    "tags": [
+      "Exodontia and Minor Oral Surgery",
+      "omfs",
+      "minor-oral-surgery-purpose-principles-surgical-diagnosis-basic-necessities"
+    ]
+  },
+  {
+    "id": "transalveolar-open-extraction-indications-pre-extraction-assessment-multiple-extractions-postage-stamp-technique",
+    "title": "Transalveolar (Open) Extraction: Indications, Pre-extraction Assessment, Multiple Extractions & Postage Stamp Technique",
+    "category": "Exodontia and Minor Oral Surgery",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 12,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/transalveolar-open-extraction-indications-pre-extraction-assessment-multiple-extractions-postage-stamp-technique",
+    "order": 12,
+    "tags": [
+      "Exodontia and Minor Oral Surgery",
+      "omfs",
+      "transalveolar-open-extraction-indications-pre-extraction-assessment-multiple-extractions-postage-stamp-technique"
+    ]
+  },
+  {
+    "id": "incisions-and-flap-design-in-oral-surgery",
+    "title": "Incisions and Flap Design in Oral Surgery",
+    "category": "Exodontia and Minor Oral Surgery",
+    "readMinutes": 9,
+    "readingTime": "9 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 13,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/incisions-and-flap-design-in-oral-surgery",
+    "order": 13,
+    "tags": [
+      "Exodontia and Minor Oral Surgery",
+      "omfs",
+      "incisions-and-flap-design-in-oral-surgery"
+    ]
+  },
+  {
+    "id": "tissue-handling-hemostasis-dead-space-decontamination-debridement",
+    "title": "Tissue Handling, Hemostasis, Dead Space, Decontamination & Debridement",
+    "category": "Exodontia and Minor Oral Surgery",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 14,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/tissue-handling-hemostasis-dead-space-decontamination-debridement",
+    "order": 14,
+    "tags": [
+      "Exodontia and Minor Oral Surgery",
+      "omfs",
+      "tissue-handling-hemostasis-dead-space-decontamination-debridement"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
+    "title": "Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 12,
+    "readingTime": "12 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 15,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/oral-surgery/#/topic/rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
-    "order": 11,
+    "order": 15,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "omfs",

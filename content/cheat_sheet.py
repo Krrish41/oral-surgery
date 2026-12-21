@@ -140,5 +140,5 @@ import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
 from content.exo_extras import EXO_CHEAT_KEY_POINTS, EXO_CHEAT_SECTIONS
 CHAPTERS[0]['key_points'].extend(EXO_CHEAT_KEY_POINTS)
-CHAPTERS[0]['sections'].append(EXO_CHEAT_SECTIONS['ch18'])
+CHAPTERS[0]['sections'].extend(EXO_CHEAT_SECTIONS[k] for k in sorted(EXO_CHEAT_SECTIONS))
 
