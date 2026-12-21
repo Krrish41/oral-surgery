@@ -35,7 +35,7 @@ ACCENT_GLOW = _PORTAL_TOK['accentGlow']
 ACCENT_TEXT = _PORTAL_TOK['accentText']
 ACCENT_CONTRAST = _PORTAL_TOK['accentContrast']
 
-from content.chapters import CHAPTERS as c1
+from content.la_local_anesthesia import CHAPTERS as c1
 from content.cheat_sheet import CHAPTERS as c_cheat
 from content.formatter import ICONS, FAVICON_SVG, clean_latex, parse_markdown_to_html
 from content.interactive_data import CLASSIFICATION_PRESETS, SPOTTER_HOTSPOTS, COMPARISON_PAIRS, EXAM_RUBRIC_CRITERIA
