@@ -494,18 +494,151 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
-    "title": "Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 15,
-    "readingTime": "15 min read",
+    "id": "maxillofacial-skeletal-injuries-etiology-preliminary-examination-and-history-taking",
+    "title": "Maxillofacial Skeletal Injuries: Etiology, Preliminary Examination and History Taking",
+    "category": "Maxillofacial Trauma",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
     "portal": "omfs",
     "portalName": "Oral and Maxillofacial Surgery Pro",
     "paper": "Year IV \u00b7 OMFS",
     "chapter": 27,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/maxillofacial-skeletal-injuries-etiology-preliminary-examination-and-history-taking",
+    "order": 27,
+    "tags": [
+      "Maxillofacial Trauma",
+      "omfs",
+      "maxillofacial-skeletal-injuries-etiology-preliminary-examination-and-history-taking"
+    ]
+  },
+  {
+    "id": "local-clinical-examination-of-maxillofacial-injuries-extraoral-intraoral-csf-leak-and-radiological-examination",
+    "title": "Local Clinical Examination of Maxillofacial Injuries: Extraoral, Intraoral, CSF Leak and Radiological Examination",
+    "category": "Maxillofacial Trauma",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 28,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/local-clinical-examination-of-maxillofacial-injuries-extraoral-intraoral-csf-leak-and-radiological-examination",
+    "order": 28,
+    "tags": [
+      "Maxillofacial Trauma",
+      "omfs",
+      "local-clinical-examination-of-maxillofacial-injuries-extraoral-intraoral-csf-leak-and-radiological-examination"
+    ]
+  },
+  {
+    "id": "fractures-of-the-jaw-bones-signs-and-symptoms-principles-of-treatment-reduction-closed-and-open-and-immobilization",
+    "title": "Fractures of the Jaw Bones: Signs and Symptoms, Principles of Treatment, Reduction (Closed and Open) and Immobilization",
+    "category": "Maxillofacial Trauma",
+    "readMinutes": 10,
+    "readingTime": "10 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 29,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/fractures-of-the-jaw-bones-signs-and-symptoms-principles-of-treatment-reduction-closed-and-open-and-immobilization",
+    "order": 29,
+    "tags": [
+      "Maxillofacial Trauma",
+      "omfs",
+      "fractures-of-the-jaw-bones-signs-and-symptoms-principles-of-treatment-reduction-closed-and-open-and-immobilization"
+    ]
+  },
+  {
+    "id": "intermaxillary-fixation-dental-wiring-techniques-essig-gilmer-risdon-ivy-stout-and-erich-arch-bars",
+    "title": "Intermaxillary Fixation: Dental Wiring Techniques (Essig, Gilmer, Risdon, Ivy, Stout) and Erich Arch Bars",
+    "category": "Maxillofacial Trauma",
+    "readMinutes": 11,
+    "readingTime": "11 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 30,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/intermaxillary-fixation-dental-wiring-techniques-essig-gilmer-risdon-ivy-stout-and-erich-arch-bars",
+    "order": 30,
+    "tags": [
+      "Maxillofacial Trauma",
+      "omfs",
+      "intermaxillary-fixation-dental-wiring-techniques-essig-gilmer-risdon-ivy-stout-and-erich-arch-bars"
+    ]
+  },
+  {
+    "id": "splints-for-jaw-fractures-lateral-compression-splint-gunning-splint-peralveolar-and-circumferential-wiring-cast-metal-splint",
+    "title": "Splints for Jaw Fractures: Lateral Compression Splint, Gunning Splint, Peralveolar and Circumferential Wiring, Cast Metal Splint",
+    "category": "Maxillofacial Trauma",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 31,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/splints-for-jaw-fractures-lateral-compression-splint-gunning-splint-peralveolar-and-circumferential-wiring-cast-metal-splint",
+    "order": 31,
+    "tags": [
+      "Maxillofacial Trauma",
+      "omfs",
+      "splints-for-jaw-fractures-lateral-compression-splint-gunning-splint-peralveolar-and-circumferential-wiring-cast-metal-splint"
+    ]
+  },
+  {
+    "id": "methods-of-fixation-external-fixation-head-cap-halo-internal-suspension-transosseous-wiring-antral-pack-and-balloon",
+    "title": "Methods of Fixation: External Fixation (Head Cap, Halo), Internal Suspension, Transosseous Wiring, Antral Pack and Balloon",
+    "category": "Maxillofacial Trauma",
+    "readMinutes": 13,
+    "readingTime": "13 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 32,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/methods-of-fixation-external-fixation-head-cap-halo-internal-suspension-transosseous-wiring-antral-pack-and-balloon",
+    "order": 32,
+    "tags": [
+      "Maxillofacial Trauma",
+      "omfs",
+      "methods-of-fixation-external-fixation-head-cap-halo-internal-suspension-transosseous-wiring-antral-pack-and-balloon"
+    ]
+  },
+  {
+    "id": "bone-plate-osteosynthesis-compression-ao-plates-champy-miniplates-ideal-osteosynthesis-lines-and-complications",
+    "title": "Bone Plate Osteosynthesis: Compression (AO) Plates, Champy Miniplates, Ideal Osteosynthesis Lines and Complications",
+    "category": "Maxillofacial Trauma",
+    "readMinutes": 10,
+    "readingTime": "10 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 33,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/bone-plate-osteosynthesis-compression-ao-plates-champy-miniplates-ideal-osteosynthesis-lines-and-complications",
+    "order": 33,
+    "tags": [
+      "Maxillofacial Trauma",
+      "omfs",
+      "bone-plate-osteosynthesis-compression-ao-plates-champy-miniplates-ideal-osteosynthesis-lines-and-complications"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
+    "title": "Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 17,
+    "readingTime": "17 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 34,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/oral-surgery/#/topic/rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
-    "order": 27,
+    "order": 34,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "omfs",

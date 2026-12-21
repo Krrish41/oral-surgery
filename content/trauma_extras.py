@@ -225,3 +225,320 @@ TRAUMA_CHEAT_SECTIONS["ch29"] = {
 | Tetanus | Booster **1 mL** toxoid; antitoxin **1,500 units** weekly until 3 doses `[p512]` |
 | Hb for cyanosis | May be present with Hb **less than 5 g** `[p506]` |""",
 }
+
+
+# ================================================================ Chapter 30
+def _svg_facial_thirds():
+    body = _t(14, 18, "Facial thirds, causes of injury and the Glasgow coma scale (OMS Reference p513-p514)", 11, "#0f172a", weight="bold")
+    body += '<ellipse cx="90" cy="130" rx="60" ry="90" fill="#fff" stroke="#475569" stroke-width="1.5"/>'
+    body += '<line x1="30" y1="88" x2="150" y2="88" stroke="#b45309" stroke-dasharray="4,3"/><line x1="30" y1="150" x2="150" y2="150" stroke="#b45309" stroke-dasharray="4,3"/>'
+    body += _t(90, 72, "Upper third: frontal bone", 8.5, "#334155", "middle") + _t(90, 122, "Middle third", 8.5, "#334155", "middle") + _t(90, 190, "Lower third: mandible", 8.5, "#334155", "middle")
+    body += _b(190, 30, 200, 54, ["Direct violence", "fights, blows, fall, RTA, occupation,", "iatrogenic"], _AMB, 8.5)
+    body += _b(190, 94, 200, 54, ["Indirect violence", "fall from height, counter coup,", "muscle contraction (coronoid)"], _BLU, 8.5)
+    body += _b(190, 158, 200, 54, ["Predisposing", "cysts, osteomyelitis, tumors, third molars,", "systemic bone disease"], _SLT, 8.5)
+    body += _b(410, 30, 216, 40, ["Glasgow coma scale", "E 4-1   M 6-1   V 5-1"], _RED, 9)
+    for j, s in enumerate(["E: spontaneous, voice, pain, none", "M: obeys, localizes, withdraws, flexor,", "extensor, none", "V: oriented, confused, words, sounds, none"]):
+        body += _t(412, 92 + j * 15, s, 8.5)
+    return _svg(640, 236, body, 640)
+
+
+def _svg_exam_sequence():
+    body = _t(14, 18, "Examination sequence and CSF detection (OMS Reference p514-p517)", 11, "#0f172a", weight="bold")
+    steps = ["History (who, when, where, how, AMPLE)", "Extraoral inspection", "Extraoral palpation", "Intraoral inspection and palpation", "Radiographs (OPG, occipitomental, Towne)"]
+    for i, s in enumerate(steps):
+        y = 30 + i * 44
+        body += _b(14, y, 300, 34, [s], _GRN if i % 2 == 0 else _BLU, 9)
+        if i < len(steps) - 1:
+            body += _line(164, y + 34, 164, y + 44)
+    body += _b(350, 30, 276, 30, ["CSF rhinorrhea (LeFort II, III)"], _RED, 10)
+    for j, s in enumerate(["Ring (halo) and tram line pattern", "Does not stiffen a handkerchief", "Salty taste; Dextrostix glucose positive", "Sugar without mucin", "Semirecumbent, no nose blowing", "Antibiotics 48 h after the leak stops (not penicillin)"]):
+        body += _t(356, 82 + j * 18, s, 9)
+    return _svg(640, 250, body, 640)
+
+
+def _svg_fracture_treatment():
+    body = _t(14, 18, "Principles of fracture treatment (OMS Reference p518-p520)", 11, "#0f172a", weight="bold")
+    body += _b(14, 30, 120, 34, ["Reduction"], _AMB, 10) + _b(260, 30, 120, 34, ["Fixation"], _BLU, 10) + _b(506, 30, 120, 34, ["Immobilization"], _GRN, 10)
+    body += _line(134, 47, 260, 47) + _line(380, 47, 506, 47)
+    body += _b(14, 80, 120, 40, ["Closed", "manipulation or traction"], _AMB, 8.5) + _b(14, 130, 120, 40, ["Open", "visualization"], _AMB, 8.5)
+    body += _b(260, 80, 120, 40, ["Direct", "external, internal"], _BLU, 8.5) + _b(260, 130, 120, 40, ["Indirect", "arch bars, IML, splint"], _BLU, 8.5)
+    body += _b(506, 80, 120, 70, ["Maxilla 3-4 weeks", "Mandible 4-6 weeks", "Condyle 2-3 weeks"], _GRN, 8.5)
+    body += _t(14, 196, "Traction: observe 12-24 h; if occlusion is not satisfactory at 48 h, open reduction. Occlusion guides reduction.", 8.5)
+    return _svg(640, 210, body, 640)
+
+
+def _svg_wiring():
+    body = _t(14, 18, "Dental wiring techniques and the Erich arch bar (OMS Reference p521-p525)", 11, "#0f172a", weight="bold")
+    items = [("Essig", "40 cm; 3 teeth from fracture", _AMB), ("Gilmer", "20 cm; direct IMF", _BLU), ("Risdon", "25 cm; second molars", _GRN), ("Ivy eyelet", "loop twisted thrice", _AMB), ("Stout", "4 quadrants; solder wire", _BLU)]
+    for i, (n, d, pal) in enumerate(items):
+        x = 12 + i * 125
+        body += _b(x, 30, 118, 44, [n, d], pal, 8.5)
+        for k in range(5):
+            body += f'<rect x="{x+12+k*20}" y="86" width="14" height="22" rx="3" fill="#fff" stroke="#475569"/>'
+        body += f'<path d="M{x+10},96 Q{x+59},{108+ (i%2)*6} {x+112},96" fill="none" stroke="#b91c1c" stroke-width="1.6"/>'
+    body += _t(14, 134, "All 26-G stainless steel wire, cut on a bevel, prestretched about 10%", 8.5)
+    body += _b(14, 146, 300, 50, ["Erich arch bar", "hooks up on the maxilla, down on the mandible", "26-G ligature twisted clockwise"], _SLT, 8.5)
+    body += _b(330, 146, 296, 50, ["Advantages", "thin wire, stable with missing teeth, flat hooks,", "can be divided in displaced body fractures"], _GRN, 8.5)
+    return _svg(640, 210, body, 640)
+
+
+def _svg_gunning():
+    body = _t(14, 18, "Gunning splint and its wiring (OMS Reference p526-p528)", 11, "#0f172a", weight="bold")
+    body += f'<path d="M60,70 Q160,20 260,70" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>'
+    body += f'<path d="M60,150 Q160,200 260,150" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>'
+    body += _t(160, 54, "Upper splint: peralveolar wires (canine grooves)", 8.5, "#0f172a", "middle")
+    body += _t(160, 196, "Lower splint: circumferential wires (canine grooves)", 8.5, "#0f172a", "middle")
+    body += f'<rect x="60" y="86" width="40" height="46" fill="#fef3c7" stroke="#b45309"/><rect x="220" y="86" width="40" height="46" fill="#fef3c7" stroke="#b45309"/>'
+    body += _t(80, 112, "bite", 8, "#334155", "middle") + _t(240, 112, "bite", 8, "#334155", "middle")
+    body += _t(160, 112, "anterior gap for feeding", 8.5, "#334155", "middle")
+    for j, s in enumerate(["Impressions, casts, base plates", "Posterior bite blocks only; heat cure acrylic", "Buccal hooks; canine grooves", "Peralveolar: Kelsey-Fry awl, 26-G wire", "Circumferential: Obwegeser, needle or awl,", "26-G or 28-G wire, under GA"]):
+        body += _t(330, 40 + j * 18, s, 9)
+    return _svg(640, 220, body, 640)
+
+
+def _svg_fixation_methods():
+    body = _t(14, 18, "Methods of fixation (OMS Reference p528-p536)", 11, "#0f172a", weight="bold")
+    cols = [("No fixation", ["Minimal displacement", "Green stick", "Elderly edentulous, high risk"], _SLT), ("Intraoral alone", ["Dentoalveolar", "Unilateral maxilla", "Mandibular body"], _GRN),
+            ("External", ["Plaster head cap", "Head frame, Halo (Crewe 1943)", "Craniomaxillary", "Craniomandibular"], _AMB), ("Internal", ["Suspension (Adams 1943)", "Circumzygomatic (Lesney 1953)", "Transosseous wiring", "Transfixation, antral pack, balloon"], _BLU)]
+    for i, (h, items, pal) in enumerate(cols):
+        x = 12 + i * 156
+        body += _b(x, 30, 146, 28, [h], pal, 10)
+        for j, s in enumerate(items):
+            body += _t(x + 4, 78 + j * 16, s, 8.5)
+    body += _t(14, 170, "Suspension sites: pyriform fossa, zygomatic buttress, zygomatic arch, infraorbital rim, zygomatic process of frontal bone.", 8.5)
+    body += _t(14, 186, "Antral pack: not more than 2 weeks. Foley no. 16 or 18, 20 mL saline, 1-2 weeks.", 8.5)
+    return _svg(640, 198, body, 640)
+
+
+def _svg_miniplates():
+    body = _t(14, 18, "Champy's ideal osteosynthesis lines (OMS Reference p538-p540)", 11, "#0f172a", weight="bold")
+    body += '<path d="M40,60 L440,60 Q470,60 470,90 L470,150 Q440,170 400,170 L90,170 Q50,170 40,140 Z" fill="#fff" stroke="#475569" stroke-width="1.5"/>'
+    body += '<path d="M60,148 L430,148" fill="none" stroke="#0369a1" stroke-width="3" stroke-dasharray="6,3"/>'
+    body += _t(250, 142, "inferior alveolar canal", 8.5, "#0369a1", "middle")
+    body += '<rect x="150" y="82" width="130" height="8" fill="#b45309"/><rect x="150" y="110" width="130" height="8" fill="#b45309"/>'
+    body += _t(215, 78, "subapical miniplate (tension line)", 8.5, "#b45309", "middle")
+    body += _t(215, 130, "second plate 4.5 mm below (torsion, anterior only)", 8.5, "#b45309", "middle")
+    body += '<circle cx="330" cy="125" r="6" fill="#fecaca" stroke="#b91c1c"/>' + _t(330, 112, "mental foramen", 8.5, "#b91c1c", "middle")
+    body += '<rect x="410" y="72" width="40" height="8" fill="#b45309"/>' + _t(430, 66, "angle: external oblique line, high", 8, "#b45309", "middle")
+    for j, s in enumerate(["Miniplate 2 cm x 0.9 mm x 6 mm", "Thread 10/10; three turns in 3.3 mm cortex", "Forces: 60 DaN molar, 100 DaN incisor", "Complications 5% to 15%"]):
+        body += _t(14, 196 + j * 14, s, 8.5)
+    return _svg(640, 256, body, 640)
+
+
+TRAUMA_SCHEMATICS.update({
+    "trauma_ch30_etiology_preliminary_examination_history": _svg_facial_thirds(),
+    "trauma_ch30_clinical_examination_radiology": _svg_exam_sequence(),
+    "trauma_ch30_fracture_signs_principles_of_treatment": _svg_fracture_treatment(),
+    "trauma_ch30_dental_wiring_arch_bars": _svg_wiring(),
+    "trauma_ch30_splints_peralveolar_circumferential_wiring": _svg_gunning(),
+    "trauma_ch30_methods_of_fixation_external_internal_suspension": _svg_fixation_methods(),
+    "trauma_ch30_bone_plate_osteosynthesis_miniplates": _svg_miniplates(),
+})
+
+TRAUMA_FLASHCARDS.update({
+    "trauma_ch30_etiology_preliminary_examination_history": _fc([
+        ("Facial skeleton thirds?", "Upper: frontal bone; middle: frontal bone to upper teeth/alveolus; lower: mandible (OMS Reference [p513])."),
+        ("Glasgow coma scale?", "Eye opening 4-1, motor 6-1, verbal 5-1 (OMS Reference [p514])."),
+        ("Retrograde amnesia?", "Inability to recall events leading up to the accident (OMS Reference [p514])."),
+        ("Anterograde amnesia?", "Failure to remember events immediately following the accident (OMS Reference [p514])."),
+        ("AMPLE?", "Allergies, Medications, Past illness, Last meal, Events related to the injury (OMS Reference [p515])."),
+        ("Fit and fall on the chin?", "Midline mandibular fracture with possible condylar neck fracture (OMS Reference [p514])."),
+    ]),
+    "trauma_ch30_clinical_examination_radiology": _fc([
+        ("Battle's sign?", "Bruising behind the ear suggesting a skull fracture (OMS Reference [p515])."),
+        ("CSF rhinorrhea occurs in?", "LeFort II and III fractures through a dural tear at the cribriform plate (OMS Reference [p516])."),
+        ("Ring test?", "Blood and CSF form a central circle rimmed by blood (halo, tram line) (OMS Reference [p516])."),
+        ("Traumatic telecanthus?", "Widened medial intercanthal distance from naso-orbitoethmoid injury (OMS Reference [p516])."),
+        ("Maxillary mobility?", "Head steadied at the forehead, maxilla grasped and rocked (OMS Reference [p517])."),
+        ("Condylar view?", "Towne's view (OMS Reference [p517])."),
+    ]),
+    "trauma_ch30_fracture_signs_principles_of_treatment": _fc([
+        ("Define fracture.", "A sudden break in the continuity of bone, complete or incomplete (OMS Reference [p517])."),
+        ("Principles of treatment?", "Reduction, fixation, immobilization (OMS Reference [p518])."),
+        ("When open reduction after traction?", "If occlusion is unsatisfactory at 48 hours (OMS Reference [p519])."),
+        ("Immobilization periods?", "Maxilla 3-4 weeks; mandible 4-6 weeks; condyle 2-3 weeks (OMS Reference [p520])."),
+        ("Who revived intermaxillary wiring?", "Gilmer, 1887 (OMS Reference [p520])."),
+        ("Closed reduction drawback?", "No absolute stability, long IMF, hygiene and nutrition problems (OMS Reference [p518])."),
+    ]),
+    "trauma_ch30_dental_wiring_arch_bars": _fc([
+        ("Wire for dental wiring?", "26-G stainless steel, 20 cm, cut on a bevel, prestretched about 10% (OMS Reference [p521])."),
+        ("Gilmer disadvantage?", "All wires must be removed to open the mouth in emergency; tooth extrusion with few teeth (OMS Reference [p522])."),
+        ("Risdon anchorage?", "Second molars, horizontal base wire (OMS Reference [p522])."),
+        ("Ivy eyelet advantage?", "Elastics or wires replaced singly without disturbing the main wiring (OMS Reference [p523])."),
+        ("Erich arch bar hooks?", "Upward on the maxilla, downward on the mandible (OMS Reference [p524])."),
+        ("Arch bar ligature twist?", "Clockwise, so removal is anticlockwise (OMS Reference [p524])."),
+    ]),
+    "trauma_ch30_splints_peralveolar_circumferential_wiring": _fc([
+        ("Custom splint indications?", "Wiring inadequate, edentulous jaws, mixed dentition, pregnant or mentally challenged patients (OMS Reference [p525])."),
+        ("Lateral compression splint wire?", "19-G reinforcing wire (OMS Reference [p526])."),
+        ("Gunning splint features?", "Posterior bite blocks, anterior feeding gap, buccal hooks, canine grooves (OMS Reference [p527])."),
+        ("Peralveolar introducer?", "Kelsey-Fry bone-awl with 26-G wire (OMS Reference [p527])."),
+        ("Obwegeser method?", "Circummandibular wiring under GA, two wires in the canine region (OMS Reference [p527])."),
+        ("Cast metal splint?", "28-G sheet wax pattern, expensive, time consuming, cemented (OMS Reference [p528])."),
+    ]),
+    "trauma_ch30_methods_of_fixation_external_internal_suspension": _fc([
+        ("Halo frame?", "Devised by Crewe in 1943, screw pins in the skull cortex (OMS Reference [p529])."),
+        ("Adams' suspension?", "Internal wire suspension described in 1943 from stable points above the fracture (OMS Reference [p532])."),
+        ("Circumzygomatic wiring?", "Lesney 1953; 26-G 10 inch wire around the zygomatic arch to arch bars (OMS Reference [p533-p535])."),
+        ("Transosseous wiring drawbacks?", "IMF needed, no 3-D stability, delayed healing (OMS Reference [p531])."),
+        ("Antral pack duration?", "Not more than two weeks (OMS Reference [p535])."),
+        ("Balloon catheter?", "Foley no. 16 or 18, 20 mL saline, 1-2 weeks (OMS Reference [p535-p536])."),
+    ]),
+    "trauma_ch30_bone_plate_osteosynthesis_miniplates": _fc([
+        ("Minimum screws?", "Two on each side of the fracture line (OMS Reference [p536])."),
+        ("AO plate gap and healing?", "Gap under 0.8 mm; primary healing without callus in 3-4 weeks (OMS Reference [p537])."),
+        ("Miniplate originators?", "Michelet 1973, Champy 1975 (OMS Reference [p537])."),
+        ("Miniplate size?", "2 cm long, 0.9 mm thick, 6 mm wide (OMS Reference [p539])."),
+        ("Second plate gap?", "4.5 mm below the first, anterior region (OMS Reference [p539])."),
+        ("Complication rate?", "5% to 15% (OMS Reference [p540])."),
+    ]),
+})
+
+TRAUMA_PRESETS.update({
+    "trauma_ch30_etiology_preliminary_examination_history": {
+        "title": "Etiology and History Explorer",
+        "types": [
+            {"name": "Facial thirds", "badge": "Three", "hemodynamics": "Frontal | Middle | Mandible",
+             "summary": "Upper third frontal bone, middle third to the upper teeth or alveolus, lower third mandible (p513)."},
+            {"name": "Etiology", "badge": "Direct and indirect", "hemodynamics": "RTA | Fights | Counter coup",
+             "summary": "Direct violence, indirect violence, crush injuries, high velocity missiles; local and systemic predisposing causes (p513)."},
+            {"name": "Glasgow coma scale", "badge": "E4 M6 V5", "hemodynamics": "Eye | Motor | Verbal",
+             "summary": "Eye opening 4-1, best motor response 6-1, best verbal response 5-1 (p514)."},
+            {"name": "History", "badge": "AMPLE", "hemodynamics": "Who | When | Where | How | What",
+             "summary": "Identity, time, surroundings and tetanus status, mode of injury, earlier treatment; AMPLE medical history (p514-p515)."},
+        ],
+    },
+    "trauma_ch30_clinical_examination_radiology": {
+        "title": "Clinical Examination Explorer",
+        "types": [
+            {"name": "Extraoral inspection and palpation", "badge": "Sequential", "hemodynamics": "Battle's sign | Step deformity",
+             "summary": "Edema, ecchymosis, CSF or blood, cranial nerves II to VII, bilateral palpation from the back of the head to the zygomatic arch (p515)."},
+            {"name": "CSF rhinorrhea", "badge": "LeFort II and III", "hemodynamics": "Ring test | Glucose | 48 h antibiotics",
+             "summary": "Dural tear at the cribriform plate; halo sign, salty taste, Dextrostix, semirecumbent, no nose blowing (p516)."},
+            {"name": "Intraoral", "badge": "Occlusion", "hemodynamics": "Step deformity | Rocking maxilla",
+             "summary": "Gagging of occlusion, sublingual hematoma, bimanual mandibular palpation, maxillary mobility test (p517)."},
+            {"name": "Radiographs", "badge": "Minimum views", "hemodynamics": "Occipitomental | OPG | Towne",
+             "summary": "Midface: occipitomental, submentovertex, PA and lateral skull, Waters; mandible: OPG, obliques, PA, Towne (p517)."},
+        ],
+    },
+    "trauma_ch30_fracture_signs_principles_of_treatment": {
+        "title": "Fracture Principles Explorer",
+        "types": [
+            {"name": "Signs", "badge": "Classical", "hemodynamics": "Pain | Mobility | Crepitus",
+             "summary": "History, pain, abnormal mobility, bleeding, crepitus, deformity, ecchymosis, loss of function, X-ray (p517-p518)."},
+            {"name": "Reduction", "badge": "Closed or open", "hemodynamics": "Manipulation | Traction",
+             "summary": "Closed by manipulation (fresh) or traction with elastics; open if occlusion is unsatisfactory at 48 hours (p518-p519)."},
+            {"name": "Fixation", "badge": "Direct, indirect", "hemodynamics": "Plates | Arch bars",
+             "summary": "Direct external or internal skeletal fixation; indirect through the denture-bearing area (p519)."},
+            {"name": "Immobilization", "badge": "Weeks", "hemodynamics": "3-4 | 4-6 | 2-3",
+             "summary": "Maxilla 3-4 weeks, mandible 4-6 weeks, condyle 2-3 weeks (p520)."},
+        ],
+    },
+    "trauma_ch30_dental_wiring_arch_bars": {
+        "title": "Wiring and Arch Bar Explorer",
+        "types": [
+            {"name": "Essig and Gilmer", "badge": "Wiring", "hemodynamics": "40 cm | 20 cm",
+             "summary": "Essig: base wires three teeth from the fracture; Gilmer: direct IMF around single teeth (p521-p522)."},
+            {"name": "Risdon", "badge": "Horizontal", "hemodynamics": "25 cm | Second molars",
+             "summary": "Twisted base wire from each second molar, secured to each tooth by interdental wires (p522)."},
+            {"name": "Ivy and Stout", "badge": "Eyelets", "hemodynamics": "Loop x3 | Four quadrants",
+             "summary": "Ivy eyelet embraces two teeth; Stout multiloop uses four posterior quadrants and a solder wire (p522-p524)."},
+            {"name": "Erich arch bar", "badge": "Arch bar", "hemodynamics": "Hooks up (max) | down (mand)",
+             "summary": "Flat malleable bar with hooks, ligated with 26-G wire twisted clockwise; stable across edentulous gaps (p524-p525)."},
+        ],
+    },
+    "trauma_ch30_splints_peralveolar_circumferential_wiring": {
+        "title": "Splint Explorer",
+        "types": [
+            {"name": "Indications", "badge": "Custom splint", "hemodynamics": "Edentulous | Mixed dentition",
+             "summary": "Inadequate wiring, horizontal splinting, edentulous jaws, children, pregnant or mentally challenged patients (p525)."},
+            {"name": "Lateral compression splint", "badge": "Mandible", "hemodynamics": "19-G wire | Self-cure acrylic",
+             "summary": "Cut cast reassembled in occlusion, reinforced acrylic flanges, fixed by interdental or circummandibular wiring (p525-p526)."},
+            {"name": "Gunning splint", "badge": "Edentulous", "hemodynamics": "Bite blocks | Hooks | Grooves",
+             "summary": "Heat cure acrylic with posterior bite blocks, feeding gap, hooks and canine grooves (p527)."},
+            {"name": "Wiring procedures", "badge": "Peralveolar, circumferential", "hemodynamics": "Kelsey-Fry | Obwegeser",
+             "summary": "Peralveolar wire in the canine region; Obwegeser circummandibular wire under GA; cast metal splint rarely used (p527-p528)."},
+        ],
+    },
+    "trauma_ch30_methods_of_fixation_external_internal_suspension": {
+        "title": "Fixation Methods Explorer",
+        "types": [
+            {"name": "No fixation and intraoral", "badge": "Simple", "hemodynamics": "Green stick | Dentoalveolar",
+             "summary": "No fixation for minimal displacement; intraoral fixation for dentoalveolar, unilateral maxilla and body fractures (p528-p529)."},
+            {"name": "External", "badge": "Skull anchored", "hemodynamics": "Head cap | Halo",
+             "summary": "Plaster head cap, head frames and the Halo frame; craniomaxillary and craniomandibular fixation (p529-p530)."},
+            {"name": "Internal suspension", "badge": "Adams, Lesney", "hemodynamics": "Five sites | Zygomatic arch",
+             "summary": "Wires from stable points above the fracture to arch bars; circumzygomatic wiring (p530-p535)."},
+            {"name": "Direct support", "badge": "Orbital floor", "hemodynamics": "Antral pack | Foley",
+             "summary": "Caldwell-Luc antral pack up to two weeks; Foley balloon with 20 mL saline for 1-2 weeks (p535-p536)."},
+        ],
+    },
+    "trauma_ch30_bone_plate_osteosynthesis_miniplates": {
+        "title": "Osteosynthesis Explorer",
+        "types": [
+            {"name": "Indications and precautions", "badge": "Rigid fixation", "hemodynamics": "No IMF | Two screws per side",
+             "summary": "Where IMF is contraindicated or early function is needed; same metal, perpendicular drill, asepsis (p536)."},
+            {"name": "AO compression plate", "badge": "DCP, EDCP", "hemodynamics": "Gap < 0.8 mm | 2.7 mm screw",
+             "summary": "Rigid fixation with compression, primary bone healing in 3-4 weeks, bulky stainless steel (p537)."},
+            {"name": "Champy miniplate", "badge": "Monocortical", "hemodynamics": "Tension side | Ideal lines",
+             "summary": "Michelet 1973, Champy 1975; stability without compression along the line of tension (p537-p539)."},
+            {"name": "Ideal lines and complications", "badge": "Mandible", "hemodynamics": "4.5 mm | 5-15%",
+             "summary": "Subapical plate, angle on the external oblique line, second plate near the lower border; complications 5% to 15% (p539-p540)."},
+        ],
+    },
+})
+
+TRAUMA_COMPARISONS.extend([
+    {
+        "id": "comp_closed_vs_open_reduction_rigid_fixation",
+        "title": "Closed Reduction versus Open Reduction with Rigid Fixation",
+        "table": [
+            ["Stability", "Cannot obtain absolute stability", "Absolute stability, primary bone healing"],
+            ["Jaw function and diet", "Long IMF, liquid diet, poor hygiene", "Early function, normal diet, hygiene after a few days"],
+            ["Healing", "Callus; bridges small gaps", "No callus; no bridging of small defects"],
+        ],
+    },
+    {
+        "id": "comp_ao_plate_vs_champy_miniplate",
+        "title": "AO Compression Plate versus Champy Miniplate",
+        "table": [
+            ["Concept", "Rigid fixation with compression", "Stability without compression, tension side"],
+            ["Screws", "Bicortical, 2.7 mm", "Monocortical, self-tapping"],
+            ["Occlusion", "Cannot be corrected later", "Adjustable as with wires"],
+        ],
+    },
+    {
+        "id": "comp_external_vs_internal_fixation",
+        "title": "External Skeletal Fixation versus Internal Suspension",
+        "table": [
+            ["Apparatus", "Head cap or frame, bars and rods", "Wires only, minimum armamentarium"],
+            ["Scalp injury", "Problematic", "Can be used"],
+            ["Patient interference", "Possible", "Not possible"],
+        ],
+    },
+])
+
+TRAUMA_CHEAT_KEY_POINTS.extend([
+    "Skeletal injuries (Ch 30): Glasgow coma scale E4 M6 V5; CSF rhinorrhea in LeFort II and III with ring test; immobilization maxilla 3-4, mandible 4-6, condyle 2-3 weeks (OMS Reference, p514-p520).",
+    "Fixation (Ch 30): 26-G wire cut on a bevel and prestretched 10%; Erich arch bar hooks up on the maxilla; Halo frame (Crewe 1943); Adams suspension 1943; Lesney 1953; miniplate 2 cm x 0.9 mm x 6 mm (p521-p540).",
+])
+
+TRAUMA_CHEAT_SECTIONS["ch30"] = {
+    "title": "Maxillofacial Skeletal Injuries (Ch 30): Numbers and Rules",
+    "content": """| Item | Exact Value / Fact (`OMS Reference`) |
+|---|---|
+| Glasgow coma scale | Eye opening **4-1**; best motor **6-1**; best verbal **5-1** `[p514]` |
+| Minimum X-rays, mandible | OPG; right and left lateral obliques; PA mandible; Towne's view for condyles `[p517]` |
+| Traction observation | **12-24 hours**; open reduction if occlusion unsatisfactory at **48 hours** `[p519]` |
+| Immobilization | Maxilla **3-4 weeks**; mandible **4-6 weeks**; condyle **2-3 weeks** `[p520]` |
+| Wire | **26-G** stainless steel, **20 cm** (Essig 40 cm, Risdon 25 cm), bevel cut, prestretched **10%** `[p521-p522]` |
+| Arch bar | Erich; hooks **up** on the maxilla, **down** on the mandible; ligature twisted **clockwise** `[p524]` |
+| Lateral compression splint wire | **19-G** `[p526]` |
+| Halo frame | Crewe, **1943** `[p529]` |
+| Adams suspension; Lesney wiring | **1943**; **1953** `[p532, p533-p535]` |
+| Antral pack; balloon | Not more than **2 weeks**; Foley **16 or 18**, **20 mL** saline, **1-2 weeks** `[p535-p536]` |
+| AO plate | Gap under **0.8 mm**; **2.7 mm** screw; healing **3-4 weeks** `[p537]` |
+| Miniplate | **2 cm x 0.9 mm x 6 mm**; Michelet **1973**, Champy **1975**; second plate **4.5 mm** below; complications **5-15%** `[p537-p540]` |
+| Mandibular nerve | **8-10 mm** from lower border; **4-6 mm** from outer cortex `[p538]` |
+| Masticatory forces | **60 DaN** molar; **100 DaN** incisor `[p539]` |""",
+}
