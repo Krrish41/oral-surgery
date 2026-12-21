@@ -542,3 +542,280 @@ TRAUMA_CHEAT_SECTIONS["ch30"] = {
 | Mandibular nerve | **8-10 mm** from lower border; **4-6 mm** from outer cortex `[p538]` |
 | Masticatory forces | **60 DaN** molar; **100 DaN** incisor `[p539]` |""",
 }
+
+# ================================================================ Chapter 31
+def _svg_pillars():
+    body = _t(14, 18, "Pillars of the maxillary skeleton and the sloping cranial base (OMS Reference p543-p545)", 11, "#0f172a", weight="bold")
+    body += '<path d="M120,40 Q220,20 320,40 L340,140 Q330,200 270,210 L170,210 Q110,200 100,140 Z" fill="#fff" stroke="#475569" stroke-width="1.5"/>'
+    for x, lab, col in ((150, "Anterior (canine)", "#b45309"), (215, "Middle (zygomatic)", "#0369a1"), (280, "Posterior (pterygoid)", "#15803d")):
+        body += f'<line x1="{x}" y1="60" x2="{x}" y2="190" stroke="{col}" stroke-width="4"/>'
+    for y, lab in ((60, "Supraorbital rims"), (110, "Infraorbital rims"), (190, "Alveolar process")):
+        body += f'<line x1="110" y1="{y}" x2="330" y2="{y}" stroke="#b91c1c" stroke-width="2.5" stroke-dasharray="6,3"/>'
+    body += _b(370, 30, 256, 34, ["Vertical pillars"], _AMB, 10)
+    for j, s in enumerate(["Anterior: canine alveolus to frontal bone", "Middle: first molar via zygomatic crest to frontal", "Posterior: pterygoid process with palatine pyramid"]):
+        body += _t(374, 82 + j * 15, s, 8.5)
+    body += _b(370, 136, 256, 30, ["Horizontal pillars"], _RED, 10)
+    body += _t(374, 184, "Supraorbital rims with frontal bone, infraorbital rims, alveolar process", 8.5)
+    body += _t(374, 200, "Frontal bone and sphenoid body slope about 45 degrees to the occlusal plane", 8.5)
+    return _svg(640, 226, body, 640)
+
+
+def _svg_classifications():
+    body = _t(14, 18, "Classifications of midface fractures (OMS Reference p547-p551)", 11, "#0f172a", weight="bold")
+    rows = [("LeFort 1901", "I, II, III (cadaver experiments)", _AMB), ("Erich 1942", "Horizontal, pyramidal, transverse; sub- or suprazygomatic; low, mid, high", _BLU),
+            ("Rowe and Williams 1985", "Without or with dentoalveolar part; central and lateral regions", _GRN), ("Marciani 1993", "I/Ia, II/IIa/IIb, III/IIIa/IIIb, IV/IVa/IVb/IVc (cranial base)", _RED)]
+    for i, (a, b, pal) in enumerate(rows):
+        y = 30 + i * 46
+        body += _b(14, y, 170, 36, [a], pal, 9.5)
+        body += _line(184, y + 18, 210, y + 18)
+        body += _b(210, y, 416, 36, [b], pal, 9)
+    body += _t(14, 226, "Dentoalveolar fractures: early reduction, horizontal Erich arch bar or arch wiring, check occlusion before tightening", 8.5)
+    return _svg(640, 238, body, 640)
+
+
+def _svg_lefort():
+    body = _t(14, 18, "LeFort I, II and III (OMS Reference p548-p550)", 11, "#0f172a", weight="bold")
+    for i, (lab, col, d) in enumerate((("LeFort I", "#b45309", "M40,150 L120,150"), ("LeFort II", "#0369a1", "M40,150 L50,100 L80,60 L110,100 L120,150"), ("LeFort III", "#b91c1c", "M30,80 L130,80 M30,80 L40,50 M130,80 L120,50"))):
+        ox = 12 + i * 210
+        body += f'<g transform="translate({ox},24)"><ellipse cx="80" cy="100" rx="62" ry="88" fill="#fff" stroke="#475569" stroke-width="1.5"/><path d="{d}" fill="none" stroke="{col}" stroke-width="3"/></g>'
+        body += _t(ox + 80, 226, lab, 10, col, "middle", "bold")
+    body += _t(14, 244, "I: dentoalveolar segment (cracked cup); II: pyramid (moon face, infraorbital step); III: whole middle third (panda facies, CSF leak)", 8.5)
+    body += _t(14, 258, "Pterygoid laminae: I lower third and upper two-thirds junction; II about midway; III at the base", 8.5)
+    return _svg(640, 270, body, 640)
+
+
+def _svg_zygoma():
+    body = _t(14, 18, "Zygoma, its four sutures and Rowe's axes (OMS Reference p551-p553)", 11, "#0f172a", weight="bold")
+    body += '<path d="M130,40 L170,100 L240,120 L170,140 L130,200 L90,140 L20,120 L90,100 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>'
+    body += _t(130, 36, "Frontal process (zygomaticofrontal suture)", 8, "#334155", "middle") + _t(246, 124, "Temporal process", 8, "#334155")
+    body += _t(130, 214, "Buttress (zygomaticomaxillary)", 8, "#334155", "middle") + _t(14, 114, "Orbital rim", 8, "#334155")
+    body += '<line x1="130" y1="40" x2="130" y2="200" stroke="#b91c1c" stroke-dasharray="4,3"/><line x1="20" y1="120" x2="240" y2="120" stroke="#0369a1" stroke-dasharray="4,3"/>'
+    body += _t(134, 70, "vertical axis", 8, "#b91c1c") + _t(180, 116, "longitudinal axis", 8, "#0369a1")
+    body += _b(330, 30, 296, 30, ["Manson (1990)"], _SLT, 10)
+    for j, (a, b) in enumerate((("Low-energy 18%", "incomplete, no reduction"), ("Medium-energy 77%", "ORIF, eyelid and intraoral incisions"), ("High-energy 5%", "comminuted, coronal exposure"))):
+        body += _t(334, 82 + j * 18, a + ": " + b, 9)
+    body += _t(334, 150, "Four sutures: zygomaticotemporal, zygomaticomaxillary,", 8.5) + _t(334, 164, "frontozygomatic, zygomaticosphenoid (tetrapod)", 8.5)
+    body += _t(334, 184, "Best view: occipitomental", 8.5)
+    return _svg(640, 224, body, 640)
+
+
+def _svg_ocular_level():
+    body = _t(14, 18, "Ocular level, Lockwood's ligament and diplopia tests (OMS Reference p546, p557-p558)", 11, "#0f172a", weight="bold")
+    body += '<circle cx="130" cy="110" r="70" fill="#fff" stroke="#475569" stroke-width="1.6"/><circle cx="130" cy="110" r="24" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6"/>'
+    body += '<line x1="60" y1="110" x2="200" y2="110" stroke="#b45309" stroke-width="2.5"/>'
+    body += _t(40, 112, "lacrimal bone", 8, "#334155", "end") + _t(204, 112, "Whitnall's tubercle", 8, "#334155")
+    body += _t(130, 54, "Fracture above the tubercle: eye level altered, diplopia, hooding", 8.5, "#b91c1c", "middle")
+    body += _t(130, 196, "Fracture below the tubercle: zygoma down, eye level unchanged", 8.5, "#15803d", "middle")
+    body += _b(330, 30, 296, 40, ["Monocular", "one eye: detached lens or globe injury"], _RED, 9)
+    body += _b(330, 80, 296, 40, ["Binocular (10-40%)", "edema, entrapment, fat herniation, nerve injury"], _AMB, 9)
+    body += _b(330, 130, 296, 40, ["Forced duction", "inferior rectus tendon gripped; cannot rotate up = entrapment"], _BLU, 8.5)
+    body += _b(330, 180, 296, 40, ["Hess chart (1 m, red-green)", "alternate days; edema 5-7 days; permanent 3-15%"], _GRN, 8.5)
+    return _svg(640, 232, body, 640)
+
+
+def _svg_enophthalmos():
+    body = _t(14, 18, "Enophthalmos and retrobulbar hemorrhage (OMS Reference p558-p560)", 11, "#0f172a", weight="bold")
+    body += _b(14, 30, 190, 30, ["Causes of enophthalmos"], _AMB, 10)
+    for j, s in enumerate(["Orbital content volume loss (herniation)", "Increased bony orbit volume", "Loss of ligament support", "Fibrosis, scar contraction, fat atrophy"]):
+        body += _t(18, 80 + j * 16, s, 8.5)
+    body += _b(230, 30, 190, 30, ["Management"], _GRN, 10)
+    for j, s in enumerate(["Early surgery (secondary is hard)", "Space-occupying material behind the globe:", "glass beads, silicone, hydroxyapatite, Teflon", "Cartilage grafts more popular"]):
+        body += _t(234, 80 + j * 16, s, 8.5)
+    body += _b(446, 30, 180, 30, ["Retrobulbar hemorrhage"], _RED, 10)
+    for j, s in enumerate(["Proptosis, swelling, pain, dilated pupil", "Ice, sedative, bed rest, IV mannitol", "Dexamethasone 3 mg/kg every 6 h"]):
+        body += _t(450, 80 + j * 16, s, 8.5)
+    body += _t(14, 160, "Permanent blindness: retinal artery or optic nerve damage. Features of enophthalmos: more hooding, less anterior projection from above.", 8.5)
+    return _svg(640, 176, body, 640)
+
+
+TRAUMA_SCHEMATICS.update({
+    "trauma_ch31_midface_applied_surgical_anatomy": _svg_pillars(),
+    "trauma_ch31_classification_of_midface_fractures": _svg_classifications(),
+    "trauma_ch31_lefort_fractures_signs": _svg_lefort(),
+    "trauma_ch31_zygomatic_complex_fractures": _svg_zygoma(),
+    "trauma_ch31_diplopia_forced_duction_hess": _svg_ocular_level(),
+    "trauma_ch31_enophthalmos_blindness_retrobulbar_hemorrhage": _svg_enophthalmos(),
+})
+
+TRAUMA_FLASHCARDS.update({
+    "trauma_ch31_midface_applied_surgical_anatomy": _fc([
+        ("Bones of the middle third?", "Eight paired (maxillae, palatines, zygomatic, temporal processes, nasal, lacrimal, inferior conchae, pterygoid plates) and two unpaired (ethmoid, vomer) (OMS Reference [p542])."),
+        ("Matchbox analogy?", "Midface cushions the cranium; fracture dissipates force and protects brain and spinal cord (OMS Reference [p543])."),
+        ("Inclined plane?", "Frontal bone and sphenoid body slope about 45 degrees to the occlusal plane; downward displacement gives gagging and open bite (OMS Reference [p543])."),
+        ("Vertical pillars?", "Anterior canine, middle zygomatic, posterior pterygoid (OMS Reference [p545])."),
+        ("Horizontal pillars?", "Supraorbital rims with frontal bone, infraorbital rims, alveolar process (OMS Reference [p545])."),
+        ("Life-threatening bleed?", "Third part of the maxillary artery or greater palatine branch; postnasal pack for 24 hours (OMS Reference [p545])."),
+    ]),
+    "trauma_ch31_classification_of_midface_fractures": _fc([
+        ("Who described the fracture lines?", "Rene LeFort, 1901, on cadaver heads (OMS Reference [p547])."),
+        ("Erich 1942?", "Horizontal, pyramidal, transverse; subzygomatic or suprazygomatic; low, mid, high (OMS Reference [p547])."),
+        ("Rowe and Williams 1985?", "Fractures not involving or involving the dentoalveolar component; central and lateral regions (OMS Reference [p548, p551])."),
+        ("Marciani 1993?", "LeFort I/Ia, II/IIa/IIb, III/IIIa/IIIb and IV/IVa/IVb/IVc with cranial base fracture (OMS Reference [p551])."),
+        ("Dentoalveolar fracture treatment?", "Early reduction, horizontal Erich arch bar or arch wiring, occlusion checked before tightening (OMS Reference [p551])."),
+    ]),
+    "trauma_ch31_lefort_fractures_signs": _fc([
+        ("LeFort I synonyms?", "Low-level, subzygomatic, horizontal, Guerin, floating fracture (OMS Reference [p548])."),
+        ("LeFort I sign?", "Mobile dentoalveolar portion; cracked cup percussion note (OMS Reference [p548])."),
+        ("LeFort II?", "Pyramidal; anterior force; moon face, black eye, medial subconjunctival hemorrhage, flat nasal bridge (OMS Reference [p548-p549])."),
+        ("LeFort III?", "Transverse, high-level craniofacial disjunction; panda facies, raccoon eyes, dish face, CSF rhinorrhea, whole middle third mobile (OMS Reference [p549-p550])."),
+        ("Pterygoid lamina levels?", "I lower third and upper two-thirds junction; II about midway; III at the base (OMS Reference [p548-p550])."),
+        ("Midline separation?", "Palatine suture weakness with high-level impact; zygomatic fractures accompany it (OMS Reference [p550])."),
+    ]),
+    "trauma_ch31_zygomatic_complex_fractures": _fc([
+        ("Why tetrapod?", "Four sutures disrupted: zygomaticotemporal, zygomaticomaxillary, frontozygomatic, zygomaticosphenoid (OMS Reference [p551])."),
+        ("Manson classes?", "Low-energy 18%, medium-energy 77%, high-energy 5% (OMS Reference [p553-p554])."),
+        ("Rowe 1985?", "A stable no intervention; B unstable reduction and fixation; C stable reduction only (OMS Reference [p553])."),
+        ("Zing 1992?", "A isolated component; B classical tetrapod; C multifragment (OMS Reference [p555])."),
+        ("Ogata 2013?", "Shear versus greenstick at ZF; lateral versus medial infraorbital rotation; shear needs two-point or more fixation (OMS Reference [p555])."),
+        ("Best view?", "Occipitomental (OMS Reference [p556])."),
+    ]),
+    "trauma_ch31_diplopia_forced_duction_hess": _fc([
+        ("Monocular diplopia?", "Double vision with one eye: detached lens or globe injury; ophthalmologist immediately (OMS Reference [p556])."),
+        ("Binocular incidence?", "10-40% of zygomatic injuries (OMS Reference [p556])."),
+        ("Fracture above Whitnall's tubercle?", "Optical axis altered and diplopia; below it the eye level is unchanged (OMS Reference [p557])."),
+        ("Hess chart?", "Patient 1 m from a screen, red-green goggles, charted on alternate days (OMS Reference [p557-p558])."),
+        ("Edema diplopia duration?", "Resolves in 5-7 days; permanent diplopia in 3-15% (OMS Reference [p557])."),
+        ("Forced duction test?", "Grasp the inferior rectus tendon via the inferior fornix; cannot rotate the globe superiorly means entrapment (OMS Reference [p558])."),
+    ]),
+    "trauma_ch31_enophthalmos_blindness_retrobulbar_hemorrhage": _fc([
+        ("Enophthalmos?", "Inward sinking of the eye (OMS Reference [p558])."),
+        ("Causes?", "Loss of orbital content volume, enlarged bony orbit, lost ligament support, fibrosis and fat atrophy (OMS Reference [p558])."),
+        ("Features?", "Accentuated upper lid hooding, reduced anterior globe projection from above (OMS Reference [p559])."),
+        ("Correction?", "Early surgery with a space-occupying material or cartilage graft (OMS Reference [p559-p560])."),
+        ("Retrobulbar hemorrhage treatment?", "Ice, sedative, bed rest, IV mannitol, dexamethasone 3 mg/kg every 6 hours (OMS Reference [p560])."),
+        ("Permanent blindness?", "Retinal artery or optic nerve damage (OMS Reference [p560])."),
+    ]),
+})
+
+TRAUMA_PRESETS.update({
+    "trauma_ch31_midface_applied_surgical_anatomy": {
+        "title": "Midface Anatomy Explorer",
+        "types": [
+            {"name": "Boundaries and bones", "badge": "10 bones", "hemodynamics": "Eight paired | Two unpaired",
+             "summary": "Bounded by the zygomaticofrontal sutures above, the occlusal plane below and the sphenoethmoidal junction behind (p542)."},
+            {"name": "Physical characteristics", "badge": "Matchbox", "hemodynamics": "Cushion | 45 degree slope",
+             "summary": "Comminution, dish face, downward displacement with gagging and open bite, protection of the brain (p543)."},
+            {"name": "Pillars", "badge": "Six", "hemodynamics": "Canine | Zygomatic | Pterygoid",
+             "summary": "Three vertical pillars braced by the orbital rims and arch; horizontal pillars of the supraorbital rims, infraorbital rims, alveolus (p545)."},
+            {"name": "Nerves and vessels", "badge": "V2, maxillary artery", "hemodynamics": "Infraorbital | Greater palatine",
+             "summary": "Infraorbital nerve injury recovers in up to 2 years; maxillary artery bleeding needs a postnasal pack for 24 hours (p545-p546)."},
+        ],
+    },
+    "trauma_ch31_classification_of_midface_fractures": {
+        "title": "Midface Classification Explorer",
+        "types": [
+            {"name": "LeFort and Erich", "badge": "1901, 1942", "hemodynamics": "I II III | Horizontal Pyramidal Transverse",
+             "summary": "Cadaver-based three groups; Erich by direction, zygomatic relation and level (p547)."},
+            {"name": "Rowe and Williams", "badge": "1985", "hemodynamics": "Central | Lateral | Dentoalveolar",
+             "summary": "Fractures without or with the teeth and alveolus, by region (p548, p551)."},
+            {"name": "Marciani", "badge": "1993", "hemodynamics": "I to IV | a b c",
+             "summary": "Adds nasal, NOE and cranial base components; LeFort IV with IVa, IVb, IVc (p551)."},
+            {"name": "Dentoalveolar fractures", "badge": "Early reduction", "hemodynamics": "Arch bar | Occlusion",
+             "summary": "Block of alveolus with two or more teeth, usually palatally driven; horizontal arch bar or wiring (p551)."},
+        ],
+    },
+    "trauma_ch31_lefort_fractures_signs": {
+        "title": "LeFort Fracture Explorer",
+        "types": [
+            {"name": "LeFort I", "badge": "Floating", "hemodynamics": "Mobile tooth segment | Cracked cup",
+             "summary": "Dentoalveolar segment fractured above the apices; slight edema, vestibular ecchymosis, open bite (p548)."},
+            {"name": "LeFort II", "badge": "Pyramidal", "hemodynamics": "Moon face | Infraorbital step",
+             "summary": "Anterior force; black eye, medial subconjunctival hemorrhage, flat nose, CSF leak possible (p548-p549)."},
+            {"name": "LeFort III", "badge": "Craniofacial disjunction", "hemodynamics": "Panda facies | CSF rhinorrhea",
+             "summary": "Whole middle third detached; raccoon eyes, dish face, frontozygomatic separation (p549-p550)."},
+            {"name": "Midline separation", "badge": "Palatal split", "hemodynamics": "Palatine suture",
+             "summary": "High-level impact; zygomatic fractures follow (p550)."},
+        ],
+    },
+    "trauma_ch31_zygomatic_complex_fractures": {
+        "title": "Zygomatic Complex Explorer",
+        "types": [
+            {"name": "Anatomy and axes", "badge": "Tetrapod", "hemodynamics": "Four sutures | Two axes",
+             "summary": "Four-pointed star articulating with frontal, sphenoid, maxillary and temporal bones; Rowe's vertical and longitudinal axes (p551-p552)."},
+            {"name": "Rowe classifications", "badge": "1968, 1985", "hemodynamics": "Types I to VIII | Groups A B C",
+             "summary": "Type I no displacement to VIII comminuted; modified into stable and unstable groups (p552-p553)."},
+            {"name": "Manson", "badge": "1990", "hemodynamics": "18% | 77% | 5%",
+             "summary": "Low, medium and high energy fractures with surgical approach (p553-p554)."},
+            {"name": "Zing and Ogata", "badge": "1992, 2013", "hemodynamics": "A B C | Shear, greenstick",
+             "summary": "Zing by component and fragments; Ogata by zygomaticofrontal status and infraorbital rotation (p555)."},
+        ],
+    },
+    "trauma_ch31_diplopia_forced_duction_hess": {
+        "title": "Diplopia Explorer",
+        "types": [
+            {"name": "Types", "badge": "Mono, binocular", "hemodynamics": "10-40% binocular",
+             "summary": "Monocular: detached lens or globe injury; binocular: muscle, fat, orbital shape or nerve causes (p556)."},
+            {"name": "Ocular level", "badge": "Lockwood", "hemodynamics": "Whitnall's tubercle",
+             "summary": "Fractures above the tubercle alter the optical axis; below it the globe level is unchanged (p557)."},
+            {"name": "Eye movement and Hess", "badge": "Nine positions", "hemodynamics": "Alternate days | 1 metre",
+             "summary": "Nine gaze positions and Hess chart; edema resolves in 5-7 days, permanent in 3-15% (p557-p558)."},
+            {"name": "Forced duction", "badge": "Entrapment test", "hemodynamics": "Inferior rectus tendon",
+             "summary": "Inability to rotate the globe superiorly signifies entrapment in the orbital floor (p558)."},
+        ],
+    },
+    "trauma_ch31_enophthalmos_blindness_retrobulbar_hemorrhage": {
+        "title": "Enophthalmos and Blindness Explorer",
+        "types": [
+            {"name": "Enophthalmos causes", "badge": "Five", "hemodynamics": "Volume | Ligament | Fibrosis",
+             "summary": "Loss of orbital contents, enlarged bony orbit, lost ligament support, fibrosis and fat atrophy (p558)."},
+            {"name": "Features and treatment", "badge": "Early surgery", "hemodynamics": "Hooding | Graft",
+             "summary": "Hooding and reduced projection; space-occupying material or cartilage graft (p559-p560)."},
+            {"name": "Retrobulbar hemorrhage", "badge": "Temporary blindness", "hemodynamics": "Proptosis | Mannitol | Dexamethasone",
+             "summary": "Ice, sedative, bed rest, IV mannitol, dexamethasone 3 mg/kg every 6 hours (p560)."},
+            {"name": "Permanent blindness", "badge": "Nerve", "hemodynamics": "Retinal artery | Optic nerve",
+             "summary": "Retinal artery or optic nerve damage (p560)."},
+        ],
+    },
+})
+
+TRAUMA_COMPARISONS.extend([
+    {
+        "id": "comp_lefort_i_ii_iii",
+        "title": "LeFort I versus II versus III",
+        "table": [
+            ["Detached part", "Dentoalveolar segment", "Pyramidal block", "Whole middle third"],
+            ["Force", "Over a wide area above the teeth", "Anterior, glabella to alveolar margin", "Lateral at orbital level"],
+            ["Face", "Slight edema", "Moon face, black eye, flat nose", "Panda facies, raccoon eyes, dish face"],
+        ],
+    },
+    {
+        "id": "comp_manson_zygomatic_energy",
+        "title": "Manson Low, Medium and High Energy Zygomatic Fractures",
+        "table": [
+            ["Frequency", "18%", "77%", "5%"],
+            ["Treatment", "No reduction", "ORIF via eyelid and intraoral incisions", "Coronal exposure"],
+        ],
+    },
+    {
+        "id": "comp_monocular_binocular_diplopia",
+        "title": "Monocular versus Binocular Diplopia",
+        "table": [
+            ["Test", "One eye closed", "Both eyes open"],
+            ["Cause", "Detached lens or globe injury", "Muscle, fat, orbital shape or nerve causes"],
+        ],
+    },
+])
+
+TRAUMA_CHEAT_KEY_POINTS.extend([
+    "Midface (Ch 31): three vertical pillars (canine, zygomatic, pterygoid); LeFort I/II/III pterygoid levels; Manson 18/77/5%; binocular diplopia 10-40%; dexamethasone 3 mg/kg every 6 hours for retrobulbar hemorrhage (OMS Reference, p542-p560).",
+])
+
+TRAUMA_CHEAT_SECTIONS["ch31"] = {
+    "title": "Midface Fractures (Ch 31): Numbers and Rules",
+    "content": """| Item | Exact Value / Fact (`OMS Reference`) |
+|---|---|
+| Cranial base slope | About **45 degrees** to the occlusal plane `[p543]` |
+| Postnasal pack for maxillary artery bleeding | **24 hours** `[p545]` |
+| Infraorbital nerve recovery | Up to **2 years** `[p546]` |
+| LeFort I pterygoid lamina | Junction of **lower third and upper two-thirds** `[p548]` |
+| LeFort II pterygoid lamina | About **midway** from the base `[p549]` |
+| LeFort III | Pterygoid laminae at the **base**; panda facies within **24-48 hours** `[p550]` |
+| Marciani modification | **1993**; LeFort IV with cranial base `[p551]` |
+| Rowe and Killey | **1968**, types I to VIII; Rowe modified **1985** groups A, B, C `[p552-p553]` |
+| Manson (1990) | Low **18%**; medium **77%**; high **5%** `[p553-p554]` |
+| Zing (1992); Ogata (2013) | Types A, B, C; shear versus greenstick `[p555]` |
+| Best zygomatic view | **Occipitomental** `[p556]` |
+| Binocular diplopia | **10-40%** of zygomatic injuries; edema resolves in **5-7 days**; permanent **3-15%** `[p556-p557]` |
+| Hess test | **1 metre**, red-green goggles `[p558]` |
+| Retrobulbar hemorrhage | Dexamethasone **3 mg/kg every 6 hours**, IV mannitol `[p560]` |""",
+}

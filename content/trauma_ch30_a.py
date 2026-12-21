@@ -48,6 +48,7 @@ TOPICS = [
                 "content": """> Because of the complex bony structure of the maxillofacial region, any treatment for the extensive injury is quite challenging. Proper attention should be paid towards the restoration of function as well as esthetics. (`OMS Reference` [p513])
 
 **The facial skeleton is divided into three parts** `[p513]`:
+
 1. **Upper third**: formed by the frontal bone.
 2. **Middle third**: from the frontal bone to the level of the upper teeth, or the upper alveolus if the patient is edentulous.
 3. **Lower third**: the mandible.
@@ -86,6 +87,7 @@ Injuries vary from a **simple crack to major fractures of the entire facial skel
 | **Best verbal response (V)** | 5 appropriate and oriented; 4 confused conversation; 3 inappropriate words; 2 incomprehensible sounds; 1 no sounds |
 
 **Level of consciousness** `[p514]`:
+
 1. Fully conscious.
 2. **Drowsy** patient with disorientation, but responds rationally to spoken questions.
 3. **Semiconscious** patient, responding irrationally to spoken questions.
@@ -103,6 +105,7 @@ The degree and duration of loss of consciousness is an important indication of t
                 "content": """**Trauma team** `[p514]`: general, cardiothoracic, vascular, orthopedic surgeons, neurosurgeon, anesthesiologist, ophthalmologist, urologists, ENT surgeons, plastic surgeons, maxillofacial surgeons and paramedical staff.
 
 The complete record of the detailed examination of maxillofacial injuries, **preserved for evidence in medicolegal cases**, has these steps `[p514]`:
+
 1. History of the injury to the patient.
 2. General condition on admission.
 3. Extraoral examination.
@@ -236,12 +239,14 @@ Also ask `[p515]`: drug allergy, bleeding disorders, pre-existing systemic bone 
                 "content": """**Preparation** `[p515]`: wash the face gently with warm saline or water; clean dried blood clots or scabs with cotton wool swabs; irrigate the oral cavity thoroughly; mouthwashes may be used. Evaluate the facial area in an **organised and sequential fashion**.
 
 **Inspection reveals** `[p515]`:
+
 - **Edema, ecchymosis and deformity**; associated soft tissue injuries, with **length, breadth and depth of the wound measured and written**.
 - **Bleeding or cerebrospinal fluid leak** from nose and ear.
 - **Periorbital edema, ecchymosis, subconjunctival hemorrhage**.
 - **Bruises behind the ear, Battle's sign, suggest a skull fracture**.
 
 **Neurological assessment** `[p515]`: evaluate all cranial nerves.
+
 - **Vision, ocular level, extraocular movements, pupillary reaction to light**. Visual or pupillary changes may suggest **intracranial (cranial nerves II, III, IV and VI) or orbital trauma**. Abnormal ocular movements may indicate central neurologic problems or **mechanical obstruction of the eye muscles by fractures around the orbit**.
 - If the eyes are closed by edema, **gently separate the eyelids**. Test vision in each eye; ask the patient to follow the finger without moving the head and report **diplopia**; note **pupil size** and the **light reflex**; confirm the extent of **subconjunctival ecchymosis**.
 - **VII**: motor function of facial muscles. **V**: muscles of mastication and sensation of the face.
@@ -252,6 +257,7 @@ Also ask `[p515]`: drug allergy, bleeding disorders, pre-existing systemic bone 
             {
                 "title": "3. Extraoral Palpation",
                 "content": """(`OMS Reference` [p515-p517])
+
 - Start with **both hands simultaneously on each half of the external face**, gentle but firm pressure, comparing the normal side with the abnormal (Figs 30.1A to H).
 - Begin at the **back of the head**: explore the cranium for wounds and bony injuries; run the fingers over the **forehead** for depression; keep the fingers in the **midline** and go sideways over the **supraorbital rims, infraorbital rims, zygomatic bones and arch**. Note **tenderness, step deformities, abnormal mobility**.
 - **Nasal bridge**: palpate from the top to the nasal tip in the centre, then sideways; note any **crackling**.
@@ -280,11 +286,13 @@ Also ask `[p515]`: drug allergy, bleeding disorders, pre-existing systemic bone 
             {
                 "title": "5. Intraoral Examination",
                 "content": """**Intraoral inspection** `[p517]`:
+
 - Restriction of oral opening, **gagging of the occlusion**, lacerations, ecchymosis, damage to teeth and/or alveolus.
 - Blood clots with **foetid odor**; buccal and lingual sulci for wound, ecchymosis or **sublingual hematoma**.
 - Loose teeth, grossly disturbed alignment; **check occlusion**; any **break or step deformity in the dental arches**; palatal mucosa for tear or bleeding.
 
 **Intraoral palpation** `[p517]`:
+
 - Buccal and lingual sulci for **tenderness, alteration in contour, crepitus, tooth mobility**.
 - Palpate the mandible **bimanually** to elicit **abnormal mobility**.
 - **Maxillary mobility**: stabilise the head with pressure over the **forehead** with one hand; with the **thumb and forefinger** of the other hand grasp the maxilla and apply firm pressure. **"Rock" the maxillary alveolar segments** to detect alveolar fractures or a split in the palate."""
@@ -403,6 +411,7 @@ The **occlusal view** for mandible or maxilla and **intraoral periapical views**
                 "content": """> A fracture may be defined as a sudden break in the continuity of bone and it may be complete or incomplete. (`OMS Reference` [p517])
 
 **Principal factors** `[p517]`:
+
 1. The **dynamic factor** (blow or impact): characterised by the intensity of the blow and its direction. **Light blow**: simple or incomplete fracture. **Heavy impact**: compound, comminuted fractures with displacement. **Direction** decides the location of the fracture.
 2. The **static or stationary factor (jaw)**, physiological age: in **younger children** the bone is resilient and trauma may lead to **incomplete fracture**; in **athletes** heavily calcified bones resist trauma to some extent. Physical condition, predisposing causes, **anatomical weakness** and **muscle pull** on the fragments are important considerations."""
             },
@@ -439,6 +448,7 @@ The general classification discussed under mandibular fractures applies to any j
 **Reduction by manipulation** `[p518]`: when fragments are adequately mobile **without much overriding or impaction** and the patient comes immediately (**fresh fractures**), digital or hand manipulation is used. Specially designed instruments grasp the fragments (**disimpaction forceps, bone-holding forceps**). Done under **LA with sedation or GA** (Figs 30.2A and B).
 
 **Reduction by traction** `[p518-p519]`: **intraoral** and **extraoral** methods.
+
 - **Intraoral traction**: prefabricated **arch bars** attached to the maxillary and mandibular dental arches by **interdental wiring**; fragments are subjected to **gradual elastic traction** by elastics from upper to lower arch bars in a definite manner and direction depending on the fracture line (Figs 30.3A and B).
 - **Extraoral traction**: anchorage from the **intact skull**; various **head gears** connected to the arch bars by elastics and wires.
 - The patient is encouraged to **open and close slowly** so the elastic traction functions, and kept on **analgesics** for smooth traction.
@@ -495,6 +505,7 @@ The general classification discussed under mandibular fractures applies to any j
             {
                 "title": "7. Fixation and Immobilization",
                 "content": """**Fixation** `[p519]`: after reduction, the fragments are fixed in their normal anatomical relationship to prevent displacement; devices may be internal or external.
+
 - **Direct skeletal fixation**: (i) **direct external skeletal fixation**: device outside the tissues but inserted into the bone percutaneously (**bone clamps or pin fixation**); (ii) **direct internal skeletal fixation**: devices totally enclosed within the tissues uniting bone ends by direct approximation (**transosseous or intraosseous wiring, bone plating system**).
 - **Indirect skeletal fixation**: control of fragments via the **denture-bearing area**, by **arch bars and IML**, or a **gunning splint** if edentulous; extraoral or intraoral.
 

@@ -627,18 +627,132 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
-    "title": "Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 17,
-    "readingTime": "17 min read",
+    "id": "applied-and-surgical-anatomy-of-the-middle-third-of-the-face-boundaries-pillars-nerves-vessels-and-orbit",
+    "title": "Applied and Surgical Anatomy of the Middle Third of the Face: Boundaries, Pillars, Nerves, Vessels and Orbit",
+    "category": "Maxillofacial Trauma",
+    "readMinutes": 12,
+    "readingTime": "12 min read",
     "portal": "omfs",
     "portalName": "Oral and Maxillofacial Surgery Pro",
     "paper": "Year IV \u00b7 OMFS",
     "chapter": 34,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/applied-and-surgical-anatomy-of-the-middle-third-of-the-face-boundaries-pillars-nerves-vessels-and-orbit",
+    "order": 34,
+    "tags": [
+      "Maxillofacial Trauma",
+      "omfs",
+      "applied-and-surgical-anatomy-of-the-middle-third-of-the-face-boundaries-pillars-nerves-vessels-and-orbit"
+    ]
+  },
+  {
+    "id": "classification-of-midfacial-fractures-lefort-erich-rowe-and-williams-marciani-modification-and-dentoalveolar-fractures",
+    "title": "Classification of Midfacial Fractures: LeFort, Erich, Rowe and Williams, Marciani Modification and Dentoalveolar Fractures",
+    "category": "Maxillofacial Trauma",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 35,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/classification-of-midfacial-fractures-lefort-erich-rowe-and-williams-marciani-modification-and-dentoalveolar-fractures",
+    "order": 35,
+    "tags": [
+      "Maxillofacial Trauma",
+      "omfs",
+      "classification-of-midfacial-fractures-lefort-erich-rowe-and-williams-marciani-modification-and-dentoalveolar-fractures"
+    ]
+  },
+  {
+    "id": "lefort-i-ii-and-iii-fractures-and-midline-separation-of-the-maxilla-fracture-lines-and-clinical-signs",
+    "title": "LeFort I, II and III Fractures and Midline Separation of the Maxilla: Fracture Lines and Clinical Signs",
+    "category": "Maxillofacial Trauma",
+    "readMinutes": 9,
+    "readingTime": "9 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 36,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/lefort-i-ii-and-iii-fractures-and-midline-separation-of-the-maxilla-fracture-lines-and-clinical-signs",
+    "order": 36,
+    "tags": [
+      "Maxillofacial Trauma",
+      "omfs",
+      "lefort-i-ii-and-iii-fractures-and-midline-separation-of-the-maxilla-fracture-lines-and-clinical-signs"
+    ]
+  },
+  {
+    "id": "fractures-of-the-zygomatic-complex-applied-anatomy-displacement-classifications-rowe-manson-zing-ogata-and-signs",
+    "title": "Fractures of the Zygomatic Complex: Applied Anatomy, Displacement, Classifications (Rowe, Manson, Zing, Ogata) and Signs",
+    "category": "Maxillofacial Trauma",
+    "readMinutes": 10,
+    "readingTime": "10 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 37,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/fractures-of-the-zygomatic-complex-applied-anatomy-displacement-classifications-rowe-manson-zing-ogata-and-signs",
+    "order": 37,
+    "tags": [
+      "Maxillofacial Trauma",
+      "omfs",
+      "fractures-of-the-zygomatic-complex-applied-anatomy-displacement-classifications-rowe-manson-zing-ogata-and-signs"
+    ]
+  },
+  {
+    "id": "diplopia-in-midface-and-zygomatic-fractures-types-causes-ocular-level-forced-duction-test-and-hess-chart",
+    "title": "Diplopia in Midface and Zygomatic Fractures: Types, Causes, Ocular Level, Forced Duction Test and Hess Chart",
+    "category": "Maxillofacial Trauma",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 38,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/diplopia-in-midface-and-zygomatic-fractures-types-causes-ocular-level-forced-duction-test-and-hess-chart",
+    "order": 38,
+    "tags": [
+      "Maxillofacial Trauma",
+      "omfs",
+      "diplopia-in-midface-and-zygomatic-fractures-types-causes-ocular-level-forced-duction-test-and-hess-chart"
+    ]
+  },
+  {
+    "id": "enophthalmos-blindness-and-retrobulbar-hemorrhage-in-midface-fractures",
+    "title": "Enophthalmos, Blindness and Retrobulbar Hemorrhage in Midface Fractures",
+    "category": "Maxillofacial Trauma",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 39,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/enophthalmos-blindness-and-retrobulbar-hemorrhage-in-midface-fractures",
+    "order": 39,
+    "tags": [
+      "Maxillofacial Trauma",
+      "omfs",
+      "enophthalmos-blindness-and-retrobulbar-hemorrhage-in-midface-fractures"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
+    "title": "Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 18,
+    "readingTime": "18 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 40,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/oral-surgery/#/topic/rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
-    "order": 34,
+    "order": 40,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "omfs",

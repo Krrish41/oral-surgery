@@ -49,6 +49,7 @@ TOPICS = [
                 "content": """**Different types of dental wiring techniques** `[p521]`: Essig's wiring; Gilmer's wiring; Risdon's wiring; Ivy eyelet wiring; Col. Stout's multiloop wiring (Figs 30.4 to 30.8).
 
 **Armamentarium for wiring** `[p521]`:
+
 - **Presterilized 26-G stainless steel wire** spool, or wires cut into **20 cm** lengths. Wires are always **cut on a bevel**, so the bevel acts as a needle point to pass through the interdental areas.
 - Wires should be **prestretched about 10%** to prevent loosening after fixing to the teeth.
 - **Two needle holders or wire holders**.
@@ -57,11 +58,13 @@ TOPICS = [
             {
                 "title": "3. Essig's Wiring",
                 "content": """(`OMS Reference` [p521])
+
 - Stabilises **dentoalveolar fractures** in individual dental arches; also an **anchoring device for IMF**; **luxated teeth** can also be stabilised (Fig. 30.4).
 - **Requirement**: sufficient number of teeth on either side of the fracture line for anchorage.
 - **Wire**: **40 cm long, 26-G, prestretched**.
 
 **Steps:**
+
 1. Push luxated teeth back into their sockets; choose the stabilization area **at least three teeth away from the fracture line**.
 2. Pass the wire around the necks of the chosen teeth: one end goes buccal to lingual and the other lingual to buccal in each interdental space.
 3. Stretch the buccal end to brace the buccal side of the necks of the teeth near the fracture line, and on the opposite side again leave **at least three teeth** from the fracture line.
@@ -72,11 +75,13 @@ TOPICS = [
             {
                 "title": "4. Gilmer's Wiring",
                 "content": """(`OMS Reference` [p521-p522])
+
 - A **direct wiring method of IMF** between maxillary and mandibular teeth (Fig. 30.5); the **most common, simple and practical** method; secures the teeth and stabilises the jaw.
 - Choose **a few firm teeth in each jaw**; **at least one tooth anterior and one posterior to the fracture** must be available; best to involve multiple teeth to lessen the strain on any individual tooth. **Do not apply wire to a tooth directly adjacent to the fracture.**
 - **Wire**: **20 cm, 26-G stainless steel**.
 
 **Steps:**
+
 1. Pass the wire around the neck of the chosen tooth; bring **both ends out on the buccal surface** and twist manually, keeping the twists **close to the tooth**.
 2. Complete the twisting by grasping both ends with a wire holder, **maintaining lateral traction while twisting** to avoid wire breakage.
 3. Choose a couple of teeth in each arch and **leave the twisted wires long, clamped**.
@@ -88,10 +93,12 @@ TOPICS = [
             {
                 "title": "5. Risdon's Wiring",
                 "content": """(`OMS Reference` [p522])
+
 - A commonly used method of **horizontal wire fixation**; certain fractures are treated adequately by this method alone; some need additional stabilization.
 - **Second molars** on either side are usually chosen for anchorage; **26-G, 25 cm** wire.
 
 **Steps:**
+
 1. Pass the wire around the neck of the second molar on each side; bring both ends out buccally and **twist the ends together for their entire length** to form a strong **base wire** from each second molar towards the midline.
 2. Grasp and **cross the two twisted base wires at the midline** with a wire holder; do the final twisting adapting the base wires to the necks of the teeth on the buccal side; cut excess and tuck the ends in the interdental space.
 3. Secure the base wire to each tooth with **additional interdental wires**: a small wire passes from the distal surface of the tooth **below the base wire** to the lingual side and returns on the buccal surface from the mesial interdental space **above the base wire**; the two ends are twisted, cut and finished in the interdental space.
@@ -102,10 +109,12 @@ This horizontal wiring offers **strong fixation** (Fig. 30.6)."""
             {
                 "title": "6. Ivy Eyelet Wiring",
                 "content": """(`OMS Reference` [p522-p523])
+
 - The Ivy loop **embraces two adjacent teeth**; **26-G stainless steel wire cut in 20 cm lengths**.
 - A loop is formed in the centre of the wire around the **beak of a towel clip or the shank of a dental bur** and **twisted thrice** with the two tail ends. Loops can be **preformed and stored in cold sterilizing solution** for emergencies.
 
 **Steps:**
+
 1. Pass the two tail ends through the interdental space of the two selected teeth from buccal to lingual.
 2. One end passes around the **distal tooth** lingually, comes out from the **distal interdental space** on the buccal side and is **threaded through the loop**.
 3. The other tail end goes around the lingual surface of the **mesial tooth** and emerges buccally from the **mesial interdental space**, where it meets the first end.
@@ -117,9 +126,11 @@ This horizontal wiring offers **strong fixation** (Fig. 30.6)."""
             {
                 "title": "7. Col. Stout's Multiloop Wiring",
                 "content": """(`OMS Reference` [p523-p524])
+
 - The **four posterior quadrants** are used (Figs 30.8A to C). **Four pieces of 26-G, 20 cm** wire, and a piece of **solder wire or any thick wire** to make the loops.
 
 **Steps:**
+
 1. Adapt the solder wire to the buccal surface of the teeth in the first quadrant.
 2. Fold the 20 cm prestretched wire into equal parts: one part is the **stationary wire**, adapted on the buccal side from the midline back to the **second molar (or last existing tooth)**.
 3. Take the **working end** distal to the second molar, around it on the lingual side, through the **mesial interdental space** to the buccal side, emerging **under the solder wire and the stationary wire**.
@@ -132,11 +143,13 @@ This horizontal wiring offers **strong fixation** (Fig. 30.6)."""
             {
                 "title": "8. Arch Bars (Erich Arch Bar)",
                 "content": """(`OMS Reference` [p524-p525])
+
 - Many prefabricated arch bars exist; the **most popular and commonly used is the Erich arch bar**: prefabricated, **hooks incorporated on the outer surface**, flat **malleable stainless steel** strip; effective, quick and inexpensive; supplied in **spool form**.
 - Cut the bar **accurately to the length of the dental arch** so protruding ends do not injure soft tissue. A bar is fixed to each of the upper and lower arches (Figs 30.9A and B).
 - **Upper jaw: hooks directed upwards; lower jaw: hooks directed downwards.**
 
 **Steps:**
+
 1. Adapt the bar to the buccal surface of each arch by bending, starting at the **buccal side of the last tooth**, progressing past the midline and finishing at the other end.
 2. Fix the bar to each tooth with **26-G stainless steel wire** passed from the **mesial surface** of a tooth to the lingual side and back to the buccal side from the **distal surface**; one end of the wire lies **above the bar and the other below**.
 3. Twist the two ends together to attach the bar securely to the necks of the teeth. **Twisting is always clockwise**, so later removal is anticlockwise.
@@ -248,6 +261,7 @@ This horizontal wiring offers **strong fixation** (Fig. 30.6)."""
                 "content": """Custom made appliances are fabricated for the individual patient, in **acrylic or cast metal** `[p525]`.
 
 **Indications** `[p525]`:
+
 1. When **wiring of the teeth will not provide adequate fixation**.
 2. When **horizontal splinting across the fracture zone** is required **without closing the patient's mouth**.
 3. When **both jaws are edentulous**.
@@ -259,9 +273,11 @@ This horizontal wiring offers **strong fixation** (Fig. 30.6)."""
             {
                 "title": "3. Lateral Compression Splint",
                 "content": """(`OMS Reference` [p525-p526])
+
 - Made for **stabilization of the mandibular arch** (Figs 30.10A to H). Mainly in **children with mixed dentition and developing tooth buds** (open reduction and direct fixation contraindicated). Also in **adult mandibular body fracture** when stability cannot be obtained by other horizontal wiring methods. Can be made of **self-curing acrylic** (quicker, easier).
 
 **Construction:**
+
 1. Obtain **upper and lower impressions** and prepare stone plaster models.
 2. On the mandibular cast **mark the fracture line and cut the cast** at it.
 3. **Assemble the cut cast** by checking occlusion with the maxillary cast and seal it in the desired position with **sticky wax**.
@@ -272,9 +288,11 @@ This horizontal wiring offers **strong fixation** (Fig. 30.6)."""
             {
                 "title": "4. Gunning Splint and Its Construction",
                 "content": """(`OMS Reference` [p526-p527])
+
 - For **edentulous jaws**: the patient's **own dentures suitably modified**, or a specially constructed **gunning splint**. **Circumferential wiring** fixes the splint to the mandibular bone; the upper denture or splint is fixed to the maxilla by **peralveolar wiring** (Figs 30.11A to D).
 
 **Construction of the gunning splint** `[p527]`:
+
 1. Upper and lower impressions taken.
 2. Plaster casts made.
 3. Cast cut and assembled (if there is a lot of displacement).
@@ -287,9 +305,11 @@ This horizontal wiring offers **strong fixation** (Fig. 30.6)."""
             {
                 "title": "5. Peralveolar Wiring Procedure",
                 "content": """(`OMS Reference` [p527])
+
 - The patient's own upper denture or upper gunning splint is fitted to the maxillary ridge by **two peralveolar wires in the canine region** on either side; under **local anesthesia or GA** if required (Fig. 30.12).
 
 **Steps:**
+
 1. Place the splint firmly; **prick the buccal sulcus mucous membrane opposite the canine groove with a straight needle dipped in marking ink**, corresponding to the entry of the introducer.
 2. Make a similar mark on the **palatal aspect** at the correct point of emergence.
 3. With a **boring action** push the **peralveolar introducer (Kelsey-Fry bone-awl introducer)** from buccal to palatal surface using the marks as guide.
@@ -299,10 +319,12 @@ This horizontal wiring offers **strong fixation** (Fig. 30.6)."""
             {
                 "title": "6. Circumferential (Circummandibular) Wiring: Obwegeser's Method",
                 "content": """(`OMS Reference` [p527-p528])
+
 - Used after reduction of the mandibular fracture to fix a lateral compression or gunning splint to the mandibular bone. **Two wires in the canine region on either side**, under **GA** after reduction (Figs 30.13 and 30.14).
 - Instrument: a **long no. 18 hypodermic needle**, a **Kelsey-Fry curved bone awl** or a specially designed **Reverdin needle**.
 
 **Steps:**
+
 1. Palpate the lower border of the mandible in the canine region; **pierce the skin beneath the lower border** with the introducer point, keeping **close contact with the lingual surface of the bone**, emerging through the **floor of the mouth** close to the alveolar mucoperiosteum.
 2. Insert a **26-G or 28-G wire** through the eye (or lumen of the needle) and bend it back upon itself.
 3. Withdraw the introducer along the same pathway to the lower border; **do not withdraw the tip from the tissues**, but move it around the lower border and direct it upwards along the **buccal surface** to emerge through the sulcus.
@@ -313,6 +335,7 @@ This horizontal wiring offers **strong fixation** (Fig. 30.6)."""
             {
                 "title": "7. Cast Metal Splint",
                 "content": """(`OMS Reference` [p528])
+
 - Fabricated in various metals in the laboratory (Fig. 30.15). Needs **impressions of both arches**.
 - The **lower cast is sawed through the line of fracture**, reassembled in proper occlusion and fixed by pouring a base.
 - The splint is formed to the gingival margins in **28-G sheet wax**; occlusal relations are established in the wax-up by checking **centric relation** with the opposite cast while the wax is soft; the wax-up is cast.
@@ -419,11 +442,13 @@ This horizontal wiring offers **strong fixation** (Fig. 30.6)."""
                 "content": """Fixation is required in the majority of facial fractures `[p528]`.
 
 **Treatment without any form of fixation** is reserved for `[p528]`:
+
 1. Fractures with **minimal displacement and mobility**, without occlusal discrepancy or with very minimal discrepancy.
 2. **Green stick fractures**.
 3. **Elderly edentulous patients in the high or poor risk category** with no gross displacement.
 
 **Intraoral fixation alone** can treat `[p528-p529]`: **dentoalveolar fractures**; **unilateral fracture of the maxilla**; **dentulous mandibular body fracture** with minimal or no displacement; **edentulous mandibular body fractures**. It is achieved by:
+
 - an **arch bar** or suitable **wiring method**;
 - **cap splints** with locking plates and a connecting bar;
 - **acrylic splints** (lateral compression or gunning);
@@ -432,6 +457,7 @@ This horizontal wiring offers **strong fixation** (Fig. 30.6)."""
             {
                 "title": "3. External Fixation: Head Cap, Head Frames, Halo Frame",
                 "content": """(`OMS Reference` [p529])
+
 - The **intact skull** is the fixation point. Usually a **plaster of Paris head cap** is used. **Rigid connection** follows by **connecting bars** attached on both sides to the intraoral arch bars and leading out of the mouth; **small cross struts on the side bars** are used for elastic traction (Fig. 30.16).
 - Instead of plaster, **prefabricated head frames** (metal or leather straps, tiara-shaped) secured directly to the head. They give **absolute stability**, are **more easily applied to an unconscious patient**, and can be used with **frontal bone and cranial vault fractures**.
 - The metallic **Halo frame, devised by Crewe in 1943**, is secured directly to the skull by **multiple screw pins inserted into the external cortex**. **Vertical rods, bilateral check wires and side bars** can be added; a versatile apparatus of great stability (Figs 30.17 to 30.19).
@@ -449,11 +475,13 @@ This horizontal wiring offers **strong fixation** (Fig. 30.6)."""
             {
                 "title": "4. Plaster of Paris Head Cap: Construction",
                 "content": """(`OMS Reference` [p532])
+
 - An accurately fitting, firm, comfortable cap is an art; an **ill fitting, loose head cap** is uncomfortable, offers no stability, and may cause **edema from friction and dull headache**.
 
 **Armamentarium:** **12 inch long, 6 inch wide stockinette**; a pair of heavy scissors; **four to five 3 inch wide plaster of Paris orthopedic bandages**; vertical bars and attachments.
 
 **Procedure:**
+
 1. **Trim a male patient's hair**; a female's hair is tied up on top of the head with a ribbon.
 2. Pass the **stockinette sleeve** over the head without disturbing the hair.
 3. Immerse the plaster bandage in **cold water**; the first turn goes round the head **just above the supraorbital ridge**, tight and shaped.
@@ -471,6 +499,7 @@ This horizontal wiring offers **strong fixation** (Fig. 30.6)."""
 **Indirect support** `[p530]`: **craniomandibular suspension** sandwiches the fractured areas between the mandible and some part of the facial skeleton above the fracture, via suspensory wires connected to a mandibular arch bar, at the same sites.
 
 **History and advantages** `[p532]`: the principle of internal wire suspension was first described by **Adams in 1943** (**Adams' suspensory wires**). Advantages over external skeletal fixation:
+
 - No cumbersome apparatus.
 - Can be used in **scalp injuries**.
 - Patients **cannot interfere** (mental derangement, cerebral irritation).
@@ -486,9 +515,11 @@ This horizontal wiring offers **strong fixation** (Fig. 30.6)."""
             {
                 "title": "6. Circumzygomatic Wiring (Lesney, 1953)",
                 "content": """(`OMS Reference` [p533-p535])
+
 - Wires pass through the tissues over the **zygomatic arches**, both ends secured to the splint or arch bar. Technique **described by Lesney in 1953** (Figs 30.28A and B).
 
 **Steps:**
+
 1. Palpate the entire zygomatic arch; turn the head sideways so the arch is prominent.
 2. Enter a **small skin stab incision at the upper border of the anterior aspect of the zygomatic arch**, staying on the **medial aspect**, and pass the introducer within the tissues to emerge in the **buccal vestibule in the maxillary second molar region**.
 3. Thread a **26-G, 10 inch** wire in the eye of the introducer and pull the introducer back at the upper border of the arch; the tip is **not taken out over the skin** but manipulated back over the **lateral surface** of the arch and again passed towards the buccal vestibule, so the wire **encircles the zygomatic arch**.
@@ -498,6 +529,7 @@ This horizontal wiring offers **strong fixation** (Fig. 30.6)."""
             {
                 "title": "7. Transosseous Wiring and Transfixation",
                 "content": """**Transosseous or intraosseous wiring** `[p531]`:
+
 - Used at various sites (Fig. 30.22); **open reduction is needed**. After reduction, **holes are drilled on either side of the fracture line** and **26-G or 28-G stainless steel wire** interconnects them; both ends are grasped on the outer cortex, twisted, cut and finished.
 - **Direct internal fixation offering semirigid stability**; if occlusal discrepancy exists, **additional IMF** is usually required during immobilization.
 - **Sites**: zygomaticofrontal; zygomaticomaxillary; zygomatic bone (comminuted); palatal processes; frontonasal; mandibular angle at superior or inferior border; edentulous mandible at the site of fracture; condylar fractures (subcondylar or high condylar).
@@ -510,6 +542,7 @@ This horizontal wiring offers **strong fixation** (Fig. 30.6)."""
             {
                 "title": "8. Direct Support: Antral Approach, Antral Pack and Balloon Catheter",
                 "content": """**Direct support** is mainly used in **orbital floor fracture or zygomatic complex fracture displacement** `[p531, p535]`.
+
 - **Intraorally**, via the maxillary sinus, to reposition the fragments and support them until union.
 - **Extraorally**, the orbital floor is exposed and supported with **bone graft, cartilage graft or an alloplastic material such as silastic sheet**.
 
@@ -636,6 +669,7 @@ This horizontal wiring offers **strong fixation** (Fig. 30.6)."""
 Bone plate osteosynthesis **totally eliminates the need for IMF or minimizes its period**; firm fixation is an ideal requirement for uneventful healing `[p536]`.
 
 **Indications** `[p536]`:
+
 1. **Absolute contraindications to IMF**: epileptics, mentally retarded uncooperative patients, asthmatics, alcoholics, drug abusers, pregnant women, etc.
 2. Patient wants to **return to work early**.
 3. **Edentulous patients with loss of bone segments** needing maintenance of the gap or grafting.
@@ -643,6 +677,7 @@ Bone plate osteosynthesis **totally eliminates the need for IMF or minimizes its
 5. **Atrophic mandible** needing additional reinforcement.
 
 **Contraindications** `[p536]`:
+
 1. **Heavily contaminated fractures** with active infection and discharge (some surgeons advocate compression osteosynthesis even then).
 2. **Badly comminuted fractures**, where open reduction may compromise vascularity.
 3. **Children with mixed dentition**, danger of injuring developing tooth buds.
@@ -653,6 +688,7 @@ Bone plate osteosynthesis **totally eliminates the need for IMF or minimizes its
             {
                 "title": "3. Precautions",
                 "content": """Most complications are linked to **infection because of inadequate fixation** `[p536]`. Neglecting the following compromises results:
+
 1. **Strict aseptic procedure** and precision in technique.
 2. **Preoperative antibiotics** and operation at the earliest.
 3. **Proper armamentarium**; **titanium plates handled with titanium tipped instruments** (oxidation); **plates and screws of the same metal**.
@@ -666,6 +702,7 @@ Bone plate osteosynthesis **totally eliminates the need for IMF or minimizes its
                 "content": """Bone plate osteosynthesis can use (Figs 30.29A to C) `[p536]`: **compression plate with bicortical screw system**, and **noncompression plate with monocortical screw system**.
 
 **Compression plate (AO system)** `[p537]`:
+
 - Susceptibility to infection depends on **mobility of fragments**; bony union is promoted when fragments are **approximated firmly under pressure**; this principle led to the **compression bone plate system (AO system) by European surgeons**.
 - **Rigid fixation with intrafragmentary compression; no postoperative IMF needed.** **No intrafragmentary gap or less than 0.8 mm.** **No callus formation**: **primary bone healing** with direct restoration of lamellar bone; osteogenic elements and capillaries traverse the fracture site, giving direct longitudinal healing with less remodeling in **3-4 weeks**.
 - **Precision is needed**; check the **occlusal relationship before screw fixation** because a highly precise technique does not allow later correction of occlusal discrepancy, unlike wire or monocortical plate osteosynthesis.
@@ -673,6 +710,7 @@ Bone plate osteosynthesis **totally eliminates the need for IMF or minimizes its
 - DCP: screw holes designed on the **spherical gliding principle for a 2.7 mm screw**. EDCP: the **eccentric gliding hole principle**, with **two lateral oblique holes** in addition to the conventional spherical gliding holes. A spherical-head screw in the **two inner holes** gives interfragmentary compression; the **two outer holes** give additional compression at the **alveolar margin**, the two lateral oblique holes taking over the function of the **tension band** in the alveolar margin.
 
 **Miniplate osteosynthesis (noncompression monocortical screw system)** `[p537-p538]`:
+
 - A completely different concept; developed in France by **Michelet in 1973** and made clinically popular by **Champy in 1975 (Strasbourg miniplate osteosynthesis)**. (Champy and Michelet introduced it for facial fracture fixation, `[p531]`.)
 - **Aim**: a **functionally oriented fracture adaptation**; fixation with a miniplate system as small as possible; **plate applied at the region of the traction (tension) side of the bone**.
 - **Therapeutic principle: fixation by stability**: stability by **perfect anatomic reduction and intrafragmentary approximation without compression**. Champy identified **lines of tension** which, when controlled, stabilise the fracture, with reciprocal compression at the lower border controlled by bone-to-bone contact. Because the forces are tensile, **equivalent to a suspension bridge, small plates can take these loads**; so miniplates give **immediate jaw function**."""
@@ -682,6 +720,7 @@ Bone plate osteosynthesis **totally eliminates the need for IMF or minimizes its
                 "content": """**Important anatomical issues for monocortical miniplates** `[p538]`: location of the **dense cortical bone**; location and course of the **mandibular canal**; **displacing forces** acting on the mandible.
 
 **Anatomy and biomechanics** `[p538-p539]`:
+
 - The mandible has a **parabola-shaped body** with outer and inner cortical plates and central spongiosa. The external cortex is strong and thicker in the chin, reinforced laterally by the **external oblique line**; the chin has a stronger cortex inferiorly at the lower border, giving good anchorage for screws.
 - In tooth-bearing areas the alveolar process is of variable thickness: **screw fixation is not possible** because of root anatomy and bone structure.
 - **Mandibular canal**: from the lingula to the mental foramen on a concave course upwards and forwards. The inferior alveolar nerve runs closer to the outer cortex and lower border (**8-10 mm from the lower border**); distance from nerve to outer cortex **4-6 mm**. The **mental foramen lies higher than the canine apices** (no osteosynthesis there).
@@ -689,6 +728,7 @@ Bone plate osteosynthesis **totally eliminates the need for IMF or minimizes its
 - Values: **60 DaN maximum in the molar region and 100 DaN in the incisor region**, allowing for torsional forces `[p539]`.
 
 **Ideal osteosynthesis lines** `[p539]`: correspond to the course of a **line of tension at the base of the alveolar process**; a plate can be fixed here with **monocortical self-tapping screws**.
+
 - **Behind the mental foramen**: plate **immediately below the root apices and above the inferior alveolar nerve**.
 - **At the angle**: plate most favorably on the broad surface of the **external oblique line, as high as possible**.
 - **Anterior region between the mental foramina**: in addition to the subapical plate, **another plate near the lower border** to neutralise torsional forces; the second plate is **parallel to the first with a 4.5 mm gap**."""
@@ -700,6 +740,7 @@ Bone plate osteosynthesis **totally eliminates the need for IMF or minimizes its
 **Miniplates** `[p539-p540]`: **2 cm long, 0.9 mm thick, 6 mm wide**. **Screws, plates and instruments should be of the same material**: variation leads to **oxidation-reduction phenomena** with detrimental tissue effects. The screws have a **thread of 10/10**; in cortical bone of average thickness **3.3 mm** the screws are secured with **three turns**, sufficient for monocortical anchorage.
 
 **Points to be observed** `[p540]`:
+
 1. Drilling **precise and monoaxial**, otherwise an unfavorable conical bur hole results.
 2. Screws **self-tapping**.
 3. Drill of the **same width as the screw core**.

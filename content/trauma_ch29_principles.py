@@ -4,6 +4,7 @@ Oral and Maxillofacial Surgery Pro: Section 7, Maxillofacial Trauma
 Chapter 29: Basic Principles for the Management of Maxillofacial Injuries (OMS Reference, PDF pages 505-512)
 
 Essay topics:
+
 1. General Care of the Injured Patient and Basic Principles: Priorities, Bleeding Control and Circulation (B and C)
 2. Airway Maintenance in Maxillofacial Trauma: Causes of Obstruction, Nonsurgical Measures and Tracheostomy
 3. Soft Tissue Injuries of the Face: Wound Management, Types of Wounds, Gunshot Injuries and Supportive Therapy
@@ -69,6 +70,7 @@ Various methods for handling maxillofacial trauma evolved after the mass casualt
 3. Acute trauma care involves many specialities, therefore proper specialised consultations are asked for. `[p505]`
 
 **Function and esthetics** `[p505]`:
+
 - Treatment of a facial injury should be guided by the functions of the face and its components.
 - Facial trauma must be considered in a slightly different light from similar trauma elsewhere in the body, where function is the primary concern in a repair. In facial trauma, restoration of **function and esthetics is a must**; otherwise a minor facial injury, if not treated properly, can become a serious problem due to its psychological impact.
 - Properly executed **initial repair** of the facial injury often gives better results than multiple secondary procedures; prolonged hospitalisation, disability and added expense can be avoided.
@@ -78,11 +80,13 @@ Various methods for handling maxillofacial trauma evolved after the mass casualt
             {
                 "title": "3. General Care of the Injured Patient and Priorities",
                 "content": """**General considerations** `[p505]`:
+
 - When a patient with a severe maxillofacial injury is first seen, an **immediate general evaluation** must be made to determine whether emergency treatment is necessary.
 - Early fatality: **hemorrhage, shock, spinal cord injuries, cardiac arrest, airway obstruction**.
 - Other immediate dangers: **intracranial hemorrhage with associated skull fractures; fractured ribs with pneumothorax or hemothorax; rupture of the spleen or kidney**.
 
 **Setting priorities** `[p505]`:
+
 - After thorough systemic evaluation and emergency treatment, priorities for treating all injuries are established.
 - One should **not rush into treatment of an obvious facial injury prior to complete evaluation**.
 - At the same time, treatment of the facial injury should **not be delayed for some insignificant associated injury**.
@@ -101,6 +105,7 @@ Various methods for handling maxillofacial trauma evolved after the mass casualt
             {
                 "title": "4. Basic Principles and the ABCD of Preservation of Life",
                 "content": """**Three basic principles of treatment of severe maxillofacial injuries** `[p505]`:
+
 1. **Preservation of life**
 2. **Maintenance of function**
 3. **Restoration of appearance (esthetics)**
@@ -121,6 +126,7 @@ Airway (A) is covered in the next topic."""
             {
                 "title": "5. B: Bleeding or Hemorrhage Control",
                 "content": """(`OMS Reference` [p508])
+
 - Prompt control of post-traumatic bleeding is a must.
 - **Initial digital compression** to control the bleeding; **compression dressings** can also be used.
 - **Major vessels** which are cut should be **clamped or ligated**.
@@ -128,6 +134,7 @@ Airway (A) is covered in the next topic."""
 - **Deep wounds** can also be **packed with gauze** till definite measures are taken.
 
 **Nasal bleeding** `[p508]`:
+
 - Stopped by **ribbon gauze packing soaked in 1:1,000 adrenaline**.
 - In some cases **postnasal packing** may be necessary; **anterior nasal packing** can be done in addition to postnasal packing.
 - Technique (Figs 29.6A to C): (A) a catheter is passed through the nostril and brought out through the oral cavity; (B) a gauze pack is tied to the oral end of the catheter and the nostril end is pulled out to bring the pack upwards; (C) the nasal pack is left in situ."""
@@ -135,9 +142,11 @@ Airway (A) is covered in the next topic."""
             {
                 "title": "6. C: Consciousness Restoration and Circulation Maintenance",
                 "content": """(`OMS Reference` [p508])
+
 - Initial assessment reveals whether loss of consciousness is due to **intracranial injuries** or to **hemorrhagic or neurogenic shock**.
 
 **If the patient is in shock:**
+
 1. Immediate **venipuncture or cut down**.
 2. **Blood sample sent for cross matching**; **IV fluids started** to restore circulating blood volume.
 3. As soon as possible, **blood transfusion** can be started.
@@ -145,6 +154,7 @@ Airway (A) is covered in the next topic."""
 5. **Close observation**: monitor **pulse, respiration and blood pressure**.
 
 **Further supportive measures:**
+
 - **Control of infection and pain**: adequate antibiotics and anti-inflammatory analgesics through the **IV route**.
 - **Antitetanus protection**: tetanus antitoxin or toxoid be given immediately.
 - **Nutrition**: plan adequate nutrition for speedy recovery; **high-calorie, high-protein diet**; **nasogastric tube feeding** may be necessary in severe injuries; **supplementary vitamin therapy**."""
@@ -245,6 +255,7 @@ Airway (A) is covered in the next topic."""
                 "content": """> Maintenance of patency of airway must be given priority consideration, since adequate oxygenation is vital to life. (`OMS Reference` [p506])
 
 **Maintenance of the airway depends on** `[p506]`:
+
 1. The absence of any anatomical or mechanical barrier.
 2. The preservation of the laryngeal reflex.
 3. The existence of adequate pulmonary ventilation.
@@ -253,6 +264,7 @@ Airway (A) is covered in the next topic."""
 **Tissue hypoxia or anoxia** is related to `[p506]`: integrity of the respiratory center, preservation of the cough reflex, efficiency of pulmonary ventilation and oxygen carrying capacity of the blood.
 
 **Situations that threaten the airway** `[p506]`:
+
 - A simple persistent bleeding from a nasal fracture in an **unconscious patient lying supine**, whose reflexes are depressed by alcohol or drugs, can easily prove fatal.
 - Wounds involving the **tongue, larynx, pharynx with surgical emphysema** can cause airway obstruction.
 - **Associated head injury** with deterioration in the level of consciousness may depress the respiratory center.
@@ -262,6 +274,7 @@ Airway (A) is covered in the next topic."""
             {
                 "title": "3. Clinical Signs of Respiratory Distress (Obstruction) and Causes",
                 "content": """**Clinical signs and symptoms of respiratory distress** `[p506]`:
+
 1. Initially **restlessness, apprehension, anxiety**.
 2. **Tachypnea, tachycardia, pallor**.
 3. Rapid, labored breathing (gasping for breath).
@@ -296,6 +309,7 @@ Airway (A) is covered in the next topic."""
 | **Endotracheal intubation** | As soon as possible |
 
 **Disimpaction of the maxilla** `[p507]`:
+
 1. Place the **index and middle finger** into the mouth, **hooking behind the soft palate**, with the **thumb on the alveolus in the incisor region**.
 2. Stabilise the head by counter pressure with the other hand over the **forehead**.
 3. **Strong anterior and downward traction** brings the maxilla to its normal position.
@@ -306,6 +320,7 @@ Airway (A) is covered in the next topic."""
                 "content": """A tracheostomy may be indicated in extensive maxillofacial injuries (Figs 29.5A to D) `[p507]`.
 
 **Indications** `[p507-p508]`:
+
 1. **Lack of tongue control**.
 2. **Gross retroposition of the middle third** of the facial skeleton.
 3. **Actual or potential edema of the pharynx or glottis**.
@@ -437,36 +452,44 @@ Gentle handling of the wound is absolutely necessary, and hemostasis is essentia
             {
                 "title": "4. Types of Soft Tissue Wounds and Their Management",
                 "content": """**Abrasions** `[p509]`
+
 - Caused by **frictional violence** between an object and the soft tissue surface; raw bleeding areas; superficial, denuding the epidermis, occasionally deeper layers.
 - Involve terminal nerve endings and are **quite painful**; commonly seen as scrapes; **re-epithelialisation occurs without scarring**; deep abrasions may need skin grafting.
 - May be contaminated; embedded foreign matter causes **traumatic tattooing, foreign body reaction or fibrosis, infection and delayed healing**.
 - Treatment: thorough cleaning with profuse saline irrigation, removal of foreign material, **gentle scrubbing with a soft brush** to remove sticky material, **surgical soap**, then dressing; **topical antibiotic ointment with compression dressing**. Superficial abrasions can be covered with topical antibiotic and left open; a crust of dried blood and serum forms a scab and falls off with healing.
 
 **Contusion** `[p510]`
+
 - Caused by a blow or fall against a hard or blunt object; blood extravasates in the subcutaneous or submucous tissue giving a **bluish area or bruise**; self-limiting; no break in the surface.
 - Discoloration of skin or mucosa is **ecchymosis**; **search for an underlying fracture is mandatory**.
 - **Ice pack** helps stop further extravasation. Ecchymosis evident in **48 hours** is bluish black and fades through blue, green, yellow.
 
 **Hematomas** `[p510]`
+
 - Localised collection of blood in the subcutaneous, intramuscular or submucosal space; deep seated or superficial. Contusions and hematomas may be associated with a **fracture or rupture of a vessel**.
 - Repeat examination; **X-ray essential**. Most are reabsorbed. A persistent hematoma may need **incision and drainage**; it **cannot be aspirated as blood is partly clotted**. **Antibiotic cover** prevents infection.
 
 **Lacerated wounds** `[p510-p511]`
+
 - Most frequent soft tissue injury: tearing of mucosa or skin from vehicular accidents, low-velocity missiles (pistol) or bomb splinters. Margins contused and lacerated; in deep wounds muscles lacerated and devitalised; possible injury to vessels, nerves and bone; highly contaminated (dust, mud, grease, tar, glass, bone splinters).
 - Management: thorough cleaning, **minimum debridement**, removal of foreign bodies and proper suturing as early as possible; **closure in multiple layers** (muscle, dermis, epidermis, submucosa and mucosa). CLW means **contused lacerated wounds**.
 
 **Incised wounds** `[p511]`
+
 - Sharp-cutting objects (knife, dagger, glass, tin edge): clear cut, gaping, bleeding, **minimum contamination**. Deep wounds can damage vital organs. Clean, explore, arrest bleeding, **close by primary intention**.
 
 **Penetrating and punctured wounds** `[p511]`
+
 - Pointed objects (knife, bullet, bomb splinter). **Highly deceptive**: externally small but deep, endangering vital organs. Careful clinical examination, X-ray and special investigation may be required.
 
 **Crushed wounds** `[p511]`
+
 - Road or machinery accidents: lacerated skin, devitalised or crushed muscle, damage to vessels and nerves with **profuse bleeding**, **shattered bone**, highly contaminated, possible soft or hard tissue loss."""
             },
             {
                 "title": "5. Gunshot Injuries (High Velocity Missile)",
                 "content": """(`OMS Reference` [p511-p512])
+
 - In reality **penetrating wounds**, classified separately because of the extensiveness of the wounds and special management problems. Produced by projectiles fired from a gun or fragments of a shell; seen in civilian life or war.
 - Character of the wound varies with the **speed, shape and striking angle** of the projectile.
 
@@ -502,6 +525,7 @@ Gentle handling of the wound is absolutely necessary, and hemostasis is essentia
             {
                 "title": "7. Factors Modifying Wound Healing or Leading to Failure",
                 "content": """(`OMS Reference` [p512])
+
 1. **Too tight suturing** without adequate drainage: wound breakdown.
 2. **Inadequate pressure dressing**: hematoma collection.
 3. **Oral contamination** of the wound with inadequate closure on the oral mucosa side.
