@@ -741,18 +741,113 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
-    "title": "Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 18,
-    "readingTime": "18 min read",
+    "id": "principles-of-treatment-of-midfacial-fractures-and-methods-of-reduction-manual-disimpaction-forceps-and-elastic-traction",
+    "title": "Principles of Treatment of Midfacial Fractures and Methods of Reduction: Manual, Disimpaction Forceps and Elastic Traction",
+    "category": "Maxillofacial Trauma",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
     "portal": "omfs",
     "portalName": "Oral and Maxillofacial Surgery Pro",
     "paper": "Year IV \u00b7 OMFS",
     "chapter": 40,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/principles-of-treatment-of-midfacial-fractures-and-methods-of-reduction-manual-disimpaction-forceps-and-elastic-traction",
+    "order": 40,
+    "tags": [
+      "Maxillofacial Trauma",
+      "omfs",
+      "principles-of-treatment-of-midfacial-fractures-and-methods-of-reduction-manual-disimpaction-forceps-and-elastic-traction"
+    ]
+  },
+  {
+    "id": "conservative-and-open-treatment-of-midface-fractures-fixation-by-lefort-type-incisions-and-manson-s-energy-table",
+    "title": "Conservative and Open Treatment of Midface Fractures: Fixation by LeFort Type, Incisions and Manson's Energy Table",
+    "category": "Maxillofacial Trauma",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 41,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/conservative-and-open-treatment-of-midface-fractures-fixation-by-lefort-type-incisions-and-manson-s-energy-table",
+    "order": 41,
+    "tags": [
+      "Maxillofacial Trauma",
+      "omfs",
+      "conservative-and-open-treatment-of-midface-fractures-fixation-by-lefort-type-incisions-and-manson-s-energy-table"
+    ]
+  },
+  {
+    "id": "fracture-of-the-floor-of-the-orbit-blow-out-fracture-mechanism-diagnosis-and-treatment",
+    "title": "Fracture of the Floor of the Orbit (Blow-out Fracture): Mechanism, Diagnosis and Treatment",
+    "category": "Maxillofacial Trauma",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 42,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/fracture-of-the-floor-of-the-orbit-blow-out-fracture-mechanism-diagnosis-and-treatment",
+    "order": 42,
+    "tags": [
+      "Maxillofacial Trauma",
+      "omfs",
+      "fracture-of-the-floor-of-the-orbit-blow-out-fracture-mechanism-diagnosis-and-treatment"
+    ]
+  },
+  {
+    "id": "treatment-of-zygomatic-complex-fractures-approaches-gillies-keen-fixation-sites-orbital-floor-and-rim-coronoid-and-malunion",
+    "title": "Treatment of Zygomatic Complex Fractures: Approaches (Gillies, Keen), Fixation Sites, Orbital Floor and Rim, Coronoid and Malunion",
+    "category": "Maxillofacial Trauma",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 43,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/treatment-of-zygomatic-complex-fractures-approaches-gillies-keen-fixation-sites-orbital-floor-and-rim-coronoid-and-malunion",
+    "order": 43,
+    "tags": [
+      "Maxillofacial Trauma",
+      "omfs",
+      "treatment-of-zygomatic-complex-fractures-approaches-gillies-keen-fixation-sites-orbital-floor-and-rim-coronoid-and-malunion"
+    ]
+  },
+  {
+    "id": "fractures-of-the-nasal-bones-types-diagnosis-closed-reduction-walsham-s-and-asche-s-forceps-packing-and-splints",
+    "title": "Fractures of the Nasal Bones: Types, Diagnosis, Closed Reduction (Walsham's and Asche's Forceps), Packing and Splints",
+    "category": "Maxillofacial Trauma",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 44,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/fractures-of-the-nasal-bones-types-diagnosis-closed-reduction-walsham-s-and-asche-s-forceps-packing-and-splints",
+    "order": 44,
+    "tags": [
+      "Maxillofacial Trauma",
+      "omfs",
+      "fractures-of-the-nasal-bones-types-diagnosis-closed-reduction-walsham-s-and-asche-s-forceps-packing-and-splints"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
+    "title": "Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 19,
+    "readingTime": "19 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 45,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/oral-surgery/#/topic/rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
-    "order": 40,
+    "order": 45,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "omfs",

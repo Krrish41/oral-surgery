@@ -819,3 +819,226 @@ TRAUMA_CHEAT_SECTIONS["ch31"] = {
 | Hess test | **1 metre**, red-green goggles `[p558]` |
 | Retrobulbar hemorrhage | Dexamethasone **3 mg/kg every 6 hours**, IV mannitol `[p560]` |""",
 }
+
+# ================================================================ Chapter 32
+def _svg_reduction():
+    body = _t(14, 18, "Methods of reduction of midface fractures (OMS Reference p561-p562)", 11, "#0f172a", weight="bold")
+    cols = [("Fresh, not impacted", ["Arch bars first; mandible as template", "Hand manipulation", "Twisted double molar wires pulled down"], _GRN),
+            ("Impacted or fibrosis", ["Dingman and Harding 1951: compound tray", "Propescu and Burlibasa 1966: rubber catheters", "Rowe forceps (nasal floor, palate)", "Hayton Williams (split palate)"], _AMB),
+            ("Delayed 10-14 days", ["Intraoral elastic traction", "Extraoral traction: extension and side bars", "Replace by IMF when occlusion is right"], _BLU)]
+    for i, (h, items, pal) in enumerate(cols):
+        x = 12 + i * 208
+        body += _b(x, 30, 200, 30, [h], pal, 9.5)
+        for j, s in enumerate(items):
+            body += _t(x + 4, 80 + j * 16, s, 8.5)
+    body += _t(14, 170, "Immobilization to the skull about 6-8 weeks; IMF 3-4 weeks; no IMF after miniplate osteosynthesis.", 8.5)
+    return _svg(640, 184, body, 640)
+
+
+def _svg_lefort_fixation():
+    body = _t(14, 18, "Fixation by LeFort level and Manson's energy table (OMS Reference p562-p563)", 11, "#0f172a", weight="bold")
+    rows = [("LeFort I", "Zygomatic arch suspension; piriform aperture if needed", _AMB), ("LeFort II", "Arch or frontal bone suspension; infraorbital intraosseous wiring", _BLU), ("LeFort III", "ZF intraosseous wiring; bilateral frontomalar suspension; infraorbital wiring for step", _RED)]
+    for i, (a, b, pal) in enumerate(rows):
+        y = 30 + i * 42
+        body += _b(14, y, 100, 32, [a], pal, 9.5) + _line(114, y + 16, 134, y + 16) + _b(134, y, 492, 32, [b], pal, 9)
+    body += _b(14, 164, 200, 30, ["Low energy 9%"], _GRN, 9.5) + _b(224, 164, 200, 30, ["Medium energy 85%"], _AMB, 9.5) + _b(434, 164, 192, 30, ["High energy 6%"], _RED, 9.5)
+    for x, s in ((18, "buckle; IMF and elastics"), (228, "often LeFort I, II; ORIF"), (438, "comminuted; most unstable")):
+        body += _t(x, 208, s, 8.5)
+    body += _t(14, 228, "Open reduction: nasal endotracheal anesthesia; vestibular incision first molar to first molar; bicoronal for high-level fractures.", 8.5)
+    return _svg(640, 240, body, 640)
+
+
+def _svg_blowout():
+    body = _t(14, 18, "Blow-out fracture of the orbital floor (OMS Reference p564)", 11, "#0f172a", weight="bold")
+    body += '<ellipse cx="160" cy="90" rx="100" ry="60" fill="#fff" stroke="#475569" stroke-width="1.6"/><circle cx="160" cy="80" r="26" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6"/>'
+    body += '<line x1="60" y1="130" x2="260" y2="130" stroke="#b91c1c" stroke-width="3" stroke-dasharray="8,4"/>'
+    body += '<path d="M130,134 Q160,185 190,134" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>'
+    body += _t(160, 176, "fat and inferior rectus prolapse (hanging drop)", 8.5, "#b45309", "middle") + _t(160, 200, "maxillary sinus", 8.5, "#334155", "middle")
+    body += '<circle cx="40" cy="70" r="18" fill="#fecaca" stroke="#b91c1c"/>' + _t(40, 100, "object larger", 8, "#b91c1c", "middle") + _t(40, 110, "than the globe", 8, "#b91c1c", "middle")
+    body += _b(300, 30, 326, 30, ["Rim intact; floor gives way"], _AMB, 9.5)
+    for j, s in enumerate(["Hydraulic pressure rise within the orbit", "Enophthalmos, restricted movement, diplopia", "Forced duction test", "Hanging drop on the Waters view; CT", "Silastic sheet or bone graft; balloon or gauze pack"]):
+        body += _t(304, 84 + j * 18, s, 9)
+    return _svg(640, 214, body, 640)
+
+
+def _svg_gillies():
+    body = _t(14, 18, "Gillies temporal approach and Keen intraoral approach (OMS Reference p567-p568)", 11, "#0f172a", weight="bold")
+    body += '<path d="M40,60 Q160,20 280,60 L280,120 Q160,100 40,120 Z" fill="#fff" stroke="#475569" stroke-width="1.5"/>'
+    body += '<line x1="60" y1="84" x2="260" y2="84" stroke="#0369a1" stroke-width="3"/><line x1="60" y1="98" x2="260" y2="98" stroke="#b91c1c" stroke-width="3"/>'
+    body += _t(160, 80, "temporal fascia", 8.5, "#0369a1", "middle") + _t(160, 114, "temporalis muscle", 8.5, "#b91c1c", "middle")
+    body += '<path d="M60,91 L240,91" stroke="#15803d" stroke-width="5"/>' + _t(160, 142, "Bristow's elevator between fascia and muscle", 8.5, "#15803d", "middle")
+    body += '<path d="M210,130 Q240,150 262,170 L262,190 L210,160 Z" fill="#fde68a" stroke="#b45309"/>' + _t(236, 204, "depressed zygoma", 8, "#334155", "middle")
+    for j, s in enumerate(["Gillies 1927: shave, plug the ear, 2-2.5 cm incision at 45 degrees", "to the arch, avoid superficial temporal vessels", "Gauze pad protects the skull; lift upward, forward, outward", "Snap on reduction; no pressure 5-7 days", "Keen 1909: intraoral incision behind the buttress,", "Monks' curved elevator, upward, forward, outward"]):
+        body += _t(330, 40 + j * 20, s, 9)
+    return _svg(640, 216, body, 640)
+
+
+def _svg_nasal():
+    body = _t(14, 18, "Closed reduction of nasal fractures (OMS Reference p574-p577)", 11, "#0f172a", weight="bold")
+    steps = ["Diagnose, X-ray", "Local or GA (never IV sedation alone)", "Bones first: Howarth, Walsham", "Septum: Asche's forceps", "Pack 3-4 days", "Splint 5-7 days"]
+    for i, s in enumerate(steps):
+        x = 12 + (i % 3) * 208
+        y = 30 + (i // 3) * 54
+        body += _b(x, y, 200, 40, [s], _GRN if i % 2 == 0 else _BLU, 9)
+    body += _t(14, 150, "Anterior: smash fracture, telecanthus. Lateral: open book fracture. Repair within 7-10 days; children conservative.", 8.5)
+    body += _t(14, 166, "Walsham: unpadded blade inside, padded blade outside. Pack: half inch ribbon gauze with antibiotic ointment, both nostrils.", 8.5)
+    return _svg(640, 178, body, 640)
+
+
+TRAUMA_SCHEMATICS.update({
+    "trauma_ch32_principles_methods_of_reduction_midface": _svg_reduction(),
+    "trauma_ch32_conservative_open_treatment_midface": _svg_lefort_fixation(),
+    "trauma_ch32_blowout_orbital_floor_fracture": _svg_blowout(),
+    "trauma_ch32_zygomatic_fracture_treatment_approaches": _svg_gillies(),
+    "trauma_ch32_nasal_bone_fractures_treatment": _svg_nasal(),
+})
+
+TRAUMA_FLASHCARDS.update({
+    "trauma_ch32_principles_methods_of_reduction_midface": _fc([
+        ("Immobilization periods?", "Skull fixation about 6-8 weeks; IMF 3-4 weeks; none after miniplates (OMS Reference [p561])."),
+        ("Manual reduction template?", "The lower jaw, after arch bars (OMS Reference [p561])."),
+        ("Dingman and Harding?", "Dental compound in an impression tray to rock the maxilla, 1951 (OMS Reference [p561])."),
+        ("Propescu and Burlibasa?", "Rubber catheters through the nostrils, four ends, 1966 (OMS Reference [p561])."),
+        ("Rowe and Hayton Williams forceps?", "Rowe: pair, nasal floor and palate prongs; Hayton Williams: split palate, buccal compression (OMS Reference [p561-p562])."),
+        ("Traction indicated?", "Fractures 10-14 days old, then IMF (OMS Reference [p562])."),
+    ]),
+    "trauma_ch32_conservative_open_treatment_midface": _fc([
+        ("Conservative treatment indicated?", "Poor general condition, extensive comminution with tissue loss, or as an adjunct (OMS Reference [p562])."),
+        ("Monomaxillary fixation?", "Arch bar or palatal acrylic plate for 6 weeks (OMS Reference [p562])."),
+        ("LeFort I fixation?", "Zygomatic arch suspension plus piriform aperture if needed (OMS Reference [p562])."),
+        ("LeFort III fixation?", "ZF intraosseous wiring and bilateral frontomalar suspension (OMS Reference [p562])."),
+        ("Open reduction incision?", "Vestibular, first molar to first molar; bicoronal for high-level fractures (OMS Reference [p563])."),
+        ("Manson's maxillary energies?", "Low 9%, medium 85%, high 6% (OMS Reference [p563])."),
+    ]),
+    "trauma_ch32_blowout_orbital_floor_fracture": _fc([
+        ("True blow-out cause?", "Direct trauma by an object larger than the globe (OMS Reference [p564])."),
+        ("What prolapses?", "Orbital fat, inferior rectus and inferior oblique (OMS Reference [p564])."),
+        ("Infraorbital rim?", "Intact (OMS Reference [p564])."),
+        ("Diagnosis?", "Forced duction, hanging drop on Waters view, CT (OMS Reference [p564])."),
+        ("Treatment?", "Silastic sheet or bone graft; balloon or gauze pack (OMS Reference [p564])."),
+    ]),
+    "trauma_ch32_zygomatic_fracture_treatment_approaches": _fc([
+        ("Timing?", "Early; postpone 3-5 days for gross edema, not over 2 weeks (OMS Reference [p564])."),
+        ("Gillies plane?", "Between temporal fascia and temporalis muscle with a Bristow's elevator (OMS Reference [p567-p568])."),
+        ("Gillies incision?", "2-2.5 cm at 45 degrees to the zygomatic arch (OMS Reference [p567-p568])."),
+        ("Keen's approach?", "Intraoral vestibular incision behind the buttress, Monks' elevator (OMS Reference [p568])."),
+        ("ZF fixation?", "Holes 0.5 cm from the ends, 26 gauge double wire or two-hole miniplate (OMS Reference [p570-p571])."),
+        ("Neurological malunion?", "Observe the infraorbital nerve 6-12 months (OMS Reference [p573])."),
+    ]),
+    "trauma_ch32_nasal_bone_fractures_treatment": _fc([
+        ("Time to reduce?", "Within 7-10 days (OMS Reference [p576])."),
+        ("Avoid?", "Intravenous sedation alone: laryngeal spasm (OMS Reference [p576])."),
+        ("Instruments?", "Walsham's forceps, Asche's forceps, Howarth's elevator (OMS Reference [p576])."),
+        ("Pack?", "Half inch ribbon gauze with antibiotic ointment, both nostrils, 3-4 days (OMS Reference [p576])."),
+        ("Splint?", "5-7 days; compound, plaster, metal, lead, acrylic or Denver (OMS Reference [p576-p577])."),
+        ("Open book fracture?", "Lateral blow fracturing both nasal bones and septum with lateral shift (OMS Reference [p575])."),
+    ]),
+})
+
+TRAUMA_PRESETS.update({
+    "trauma_ch32_principles_methods_of_reduction_midface": {
+        "title": "Midface Reduction Explorer",
+        "types": [
+            {"name": "Principles", "badge": "Reduce, fix", "hemodynamics": "Occlusion | 6-8 weeks | IMF 3-4",
+             "summary": "Reduce and fix to each other and the skull, restoring occlusion and buttresses (p561)."},
+            {"name": "Manual and compound", "badge": "Fresh", "hemodynamics": "Arch bars | Template",
+             "summary": "Hand or twisted molar wires; Dingman and Harding compound tray for delayed cases (p561)."},
+            {"name": "Instruments", "badge": "Impacted", "hemodynamics": "Rowe | Hayton Williams | Catheters",
+             "summary": "Rowe's paired forceps, Hayton Williams split palate forceps, rubber catheters (p561-p562)."},
+            {"name": "Traction", "badge": "10-14 days", "hemodynamics": "Intraoral | Extraoral",
+             "summary": "Elastic traction then IMF (p562)."},
+        ],
+    },
+    "trauma_ch32_conservative_open_treatment_midface": {
+        "title": "Midface Treatment Explorer",
+        "types": [
+            {"name": "Conservative", "badge": "Selected", "hemodynamics": "Healing | Mono-maxillary | IMF",
+             "summary": "Supervised healing, monomaxillary fixation 6 weeks, IMF 3-4 weeks, wire suspension (p562)."},
+            {"name": "By LeFort level", "badge": "I II III", "hemodynamics": "Arch | Frontal | ZF",
+             "summary": "Suspension points chosen by fracture level (p562-p563)."},
+            {"name": "Open reduction", "badge": "ORIF", "hemodynamics": "Vestibular | Bicoronal",
+             "summary": "Nasal intubation, vestibular incision, osteotome, plates or wires under vision (p563)."},
+            {"name": "Manson table", "badge": "9, 85, 6%", "hemodynamics": "Low | Medium | High",
+             "summary": "Energy categories of maxillary fractures with IMF or ORIF (p563)."},
+        ],
+    },
+    "trauma_ch32_blowout_orbital_floor_fracture": {
+        "title": "Blow-out Fracture Explorer",
+        "types": [
+            {"name": "Mechanism", "badge": "Hydraulic", "hemodynamics": "Cricket ball | Intact rim",
+             "summary": "Object larger than the globe; orbital pressure rise breaks the floor (p564)."},
+            {"name": "Features", "badge": "Hernia", "hemodynamics": "Enophthalmos | Diplopia",
+             "summary": "Fat and inferior rectus and oblique prolapse into the sinus (p564)."},
+            {"name": "Diagnosis", "badge": "Three", "hemodynamics": "Forced duction | Waters | CT",
+             "summary": "Forced duction test, hanging drop and CT (p564)."},
+            {"name": "Treatment", "badge": "Surgical", "hemodynamics": "Silastic | Bone graft | Balloon",
+             "summary": "Explore and reconstruct; balloon or ribbon gauze pack alternative (p564)."},
+        ],
+    },
+    "trauma_ch32_zygomatic_fracture_treatment_approaches": {
+        "title": "Zygomatic Treatment Explorer",
+        "types": [
+            {"name": "Timing and stability", "badge": "Early", "hemodynamics": "3-5 days | 2 weeks",
+             "summary": "Stable fractures need elevation only; unstable need wires or plates (p564)."},
+            {"name": "Approaches", "badge": "Nine", "hemodynamics": "Gillies | Keen | Quinn",
+             "summary": "Temporal, buccal sulcus, lateral coronoid, percutaneous, transantral, towel clip, endoscopic, coronal (p565-p567)."},
+            {"name": "Gillies and Keen", "badge": "Elevators", "hemodynamics": "Bristow | Monks",
+             "summary": "Gillies plane between temporal fascia and muscle; Keen intraoral supraperiosteal route (p567-p568)."},
+            {"name": "Fixation and malunion", "badge": "ZF, orbit", "hemodynamics": "26 gauge | Caldwell-Luc",
+             "summary": "ZF wire or two-hole plate; orbital floor pack; malunion problems five groups (p570-p573)."},
+        ],
+    },
+    "trauma_ch32_nasal_bone_fractures_treatment": {
+        "title": "Nasal Fracture Explorer",
+        "types": [
+            {"name": "Types", "badge": "Anterior, lateral", "hemodynamics": "Smash | Open book",
+             "summary": "Anterior smash fractures with telecanthus; lateral open book fracture (p574-p575)."},
+            {"name": "Diagnosis", "badge": "Clinical, X-ray", "hemodynamics": "Bridge | Smell | CT",
+             "summary": "History, bleeding, pain, obstruction; lateral, occipitomental and dental films (p576)."},
+            {"name": "Closed reduction", "badge": "7-10 days", "hemodynamics": "Walsham | Asche | Howarth",
+             "summary": "Bones first, then septum; never IV sedation alone (p576)."},
+            {"name": "Pack and splint", "badge": "3-4 days, 5-7 days", "hemodynamics": "Ribbon gauze | Denver",
+             "summary": "Both nostrils packed; external splint 5-7 days (p576-p577)."},
+        ],
+    },
+})
+
+TRAUMA_COMPARISONS.extend([
+    {
+        "id": "comp_gillies_vs_keen_approach",
+        "title": "Gillies versus Keen Approach for the Zygoma",
+        "table": [
+            ["Route", "Extraoral temporal incision", "Intraoral buccal vestibular incision"],
+            ["Instrument", "Bristow's elevator between fascia and muscle", "Monks' curved elevator, supraperiosteal"],
+        ],
+    },
+    {
+        "id": "comp_anterior_vs_lateral_nasal_injury",
+        "title": "Anterior versus Lateral Nasal Injuries",
+        "table": [
+            ["Force", "Anterior, violent", "From the side"],
+            ["Result", "Smash fracture of nasal bones, frontal process, lacrimal bones, septum; telecanthus", "Open book fracture with lateral shift; vertical septal fracture"],
+        ],
+    },
+])
+
+TRAUMA_CHEAT_KEY_POINTS.extend([
+    "Midface treatment (Ch 32): skull fixation 6-8 weeks, IMF 3-4 weeks; zygoma surgery postponed 3-5 days (not over 2 weeks); Gillies 1927, Keen 1909; nasal fractures reduced within 7-10 days, pack 3-4 days, splint 5-7 days (OMS Reference, p561-p577).",
+])
+
+TRAUMA_CHEAT_SECTIONS["ch32"] = {
+    "title": "Treatment of Midface Fractures (Ch 32): Numbers and Rules",
+    "content": """| Item | Exact Value / Fact (`OMS Reference`) |
+|---|---|
+| Skull immobilization; IMF | About **6-8 weeks**; **3-4 weeks**; none after miniplates `[p561]` |
+| Dingman and Harding; Propescu and Burlibasa | **1951** compound tray; **1966** rubber catheters `[p561]` |
+| Traction for | Fractures **10-14 days** old `[p562]` |
+| Monomaxillary fixation | **6 weeks** `[p562]` |
+| Manson maxillary energies | Low **9%**; medium **85%**; high **6%** `[p563]` |
+| Zygoma surgery timing | Postpone **3-5 days**, not more than **2 weeks** `[p564]` |
+| Approaches | Gilles **1927**; Keen **1909**; Quinn **1977**; towel clip **2005**; endoscopic **2008**; Swanson **2012** `[p565-p567]` |
+| Gillies incision | **2-2.5 cm**, **45 degrees** to the arch; no pressure **5-7 days** `[p567-p568]` |
+| ZF wiring | Holes **0.5 cm** from the ends; **26 gauge** double wire `[p570-p571]` |
+| Infraorbital nerve observation | **6-12 months** `[p573]` |
+| Nasal fracture repair | Within **7-10 days**; pack **3-4 days**; splint **5-7 days** `[p576-p577]` |""",
+}
