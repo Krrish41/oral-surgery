@@ -920,3 +920,141 @@ EXO_CHEAT_SECTIONS["ch20"] = {
 | Coronectomy | **45 degrees** below CEJ; roots **2-4 mm** below crest; age **40+**; Ecuyer and Debien **1984** `[p338]` |
 | Difficult extractions in studies | **4.1 to 44.5%** `[p327]` |""",
 }
+
+
+# ================================================================ Chapter 21 (surgical endodontics)
+def _svg_endo_indications():
+    body = _t(14, 18, "Surgical endodontics: indications and contraindications (OMS Reference p343)", 11, "#0f172a", weight="bold")
+    body += _b(230, 28, 180, 30, ["Surgical endodontics"], _SLT)
+    heads = [(14, "Failed nonsurgical treatment", _AMB), (224, "Biopsy", _BLU), (434, "Corrective surgery", _GRN)]
+    for x, h, pal in heads:
+        body += _line(320, 58, x + 96, 78)
+        body += _b(x, 78, 190, 26, [h], pal, 9.5)
+    L = [["Irretrievable filling or post", "Apical anomaly, open apex,", "resorption", "Instrument fragment, ledge,", "perforation", "Overfilling, sealer beyond apex", "Apical third fracture"],
+         ["Periapical granuloma / cyst", "Draining sinus not responding", "to RCT", "Patient not available", "for follow-up"],
+         ["Root resorptive defects,", "root caries", "Root resection", "Hemisection / bicuspidization", "Teeth with ceramic crowns"]]
+    for (x, h, pal), items in zip(heads, L):
+        for j, s in enumerate(items):
+            body += _t(x + 4, 120 + j * 12, s, 8.5)
+    body += _b(14, 214, 612, 40, ["Contraindications", "Leukemia, uncontrolled diabetes, anemia, thyrotoxicosis; non-restorable tooth; deep pockets with grade III mobility; uncorrectable traumatic occlusion; short root; unresponsive acute infection; roots near mental nerve, IAN or sinus"], _RED, 8.5)
+    return _svg(640, 266, body, 640)
+
+
+def _svg_apico():
+    body = _t(14, 18, "Apicoectomy and retrograde filling (OMS Reference p344-p346)", 11, "#0f172a", weight="bold")
+    labels = ["A. Semilunar incision", "B. Flap reflected", "C. Bur window", "D. Apex exposed", "E. Root tip cut (bevel 0-10 deg)", "F. Curettage", "G. Retrograde cavity", "H. Suturing"]
+    for i, lb in enumerate(labels):
+        col, row = i % 4, i // 4
+        x = 12 + col * 156
+        y = 28 + row * 100
+        body += f'<rect x="{x}" y="{y}" width="146" height="84" rx="6" fill="#fff" stroke="#cbd5e1"/>'
+        body += f'<rect x="{x+14}" y="{y+10}" width="118" height="20" fill="#fde68a" stroke="#b45309"/>'
+        body += f'<path d="M{x+56},{y+10} L{x+60},{y+54} L{x+72},{y+54} L{x+76},{y+10}" fill="#fff" stroke="#475569" stroke-width="1.5"/>'
+        if i == 0:
+            body += f'<path d="M{x+30},{y+40} Q{x+73},{y+66} {x+116},{y+40}" fill="none" stroke="#b91c1c" stroke-width="2"/>'
+        elif i == 1:
+            body += f'<path d="M{x+30},{y+40} Q{x+73},{y+66} {x+116},{y+40}" fill="none" stroke="#b91c1c" stroke-width="2"/>'
+            body += f'<path d="M{x+36},{y+42} L{x+112},{y+42} L{x+100},{y+70}" fill="#fecaca" stroke="#b91c1c"/>'
+        elif i == 2:
+            body += f'<circle cx="{x+54}" cy="{y+58}" r="3" fill="#475569"/><circle cx="{x+66}" cy="{y+62}" r="3" fill="#475569"/><circle cx="{x+78}" cy="{y+58}" r="3" fill="#475569"/>'
+        elif i == 3:
+            body += f'<rect x="{x+50}" y="{y+50}" width="32" height="22" fill="#e2e8f0" stroke="#475569" stroke-dasharray="3,2"/>'
+        elif i == 4:
+            body += f'<line x1="{x+50}" y1="{y+50}" x2="{x+84}" y2="{y+46}" stroke="#dc2626" stroke-width="2" stroke-dasharray="4,3"/>'
+        elif i == 5:
+            body += f'<rect x="{x+48}" y="{y+52}" width="36" height="20" fill="#fde68a" stroke="#475569" stroke-dasharray="3,2"/>'
+        elif i == 6:
+            body += f'<rect x="{x+60}" y="{y+46}" width="12" height="9" fill="#475569"/>'
+        else:
+            body += f'<line x1="{x+30}" y1="{y+40}" x2="{x+116}" y2="{y+40}" stroke="#b91c1c" stroke-width="2"/>'
+        body += _t(x + 73, y + 80, lb, 8, "#334155", "middle")
+    body += _t(14, 236, "Root tip cut 30-45 deg from perpendicular (current concept: bevel horizontal, at most 10 deg). Aim of root end filling: apical seal.", 8.5)
+    return _svg(640, 246, body, 640)
+
+
+EXO_SCHEMATICS.update({
+    "exo_ch21_surgical_endodontics_indications_contraindications": _svg_endo_indications(),
+    "exo_ch21_apicoectomy_technique_retrograde_filling": _svg_apico(),
+})
+
+EXO_FLASHCARDS.update({
+    "exo_ch21_surgical_endodontics_indications_contraindications": _fc([
+        ("Define surgical endodontics.", "Removal of pathologic tissues, other than the contents of the root canal, to retain a tooth with pulpal/periapical involvement (OMS Reference [p343])."),
+        ("Synonyms?", "Apicoectomy, apical surgery, endodontic surgery, root resection, root amputation, periradicular surgery (OMS Reference [p343])."),
+        ("Objective?", "A proper seal between the periodontium and the root canal foramina (OMS Reference [p343])."),
+        ("Indication groups?", "Failed nonsurgical treatment, biopsy, corrective surgery (OMS Reference [p343])."),
+        ("Contraindications?", "Leukemia, uncontrolled diabetes, anemia, thyrotoxicosis; non-restorable tooth; deep pockets with grade III mobility; uncorrectable occlusion; short root; unresponsive acute infection; roots near nerves or sinus (OMS Reference [p343])."),
+        ("Three accepted procedures?", "Immediate apicoectomy after root filling; apicoectomy after an earlier root filling; redo faulty filling then root amputation and curettage (OMS Reference [p343])."),
+    ]),
+    "exo_ch21_apicoectomy_technique_retrograde_filling": _fc([
+        ("Root tip sectioning angle?", "30-45 degrees from the perpendicular to the long axis facing buccally; current concept horizontal or at most 10 degrees (OMS Reference [p345])."),
+        ("Ochsenbein-Luebke flap?", "Submarginal envelope flap with a scalloped incision below the attached gingiva and one or two releasing incisions; for esthetic margins; contraindicated in periodontal breakdown, large lesion, short root (OMS Reference [p345])."),
+        ("Bony window technique?", "Round bur holes joined with a tapered fissure bur, avoiding adjoining roots (OMS Reference [p345])."),
+        ("Retropreparation?", "Ultrasonic tip; gutta-percha at the base recondensed with a 0.5 mm microplugger (OMS Reference [p345])."),
+        ("Aim of root end filling?", "Apical seal inhibiting leakage of residual irritants (OMS Reference [p345])."),
+        ("Retrograde materials?", "Gutta-percha, amalgam, gold foil, titanium screws, GIC, ZOE, Cavit, composite, polycarboxylate, silver points, MTA (OMS Reference [p345])."),
+        ("Bleeding control?", "Adrenaline pack 1:1,000, pressure pack or Gelfoam (OMS Reference [p346])."),
+        ("Postoperative complications?", "Abscess, fenestration, sinus tract, increased tooth mobility (OMS Reference [p346])."),
+    ]),
+})
+
+EXO_PRESETS.update({
+    "exo_ch21_surgical_endodontics_indications_contraindications": {
+        "title": "Surgical Endodontics Explorer",
+        "types": [
+            {"name": "Definition and objective", "badge": "Apical seal", "hemodynamics": "Pathologic tissue removal | Retain the tooth",
+             "summary": "Removal of pathologic tissues other than the canal contents to retain a tooth; objective is a proper seal between periodontium and root canal foramina (p343)."},
+            {"name": "Failed nonsurgical treatment", "badge": "Indication", "hemodynamics": "Filling or post | Anomaly | Procedural error",
+             "summary": "Irretrievable filling or post, apical anomalies, instrument fragmentation, ledging, perforation, overfilling, apical third fracture (p343)."},
+            {"name": "Biopsy and corrective surgery", "badge": "Indication", "hemodynamics": "Cyst | Sinus tract | Hemisection",
+             "summary": "Granuloma or cyst, draining sinus unresponsive to RCT, root resorption, root resection, hemisection/bicuspidization, ceramic crowns (p343)."},
+            {"name": "Contraindications", "badge": "Seven", "hemodynamics": "Systemic | Periodontal | Anatomical",
+             "summary": "Systemic disease, non-restorable tooth, grade III mobility, uncorrectable occlusion, short root, unresponsive acute infection, roots near nerves or sinus (p343)."},
+        ],
+    },
+    "exo_ch21_apicoectomy_technique_retrograde_filling": {
+        "title": "Apicoectomy Explorer",
+        "types": [
+            {"name": "Flaps", "badge": "Semilunar, submarginal", "hemodynamics": "Ochsenbein-Luebke | Envelope",
+             "summary": "Envelope flap extended one tooth on either side; Ochsenbein-Luebke scalloped submarginal incision for esthetic margins (p345)."},
+            {"name": "Bony window and resection", "badge": "30-45 degrees", "hemodynamics": "Round bur holes | Fissure bur | Bevel 0-10",
+             "summary": "Window over the apex; root tip cut at 30-45 degrees, current concept horizontal or at most 10 degrees (p345)."},
+            {"name": "Retropreparation", "badge": "Ultrasonic tip", "hemodynamics": "0.5 mm microplugger | Apical seal",
+             "summary": "Ultrasonic retropreparation, gutta-percha recondensed, root end filling to seal the apex (p345)."},
+            {"name": "Complications", "badge": "Intra and post", "hemodynamics": "Bleeding | Sinus | Abscess",
+             "summary": "Bleeding, neighboring root damage, sinus or canal entry; abscess, fenestration, sinus tract, tooth mobility (p346)."},
+        ],
+    },
+})
+
+EXO_COMPARISONS.append({
+    "id": "comp_semilunar_ochsenbein_luebke",
+    "title": "Semilunar versus Ochsenbein-Luebke Flap",
+    "table": [
+        ["Incision", "Curved, away from the margin", "Scalloped, below the attached gingiva, one or two releases"],
+        ["Indication", "Periapical surgery", "Esthetic gingival margin (maxillary teeth with crowns)"],
+        ["Contraindication", "Often lies on the bony defect", "Periodontal breakdown, large lesion, short root"],
+    ],
+})
+
+EXO_CHEAT_KEY_POINTS.append(
+    "Surgical endodontics (Ch 21): apicoectomy objective is an apical seal; root tip cut at 30-45 degrees (current bevel 0-10); Ochsenbein-Luebke flap; adrenaline pack 1:1,000 (OMS Reference, p343-p346)."
+)
+
+EXO_CHEAT_SECTIONS["ch21"] = {
+    "title": "Surgical Endodontics (Ch 21): Indications, Flaps & Apicoectomy",
+    "content": """| Item | Exact Value / Fact (`OMS Reference`) |
+|---|---|
+| Surgical endodontics | Removal of pathologic tissues other than canal contents to retain a tooth `[p343]` |
+| Synonyms | Apicoectomy, apical surgery, endodontic surgery, root resection, root amputation, periradicular surgery `[p343]` |
+| Objective | Proper seal between periodontium and root canal foramina `[p343]` |
+| Indication groups | Failed nonsurgical treatment; biopsy; corrective surgery `[p343]` |
+| Anesthesia | **Infiltration** `[p345]` |
+| Ochsenbein-Luebke flap | **Scalloped submarginal** incision below attached gingiva, 1-2 releases; esthetics; not with periodontal breakdown, large lesion, short root `[p345]` |
+| Bony window | Round bur holes joined with tapered fissure bur `[p345]` |
+| Root tip cut | **30-45 degrees** from perpendicular facing buccal; current concept **horizontal or max 10 degrees** `[p345]` |
+| Retropreparation | **Ultrasonic tip**; **0.5 mm** microplugger for gutta-percha `[p345]` |
+| Periapical bone defect | **Hydroxylapatite** packing `[p345]` |
+| Bleeding | **Adrenaline pack 1:1,000**, pressure pack, Gelfoam `[p346]` |
+| Postoperative complications | Abscess, fenestration, sinus tract, increased mobility `[p346]` |""",
+}

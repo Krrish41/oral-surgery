@@ -399,18 +399,56 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
-    "title": "Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 14,
-    "readingTime": "14 min read",
+    "id": "surgical-endodontics-definition-objectives-indications-contraindications",
+    "title": "Surgical Endodontics: Definition, Objectives, Indications & Contraindications",
+    "category": "Exodontia and Minor Oral Surgery",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
     "portal": "omfs",
     "portalName": "Oral and Maxillofacial Surgery Pro",
     "paper": "Year IV \u00b7 OMFS",
     "chapter": 22,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/surgical-endodontics-definition-objectives-indications-contraindications",
+    "order": 22,
+    "tags": [
+      "Exodontia and Minor Oral Surgery",
+      "omfs",
+      "surgical-endodontics-definition-objectives-indications-contraindications"
+    ]
+  },
+  {
+    "id": "apicoectomy-procedures-flaps-steps-retropreparation-retrograde-filling-complications",
+    "title": "Apicoectomy: Procedures, Flaps, Steps, Retropreparation, Retrograde Filling & Complications",
+    "category": "Exodontia and Minor Oral Surgery",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 23,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/apicoectomy-procedures-flaps-steps-retropreparation-retrograde-filling-complications",
+    "order": 23,
+    "tags": [
+      "Exodontia and Minor Oral Surgery",
+      "omfs",
+      "apicoectomy-procedures-flaps-steps-retropreparation-retrograde-filling-complications"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
+    "title": "Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 15,
+    "readingTime": "15 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 24,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/oral-surgery/#/topic/rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
-    "order": 22,
+    "order": 24,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "omfs",
