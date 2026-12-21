@@ -133,3 +133,12 @@ CHAPTERS = [
         ]
     }
 ]
+
+
+# --- Section 4: Exodontia and Minor Oral Surgical Procedures (content/exo_extras.py) ---
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from content.exo_extras import EXO_CHEAT_KEY_POINTS, EXO_CHEAT_SECTIONS
+CHAPTERS[0]['key_points'].extend(EXO_CHEAT_KEY_POINTS)
+CHAPTERS[0]['sections'].append(EXO_CHEAT_SECTIONS['ch18'])
+

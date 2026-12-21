@@ -590,3 +590,12 @@ FLASHCARDS = {
         }
     ]
 }
+
+
+# --- Section 4: Exodontia and Minor Oral Surgical Procedures (content/exo_extras.py) ---
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from content.exo_extras import EXO_SCHEMATICS, EXO_FLASHCARDS
+_SCHEMATICS.update(EXO_SCHEMATICS)
+FLASHCARDS.update(EXO_FLASHCARDS)
+

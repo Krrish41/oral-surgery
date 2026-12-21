@@ -303,3 +303,12 @@ EXAM_RUBRIC_CRITERIA = [
         "criteria": "Action potential with channel blockade, pterygomandibular space, three-position sequence, injection heights."
     }
 ]
+
+
+# --- Section 4: Exodontia and Minor Oral Surgical Procedures (content/exo_extras.py) ---
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from content.exo_extras import EXO_PRESETS, EXO_COMPARISONS
+CLASSIFICATION_PRESETS.update(EXO_PRESETS)
+COMPARISON_PAIRS.extend(EXO_COMPARISONS)
+
