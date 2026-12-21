@@ -599,3 +599,11 @@ from content.exo_extras import EXO_SCHEMATICS, EXO_FLASHCARDS
 _SCHEMATICS.update(EXO_SCHEMATICS)
 FLASHCARDS.update(EXO_FLASHCARDS)
 
+
+
+# --- Section 7: Maxillofacial Trauma (content/trauma_extras.py) ---
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from content.trauma_extras import TRAUMA_SCHEMATICS, TRAUMA_FLASHCARDS
+_SCHEMATICS.update(TRAUMA_SCHEMATICS)
+FLASHCARDS.update(TRAUMA_FLASHCARDS)

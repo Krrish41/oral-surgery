@@ -312,3 +312,11 @@ from content.exo_extras import EXO_PRESETS, EXO_COMPARISONS
 CLASSIFICATION_PRESETS.update(EXO_PRESETS)
 COMPARISON_PAIRS.extend(EXO_COMPARISONS)
 
+
+
+# --- Section 7: Maxillofacial Trauma (content/trauma_extras.py) ---
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from content.trauma_extras import TRAUMA_PRESETS, TRAUMA_COMPARISONS
+CLASSIFICATION_PRESETS.update(TRAUMA_PRESETS)
+COMPARISON_PAIRS.extend(TRAUMA_COMPARISONS)

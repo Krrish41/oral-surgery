@@ -437,6 +437,63 @@
     ]
   },
   {
+    "id": "general-care-of-the-injured-patient-and-basic-principles-priorities-bleeding-control-and-circulation",
+    "title": "General Care of the Injured Patient and Basic Principles: Priorities, Bleeding Control and Circulation",
+    "category": "Maxillofacial Trauma",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 24,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/general-care-of-the-injured-patient-and-basic-principles-priorities-bleeding-control-and-circulation",
+    "order": 24,
+    "tags": [
+      "Maxillofacial Trauma",
+      "omfs",
+      "general-care-of-the-injured-patient-and-basic-principles-priorities-bleeding-control-and-circulation"
+    ]
+  },
+  {
+    "id": "airway-maintenance-in-maxillofacial-trauma-causes-of-obstruction-nonsurgical-measures-and-tracheostomy",
+    "title": "Airway Maintenance in Maxillofacial Trauma: Causes of Obstruction, Nonsurgical Measures and Tracheostomy",
+    "category": "Maxillofacial Trauma",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 25,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/airway-maintenance-in-maxillofacial-trauma-causes-of-obstruction-nonsurgical-measures-and-tracheostomy",
+    "order": 25,
+    "tags": [
+      "Maxillofacial Trauma",
+      "omfs",
+      "airway-maintenance-in-maxillofacial-trauma-causes-of-obstruction-nonsurgical-measures-and-tracheostomy"
+    ]
+  },
+  {
+    "id": "soft-tissue-injuries-of-the-face-wound-management-types-of-wounds-gunshot-injuries-and-supportive-therapy",
+    "title": "Soft Tissue Injuries of the Face: Wound Management, Types of Wounds, Gunshot Injuries and Supportive Therapy",
+    "category": "Maxillofacial Trauma",
+    "readMinutes": 10,
+    "readingTime": "10 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 26,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/soft-tissue-injuries-of-the-face-wound-management-types-of-wounds-gunshot-injuries-and-supportive-therapy",
+    "order": 26,
+    "tags": [
+      "Maxillofacial Trauma",
+      "omfs",
+      "soft-tissue-injuries-of-the-face-wound-management-types-of-wounds-gunshot-injuries-and-supportive-therapy"
+    ]
+  },
+  {
     "id": "rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
     "title": "Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications",
     "category": "Rapid Revision & Cheat Sheet",
@@ -445,10 +502,10 @@
     "portal": "omfs",
     "portalName": "Oral and Maxillofacial Surgery Pro",
     "paper": "Year IV \u00b7 OMFS",
-    "chapter": 24,
+    "chapter": 27,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/oral-surgery/#/topic/rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
-    "order": 24,
+    "order": 27,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "omfs",
