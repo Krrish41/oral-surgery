@@ -62,19 +62,18 @@ def _svg_contra():
     body += _line(510, 100, 470, 128) + _line(510, 100, 560, 128)
     body += _b(10, 128, 150, 28, ["Relative"], _AMB) + _b(165, 128, 150, 28, ["Absolute"], _RED)
     body += _b(400, 128, 130, 28, ["Relative"], _AMB) + _b(535, 128, 115, 28, ["Absolute"], _RED)
-    body += _t(10, 172, "Cardiac, blood dyscrasias, uncontrolled DM / HTN,", 8.5)
-    body += _t(10, 183, "renal, hepatic, bleeding disorders, epilepsy,", 8.5)
-    body += _t(10, 194, "asthma / TB / COPD, steroids, chemotherapy", 8.5)
-    body += _t(10, 208, "Physiologic: pregnancy, menstruation, old age", 8.5, "#92400e", weight="bold")
-    body += _t(165, 172, "Irradiated area 6 mo to 1 yr; MI under 6 mo;", 8.5, "#991b1b")
-    body += _t(165, 183, "hemangioma / AV malformation / aneurysm;", 8.5, "#991b1b")
-    body += _t(165, 194, "pregnancy 1st and last trimester;", 8.5, "#991b1b")
-    body += _t(165, 205, "site of malignant tumor", 8.5, "#991b1b")
-    body += _t(400, 172, "Acute generalized periodontitis / ANUG,", 8.5)
-    body += _t(400, 183, "acute dentoalveolar abscess / cellulitis,", 8.5)
-    body += _t(400, 194, "acute pericoronitis", 8.5)
-    body += _t(10, 224, "Source: OMS Reference p288-p289", 8, "#64748b")
-    return _svg(660, 232, body, 660)
+    rel = ["Cardiac disease, blood", "dyscrasias, uncontrolled DM", "or HTN, renal, hepatic,", "bleeding disorders, epilepsy,", "asthma / TB / COPD, steroids,", "chemotherapy"]
+    for j, ln in enumerate(rel):
+        body += _t(10, 172 + j * 11, ln, 8.5)
+    body += _t(10, 244, "Physiologic: pregnancy, menstruation, old age", 8.5, "#92400e", weight="bold")
+    ab = ["Irradiated area 6 mo to 1 yr", "MI within 6 months", "Hemangioma / AV malformation /", "aneurysm", "Pregnancy 1st and last trimester", "Site of malignant tumor"]
+    for j, ln in enumerate(ab):
+        body += _t(170, 172 + j * 11, ln, 8.5, "#991b1b")
+    lo = ["Acute generalized periodontitis / ANUG,", "acute dentoalveolar abscess / cellulitis,", "acute pericoronitis"]
+    for j, ln in enumerate(lo):
+        body += _t(400, 172 + j * 11, ln, 8.5)
+    body += _t(10, 262, "Source: OMS Reference p288-p289", 8, "#64748b")
+    return _svg(660, 270, body, 660)
 
 
 def _svg_forceps():
@@ -168,9 +167,9 @@ def _svg_compl():
     for x, items in zip(xs, lists):
         for j, s in enumerate(items):
             body += _t(x + 4, 102 + j * 12, s, 8.5)
-    body += _b(330, 150, 300, 56, ["Hemorrhage types", "Primary: at surgery. Reactionary: within hours.", "Secondary: up to 14 days (infection)"], _AMB, 8.5)
-    body += _t(10, 236, "Source: OMS Reference p300-p301, p1120", 8, "#64748b")
-    return _svg(640, 244, body, 640)
+    body += _b(330, 176, 300, 52, ["Hemorrhage types", "Primary: at surgery. Reactionary: within hours.", "Secondary: up to 14 days (infection)"], _AMB, 8.5)
+    body += _t(10, 244, "Source: OMS Reference p300-p301, p1120", 8, "#64748b")
+    return _svg(640, 252, body, 640)
 
 
 EXO_SCHEMATICS = {
@@ -360,10 +359,10 @@ def _svg_principles_oral():
         col, row = i % 4, i // 4
         pal = _AMB if i % 2 == 0 else _BLU
         body += _b(12 + col * 158, 30 + row * 44, 148, 34, [n], pal, 9)
-    body += _b(12, 172, 300, 36, ["Three basic principles", "Access, unimpeded path of removal, controlled force"], _GRN, 9)
-    body += _b(330, 172, 300, 36, ["Purpose of surgery", "Eliminate / prevent disease, remove tissue, function and esthetics"], _SLT, 8.5)
-    body += _t(12, 226, "Minor oral surgery: completed by a dentist in not more than 30 minutes", 9, "#92400e", weight="bold")
-    return _svg(640, 236, body, 640)
+    body += _b(12, 212, 300, 36, ["Three basic principles", "Access, unimpeded path of removal, controlled force"], _GRN, 9)
+    body += _b(330, 212, 300, 36, ["Purpose of surgery", "Eliminate / prevent disease, remove tissue, function and esthetics"], _SLT, 8.5)
+    body += _t(12, 268, "Minor oral surgery: completed by a dentist in not more than 30 minutes", 9, "#92400e", weight="bold")
+    return _svg(640, 278, body, 640)
 
 
 def _svg_postage():
@@ -629,7 +628,6 @@ def _svg_winter_classes():
         body += f'<rect x="{cx-30}" y="58" width="20" height="40" rx="6" fill="#f1f5f9" stroke="#64748b"/>'
         if n == "Transverse":
             body += f'<ellipse cx="{cx+14}" cy="78" rx="20" ry="9" fill="#fde68a" stroke="#b45309" stroke-width="2"/>'
-            body += f'<text x="{cx+14}" y="82" font-size="7" fill="#334155" text-anchor="middle">buccolingual</text>'
         else:
             body += f'<g transform="translate({cx+14},78) rotate({ang})"><rect x="-10" y="-22" width="20" height="44" rx="6" fill="#fde68a" stroke="#b45309" stroke-width="2"/></g>'
         body += _t(cx, 116, n, 8.5, "#0369a1", "middle", "bold")
@@ -647,15 +645,15 @@ def _svg_winter_lines():
     body += '<rect x="100" y="70" width="40" height="70" rx="8" fill="#fff" stroke="#475569" stroke-width="2"/>'
     body += '<g transform="translate(205,120) rotate(-30)"><rect x="-22" y="-30" width="44" height="60" rx="9" fill="#fde68a" stroke="#b45309" stroke-width="2"/></g>'
     body += '<rect x="30" y="140" width="320" height="50" fill="#e2e8f0" stroke="#94a3b8"/>'
-    body += '<line x1="30" y1="68" x2="320" y2="68" stroke="#64748b" stroke-width="3"/>' + _t(326, 72, "White: occlusal plane", 9, "#334155")
-    body += '<line x1="96" y1="142" x2="320" y2="142" stroke="#d97706" stroke-width="3"/>' + _t(326, 146, "Amber: bone level", 9, "#b45309", weight="bold")
-    body += '<line x1="205" y1="142" x2="205" y2="108" stroke="#dc2626" stroke-width="3"/>' + _t(212, 160, "Red: perpendicular to the", 9, "#b91c1c", weight="bold") + _t(212, 172, "point of elevator application", 9, "#b91c1c")
-    body += _t(380, 70, "Red line over 5 mm: difficult", 9.5, "#92400e", weight="bold")
-    body += _t(380, 86, "Each extra mm: 3 times harder", 9) + _t(380, 100, "Over 9 mm: below the apices of 2nd molar", 9)
-    body += _t(380, 124, "Difficulty index (Table 20.5)", 9.5, "#0369a1", weight="bold")
+    body += '<line x1="30" y1="68" x2="250" y2="68" stroke="#64748b" stroke-width="3"/>' + _t(256, 72, "White: occlusal plane", 9, "#334155")
+    body += '<line x1="96" y1="142" x2="250" y2="142" stroke="#d97706" stroke-width="3"/>' + _t(256, 146, "Amber: bone level", 9, "#b45309", weight="bold")
+    body += '<line x1="205" y1="142" x2="205" y2="108" stroke="#dc2626" stroke-width="3"/>' + _t(212, 166, "Red: perpendicular to the", 9, "#b91c1c", weight="bold") + _t(212, 178, "point of elevator application", 9, "#b91c1c")
+    body += _t(400, 70, "Red line over 5 mm: difficult", 9.5, "#92400e", weight="bold")
+    body += _t(400, 86, "Each extra mm: 3 times harder", 9) + _t(400, 100, "Over 9 mm: below apices of 2nd molar", 9)
+    body += _t(400, 124, "Difficulty index (Table 20.5)", 9.5, "#0369a1", weight="bold")
     for k, s in enumerate(["7-10 very difficult", "5-7 moderately difficult", "3-4 minimally difficult"]):
-        body += _t(380, 140 + k * 13, s, 9)
-    body += _t(380, 188, "Example: 4 + 2 + 2 = 8 (very difficult)", 9, "#b91c1c", weight="bold")
+        body += _t(400, 140 + k * 13, s, 9)
+    body += _t(400, 188, "Example: 4 + 2 + 2 = 8 (very difficult)", 9, "#b91c1c", weight="bold")
     return _svg(640, 206, body, 640)
 
 
@@ -667,7 +665,7 @@ def _svg_flap_bone():
     body += '<rect x="160" y="66" width="34" height="46" rx="8" fill="#fde68a" stroke="#b45309" stroke-width="2"/>'
     body += '<path d="M56,60 L56,40" stroke="#b91c1c" stroke-width="2.5"/>'
     body += '<path d="M56,60 L200,60 L230,90" fill="none" stroke="#b91c1c" stroke-width="2.5"/>' + '<path d="M230,90 L260,50" stroke="#b91c1c" stroke-width="2.5"/>'
-    body += _t(64, 52, "anterior release", 8.5, "#b91c1c") + _t(236, 50, "distal release (buccal side, over", 8.5, "#b91c1c") + _t(236, 61, "external oblique ridge)", 8.5, "#b91c1c")
+    body += _t(64, 52, "anterior release", 8.5, "#b91c1c") + _t(266, 74, "distal release over", 8.5, "#b91c1c") + _t(266, 85, "ext. oblique ridge", 8.5, "#b91c1c")
     body += '<path d="M150,118 Q177,134 204,118" fill="none" stroke="#0369a1" stroke-width="3"/>' + _t(130, 148, "Buccal gutter (collar)", 8.5, "#0369a1", weight="bold")
     body += '<line x1="177" y1="66" x2="177" y2="112" stroke="#dc2626" stroke-width="2" stroke-dasharray="4,3"/>'
     body += _t(380, 50, "Do NOT take the distal incision lingually:", 9, "#b91c1c", weight="bold") + _t(380, 63, "lingual nerve above crest in about 17%", 8.5)
@@ -936,8 +934,8 @@ def _svg_endo_indications():
     for (x, h, pal), items in zip(heads, L):
         for j, s in enumerate(items):
             body += _t(x + 4, 120 + j * 12, s, 8.5)
-    body += _b(14, 214, 612, 40, ["Contraindications", "Leukemia, uncontrolled diabetes, anemia, thyrotoxicosis; non-restorable tooth; deep pockets with grade III mobility; uncorrectable traumatic occlusion; short root; unresponsive acute infection; roots near mental nerve, IAN or sinus"], _RED, 8.5)
-    return _svg(640, 266, body, 640)
+    body += _b(14, 210, 612, 54, ["Contraindications", "Leukemia, uncontrolled diabetes, anemia, thyrotoxicosis; non-restorable tooth; deep pockets with grade III mobility;", "uncorrectable traumatic occlusion; short root; unresponsive acute infection; roots near mental nerve, IAN or sinus"], _RED, 8)
+    return _svg(640, 274, body, 640)
 
 
 def _svg_apico():
