@@ -161,33 +161,46 @@
 156. [Unilateral Cleft Lip Repair: Millard's Rotation Advancement](#cleft_ch40_unilateral_lip_repair) - *Orofacial Clefts*
 157. [Bilateral Cleft Lip Repair and Columellar Lengthening](#cleft_ch40_bilateral_lip_repair) - *Orofacial Clefts*
 158. [Cleft Palate Repair: Functions of the Palate, Techniques and Postoperative Care](#cleft_ch40_palate_repair) - *Orofacial Clefts*
-159. [Etiology, Classification and Pathways of Odontogenic Infection: Abscess versus Cellulitis, Acute and Chronic Forms](#inf_ch42_etiology_classification_pathways_abscess_cellulitis) - *Orofacial Infections*
-160. [Microbiology of Odontogenic Infections and Antibiotic Therapy: Indications, Selection and Choice of Drug](#inf_ch42_microbiology_and_antibiotic_therapy_of_odontogenic_infection) - *Orofacial Infections*
-161. [Spread of Orofacial Infection: Routes, Lymph Nodes, Factors, Barriers and Anatomical Considerations](#inf_ch42_spread_of_orofacial_infection_lymph_nodes_barriers) - *Orofacial Infections*
-162. [Evaluation of the Patient with Orofacial Infection: History, Examination, Clinical Features and Imaging](#inf_ch42_evaluation_of_patient_with_orofacial_infection_imaging) - *Orofacial Infections*
-163. [Principles of Management of Acute Extensive Orofacial Infection: Airway, Admission, Drainage, Hilton's Method and Supportive Care](#inf_ch42_principles_of_management_incision_drainage_hiltons_method) - *Orofacial Infections*
-164. [Fascial Spaces of the Head and Neck: Organization of Cervical Fascia, Grodinsky and Holyoke Spaces and Classification of Spaces](#inf_ch42_fascial_spaces_cervical_fascia_classification) - *Orofacial Infections*
-165. [Primary Maxillary Spaces: Upper Lip, Canine Fossa, Palatal, Buccal and Infratemporal Space Infections](#inf_ch42_primary_maxillary_spaces_lip_canine_palatal_buccal_infratemporal) - *Orofacial Infections*
-166. [Primary Mandibular Spaces: Submental, Submandibular and Sublingual Space Infections](#inf_ch42_primary_mandibular_spaces_submental_submandibular_sublingual) - *Orofacial Infections*
-167. [Secondary Fascial Spaces: Temporal, Parotid, Masticatory and Submasseteric Space Infections](#inf_ch42_secondary_spaces_temporal_parotid_masticatory_submasseteric) - *Orofacial Infections*
-168. [Pterygomandibular, Lateral Pharyngeal, Retropharyngeal and Peritonsillar Spaces: Anatomy, Features and Drainage](#inf_ch42_pterygomandibular_lateral_pharyngeal_retropharyngeal_peritonsillar) - *Orofacial Infections*
-169. [Pericoronitis and Pericoronal Abscess: Definition, Etiology, Clinical Features and Spread](#inf_ch42_pericoronitis_pericoronal_abscess) - *Orofacial Infections*
-170. [Ludwig's Angina: Definition, Etiology, Pathology, Microbiology, Clinical Features, Spread and Fate](#inf_ch42_ludwigs_angina_definition_etiology_microbiology_clinical_features) - *Orofacial Infections*
-171. [Ludwig's Angina: Principles of Treatment, Airway Maintenance, Surgical Decompression, Antibiotics and Protocol](#inf_ch42_ludwigs_angina_principles_of_treatment_airway_drainage_antibiotics) - *Orofacial Infections*
-172. [Life-Threatening Complications: Carotid Sheath, Brain Abscess, Meningitis, Mediastinitis and Cavernous Sinus Thrombophlebitis](#inf_ch42_complications_carotid_sheath_brain_abscess_meningitis_mediastinitis_cavernous_sinus) - *Orofacial Infections*
-173. [Osteomyelitis of the Jaws: Definition, Predisposing Factors, Etiology, Pathogenesis, Blood Supply and Microbiology](#inf_ch43_osteomyelitis_definition_predisposing_pathogenesis_microbiology) - *Orofacial Infections*
-174. [Classification and Staging of Osteomyelitis: Hudson, Vibhagool and Cierny Systems](#inf_ch43_classification_and_staging_of_osteomyelitis) - *Orofacial Infections*
-175. [Acute Pyogenic Osteomyelitis: Microbiology, Etiology and Clinical Features](#inf_ch43_acute_pyogenic_osteomyelitis_etiology_clinical_features) - *Orofacial Infections*
-176. [Chronic Osteomyelitis: Clinical Features, Radiographic Findings and Imaging (CT, Radioisotope, PET)](#inf_ch43_chronic_osteomyelitis_radiographic_findings_and_imaging) - *Orofacial Infections*
-177. [Management of Osteomyelitis: Principles, Conservative Treatment, Antibiotic Regimens and Complications](#inf_ch43_diagnosis_conservative_management_antibiotic_regimens_complications) - *Orofacial Infections*
-178. [Hyperbaric Oxygen Therapy in Osteomyelitis and Osteoradionecrosis: Principle, Protocols, Contraindications and Complications](#inf_ch43_hyperbaric_oxygen_therapy_in_osteomyelitis_and_orn) - *Orofacial Infections*
-179. [Surgical Management of Osteomyelitis: Drainage, Debridement, Decortication, Sequestrectomy, Saucerization, Resection and Reconstruction](#inf_ch43_surgical_management_decortication_sequestrectomy_saucerization_resection) - *Orofacial Infections*
-180. [Infantile Osteomyelitis, Garre's Sclerosing Osteomyelitis and Chronic Sclerosing Osteomyelitis](#inf_ch43_infantile_garres_and_chronic_sclerosing_osteomyelitis) - *Orofacial Infections*
-181. [Actinomycotic Osteomyelitis of the Jaws: Definition, Types, Pathogenesis, Clinical Features, Diagnosis and Management](#inf_ch43_actinomycotic_osteomyelitis_of_the_jaws) - *Orofacial Infections*
-182. [Tuberculous Osteomyelitis of the Jaw Bones: Etiopathogenesis, Clinical Presentation and the Ten-Point Protocol](#inf_ch43_tuberculous_osteomyelitis_of_the_jaw_bones) - *Orofacial Infections*
-183. [Osteoradionecrosis of the Facial Bones: Radiation Effects, Definition, Incidence, Etiopathology, Clinical and Radiological Features](#inf_ch43_osteoradionecrosis_radiation_effects_definition_etiopathology_clinical_features) - *Orofacial Infections*
-184. [Osteoradionecrosis: Treatment, Marx Staging Protocol (Flowchart 43.1) and Prevention (Pre- and Postirradiation Dental Care)](#inf_ch43_osteoradionecrosis_treatment_staging_algorithm_and_prevention) - *Orofacial Infections*
-185. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+159. [Maxillary Sinus: Anatomy, Blood and Nerve Supply, Growth, Physiology and Functions](#sinus_ch41_anatomy_physiology) - *Maxillary Sinus*
+160. [Applied Surgical Anatomy of the Maxillary Sinus](#sinus_ch41_applied_anatomy) - *Maxillary Sinus*
+161. [Clinical Examination and Radiology of the Maxillary Sinus](#sinus_ch41_examination_radiology) - *Maxillary Sinus*
+162. [Odontogenic Sinusitis: Etiology, Spread from Apical Abscess, Features and Management](#sinus_ch41_odontogenic_sinusitis) - *Maxillary Sinus*
+163. [Acute Maxillary Sinusitis: Signs, Symptoms, Investigations and Management](#sinus_ch41_acute_sinusitis) - *Maxillary Sinus*
+164. [Chronic Maxillary Sinusitis and Surgical Drainage of the Antrum](#sinus_ch41_chronic_sinusitis) - *Maxillary Sinus*
+165. [Oroantral Communication and Fistula: Definition and Etiology](#sinus_ch41_oaf_definition_etiology) - *Maxillary Sinus*
+166. [Oroantral Communication and Fistula: Symptoms, Signs, Confirmation and Sequelae](#sinus_ch41_oaf_clinical_features) - *Maxillary Sinus*
+167. [Management of Oroantral Communication and Fistula: Timing, Supportive and Temporary Measures](#sinus_ch41_oaf_management) - *Maxillary Sinus*
+168. [Buccal Advancement Flap (Rehrmann) and Intranasal Antrostomy](#sinus_ch41_buccal_flap) - *Maxillary Sinus*
+169. [Palatal Rotation Advancement Flap (Ashley) and Combined Flaps](#sinus_ch41_palatal_flap) - *Maxillary Sinus*
+170. [Caldwell-Luc Operation: Indications, Technique and Aftercare](#sinus_ch41_caldwell_luc) - *Maxillary Sinus*
+171. [Functional Endoscopic Sinus Surgery: History, Indications, Anand and Panje Types and Technique](#sinus_ch41_fess) - *Maxillary Sinus*
+172. [Etiology, Classification and Pathways of Odontogenic Infection: Abscess versus Cellulitis, Acute and Chronic Forms](#inf_ch42_etiology_classification_pathways_abscess_cellulitis) - *Orofacial Infections*
+173. [Microbiology of Odontogenic Infections and Antibiotic Therapy: Indications, Selection and Choice of Drug](#inf_ch42_microbiology_and_antibiotic_therapy_of_odontogenic_infection) - *Orofacial Infections*
+174. [Spread of Orofacial Infection: Routes, Lymph Nodes, Factors, Barriers and Anatomical Considerations](#inf_ch42_spread_of_orofacial_infection_lymph_nodes_barriers) - *Orofacial Infections*
+175. [Evaluation of the Patient with Orofacial Infection: History, Examination, Clinical Features and Imaging](#inf_ch42_evaluation_of_patient_with_orofacial_infection_imaging) - *Orofacial Infections*
+176. [Principles of Management of Acute Extensive Orofacial Infection: Airway, Admission, Drainage, Hilton's Method and Supportive Care](#inf_ch42_principles_of_management_incision_drainage_hiltons_method) - *Orofacial Infections*
+177. [Fascial Spaces of the Head and Neck: Organization of Cervical Fascia, Grodinsky and Holyoke Spaces and Classification of Spaces](#inf_ch42_fascial_spaces_cervical_fascia_classification) - *Orofacial Infections*
+178. [Primary Maxillary Spaces: Upper Lip, Canine Fossa, Palatal, Buccal and Infratemporal Space Infections](#inf_ch42_primary_maxillary_spaces_lip_canine_palatal_buccal_infratemporal) - *Orofacial Infections*
+179. [Primary Mandibular Spaces: Submental, Submandibular and Sublingual Space Infections](#inf_ch42_primary_mandibular_spaces_submental_submandibular_sublingual) - *Orofacial Infections*
+180. [Secondary Fascial Spaces: Temporal, Parotid, Masticatory and Submasseteric Space Infections](#inf_ch42_secondary_spaces_temporal_parotid_masticatory_submasseteric) - *Orofacial Infections*
+181. [Pterygomandibular, Lateral Pharyngeal, Retropharyngeal and Peritonsillar Spaces: Anatomy, Features and Drainage](#inf_ch42_pterygomandibular_lateral_pharyngeal_retropharyngeal_peritonsillar) - *Orofacial Infections*
+182. [Pericoronitis and Pericoronal Abscess: Definition, Etiology, Clinical Features and Spread](#inf_ch42_pericoronitis_pericoronal_abscess) - *Orofacial Infections*
+183. [Ludwig's Angina: Definition, Etiology, Pathology, Microbiology, Clinical Features, Spread and Fate](#inf_ch42_ludwigs_angina_definition_etiology_microbiology_clinical_features) - *Orofacial Infections*
+184. [Ludwig's Angina: Principles of Treatment, Airway Maintenance, Surgical Decompression, Antibiotics and Protocol](#inf_ch42_ludwigs_angina_principles_of_treatment_airway_drainage_antibiotics) - *Orofacial Infections*
+185. [Life-Threatening Complications: Carotid Sheath, Brain Abscess, Meningitis, Mediastinitis and Cavernous Sinus Thrombophlebitis](#inf_ch42_complications_carotid_sheath_brain_abscess_meningitis_mediastinitis_cavernous_sinus) - *Orofacial Infections*
+186. [Osteomyelitis of the Jaws: Definition, Predisposing Factors, Etiology, Pathogenesis, Blood Supply and Microbiology](#inf_ch43_osteomyelitis_definition_predisposing_pathogenesis_microbiology) - *Orofacial Infections*
+187. [Classification and Staging of Osteomyelitis: Hudson, Vibhagool and Cierny Systems](#inf_ch43_classification_and_staging_of_osteomyelitis) - *Orofacial Infections*
+188. [Acute Pyogenic Osteomyelitis: Microbiology, Etiology and Clinical Features](#inf_ch43_acute_pyogenic_osteomyelitis_etiology_clinical_features) - *Orofacial Infections*
+189. [Chronic Osteomyelitis: Clinical Features, Radiographic Findings and Imaging (CT, Radioisotope, PET)](#inf_ch43_chronic_osteomyelitis_radiographic_findings_and_imaging) - *Orofacial Infections*
+190. [Management of Osteomyelitis: Principles, Conservative Treatment, Antibiotic Regimens and Complications](#inf_ch43_diagnosis_conservative_management_antibiotic_regimens_complications) - *Orofacial Infections*
+191. [Hyperbaric Oxygen Therapy in Osteomyelitis and Osteoradionecrosis: Principle, Protocols, Contraindications and Complications](#inf_ch43_hyperbaric_oxygen_therapy_in_osteomyelitis_and_orn) - *Orofacial Infections*
+192. [Surgical Management of Osteomyelitis: Drainage, Debridement, Decortication, Sequestrectomy, Saucerization, Resection and Reconstruction](#inf_ch43_surgical_management_decortication_sequestrectomy_saucerization_resection) - *Orofacial Infections*
+193. [Infantile Osteomyelitis, Garre's Sclerosing Osteomyelitis and Chronic Sclerosing Osteomyelitis](#inf_ch43_infantile_garres_and_chronic_sclerosing_osteomyelitis) - *Orofacial Infections*
+194. [Actinomycotic Osteomyelitis of the Jaws: Definition, Types, Pathogenesis, Clinical Features, Diagnosis and Management](#inf_ch43_actinomycotic_osteomyelitis_of_the_jaws) - *Orofacial Infections*
+195. [Tuberculous Osteomyelitis of the Jaw Bones: Etiopathogenesis, Clinical Presentation and the Ten-Point Protocol](#inf_ch43_tuberculous_osteomyelitis_of_the_jaw_bones) - *Orofacial Infections*
+196. [Osteoradionecrosis of the Facial Bones: Radiation Effects, Definition, Incidence, Etiopathology, Clinical and Radiological Features](#inf_ch43_osteoradionecrosis_radiation_effects_definition_etiopathology_clinical_features) - *Orofacial Infections*
+197. [Osteoradionecrosis: Treatment, Marx Staging Protocol (Flowchart 43.1) and Prevention (Pre- and Postirradiation Dental Care)](#inf_ch43_osteoradionecrosis_treatment_staging_algorithm_and_prevention) - *Orofacial Infections*
+198. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -26809,6 +26822,1983 @@ Draw in exam: palate with a unilateral cleft, lateral releasing incisions, mucop
 
 ---
 
+<a id='sinus_ch41_anatomy_physiology'></a>
+## Maxillary Sinus: Anatomy, Blood and Nerve Supply, Growth, Physiology and Functions
+**Category:** Maxillary Sinus | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- Described in 1651 by Nathaniel Highmore, hence the antrum of Highmore; it is the largest paranasal sinus (OMS Reference, p825).
+- Average 3.5 (anteroposterior) x 3.2 (height) x 2.5 cm (width); volume 15-30 mL; ostium 3-6 mm opening into the middle meatus (p825).
+- Pyramid: base is the lateral wall of the nose, apex points into the zygomatic process of the maxilla (p825).
+- Lining is the schneiderian membrane: mucus secreting, pseudostratified, ciliated, columnar epithelium (p826).
+- Adult size is reached by 15 years for oroantral fistula risk (p826); Table 41.1 gives adult size at 18 years (p826).
+
+> [!TIP]
+> **Clinical Pearl:** The ostium sits high on the medial wall, so the antrum drains against gravity and depends on its cilia.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the surgical anatomy of the maxillary sinus and add a note on its functions.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Anatomy of the maxillary sinus.
+2. **[Predicted]** Nerve supply of the maxillary sinus.
+3. **[Predicted]** Growth of the maxillary sinus.
+4. **[Predicted]** Functions of the paranasal sinuses.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What is the antrum of Highmore?
+2. **[Predicted]** Where does the ostium open?
+3. **[Predicted]** What is the schneiderian membrane?
+
+
+#### 2. Introduction and Shape
+
+(`OMS Reference` [p825])
+
+- First described in **1651** by **Nathaniel Highmore**, so it is also known as the **antrum of Highmore**.
+- Two in number, one on either side of the maxilla; the **largest of the paranasal air sinuses**.
+- They communicate with the other paranasal sinuses through the lateral wall of the nose.
+- They may be identical or asymmetrical in size and shape.
+- Average dimensions: about **3.5 (anteroposterior) x 3.2 (height) x 2.5 cm (width)** (Turner 1902).
+- Volume **15-30 mL**. Ostium **3-6 mm** in diameter, opening into the **middle meatus**.
+- Pyramidal in shape: a **base**, an **apex** and **four sides**.
+ - Base: the lateral wall of the nose.
+ - Apex: projects laterally into the zygomatic process of the maxilla; may extend into the zygomatic bone when the sinus is very large.
+
+
+#### 3. Walls of the Pyramid
+
+(`OMS Reference` [p825])
+
+| Wall | Formed by | Surgical significance |
+|---|---|---|
+| Roof | Thin orbital plate (floor of orbit) | Separates it from orbital contents; the **infraorbital canal** with its vessels and nerves runs along it |
+| Anterior | Facial surface of the maxilla | Route of surgical entry |
+| Posterior | Infratemporal surface of the maxilla | Separates the sinus from the infratemporal and pterygopalatine fossae; pierced by the **posterior superior alveolar nerves** going to the molars |
+| Floor | Alveolar process of the maxilla and lateral hard palate | Carries the roots of premolars and molars |
+
+**Coronal section, labelled parts (Fig. 41.2):** ethmoidal air cells, middle meatus, opening of the maxillary sinus, maxillary sinus, inferior meatus, inferior concha, middle concha, bulla ethmoidalis, superior concha.
+
+**Paranasal sinuses (Fig. 41.1):** frontal sinus, ethmoid air cells, sphenoid sinus, maxillary sinus.
+
+
+#### 4. Blood Supply and Lymphatics
+
+(`OMS Reference` [p826])
+
+- **Arteries** pierce the bone and come from the **facial, maxillary, infraorbital and greater palatine** arteries.
+- **Veins** accompany the arteries and drain into the anterior facial vein and then to the **pterygoid plexus**.
+- **Lymphatics** drain through the infraorbital foramen or through the ostium, then to the **submandibular and deep cervical** nodes.
+
+
+#### 5. Nerve Supply
+
+(`OMS Reference` [p826])
+
+- **Last (1959):** superior dental nerves (anterior, middle and posterior) and the **greater palatine** nerve, all branches of the **maxillary division** of the trigeminal nerve.
+- Their pathways matter surgically: they can be damaged during surgery on the anterior and posterior walls of the antrum.
+- **Anterior superior dental nerve:** leaves the infraorbital nerve about **15 mm from the infraorbital foramen** and courses down the anterior wall.
+- **Middle superior dental nerve:** probably present in **more than 50%**; when present it arises from the lateral aspect of the infraorbital nerve.
+- **Harrison (1971):** it may run in the posterior, lateral or anterior wall of the antrum.
+- **Posterior superior dental nerve (Harrison):** two main offshoots.
+ - The superior branch tunnels the lateral wall of the antrum and runs at the level of the malar tuberosity.
+ - The larger inferior branch lies below and courses parallel to the transverse facial part of the anterior nerve.
+
+
+#### 6. Embryology: Growth of the Sinus
+
+(`OMS Reference` [p826])
+
+In early stages the sinus is **high in the maxilla**; it later grows downward by **pneumatization**.
+
+**Table 41.1: Stages of growth of the maxillary sinus**
+
+| Time | Growth | Shape |
+|---|---|---|
+| 3/12 IU | Outpouching in middle meatus | not given |
+| Birth | Tubular: 2 cm x 1 cm x 1 cm | blank |
+| (no age printed) | 3 mm per year x 2 mm x 2 mm | Tubular |
+| 9 years | 60% of adult size | Ovoid |
+| 12 years | Antral floor parallels nasal floor | not given |
+| 18 years | Adult size | Pyramidal |
+
+- Expansion normally **ceases after eruption of the permanent teeth**.
+- Occasionally the sinus pneumatizes further after removal of maxillary posterior teeth and extends into the residual alveolar process.
+- In adults the apices of posterior teeth may extend into the sinus cavity.
+
+
+#### 7. Physiology and Functions
+
+(`OMS Reference` [p826])
+
+> "The sinuses are lined by respiratory epithelium; namely, the mucus secreting; pseudostratified, ciliated, columnar epithelium. It is also known as schneiderian membrane."
+
+**Mucociliary mechanism:** removes particulate matter and bacteria; cilia move mucus and debris **towards the ostium**, to be discharged in the middle meatus.
+
+**Functions**
+
+1. Impart resonance to the voice.
+2. Increase the surface area and lighten the skull.
+3. Moisten and warm the inspired air.
+4. Filter debris from the inspired air.
+5. Lie in front of the forebrain and olfactory region, forming **air padding** that gives thermal insulation to these tissues.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a coronal section of the antrum showing orbit floor, infraorbital canal, ostium, middle and inferior meatus, conchae and molar roots. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Walls of the maxillary sinus
+
+| Wall | Related structure |
+| --- | --- |
+| Roof | Orbit, infraorbital nerve and vessels |
+| Floor | Roots of premolars and molars |
+| Posterior | Infratemporal and pterygopalatine fossae, PSA nerves |
+| Medial (base) | Nasal cavity, ostium in middle meatus |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a coronal section of the antrum showing orbit floor, infraorbital canal, ostium, middle and inferior meatus, conchae and molar roots.
+
+
+### High-Yield Viva Voce Pearls
+- Who first described the maxillary sinus, and when? (Answer: Nathaniel Highmore, 1651)
+- What are its average dimensions? (Answer: 3.5 anteroposterior x 3.2 height x 2.5 cm width)
+- What is its volume? (Answer: 15-30 mL)
+- What is the diameter of the ostium and where does it open? (Answer: 3-6 mm, middle meatus)
+- What forms the base and apex? (Answer: Lateral wall of the nose; zygomatic process of the maxilla)
+- What forms the roof and what runs in it? (Answer: Orbital plate; infraorbital canal with vessels and nerve)
+- Which arteries supply the lining? (Answer: Facial, maxillary, infraorbital and greater palatine)
+- What is the venous drainage? (Answer: Anterior facial vein, then pterygoid plexus)
+- What is the lymphatic drainage? (Answer: Via infraorbital foramen or ostium to submandibular and deep cervical nodes)
+- Which nerves supply the sinus? (Answer: Anterior, middle and posterior superior dental and greater palatine nerves)
+- What is the lining epithelium? (Answer: Mucus secreting pseudostratified ciliated columnar (schneiderian membrane))
+- What is its size at 9 years? (Answer: 60% of adult size, ovoid)
+- Name its functions. (Answer: Voice resonance, lightening the skull, warming and moistening air, filtering, thermal insulation)
+
+
+---
+
+<a id='sinus_ch41_applied_anatomy'></a>
+## Applied Surgical Anatomy of the Maxillary Sinus
+**Category:** Maxillary Sinus | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- Roots of the second molar are closest to the floor, then first molar, third molar, second premolar, first premolar and canine (OMS Reference, p826).
+- The floor of the sinus is about 1.25 cm below the floor of the nose (p828); the antrostomy section gives about 1.5 cm (p842).
+- Antral puncture: middle meatus in children, inferior meatus in adults (p828).
+- Canine fossa wall is very thin: used for diagnostic aspiration and the Caldwell-Luc operation (p828).
+- A foreign body that does not move on serial films is trapped in polyps or mucosa, or lies between lining and bone (p828-p829).
+
+> [!TIP]
+> **Clinical Pearl:** Do not chase a broken upper molar root with blind force: that is how it ends up in the antrum.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss the applied surgical anatomy of the maxillary sinus.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Relationship of maxillary teeth to the antrum.
+2. **[Predicted]** Factors increasing the risk of oroantral fistula.
+3. **[Predicted]** Antral puncture.
+4. **[Predicted]** Canine fossa.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which tooth root is closest to the sinus floor?
+2. **[Predicted]** Why is oroantral fistula rare in children?
+3. **[Predicted]** What is the effect of sinus roof involvement by tumour?
+
+
+#### 2. Root Apices and the Sinus Floor
+
+(`OMS Reference` [p826])
+
+- In adults there is a distance of approximately **1-1.25 cm** between the floor of the sinus and the root apices of maxillary posterior teeth.
+- Sometimes the floor is in close proximity with these roots; which teeth are closest varies from study to study.
+- **Von Bornsdorff (1925):** roots of the **second molar** were closest to the floor; **Paatero (1939)** confirmed this.
+- Order of frequency after the second molar: **first molar, third molar, second premolar, first premolar, canine**.
+- Periapical films show the close proximity of upper posterior roots to the sinus floor (Figs 41.3A to C).
+
+
+#### 3. Children and Young Adults
+
+(`OMS Reference` [p826-p827])
+
+- The sinus reaches its normal adult size by the age of **15 years**, so the risk of creating an oroantral fistula is **less in children and young adults**.
+- In adults the roots are usually in proximity to the floor.
+- Inadvertent displacement of teeth or roots into the antrum is also less in young adults (Killey and Kay 1972).
+
+
+#### 4. Circumstances with Increased Likelihood of Oroantral Fistula
+
+(`OMS Reference` [p827])
+
+- **Large sinuses**
+ - The floor is thinned out and may fracture when force is applied during extraction of upper posterior teeth.
+ - The floor may dip between adjacent teeth and between the roots of one tooth, so apices (especially the **palatal root**) cause elevations in the antral floor.
+- **Unerupted or partially erupted maxillary third molar**
+ - Lies close to the sinus and may be displaced into it, especially with **conical roots** (Fig. 41.4).
+ - Attempts to remove broken apices may displace them into the sinus if extreme care is not taken.
+ - An unerupted third molar in the tuberosity is a **line of weakness**: extracting the adjacent second molar may fracture the tuberosity.
+
+
+#### 5. Lining of the Sinus; Cracks and Fractures of the Floor
+
+(`OMS Reference` [p827-p828])
+
+**Lining**
+
+- It does not get torn unless the extraction force is undue or there is careless post-extraction manipulation in the socket.
+- A breach can be confirmed by routine **occipitomental (OM) radiographs**: the sinus shows radiopacity that **persists for 10 days to 2 weeks**.
+- If the lining is breached, blood collects in the sinus and may escape from the ostium as **unilateral epistaxis**.
+
+**Cracks and fractures of the bony floor**
+
+- Usually heal even with an accompanying tear of the lining.
+- If the clot breaks down, an oroantral communication results; if not noted at extraction, it shows itself **within 10 days**, becoming an oroantral fistula with foul-smelling pus.
+- Fracture of the floor may follow extraction of upper molars. These teeth are sometimes easier to extract in adults than in children aged **7-8 years**, where the three divergent roots of the first molar may be completely embedded in alveolar bone.
+
+
+#### 6. Periapical Disease, Nerve Pressure and Tumours
+
+(`OMS Reference` [p828])
+
+**Periapical involvement**
+
+- Acute or chronic abscess of teeth related to the floor may secondarily involve the sinus; pus discharging into it produces a **fluid level**.
+- Extracting such a tooth leaves a clot that gets infected, creating an oroantral fistula.
+
+**Pressure on the nerves within the antrum**
+
+- Occurs in acute sinusitis: pus cannot escape because inflamed mucosa occludes the ostium.
+
+**Tumours of the antrum (anterior and infratemporal walls are very thin)**
+
+| Direction of spread | Presentation |
+|---|---|
+| Anterolateral walls | Swelling of the cheek |
+| Floor | Palatal lump or swelling in the buccal sulcus; loose teeth, pulp necrosis from lost blood supply, then acute apical abscess |
+| Posterior wall | Posterior superior alveolar nerves destroyed: anaesthesia of gingiva or teeth of the molar region |
+| Roof (as good as orbital floor) | Infraorbital anaesthesia; altered pupillary level, eye lifted up, proptosis |
+| Orbital muscles or nerves | Strabismus with diplopia |
+| Nasal side | Nostril occluded; tumour may protrude through it |
+
+
+#### 7. Paraesthesia, Mucosa, Antral Puncture and Canine Fossa
+
+(`OMS Reference` [p828])
+
+**Paraesthesia of maxillary teeth after surgery on the lateral antral wall**
+
+- Incidence varies between studies; in the larger percentage sensation gradually returns; very few permanent cases are reported.
+
+**Infected mucous membrane**
+
+- Left in situ, the ciliated columnar epithelium may regenerate once infection is controlled.
+- If the lining is stripped, **nasal mucosa extends through the ostium**.
+
+**Antral puncture**
+
+- Through the **middle meatus in children** and the **inferior meatus in adults**.
+- The puncture or intranasal antrostomy in the inferior meatus becomes a point of dependent drainage.
+- The floor of the sinus is about **1.25 cm below the floor of the nose**.
+
+**Canine fossa**
+
+- The wall is very thin here. Used for (1) diagnostic aspiration and (2) the site of the **Caldwell-Luc** operation (antral exploration with or without an intraoral antrostomy).
+
+
+#### 8. Fractures and Foreign Bodies
+
+(`OMS Reference` [p828-p829])
+
+**Middle third fractures**
+
+- The thin walls fracture easily.
+- Zygomatic fractures push the zygomatic buttress into the sinus.
+- **Le Fort I, II and III** fractures disturb the walls of the sinus.
+
+**Foreign bodies (tooth, root fragment, other objects)**
+
+- They change position with movement of the head; confirm with **serial radiographs** (Figs 41.5A to C).
+- If it does not move on consecutive films it is either (1) trapped in polyps or thick mucosa, or (2) lying between the lining and the bony wall.
+- A root piece pushed into the sinus can be recovered through a **Caldwell-Luc** approach (Fig. 41.6).
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the upper posterior teeth with the sinus floor above them, numbered in order of closeness. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Antral puncture site by age
+
+| Patient | Route |
+| --- | --- |
+| Child | Middle meatus |
+| Adult | Inferior meatus |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the upper posterior teeth with the sinus floor above them, numbered in order of closeness.
+
+
+### High-Yield Viva Voce Pearls
+- What distance usually separates the sinus floor from posterior root apices in adults? (Answer: About 1-1.25 cm)
+- Which roots are closest to the floor? (Answer: Second molar)
+- Give the order after the second molar. (Answer: First molar, third molar, second premolar, first premolar, canine)
+- Why is oroantral fistula less common in children? (Answer: The sinus reaches adult size only by 15 years)
+- Which root of a molar most often raises the floor? (Answer: The palatal root)
+- Why is an unerupted third molar in the tuberosity important? (Answer: It is a line of weakness; extracting the second molar may fracture the tuberosity)
+- How long does radiopacity persist after a breach of the lining? (Answer: 10 days to 2 weeks on OM views)
+- What nosebleed suggests a breach? (Answer: Unilateral epistaxis)
+- Within how many days does an unnoticed communication declare itself? (Answer: Within 10 days)
+- Where is antral puncture done in adults and in children? (Answer: Inferior meatus in adults; middle meatus in children)
+- How far below the nasal floor is the sinus floor? (Answer: About 1.25 cm (p828); 1.5 cm is given on p842)
+- Why is the canine fossa used surgically? (Answer: Very thin wall: aspiration and Caldwell-Luc)
+- What does diplopia mean with an antral tumour? (Answer: Orbital muscles or their nerves are involved)
+
+
+---
+
+<a id='sinus_ch41_examination_radiology'></a>
+## Clinical Examination and Radiology of the Maxillary Sinus
+**Category:** Maxillary Sinus | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- Transillumination: the affected sinus transmits less light (OMS Reference, p829).
+- Extraoral views: OM, lateral skull, submentovertex, linear tomography, OPG and CT; intraoral views: occlusal, lateral occlusal and periapical (p829).
+- The 15 degree OM view shows a horizontal fluid level that stays horizontal when the head is tilted (p830).
+- Normal antral lining is 1-2 mm and may increase 10-15 times in sinusitis (p831).
+- 25-30% of asymptomatic subjects show antral abnormalities (p831).
+
+> [!TIP]
+> **Clinical Pearl:** An opaque antrum is not a diagnosis: fluid, thick mucosa, blood, polyps and pus all look alike.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss the clinical and radiological examination of the maxillary sinus.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Water's view.
+2. **[Predicted]** Radiographs of the maxillary sinus.
+3. **[Predicted]** Transillumination.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What causes complete opacification of a sinus?
+2. **[Predicted]** What is the normal thickness of antral mucosa?
+3. **[Predicted]** Which view shows the posterior walls?
+
+
+#### 2. Clinical Examination
+
+(`OMS Reference` [p829])
+
+- **Extraoral:** pain and tenderness, swelling over the prominence of the cheek bones.
+- **Intraoral:** pain, tenderness and swelling over the maxilla between the **canine fossa and the zygomatic buttress**.
+- **Transillumination:** the affected sinus shows decreased transmission of light due to fluid, debris, pus and thickened mucosa.
+
+
+#### 3. Radiographic Views and the Normal Antrum
+
+(`OMS Reference` [p829-p830])
+
+| Extraoral views | Intraoral views |
+|---|---|
+| Occipitomental (OM) | Occlusal |
+| Lateral skull | Lateral occlusal |
+| Submentovertex (SMV) | Periapical |
+| Linear tomography | |
+| Orthopantomography | |
+| Computed axial tomography (CAT) | |
+
+- A **normal antrum** is a large air-filled, radiolucent cavity surrounded by bone and the dentoalveolar component, outlined all round by a well-demarcated layer of **cortical bone**.
+- Always compare with the other side.
+- **Look for:** mucosal thickening on the bony walls (chronic disease), **air-fluid levels** (mucus, pus or blood) and foreign bodies.
+- Root apices of posterior teeth and impacted third molars may be seen projecting into the sinus.
+- In edentulous areas pneumatization may carry the sinus almost to the alveolar crest.
+
+
+#### 4. Opacification, Cortical Disruption and Odontogenic Lesions
+
+(`OMS Reference` [p830])
+
+**Complete opacification:** (1) mucosal hypertrophy; (2) accumulation of fluid; (3) blood after trauma; (4) neoplasia.
+
+**Disruption of the cortical outline:** (1) trauma; (2) tumours; (3) surgical procedures on the walls.
+
+**Odontogenic lesions** (granulomas, cysts) may produce radiolucent areas extending into the sinus. Differentiate by:
+
+- Association with the tooth apex.
+- Clinical correlation with the dental examination.
+- A cortical bony margin on the radiograph.
+
+
+#### 5. Individual Views
+
+(`OMS Reference` [p830])
+
+**Occipitomental view**
+
+- 15 degree OM view, first described by **Water's and Waldron (1915)**.
+- Pus produces a **horizontal fluid level**, provided there is air above it.
+- Confirm by repeating with the head tilted towards the side of pathology: the fluid level **remains horizontal**.
+- Very viscous fluid may not give a completely straight, level surface.
+- Figs 41.7A to C: Water's views and a CT showing a hazy right antrum (chronic sinusitis; one with oroantral fistula 3 months after extraction of the upper right first molar).
+
+| View | Use |
+|---|---|
+| Lateral skull | Confirms fluid level and cyst; localizes a foreign body (e.g. a root) lying high in the sinus |
+| Submentovertex | Shows the posterior walls; with OM and lateral views shows most of the bony margins of both antra |
+| Occipitofrontal | Detects multisinusitis or pansinusitis |
+| Tomography | Solid masses (osteoma, antroliths) and early erosion of walls by malignancy |
+| Orthopantograph | Routine detection of odontogenic and mucosal cysts (a probe on a panoramic film shows an oroantral communication, Fig. 41.8) |
+
+
+#### 6. Intraoral Views and Interpretation
+
+(`OMS Reference` [p831])
+
+**Intraoral films**
+
+- Locate and retrieve foreign bodies (teeth, roots, bone fragments) and plan their removal.
+- Show root fragments in the sinus cavity and separate apices that are **intra-antral but extramucosal**.
+
+**Interpretation of opacities**
+
+- Cannot be specific: transudates, exudates, blood, gross mucosal thickening, or a sinus full of blood, pus or polyps all give the same complete opacity and cannot be told apart radiologically.
+- Normal lining is about **1-2 mm**; in sinusitis it may increase **10-15 times**, casting a shadow of similar density.
+- Mucosal thickening is often seen in healthy, asymptomatic people: **25-30%** of such a group showed abnormalities from mucosal thickening or polyposis to cyst.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: an OM view schematic with a normal antrum on one side and a horizontal fluid level on the other, upright and tilted. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Which view for what
+
+| View | Best use |
+| --- | --- |
+| OM 15 degrees | Fluid level, haziness |
+| SMV | Posterior walls |
+| Lateral skull | High foreign body, cyst |
+| Occipitofrontal | Pansinusitis |
+| OPG | Cysts |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** an OM view schematic with a normal antrum on one side and a horizontal fluid level on the other, upright and tilted.
+
+
+### High-Yield Viva Voce Pearls
+- Where do you palpate intraorally for sinus tenderness? (Answer: Over the maxilla between canine fossa and zygomatic buttress)
+- What does transillumination show in an affected sinus? (Answer: Decreased transmission of light)
+- Name the extraoral views. (Answer: OM, lateral skull, SMV, linear tomography, OPG, CT)
+- Name the intraoral views. (Answer: Occlusal, lateral occlusal, periapical)
+- Who described the OM view? (Answer: Water's and Waldron, 1915)
+- How is a fluid level confirmed? (Answer: Tilt the head towards the affected side: the level stays horizontal)
+- Which view shows the posterior walls? (Answer: Submentovertex)
+- Which view detects pansinusitis? (Answer: Occipitofrontal)
+- What shows antroliths and early malignant erosion? (Answer: Tomography)
+- Give four causes of complete opacification. (Answer: Mucosal hypertrophy, fluid, blood after trauma, neoplasia)
+- How thick is normal antral lining? (Answer: About 1-2 mm)
+- How much can it thicken in sinusitis? (Answer: 10-15 times)
+- What proportion of asymptomatic people have antral abnormalities? (Answer: 25-30%)
+
+
+---
+
+<a id='sinus_ch41_odontogenic_sinusitis'></a>
+## Odontogenic Sinusitis: Etiology, Spread from Apical Abscess, Features and Management
+**Category:** Maxillary Sinus | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Odontogenic sinusitis is inflammation of the mucosa of any paranasal sinus; all or most together is pansinusitis (OMS Reference, p831).
+- Maxillary sinusitis is usually odontogenic because of the close relation to the teeth (p831).
+- A blocked ostium traps mucus, and bacterial growth then produces infection (p831).
+- Periapical abscess is the commonest oral source (15-20%) (p831-p832).
+- Pain from a confined apical abscess eases after 12-24 hours when pus breaks into the antrum (p832).
+
+> [!TIP]
+> **Clinical Pearl:** Sudden relief of a severe upper molar toothache followed by foul unilateral nasal discharge means the pus has entered the antrum.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Define maxillary sinusitis. Discuss its etiology, clinical features and management.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Odontogenic sinusitis.
+2. **[Predicted]** Spread of infection from a periapical abscess to the maxillary sinus.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What is pansinusitis?
+2. **[Predicted]** Which teeth most often infect the antrum?
+
+
+#### 2. Definition
+
+(`OMS Reference` [p831])
+
+> "Odontogenic sinusitis is the inflammation of mucosa of any of the paranasal sinuses. Inflammation of most or all of the paranasal air sinuses simultaneously is known as pansinusitis."
+
+- Maxillary sinusitis is usually **odontogenic** because of its close proximity to the maxillary teeth.
+- Untreated, it may spread to involve other sinuses.
+
+
+#### 3. Etiology and Classification
+
+(`OMS Reference` [p831])
+
+1. **Infection:** periapical abscess spreading into the sinus; also common cold, upper respiratory tract infection and others.
+2. **Trauma:** fracture of the antral floor and walls.
+3. **Allergy.**
+4. **Neoplasms** and infected cyst of odontogenic origin.
+5. **Oroantral communication and fistula.**
+6. **Displaced tooth or root.**
+
+- If the ostium is blocked, mucus from the secretory cells collects and bacterial growth produces infection.
+- **Classification:** (1) acute and (2) chronic.
+- **Odontogenic conditions causing sinusitis:** chronic suppuration from a granuloma, acute abscess and periodontal abscess.
+
+
+#### 4. Factors That Modify Antral Inflammation
+
+(`OMS Reference` [p831])
+
+- The sinus lining serves an air chamber.
+- The ostium is in the middle meatus, **higher than the sinus floor**; sinusitis is aggravated when it becomes oedematous and drainage suffers.
+- Vascularity of the sinus is very high.
+- Close relation to the roots means symptoms may be **referred to the teeth**.
+
+
+#### 5. Spread from an Apical Abscess: Clinical Features and Diagnosis
+
+(`OMS Reference` [p831-p832])
+
+- The commonest cause of spread of oral infection to the antrum is a **periapical abscess (15-20%)**.
+- Teeth most likely involved: **first molars, second molars** and others (studies vary); here the antral floor intrudes between the roots.
+
+**Clinical features** (teeth involved through periapical pathology: first premolars, first molars and second molars)
+
+1. **Severe throbbing pain** while pus is confined in apical bone; it lessens after **12-24 hours** when pus discharges into the antrum.
+2. Only **slight swelling** of the cheek; foul pus running down a nostril, or an unpleasant taste or smell.
+3. A periodontally involved tooth may feel loose.
+
+**Diagnosis:** radiographs show a totally opaque sinus or a fluid level.
+
+
+#### 6. Management
+
+(`OMS Reference` [p832])
+
+- Extracting the offending tooth carries a risk of **perforation and persistent fistula**.
+- When extracting, some authors recommend **complete soft tissue closure of the socket**, with:
+ 1. Antibiotic prophylaxis for at least **5 days** after operation.
+ 2. Decongestants as nasal inhalations and drops.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the path of pus from an upper molar apex through the floor into the antrum, with the ostium high on the medial wall. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Acute versus chronic (summary)
+
+| Feature | Acute | Chronic |
+| --- | --- | --- |
+| Radiograph | Uniform opacity, sometimes fluid level | Fluid level, thickened lining, polyps |
+| Pain | Constant throbbing | Often none except in flare |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the path of pus from an upper molar apex through the floor into the antrum, with the ostium high on the medial wall.
+
+
+### High-Yield Viva Voce Pearls
+- Define odontogenic sinusitis. (Answer: Inflammation of mucosa of any of the paranasal sinuses (source wording))
+- What is pansinusitis? (Answer: Inflammation of most or all paranasal sinuses at once)
+- Why is maxillary sinusitis usually odontogenic? (Answer: Close proximity to the maxillary teeth)
+- List the causes. (Answer: Infection, trauma, allergy, neoplasms or infected cysts, oroantral communication, displaced tooth or root)
+- How is it classified? (Answer: Acute and chronic)
+- What happens when the ostium blocks? (Answer: Mucus collects and bacteria grow)
+- Why may teeth ache in sinusitis? (Answer: Referred symptoms from the close relation to roots)
+- What is the commonest oral source of spread? (Answer: Periapical abscess, 15-20%)
+- Which teeth are involved through periapical disease? (Answer: First premolars, first molars and second molars)
+- When does the pain reduce? (Answer: After 12-24 hours as pus discharges into the antrum)
+- What does the radiograph show? (Answer: Totally opaque sinus or fluid level)
+- What is the risk of extracting the offending tooth? (Answer: Perforation and persistent fistula)
+- How long are antibiotics given after socket closure? (Answer: At least 5 days)
+
+
+---
+
+<a id='sinus_ch41_acute_sinusitis'></a>
+## Acute Maxillary Sinusitis: Signs, Symptoms, Investigations and Management
+**Category:** Maxillary Sinus | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- May be suppurative or non-suppurative (catarrhal) inflammation of the antral mucosa (OMS Reference, p832).
+- Pain is constant and throbbing, worse on bending down, and worse in the morning and evening (p832).
+- Water's view (OM 15 degrees) is the most valuable radiograph (p832).
+- Antral regimen for at least 5-7 days: rest, fluids, oral hygiene, antimicrobials, decongestants, mucolytics, analgesics (p832-p833).
+- Erythromycin 250-500 mg 6 hourly or amoxicillin 250-500 mg 8 hourly for 5 days (p832).
+
+> [!TIP]
+> **Clinical Pearl:** Treat the ostium as much as the bug: decongestant drops and steam reopen drainage.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the clinical features, investigations and management of acute maxillary sinusitis.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Antral regimen.
+2. **[Predicted]** Clinical features of acute maxillary sinusitis.
+3. **[Predicted]** Nasal decongestants.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which radiograph is most valuable?
+2. **[Predicted]** What is the dose of amoxicillin?
+3. **[Predicted]** How is benzoin inhalation given?
+
+
+#### 2. Definition and Signs
+
+(`OMS Reference` [p832])
+
+> "Acute maxillary sinusitis may be suppurative or nonsuppurative (Catarrhal) inflammation of the antral mucosa."
+
+**Extraoral**
+
+1. Tenderness over the cheek.
+2. Anaesthesia of the cheek in the infraorbital distribution.
+3. Severe infection may give mild swelling of the cheek.
+
+- Percussion of maxillary teeth related to the sinus shows tenderness.
+
+**Intraoral**
+
+1. Oroantral fistula with or without a polypoid mass extruding into the socket.
+2. **Fetor oris**, especially when blowing the nose.
+3. Pus discharging from the fistula into the mouth (prevented if polyps obstruct the opening).
+
+**Anterior rhinoscopy:** pus draining downwards; oedema and erythema of mucosa; pus flowing onto the inferior turbinate.
+
+
+#### 3. Symptoms
+
+(`OMS Reference` [p832])
+
+- History of a **cold 3-4 days** before the attack; nasal blocking after rhinitis.
+- Thick, mucopurulent, foul, discoloured nasal discharge.
+- Postnasal discharge with constant throat clearing and cough, which may lead to **pharyngitis**.
+
+1. Heavy feeling in the head.
+2. Constant throbbing pain in the upper cheek or entire side of the face, worse on **bending down**, more severe **morning and evening**.
+3. Related maxillary teeth may be painful; tooth pain often precedes cheek pain.
+4. Unilateral foul nasal discharge, more profuse with the head lowered.
+5. Unilateral nasal obstruction; the ostium may be occluded.
+6. Mild constitutional symptoms: chills, fever, sweating, nausea, difficulty in breathing; anorexia from swallowed pus.
+
+
+#### 4. Special Examinations and Radiography
+
+(`OMS Reference` [p832])
+
+- **Transillumination:** confirms opacity on the affected side; sinuses full of pus do not transmit light.
+- **Fiberoptic light probe:** intense light without production of heat.
+- **Water's view (OM 15 degrees)** is the most valuable radiograph.
+ - **Acute sinusitis:** uniform opacity, sometimes a fluid level.
+ - **Chronic sinusitis:** pansinusitis, fluid level and thickened lining.
+
+
+#### 5. Antral Regimen: Antimicrobials and Decongestants
+
+(`OMS Reference` [p832])
+
+**Classical antral regimen:** bed rest, plenty of fluids, oral hygiene; for at least **5-7 days**.
+
+| Antimicrobial | Dose |
+|---|---|
+| Macrolide: erythromycin | 250-500 mg 6 hourly for 5 days |
+| Broad spectrum: amoxicillin | 250-500 mg 8 hourly for 5 days |
+
+**Decongestants** reduce the excessive vascularity of the lateral nasal wall and so improve the opening of the ostium.
+
+1. Nasal drops or sprays, e.g. **ephedrine sulfate 0.5-1%** in normal saline, **6 hourly**.
+2. **Xylometazoline hydrochloride 0.1%.**
+
+- They shrink swollen mucosa and reduce discharge; the ostium may open and allow free ciliary drainage.
+
+> Note: the management section for oroantral fistula later gives ephedrine drops 0.5% every 2-3 hours (p839). Both figures are from the source.
+
+
+#### 6. Mucolytics, Steam Inhalation and Analgesics
+
+(`OMS Reference` [p833])
+
+- **Mucolytic agents** lower viscosity: volatile oil preparations, benzoin tincture, camphor, menthol, chlorbutol, or simple steam inhalation every **8 hourly**.
+- **Benzoin inhalation:** 2-3 tablespoons of benzoin tincture in a bowl of steaming water for **5-10 minutes, 3-5 times a day**, followed **10 minutes later** by 1-2 decongestant drops in each nostril.
+- Purpose: maintains or improves ciliary drainage through the ostium; thins mucus and discharge; lays an antiseptic blanket over the lining.
+- **NSAIDs:** aspirin, paracetamol, ibuprofen.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a flow chart of the antral regimen: rest and fluids, antimicrobial, decongestant, steam inhalation, analgesic. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Acute and chronic radiographic picture
+
+| Type | OM view |
+| --- | --- |
+| Acute | Uniform opacity, may show fluid level |
+| Chronic | Fluid level, thickened lining, polyps |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a flow chart of the antral regimen: rest and fluids, antimicrobial, decongestant, steam inhalation, analgesic.
+
+
+### High-Yield Viva Voce Pearls
+- What are the two forms of acute inflammation? (Answer: Suppurative and non-suppurative (catarrhal))
+- Which nerve distribution may be anaesthetic? (Answer: Infraorbital)
+- What history precedes an acute attack? (Answer: A cold 3-4 days before)
+- When is the pain worse? (Answer: On bending down, and in the morning and evening)
+- What does percussion of related teeth show? (Answer: Tenderness)
+- What does anterior rhinoscopy show? (Answer: Pus draining, oedematous red mucosa, pus on the inferior turbinate)
+- Which radiograph is most valuable? (Answer: Water's view, OM 15 degrees)
+- How long is the antral regimen? (Answer: At least 5-7 days)
+- Give the erythromycin dose. (Answer: 250-500 mg 6 hourly for 5 days)
+- Give the amoxicillin dose. (Answer: 250-500 mg 8 hourly for 5 days)
+- Name two decongestants with strengths. (Answer: Ephedrine 0.5-1% and xylometazoline 0.1%)
+- How is benzoin inhalation given? (Answer: 2-3 tablespoons in steaming water, 5-10 minutes, 3-5 times a day)
+- Why give decongestants? (Answer: To shrink mucosa and open the ostium)
+
+
+---
+
+<a id='sinus_ch41_chronic_sinusitis'></a>
+## Chronic Maxillary Sinusitis and Surgical Drainage of the Antrum
+**Category:** Maxillary Sinus | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Causes: persistent dental focus, chronic rhinitis, chronic frontal or ethmoidal infection, allergy (OMS Reference, p833).
+- Cacosmia is a fetid odour with bad taste in the mouth; the condition may be silent except in acute exacerbations (p833).
+- Transition to the chronic form occurs after 2 weeks; delay worsens the prognosis (p833).
+- A displaced tooth or root must be retrieved before any other treatment (p833).
+- Surgical drainage: trocar and cannula below the inferior turbinate through the thin medial wall (p834).
+
+> [!TIP]
+> **Clinical Pearl:** Unilateral foul nasal discharge in a dentate adult is dental until proved otherwise.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss the etiology, pathology, diagnosis and management of chronic maxillary sinusitis.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Chronic maxillary sinusitis.
+2. **[Predicted]** Surgical drainage of the maxillary sinus.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What is cacosmia?
+2. **[Predicted]** Name the irreversible mucosal changes.
+
+
+#### 2. Etiology, Pathophysiology and Clinical Features
+
+(`OMS Reference` [p833])
+
+**Causes:** persistent dental focus, chronic rhinitis, chronic infection in the frontal or ethmoidal sinuses, allergic conditions and others.
+
+**Pathophysiology**
+
+- Mucosa may undergo **hyperplasia or atrophy**.
+- Multiple **polyps**, or degeneration of epithelium with loss of cilia.
+- Oedema of the ostium causes complete blocking, so drainage fails.
+
+**Clinical features**
+
+- Sometimes asymptomatic.
+- Pain and tenderness over the antrum usually in acute exacerbations.
+- Unilateral foul discharge through the posterior nares.
+- **Cacosmia:** a fetid odour with bad taste in the mouth.
+
+
+#### 3. Diagnosis
+
+(`OMS Reference` [p833])
+
+- **History:** (1) repeated attacks of acute mucopurulent rhinitis; (2) long-standing nasal or postnasal discharge.
+- **Anterior rhinoscopy:** nasal congestion, mucopurulent material in the middle meatus.
+- **Oropharynx:** descending pharyngeal exudate.
+- An obvious oroantral fistula may be present.
+- A polypoidal mass may prolapse into the mouth as a lump.
+- **Transillumination:** radiopacity on the affected side.
+- **Radiography:** fluid level; thickened lining; opaque air space that may enclose polyps with mucosal thickening; outline of a tooth or root if present.
+
+
+#### 4. Management
+
+(`OMS Reference` [p833])
+
+- Eradicate the related dental cause. If due to chronic periapical infection, **extract the tooth and close the socket surgically and completely** (risk of oroantral fistula).
+- If a communication already exists and the clot fails to organize and the socket gets infected, chronic sinusitis persists.
+
+**Factors to consider in chronic sinusitis or oroantral fistula**
+
+- The longer treatment is deferred, the greater the inflammatory change in the lining.
+- Transition to the chronic form occurs after **2 weeks**; the condition is then curable, but late treatment worsens the prognosis.
+- Irreversible changes: mucosal thickening, polyposis, **marked fibrosis, squamous metaplasia, destruction of mucus secreting elements**; the ciliated scavenger epithelium is destroyed and the antrum becomes a factory of massive mucus.
+- Chronicity has grades: it is not justified to call a case irreversible unless all conservative measures have been tried; patients with familial vasomotor or allergic rhinitis are likely to develop irreversible disease.
+- A foreign body (tooth or root) must be **retrieved first**; remove antral polyps too; irrigate gently and close; give antibiotic, decongestant and analgesics.
+- Chronic pyogenic sinusitis after an oroantral fistula needs **surgical closure of the fistula** and removal of polyps.
+
+
+#### 5. Antral Lavage before Closure
+
+(`OMS Reference` [p833-p834])
+
+If the antrum is full of pus before surgery:
+
+1. Irrigate daily **through the fistula** with warm normal saline or betadine.
+2. If needed, enlarge the fistulous orifice surgically for efficient lavage.
+3. When washouts are clear, repair the fistula with routine postoperative measures.
+
+- Where there is no fistula but chronic sinusitis does not respond to conservative measures, consider **surgical drainage**.
+
+
+#### 6. Procedure for Surgical Drainage (Fig. 41.9)
+
+(`OMS Reference` [p834])
+
+1. Cotton wool with topical anaesthetic ointment is placed along the nasal floor against the lateral wall near the inferior turbinate.
+2. A sharp **trocar and cannula** is passed along the floor of the nose **inferior to the inferior turbinate**.
+3. The thin medial wall of the antrum is punctured.
+4. The trocar is withdrawn and pus drained under pressure through the suction tip.
+5. Irrigate daily with warm saline till symptoms settle.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a trocar and cannula entering the antrum through the inferior meatus below the inferior turbinate. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Reversible and irreversible
+
+| Stage | Lining |
+| --- | --- |
+| Early (under 2 weeks) | Inflamed, recovers |
+| Chronic | Fibrosis, squamous metaplasia, polyps, lost cilia |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a trocar and cannula entering the antrum through the inferior meatus below the inferior turbinate.
+
+
+### High-Yield Viva Voce Pearls
+- Name the causes of chronic maxillary sinusitis. (Answer: Dental focus, chronic rhinitis, frontal or ethmoidal infection, allergy)
+- What mucosal changes occur? (Answer: Hyperplasia or atrophy, polyps, loss of cilia)
+- What is cacosmia? (Answer: Fetid odour with bad taste in the mouth)
+- When is pain felt? (Answer: Usually only in acute exacerbations)
+- What does rhinoscopy show? (Answer: Congestion and mucopus in the middle meatus)
+- When does the disease become chronic? (Answer: After about 2 weeks)
+- Name irreversible changes. (Answer: Fibrosis, squamous metaplasia, destruction of mucous elements, polyposis)
+- What must be done first with a root in the antrum? (Answer: Retrieve the foreign body)
+- What is used to irrigate? (Answer: Warm normal saline or betadine)
+- Where is the drainage puncture made? (Answer: Below the inferior turbinate through the thin medial wall)
+- Which instrument is used? (Answer: Sharp trocar and cannula)
+- How often is irrigation done? (Answer: Daily until symptoms settle)
+- Who tends to get irreversible disease? (Answer: Those with familial vasomotor or allergic rhinitis)
+
+
+---
+
+<a id='sinus_ch41_oaf_definition_etiology'></a>
+## Oroantral Communication and Fistula: Definition and Etiology
+**Category:** Maxillary Sinus | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- Perforation: unnatural communication between oral cavity and sinus; fistula: an epithelialized, pathological, unnatural communication (OMS Reference, p834).
+- Commonest cause: inadvertent opening during extraction of a maxillary tooth (p834).
+- Breaking the palatal root of the upper first molar most often creates the communication (p834).
+- Solitary posterior teeth, impacted teeth, apicoectomy and blind root retrieval are high risk (p834-p835).
+- Other causes: trauma, surgery, malignancy, osteomyelitis, syphilis, implant dentures (p834-p835).
+
+> [!TIP]
+> **Clinical Pearl:** Communication is the fresh hole; fistula is the same hole once it has an epithelial lining.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Define oroantral fistula. Describe its etiology, clinical features and management.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Etiology of oroantral fistula.
+2. **[Predicted]** Difference between oroantral communication and fistula.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What is the commonest cause?
+2. **[Predicted]** Which root most often causes it?
+
+
+#### 2. Definitions
+
+(`OMS Reference` [p834])
+
+> "An oroantral perforation is an unnatural communication between the oral cavity and maxillary sinus."
+
+> "An oroantral fistula is an epithelialized, pathological, unnatural communication between these two cavities."
+
+- The proximity of the maxillary **second premolar and first molar** to the antrum is of great importance.
+- The antral cavity may dip between the roots of the molars, leaving **no bone** between roots and lining.
+
+
+#### 3. Causes (List)
+
+(`OMS Reference` [p834])
+
+1. Extraction of teeth.
+2. Destruction of part of the sinus floor by periapical lesions.
+3. Perforation of floor and membrane by injudicious instrumentation.
+4. Forcing a tooth or root into the sinus during attempted removal.
+5. Extensive trauma to the face.
+6. Surgery of the sinus; removal of large cystic lesions encroaching on it.
+7. Chronic infection of the sinus, such as osteomyelitis.
+8. Teratomatous destruction of the maxilla, such as **gumma** involving the palate.
+9. Infected maxillary implant dentures.
+10. Malignant diseases, such as malignant granuloma.
+
+
+#### 4. Extractions
+
+(`OMS Reference` [p834-p835])
+
+- **Most common cause:** inadvertent opening of the sinus during extraction of a maxillary tooth.
+- Apices of canines, premolars and molars may be close to the floor, or intrude into the cavity, separated only by the lining.
+- A root may lose its lamina dura from chronic periapical infection, leaving the apex in direct contact with the lining.
+- Rarely, extraction of teeth with periapical disease (acute abscess, chronic granuloma, periapical sclerosis) risks perforation.
+- Paradoxically, the **palatal root of the maxillary first molar**, broken during extraction, brings about the most frequent communication.
+- A **conical maxillary third molar** grasped with forceps may slip into the antrum with fracture of the tuberosity.
+- A previous history of fistula calls for careful radiological assessment of the remaining upper posterior teeth.
+- Forceps extraction of **solitary isolated posterior teeth** in an edentulous arch also risks disrupting the floor.
+
+
+#### 5. Surgical Removal, Instrumentation and Trauma
+
+(`OMS Reference` [p835])
+
+- Surgical removal of impacted teeth (maxillary third molar, supernumerary), submerged or geminated teeth, hypercementosis or divergent roots: the likely event is **tuberosity fracture**.
+- **Apicoectomy** on roots adjoining the sinus lining.
+- **Blind instrumentation** without adequate exposure to retrieve retained apices may displace the root into the sinus.
+- **Facial trauma:** extensive middle third injury, especially missiles or sharp objects driven through the mouth; gunshot wounds may leave huge defects.
+
+
+#### 6. Surgery, Tumours and Systemic Causes
+
+(`OMS Reference` [p835])
+
+**Operations leading to large fistulae**
+
+- Partial maxillectomy for malignancy or antral neoplasm (removes alveolus, part of palate, antral and medial walls).
+- Surgery of a large abscess or maxillary cyst.
+- Wrong diagnosis: marsupialization of defects in the alveolar antral wall.
+- Poorly planned Caldwell-Luc incision (the canine fossa opening heals if the incision lies on sound bone).
+- Zygomatic complex fractures with orbital floor supported by an antral pack brought out through the buccal sulcus: the orifice may fail to heal.
+
+**Malignant tumours** produce communication by (1) penetrating the lateral walls into the mouth, or (2) eroding the floor; tumours of the upper jaw may similarly extend into the sinus.
+
+**Osteomyelitis** of the maxilla is rare unless (1) there is systemic disease (leukaemia, diabetes, uraemia from kidney disorders), (2) the region has been irradiated, or (3) severe osteitis with bone loss.
+
+**Syphilis:** (1) gumma of the palate destroys bone and may give an extensive fistula; (2) congenital syphilis: secondary and tertiary lesions of the nose may extend into the mouth.
+
+**Implant dentures** may destroy the antral floor considerably; this can be avoided by a **sinus lift** operation.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a section through an upper molar socket showing a fresh communication beside an epithelialized fistulous tract. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Communication versus fistula
+
+| Point | Communication (perforation) | Fistula |
+| --- | --- | --- |
+| Lining | Not epithelialized | Epithelialized |
+| Age | Fresh | Established |
+| Hallmarks | 5 Es | 5 Ps |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a section through an upper molar socket showing a fresh communication beside an epithelialized fistulous tract.
+
+
+### High-Yield Viva Voce Pearls
+- Define oroantral perforation. (Answer: An unnatural communication between the oral cavity and maxillary sinus)
+- Define oroantral fistula. (Answer: An epithelialized, pathological, unnatural communication between the two cavities)
+- What is the commonest cause? (Answer: Extraction of a maxillary tooth)
+- Which root most often causes it? (Answer: Palatal root of the upper first molar)
+- Which teeth are of greatest importance by proximity? (Answer: Second premolar and first molar)
+- How does a third molar cause it? (Answer: A conical tooth slips into the antrum with tuberosity fracture)
+- Why is a solitary posterior tooth risky? (Answer: Forceps extraction may disrupt the sinus floor)
+- Why does loss of lamina dura matter? (Answer: The apex lies directly against the lining)
+- Name a systemic cause related to syphilis. (Answer: Gumma of the palate)
+- When is maxillary osteomyelitis likely? (Answer: Systemic disease, irradiation or severe osteitis with bone loss)
+- Which operation avoids floor destruction by implant dentures? (Answer: Sinus lift)
+- What trauma gives the largest defects? (Answer: Gunshot wounds)
+
+
+---
+
+<a id='sinus_ch41_oaf_clinical_features'></a>
+## Oroantral Communication and Fistula: Symptoms, Signs, Confirmation and Sequelae
+**Category:** Maxillary Sinus | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Fresh communication, 5 Es: escape of fluids, epistaxis, escape of air, enhanced column of air, excruciating pain (OMS Reference, p835).
+- Established fistula, 5 Ps: pain (now negligible), persistent purulent discharge, postnasal drip, possible systemic toxaemia, popping out of an antral polyp (p835-p836).
+- Nose blowing test confirms patency; never probe a recent extraction site (p837).
+- A perforation over 4 mm wide or a socket over 5 mm deep is likely to persist (p838).
+- A narrow tract gives sinusitis; a wide one drains freely and may stay silent (p838).
+
+> [!TIP]
+> **Clinical Pearl:** The pain disappearing is not healing: an established fistula is simply draining freely.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the signs, symptoms and diagnosis of oroantral communication and fistula.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** 5 Es of fresh oroantral communication.
+2. **[Predicted]** 5 Ps of established oroantral fistula.
+3. **[Predicted]** Nose blowing test.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Why should a fresh defect not be probed?
+2. **[Predicted]** What is the fate of the clot?
+
+
+#### 2. Fresh Communication: the 5 Es
+
+(`OMS Reference` [p835])
+
+1. **Escape of fluids** from mouth to nose on the side of extraction when rinsing or gargling (Fig. 41.10A: water regurgitating through the nostril).
+2. **Epistaxis (unilateral):** blood in the sinus escaping through the ostium; with or without frothing at the nostril.
+3. **Escape of air** from mouth to nose on sucking, inhaling, drawing on a cigarette or puffing the cheeks (inability to blow the cheeks; air passes into the mouth on sucking).
+4. **Enhanced column of air:** altered vocal resonance and change in voice.
+5. **Excruciating pain** around the affected sinus as local anaesthesia wears off.
+
+
+#### 3. Established Fistula: the 5 Ps
+
+(`OMS Reference` [p835-p836])
+
+1. **Pain:** once dominant, now negligible, as the fistula lets fluid escape freely.
+2. **Persistent**, purulent or mucopurulent, foul, **unilateral** nasal discharge, especially with the head lowered; foul taste and smell.
+3. **Postnasal drip:** trickling down the pharynx; swallowing gives an unpleasant taste, with nocturnal cough, hoarseness, earache or catarrhal deafness.
+4. **Possible sequelae of systemic toxaemia:** fever, malaise, morning anorexia, frontal and parietal headache; in extreme cases anosmia and cacosmia.
+5. **Popping out of an antral polyp:** chronic infection leads to a long-standing fistula that may be blocked by a **bluish red** polyp extruding through it (Figs 41.11A and B).
+
+
+#### 4. Fate of the Clot and Persistence
+
+(`OMS Reference` [p836])
+
+- After simple extraction with penetration of the antrum, a clot occludes the oral end; it usually organizes and heals uneventfully.
+- Infection of the clot (from existing periapical infection, maxillary sinusitis or alveolar osteitis) recreates the fistula: the clot disintegrates and the communication becomes patent.
+- The clot may be dislodged and blown into the mouth by violent nose blowing, or washed away by vigorous rinsing.
+- **Persistence** allows food, chewing gum, fluids, impression material, dressings and packs into the antrum, causing acute or subacute exacerbation of sinusitis.
+
+
+#### 5. Physical Signs of a Recent Communication
+
+(`OMS Reference` [p836-p837])
+
+Signs are divided into (1) those immediately after formation and (2) those of an established fistula.
+
+- Surgery near the sinus, such as extraction of maxillary posterior teeth.
+- Extraction needing more force, or even a straightforward one where **part of the bony antral floor comes away on the roots**: examine the socket for a tear of the lining.
+- A molar root that **disappears** as soon as an elevator is applied: displaced into the sinus, with a coexistent communication.
+- Attempted extraction of a partially erupted upper third molar, especially with conical roots, displacing it into the sinus.
+
+
+#### 6. Confirming the Communication
+
+(`OMS Reference` [p837])
+
+- A large fistula is seen on inspection.
+- **Nose blowing test:** compress the anterior nares and ask for gentle blowing with the mouth open; the raised intranasal pressure gives a **whistling sound** as air passes, and air bubbles, blood or pus may appear at the oral orifice.
+- A **wisp of cotton wool** held below the alveolar opening is deflected by the air stream.
+- A suspected defect at a recent extraction site **must not be explored with an instrument**: it may break down the clot and seal and produce a fistula.
+
+
+#### 7. Signs of Established Fistula and of Sinusitis
+
+(`OMS Reference` [p837-p838])
+
+**Early signs** (clot disintegrated, breach stays patent): (1) from infection; (2) forceful nose blowing; (3) excessive rinsing.
+
+**Late signs and symptoms:** (1) sinusitis and rhinitis; (2) escape of air or fluid through the nostril; (3) a lump (polyp).
+
+**On examination:** foul pus from the orifice (occlude the nose and ask the patient to blow); pus may not descend if polyps block the sinus orifice. Careful insertion of an instrument into the antrum pushes the mass aside and pus flows on blowing.
+
+**Signs of acute sinusitis**
+
+- Tenderness over the maxilla, especially infraorbital.
+- Mild oedema of the cheek in the infraorbital soft tissues.
+- Rarely referred earache, attributed to acute otitis media.
+- Pain on percussion of related premolars and molars.
+- Speculum: red, shiny, swollen mucosa around the ostium.
+- Pus in the middle meatus, running over the inferior concha onto the nasal floor.
+- Mucopurulent discharge trickling down the posterior pharyngeal wall.
+
+**Chronic sinusitis with oroantral fistula:** impaired smell; foul mucopus under the middle concha or in the postnasal space; mild infraorbital tenderness.
+
+**Intraoral:** descending postnasal mucopus; polyp herniating into the middle meatus; polyp prolapsing through the fistula.
+
+- A large oral orifice with free drainage may stay asymptomatic; a narrow tract gives acute and chronic sinusitis.
+
+
+#### 8. Possible Sequelae
+
+(`OMS Reference` [p838])
+
+**A new fistula is likely to persist if:**
+
+- Healing of the orifice is disturbed by (1) instruments or probing, (2) indiscriminate packing, (3) exploring the socket, (4) vigorous rinsing, (5) careless use of caustics or (6) haemostatic agents.
+- Traumatic extraction causes (1) soft tissue loss or (2) gross damage to the gingival margins.
+- Secondary infection of the extraction or pre-existing sinusitis.
+- The perforation is **greater than 4 mm** in diameter or the socket depth **more than 5 mm**; forcible dislodgement of an infected clot through the floor.
+- A denuded root of an adjacent tooth lies in the wall of the fistula.
+
+**Lining intact despite broken bone:** act immediately and forbid strenuous nose blowing, which may rupture the lining and make a fistula.
+
+**Displaced root:** may be extruded into the nasal passage, nasopharynx or larynx with **pulmonary inhalation** (posture, gravity); it may be sneezed out and swallowed. Foreign bodies may also drop into the mouth through the fistula and be spat out, swallowed or aspirated.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a two column chart of the 5 Es and 5 Ps. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### 5 Es versus 5 Ps
+
+| Fresh communication (5 Es) | Established fistula (5 Ps) |
+| --- | --- |
+| Escape of fluids | Pain (negligible) |
+| Epistaxis | Persistent purulent discharge |
+| Escape of air | Postnasal drip |
+| Enhanced column of air | Possible systemic toxaemia |
+| Excruciating pain | Popping out of antral polyp |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a two column chart of the 5 Es and 5 Ps.
+
+
+### High-Yield Viva Voce Pearls
+- Name the 5 Es. (Answer: Escape of fluids, epistaxis, escape of air, enhanced column of air, excruciating pain)
+- Name the 5 Ps. (Answer: Pain, persistent purulent discharge, postnasal drip, possible systemic sequelae, popping out of an antral polyp)
+- Why does pain become negligible? (Answer: The established fistula lets fluids escape freely)
+- Describe the nose blowing test. (Answer: Compress nares, gentle blow with mouth open: whistle, bubbles, blood or pus at the socket)
+- What other simple test helps? (Answer: Cotton wisp deflected by the air stream)
+- Why not probe a fresh defect? (Answer: It breaks the clot and seal and creates a fistula)
+- What colour is the extruding polyp? (Answer: Bluish red)
+- What diameter and depth favour persistence? (Answer: More than 4 mm wide or socket more than 5 mm deep)
+- What recreates a fistula? (Answer: Infection or dislodgement of the clot)
+- What on the roots warns of communication? (Answer: Attached piece of bony antral floor)
+- What does a root vanishing under an elevator mean? (Answer: Displacement into the sinus with a communication)
+- Which fistulae stay silent? (Answer: Those with a large orifice draining freely)
+- What is the gravest risk of a dislodged root? (Answer: Pulmonary inhalation)
+
+
+---
+
+<a id='sinus_ch41_oaf_management'></a>
+## Management of Oroantral Communication and Fistula: Timing, Supportive and Temporary Measures
+**Category:** Maxillary Sinus | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Aims: protect the sinus, stop escape of fluids, eliminate antral disease, establish drainage through the inferior meatus (OMS Reference, p838).
+- Ideal for a recent communication: immediate primary closure with antibiotic prophylaxis (p838).
+- A tract present for more than 14 days is a chronic fistula (p838).
+- After 24 hours, defer closure until the gingival edges are sound, about 3 weeks (p840).
+- Whitehead's varnish: benzoin, storax, balsam of tolu and iodoform in ether (p839).
+
+> [!TIP]
+> **Clinical Pearl:** Within 24 hours and clean: close it now. Infected edges: wait, treat, then close.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss the management of oroantral fistula.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Management of a fresh oroantral communication.
+2. **[Predicted]** Whitehead's varnish.
+3. **[Predicted]** Temporary measures before surgical closure.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** When is a fistula called chronic?
+2. **[Predicted]** What dose of penicillin V is used?
+
+
+#### 2. Purpose and Early Cases
+
+(`OMS Reference` [p838])
+
+**Purpose of closure**
+
+1. Protect the sinus from oral flora.
+2. Prevent escape of fluids and contents across the communication.
+3. Eliminate existing antral pathology.
+4. Establish drainage through the inferior meatus.
+
+- A fistulous tract present for **more than 14 days** is a **chronic fistula**.
+
+**Early cases (recent, no fistula yet)**
+
+- **Ideal:** (1) immediate surgical repair to achieve primary closure, with (2) simultaneous antibiotic prophylaxis (Figs 41.12 and 41.13).
+- Immediate closure: simple **reduction of the buccal and palatal socket walls** so that the buccal and palatal flaps coapt over the defect.
+- A protective acrylic denture or splint keeps food out.
+
+**Results depend on:** (1) skill and experience of the clinician, (2) surgical facilities, (3) whether a tooth or root is in the sinus.
+
+- Under **GA** in the theatre, a tooth or root can be removed through the orifice, even if it needs slight enlargement.
+- Under **LA** in the dental chair it is **not advisable to explore the antrum** to recover the tooth or root, and the patient may not consent.
+
+**Procedures:** (1) complete closure of the socket by approximating buccal and palatal margins; (2) if required, (a) reduction of alveolar bone height, (b) relieving incisions, (c) referral to an oral and maxillofacial surgeon.
+
+
+#### 3. Closure Figures: Dentulous Arch and Tuberosity Defect
+
+(`OMS Reference` [p839])
+
+| Step | Dentulous arch (Figs 41.12A to C) | Large tuberosity defect (Figs 41.13A to C) |
+|---|---|---|
+| A | Incisions around the teeth and antral opening; relaxing incision on the palate | Large defect |
+| B | Flaps raised; buccal and palatal alveolar walls reduced with rongeur | Buccal and lingual walls reduced to let flaps approximate |
+| C | Interrupted sutures | Flaps sutured |
+
+
+#### 4. Supportive Measures
+
+(`OMS Reference` [p839])
+
+**Antibiotics** prevent infection of the wound and control antral infection; choose by **culture and sensitivity**.
+
+- Penicillin and derivatives until symptoms begin to subside: may start IV, then oral. **Penicillin V 250-500 mg six hourly** is adequate.
+- Broad spectrum antibiotic if organisms are resistant.
+
+**Nasal decongestants** (vasoconstrictor drops, sprays, inhalations) encourage drainage of pus, do not interfere with ciliary action, shrink the mucosa and aerate the sinus.
+
+1. **Ephedrine drops 0.5%** every **2-3 hours**, instilled recumbent with the head inclined to the affected side.
+2. **Steam inhalation** once the nose is clear after drops: helps drainage, thins mucus and pus, soothes.
+3. **Benzoin and menthol:** a teaspoonful to a pint of hot (not boiling) water, inhaled for **10 minutes twice a day** with the head covered.
+
+**Analgesics (NSAIDs)**
+
+1. Aspirin 500 mg, 1-3 tablets 4 times daily.
+2. Paracetamol 500 mg three times daily.
+3. Ibuprofen 400 mg three times daily.
+
+> **[Extra, not from the source]** 3 tablets of 500 mg aspirin four times daily is 6 g a day, above the usual adult maximum of about 4 g. Quote the book in an exam, but check a current formulary before prescribing.
+
+
+#### 5. Temporary Measures before Closure
+
+(`OMS Reference` [p839])
+
+**Why immediate repair with supportive measures is ideal:** (1) success is more likely, (2) infection unlikely, (3) easier to recover a displaced tooth or root.
+
+**Risk of delay:** a root fragment moves to a less accessible part: tuberosity, recess, inter-radicular areas of molars or between the roots of one tooth (invaginations of the floor).
+
+**Temporary measures:** (1) Whitehead's varnish pack, (2) denture plate.
+
+- **Pack:** strip or ribbon gauze over the socket, secured with sutures and supported superficially by a **horizontal mattress** suture.
+- **Denture plate:** when repair is deferred; a barrier to food. Cover the orifice with gauze or tulle gras, then a well fitting plate entirely covering the opening.
+
+**Whitehead's varnish**
+
+| Ingredient | Parts | Weight |
+|---|---|---|
+| Benzoin | 10 | 44 g |
+| Storax | 7.5 | 33 g |
+| Balsam of tolu | 5 | 22 g |
+| Iodoform | 10 | 44 g |
+| Solvent: ether | to 1 fl oz or 100 parts | |
+
+
+#### 6. Within 24 Hours and Delayed Cases
+
+(`OMS Reference` [p840])
+
+**Seen within 24 hours with clean edges:** close immediately; antibiotics, nasal drops and inhalations. Without a displaced tooth or root, close with a **buccal flap under LA**. With displacement, immediate surgery in theatre under **GA**.
+
+**Seen after 24 hours:** margins are often infected; defer closure until the gingival edges heal soundly, about **3 weeks**.
+
+- Antibiotics, analgesics and decongestant as prophylaxis. **Killey and Kay:** many small fistulae heal with this alone.
+- If there is purulent discharge, or acute or chronic sinusitis, irrigate the sinus gently with warm normal saline.
+
+**Long duration (more than a month):** the tract is usually well epithelialized. Surgical closure is needed when (1) the patient presents 2-3 weeks after extraction, (2) complains of foul taste, (3) pus discharges into the mouth, increased by nose blowing.
+
+**Management:** enlarge the fistula to establish drainage, irrigate daily with saline until clear, give supportive medication, and repair when the acute condition subsides.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a time line: within 24 hours close; after 24 hours defer 3 weeks; long duration drain, irrigate and repair. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Management by time
+
+| When seen | Action |
+| --- | --- |
+| Within 24 h, clean | Immediate closure |
+| After 24 h | Defer about 3 weeks |
+| More than 14 days | Chronic fistula |
+| More than a month | Drain through fistula, irrigate, then repair |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a time line: within 24 hours close; after 24 hours defer 3 weeks; long duration drain, irrigate and repair.
+
+
+### High-Yield Viva Voce Pearls
+- What are the aims of closure? (Answer: Protect sinus, stop escape of fluids, remove antral disease, drain through inferior meatus)
+- When is a fistula chronic? (Answer: Present for more than 14 days)
+- What is ideal for a recent communication? (Answer: Immediate primary closure with antibiotic prophylaxis)
+- How is simple immediate closure done? (Answer: Reduce buccal and palatal walls and approximate the soft tissue)
+- Should the antrum be explored under LA in the chair? (Answer: No)
+- What is done after 24 hours? (Answer: Defer about 3 weeks until edges are sound)
+- Give the penicillin V dose. (Answer: 250-500 mg six hourly)
+- How are ephedrine drops used? (Answer: 0.5% every 2-3 hours, recumbent, head to the affected side)
+- Name two temporary measures. (Answer: Whitehead's varnish pack and denture plate)
+- What are the contents of Whitehead's varnish? (Answer: Benzoin 10, storax 7.5, balsam of tolu 5, iodoform 10 parts in ether to 100)
+- Which suture supports the pack? (Answer: Horizontal mattress)
+- Which flap closes an early uncomplicated case? (Answer: Buccal flap under LA)
+- What irrigates an infected sinus? (Answer: Warm normal saline)
+
+
+---
+
+<a id='sinus_ch41_buccal_flap'></a>
+## Buccal Advancement Flap (Rehrmann) and Intranasal Antrostomy
+**Category:** Maxillary Sinus | **Standard:** 15-Mark Essay Model | **Reading Time:** 15 min read
+
+### High-Yield Key Points
+- Closure uses buccal, palatal or combined flaps (OMS Reference, p840).
+- Buccal advancement flap: Von Rehrmann 1936, using Berger's periosteal release (1939); the most satisfactory method (p840).
+- Excise the tract 3-4 mm from the orifice; two divergent incisions of 2.5 cm into the buccal sulcus (p840).
+- Modified Rehrmann: de-epithelialize 1-2 mm of the flap margin and tuck it under the palatal mucosa for a double layer (p841).
+- Intranasal antrostomy is controversial: not at dependent drainage and it disturbs ciliary pathways (p842).
+
+> [!TIP]
+> **Clinical Pearl:** A flap that reaches only under tension will fail: score the periosteum until it lies passive.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the buccal advancement flap for closure of an oroantral fistula.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Rehrmann's flap.
+2. **[Predicted]** Modified Rehrmann's flap.
+3. **[Predicted]** Intranasal antrostomy.
+4. **[Predicted]** Essential features of flap closure of oroantral fistula.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Who described the buccal flap?
+2. **[Predicted]** Why is the base of the flap broad?
+
+
+#### 2. Types of Closure and Essential Features
+
+(`OMS Reference` [p840])
+
+Three groups by flap used: (1) **buccal**, (2) **palatal**, (3) **combination**.
+
+**Essential features**
+
+- The free end of the flap needs an adequate blood supply. The buccal flap has a **base wider than the apex**; the palatal flap must include the **greater palatine vessels** and be long enough to swing across without tension or twisting at the base.
+- The suture line is **supported by sound bone**.
+- Mobilize so that there is **no tension** on the suture line.
+- Theoretical objection to the buccal flap: it obliterates the buccal sulcus and hampers later prostheses; in reality this does not occur, because of undermining with releasing incisions.
+- Palatal mucosa leaves some ridging that regresses. The denuded area of anterior palate is covered temporarily by gauze soaked in **Whitehead's varnish**, sutured across, and granulates.
+
+
+#### 3. Buccal Flap: Injection, Excision and Incisions
+
+(`OMS Reference` [p840])
+
+Originally described by **Von Rehrmann in 1936**; the most satisfactory method, based on the **periosteal release** principle of **Berger (1939)**.
+
+1. **LA in the mucobuccal fold:** vasoconstriction reduces bleeding and the risk of haematoma.
+2. **Excision of the tract:** incision **3-4 mm** outside the orifice (the soft tissue opening is almost always smaller than the bony defect). Dissect out the whole epithelialized tract with antral polyps; freshen gum margins with a **No. 11** blade.
+3. **Two divergent incisions** with a **No. 15** blade from each side of the orifice into the buccal sulcus for **2.5 cm**, down to bone.
+4. Towards the cheek avoid the **papillae and duct of the parotid gland**.
+5. Reflect the mucoperiosteal flap; inspect, reduce and smooth the alveolar bony margins.
+
+
+#### 4. Advancement, Sinus Inspection, Closure and Aftercare
+
+(`OMS Reference` [p841])
+
+1. **Advancement:** if the flap falls short, make a horizontal incision in the **periosteum** as high as possible; cut only where it restricts, not along the whole base.
+2. **Inspect the sinus** through the fistula, by illumination or fiberoptic light; remove polyps and diseased tissue; irrigate with warm saline.
+3. If antral disease is present, do a **Caldwell-Luc** before final closure.
+4. **Complete haemostasis** to avoid haematoma.
+5. **Close** with interrupted sutures across the fistula.
+
+**Postoperative**
+
+- Antibiotics, analgesics, nasal decongestants and inhalations; soft diet.
+- Avoid sneezing; do not explore the wound with the tongue or suck air or fluid through it.
+- No nose blowing early: back pressure strains the sutures and causes **surgical emphysema** into the cheek.
+- Remove sutures at **7-10 days**; review clinically and radiologically.
+
+
+#### 5. Modified Rehrmann's Flap (Figs 41.14 and 41.15)
+
+(`OMS Reference` [p841-p842])
+
+- After mobilizing the flap and making the periosteal releasing incision, remove **1-2 mm** of mucosa along the free end, keeping the submucosa (**de-epithelialization**).
+- Pull the denuded margin **under the palatal mucosal edge** with a few **vertical mattress** sutures.
+- Close the step against the palatal edge with interrupted sutures: **double layer closure**.
+- Fig. 41.14: sagittal views compare the plain Rehrmann flap with the modified flap tucked under the palatal flap over the periosteum; buccal and some palatal alveolar bone is reduced with rongeurs.
+
+**Clinical sequence (Figs 41.15A to L):** probe in the fistula; circular excision of margins; outline of buccal flap; reflection and exposure of the anterolateral antral wall; bony defect from traumatic extraction; window into the sinus; periosteal cut to mobilize the flap; nasal antrostomy; mattress sutures pulling the de-epithelialized margin under the palatal mucosa; complete suturing; satisfactory healing.
+
+
+#### 6. Intranasal Antrostomy
+
+(`OMS Reference` [p842])
+
+**Purpose:** drainage at the end of an operation (1) to close an oroantral fistula or (2) to remove a tooth or root from the sinus.
+
+**Drawbacks (controversial):**
+
+1. It does not drain satisfactorily: the opening is not at the point of dependent drainage, the antral floor being about **1.5 cm below the nasal floor**.
+2. It interferes with ciliary pathways and impedes physiological drainage.
+
+**Procedure**
+
+- A small osteotome or gouge is pushed through the **inferior meatus** into the sinus.
+- A large curved artery forceps passed through grasps the end of **iodoform ribbon gauze** and draws it into the nostril; a single knot keeps it secure.
+- The other end packs the sinus in folds after haemostasis (after Caldwell-Luc).
+- Alternatively remove about **1 cm** of medial wall bulging below the inferior turbinate, extending to the level of the nasal floor; incise the nasal mucosa from the antral side on three sides and turn this flap into the antrum.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a buccal flap with two divergent incisions, excised tract, periosteal release line and sutured flap. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Buccal versus palatal flap
+
+| Point | Buccal advancement | Palatal rotation |
+| --- | --- | --- |
+| Described by | Von Rehrmann 1936 | Ashley 1939 |
+| Blood supply | Broad base | Greater palatine artery |
+| Sulcus | May be obliterated (theoretically) | Vestibule unaffected |
+| Drawback | Needs periosteal release | Less elastic, kinks |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a buccal flap with two divergent incisions, excised tract, periosteal release line and sutured flap.
+
+
+### High-Yield Viva Voce Pearls
+- Who described the buccal advancement flap? (Answer: Von Rehrmann, 1936)
+- Whose periosteal release principle does it use? (Answer: Berger, 1939)
+- How far from the orifice is the tract excised? (Answer: 3-4 mm)
+- How long are the divergent incisions? (Answer: 2.5 cm)
+- Which structure is protected in the cheek? (Answer: Parotid duct and papilla)
+- How is extra length obtained? (Answer: Horizontal periosteal incision high up)
+- What is changed in the modified Rehrmann? (Answer: 1-2 mm de-epithelialized margin tucked under palatal mucosa)
+- Which suture pulls it under? (Answer: Vertical mattress)
+- When are sutures removed? (Answer: 7-10 days)
+- Why no nose blowing? (Answer: Strains sutures and causes surgical emphysema)
+- Why must the buccal flap base be wider? (Answer: To vascularize the apex)
+- Why is intranasal antrostomy controversial? (Answer: Not dependent drainage and interferes with cilia)
+- Through which meatus is antrostomy made? (Answer: Inferior)
+
+
+---
+
+<a id='sinus_ch41_palatal_flap'></a>
+## Palatal Rotation Advancement Flap (Ashley) and Combined Flaps
+**Category:** Maxillary Sinus | **Standard:** 15-Mark Essay Model | **Reading Time:** 15 min read
+
+### High-Yield Key Points
+- Ashley (1939) devised the palatal flap rotated across the fistula so the suture line rests on buccal bone (OMS Reference, p843).
+- The flap is pedicled on the greater palatine artery (p842-p843).
+- Palatal tissue is thicker, very vascular and spares the vestibule, but is less elastic and may kink (p843).
+- Kruger: V-shaped excision at the lesser curvature reduces folding (p843).
+- Combined buccal and palatal flaps give two layer closure for large or previously failed defects (p843).
+
+> [!TIP]
+> **Clinical Pearl:** Mark the artery before you design the flap; losing the pedicle loses the flap.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the palatal rotation flap for closure of an oroantral fistula.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Ashley's operation.
+2. **[Predicted]** Combined flaps for large oroantral fistula.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which artery supplies the palatal flap?
+2. **[Predicted]** What is Kruger's modification?
+
+
+#### 2. Basis, Advantages and Disadvantages
+
+(`OMS Reference` [p842-p843])
+
+- Technically slightly more difficult than the buccal flap.
+- **Greater palatine arteries** emerge from the greater palatine foramen and run forwards about midway between gingival margin and midline.
+- **Ashley (1939):** flap rotated across the fistula so that the suture line rests on **sound bone on the buccal side**.
+
+| Advantages | Disadvantages |
+|---|---|
+| Thicker than buccal tissue | Less elastic |
+| Abundant blood supply, good healing | Large amount of palatal tissue must be mobilized |
+| Buccal vestibular height unaffected | Often kinks on rotation, predisposing to venous congestion |
+| Adequate mobility and bulk | |
+
+- **Kruger:** V-shaped excision of the lesser curvature of the flap to minimize folding.
+
+
+#### 3. Ashley's Operation
+
+(`OMS Reference` [p843])
+
+1. **Local anaesthesia**, also to reduce bleeding.
+2. **Excise the fistulous tract:** incision about **2 mm** from the epithelialized edge.
+3. **Mark the proposed flap** with **Bonney's blue** ink.
+4. **Raise a palatal mucoperiosteal flap**, taking care not to damage the greater palatine artery.
+5. **Inspect the sinus**, clear polyps, irrigate with saline or betadine.
+6. **Trim the buccal mucoperiosteum** to give bony support to the suture line.
+7. **Rotate and advance** the palatal flap to the buccal margin; interrupted sutures.
+
+**Fig. 41.17:** (A) circular excision around the fistula; (B) rotation flap on the greater palatine vessels, dark area showing Kruger's excision; (C) final closure, raw palatal area protected with an **iodoform gauze pack**.
+
+
+#### 4. Combination of Buccal and Palatal Flaps
+
+(`OMS Reference` [p843-p844])
+
+- Closing larger defects with a single local flap often fails.
+- Mobilizing both flaps gives a **two layered closure**.
+- Used only in selected cases or after an earlier failed repair.
+- Options: **inversion plus rotational advancement**, or **hinged plus palatal rotational advancement** flaps.
+- Double layer closure improves strength and minimizes contraction and infection.
+
+**Fig. 41.18:** (A) hinged buccal flap (a) with palatal rotational advancement flap (b); (B) inversion flap (a) with palatal rotational advancement flap (b); the hatched area is excised to ease rotation.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: an arch with the fistula, the palatal flap outline with greater palatine artery, rotation arrow and raw area. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Which flap when
+
+| Situation | Choice |
+| --- | --- |
+| Most fistulae | Buccal advancement |
+| Preserve vestibule | Palatal rotation |
+| Large or failed repair | Combined two layer flaps |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** an arch with the fistula, the palatal flap outline with greater palatine artery, rotation arrow and raw area.
+
+
+### High-Yield Viva Voce Pearls
+- Who devised the palatal flap operation? (Answer: Ashley, 1939)
+- What is its blood supply? (Answer: Greater palatine artery)
+- Where does the artery run? (Answer: Midway between gingival margin and midline of the palate)
+- Where should the suture line rest? (Answer: On sound bone on the buccal side)
+- Name two advantages over the buccal flap. (Answer: Thicker, more vascular tissue; vestibule height preserved)
+- Name two disadvantages. (Answer: Less elastic; kinks with venous congestion)
+- What is Kruger's modification? (Answer: V-shaped excision of the lesser curvature)
+- How far from the edge is the tract excised? (Answer: About 2 mm)
+- What marks the flap? (Answer: Bonney's blue ink)
+- How is the raw palate protected? (Answer: Iodoform gauze pack)
+- When are combined flaps used? (Answer: Large defects or failed earlier repair)
+- Why two layers? (Answer: More strength, less contraction and infection)
+
+
+---
+
+<a id='sinus_ch41_caldwell_luc'></a>
+## Caldwell-Luc Operation: Indications, Technique and Aftercare
+**Category:** Maxillary Sinus | **Standard:** 15-Mark Essay Model | **Reading Time:** 15 min read
+
+### High-Yield Key Points
+- George Caldwell (New York, 1893) and Henri Luc (Paris, 1897): entry through the canine fossa (OMS Reference, p843-p844).
+- Semilunar buccal vestibular incision from canine to second molar, just above the gingival attachment (p844).
+- Bony window about the size of the index finger, well away from the root apices (p844).
+- Protect the infraorbital nerve while raising the flap to the infraorbital ridge (p844).
+- Pack removed on the 5th day; no nose blowing (p844).
+
+> [!TIP]
+> **Clinical Pearl:** The window must admit a finger, and must stay clear of the root tips.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the indications and surgical technique of the Caldwell-Luc operation.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Caldwell-Luc operation.
+2. **[Predicted]** Indications for Caldwell-Luc.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which nerve is at risk?
+2. **[Predicted]** When is the pack removed?
+
+
+#### 2. History
+
+(`OMS Reference` [p843-p844])
+
+- **George Caldwell in 1893**, from New York, described entry into the maxillary sinus **via the canine fossa with nasal antrostomy**.
+- **Henri Luc in 1897**, from Paris, reported the same procedure as his own.
+- It was later accepted worldwide as the Caldwell-Luc operation.
+
+
+#### 3. Indications
+
+(`OMS Reference` [p844])
+
+1. Removal of root fragments, teeth, foreign body or **antrolith** (stone) from the sinus.
+2. Chronic maxillary sinusitis with hyperplastic lining and polypoid degeneration.
+3. Removal of cysts or benign growths.
+4. Haematoma in the sinus and control of post-traumatic haemorrhage.
+5. Zygomaticomaxillary complex fractures involving the orbital floor and anterior wall of the sinus.
+6. Removal of impacted canine or impacted third molar.
+7. With closure of a chronic oroantral fistula associated with chronic sinusitis.
+
+
+#### 4. Incision, Flap and Bony Window
+
+(`OMS Reference` [p844])
+
+- Under **LA with sedation** or under **GA** (preferred).
+- **Semilunar incision** in the buccal vestibule from **canine to second molar**, just above the gingival attachment.
+- Raise a mucoperiosteal flap with a periosteal elevator up to the **infraorbital ridge**, protecting the **infraorbital nerve**.
+- Make a window in the **anterior wall** with chisels, gouges or drills; enlarge in all directions with **rongeurs** to about the size of the **index finger**, so the lining can be palpated.
+- Keep the window well away from the apices of the maxillary teeth.
+
+**Fig. 41.19:** (A) intraoral incision; (B) creating the window with a drill; (C) area of perforation for the window; (D) enlarging with rongeur or bur.
+
+
+#### 5. Inside the Sinus and Closure
+
+(`OMS Reference` [p844])
+
+- Suck out pus and irrigate with copious saline.
+- Inspect and remove root, tooth, gauze, cotton, stone, bone wax and so on.
+- Elevate thickened infected lining with **Howarth's** elevator, remove it and send for **histopathology**.
+- Profuse bleeding: pack with ribbon gauze soaked in **adrenaline 1:1000** for 1-2 minutes.
+- Irrigate again; may pack with **iodoform ribbon gauze**, its end brought out through the nasal antrostomy or a small buccal incision.
+- Close with **3-0 silk**.
+
+
+#### 6. Postoperative Management
+
+(`OMS Reference` [p844])
+
+- Antibiotics, analgesics and anti-inflammatory drugs for **5 days**.
+- Remove the pack on the **5th day**.
+- Benzoin tincture inhalation three times a day, followed by nasal drops.
+- Do not blow the nose; soft diet; no vigorous gargling.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the semilunar vestibular incision from canine to second molar and the bony window above the root apices with the infraorbital foramen. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Drainage routes
+
+| Route | Site |
+| --- | --- |
+| Caldwell-Luc | Canine fossa, intraoral |
+| Intranasal antrostomy | Inferior meatus |
+| Endoscopic | Natural ostium or canine fossa |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the semilunar vestibular incision from canine to second molar and the bony window above the root apices with the infraorbital foramen.
+
+
+### High-Yield Viva Voce Pearls
+- Who were Caldwell and Luc? (Answer: Caldwell of New York (1893) and Luc of Paris (1897))
+- Through which area is entry made? (Answer: Canine fossa)
+- Describe the incision. (Answer: Semilunar, buccal vestibule, canine to second molar, above the attached gingiva)
+- How far up is the flap raised? (Answer: To the infraorbital ridge)
+- Which nerve is protected? (Answer: Infraorbital)
+- How large is the window? (Answer: About the size of the index finger)
+- Name three indications. (Answer: Removal of root or antrolith, chronic polypoid sinusitis, cyst or benign growth)
+- Which elevator removes lining? (Answer: Howarth's periosteal elevator)
+- What controls profuse bleeding? (Answer: Ribbon gauze with adrenaline 1:1000 for 1-2 minutes)
+- What suture closes the wound? (Answer: 3-0 silk)
+- When is the pack removed? (Answer: 5th day)
+- Which anaesthesia is preferred? (Answer: General)
+
+
+---
+
+<a id='sinus_ch41_fess'></a>
+## Functional Endoscopic Sinus Surgery: History, Indications, Anand and Panje Types and Technique
+**Category:** Maxillary Sinus | **Standard:** 15-Mark Essay Model | **Reading Time:** 15 min read
+
+### High-Yield Key Points
+- Purpose of FESS: restore normal mucociliary function of the paranasal sinuses (OMS Reference, p844).
+- Messerklinger and Wigand described functional endoscopic dissection in English literature in 1978 (p845).
+- The anterior ethmoid is the key anatomical cause of frequent sinusitis (p845).
+- Anand and Panje classify FESS into Types I to V (p846).
+- First step is medial reflection of the middle turbinate, then infundibulectomy and uncinectomy (p846-p847).
+
+> [!TIP]
+> **Clinical Pearl:** FESS clears the drainage pathway and leaves the lining to recover; Caldwell-Luc removes it.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe functional endoscopic sinus surgery: indications, types and technique.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** FESS.
+2. **[Predicted]** Anand and Panje classification.
+3. **[Predicted]** Endoscopy of the maxillary sinus.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What is the aim of FESS?
+2. **[Predicted]** What is Type III FESS?
+
+
+#### 2. Purpose and Historical Background
+
+(`OMS Reference` [p844-p845])
+
+> "The purpose of functional endoscopic sinus surgery (FESS) is to restore normal paranasal air sinuses mucociliary function."
+
+| Person | Year | Contribution |
+|---|---|---|
+| Hirschmann | 1901 | First attempted nasal and sinus endoscopy with a modified cystoscope |
+| Mosher | 1912, 1929 | Surgical landmarks for ethmoidal and frontal sinus surgery |
+| Van Alyea | 1939 | Detailed anatomy of the ethmoidal sinus |
+| Maxwell and Maltz | 1925 | First described endoscopic examination of nasal cavity and antrum; inferior meatal and canine fossa routes |
+| Messerklinger and Wigand | 1978 | Independent English descriptions of functional endoscopic dissection of the osteomeatal unit |
+| Stamberger and Kennedy | later | Improved the technique using CT and pluridirectional tomograms |
+
+
+#### 3. Developments, Indications and Diagnosis
+
+(`OMS Reference` [p845])
+
+**Four complementary developments**
+
+1. Antibiotics, which opened the way for limited sinus surgery.
+2. Proof that the **anterior ethmoid sinus** is the key anatomical cause; infection there spreads to the maxillary and frontal sinuses, and ventilation and drainage restore function.
+3. High resolution **CT** for precise localization.
+4. Advanced endoscopic instruments.
+
+**Indications**
+
+1. Recurrent sinusitis with osteomeatal stenosis refractory to medical treatment.
+2. Chronic hyperplastic sinusitis with obstructive nasal polyps.
+3. Chronic sinusitis with mucocele (laterally placed frontal mucoceles are not good candidates).
+4. Fungal sinusitis in diabetic or immunocompromised patients.
+5. Neoplasms.
+6. Orbital cellulitis or abscess unresponsive to medical treatment.
+
+**Relative indications:** (1) CSF leak repair; (2) selected nasofrontal recess or frontal mucoceles; (3) orbital decompression in bilateral exophthalmos; (4) sinus mediated cephalalgia.
+
+**Diagnosis of osteomeatal complex disease** (mucus or polypoid change at the hiatus semilunaris or infundibulum)
+
+| Method | Value |
+|---|---|
+| Routine sinus radiographs | Little value in early sinusitis |
+| Anterior rhinoscopy | Partial examination only |
+| Nasal endoscopy | Complete examination of nasal cavity and osteomeatal complex |
+| CT | Confirms disease; relatively expensive, needs radiation |
+
+
+#### 4. Endoscopy of the Maxillary Sinus
+
+(`OMS Reference` [p846])
+
+1. **4% cocaine** soaked cotton to the sublabial area over the canine fossa.
+2. Inject **1% lignocaine with adrenaline** (printed as "100,000 adrenaline", that is 1:100,000).
+3. Small stab incision with a No. 11 or 15 blade; a **5 mm** trocar enters the upper lateral canine fossa.
+4. Palpate the orbital rim and keep a finger on it to protect the eye.
+5. Rotate trocar and cannula slowly, entering **posteriorly**; examine with a telescope; biopsy through the cannula.
+6. No nose blowing for at least a week, to avoid subcutaneous emphysema.
+
+
+#### 5. Types of FESS: Anand and Panje
+
+(`OMS Reference` [p846])
+
+Based on extent of sinus disease before surgery and the underlying medical condition.
+
+| Type | Operation | Indications |
+|---|---|---|
+| I | Nasal endoscopy and uncinectomy, with or without agger nasi cell exenteration | Isolated osteomeatal mucosal thickening; infundibular disease; patent maxillary ostia without membrane thickening or cysts; failed inferior antrostomy with or without irrigation; symptoms after septoplasty or adenoidectomy; anterior agger nasi infection presenting as dacryocystitis or medial fornix erythema |
+| II | Endoscopy, uncinectomy, bulla ethmoidectomy, removal of sinus lateralis mucosa, exposure of frontal recess and sinus | Osteomeatal thickening; anterior ethmoid opacification including infundibular obstruction; limited frontal recess disease; failed inferior antrostomy; symptoms after septoplasty or adenoidectomy |
+| III | Type II plus maxillary antrostomy through the **natural ostium** | Type II with maxillary sinusitis (thickening or opacification) or stenotic or oedematous ostium |
+| IV | Type III plus complete **posterior ethmoidectomy** | Type III with total ethmoid involvement; nasal polyposis with extensive ethmoidal and maxillary disease; failure of medical therapy (e.g. polyps despite steroids and antibiotics); failed type I or II FESS |
+| V | Type IV plus **sphenoidectomy** and stripping of mucosa | Type IV with sphenoid sinusitis, pansinusitis and rhinitis |
+
+
+#### 6. Surgical Technique
+
+(`OMS Reference` [p846-p847])
+
+- LA or GA (general endotracheal preferred by some otorhinolaryngologists).
+- Supine, **15 degree reverse Trendelenburg**.
+- **4% cocaine** pledgets in the middle meatus and along the middle turbinate.
+- **1% lignocaine with 1:1000 epinephrine** (as printed) to the greater palatine foramen, and further injection around the middle meatus (uncinate, middle turbinate).
+
+> **[Extra, not from the source]** 1:1000 is a hundred times stronger than the usual 1:100,000 in local anaesthetic; treat the printed figure with caution.
+
+1. Maxillary endoscopy via canine fossa or maxillary antrostomy; biopsy or remove polyps and cysts.
+2. **Reflect the middle turbinate medially** as the initial step.
+3. If the septum blocks the view, do a septoplasty or submucous resection first.
+4. **Infundibulectomy** with a Freer elevator or sickle knife; feel the uncinate (soft) before the denser pyriform process (hard). Insert just anterior and inferior to the middle turbinate attachment and carry the cut down towards the natural ostium (Kennedy, 1985).
+5. This exposes the base of the infundibulum and anterior wall of the bulla ethmoidalis; remove the uncinate with **Blakesley-Wilde** forward biting forceps.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a ladder of Anand and Panje types I to V, each adding one step. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### FESS versus Caldwell-Luc
+
+| Point | FESS | Caldwell-Luc |
+| --- | --- | --- |
+| Route | Nasal endoscope | Canine fossa |
+| Aim | Restore mucociliary drainage | Open inspection and removal |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a ladder of Anand and Panje types I to V, each adding one step.
+
+
+### High-Yield Viva Voce Pearls
+- What is the purpose of FESS? (Answer: Restore normal mucociliary function)
+- Who first attempted sinus endoscopy? (Answer: Hirschmann, 1901)
+- Who described functional endoscopic dissection in 1978? (Answer: Messerklinger and Wigand)
+- Which sinus is the key to recurrent sinusitis? (Answer: Anterior ethmoid)
+- Name three indications. (Answer: Refractory recurrent sinusitis, obstructive polyps, mucocele)
+- Which investigation shows the osteomeatal complex fully on examination? (Answer: Nasal endoscopy)
+- What is Type I? (Answer: Endoscopy and uncinectomy)
+- What does Type III add? (Answer: Maxillary antrostomy through the natural ostium)
+- What do Types IV and V add? (Answer: Posterior ethmoidectomy; then sphenoidectomy with mucosal stripping)
+- What is the patient position? (Answer: Supine, 15 degrees reverse Trendelenburg)
+- What is the first surgical step? (Answer: Medial reflection of the middle turbinate)
+- Which forceps removes the uncinate? (Answer: Blakesley-Wilde forward biting)
+- Why is a finger kept on the orbital rim during puncture? (Answer: To protect the eye)
+
+
+---
+
 <a id='inf_ch42_etiology_classification_pathways_abscess_cellulitis'></a>
 ## Etiology, Classification and Pathways of Odontogenic Infection: Abscess versus Cellulitis, Acute and Chronic Forms
 **Category:** Orofacial Infections | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
@@ -31606,6 +33596,7 @@ Draw in exam: Flowchart 43.1: ORN, Stage I (exposed bone, 30 HBO, examine the wo
 - MPDS (Ch 24): 3:1 female, 15-40 years; trigger points and jump sign; opening 40-50 mm, protrusion and lateral 10 mm; no adrenaline in muscle injections; NSAIDs 14-21 days; stabilization splint 12-18 h; arthrocentesis with Ringer lactate to 200 mL; arthroscopy points 10/2 and 20/10 mm (OMS Reference, p394-p413).
 - Salivary glands (Ch 39): 1-1.5 L a day; stones 80-94% submandibular; 75% of tumours parotid, 80% of those benign; pleomorphic adenoma 90% of benign tumours, radioresistant; nerve trunk 1-1.5 cm deep and inferior to the tragal pointer (OMS Reference, p755-p796).
 - Cleft lip and palate (Ch 40): 1:700; left:right:bilateral 6:3:1; rule of 10 (10 weeks, 10 g, 10 lb); palate before 6-12 months; NAM in the first 2-3 months; alveolar graft 9-12 years from iliac crest (OMS Reference, p799-p821).
+- Maxillary sinus (Ch 41): 15-30 mL, ostium 3-6 mm in middle meatus; OAF 5 Es fresh and 5 Ps established; chronic fistula after 14 days; close within 24 hours or defer about 3 weeks; Rehrmann buccal flap, Ashley palatal flap, Caldwell-Luc through canine fossa (OMS Reference, p825-p847).
 
 > [!TIP]
 > **Clinical Pearl:** Keep three number sets sharp: the nerve resting potential (-70 to -90 mV), the dose limits (4.4 or 7.0 mg/kg lignocaine; 0.2 or 0.04 mg epinephrine) and the injection depths (PSA 16 mm, Gow-Gates 25 mm, Vazirani-Akinosi 25-30 mm).
@@ -32115,6 +34106,25 @@ Draw in exam: Flowchart 43.1: ORN, Stage I (exposed bone, 30 HBO, examine the wo
 | Lip technique | Millard rotation advancement **1955** `[p813]` |
 | Palate | Langenbeck, Veau **1931**, Wardill **1933-37** `[p819]` |
 | Alveolar graft | **9-12 years**, iliac crest `[p810-p812]` |
+
+
+#### Maxillary Sinus (Ch 41): Numbers and Names
+
+| Item | Exact Value / Fact (`OMS Reference`) |
+|---|---|
+| Size and volume | **3.5 x 3.2 x 2.5 cm**, **15-30 mL** `[p825]` |
+| Ostium | **3-6 mm**, middle meatus `[p825]` |
+| Floor to root apices | About **1-1.25 cm**; closest **second molar** `[p826]` |
+| Lining thickness | **1-2 mm**, up to **10-15 times** in sinusitis `[p831]` |
+| Antral regimen | At least **5-7 days** `[p832]` |
+| Chronic sinusitis | After **2 weeks** `[p833]` |
+| Chronic fistula | More than **14 days** `[p838]` |
+| Likely to persist | Over **4 mm** wide or **5 mm** deep `[p838]` |
+| Delayed closure | After about **3 weeks** `[p840]` |
+| Buccal flap | Von Rehrmann **1936** `[p840]` |
+| Palatal flap | Ashley **1939** `[p843]` |
+| Caldwell-Luc | **1893** and **1897** `[p843-p844]` |
+| FESS types | Anand and Panje **I-V** `[p846]` |
 
 
 ### High-Yield Viva Voce Pearls

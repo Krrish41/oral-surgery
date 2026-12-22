@@ -375,3 +375,11 @@ _sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)
 from content.cleft_extras import CLEFT_PRESETS, CLEFT_COMPARISONS
 CLASSIFICATION_PRESETS.update(CLEFT_PRESETS)
 COMPARISON_PAIRS.extend(CLEFT_COMPARISONS)
+
+
+# --- Section 12: Maxillary Sinus (content/sinus_extras.py) ---
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from content.sinus_extras import SINUS_PRESETS, SINUS_COMPARISONS
+CLASSIFICATION_PRESETS.update(SINUS_PRESETS)
+COMPARISON_PAIRS.extend(SINUS_COMPARISONS)

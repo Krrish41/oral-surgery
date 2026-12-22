@@ -662,3 +662,11 @@ _sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)
 from content.cleft_extras import CLEFT_SCHEMATICS, CLEFT_FLASHCARDS
 _SCHEMATICS.update(CLEFT_SCHEMATICS)
 FLASHCARDS.update(CLEFT_FLASHCARDS)
+
+
+# --- Section 12: Maxillary Sinus (content/sinus_extras.py) ---
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from content.sinus_extras import SINUS_SCHEMATICS, SINUS_FLASHCARDS
+_SCHEMATICS.update(SINUS_SCHEMATICS)
+FLASHCARDS.update(SINUS_FLASHCARDS)

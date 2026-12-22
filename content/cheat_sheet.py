@@ -205,3 +205,11 @@ _sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)
 from content.cleft_extras import CLEFT_CHEAT_KEY_POINTS, CLEFT_CHEAT_SECTIONS
 CHAPTERS[0]['key_points'].extend(CLEFT_CHEAT_KEY_POINTS)
 CHAPTERS[0]['sections'].extend(CLEFT_CHEAT_SECTIONS[k] for k in sorted(CLEFT_CHEAT_SECTIONS))
+
+
+# --- Section 12: Maxillary Sinus (content/sinus_extras.py) ---
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from content.sinus_extras import SINUS_CHEAT_KEY_POINTS, SINUS_CHEAT_SECTIONS
+CHAPTERS[0]['key_points'].extend(SINUS_CHEAT_KEY_POINTS)
+CHAPTERS[0]['sections'].extend(SINUS_CHEAT_SECTIONS[k] for k in sorted(SINUS_CHEAT_SECTIONS))
