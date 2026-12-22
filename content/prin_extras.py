@@ -830,3 +830,4 @@ PRIN_CHEAT_SECTIONS["ch05"] = {
 # ================================================================ Chapters 6 to 8 (own files)
 import content.prin_ch06_extras  # noqa: E402,F401
 import content.prin_ch07_extras  # noqa: E402,F401
+import content.prin_ch08_extras  # noqa: E402,F401

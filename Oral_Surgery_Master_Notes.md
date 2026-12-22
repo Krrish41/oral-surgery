@@ -79,294 +79,308 @@
 74. [Needlestick Injury and Postexposure Prophylaxis](#prin_ch07_needlestick_pep) - *Principles of Oral Surgery*
 75. [Operating on an HIV Positive or High Risk Patient](#prin_ch07_hiv_theatre) - *Principles of Oral Surgery*
 76. [Biomedical Waste Disposal](#prin_ch07_waste_disposal) - *Principles of Oral Surgery*
-77. [Local Anesthesia: Definitions, Classification of Agents, Nerve Physiology & Mechanism of Action](#la_ch09_definitions_classification_mechanism) - *Local Anesthesia*
-78. [Pharmacology of Local Anesthetics: Lignocaine, Cartridge Composition, Epinephrine, Felypressin & Maximum Doses](#la_ch09_pharmacology_lignocaine_vasoconstrictors_doses) - *Local Anesthesia*
-79. [Armamentarium, Topical Anesthesia & Infiltration Techniques in Local Anesthesia](#la_ch09_armamentarium_topical_infiltration) - *Local Anesthesia*
-80. [Maxillary Nerve Blocks: PSA, Infraorbital, Palatine, Nasopalatine & Extraoral Maxillary Block](#la_ch09_maxillary_nerve_blocks) - *Local Anesthesia*
-81. [Mandibular Nerve Blocks: Inferior Alveolar (Pterygomandibular), Mental, Gow-Gates & Vazirani-Akinosi](#la_ch09_mandibular_nerve_blocks_ianb_gow_gates_akinosi) - *Local Anesthesia*
-82. [Complications of Local Anesthesia: Local & Systemic, Causes, Prevention & Management](#la_ch09_complications_management) - *Local Anesthesia*
-83. [Exodontia: Definitions, Techniques of Extraction, Indications & Contraindications](#exo_ch18_techniques_indications_contraindications) - *Exodontia and Minor Oral Surgery*
-84. [Extraction Forceps, Elevators & Mechanical Principles (Lever, Wedge, Wheel and Axle)](#exo_ch18_forceps_elevators_mechanical_principles) - *Exodontia and Minor Oral Surgery*
-85. [Intra-alveolar (Simple) Extraction: Preparation, Positions & Step-by-Step Procedure](#exo_ch18_simple_extraction_procedure) - *Exodontia and Minor Oral Surgery*
-86. [Complications of Tooth Extraction & Post-Extraction Care (with Appendix 1 Management)](#exo_ch18_complications_post_extraction_care) - *Exodontia and Minor Oral Surgery*
-87. [Minor Oral Surgery: Purpose, Principles, Surgical Diagnosis & Basic Necessities](#exo_ch19_principles_surgical_diagnosis_necessities) - *Exodontia and Minor Oral Surgery*
-88. [Transalveolar (Open) Extraction: Indications, Pre-extraction Assessment, Multiple Extractions & Postage Stamp Technique](#exo_ch19_transalveolar_extraction_assessment_postage_stamp) - *Exodontia and Minor Oral Surgery*
-89. [Incisions and Flap Design in Oral Surgery](#exo_ch19_incisions_flap_design) - *Exodontia and Minor Oral Surgery*
-90. [Tissue Handling, Hemostasis, Dead Space, Decontamination & Debridement](#exo_ch19_tissue_handling_hemostasis_dead_space_debridement) - *Exodontia and Minor Oral Surgery*
-91. [Impacted Teeth: Definitions, Terminology, Etiology & Theories of Impaction](#exo_ch20_impaction_definitions_etiology) - *Exodontia and Minor Oral Surgery*
-92. [Supernumerary Teeth & Frequency of Impacted Teeth](#exo_ch20_supernumerary_teeth_frequency) - *Exodontia and Minor Oral Surgery*
-93. [Indications for Removal of Impacted Third Molars, Pericoronitis & Risk-Benefit](#exo_ch20_indications_pericoronitis_risk_benefit) - *Exodontia and Minor Oral Surgery*
-94. [Classification of Impacted Teeth: AAOMS, Winter, Pell and Gregory, Quek, Maxillary Third Molar & Canine Classes](#exo_ch20_classification_impacted_teeth) - *Exodontia and Minor Oral Surgery*
-95. [Radiological Examination, Factors of Surgical Difficulty & Difficulty Indices](#exo_ch20_radiology_difficulty_indices) - *Exodontia and Minor Oral Surgery*
-96. [Surgical Removal of Impacted Teeth: Isolation, Anesthesia, Flaps, Bone Removal, Sectioning & Closure](#exo_ch20_surgical_removal_technique) - *Exodontia and Minor Oral Surgery*
-97. [Germectomy, Coronectomy & Complications of Impacted Tooth Surgery](#exo_ch20_germectomy_coronectomy_complications) - *Exodontia and Minor Oral Surgery*
-98. [Surgical Endodontics: Definition, Objectives, Indications & Contraindications](#exo_ch21_surgical_endodontics_indications_contraindications) - *Exodontia and Minor Oral Surgery*
-99. [Apicoectomy: Procedures, Flaps, Steps, Retropreparation, Retrograde Filling & Complications](#exo_ch21_apicoectomy_technique_retrograde_filling) - *Exodontia and Minor Oral Surgery*
-100. [Anatomy of the Temporomandibular Joint: Bony Components, Capsule, Ligaments and Articular Disk](#tmj_ch22_anatomy_capsule_ligaments_disk) - *Temporomandibular Joint*
-101. [TMJ: Blood Supply, Nerve Supply, Movements and Distinctive Features](#tmj_ch22_nerve_supply_movements_features) - *Temporomandibular Joint*
-102. [Classification of Temporomandibular Joint Disorders and Trismus](#tmj_ch22_disorders_classification_trismus) - *Temporomandibular Joint*
-103. [Dislocation of the TMJ: Classification, Acute Dislocation, Reduction and Long-standing Dislocation](#tmj_ch22_acute_and_long_standing_dislocation) - *Temporomandibular Joint*
-104. [Chronic Recurrent (Habitual) Dislocation of the TMJ: Etiology, Management and Eminectomy](#tmj_ch22_recurrent_dislocation_and_eminectomy) - *Temporomandibular Joint*
-105. [Surgical Approaches to the Temporomandibular Joint and Mandibular Condyle](#tmj_ch22_surgical_approaches) - *Temporomandibular Joint*
-106. [TMJ Ankylosis: Definition, Classification, Etiopathology and Pathogenesis](#tmj_ch23_definition_classification_etiology) - *Temporomandibular Joint*
-107. [TMJ Ankylosis: Clinical Features, Radiology, Sawhney and CT Grading, and Sequelae](#tmj_ch23_clinical_features_diagnosis_grading) - *Temporomandibular Joint*
-108. [Management of TMJ Ankylosis: Condylectomy, Gap Arthroplasty and Interpositional Arthroplasty](#tmj_ch23_condylectomy_gap_interpositional_arthroplasty) - *Temporomandibular Joint*
-109. [Kaban's Protocol, Temporalis Myofascial Flap and Costochondral Graft Reconstruction](#tmj_ch23_kaban_protocol_temporalis_costochondral) - *Temporomandibular Joint*
-110. [Complications of Ankylosis Surgery, Frey's Syndrome and Reankylosis](#tmj_ch23_complications_frey_syndrome_recurrence) - *Temporomandibular Joint*
-111. [Myofascial Pain Dysfunction Syndrome: Definition, History, Trigger Points and Etiopathogenesis](#tmj_ch24_mpds_definition_etiology) - *Temporomandibular Joint*
-112. [MPDS: Symptoms, History Taking and Physical Examination of the Masticatory System](#tmj_ch24_symptoms_history_examination) - *Temporomandibular Joint*
-113. [MPDS and TMJ Disorders: Radiographs, Advanced Imaging and Psychological Evaluation](#tmj_ch24_imaging_psychological_evaluation) - *Temporomandibular Joint*
-114. [Internal Derangement of the TMJ: Disk Displacement with and without Reduction](#tmj_ch24_internal_derangement) - *Temporomandibular Joint*
-115. [Management of MPDS: Objectives, Diagnostic Blocks, Medication, Physiotherapy and Stress Control](#tmj_ch24_management_medical_physiotherapy) - *Temporomandibular Joint*
-116. [TMJ Intra-articular Injection, Occlusal Splints and Arthrocentesis](#tmj_ch24_injections_splints_arthrocentesis) - *Temporomandibular Joint*
-117. [TMJ Arthroscopy and Surgical Treatment of Temporomandibular Joint Dysfunction](#tmj_ch24_arthroscopy_surgical_treatment) - *Temporomandibular Joint*
-118. [General Care of the Injured Patient and Basic Principles: Priorities, Bleeding Control and Circulation](#trauma_ch29_general_care_principles_abc) - *Maxillofacial Trauma*
-119. [Airway Maintenance in Maxillofacial Trauma: Causes of Obstruction, Nonsurgical Measures and Tracheostomy](#trauma_ch29_airway_maintenance_tracheostomy) - *Maxillofacial Trauma*
-120. [Soft Tissue Injuries of the Face: Wound Management, Types of Wounds, Gunshot Injuries and Supportive Therapy](#trauma_ch29_soft_tissue_injuries_wound_management) - *Maxillofacial Trauma*
-121. [Maxillofacial Skeletal Injuries: Etiology, Preliminary Examination and History Taking](#trauma_ch30_etiology_preliminary_examination_history) - *Maxillofacial Trauma*
-122. [Local Clinical Examination of Maxillofacial Injuries: Extraoral, Intraoral, CSF Leak and Radiological Examination](#trauma_ch30_clinical_examination_radiology) - *Maxillofacial Trauma*
-123. [Fractures of the Jaw Bones: Signs and Symptoms, Principles of Treatment, Reduction (Closed and Open) and Immobilization](#trauma_ch30_fracture_signs_principles_of_treatment) - *Maxillofacial Trauma*
-124. [Intermaxillary Fixation: Dental Wiring Techniques (Essig, Gilmer, Risdon, Ivy, Stout) and Erich Arch Bars](#trauma_ch30_dental_wiring_arch_bars) - *Maxillofacial Trauma*
-125. [Splints for Jaw Fractures: Lateral Compression Splint, Gunning Splint, Peralveolar and Circumferential Wiring, Cast Metal Splint](#trauma_ch30_splints_peralveolar_circumferential_wiring) - *Maxillofacial Trauma*
-126. [Methods of Fixation: External Fixation (Head Cap, Halo), Internal Suspension, Transosseous Wiring, Antral Pack and Balloon](#trauma_ch30_methods_of_fixation_external_internal_suspension) - *Maxillofacial Trauma*
-127. [Bone Plate Osteosynthesis: Compression (AO) Plates, Champy Miniplates, Ideal Osteosynthesis Lines and Complications](#trauma_ch30_bone_plate_osteosynthesis_miniplates) - *Maxillofacial Trauma*
-128. [Applied and Surgical Anatomy of the Middle Third of the Face: Boundaries, Pillars, Nerves, Vessels and Orbit](#trauma_ch31_midface_applied_surgical_anatomy) - *Maxillofacial Trauma*
-129. [Classification of Midfacial Fractures: LeFort, Erich, Rowe and Williams, Marciani Modification and Dentoalveolar Fractures](#trauma_ch31_classification_of_midface_fractures) - *Maxillofacial Trauma*
-130. [LeFort I, II and III Fractures and Midline Separation of the Maxilla: Fracture Lines and Clinical Signs](#trauma_ch31_lefort_fractures_signs) - *Maxillofacial Trauma*
-131. [Fractures of the Zygomatic Complex: Applied Anatomy, Displacement, Classifications (Rowe, Manson, Zing, Ogata) and Signs](#trauma_ch31_zygomatic_complex_fractures) - *Maxillofacial Trauma*
-132. [Diplopia in Midface and Zygomatic Fractures: Types, Causes, Ocular Level, Forced Duction Test and Hess Chart](#trauma_ch31_diplopia_forced_duction_hess) - *Maxillofacial Trauma*
-133. [Enophthalmos, Blindness and Retrobulbar Hemorrhage in Midface Fractures](#trauma_ch31_enophthalmos_blindness_retrobulbar_hemorrhage) - *Maxillofacial Trauma*
-134. [Principles of Treatment of Midfacial Fractures and Methods of Reduction: Manual, Disimpaction Forceps and Elastic Traction](#trauma_ch32_principles_methods_of_reduction_midface) - *Maxillofacial Trauma*
-135. [Conservative and Open Treatment of Midface Fractures: Fixation by LeFort Type, Incisions and Manson's Energy Table](#trauma_ch32_conservative_open_treatment_midface) - *Maxillofacial Trauma*
-136. [Fracture of the Floor of the Orbit (Blow-out Fracture): Mechanism, Diagnosis and Treatment](#trauma_ch32_blowout_orbital_floor_fracture) - *Maxillofacial Trauma*
-137. [Treatment of Zygomatic Complex Fractures: Approaches (Gillies, Keen), Fixation Sites, Orbital Floor and Rim, Coronoid and Malunion](#trauma_ch32_zygomatic_fracture_treatment_approaches) - *Maxillofacial Trauma*
-138. [Fractures of the Nasal Bones: Types, Diagnosis, Closed Reduction (Walsham's and Asche's Forceps), Packing and Splints](#trauma_ch32_nasal_bone_fractures_treatment) - *Maxillofacial Trauma*
-139. [Applied Surgical Anatomy of the Mandible: Structure, Trajectories, Areas of Weakness, Blood Supply and Nerve Supply](#trauma_ch33_applied_anatomy_mandible) - *Maxillofacial Trauma*
-140. [Muscle Action and Displacement of Mandibular Fractures: Symphysis, Canine, Body and Edentulous Mandible](#trauma_ch33_muscle_action_displacement_mandibular_fractures) - *Maxillofacial Trauma*
-141. [Mandibular Fractures: Incidence, Etiology, Kruger's General Classification and Anatomical Classifications](#trauma_ch33_incidence_etiology_kruger_anatomical_classification) - *Maxillofacial Trauma*
-142. [Favorable and Unfavorable Fractures, Kazanjian and Converse Classification, AO (FLOSA) Classification and Grades of Severity](#trauma_ch33_favorability_kazanjian_ao_classification) - *Maxillofacial Trauma*
-143. [Mandibular Fractures in Children: Incidence, Conservative Therapy, Splints and Open Reduction](#trauma_ch34_mandibular_fractures_in_children) - *Maxillofacial Trauma*
-144. [Closed Reduction of Adult Mandibular Fractures and Indications for Open Reduction](#trauma_ch34_closed_reduction_and_open_reduction_indications) - *Maxillofacial Trauma*
-145. [Surgical Approaches to the Mandible: Intraoral Symphysis and Body Approaches and Risdon's Extraoral Incision](#trauma_ch34_surgical_approaches_to_the_mandible) - *Maxillofacial Trauma*
-146. [Transosseous Wiring: Upper Border and Lower Border Techniques and Detached Bone Fragments](#trauma_ch34_transosseous_wiring_upper_and_lower_border) - *Maxillofacial Trauma*
-147. [Teeth in the Line of Fracture: Old and Present Concepts, Management and Absolute Indications for Removal](#trauma_ch34_teeth_in_the_line_of_fracture) - *Maxillofacial Trauma*
-148. [Bone Plating in Mandibular Fractures: Noncompression Miniplate Osteosynthesis, Specifications, Technique and Complications](#trauma_ch34_bone_plating_miniplate_osteosynthesis) - *Maxillofacial Trauma*
-149. [Compression Plates (DCP and Eccentric DCP) and Reconstruction Plates in Mandibular Fractures](#trauma_ch34_compression_and_reconstruction_plates) - *Maxillofacial Trauma*
-150. [Mandibular Fractures with Multiple Facial Fractures and Fractures of the Edentulous Mandible](#trauma_ch34_multiple_facial_fractures_and_edentulous_mandible) - *Maxillofacial Trauma*
-151. [Complications of Mandibular Fracture Management: Early Complications, Malunion, Delayed Union and Nonunion](#trauma_ch34_complications_of_mandibular_fracture_management) - *Maxillofacial Trauma*
-152. [Incidence and Classification of Condylar Fractures: Unilateral or Bilateral, Rowe and Killey, MacLennan and Wassmund](#trauma_ch35_incidence_and_classification_of_condylar_fractures) - *Maxillofacial Trauma*
-153. [Comprehensive and Other Classifications of Condylar Fractures: Lindhal, Thoma, and Spiessel and Schroll](#trauma_ch35_lindhal_thoma_spiessel_classifications) - *Maxillofacial Trauma*
-154. [Etiology and Mechanism of Condylar Fractures](#trauma_ch35_etiology_and_mechanism_of_condylar_fractures) - *Maxillofacial Trauma*
-155. [Diagnostic Findings and Clinical Features of Condylar Fractures](#trauma_ch35_diagnostic_findings_of_condylar_fractures) - *Maxillofacial Trauma*
-156. [Nonsurgical Management of Condylar Fractures](#trauma_ch35_nonsurgical_management_of_condylar_fractures) - *Maxillofacial Trauma*
-157. [Surgical Correction of Condylar Fractures: Indications, Approaches and Fixation by Wiring or Miniplates](#trauma_ch35_surgical_correction_of_condylar_fractures) - *Maxillofacial Trauma*
-158. [Malunion (Dysarthrosis, Meta-arthrosis) and Pseudoarthrosis of the Mandibular Condyle](#trauma_ch35_malunion_dysarthrosis_meta_arthrosis_pseudoarthrosis) - *Maxillofacial Trauma*
-159. [Preprosthetic Surgery: Definition, Objectives, Ideal Denture Base, Examination and Treatment Planning](#prepros_ch36_definition_objectives_denture_base_examination) - *Preprosthetic Surgery*
-160. [Pathophysiology of Edentulous Bone Loss: Causes, Rate and Patterns of Residual Ridge Resorption](#prepros_ch36_edentulous_bone_loss_resorption_patterns) - *Preprosthetic Surgery*
-161. [Alveolectomy and Alveoloplasty: Simple, Intraseptal (Dean), Obwegeser Modification and Secondary](#prepros_ch36_alveolectomy_and_alveoloplasty) - *Preprosthetic Surgery*
-162. [Unfavorable Undercuts and Exostoses: Genial Tubercle, Mylohyoid Ridge, Palatal and Mandibular Tori](#prepros_ch36_genial_tubercle_mylohyoid_ridge_and_tori) - *Preprosthetic Surgery*
-163. [Maxillary Tuberosity Reduction and Soft Tissue Surgery: Flabby Ridge, Denture Hyperplasia, Epulis Fissurata, Papillary Hyperplasia](#prepros_ch36_tuberosity_reduction_and_soft_tissue_surgery) - *Preprosthetic Surgery*
-164. [Frenectomy: Maxillary Labial and Lingual Frenum (Ankyloglossia), Techniques and Complications](#prepros_ch36_frenectomy_labial_and_lingual) - *Preprosthetic Surgery*
-165. [Ridge Extension: Vestibuloplasty of the Labial and Buccal Vestibule (Submucosal, Pocket Inlay, Kazanjian, Godwin, Clark, Obwegeser)](#prepros_ch36_vestibuloplasty_labial_buccal_techniques) - *Preprosthetic Surgery*
-166. [Lingual Vestibuloplasty (Floor of Mouth Lowering): Trauner, Caldwell and Obwegeser Techniques](#prepros_ch36_lingual_vestibuloplasty_floor_of_mouth_lowering) - *Preprosthetic Surgery*
-167. [Ridge Augmentation: Aims, Materials, Superior and Inferior Border, Interpositional, Onlay, Visor and Pedicled Osteotomy](#prepros_ch36_ridge_augmentation_mandibular_and_maxillary) - *Preprosthetic Surgery*
-168. [Sinus Lift, Augmentation with Orthognathic Surgery and Posterior Maxillary Segmental Osteotomy](#prepros_ch36_sinus_lift_orthognathic_augmentation_pmso) - *Preprosthetic Surgery*
-169. [Distraction Osteogenesis for Preprosthetic Purpose and Piezosurgical Ridge Splitting](#prepros_ch36_distraction_osteogenesis_and_ridge_split) - *Preprosthetic Surgery*
-170. [Mental Nerve Transposition and Repositioning of the Inferior Alveolar Nerve](#prepros_ch36_mental_nerve_and_inferior_alveolar_nerve_repositioning) - *Preprosthetic Surgery*
-171. [Cysts of the Jaws and Soft Tissues: Definition, Classification and Cells of Origin](#cyst_ch37_definition_and_classification_of_cysts) - *Cysts and Tumors*
-172. [Cyst Initiation, Enlargement Theories, Bone Resorption and Regression](#cyst_ch37_initiation_enlargement_bone_resorption_regression) - *Cysts and Tumors*
-173. [Primordial Cyst: Clinical, Radiographic and Histological Features, Recurrence and Bramley's Management](#cyst_ch37_primordial_cyst) - *Cysts and Tumors*
-174. [Dentigerous (Follicular) Cyst: Features, Radiographic Types, Treatment and Prognosis](#cyst_ch37_dentigerous_cyst) - *Cysts and Tumors*
-175. [Lateral Periodontal, Botryoid, Glandular Odontogenic and Gingival Cysts (Adult and Newborn)](#cyst_ch37_lateral_periodontal_botryoid_glandular_gingival_cysts) - *Cysts and Tumors*
-176. [Calcifying Odontogenic Cyst (Gorlin's Cyst): Classification, Ghost Cells and Treatment](#cyst_ch37_calcifying_odontogenic_gorlin_cyst) - *Cysts and Tumors*
-177. [Radicular Cyst, Residual Cyst, Paradental Cyst and Multiple Cysts](#cyst_ch37_radicular_residual_paradental_and_multiple_cysts) - *Cysts and Tumors*
-178. [Nonodontogenic Developmental Cysts: Median Mandibular, Median Palatal, Globulomaxillary, Nasopalatine, Nasolabial and Median Lingual](#cyst_ch37_fissural_nasopalatine_nasolabial_cysts) - *Cysts and Tumors*
-179. [Pseudocysts: Solitary (Traumatic) Bone Cyst and Stafne's Idiopathic Bone Cavity](#cyst_ch37_solitary_bone_cyst_and_stafne_cavity) - *Cysts and Tumors*
-180. [Aneurysmal Bone Cyst: Features, Histology and Treatment Options Including Embolization](#cyst_ch37_aneurysmal_bone_cyst) - *Cysts and Tumors*
-181. [Cysts of the Maxillary Antrum, Mucocele and Ranula](#cyst_ch37_antral_cysts_mucocele_and_ranula) - *Cysts and Tumors*
-182. [Developmental Soft Tissue Cysts: Dermoid, Epidermoid, Branchial, Thyroglossal, Cystic Hygroma, Parasitic and Heterotopic](#cyst_ch37_dermoid_branchial_thyroglossal_hygroma_parasitic) - *Cysts and Tumors*
-183. [Diagnosis of Cysts of the Jaws: Clinical Features, Vitality Tests, Radiography, Aspiration, Biopsy and Assessment](#cyst_ch37_diagnosis_aspiration_biopsy_assessment) - *Cysts and Tumors*
-184. [Marsupialization (Decompression): Principle, Indications, Partsch I, Partsch II (Waldron) and Opening into Nose or Antrum](#cyst_ch37_marsupialization_partsch_and_modifications) - *Cysts and Tumors*
-185. [Enucleation of Cysts: Packing, Primary Closure (Intraoral and Extraoral), Reconstruction, Complications and Follow Up](#cyst_ch37_enucleation_complications_follow_up) - *Cysts and Tumors*
-186. [Benign Jaw Tumors: Definitions and Classifications (Odontogenic and Nonodontogenic)](#cyst_ch38_definitions_classification) - *Cysts and Tumors*
-187. [Clinical Evaluation of a Jaw Lesion: History, Examination, Imaging and Biopsy](#cyst_ch38_evaluation_biopsy) - *Cysts and Tumors*
-188. [Principles of Surgical Management of Jaw Tumors, Resection Terminology and Enucleation](#cyst_ch38_surgical_principles_enucleation) - *Cysts and Tumors*
-189. [Marginal (En Bloc) Resection and Peripheral Osteotomy: Intraoral and Extraoral](#cyst_ch38_marginal_resection_peripheral_osteotomy) - *Cysts and Tumors*
-190. [Segmental Resection of the Mandible: Intraoral and Extraoral Approach, Disarticulation and Midline Resection](#cyst_ch38_segmental_resection_disarticulation) - *Cysts and Tumors*
-191. [Maxillectomy for Jaw Tumors: Weber-Fergusson Access, Bone Cuts, Obturator and Modifications](#cyst_ch38_maxillectomy) - *Cysts and Tumors*
-192. [Reconstruction after Jaw Resection: Need, Timing, Immediate and Delayed](#cyst_ch38_reconstruction_after_resection) - *Cysts and Tumors*
-193. [Ameloblastoma: Definition, Origin, Classification, Clinical and Radiological Features](#cyst_ch38_ameloblastoma_clinical_radiology) - *Cysts and Tumors*
-194. [Ameloblastoma: Histopathology and Variants](#cyst_ch38_ameloblastoma_histology_variants) - *Cysts and Tumors*
-195. [Ameloblastoma: Management, Margins, Maxillary Guidelines and Recurrence](#cyst_ch38_ameloblastoma_management) - *Cysts and Tumors*
-196. [Calcifying Epithelial Odontogenic (Pindborg), Squamous and Clear Cell Odontogenic Tumors](#cyst_ch38_ceot_squamous_clear_cell) - *Cysts and Tumors*
-197. [Ameloblastic Fibroma, Fibro-odontoma, Fibrodentinoma and Adenomatoid Odontogenic Tumor](#cyst_ch38_mixed_tumors_aot) - *Cysts and Tumors*
-198. [Odontoma: Compound and Complex Composite Odontoma](#cyst_ch38_odontoma) - *Cysts and Tumors*
-199. [Odontogenic Fibroma, Odontogenic Myxoma and Benign Cementoblastoma](#cyst_ch38_odontogenic_fibroma_myxoma_cementoblastoma) - *Cysts and Tumors*
-200. [Ossifying Fibroma and Juvenile Aggressive Ossifying Fibroma](#cyst_ch38_ossifying_fibroma) - *Cysts and Tumors*
-201. [Osteoma, Gardner Syndrome, Benign Osteoblastoma and Osteochondroma](#cyst_ch38_osteoma_osteoblastoma_osteochondroma) - *Cysts and Tumors*
-202. [Fibro-osseous Lesions and Fibrous Dysplasia of the Jaws](#cyst_ch38_fibrous_dysplasia) - *Cysts and Tumors*
-203. [Cemento-osseous Dysplasias: Periapical, Focal and Florid](#cyst_ch38_cemento_osseous_dysplasias) - *Cysts and Tumors*
-204. [Giant Cell Lesions of the Jaws: Cherubism and Central Giant Cell Granuloma](#cyst_ch38_cherubism_giant_cell_granuloma) - *Cysts and Tumors*
-205. [Keratocystic Odontogenic Tumor: History, Definition, Etiology, Clinical and Radiological Features](#cyst_ch38_kcot_features) - *Cysts and Tumors*
-206. [KCOT: Histopathology, Malignant Change, Recurrence, Genetics and Aspiration](#cyst_ch38_kcot_histology_recurrence) - *Cysts and Tumors*
-207. [KCOT: Treatment Modalities, Bramley's Plan, Carnoy's Solution and Recurrence Data](#cyst_ch38_kcot_treatment) - *Cysts and Tumors*
-208. [Basal Cell Nevus (Gorlin) Syndrome and Future Trends in KCOT](#cyst_ch38_basal_cell_nevus_syndrome) - *Cysts and Tumors*
-209. [Parotid Gland: Surgical Anatomy, Stensen's Duct and Facial Nerve Relations](#saliv_ch39_parotid_anatomy) - *Salivary Gland Disorders*
-210. [Submandibular, Sublingual and Minor Salivary Glands: Surgical Anatomy](#saliv_ch39_submandibular_sublingual_minor) - *Salivary Gland Disorders*
-211. [Salivary Physiology: Secretomotor Pathways, Composition and Functions of Saliva](#saliv_ch39_physiology_saliva) - *Salivary Gland Disorders*
-212. [Classification of Salivary Gland Diseases, Sialorrhea and Xerostomia](#saliv_ch39_classification_sialorrhea_xerostomia) - *Salivary Gland Disorders*
-213. [Sialolithiasis: Etiopathogenesis, Clinical Features, Investigations and Complications](#saliv_ch39_sialolithiasis) - *Salivary Gland Disorders*
-214. [Management of Sialolithiasis: Transoral Sialolithotomy, Lithotripsy and Sialoendoscopy](#saliv_ch39_stone_management) - *Salivary Gland Disorders*
-215. [Sialadenitis: Mumps, Acute Bacterial and Chronic Bacterial Infection](#saliv_ch39_sialadenitis_mumps_bacterial) - *Salivary Gland Disorders*
-216. [Mucocele and Ranula: Salivary Gland Cysts](#saliv_ch39_mucocele_ranula) - *Salivary Gland Disorders*
-217. [Salivary Gland Tumors: Distribution, Pleomorphic Adenoma and Warthin's Tumor](#saliv_ch39_benign_tumors) - *Salivary Gland Disorders*
-218. [Malignant Salivary Tumors and Necrotizing Sialometaplasia](#saliv_ch39_malignant_sialometaplasia) - *Salivary Gland Disorders*
-219. [Sialadenosis and Sjogren's Syndrome](#saliv_ch39_sialadenosis_sjogren) - *Salivary Gland Disorders*
-220. [Sialography: Indications, Contraindications, Technique and Interpretation](#saliv_ch39_sialography) - *Salivary Gland Disorders*
-221. [Salivary Imaging: Plain Films, Scintigraphy, CT, MRI and Ultrasound](#saliv_ch39_imaging_other) - *Salivary Gland Disorders*
-222. [Clinical Examination, Differential Diagnosis and Sialochemistry of Salivary Swellings](#saliv_ch39_examination_dd_sialochemistry) - *Salivary Gland Disorders*
-223. [Parotidectomy: Indications, Incisions, Facial Nerve Identification and Steps](#saliv_ch39_parotidectomy_facial_nerve) - *Salivary Gland Disorders*
-224. [Submandibular Gland Excision and Complications of Salivary Gland Surgery](#saliv_ch39_submandibular_excision_complications) - *Salivary Gland Disorders*
-225. [Orofacial Clefts: Definition, Incidence, Risk of Recurrence and Etiology](#cleft_ch40_incidence_etiology) - *Orofacial Clefts*
-226. [Embryology of the Face and Palate and the Theories of Cleft Formation](#cleft_ch40_embryology) - *Orofacial Clefts*
-227. [Classification of Cleft Lip and Palate, and Associated Syndromes](#cleft_ch40_classification_syndromes) - *Orofacial Clefts*
-228. [Problems of the Cleft Child: Deformity, Hearing, Teeth, Feeding and Speech](#cleft_ch40_problems_feeding_speech) - *Orofacial Clefts*
-229. [Management Protocol of the Cleft Patient: Team, Timing by Age and by Dentition](#cleft_ch40_management_protocol) - *Orofacial Clefts*
-230. [Presurgical Nasoalveolar Moulding (NAM)](#cleft_ch40_nam) - *Orofacial Clefts*
-231. [Alveolar Bone Grafting and Orthodontics in Cleft Lip and Palate](#cleft_ch40_alveolar_graft_orthodontics) - *Orofacial Clefts*
-232. [Unilateral Cleft Lip Repair: Millard's Rotation Advancement](#cleft_ch40_unilateral_lip_repair) - *Orofacial Clefts*
-233. [Bilateral Cleft Lip Repair and Columellar Lengthening](#cleft_ch40_bilateral_lip_repair) - *Orofacial Clefts*
-234. [Cleft Palate Repair: Functions of the Palate, Techniques and Postoperative Care](#cleft_ch40_palate_repair) - *Orofacial Clefts*
-235. [Maxillary Sinus: Anatomy, Blood and Nerve Supply, Growth, Physiology and Functions](#sinus_ch41_anatomy_physiology) - *Maxillary Sinus*
-236. [Applied Surgical Anatomy of the Maxillary Sinus](#sinus_ch41_applied_anatomy) - *Maxillary Sinus*
-237. [Clinical Examination and Radiology of the Maxillary Sinus](#sinus_ch41_examination_radiology) - *Maxillary Sinus*
-238. [Odontogenic Sinusitis: Etiology, Spread from Apical Abscess, Features and Management](#sinus_ch41_odontogenic_sinusitis) - *Maxillary Sinus*
-239. [Acute Maxillary Sinusitis: Signs, Symptoms, Investigations and Management](#sinus_ch41_acute_sinusitis) - *Maxillary Sinus*
-240. [Chronic Maxillary Sinusitis and Surgical Drainage of the Antrum](#sinus_ch41_chronic_sinusitis) - *Maxillary Sinus*
-241. [Oroantral Communication and Fistula: Definition and Etiology](#sinus_ch41_oaf_definition_etiology) - *Maxillary Sinus*
-242. [Oroantral Communication and Fistula: Symptoms, Signs, Confirmation and Sequelae](#sinus_ch41_oaf_clinical_features) - *Maxillary Sinus*
-243. [Management of Oroantral Communication and Fistula: Timing, Supportive and Temporary Measures](#sinus_ch41_oaf_management) - *Maxillary Sinus*
-244. [Buccal Advancement Flap (Rehrmann) and Intranasal Antrostomy](#sinus_ch41_buccal_flap) - *Maxillary Sinus*
-245. [Palatal Rotation Advancement Flap (Ashley) and Combined Flaps](#sinus_ch41_palatal_flap) - *Maxillary Sinus*
-246. [Caldwell-Luc Operation: Indications, Technique and Aftercare](#sinus_ch41_caldwell_luc) - *Maxillary Sinus*
-247. [Functional Endoscopic Sinus Surgery: History, Indications, Anand and Panje Types and Technique](#sinus_ch41_fess) - *Maxillary Sinus*
-248. [Etiology, Classification and Pathways of Odontogenic Infection: Abscess versus Cellulitis, Acute and Chronic Forms](#inf_ch42_etiology_classification_pathways_abscess_cellulitis) - *Orofacial Infections*
-249. [Microbiology of Odontogenic Infections and Antibiotic Therapy: Indications, Selection and Choice of Drug](#inf_ch42_microbiology_and_antibiotic_therapy_of_odontogenic_infection) - *Orofacial Infections*
-250. [Spread of Orofacial Infection: Routes, Lymph Nodes, Factors, Barriers and Anatomical Considerations](#inf_ch42_spread_of_orofacial_infection_lymph_nodes_barriers) - *Orofacial Infections*
-251. [Evaluation of the Patient with Orofacial Infection: History, Examination, Clinical Features and Imaging](#inf_ch42_evaluation_of_patient_with_orofacial_infection_imaging) - *Orofacial Infections*
-252. [Principles of Management of Acute Extensive Orofacial Infection: Airway, Admission, Drainage, Hilton's Method and Supportive Care](#inf_ch42_principles_of_management_incision_drainage_hiltons_method) - *Orofacial Infections*
-253. [Fascial Spaces of the Head and Neck: Organization of Cervical Fascia, Grodinsky and Holyoke Spaces and Classification of Spaces](#inf_ch42_fascial_spaces_cervical_fascia_classification) - *Orofacial Infections*
-254. [Primary Maxillary Spaces: Upper Lip, Canine Fossa, Palatal, Buccal and Infratemporal Space Infections](#inf_ch42_primary_maxillary_spaces_lip_canine_palatal_buccal_infratemporal) - *Orofacial Infections*
-255. [Primary Mandibular Spaces: Submental, Submandibular and Sublingual Space Infections](#inf_ch42_primary_mandibular_spaces_submental_submandibular_sublingual) - *Orofacial Infections*
-256. [Secondary Fascial Spaces: Temporal, Parotid, Masticatory and Submasseteric Space Infections](#inf_ch42_secondary_spaces_temporal_parotid_masticatory_submasseteric) - *Orofacial Infections*
-257. [Pterygomandibular, Lateral Pharyngeal, Retropharyngeal and Peritonsillar Spaces: Anatomy, Features and Drainage](#inf_ch42_pterygomandibular_lateral_pharyngeal_retropharyngeal_peritonsillar) - *Orofacial Infections*
-258. [Pericoronitis and Pericoronal Abscess: Definition, Etiology, Clinical Features and Spread](#inf_ch42_pericoronitis_pericoronal_abscess) - *Orofacial Infections*
-259. [Ludwig's Angina: Definition, Etiology, Pathology, Microbiology, Clinical Features, Spread and Fate](#inf_ch42_ludwigs_angina_definition_etiology_microbiology_clinical_features) - *Orofacial Infections*
-260. [Ludwig's Angina: Principles of Treatment, Airway Maintenance, Surgical Decompression, Antibiotics and Protocol](#inf_ch42_ludwigs_angina_principles_of_treatment_airway_drainage_antibiotics) - *Orofacial Infections*
-261. [Life-Threatening Complications: Carotid Sheath, Brain Abscess, Meningitis, Mediastinitis and Cavernous Sinus Thrombophlebitis](#inf_ch42_complications_carotid_sheath_brain_abscess_meningitis_mediastinitis_cavernous_sinus) - *Orofacial Infections*
-262. [Osteomyelitis of the Jaws: Definition, Predisposing Factors, Etiology, Pathogenesis, Blood Supply and Microbiology](#inf_ch43_osteomyelitis_definition_predisposing_pathogenesis_microbiology) - *Orofacial Infections*
-263. [Classification and Staging of Osteomyelitis: Hudson, Vibhagool and Cierny Systems](#inf_ch43_classification_and_staging_of_osteomyelitis) - *Orofacial Infections*
-264. [Acute Pyogenic Osteomyelitis: Microbiology, Etiology and Clinical Features](#inf_ch43_acute_pyogenic_osteomyelitis_etiology_clinical_features) - *Orofacial Infections*
-265. [Chronic Osteomyelitis: Clinical Features, Radiographic Findings and Imaging (CT, Radioisotope, PET)](#inf_ch43_chronic_osteomyelitis_radiographic_findings_and_imaging) - *Orofacial Infections*
-266. [Management of Osteomyelitis: Principles, Conservative Treatment, Antibiotic Regimens and Complications](#inf_ch43_diagnosis_conservative_management_antibiotic_regimens_complications) - *Orofacial Infections*
-267. [Hyperbaric Oxygen Therapy in Osteomyelitis and Osteoradionecrosis: Principle, Protocols, Contraindications and Complications](#inf_ch43_hyperbaric_oxygen_therapy_in_osteomyelitis_and_orn) - *Orofacial Infections*
-268. [Surgical Management of Osteomyelitis: Drainage, Debridement, Decortication, Sequestrectomy, Saucerization, Resection and Reconstruction](#inf_ch43_surgical_management_decortication_sequestrectomy_saucerization_resection) - *Orofacial Infections*
-269. [Infantile Osteomyelitis, Garre's Sclerosing Osteomyelitis and Chronic Sclerosing Osteomyelitis](#inf_ch43_infantile_garres_and_chronic_sclerosing_osteomyelitis) - *Orofacial Infections*
-270. [Actinomycotic Osteomyelitis of the Jaws: Definition, Types, Pathogenesis, Clinical Features, Diagnosis and Management](#inf_ch43_actinomycotic_osteomyelitis_of_the_jaws) - *Orofacial Infections*
-271. [Tuberculous Osteomyelitis of the Jaw Bones: Etiopathogenesis, Clinical Presentation and the Ten-Point Protocol](#inf_ch43_tuberculous_osteomyelitis_of_the_jaw_bones) - *Orofacial Infections*
-272. [Osteoradionecrosis of the Facial Bones: Radiation Effects, Definition, Incidence, Etiopathology, Clinical and Radiological Features](#inf_ch43_osteoradionecrosis_radiation_effects_definition_etiopathology_clinical_features) - *Orofacial Infections*
-273. [Osteoradionecrosis: Treatment, Marx Staging Protocol (Flowchart 43.1) and Prevention (Pre- and Postirradiation Dental Care)](#inf_ch43_osteoradionecrosis_treatment_staging_algorithm_and_prevention) - *Orofacial Infections*
-274. [Trigeminal Neuralgia: Definition, History, Etiology and Pathogenesis](#neuro_ch44_etiology) - *Facial Neuropathology*
-275. [Trigeminal Neuralgia: General and Clinical Characteristics](#neuro_ch44_clinical) - *Facial Neuropathology*
-276. [Diagnosis of Trigeminal Neuralgia: Criteria, Algorithm and Diagnostic Blocks](#neuro_ch44_diagnosis) - *Facial Neuropathology*
-277. [Medical Management of Trigeminal Neuralgia](#neuro_ch44_medical) - *Facial Neuropathology*
-278. [Surgical Treatment of Trigeminal Neuralgia: Peripheral Injections, Neurectomy, Cryotherapy and Radiofrequency](#neuro_ch44_peripheral) - *Facial Neuropathology*
-279. [Gasserian Ganglion Procedures: Hartel's Points, Glycerol, Radiofrequency and Balloon Compression](#neuro_ch44_gasserian) - *Facial Neuropathology*
-280. [Intracranial Procedures: Microvascular Decompression, Root Section, Tractotomy and Gamma Knife](#neuro_ch44_intracranial) - *Facial Neuropathology*
-281. [Sensory Disturbances: Terminology, Etiology and Incidence of Trigeminal Nerve Injury](#neuro_ch45_terminology) - *Facial Neuropathology*
-282. [Classification of Nerve Injuries: Seddon and Sunderland](#neuro_ch45_classification) - *Facial Neuropathology*
-283. [Neuritis, Neuropathic Events and Traumatic Neuromas](#neuro_ch45_neuroma) - *Facial Neuropathology*
-284. [Evaluation of Trigeminal Nerve Injury and Clinical Neurosensory Testing](#neuro_ch45_evaluation) - *Facial Neuropathology*
-285. [Management of Nerve Injuries: Microneurosurgery, Grafts and Nerve Guidance](#neuro_ch45_management) - *Facial Neuropathology*
-286. [Facial Nerve: Roots, Course, Branches and Ganglia](#neuro_ch46_anatomy) - *Facial Neuropathology*
-287. [Facial Paralysis: Upper and Lower Motor Neuron Types, Signs and Associated Syndromes](#neuro_ch46_palsy_types) - *Facial Neuropathology*
-288. [Etiology of Facial Paralysis, Iatrogenic Injury and Local Anesthetic Palsy](#neuro_ch46_etiology) - *Facial Neuropathology*
-289. [Evaluation of Facial Nerve Function, House-Brackmann Grading and Prognosis](#neuro_ch46_evaluation) - *Facial Neuropathology*
-290. [Surgical Treatment of Facial Nerve Injury: Repair, Grafting, Reanimation and Masking](#neuro_ch46_surgery) - *Facial Neuropathology*
-291. [Bell's Palsy and Ramsay-Hunt Syndrome](#neuro_ch46_bells) - *Facial Neuropathology*
-292. [Premalignant Lesions and Conditions: Definitions, WHO Classification and Risk](#onc_ch47_classification) - *Premalignancy and Oral Cancer*
-293. [Leukoplakia: Definition, Etiology, Clinical Types and Histopathology](#onc_ch47_leukoplakia) - *Premalignancy and Oral Cancer*
-294. [Management of Leukoplakia: Medical Therapy and Surgical Removal](#onc_ch47_leukoplakia_mx) - *Premalignancy and Oral Cancer*
-295. [Erythroplakia](#onc_ch47_erythroplakia) - *Premalignancy and Oral Cancer*
-296. [Oral Submucous Fibrosis: Etiopathogenesis and Clinical Features](#onc_ch47_osmf) - *Premalignancy and Oral Cancer*
-297. [Oral Submucous Fibrosis: Clinical and Histological Classifications](#onc_ch47_osmf_staging) - *Premalignancy and Oral Cancer*
-298. [Management of Oral Submucous Fibrosis](#onc_ch47_osmf_management) - *Premalignancy and Oral Cancer*
-299. [Oral Lichen Planus, Grinspan's Syndrome and Lichenoid Reaction](#onc_ch47_lichen_planus) - *Premalignancy and Oral Cancer*
-300. [Oral Cancer: Incidence, Anatomical Subsites and Etiology](#onc_ch48_etiology) - *Premalignancy and Oral Cancer*
-301. [Oral Cancer: Routes of Spread, Clinical Features and Biopsy](#onc_ch48_spread) - *Premalignancy and Oral Cancer*
-302. [Imaging, FNAC and TNM Staging of Oral Cancer](#onc_ch48_staging) - *Premalignancy and Oral Cancer*
-303. [Management of Oral Cancer: Principles, Early Stage, Radiotherapy and Brachytherapy](#onc_ch48_early) - *Premalignancy and Oral Cancer*
-304. [Surgical Resection: Margins, Approaches, Mandibulectomy and Composite Resection](#onc_ch48_resection) - *Premalignancy and Oral Cancer*
-305. [Reconstruction After Oral Cancer Surgery](#onc_ch48_reconstruction) - *Premalignancy and Oral Cancer*
-306. [Neck Lymph Nodes: Examination, Levels and Management](#onc_ch48_neck) - *Premalignancy and Oral Cancer*
-307. [Neck Dissection: Classification and Skin Incisions](#onc_ch48_neck_dissection) - *Premalignancy and Oral Cancer*
-308. [Adjuvant Therapy, Survival and the Role of the Dental Practitioner](#onc_ch48_adjuvant) - *Premalignancy and Oral Cancer*
-309. [Dental Implants: History, Definitions and Osseointegration](#impl_ch49_osseointegration) - *Implants*
-310. [Implant Rationale and Classification by Placement and Bone Volume](#impl_ch49_classification) - *Implants*
-311. [Bone Density, Prosthetic Options and Loading Protocols](#impl_ch49_density) - *Implants*
-312. [Implant Materials and Titanium Surfaces](#impl_ch49_materials) - *Implants*
-313. [Advantages of Implants and Parts of an Implant System](#impl_ch49_parts) - *Implants*
-314. [Patient Selection, Contraindications and Clinical Examination](#impl_ch49_selection) - *Implants*
-315. [Radiographic Assessment and Treatment Sequence in Implant Dentistry](#impl_ch49_imaging) - *Implants*
-316. [Armamentarium, Surgical Principles, Thermal Injury and Primary Stability](#impl_ch49_principles) - *Implants*
-317. [Surgical Guides, Preoperative Care, Anesthesia, Incisions and Flap Designs](#impl_ch49_flaps) - *Implants*
-318. [Drilling, Insertion, Postoperative Care, Second Stage and Impressions](#impl_ch49_placement) - *Implants*
-319. [Surgical Complications of Implant Therapy](#impl_ch49_complications) - *Implants*
-320. [Peri-implantitis, Explantation, Prosthetic Complications and Maintenance](#impl_ch49_periimplantitis) - *Implants*
-321. [Hemorrhage: Definition, Types and Steps of Hemostasis](#emerg_ch50_types_hemostasis) - *Medical Emergencies*
-322. [Coagulation Factors and the Coagulation Cascade](#emerg_ch50_coagulation) - *Medical Emergencies*
-323. [Evaluation of the Bleeding Patient and Screening Tests (BT, Platelets, PT, PTT)](#emerg_ch50_evaluation) - *Medical Emergencies*
-324. [Local Hemostasis: Mechanical and Thermal Methods](#emerg_ch50_local_mechanical) - *Medical Emergencies*
-325. [Chemical Local Hemostatics and Systemic Agents (Blood Products)](#emerg_ch50_agents) - *Medical Emergencies*
-326. [Control of Hemorrhage from Major Arteries and Arterial Ligation](#emerg_ch50_arteries) - *Medical Emergencies*
-327. [Hemophilia A and B: Severity, Factor Replacement and Dental Management](#emerg_ch50_hemophilia) - *Medical Emergencies*
-328. [Von Willebrand Disease and Acquired Coagulation Disorders (Vitamin K, Liver)](#emerg_ch50_vwd_acquired) - *Medical Emergencies*
-329. [Management of the Patient on Oral Anticoagulants and Antiplatelet Drugs; INR](#emerg_ch50_anticoagulants) - *Medical Emergencies*
-330. [Shock: Definition, Classification, Hypovolemic Shock and Its Management](#emerg_ch50_shock) - *Medical Emergencies*
-331. [Cardiogenic, Septic and Neurogenic Shock (Vasovagal Syncope)](#emerg_ch50_shock_other) - *Medical Emergencies*
-332. [Medical Emergencies in the Dental Clinic: Definition, Patient at Risk and Preparedness](#emerg_ch51_preparedness) - *Medical Emergencies*
-333. [Emergency Drug Kit: Essential and Optional Drugs with Doses](#emerg_ch51_drug_kit) - *Medical Emergencies*
-334. [Emergency Instruments and Equipment: AED, Oxygen, Airway Devices and Monitors](#emerg_ch51_equipment) - *Medical Emergencies*
-335. [Emergency Drugs I: Adrenaline, Oxygen, Diazepam, Salbutamol, Saline, Atropine, Antihistamine, Nitroglycerin, Hydrocortisone](#emerg_ch51_drugs_first) - *Medical Emergencies*
-336. [Emergency Drugs II: Dextrose, Esmolol, Ephedrine, Glucagon, Naloxone, Flumazenil, Aspirin, Ammonia](#emerg_ch51_drugs_second) - *Medical Emergencies*
-337. [Basic Life Support and the Automatic External Defibrillator in the Dental Clinic](#emerg_ch51_bls) - *Medical Emergencies*
-338. [Vasovagal Syncope and Hyperventilation](#emerg_ch51_syncope) - *Medical Emergencies*
-339. [Asthma and Bronchospasm; Allergic Reaction and Anaphylaxis](#emerg_ch51_asthma_anaphylaxis) - *Medical Emergencies*
-340. [Hypoglycemia and Hyperglycemia in the Dental Clinic](#emerg_ch51_glycemic) - *Medical Emergencies*
-341. [Angina Pectoris and Acute Myocardial Infarction](#emerg_ch51_chest_pain) - *Medical Emergencies*
-342. [Seizures and Drug Overdose Reactions (Lidocaine, Opioid, Benzodiazepine)](#emerg_ch51_seizure_overdose) - *Medical Emergencies*
-343. [Choking, Foreign Body Aspiration and Cricothyrotomy](#emerg_ch51_foreign_body) - *Medical Emergencies*
-344. [Hypotension and Hypertension in the Dental Chair](#emerg_ch51_bp) - *Medical Emergencies*
-345. [Cerebrovascular Accident and Transient Ischemic Attack](#emerg_ch51_stroke) - *Medical Emergencies*
-346. [Cardiac Arrest and CPR: Definition, Pathophysiology, Causes and Diagnosis](#emerg_ch52_arrest) - *Medical Emergencies*
-347. [Basic Life Support: Airway Management and Foreign Body Obstruction](#emerg_ch52_airway) - *Medical Emergencies*
-348. [Basic Life Support: Breathing and Expired Air Resuscitation](#emerg_ch52_breathing) - *Medical Emergencies*
-349. [Basic Life Support: Circulation Check and External Cardiac Compression](#emerg_ch52_compression) - *Medical Emergencies*
-350. [Advanced Cardiac Life Support: Surveys and Drug Therapy](#emerg_ch52_acls) - *Medical Emergencies*
-351. [Other CPR Drugs, Post-Arrest Complications and Outcome of Resuscitation](#emerg_ch52_outcome) - *Medical Emergencies*
-352. [Advances in Imaging: Digital Radiography, CT, MRI, PET and PET/CT](#adv_ch53_imaging) - *Recent Advances*
-353. [3D Surface Imaging, Rapid Prototyping, Stereolithography, Surgical Guides and Custom Implants](#adv_ch53_models_guides) - *Recent Advances*
-354. [Intraoperative Navigation and Robotic Surgery](#adv_ch53_navigation_robotics) - *Recent Advances*
-355. [Minimally Invasive Surgery and Endoscopy in the Maxillofacial Region](#adv_ch53_endoscopy) - *Recent Advances*
-356. [Tissue Engineering and Regeneration: BMP, Stem Cells and Scaffolds](#adv_ch53_tissue_engineering) - *Recent Advances*
-357. [Advances in Local Anesthesia: Articaine, Phentolamine Reversal and Delivery Devices](#adv_ch53_local_anesthesia) - *Recent Advances*
-358. [Advances in TMJ Surgery: Arthroscopy, One Point Arthroscopy and Buccal Pad of Fat](#adv_ch53_tmj) - *Recent Advances*
-359. [Trauma Advances I: IMF Screws, Rapid IMF, Resorbable Plates and SonicWeld](#adv_ch53_fixation_resorbable) - *Recent Advances*
-360. [Trauma Advances II: Self-drilling Screws, Locking, 3D and Condylar Plates, Porous Polyethylene](#adv_ch53_fixation_plates) - *Recent Advances*
-361. [Advances in Topical Hemostatic Agents and Tissue Sealants](#adv_ch53_hemostats) - *Recent Advances*
-362. [Atraumatic Extraction: Luxators, Periotomes, Piezotome, Easy X-TRAC and Physics Forceps](#adv_ch53_atraumatic) - *Recent Advances*
-363. [Ultrasonic and Plasma Tissue Dissection; Hydrogen Peroxide Gas Plasma Sterilization](#adv_ch53_dissection_sterilization) - *Recent Advances*
-364. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+77. [Antimicrobials: Definitions, Classification and Mechanisms of Action](#prin_ch08_terms_classification) - *Principles of Oral Surgery*
+78. [Principles of Antibiotic Therapy: Selection of the Drug](#prin_ch08_selection) - *Principles of Oral Surgery*
+79. [Combinations, Prophylaxis, Dosage, Duration and Orofacial Organisms](#prin_ch08_combinations_dosing) - *Principles of Oral Surgery*
+80. [Beta-lactam Antibiotics: Penicillins](#prin_ch08_penicillins) - *Principles of Oral Surgery*
+81. [Cephalosporins](#prin_ch08_cephalosporins) - *Principles of Oral Surgery*
+82. [Tetracyclines](#prin_ch08_tetracyclines) - *Principles of Oral Surgery*
+83. [Erythromycin and the Macrolides](#prin_ch08_erythromycin) - *Principles of Oral Surgery*
+84. [Sulfonamides, Co-trimoxazole and Quinolones](#prin_ch08_sulfonamides_quinolones) - *Principles of Oral Surgery*
+85. [Antiviral Drugs](#prin_ch08_antivirals) - *Principles of Oral Surgery*
+86. [Aminoglycosides and Vancomycin](#prin_ch08_aminoglycosides_vancomycin) - *Principles of Oral Surgery*
+87. [Antifungals: Amphotericin B and Nystatin](#prin_ch08_polyenes) - *Principles of Oral Surgery*
+88. [Azole Antifungals](#prin_ch08_azoles) - *Principles of Oral Surgery*
+89. [Metronidazole, Lincomycin and Clindamycin](#prin_ch08_metronidazole_clindamycin) - *Principles of Oral Surgery*
+90. [Antibiotic Prophylaxis Against Bacterial Endocarditis](#prin_ch08_endocarditis_prophylaxis) - *Principles of Oral Surgery*
+91. [Local Anesthesia: Definitions, Classification of Agents, Nerve Physiology & Mechanism of Action](#la_ch09_definitions_classification_mechanism) - *Local Anesthesia*
+92. [Pharmacology of Local Anesthetics: Lignocaine, Cartridge Composition, Epinephrine, Felypressin & Maximum Doses](#la_ch09_pharmacology_lignocaine_vasoconstrictors_doses) - *Local Anesthesia*
+93. [Armamentarium, Topical Anesthesia & Infiltration Techniques in Local Anesthesia](#la_ch09_armamentarium_topical_infiltration) - *Local Anesthesia*
+94. [Maxillary Nerve Blocks: PSA, Infraorbital, Palatine, Nasopalatine & Extraoral Maxillary Block](#la_ch09_maxillary_nerve_blocks) - *Local Anesthesia*
+95. [Mandibular Nerve Blocks: Inferior Alveolar (Pterygomandibular), Mental, Gow-Gates & Vazirani-Akinosi](#la_ch09_mandibular_nerve_blocks_ianb_gow_gates_akinosi) - *Local Anesthesia*
+96. [Complications of Local Anesthesia: Local & Systemic, Causes, Prevention & Management](#la_ch09_complications_management) - *Local Anesthesia*
+97. [Exodontia: Definitions, Techniques of Extraction, Indications & Contraindications](#exo_ch18_techniques_indications_contraindications) - *Exodontia and Minor Oral Surgery*
+98. [Extraction Forceps, Elevators & Mechanical Principles (Lever, Wedge, Wheel and Axle)](#exo_ch18_forceps_elevators_mechanical_principles) - *Exodontia and Minor Oral Surgery*
+99. [Intra-alveolar (Simple) Extraction: Preparation, Positions & Step-by-Step Procedure](#exo_ch18_simple_extraction_procedure) - *Exodontia and Minor Oral Surgery*
+100. [Complications of Tooth Extraction & Post-Extraction Care (with Appendix 1 Management)](#exo_ch18_complications_post_extraction_care) - *Exodontia and Minor Oral Surgery*
+101. [Minor Oral Surgery: Purpose, Principles, Surgical Diagnosis & Basic Necessities](#exo_ch19_principles_surgical_diagnosis_necessities) - *Exodontia and Minor Oral Surgery*
+102. [Transalveolar (Open) Extraction: Indications, Pre-extraction Assessment, Multiple Extractions & Postage Stamp Technique](#exo_ch19_transalveolar_extraction_assessment_postage_stamp) - *Exodontia and Minor Oral Surgery*
+103. [Incisions and Flap Design in Oral Surgery](#exo_ch19_incisions_flap_design) - *Exodontia and Minor Oral Surgery*
+104. [Tissue Handling, Hemostasis, Dead Space, Decontamination & Debridement](#exo_ch19_tissue_handling_hemostasis_dead_space_debridement) - *Exodontia and Minor Oral Surgery*
+105. [Impacted Teeth: Definitions, Terminology, Etiology & Theories of Impaction](#exo_ch20_impaction_definitions_etiology) - *Exodontia and Minor Oral Surgery*
+106. [Supernumerary Teeth & Frequency of Impacted Teeth](#exo_ch20_supernumerary_teeth_frequency) - *Exodontia and Minor Oral Surgery*
+107. [Indications for Removal of Impacted Third Molars, Pericoronitis & Risk-Benefit](#exo_ch20_indications_pericoronitis_risk_benefit) - *Exodontia and Minor Oral Surgery*
+108. [Classification of Impacted Teeth: AAOMS, Winter, Pell and Gregory, Quek, Maxillary Third Molar & Canine Classes](#exo_ch20_classification_impacted_teeth) - *Exodontia and Minor Oral Surgery*
+109. [Radiological Examination, Factors of Surgical Difficulty & Difficulty Indices](#exo_ch20_radiology_difficulty_indices) - *Exodontia and Minor Oral Surgery*
+110. [Surgical Removal of Impacted Teeth: Isolation, Anesthesia, Flaps, Bone Removal, Sectioning & Closure](#exo_ch20_surgical_removal_technique) - *Exodontia and Minor Oral Surgery*
+111. [Germectomy, Coronectomy & Complications of Impacted Tooth Surgery](#exo_ch20_germectomy_coronectomy_complications) - *Exodontia and Minor Oral Surgery*
+112. [Surgical Endodontics: Definition, Objectives, Indications & Contraindications](#exo_ch21_surgical_endodontics_indications_contraindications) - *Exodontia and Minor Oral Surgery*
+113. [Apicoectomy: Procedures, Flaps, Steps, Retropreparation, Retrograde Filling & Complications](#exo_ch21_apicoectomy_technique_retrograde_filling) - *Exodontia and Minor Oral Surgery*
+114. [Anatomy of the Temporomandibular Joint: Bony Components, Capsule, Ligaments and Articular Disk](#tmj_ch22_anatomy_capsule_ligaments_disk) - *Temporomandibular Joint*
+115. [TMJ: Blood Supply, Nerve Supply, Movements and Distinctive Features](#tmj_ch22_nerve_supply_movements_features) - *Temporomandibular Joint*
+116. [Classification of Temporomandibular Joint Disorders and Trismus](#tmj_ch22_disorders_classification_trismus) - *Temporomandibular Joint*
+117. [Dislocation of the TMJ: Classification, Acute Dislocation, Reduction and Long-standing Dislocation](#tmj_ch22_acute_and_long_standing_dislocation) - *Temporomandibular Joint*
+118. [Chronic Recurrent (Habitual) Dislocation of the TMJ: Etiology, Management and Eminectomy](#tmj_ch22_recurrent_dislocation_and_eminectomy) - *Temporomandibular Joint*
+119. [Surgical Approaches to the Temporomandibular Joint and Mandibular Condyle](#tmj_ch22_surgical_approaches) - *Temporomandibular Joint*
+120. [TMJ Ankylosis: Definition, Classification, Etiopathology and Pathogenesis](#tmj_ch23_definition_classification_etiology) - *Temporomandibular Joint*
+121. [TMJ Ankylosis: Clinical Features, Radiology, Sawhney and CT Grading, and Sequelae](#tmj_ch23_clinical_features_diagnosis_grading) - *Temporomandibular Joint*
+122. [Management of TMJ Ankylosis: Condylectomy, Gap Arthroplasty and Interpositional Arthroplasty](#tmj_ch23_condylectomy_gap_interpositional_arthroplasty) - *Temporomandibular Joint*
+123. [Kaban's Protocol, Temporalis Myofascial Flap and Costochondral Graft Reconstruction](#tmj_ch23_kaban_protocol_temporalis_costochondral) - *Temporomandibular Joint*
+124. [Complications of Ankylosis Surgery, Frey's Syndrome and Reankylosis](#tmj_ch23_complications_frey_syndrome_recurrence) - *Temporomandibular Joint*
+125. [Myofascial Pain Dysfunction Syndrome: Definition, History, Trigger Points and Etiopathogenesis](#tmj_ch24_mpds_definition_etiology) - *Temporomandibular Joint*
+126. [MPDS: Symptoms, History Taking and Physical Examination of the Masticatory System](#tmj_ch24_symptoms_history_examination) - *Temporomandibular Joint*
+127. [MPDS and TMJ Disorders: Radiographs, Advanced Imaging and Psychological Evaluation](#tmj_ch24_imaging_psychological_evaluation) - *Temporomandibular Joint*
+128. [Internal Derangement of the TMJ: Disk Displacement with and without Reduction](#tmj_ch24_internal_derangement) - *Temporomandibular Joint*
+129. [Management of MPDS: Objectives, Diagnostic Blocks, Medication, Physiotherapy and Stress Control](#tmj_ch24_management_medical_physiotherapy) - *Temporomandibular Joint*
+130. [TMJ Intra-articular Injection, Occlusal Splints and Arthrocentesis](#tmj_ch24_injections_splints_arthrocentesis) - *Temporomandibular Joint*
+131. [TMJ Arthroscopy and Surgical Treatment of Temporomandibular Joint Dysfunction](#tmj_ch24_arthroscopy_surgical_treatment) - *Temporomandibular Joint*
+132. [General Care of the Injured Patient and Basic Principles: Priorities, Bleeding Control and Circulation](#trauma_ch29_general_care_principles_abc) - *Maxillofacial Trauma*
+133. [Airway Maintenance in Maxillofacial Trauma: Causes of Obstruction, Nonsurgical Measures and Tracheostomy](#trauma_ch29_airway_maintenance_tracheostomy) - *Maxillofacial Trauma*
+134. [Soft Tissue Injuries of the Face: Wound Management, Types of Wounds, Gunshot Injuries and Supportive Therapy](#trauma_ch29_soft_tissue_injuries_wound_management) - *Maxillofacial Trauma*
+135. [Maxillofacial Skeletal Injuries: Etiology, Preliminary Examination and History Taking](#trauma_ch30_etiology_preliminary_examination_history) - *Maxillofacial Trauma*
+136. [Local Clinical Examination of Maxillofacial Injuries: Extraoral, Intraoral, CSF Leak and Radiological Examination](#trauma_ch30_clinical_examination_radiology) - *Maxillofacial Trauma*
+137. [Fractures of the Jaw Bones: Signs and Symptoms, Principles of Treatment, Reduction (Closed and Open) and Immobilization](#trauma_ch30_fracture_signs_principles_of_treatment) - *Maxillofacial Trauma*
+138. [Intermaxillary Fixation: Dental Wiring Techniques (Essig, Gilmer, Risdon, Ivy, Stout) and Erich Arch Bars](#trauma_ch30_dental_wiring_arch_bars) - *Maxillofacial Trauma*
+139. [Splints for Jaw Fractures: Lateral Compression Splint, Gunning Splint, Peralveolar and Circumferential Wiring, Cast Metal Splint](#trauma_ch30_splints_peralveolar_circumferential_wiring) - *Maxillofacial Trauma*
+140. [Methods of Fixation: External Fixation (Head Cap, Halo), Internal Suspension, Transosseous Wiring, Antral Pack and Balloon](#trauma_ch30_methods_of_fixation_external_internal_suspension) - *Maxillofacial Trauma*
+141. [Bone Plate Osteosynthesis: Compression (AO) Plates, Champy Miniplates, Ideal Osteosynthesis Lines and Complications](#trauma_ch30_bone_plate_osteosynthesis_miniplates) - *Maxillofacial Trauma*
+142. [Applied and Surgical Anatomy of the Middle Third of the Face: Boundaries, Pillars, Nerves, Vessels and Orbit](#trauma_ch31_midface_applied_surgical_anatomy) - *Maxillofacial Trauma*
+143. [Classification of Midfacial Fractures: LeFort, Erich, Rowe and Williams, Marciani Modification and Dentoalveolar Fractures](#trauma_ch31_classification_of_midface_fractures) - *Maxillofacial Trauma*
+144. [LeFort I, II and III Fractures and Midline Separation of the Maxilla: Fracture Lines and Clinical Signs](#trauma_ch31_lefort_fractures_signs) - *Maxillofacial Trauma*
+145. [Fractures of the Zygomatic Complex: Applied Anatomy, Displacement, Classifications (Rowe, Manson, Zing, Ogata) and Signs](#trauma_ch31_zygomatic_complex_fractures) - *Maxillofacial Trauma*
+146. [Diplopia in Midface and Zygomatic Fractures: Types, Causes, Ocular Level, Forced Duction Test and Hess Chart](#trauma_ch31_diplopia_forced_duction_hess) - *Maxillofacial Trauma*
+147. [Enophthalmos, Blindness and Retrobulbar Hemorrhage in Midface Fractures](#trauma_ch31_enophthalmos_blindness_retrobulbar_hemorrhage) - *Maxillofacial Trauma*
+148. [Principles of Treatment of Midfacial Fractures and Methods of Reduction: Manual, Disimpaction Forceps and Elastic Traction](#trauma_ch32_principles_methods_of_reduction_midface) - *Maxillofacial Trauma*
+149. [Conservative and Open Treatment of Midface Fractures: Fixation by LeFort Type, Incisions and Manson's Energy Table](#trauma_ch32_conservative_open_treatment_midface) - *Maxillofacial Trauma*
+150. [Fracture of the Floor of the Orbit (Blow-out Fracture): Mechanism, Diagnosis and Treatment](#trauma_ch32_blowout_orbital_floor_fracture) - *Maxillofacial Trauma*
+151. [Treatment of Zygomatic Complex Fractures: Approaches (Gillies, Keen), Fixation Sites, Orbital Floor and Rim, Coronoid and Malunion](#trauma_ch32_zygomatic_fracture_treatment_approaches) - *Maxillofacial Trauma*
+152. [Fractures of the Nasal Bones: Types, Diagnosis, Closed Reduction (Walsham's and Asche's Forceps), Packing and Splints](#trauma_ch32_nasal_bone_fractures_treatment) - *Maxillofacial Trauma*
+153. [Applied Surgical Anatomy of the Mandible: Structure, Trajectories, Areas of Weakness, Blood Supply and Nerve Supply](#trauma_ch33_applied_anatomy_mandible) - *Maxillofacial Trauma*
+154. [Muscle Action and Displacement of Mandibular Fractures: Symphysis, Canine, Body and Edentulous Mandible](#trauma_ch33_muscle_action_displacement_mandibular_fractures) - *Maxillofacial Trauma*
+155. [Mandibular Fractures: Incidence, Etiology, Kruger's General Classification and Anatomical Classifications](#trauma_ch33_incidence_etiology_kruger_anatomical_classification) - *Maxillofacial Trauma*
+156. [Favorable and Unfavorable Fractures, Kazanjian and Converse Classification, AO (FLOSA) Classification and Grades of Severity](#trauma_ch33_favorability_kazanjian_ao_classification) - *Maxillofacial Trauma*
+157. [Mandibular Fractures in Children: Incidence, Conservative Therapy, Splints and Open Reduction](#trauma_ch34_mandibular_fractures_in_children) - *Maxillofacial Trauma*
+158. [Closed Reduction of Adult Mandibular Fractures and Indications for Open Reduction](#trauma_ch34_closed_reduction_and_open_reduction_indications) - *Maxillofacial Trauma*
+159. [Surgical Approaches to the Mandible: Intraoral Symphysis and Body Approaches and Risdon's Extraoral Incision](#trauma_ch34_surgical_approaches_to_the_mandible) - *Maxillofacial Trauma*
+160. [Transosseous Wiring: Upper Border and Lower Border Techniques and Detached Bone Fragments](#trauma_ch34_transosseous_wiring_upper_and_lower_border) - *Maxillofacial Trauma*
+161. [Teeth in the Line of Fracture: Old and Present Concepts, Management and Absolute Indications for Removal](#trauma_ch34_teeth_in_the_line_of_fracture) - *Maxillofacial Trauma*
+162. [Bone Plating in Mandibular Fractures: Noncompression Miniplate Osteosynthesis, Specifications, Technique and Complications](#trauma_ch34_bone_plating_miniplate_osteosynthesis) - *Maxillofacial Trauma*
+163. [Compression Plates (DCP and Eccentric DCP) and Reconstruction Plates in Mandibular Fractures](#trauma_ch34_compression_and_reconstruction_plates) - *Maxillofacial Trauma*
+164. [Mandibular Fractures with Multiple Facial Fractures and Fractures of the Edentulous Mandible](#trauma_ch34_multiple_facial_fractures_and_edentulous_mandible) - *Maxillofacial Trauma*
+165. [Complications of Mandibular Fracture Management: Early Complications, Malunion, Delayed Union and Nonunion](#trauma_ch34_complications_of_mandibular_fracture_management) - *Maxillofacial Trauma*
+166. [Incidence and Classification of Condylar Fractures: Unilateral or Bilateral, Rowe and Killey, MacLennan and Wassmund](#trauma_ch35_incidence_and_classification_of_condylar_fractures) - *Maxillofacial Trauma*
+167. [Comprehensive and Other Classifications of Condylar Fractures: Lindhal, Thoma, and Spiessel and Schroll](#trauma_ch35_lindhal_thoma_spiessel_classifications) - *Maxillofacial Trauma*
+168. [Etiology and Mechanism of Condylar Fractures](#trauma_ch35_etiology_and_mechanism_of_condylar_fractures) - *Maxillofacial Trauma*
+169. [Diagnostic Findings and Clinical Features of Condylar Fractures](#trauma_ch35_diagnostic_findings_of_condylar_fractures) - *Maxillofacial Trauma*
+170. [Nonsurgical Management of Condylar Fractures](#trauma_ch35_nonsurgical_management_of_condylar_fractures) - *Maxillofacial Trauma*
+171. [Surgical Correction of Condylar Fractures: Indications, Approaches and Fixation by Wiring or Miniplates](#trauma_ch35_surgical_correction_of_condylar_fractures) - *Maxillofacial Trauma*
+172. [Malunion (Dysarthrosis, Meta-arthrosis) and Pseudoarthrosis of the Mandibular Condyle](#trauma_ch35_malunion_dysarthrosis_meta_arthrosis_pseudoarthrosis) - *Maxillofacial Trauma*
+173. [Preprosthetic Surgery: Definition, Objectives, Ideal Denture Base, Examination and Treatment Planning](#prepros_ch36_definition_objectives_denture_base_examination) - *Preprosthetic Surgery*
+174. [Pathophysiology of Edentulous Bone Loss: Causes, Rate and Patterns of Residual Ridge Resorption](#prepros_ch36_edentulous_bone_loss_resorption_patterns) - *Preprosthetic Surgery*
+175. [Alveolectomy and Alveoloplasty: Simple, Intraseptal (Dean), Obwegeser Modification and Secondary](#prepros_ch36_alveolectomy_and_alveoloplasty) - *Preprosthetic Surgery*
+176. [Unfavorable Undercuts and Exostoses: Genial Tubercle, Mylohyoid Ridge, Palatal and Mandibular Tori](#prepros_ch36_genial_tubercle_mylohyoid_ridge_and_tori) - *Preprosthetic Surgery*
+177. [Maxillary Tuberosity Reduction and Soft Tissue Surgery: Flabby Ridge, Denture Hyperplasia, Epulis Fissurata, Papillary Hyperplasia](#prepros_ch36_tuberosity_reduction_and_soft_tissue_surgery) - *Preprosthetic Surgery*
+178. [Frenectomy: Maxillary Labial and Lingual Frenum (Ankyloglossia), Techniques and Complications](#prepros_ch36_frenectomy_labial_and_lingual) - *Preprosthetic Surgery*
+179. [Ridge Extension: Vestibuloplasty of the Labial and Buccal Vestibule (Submucosal, Pocket Inlay, Kazanjian, Godwin, Clark, Obwegeser)](#prepros_ch36_vestibuloplasty_labial_buccal_techniques) - *Preprosthetic Surgery*
+180. [Lingual Vestibuloplasty (Floor of Mouth Lowering): Trauner, Caldwell and Obwegeser Techniques](#prepros_ch36_lingual_vestibuloplasty_floor_of_mouth_lowering) - *Preprosthetic Surgery*
+181. [Ridge Augmentation: Aims, Materials, Superior and Inferior Border, Interpositional, Onlay, Visor and Pedicled Osteotomy](#prepros_ch36_ridge_augmentation_mandibular_and_maxillary) - *Preprosthetic Surgery*
+182. [Sinus Lift, Augmentation with Orthognathic Surgery and Posterior Maxillary Segmental Osteotomy](#prepros_ch36_sinus_lift_orthognathic_augmentation_pmso) - *Preprosthetic Surgery*
+183. [Distraction Osteogenesis for Preprosthetic Purpose and Piezosurgical Ridge Splitting](#prepros_ch36_distraction_osteogenesis_and_ridge_split) - *Preprosthetic Surgery*
+184. [Mental Nerve Transposition and Repositioning of the Inferior Alveolar Nerve](#prepros_ch36_mental_nerve_and_inferior_alveolar_nerve_repositioning) - *Preprosthetic Surgery*
+185. [Cysts of the Jaws and Soft Tissues: Definition, Classification and Cells of Origin](#cyst_ch37_definition_and_classification_of_cysts) - *Cysts and Tumors*
+186. [Cyst Initiation, Enlargement Theories, Bone Resorption and Regression](#cyst_ch37_initiation_enlargement_bone_resorption_regression) - *Cysts and Tumors*
+187. [Primordial Cyst: Clinical, Radiographic and Histological Features, Recurrence and Bramley's Management](#cyst_ch37_primordial_cyst) - *Cysts and Tumors*
+188. [Dentigerous (Follicular) Cyst: Features, Radiographic Types, Treatment and Prognosis](#cyst_ch37_dentigerous_cyst) - *Cysts and Tumors*
+189. [Lateral Periodontal, Botryoid, Glandular Odontogenic and Gingival Cysts (Adult and Newborn)](#cyst_ch37_lateral_periodontal_botryoid_glandular_gingival_cysts) - *Cysts and Tumors*
+190. [Calcifying Odontogenic Cyst (Gorlin's Cyst): Classification, Ghost Cells and Treatment](#cyst_ch37_calcifying_odontogenic_gorlin_cyst) - *Cysts and Tumors*
+191. [Radicular Cyst, Residual Cyst, Paradental Cyst and Multiple Cysts](#cyst_ch37_radicular_residual_paradental_and_multiple_cysts) - *Cysts and Tumors*
+192. [Nonodontogenic Developmental Cysts: Median Mandibular, Median Palatal, Globulomaxillary, Nasopalatine, Nasolabial and Median Lingual](#cyst_ch37_fissural_nasopalatine_nasolabial_cysts) - *Cysts and Tumors*
+193. [Pseudocysts: Solitary (Traumatic) Bone Cyst and Stafne's Idiopathic Bone Cavity](#cyst_ch37_solitary_bone_cyst_and_stafne_cavity) - *Cysts and Tumors*
+194. [Aneurysmal Bone Cyst: Features, Histology and Treatment Options Including Embolization](#cyst_ch37_aneurysmal_bone_cyst) - *Cysts and Tumors*
+195. [Cysts of the Maxillary Antrum, Mucocele and Ranula](#cyst_ch37_antral_cysts_mucocele_and_ranula) - *Cysts and Tumors*
+196. [Developmental Soft Tissue Cysts: Dermoid, Epidermoid, Branchial, Thyroglossal, Cystic Hygroma, Parasitic and Heterotopic](#cyst_ch37_dermoid_branchial_thyroglossal_hygroma_parasitic) - *Cysts and Tumors*
+197. [Diagnosis of Cysts of the Jaws: Clinical Features, Vitality Tests, Radiography, Aspiration, Biopsy and Assessment](#cyst_ch37_diagnosis_aspiration_biopsy_assessment) - *Cysts and Tumors*
+198. [Marsupialization (Decompression): Principle, Indications, Partsch I, Partsch II (Waldron) and Opening into Nose or Antrum](#cyst_ch37_marsupialization_partsch_and_modifications) - *Cysts and Tumors*
+199. [Enucleation of Cysts: Packing, Primary Closure (Intraoral and Extraoral), Reconstruction, Complications and Follow Up](#cyst_ch37_enucleation_complications_follow_up) - *Cysts and Tumors*
+200. [Benign Jaw Tumors: Definitions and Classifications (Odontogenic and Nonodontogenic)](#cyst_ch38_definitions_classification) - *Cysts and Tumors*
+201. [Clinical Evaluation of a Jaw Lesion: History, Examination, Imaging and Biopsy](#cyst_ch38_evaluation_biopsy) - *Cysts and Tumors*
+202. [Principles of Surgical Management of Jaw Tumors, Resection Terminology and Enucleation](#cyst_ch38_surgical_principles_enucleation) - *Cysts and Tumors*
+203. [Marginal (En Bloc) Resection and Peripheral Osteotomy: Intraoral and Extraoral](#cyst_ch38_marginal_resection_peripheral_osteotomy) - *Cysts and Tumors*
+204. [Segmental Resection of the Mandible: Intraoral and Extraoral Approach, Disarticulation and Midline Resection](#cyst_ch38_segmental_resection_disarticulation) - *Cysts and Tumors*
+205. [Maxillectomy for Jaw Tumors: Weber-Fergusson Access, Bone Cuts, Obturator and Modifications](#cyst_ch38_maxillectomy) - *Cysts and Tumors*
+206. [Reconstruction after Jaw Resection: Need, Timing, Immediate and Delayed](#cyst_ch38_reconstruction_after_resection) - *Cysts and Tumors*
+207. [Ameloblastoma: Definition, Origin, Classification, Clinical and Radiological Features](#cyst_ch38_ameloblastoma_clinical_radiology) - *Cysts and Tumors*
+208. [Ameloblastoma: Histopathology and Variants](#cyst_ch38_ameloblastoma_histology_variants) - *Cysts and Tumors*
+209. [Ameloblastoma: Management, Margins, Maxillary Guidelines and Recurrence](#cyst_ch38_ameloblastoma_management) - *Cysts and Tumors*
+210. [Calcifying Epithelial Odontogenic (Pindborg), Squamous and Clear Cell Odontogenic Tumors](#cyst_ch38_ceot_squamous_clear_cell) - *Cysts and Tumors*
+211. [Ameloblastic Fibroma, Fibro-odontoma, Fibrodentinoma and Adenomatoid Odontogenic Tumor](#cyst_ch38_mixed_tumors_aot) - *Cysts and Tumors*
+212. [Odontoma: Compound and Complex Composite Odontoma](#cyst_ch38_odontoma) - *Cysts and Tumors*
+213. [Odontogenic Fibroma, Odontogenic Myxoma and Benign Cementoblastoma](#cyst_ch38_odontogenic_fibroma_myxoma_cementoblastoma) - *Cysts and Tumors*
+214. [Ossifying Fibroma and Juvenile Aggressive Ossifying Fibroma](#cyst_ch38_ossifying_fibroma) - *Cysts and Tumors*
+215. [Osteoma, Gardner Syndrome, Benign Osteoblastoma and Osteochondroma](#cyst_ch38_osteoma_osteoblastoma_osteochondroma) - *Cysts and Tumors*
+216. [Fibro-osseous Lesions and Fibrous Dysplasia of the Jaws](#cyst_ch38_fibrous_dysplasia) - *Cysts and Tumors*
+217. [Cemento-osseous Dysplasias: Periapical, Focal and Florid](#cyst_ch38_cemento_osseous_dysplasias) - *Cysts and Tumors*
+218. [Giant Cell Lesions of the Jaws: Cherubism and Central Giant Cell Granuloma](#cyst_ch38_cherubism_giant_cell_granuloma) - *Cysts and Tumors*
+219. [Keratocystic Odontogenic Tumor: History, Definition, Etiology, Clinical and Radiological Features](#cyst_ch38_kcot_features) - *Cysts and Tumors*
+220. [KCOT: Histopathology, Malignant Change, Recurrence, Genetics and Aspiration](#cyst_ch38_kcot_histology_recurrence) - *Cysts and Tumors*
+221. [KCOT: Treatment Modalities, Bramley's Plan, Carnoy's Solution and Recurrence Data](#cyst_ch38_kcot_treatment) - *Cysts and Tumors*
+222. [Basal Cell Nevus (Gorlin) Syndrome and Future Trends in KCOT](#cyst_ch38_basal_cell_nevus_syndrome) - *Cysts and Tumors*
+223. [Parotid Gland: Surgical Anatomy, Stensen's Duct and Facial Nerve Relations](#saliv_ch39_parotid_anatomy) - *Salivary Gland Disorders*
+224. [Submandibular, Sublingual and Minor Salivary Glands: Surgical Anatomy](#saliv_ch39_submandibular_sublingual_minor) - *Salivary Gland Disorders*
+225. [Salivary Physiology: Secretomotor Pathways, Composition and Functions of Saliva](#saliv_ch39_physiology_saliva) - *Salivary Gland Disorders*
+226. [Classification of Salivary Gland Diseases, Sialorrhea and Xerostomia](#saliv_ch39_classification_sialorrhea_xerostomia) - *Salivary Gland Disorders*
+227. [Sialolithiasis: Etiopathogenesis, Clinical Features, Investigations and Complications](#saliv_ch39_sialolithiasis) - *Salivary Gland Disorders*
+228. [Management of Sialolithiasis: Transoral Sialolithotomy, Lithotripsy and Sialoendoscopy](#saliv_ch39_stone_management) - *Salivary Gland Disorders*
+229. [Sialadenitis: Mumps, Acute Bacterial and Chronic Bacterial Infection](#saliv_ch39_sialadenitis_mumps_bacterial) - *Salivary Gland Disorders*
+230. [Mucocele and Ranula: Salivary Gland Cysts](#saliv_ch39_mucocele_ranula) - *Salivary Gland Disorders*
+231. [Salivary Gland Tumors: Distribution, Pleomorphic Adenoma and Warthin's Tumor](#saliv_ch39_benign_tumors) - *Salivary Gland Disorders*
+232. [Malignant Salivary Tumors and Necrotizing Sialometaplasia](#saliv_ch39_malignant_sialometaplasia) - *Salivary Gland Disorders*
+233. [Sialadenosis and Sjogren's Syndrome](#saliv_ch39_sialadenosis_sjogren) - *Salivary Gland Disorders*
+234. [Sialography: Indications, Contraindications, Technique and Interpretation](#saliv_ch39_sialography) - *Salivary Gland Disorders*
+235. [Salivary Imaging: Plain Films, Scintigraphy, CT, MRI and Ultrasound](#saliv_ch39_imaging_other) - *Salivary Gland Disorders*
+236. [Clinical Examination, Differential Diagnosis and Sialochemistry of Salivary Swellings](#saliv_ch39_examination_dd_sialochemistry) - *Salivary Gland Disorders*
+237. [Parotidectomy: Indications, Incisions, Facial Nerve Identification and Steps](#saliv_ch39_parotidectomy_facial_nerve) - *Salivary Gland Disorders*
+238. [Submandibular Gland Excision and Complications of Salivary Gland Surgery](#saliv_ch39_submandibular_excision_complications) - *Salivary Gland Disorders*
+239. [Orofacial Clefts: Definition, Incidence, Risk of Recurrence and Etiology](#cleft_ch40_incidence_etiology) - *Orofacial Clefts*
+240. [Embryology of the Face and Palate and the Theories of Cleft Formation](#cleft_ch40_embryology) - *Orofacial Clefts*
+241. [Classification of Cleft Lip and Palate, and Associated Syndromes](#cleft_ch40_classification_syndromes) - *Orofacial Clefts*
+242. [Problems of the Cleft Child: Deformity, Hearing, Teeth, Feeding and Speech](#cleft_ch40_problems_feeding_speech) - *Orofacial Clefts*
+243. [Management Protocol of the Cleft Patient: Team, Timing by Age and by Dentition](#cleft_ch40_management_protocol) - *Orofacial Clefts*
+244. [Presurgical Nasoalveolar Moulding (NAM)](#cleft_ch40_nam) - *Orofacial Clefts*
+245. [Alveolar Bone Grafting and Orthodontics in Cleft Lip and Palate](#cleft_ch40_alveolar_graft_orthodontics) - *Orofacial Clefts*
+246. [Unilateral Cleft Lip Repair: Millard's Rotation Advancement](#cleft_ch40_unilateral_lip_repair) - *Orofacial Clefts*
+247. [Bilateral Cleft Lip Repair and Columellar Lengthening](#cleft_ch40_bilateral_lip_repair) - *Orofacial Clefts*
+248. [Cleft Palate Repair: Functions of the Palate, Techniques and Postoperative Care](#cleft_ch40_palate_repair) - *Orofacial Clefts*
+249. [Maxillary Sinus: Anatomy, Blood and Nerve Supply, Growth, Physiology and Functions](#sinus_ch41_anatomy_physiology) - *Maxillary Sinus*
+250. [Applied Surgical Anatomy of the Maxillary Sinus](#sinus_ch41_applied_anatomy) - *Maxillary Sinus*
+251. [Clinical Examination and Radiology of the Maxillary Sinus](#sinus_ch41_examination_radiology) - *Maxillary Sinus*
+252. [Odontogenic Sinusitis: Etiology, Spread from Apical Abscess, Features and Management](#sinus_ch41_odontogenic_sinusitis) - *Maxillary Sinus*
+253. [Acute Maxillary Sinusitis: Signs, Symptoms, Investigations and Management](#sinus_ch41_acute_sinusitis) - *Maxillary Sinus*
+254. [Chronic Maxillary Sinusitis and Surgical Drainage of the Antrum](#sinus_ch41_chronic_sinusitis) - *Maxillary Sinus*
+255. [Oroantral Communication and Fistula: Definition and Etiology](#sinus_ch41_oaf_definition_etiology) - *Maxillary Sinus*
+256. [Oroantral Communication and Fistula: Symptoms, Signs, Confirmation and Sequelae](#sinus_ch41_oaf_clinical_features) - *Maxillary Sinus*
+257. [Management of Oroantral Communication and Fistula: Timing, Supportive and Temporary Measures](#sinus_ch41_oaf_management) - *Maxillary Sinus*
+258. [Buccal Advancement Flap (Rehrmann) and Intranasal Antrostomy](#sinus_ch41_buccal_flap) - *Maxillary Sinus*
+259. [Palatal Rotation Advancement Flap (Ashley) and Combined Flaps](#sinus_ch41_palatal_flap) - *Maxillary Sinus*
+260. [Caldwell-Luc Operation: Indications, Technique and Aftercare](#sinus_ch41_caldwell_luc) - *Maxillary Sinus*
+261. [Functional Endoscopic Sinus Surgery: History, Indications, Anand and Panje Types and Technique](#sinus_ch41_fess) - *Maxillary Sinus*
+262. [Etiology, Classification and Pathways of Odontogenic Infection: Abscess versus Cellulitis, Acute and Chronic Forms](#inf_ch42_etiology_classification_pathways_abscess_cellulitis) - *Orofacial Infections*
+263. [Microbiology of Odontogenic Infections and Antibiotic Therapy: Indications, Selection and Choice of Drug](#inf_ch42_microbiology_and_antibiotic_therapy_of_odontogenic_infection) - *Orofacial Infections*
+264. [Spread of Orofacial Infection: Routes, Lymph Nodes, Factors, Barriers and Anatomical Considerations](#inf_ch42_spread_of_orofacial_infection_lymph_nodes_barriers) - *Orofacial Infections*
+265. [Evaluation of the Patient with Orofacial Infection: History, Examination, Clinical Features and Imaging](#inf_ch42_evaluation_of_patient_with_orofacial_infection_imaging) - *Orofacial Infections*
+266. [Principles of Management of Acute Extensive Orofacial Infection: Airway, Admission, Drainage, Hilton's Method and Supportive Care](#inf_ch42_principles_of_management_incision_drainage_hiltons_method) - *Orofacial Infections*
+267. [Fascial Spaces of the Head and Neck: Organization of Cervical Fascia, Grodinsky and Holyoke Spaces and Classification of Spaces](#inf_ch42_fascial_spaces_cervical_fascia_classification) - *Orofacial Infections*
+268. [Primary Maxillary Spaces: Upper Lip, Canine Fossa, Palatal, Buccal and Infratemporal Space Infections](#inf_ch42_primary_maxillary_spaces_lip_canine_palatal_buccal_infratemporal) - *Orofacial Infections*
+269. [Primary Mandibular Spaces: Submental, Submandibular and Sublingual Space Infections](#inf_ch42_primary_mandibular_spaces_submental_submandibular_sublingual) - *Orofacial Infections*
+270. [Secondary Fascial Spaces: Temporal, Parotid, Masticatory and Submasseteric Space Infections](#inf_ch42_secondary_spaces_temporal_parotid_masticatory_submasseteric) - *Orofacial Infections*
+271. [Pterygomandibular, Lateral Pharyngeal, Retropharyngeal and Peritonsillar Spaces: Anatomy, Features and Drainage](#inf_ch42_pterygomandibular_lateral_pharyngeal_retropharyngeal_peritonsillar) - *Orofacial Infections*
+272. [Pericoronitis and Pericoronal Abscess: Definition, Etiology, Clinical Features and Spread](#inf_ch42_pericoronitis_pericoronal_abscess) - *Orofacial Infections*
+273. [Ludwig's Angina: Definition, Etiology, Pathology, Microbiology, Clinical Features, Spread and Fate](#inf_ch42_ludwigs_angina_definition_etiology_microbiology_clinical_features) - *Orofacial Infections*
+274. [Ludwig's Angina: Principles of Treatment, Airway Maintenance, Surgical Decompression, Antibiotics and Protocol](#inf_ch42_ludwigs_angina_principles_of_treatment_airway_drainage_antibiotics) - *Orofacial Infections*
+275. [Life-Threatening Complications: Carotid Sheath, Brain Abscess, Meningitis, Mediastinitis and Cavernous Sinus Thrombophlebitis](#inf_ch42_complications_carotid_sheath_brain_abscess_meningitis_mediastinitis_cavernous_sinus) - *Orofacial Infections*
+276. [Osteomyelitis of the Jaws: Definition, Predisposing Factors, Etiology, Pathogenesis, Blood Supply and Microbiology](#inf_ch43_osteomyelitis_definition_predisposing_pathogenesis_microbiology) - *Orofacial Infections*
+277. [Classification and Staging of Osteomyelitis: Hudson, Vibhagool and Cierny Systems](#inf_ch43_classification_and_staging_of_osteomyelitis) - *Orofacial Infections*
+278. [Acute Pyogenic Osteomyelitis: Microbiology, Etiology and Clinical Features](#inf_ch43_acute_pyogenic_osteomyelitis_etiology_clinical_features) - *Orofacial Infections*
+279. [Chronic Osteomyelitis: Clinical Features, Radiographic Findings and Imaging (CT, Radioisotope, PET)](#inf_ch43_chronic_osteomyelitis_radiographic_findings_and_imaging) - *Orofacial Infections*
+280. [Management of Osteomyelitis: Principles, Conservative Treatment, Antibiotic Regimens and Complications](#inf_ch43_diagnosis_conservative_management_antibiotic_regimens_complications) - *Orofacial Infections*
+281. [Hyperbaric Oxygen Therapy in Osteomyelitis and Osteoradionecrosis: Principle, Protocols, Contraindications and Complications](#inf_ch43_hyperbaric_oxygen_therapy_in_osteomyelitis_and_orn) - *Orofacial Infections*
+282. [Surgical Management of Osteomyelitis: Drainage, Debridement, Decortication, Sequestrectomy, Saucerization, Resection and Reconstruction](#inf_ch43_surgical_management_decortication_sequestrectomy_saucerization_resection) - *Orofacial Infections*
+283. [Infantile Osteomyelitis, Garre's Sclerosing Osteomyelitis and Chronic Sclerosing Osteomyelitis](#inf_ch43_infantile_garres_and_chronic_sclerosing_osteomyelitis) - *Orofacial Infections*
+284. [Actinomycotic Osteomyelitis of the Jaws: Definition, Types, Pathogenesis, Clinical Features, Diagnosis and Management](#inf_ch43_actinomycotic_osteomyelitis_of_the_jaws) - *Orofacial Infections*
+285. [Tuberculous Osteomyelitis of the Jaw Bones: Etiopathogenesis, Clinical Presentation and the Ten-Point Protocol](#inf_ch43_tuberculous_osteomyelitis_of_the_jaw_bones) - *Orofacial Infections*
+286. [Osteoradionecrosis of the Facial Bones: Radiation Effects, Definition, Incidence, Etiopathology, Clinical and Radiological Features](#inf_ch43_osteoradionecrosis_radiation_effects_definition_etiopathology_clinical_features) - *Orofacial Infections*
+287. [Osteoradionecrosis: Treatment, Marx Staging Protocol (Flowchart 43.1) and Prevention (Pre- and Postirradiation Dental Care)](#inf_ch43_osteoradionecrosis_treatment_staging_algorithm_and_prevention) - *Orofacial Infections*
+288. [Trigeminal Neuralgia: Definition, History, Etiology and Pathogenesis](#neuro_ch44_etiology) - *Facial Neuropathology*
+289. [Trigeminal Neuralgia: General and Clinical Characteristics](#neuro_ch44_clinical) - *Facial Neuropathology*
+290. [Diagnosis of Trigeminal Neuralgia: Criteria, Algorithm and Diagnostic Blocks](#neuro_ch44_diagnosis) - *Facial Neuropathology*
+291. [Medical Management of Trigeminal Neuralgia](#neuro_ch44_medical) - *Facial Neuropathology*
+292. [Surgical Treatment of Trigeminal Neuralgia: Peripheral Injections, Neurectomy, Cryotherapy and Radiofrequency](#neuro_ch44_peripheral) - *Facial Neuropathology*
+293. [Gasserian Ganglion Procedures: Hartel's Points, Glycerol, Radiofrequency and Balloon Compression](#neuro_ch44_gasserian) - *Facial Neuropathology*
+294. [Intracranial Procedures: Microvascular Decompression, Root Section, Tractotomy and Gamma Knife](#neuro_ch44_intracranial) - *Facial Neuropathology*
+295. [Sensory Disturbances: Terminology, Etiology and Incidence of Trigeminal Nerve Injury](#neuro_ch45_terminology) - *Facial Neuropathology*
+296. [Classification of Nerve Injuries: Seddon and Sunderland](#neuro_ch45_classification) - *Facial Neuropathology*
+297. [Neuritis, Neuropathic Events and Traumatic Neuromas](#neuro_ch45_neuroma) - *Facial Neuropathology*
+298. [Evaluation of Trigeminal Nerve Injury and Clinical Neurosensory Testing](#neuro_ch45_evaluation) - *Facial Neuropathology*
+299. [Management of Nerve Injuries: Microneurosurgery, Grafts and Nerve Guidance](#neuro_ch45_management) - *Facial Neuropathology*
+300. [Facial Nerve: Roots, Course, Branches and Ganglia](#neuro_ch46_anatomy) - *Facial Neuropathology*
+301. [Facial Paralysis: Upper and Lower Motor Neuron Types, Signs and Associated Syndromes](#neuro_ch46_palsy_types) - *Facial Neuropathology*
+302. [Etiology of Facial Paralysis, Iatrogenic Injury and Local Anesthetic Palsy](#neuro_ch46_etiology) - *Facial Neuropathology*
+303. [Evaluation of Facial Nerve Function, House-Brackmann Grading and Prognosis](#neuro_ch46_evaluation) - *Facial Neuropathology*
+304. [Surgical Treatment of Facial Nerve Injury: Repair, Grafting, Reanimation and Masking](#neuro_ch46_surgery) - *Facial Neuropathology*
+305. [Bell's Palsy and Ramsay-Hunt Syndrome](#neuro_ch46_bells) - *Facial Neuropathology*
+306. [Premalignant Lesions and Conditions: Definitions, WHO Classification and Risk](#onc_ch47_classification) - *Premalignancy and Oral Cancer*
+307. [Leukoplakia: Definition, Etiology, Clinical Types and Histopathology](#onc_ch47_leukoplakia) - *Premalignancy and Oral Cancer*
+308. [Management of Leukoplakia: Medical Therapy and Surgical Removal](#onc_ch47_leukoplakia_mx) - *Premalignancy and Oral Cancer*
+309. [Erythroplakia](#onc_ch47_erythroplakia) - *Premalignancy and Oral Cancer*
+310. [Oral Submucous Fibrosis: Etiopathogenesis and Clinical Features](#onc_ch47_osmf) - *Premalignancy and Oral Cancer*
+311. [Oral Submucous Fibrosis: Clinical and Histological Classifications](#onc_ch47_osmf_staging) - *Premalignancy and Oral Cancer*
+312. [Management of Oral Submucous Fibrosis](#onc_ch47_osmf_management) - *Premalignancy and Oral Cancer*
+313. [Oral Lichen Planus, Grinspan's Syndrome and Lichenoid Reaction](#onc_ch47_lichen_planus) - *Premalignancy and Oral Cancer*
+314. [Oral Cancer: Incidence, Anatomical Subsites and Etiology](#onc_ch48_etiology) - *Premalignancy and Oral Cancer*
+315. [Oral Cancer: Routes of Spread, Clinical Features and Biopsy](#onc_ch48_spread) - *Premalignancy and Oral Cancer*
+316. [Imaging, FNAC and TNM Staging of Oral Cancer](#onc_ch48_staging) - *Premalignancy and Oral Cancer*
+317. [Management of Oral Cancer: Principles, Early Stage, Radiotherapy and Brachytherapy](#onc_ch48_early) - *Premalignancy and Oral Cancer*
+318. [Surgical Resection: Margins, Approaches, Mandibulectomy and Composite Resection](#onc_ch48_resection) - *Premalignancy and Oral Cancer*
+319. [Reconstruction After Oral Cancer Surgery](#onc_ch48_reconstruction) - *Premalignancy and Oral Cancer*
+320. [Neck Lymph Nodes: Examination, Levels and Management](#onc_ch48_neck) - *Premalignancy and Oral Cancer*
+321. [Neck Dissection: Classification and Skin Incisions](#onc_ch48_neck_dissection) - *Premalignancy and Oral Cancer*
+322. [Adjuvant Therapy, Survival and the Role of the Dental Practitioner](#onc_ch48_adjuvant) - *Premalignancy and Oral Cancer*
+323. [Dental Implants: History, Definitions and Osseointegration](#impl_ch49_osseointegration) - *Implants*
+324. [Implant Rationale and Classification by Placement and Bone Volume](#impl_ch49_classification) - *Implants*
+325. [Bone Density, Prosthetic Options and Loading Protocols](#impl_ch49_density) - *Implants*
+326. [Implant Materials and Titanium Surfaces](#impl_ch49_materials) - *Implants*
+327. [Advantages of Implants and Parts of an Implant System](#impl_ch49_parts) - *Implants*
+328. [Patient Selection, Contraindications and Clinical Examination](#impl_ch49_selection) - *Implants*
+329. [Radiographic Assessment and Treatment Sequence in Implant Dentistry](#impl_ch49_imaging) - *Implants*
+330. [Armamentarium, Surgical Principles, Thermal Injury and Primary Stability](#impl_ch49_principles) - *Implants*
+331. [Surgical Guides, Preoperative Care, Anesthesia, Incisions and Flap Designs](#impl_ch49_flaps) - *Implants*
+332. [Drilling, Insertion, Postoperative Care, Second Stage and Impressions](#impl_ch49_placement) - *Implants*
+333. [Surgical Complications of Implant Therapy](#impl_ch49_complications) - *Implants*
+334. [Peri-implantitis, Explantation, Prosthetic Complications and Maintenance](#impl_ch49_periimplantitis) - *Implants*
+335. [Hemorrhage: Definition, Types and Steps of Hemostasis](#emerg_ch50_types_hemostasis) - *Medical Emergencies*
+336. [Coagulation Factors and the Coagulation Cascade](#emerg_ch50_coagulation) - *Medical Emergencies*
+337. [Evaluation of the Bleeding Patient and Screening Tests (BT, Platelets, PT, PTT)](#emerg_ch50_evaluation) - *Medical Emergencies*
+338. [Local Hemostasis: Mechanical and Thermal Methods](#emerg_ch50_local_mechanical) - *Medical Emergencies*
+339. [Chemical Local Hemostatics and Systemic Agents (Blood Products)](#emerg_ch50_agents) - *Medical Emergencies*
+340. [Control of Hemorrhage from Major Arteries and Arterial Ligation](#emerg_ch50_arteries) - *Medical Emergencies*
+341. [Hemophilia A and B: Severity, Factor Replacement and Dental Management](#emerg_ch50_hemophilia) - *Medical Emergencies*
+342. [Von Willebrand Disease and Acquired Coagulation Disorders (Vitamin K, Liver)](#emerg_ch50_vwd_acquired) - *Medical Emergencies*
+343. [Management of the Patient on Oral Anticoagulants and Antiplatelet Drugs; INR](#emerg_ch50_anticoagulants) - *Medical Emergencies*
+344. [Shock: Definition, Classification, Hypovolemic Shock and Its Management](#emerg_ch50_shock) - *Medical Emergencies*
+345. [Cardiogenic, Septic and Neurogenic Shock (Vasovagal Syncope)](#emerg_ch50_shock_other) - *Medical Emergencies*
+346. [Medical Emergencies in the Dental Clinic: Definition, Patient at Risk and Preparedness](#emerg_ch51_preparedness) - *Medical Emergencies*
+347. [Emergency Drug Kit: Essential and Optional Drugs with Doses](#emerg_ch51_drug_kit) - *Medical Emergencies*
+348. [Emergency Instruments and Equipment: AED, Oxygen, Airway Devices and Monitors](#emerg_ch51_equipment) - *Medical Emergencies*
+349. [Emergency Drugs I: Adrenaline, Oxygen, Diazepam, Salbutamol, Saline, Atropine, Antihistamine, Nitroglycerin, Hydrocortisone](#emerg_ch51_drugs_first) - *Medical Emergencies*
+350. [Emergency Drugs II: Dextrose, Esmolol, Ephedrine, Glucagon, Naloxone, Flumazenil, Aspirin, Ammonia](#emerg_ch51_drugs_second) - *Medical Emergencies*
+351. [Basic Life Support and the Automatic External Defibrillator in the Dental Clinic](#emerg_ch51_bls) - *Medical Emergencies*
+352. [Vasovagal Syncope and Hyperventilation](#emerg_ch51_syncope) - *Medical Emergencies*
+353. [Asthma and Bronchospasm; Allergic Reaction and Anaphylaxis](#emerg_ch51_asthma_anaphylaxis) - *Medical Emergencies*
+354. [Hypoglycemia and Hyperglycemia in the Dental Clinic](#emerg_ch51_glycemic) - *Medical Emergencies*
+355. [Angina Pectoris and Acute Myocardial Infarction](#emerg_ch51_chest_pain) - *Medical Emergencies*
+356. [Seizures and Drug Overdose Reactions (Lidocaine, Opioid, Benzodiazepine)](#emerg_ch51_seizure_overdose) - *Medical Emergencies*
+357. [Choking, Foreign Body Aspiration and Cricothyrotomy](#emerg_ch51_foreign_body) - *Medical Emergencies*
+358. [Hypotension and Hypertension in the Dental Chair](#emerg_ch51_bp) - *Medical Emergencies*
+359. [Cerebrovascular Accident and Transient Ischemic Attack](#emerg_ch51_stroke) - *Medical Emergencies*
+360. [Cardiac Arrest and CPR: Definition, Pathophysiology, Causes and Diagnosis](#emerg_ch52_arrest) - *Medical Emergencies*
+361. [Basic Life Support: Airway Management and Foreign Body Obstruction](#emerg_ch52_airway) - *Medical Emergencies*
+362. [Basic Life Support: Breathing and Expired Air Resuscitation](#emerg_ch52_breathing) - *Medical Emergencies*
+363. [Basic Life Support: Circulation Check and External Cardiac Compression](#emerg_ch52_compression) - *Medical Emergencies*
+364. [Advanced Cardiac Life Support: Surveys and Drug Therapy](#emerg_ch52_acls) - *Medical Emergencies*
+365. [Other CPR Drugs, Post-Arrest Complications and Outcome of Resuscitation](#emerg_ch52_outcome) - *Medical Emergencies*
+366. [Advances in Imaging: Digital Radiography, CT, MRI, PET and PET/CT](#adv_ch53_imaging) - *Recent Advances*
+367. [3D Surface Imaging, Rapid Prototyping, Stereolithography, Surgical Guides and Custom Implants](#adv_ch53_models_guides) - *Recent Advances*
+368. [Intraoperative Navigation and Robotic Surgery](#adv_ch53_navigation_robotics) - *Recent Advances*
+369. [Minimally Invasive Surgery and Endoscopy in the Maxillofacial Region](#adv_ch53_endoscopy) - *Recent Advances*
+370. [Tissue Engineering and Regeneration: BMP, Stem Cells and Scaffolds](#adv_ch53_tissue_engineering) - *Recent Advances*
+371. [Advances in Local Anesthesia: Articaine, Phentolamine Reversal and Delivery Devices](#adv_ch53_local_anesthesia) - *Recent Advances*
+372. [Advances in TMJ Surgery: Arthroscopy, One Point Arthroscopy and Buccal Pad of Fat](#adv_ch53_tmj) - *Recent Advances*
+373. [Trauma Advances I: IMF Screws, Rapid IMF, Resorbable Plates and SonicWeld](#adv_ch53_fixation_resorbable) - *Recent Advances*
+374. [Trauma Advances II: Self-drilling Screws, Locking, 3D and Condylar Plates, Porous Polyethylene](#adv_ch53_fixation_plates) - *Recent Advances*
+375. [Advances in Topical Hemostatic Agents and Tissue Sealants](#adv_ch53_hemostats) - *Recent Advances*
+376. [Atraumatic Extraction: Luxators, Periotomes, Piezotome, Easy X-TRAC and Physics Forceps](#adv_ch53_atraumatic) - *Recent Advances*
+377. [Ultrasonic and Plasma Tissue Dissection; Hydrogen Peroxide Gas Plasma Sterilization](#adv_ch53_dissection_sterilization) - *Recent Advances*
+378. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -10833,6 +10847,1865 @@ Draw in exam: four colour labelled containers (yellow, red, blue or white, black
 - Orange bags hold what? (Answer: Infected hospital waste, double bagged)
 - Liquid waste disposal? (Answer: Deep pit with bleaching powder and lime, or drain in a clinic)
 - WHO waste groups? (Answer: General, sharps, chemical and pharmaceutical, infectious, other hazardous)
+
+
+---
+
+<a id='prin_ch08_terms_classification'></a>
+## Antimicrobials: Definitions, Classification and Mechanisms of Action
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- An antibiotic is produced by a microorganism and inhibits or kills others in dilute solution (OMS Reference, p159).
+- A chemotherapeutic agent is made entirely by chemical synthesis, such as sulfonamides and trimethoprim (p159).
+- Antibiotics are classified by source, family, spectrum, effect, Gram action and body system (p159).
+- Bacteriostatic: erythromycin, tetracycline, sulfonamide; bactericidal: penicillins, cephalosporins (p159).
+- Six mechanisms of action: cell wall, membrane, protein, genetic information, antimetabolite, viral enzyme (p160).
+
+> [!TIP]
+> **Clinical Pearl:** Name the mechanism and you can predict both the combination and the resistance.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Define antibiotic. Classify antimicrobial agents and describe their mechanisms of action.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Bacteriostatic and bactericidal drugs.
+2. **[Predicted]** Mechanisms of action of antimicrobials.
+3. **[Predicted]** Factors determining efficacy of antimicrobials.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Define chemotherapeutic agent.
+2. **[Predicted]** Name two cell wall inhibitors.
+3. **[Predicted]** Which antibiotics act by inhibiting protein synthesis?
+
+
+#### 2. Definitions
+
+(`OMS Reference` [p159])
+
+Antimicrobial agents include antibacterial, antiviral and antifungal agents.
+
+**Antibiotic**
+
+> "An antibiotic is a chemical substance produced by a microorganism, which has the capacity, in dilute solutions, to inhibit the growth of or kill other organisms."
+
+**Chemotherapeutic agent**
+
+> "A chemotherapeutic agent is a drug, which is manufactured entirely by chemical synthesis, e.g. sulfonamide, trimethoprim and many of antitubercular drugs."
+
+The term chemotherapy is now also used for drug treatment of malignant neoplasms.
+
+
+#### 3. Classification
+
+(`OMS Reference` [p159])
+
+| Basis | Groups |
+|---|---|
+| Preparation | Natural, from fungi etc. (penicillins, cephalosporins, erythromycin, tetracycline, chloramphenicol, aminoglycosides); synthetic (sulfonamides) |
+| Family | Penicillins, cephalosporins, sulfonamides, tetracyclines, aminoglycosides, macrolides |
+| Spectrum | Narrow (penicillins); broad (ampicillins, tetracyclines) |
+| Effect | Bacteriostatic (erythromycin, tetracycline, sulfonamide); bactericidal (penicillins, cephalosporins) |
+| Gram-positive action | Penicillins, cephalosporins, erythromycin, bactrim, tetracycline, gentamycin |
+| Gram-negative action | Penicillin acts on gonococci |
+| Urinary system | Nalidixic acid (kidney and bladder); Furadantin (bladder) |
+| Skin | Neomycin, bacitracin, polymyxin |
+| Local | Neomycin, streptomycin |
+
+
+#### 4. Factors Determining Efficiency (Table 8.1)
+
+(`OMS Reference` [p159])
+
+1. Host defense
+2. Source of infection
+3. Tissue(s) affected
+4. Margin of safety
+5. Bacterial susceptibility or resistance to the agent
+
+
+#### 5. Mechanisms of Action (Table 8.2)
+
+(`OMS Reference` [p160])
+
+| No. | Action | Agents |
+|---|---|---|
+| 1 | Inhibition of cell wall synthesis | Penicillins, cephalosporins, bacitracin, vancomycin |
+| 2 | Inhibition of the cytoplasmic membrane | Polymyxin, colistin, polyene antifungals |
+| 3 | Inhibition of protein synthesis and ribosome function | Aminoglycosides, tetracyclines, chloramphenicol, macrolides, lincomycin |
+| 4 | Interference with transcription or translation of genetic information | Quinolones, metronidazole |
+| 5 | Antimetabolite action | Sulfonamides, trimethoprim |
+| 6 | Binding viral enzymes essential for DNA synthesis | Vidarabine, acyclovir |
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a bacterial cell with six arrows showing the sites of action: wall, membrane, ribosome, DNA, folate pathway and viral enzyme. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Antibiotic versus chemotherapeutic agent
+
+| Feature | Antibiotic | Chemotherapeutic agent |
+| --- | --- | --- |
+| Source | Produced by a microorganism | Wholly synthetic |
+| Examples | Penicillin, erythromycin | Sulfonamide, trimethoprim |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a bacterial cell with six arrows showing the sites of action: wall, membrane, ribosome, DNA, folate pathway and viral enzyme.
+
+
+### High-Yield Viva Voce Pearls
+- Define antibiotic. (Answer: Substance made by a microorganism that in dilute solution inhibits or kills other organisms)
+- Define chemotherapeutic agent. (Answer: Drug made entirely by chemical synthesis)
+- Two synthetic antimicrobials? (Answer: Sulfonamide and trimethoprim)
+- A narrow spectrum drug? (Answer: Penicillin)
+- Two broad spectrum drugs? (Answer: Ampicillin and tetracycline)
+- Is erythromycin bactericidal or static? (Answer: Bacteriostatic)
+- Is cephalosporin cidal? (Answer: Yes, bactericidal)
+- Cell wall inhibitors? (Answer: Penicillins, cephalosporins, bacitracin, vancomycin)
+- How do quinolones act? (Answer: Interfere with genetic information)
+- How do sulfonamides act? (Answer: Antimetabolite)
+- Which drugs disrupt the membrane? (Answer: Polymyxin, colistin, polyenes)
+- Name two factors determining efficiency. (Answer: Host defense and bacterial susceptibility)
+
+
+---
+
+<a id='prin_ch08_selection'></a>
+## Principles of Antibiotic Therapy: Selection of the Drug
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- Confirm a susceptible infection; never use antibiotics as nonspecific antipyretics (OMS Reference, p160).
+- Take pus, saliva, blood and urine for culture and sensitivity whenever possible (p160).
+- Safe in pregnancy: penicillins, cephalosporins, erythromycin (not estolate), lincomycin, clindamycin, azithromycin, probably short-term sulfonamides (p160).
+- Bactericidal drugs are essential in infective endocarditis and immunocompromise (p160).
+- Narrow spectrum drugs lower the risk of superinfection (p160).
+
+> [!TIP]
+> **Clinical Pearl:** Antimicrobial therapy never replaces removal of the source.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss the principles of antibiotic therapy in oral surgery.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Selection of antibiotics.
+2. **[Predicted]** Antibiotics in pregnancy.
+3. **[Predicted]** Renal and non-renal excretion of antimicrobials.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Antibiotic of choice for penicillin resistant staphylococcal osteomyelitis?
+2. **[Predicted]** Which drug is avoided in infants?
+3. **[Predicted]** When is a bactericidal drug essential?
+
+
+#### 2. Diagnosis and Culture
+
+(`OMS Reference` [p160])
+
+- **Clinical evaluation and diagnosis:** make sure the infection is due to organisms susceptible to available drugs. Using antibiotics as nonspecific antipyretics is disapproved.
+- **Culture and sensitivity:** sample pus, saliva, blood, urine whenever possible; culture and test against a range of antibiotics. Success depends on the organism and its sensitivity; for example, penicillin resistant *Staphylococcus aureus* osteomyelitis may be treated with **flucloxacillin or a cephalosporin**.
+
+
+#### 3. Patient Factors
+
+(`OMS Reference` [p160])
+
+- **Age:** chloramphenicol can be seriously toxic in infants; do not use.
+- **Pregnancy and neonatal period:** many drugs cross the placenta; use only when really necessary. Safe: penicillins, cephalosporins, erythromycin (**except estolate, hepatotoxic**), lincomycin, clindamycin, azithromycin and probably short-term sulfonamides.
+- **Severity:** generally treat established orofacial infections. Empirically a bacteriostatic agent should be used; severe infections may need a combination with wider spectrum.
+- **Allergy history:** review previous allergic and toxic reactions; use an alternative if allergic.
+
+
+#### 4. Drug Factors
+
+(`OMS Reference` [p160])
+
+- **Nature:** bactericidal preferred but not essential; **essential in infective endocarditis and immunocompromised patients**.
+- **Resistance:** if staphylococci are penicillin resistant, give an alternative.
+- **Toxicity:** generally safe but warn of side effects; risk rises with hepatic or renal damage.
+- **Cost:** newer drugs are usually dearer but not necessarily better.
+- **Narrow spectrum:** lower risk of superinfection by resistant organisms.
+
+
+#### 5. Clearance of Drugs (Table 8.3)
+
+(`OMS Reference` [p160])
+
+| Renal excretion | Non-renal excretion |
+|---|---|
+| Penicillins | Erythromycin |
+| Cephalosporins (except cefoperazone) | Doxycycline, chloramphenicol |
+| Fluoroquinolones | |
+| Aminoglycosides | |
+| Amphotericin B | |
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a decision chart for choosing an antibiotic: diagnosis, culture, age and pregnancy, severity, allergy, organ function, cost and spectrum. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Renal versus hepatic elimination
+
+| Feature | Renal | Hepatic |
+| --- | --- | --- |
+| Examples | Aminoglycosides, vancomycin | Erythromycin, doxycycline |
+| In renal failure | Change drug or reduce dose | Usually normal dose |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a decision chart for choosing an antibiotic: diagnosis, culture, age and pregnancy, severity, allergy, organ function, cost and spectrum.
+
+
+### High-Yield Viva Voce Pearls
+- Should antibiotics be used as antipyretics? (Answer: No)
+- Samples for culture? (Answer: Pus, saliva, blood, urine)
+- Drug for penicillin resistant staphylococcal osteomyelitis? (Answer: Flucloxacillin or cephalosporin)
+- Drug to avoid in infants? (Answer: Chloramphenicol)
+- Which erythromycin salt to avoid in pregnancy? (Answer: Estolate)
+- Is azithromycin safe in pregnancy? (Answer: Yes, as listed)
+- Is clindamycin safe in pregnancy? (Answer: Yes, as listed)
+- When are bactericidal drugs essential? (Answer: Infective endocarditis and immunocompromise)
+- Two routes of drug clearance? (Answer: Renal and non-renal)
+- Cephalosporin not cleared renally? (Answer: Cefoperazone)
+- Benefit of narrow spectrum? (Answer: Less superinfection)
+- Two parts of the allergy history? (Answer: Previous allergic and toxic reactions)
+
+
+---
+
+<a id='prin_ch08_combinations_dosing'></a>
+## Combinations, Prophylaxis, Dosage, Duration and Orofacial Organisms
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Routine combination of 2 to 3 antimicrobials is not recommended (OMS Reference, p161).
+- A bacteriostatic drug added to a bactericidal one may antagonize it (p161).
+- Courses run at least 4 to 5 days, judged at 48 to 72 hours, continued 48 to 72 hours after resolution (p162).
+- All sources of infection must be dealt with: extraction or endodontics, drainage, removal of sequestra (p161).
+- Septicemia and Ludwig's angina are treated empirically, then reviewed with culture results (p162).
+
+> [!TIP]
+> **Clinical Pearl:** Do not switch antibiotics before 48 to 72 hours unless there is a reason to.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss antimicrobial combinations, prophylaxis and principles of administration.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Indications and risks of antibiotic combinations.
+2. **[Predicted]** Antimicrobial prophylaxis.
+3. **[Predicted]** Organisms in orofacial infections.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which combination is antagonistic?
+2. **[Predicted]** How does clavulanic acid help ampicillin?
+3. **[Predicted]** Minimum duration of a course?
+
+
+#### 2. Why and When to Combine
+
+(`OMS Reference` [p161])
+
+1. Additive or synergistic effect against an organism
+2. Mixed infections with different sensitivities
+3. Delay development of resistance
+4. Reduce adverse reactions by lowering the dose of each drug
+5. Severe infection, poor defence and difficult diagnosis (then narrow once diagnosed)
+6. Reduce superinfection: tetracycline with an antifungal against *Monilia*
+7. Reduce cost: co-trimoxazole can be cheaper than amoxicillin or a cephalosporin
+
+
+#### 3. Interactions Between Drug Classes
+
+(`OMS Reference` [p161])
+
+| Combination | Result |
+|---|---|
+| Bacteriostatic added to bactericidal | **Antagonism** if bacteria highly sensitive to the cidal drug; **additive** if relatively resistant to the static drug (e.g. penicillin with chlortetracycline is antagonistic) |
+| Two bacteriostatics | May be additive, sometimes synergistic (sulfamethoxazole plus trimethoprim) |
+| Two bactericidals | May be synergistic, especially with different mechanisms: penicillin plus aminoglycoside against susceptible *E. coli*, *Klebsiella*, *Proteus*, *Pseudomonas* (penicillin helps the aminoglycoside enter) |
+| Ampicillin plus clavulanic acid | Synergy: clavulanic acid inhibits beta-lactamase |
+
+**Risks:** superinfection by resistant organisms, multiple drug resistance, more adverse reactions, false security leading to incomplete evaluation, higher cost.
+
+Do not combine unless sensitivity testing documents it and antagonism is excluded.
+
+
+#### 4. Prophylaxis and Resistance
+
+(`OMS Reference` [p161])
+
+**Indications**
+
+- Preventing endocarditis after minor surgery or extraction
+- Compound musculoskeletal injury, penetrating wounds, skull injuries, rhinorrhea and otorrhea
+- Deep punctured wounds at high risk
+
+- Routine prophylaxis for minor surgery is **not** necessary: indiscriminate use causes allergy, resistance and superinfection.
+- Short prophylaxis is more likely to succeed; prolonged therapy breeds resistance.
+- Successful prophylaxis needs pathogens sensitive to the drug (p162).
+
+**Bacterial resistance:** natural or acquired.
+
+
+#### 5. Removal of the Source
+
+(`OMS Reference` [p161-p162])
+
+- Antimicrobials are **not a substitute for surgery**.
+- Extract or endodontically treat the offending tooth; drain pus; remove foreign bodies and infected nonvital tissue such as sequestra.
+- Empirical prescribing in outpatients and emergencies such as **septicemia or Ludwig's angina**; review as soon as culture and sensitivity return.
+- Collaborate with the bacteriologist, especially in severe infection.
+
+
+#### 6. Dosage, Duration and Route
+
+(`OMS Reference` [p162])
+
+**Dosage:** concentration at the site must exceed that required to inhibit the organism.
+
+- Renal failure: renally excreted drugs may need change or dose reduction (aminoglycosides, vancomycin); hepatically cleared drugs (erythromycin) usually normal dose.
+- Severe infection: a loading or large initial dose is useful.
+
+**Duration**
+
+- At least **4 to 5 days**; longer in severe infection.
+- Do not change before **48 to 72 hours** of assessment.
+- After resolution, continue for **48 to 72 hours**.
+
+**Route:** oral drugs must be acid stable and absorbed (penicillin V, amoxicillin).
+
+
+#### 7. Organisms in Orofacial Infections (Table 8.4)
+
+(`OMS Reference` [p162])
+
+| Dental caries | Periodontal disease | Apical abscess | Other |
+|---|---|---|---|
+| *Strep. mutans* group (crown caries) | *Porphyromonas gingivalis* (adult periodontitis) | Streptococci species | *A. israelii* (actinomycosis) |
+| *Strep. salivarius* (root caries) | *Prevotella intermedia* (severe gingivitis) | *Strep. intermedius*, *angiosus*, *constellatus* | *C. albicans* (candidiasis) |
+| *Actinomyces* species (root caries) | *Fusobacterium* (ANUG) | *Bacteroides* species | |
+| Lactobacilli | *Actinobacillus actinomycetemcomitans* (juvenile periodontitis) | | |
+| | *Borrelia vincenti* | | |
+
+The table lists organisms and conditions in columns; the pairing by row (for example rapidly progressing periodontitis, listed with *P. gingivalis*) is as printed.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a time line of an antibiotic course: start, review at 48 to 72 hours, 4 to 5 days minimum, 48 to 72 hours after resolution. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Antagonism versus synergy
+
+| Feature | Antagonism | Synergy |
+| --- | --- | --- |
+| Typical pair | Static plus cidal drug | Two cidal drugs of different mechanism |
+| Example | Penicillin with chlortetracycline | Penicillin with aminoglycoside |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a time line of an antibiotic course: start, review at 48 to 72 hours, 4 to 5 days minimum, 48 to 72 hours after resolution.
+
+
+### High-Yield Viva Voce Pearls
+- Is routine combination recommended? (Answer: No)
+- Result of penicillin with chlortetracycline? (Answer: Antagonism)
+- Synergistic static combination? (Answer: Sulfamethoxazole and trimethoprim)
+- Why does penicillin help aminoglycosides? (Answer: It lets them enter the cell wall)
+- Role of clavulanic acid? (Answer: Inhibits beta-lactamase)
+- Why add an antifungal to tetracycline? (Answer: To prevent Monilia superinfection)
+- Minimum antibiotic course? (Answer: 4 to 5 days)
+- When to judge effectiveness? (Answer: After 48 to 72 hours)
+- How long after resolution? (Answer: 48 to 72 hours more)
+- Is prophylaxis needed for routine minor surgery? (Answer: No)
+- Two emergencies treated empirically? (Answer: Septicemia and Ludwig's angina)
+- Organism of juvenile periodontitis in the table? (Answer: Actinobacillus actinomycetemcomitans)
+- Caries organism group? (Answer: Streptococcus mutans)
+
+
+---
+
+<a id='prin_ch08_penicillins'></a>
+## Beta-lactam Antibiotics: Penicillins
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Beta-lactams inhibit cell wall synthesis, mainly in the growth phase (OMS Reference, p162).
+- Penicillin was discovered in 1929, trials 1940, from Penicillium notatum (p163).
+- Allergy is the commonest side effect; anaphylaxis is life threatening (p163-p164).
+- Clavulanic acid from Streptomyces clavuligerus inhibits beta-lactamase (p163).
+- First choice antibiotic in pregnancy is amoxicillin (p164).
+
+> [!TIP]
+> **Clinical Pearl:** Keep any patient on parenteral penicillin, or over 1 g orally, under watch for 30 minutes.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the penicillins: classification, administration, adverse effects and precautions.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Classification of penicillins.
+2. **[Predicted]** Penicillin anaphylaxis.
+3. **[Predicted]** Amoxicillin with clavulanic acid.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** How many IU equal 250 mg penicillin?
+2. **[Predicted]** Which penicillin is preferred in lactation?
+3. **[Predicted]** Effect of atropine on oral absorption?
+
+
+#### 2. Beta-lactam Group
+
+(`OMS Reference` [p162-p163])
+
+- Members: penicillins, semisynthetic penicillins, cephalosporins.
+- **Structure:** nucleus of two fused rings, one the **beta-lactam ring**.
+- **Activity:** inhibit cell wall synthesis; effective mainly while walls are being made.
+- **Resistance:** bacterial beta-lactamase (penicillinase) destroys the ring; cephalosporins are generally more resistant to it.
+- **Toxicity:** allergy; allergy to one penicillin likely extends to others.
+- **Excretion:** unchanged through the kidneys.
+
+
+#### 3. History and Classification
+
+(`OMS Reference` [p163])
+
+- Discovered **1929**; clinical trials **1940**; from the mould *Penicillium notatum*; the first antibiotic and "still the best".
+
+| Group | Members |
+|---|---|
+| Natural | Crystalline penicillin (penicillin G), phenoxymethyl penicillin (penicillin V) |
+| Semisynthetic, short-acting | Ampicillin, amoxicillin, amoxicillin with clavulanic acid, piperacillin, methicillin (stable to gastric acid and resistant to beta-lactamase as printed) |
+| Long-acting | Procaine penicillin, fortified procaine penicillin, benzathine penicillin |
+
+- Procaine gives sustained release with effective levels for **24 hours**.
+
+
+#### 4. Administration
+
+(`OMS Reference` [p163])
+
+- Oral route is safest and commonest. IM injections only where emergencies can be handled; IV use requires hospitalization.
+- After parenteral doses or oral doses over **1 g**, observe for at least **30 minutes**.
+- IV gives much higher serum levels and a broader bactericidal spectrum.
+- Oral penicillin G levels are unreliable and it is no longer given that way.
+- Penicillin V and ampicillin: take at least **1 hour before or 3 hours after meals**.
+- Amoxicillin: independent of food.
+- Atropine-like premedication makes oral absorption unreliable: use parenteral route.
+- Continue at least **4 to 5 days** to prevent reinfection or recurrence.
+
+
+#### 5. Clavulanic Acid and Units
+
+(`OMS Reference` [p163])
+
+- From *Streptomyces clavuligerus*; inhibits beta-lactamase; with amoxicillin widens the spectrum to beta-lactamase producers (staphylococci, nonhemolytic streptococci including *S. faecalis*, *Haemophilus*, *E. coli*, *Klebsiella*, *Proteus*).
+- Potency standardized in 1944 on crystalline sodium penicillin G, in international units.
+- **250 mg penicillin is about 400,000 IU.**
+
+
+#### 6. Adverse Effects
+
+(`OMS Reference` [p163-p164])
+
+- Remarkably non-toxic even in large long courses.
+- Hypersensitivity: allergy, anaphylaxis; possible cross allergy to other penicillins and some cephalosporins.
+- Superinfection risk as with all antibiotics.
+- **Allergy** (commonest): rashes, dermatitis, serum sickness; withdraw and give antihistamines.
+
+**Anaphylaxis:** sudden, life threatening: coughing, tonic spasms, gasping, cyanosis, weak pulse, rapid fall in blood pressure.
+
+
+#### 7. Special Situations
+
+(`OMS Reference` [p164])
+
+| Situation | Advice |
+|---|---|
+| Pregnancy | Absolute safety not established; use only for a susceptible infection; **amoxicillin first choice** |
+| Lactation | Appears in milk at levels similar to serum; **phenoxymethyl penicillin** preferred (lower in milk) |
+| Oral contraceptives | Penicillin may make them ineffective; ampicillin did not in limited cases |
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the beta-lactam nucleus as two fused rings, with the site attacked by beta-lactamase and the clavulanic acid block. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Penicillin G versus penicillin V
+
+| Feature | Penicillin G | Penicillin V |
+| --- | --- | --- |
+| Oral | Unreliable, not given | Well absorbed |
+| Food | Not applicable | 1 hour before or 3 hours after |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the beta-lactam nucleus as two fused rings, with the site attacked by beta-lactamase and the clavulanic acid block.
+
+
+### High-Yield Viva Voce Pearls
+- Which ring defines the group? (Answer: Beta-lactam ring)
+- Mechanism of beta-lactams? (Answer: Inhibit cell wall synthesis)
+- Year of discovery of penicillin? (Answer: 1929)
+- Source mould? (Answer: Penicillium notatum)
+- Two natural penicillins? (Answer: Penicillin G and V)
+- Two long-acting penicillins? (Answer: Procaine and benzathine)
+- IU in 250 mg penicillin? (Answer: About 400,000)
+- Observation time after parenteral penicillin? (Answer: 30 minutes)
+- Drug that inhibits beta-lactamase? (Answer: Clavulanic acid)
+- Source of clavulanic acid? (Answer: Streptomyces clavuligerus)
+- Commonest side effect? (Answer: Allergy)
+- Signs of anaphylaxis? (Answer: Cough, gasping, cyanosis, weak pulse, falling pressure)
+- First choice in pregnancy? (Answer: Amoxicillin)
+- Preferred in lactation? (Answer: Phenoxymethyl penicillin)
+
+
+---
+
+<a id='prin_ch08_cephalosporins'></a>
+## Cephalosporins
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Cephalosporins are bactericidal cell wall inhibitors with a structure like penicillin but another source (OMS Reference, p164).
+- Not to be used with bacteriostatic protein synthesis inhibitors (p164).
+- An alternative when penicillin is contraindicated, including endocarditis prophylaxis (p164).
+- Grouped into generations by spectrum; third generation is stronger against Enterobacteriaceae (p164).
+- Table 8.5 lists cefazolin and cephalexin in the first generation and ceftriaxone in the third (p165).
+
+> [!TIP]
+> **Clinical Pearl:** Cross allergy with penicillin is possible: ask about penicillin reactions first.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the cephalosporins with their classification.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Generations of cephalosporins.
+2. **[Predicted]** Cephalosporins as an alternative to penicillin.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Mode of action of cephalosporins?
+2. **[Predicted]** Name a fourth generation drug.
+3. **[Predicted]** Which drugs are cephamycins?
+
+
+#### 2. Mode of Action and Uses
+
+(`OMS Reference` [p164])
+
+- Bactericidal: inhibit cell wall synthesis in growing bacteria.
+- Do not combine with bacteriostatic protein synthesis inhibitors (tetracycline, erythromycin, lincomycin).
+- Effective against most staphylococci and streptococci except some *S. faecalis*.
+- Alternative when penicillin is contraindicated; bactericidal, so an option for infective endocarditis prophylaxis.
+
+**Note:** the text first says except some *S. faecalis*, then says effective against most division III streptococci (enterococci). Both are on p164.
+
+
+#### 3. Generations as Described
+
+(`OMS Reference` [p164])
+
+| Generation | Spectrum | Named examples |
+|---|---|---|
+| First | Gram-positive, most cocci except enterococci; MRSA and *S. epidermidis* printed in the same sentence; also *E. coli*, *Klebsiella pneumoniae*, *Proteus mirabilis* | Cephalothin, cephalexin |
+| Second | Greater activity against Gram-positives than first (as printed) | Cefotaxime (as printed) |
+| Third | Less Gram-positive activity than first, more against Enterobacteriaceae including beta-lactamase producers | |
+
+**Extra (not from the source):** cefotaxime is a third generation drug (the book's own Table 8.5 says so). Usually MRSA is not covered by first generation cephalosporins; the printed sentence is garbled.
+
+
+#### 4. Generation Table (Table 8.5)
+
+(`OMS Reference` [p165])
+
+| Generation | Drugs |
+|---|---|
+| First | Cefacetrile, cefadroxil, cefalexin, cefaloridine, cefalotin, cefapirin, cefatrizine, cefazedone, cefazolin, cefradine, cefroxadine, ceftezole |
+| Second | Cefaclor, cefamandole, cefmetazole**, cefminox**, cefonicid, ceforanide, cefotetan**, cefotiam, cefoxitin**, cefprozil, cefuroxime, loracarbef |
+| Third | Cefdinir, cefditoren*, cefetamet pivoxil, cefixime, cefmenoxime, cefodizime, cefoperazone, cefotaxime, cetpimizole, cefpiramide, cefpodoxime, cefsulodin, ceftazidime, ceftibuten, ceftizoxime, ceftriaxone, latamoxef |
+| Fourth | Cefditoren*, cefepime, cefpirome |
+
+\* Cefditoren has many characteristics of both third and fourth generations.
+
+\*\* Cephamycins: more resistant to Gram-negative beta-lactamases than true second generation drugs.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a four step ladder of generations with two drugs on each step and the direction of Gram-negative activity. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### First versus third generation
+
+| Feature | First | Third |
+| --- | --- | --- |
+| Gram-positive | Good | Less |
+| Enterobacteriaceae | Limited | More, including beta-lactamase producers |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a four step ladder of generations with two drugs on each step and the direction of Gram-negative activity.
+
+
+### High-Yield Viva Voce Pearls
+- Mode of action of cephalosporins? (Answer: Inhibit cell wall synthesis, bactericidal)
+- Should they be given with tetracycline? (Answer: No)
+- Use when penicillin is contraindicated? (Answer: Yes, as an alternative)
+- Two first generation drugs? (Answer: Cephalexin and cefazolin)
+- Two second generation drugs? (Answer: Cefuroxime and cefaclor)
+- Two third generation drugs? (Answer: Ceftriaxone and cefotaxime)
+- Two fourth generation drugs? (Answer: Cefepime and cefpirome)
+- What are cephamycins? (Answer: Cefmetazole, cefminox, cefotetan, cefoxitin group)
+- Which generations is cefditoren? (Answer: Third and fourth characteristics)
+- Third generation against Gram-positives? (Answer: Less than first)
+- Alternative drug for endocarditis prophylaxis? (Answer: Cephalosporin)
+- Source structure? (Answer: Similar to penicillin but different source)
+
+
+---
+
+<a id='prin_ch08_tetracyclines'></a>
+## Tetracyclines
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 16 min read
+
+### High-Yield Key Points
+- Broad spectrum, primarily bacteriostatic; bind the 30S ribosomal subunit (OMS Reference, p166).
+- Chelate calcium and stain developing teeth and bone (p166-p168).
+- Inactivated by calcium (milk), aluminium, iron, zinc and antacids (p167).
+- Commonest antibiotic cause of superinfection (p167).
+- Avoid in pregnancy, lactation and children (stated as under 8 and up to 12 years) (p167-p168).
+
+> [!TIP]
+> **Clinical Pearl:** Never give tetracycline with milk or antacids, and never to a child or pregnant woman.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the tetracyclines: classification, mechanism, spectrum, uses and adverse effects.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Adverse effects of tetracyclines.
+2. **[Predicted]** Tetracycline and teeth.
+3. **[Predicted]** Tetracycline labeling of bone.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Ribosomal subunit blocked by tetracycline?
+2. **[Predicted]** Which tetracyclines are safe to take with food?
+3. **[Predicted]** Who first described tetracyclines?
+
+
+#### 2. History and Classification
+
+(`OMS Reference` [p164-p166])
+
+- Natural products discovered by **Benjamin Minge Duggar**; world's first tetracycline, aureomycin, discovered 1945, first described and introduced 1948 as **chlortetracycline** (golden colonies of *Streptomyces aureofaciens*); then oxytetracycline and tetracycline.
+- Unlike penicillin and streptomycin they were orally active and broad spectrum.
+- Slightly bitter, weakly water soluble solids; hydrochlorides more soluble; aqueous solutions unstable; later ones more lipid soluble and potent.
+
+| Basis | Groups |
+|---|---|
+| Chronology | Group I: tetracycline, chlortetracycline, oxytetracycline. Group II: demeclocycline, methacycline, lymecycline. Group III: doxycycline, minocycline |
+| Occurrence | Natural: tetracycline, chlortetracycline, oxytetracycline, demeclocycline. Semisynthetic: doxycycline, minocycline, meclocycline, lymecycline, methacycline, rolitetracycline |
+
+
+#### 3. Mechanism and Resistance
+
+(`OMS Reference` [p166])
+
+- Primarily bacteriostatic: bind the **30S** subunit, block attachment of charged aminoacyl tRNA to the mRNA-ribosome complex, stopping peptide chain growth; reversible on withdrawal.
+- Susceptible cells concentrate the drug; resistant cells do not transport it in or pump it out (often plasmid controlled). Mammalian cells do not concentrate it.
+- Three resistance types: **efflux, ribosomal protection, drug modification**.
+
+
+#### 4. Spectrum
+
+(`OMS Reference` [p166])
+
+Practically all pathogens except fungi and viruses (as printed, although *C. albicans* is in the list):
+
+- Gram-positive and Gram-negative bacteria
+- Spirochetes including *T. pallidum*
+- Mycoplasmas and *M. pneumoniae*
+- Rickettsiae
+- *C. albicans*
+- *Chlamydia trachomatis*
+- *Borrelia recurrentis*
+- *Yersinia pestis*, *Vibrio cholerae*, *Campylobacter fetus*, *Brucella*
+- *S. pneumoniae*, *N. gonorrhoeae*
+
+
+#### 5. Pharmacokinetics
+
+(`OMS Reference` [p166])
+
+- Early tetracyclines incompletely absorbed, better on an empty stomach; **doxycycline and minocycline completely absorbed irrespective of food**.
+- Stable insoluble chelates with calcium, magnesium, iron; incorporated into forming bone and teeth as tetracycline-calcium orthophosphate, giving yellow teeth.
+- Widely distributed; concentrated in liver and spleen; bind connective tissue of bone and teeth and mitochondria; CSF level one quarter of plasma.
+- Mostly urinary excretion; reduce dose in renal failure **except doxycycline**.
+- Cross placenta and into milk.
+
+
+#### 6. Indications
+
+(`OMS Reference` [p166-p167])
+
+- First line: Rocky Mountain spotted fever, Q fever, psittacosis, lymphogranuloma venereum, eradicating meningococcal nasal carriage.
+- Used in the 1992 plague outbreak in India; doxycycline for malaria chemoprophylaxis in travellers.
+
+**Other uses**
+
+- Bone growth marker: labeled bone fluoresces; growth over about 21 days; in **double labeling** a second dose 11 to 14 days after the first allows the bone formed between to be measured.
+- Wildlife bait biomarker; transcriptional activation in genetic engineering; ulcers from bacterial infection; regression of advanced leukemia in mice (Harvard).
+
+
+#### 7. Cautions and Side Effects
+
+(`OMS Reference` [p167-p168])
+
+- Stain developing teeth, even when taken by the mother; permanent yellow-grey-brown discolouration when taken in infancy and childhood.
+- Inactivated by calcium (milk, yogurt, dairy), aluminium, iron, zinc (indigestion remedies), antacids and heartburn medicines.
+- Skin photosensitivity; drug induced lupus and hepatitis; microvesicular fatty liver; tinnitus; displace methotrexate from protein binding; breathing problems and anaphylaxis.
+- Allergy: rashes, urticaria, pruritus.
+- Gut: epigastric pain, nausea, vomiting, diarrhea.
+- **Superinfection:** commonest antibiotic cause (suppress normal flora).
+- Antianabolic effect (printed as "anabolic"): large long doses raise urinary nitrogen and amino acid loss, leading to weight loss.
+- Kidney: aggravate azotemia in renal impairment.
+- Teeth and bone: yellow stain, defective enamel, hypoplasia, pigmentation, more caries.
+- Benign intracranial hypertension in infants: bulging anterior fontanelle, headache, photophobia, papilledema.
+- IV: thrombosis or thrombophlebitis; may disturb coagulation (calcium chelation), especially with bleeding tendency.
+- FDA added tetracycline to the Adverse Event Reporting System in 2010 over possible Stevens-Johnson syndrome, toxic epidermal necrolysis and erythema multiforme.
+
+**Age limits as printed:** avoid during tooth development up to **8 years** (p166-p167) and avoid in infants and children up to **12 years** (p167-p168).
+
+
+#### 8. Administration and Preparations
+
+(`OMS Reference` [p167])
+
+- Capsules, half an hour before or 2 hours after food. Oral suspension and dry syrup are banned in India. Not for IM (very painful, poor absorption); slow IV only in severe cases.
+
+| Drug | Preparation |
+|---|---|
+| Oxytetracycline | Terramycin 250, 500 mg |
+| Tetracycline | Achromycin, hostacycline, resteclin 250, 500 mg |
+| Demeclocycline | Ledermycin 150, 300 mg |
+| Doxycycline | Tetradox, biodoxi, doxt, novadox 100 mg |
+| Minocycline | Cynomycin 50, 100 mg |
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a ribosome with its 30S subunit blocked, and a tooth bud showing where tetracycline chelates calcium. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Doxycycline versus tetracycline
+
+| Feature | Doxycycline | Tetracycline |
+| --- | --- | --- |
+| Food | Absorption unaffected | Better on empty stomach |
+| Renal failure | No dose change | Reduce dose |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a ribosome with its 30S subunit blocked, and a tooth bud showing where tetracycline chelates calcium.
+
+
+### High-Yield Viva Voce Pearls
+- Mechanism of tetracyclines? (Answer: Bind 30S subunit and block protein synthesis)
+- Static or cidal? (Answer: Bacteriostatic)
+- Who discovered tetracyclines? (Answer: Benjamin Minge Duggar)
+- First tetracycline? (Answer: Chlortetracycline (aureomycin), 1948)
+- Two tetracyclines absorbed irrespective of food? (Answer: Doxycycline and minocycline)
+- Which needs no renal dose reduction? (Answer: Doxycycline)
+- Why avoid milk? (Answer: Calcium inactivates the drug)
+- Effect on teeth? (Answer: Yellow-grey-brown staining and hypoplasia)
+- Commonest antibiotic causing superinfection? (Answer: Tetracycline)
+- CSF level? (Answer: One quarter of plasma)
+- Three resistance mechanisms? (Answer: Efflux, ribosomal protection, modification)
+- Use in bone biology? (Answer: Fluorescent double labeling)
+- Which routes are unsuitable? (Answer: IM injection)
+- Dose timing with food? (Answer: Half an hour before or 2 hours after)
+
+
+---
+
+<a id='prin_ch08_erythromycin'></a>
+## Erythromycin and the Macrolides
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Principal macrolide; others are azithromycin and roxithromycin (OMS Reference, p168).
+- Generally bacteriostatic protein synthesis inhibitor (p168).
+- Estolate is linked to cholestatic hepatitis in adults (p168).
+- Excreted in bile; about a quarter through the kidneys (p168).
+- Dangerous interactions: astemizole, terfenadine, theophylline, carbamazepine, warfarin, midazolam, triazolam (p168-p169).
+
+> [!TIP]
+> **Clinical Pearl:** Before prescribing erythromycin, check the drug chart for antihistamines and warfarin.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe erythromycin: spectrum, preparations, adverse effects and interactions.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Drug interactions of erythromycin.
+2. **[Predicted]** Macrolide antibiotics.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which salt causes cholestatic hepatitis?
+2. **[Predicted]** IV preparation of erythromycin?
+3. **[Predicted]** Is it teratogenic?
+
+
+#### 2. Spectrum and Action
+
+(`OMS Reference` [p168])
+
+- Broad spectrum: most Gram-positive cocci, many penicillinase resistant staphylococci and *S. aureus*, many Gram-negatives of dental infections.
+- Generally bacteriostatic, sometimes bactericidal; inhibits protein synthesis.
+
+
+#### 3. Preparations and Kinetics
+
+(`OMS Reference` [p168])
+
+| Form | Preparation |
+|---|---|
+| Oral | Stearate (acid labile, less readily absorbed than estolate as printed) or estolate (well absorbed; cholestatic hepatitis in adults) |
+| IM | Erythromycin base |
+| IV | Erythromycin lactobionate, slowly by infusion |
+
+- Absorbed from the upper small intestine; food delays it: give **1 hour before meals**.
+- Excreted unchanged in bile; about a quarter renally. Watch patients with liver or kidney dysfunction.
+
+
+#### 4. Toxic Effects
+
+(`OMS Reference` [p168])
+
+- Allergy rare (rash and skin symptoms); anaphylaxis reported.
+- Nausea, vomiting, diarrhea.
+- Cholestatic hepatitis in adults only, almost always with estolate.
+
+
+#### 5. Interactions
+
+(`OMS Reference` [p168-p169])
+
+| Drug | Effect |
+|---|---|
+| Astemizole | Raised levels, serious arrhythmias |
+| Terfenadine | Serious QT prolongation |
+| Sympathomimetics | Potential arrhythmia (combinations contraindicated) |
+| High dose theophylline | Theophylline toxicity and arrhythmias; theophylline may lower erythromycin below therapeutic level |
+| Carbamazepine | Risk of carbamazepine toxicity |
+| Warfarin | Longer prothrombin time, bleeding |
+| Benzodiazepines (midazolam, triazolam) | Longer half-life |
+| Oral contraceptives | May affect action |
+
+
+#### 6. Pregnancy, Lactation and Other Antibiotics
+
+(`OMS Reference` [p169])
+
+- No teratogenic effects reported; appears in milk, no adverse effects reported in infants.
+- May be less effective with penicillin and cephalosporins (different mechanism).
+- Lincomycin and clindamycin appear to compete with it: do not use together.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a hub chart of erythromycin interactions with each interacting drug and its effect. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Erythromycin stearate versus estolate
+
+| Feature | Stearate | Estolate |
+| --- | --- | --- |
+| Absorption | Less readily | Well absorbed |
+| Hepatitis | Not stated | Cholestatic in adults |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a hub chart of erythromycin interactions with each interacting drug and its effect.
+
+
+### High-Yield Viva Voce Pearls
+- Class of erythromycin? (Answer: Macrolide)
+- Two other macrolides? (Answer: Azithromycin and roxithromycin)
+- Mechanism? (Answer: Protein synthesis inhibition)
+- Salt causing cholestatic hepatitis? (Answer: Estolate)
+- IV salt? (Answer: Lactobionate)
+- Timing with meals? (Answer: 1 hour before)
+- Main excretion? (Answer: Unchanged in bile)
+- Effect with warfarin? (Answer: Raises prothrombin time, bleeding)
+- Effect with terfenadine? (Answer: QT prolongation)
+- Effect with carbamazepine? (Answer: Toxicity)
+- Is it teratogenic? (Answer: No effects reported)
+- Should it be combined with clindamycin? (Answer: No, they compete)
+
+
+---
+
+<a id='prin_ch08_sulfonamides_quinolones'></a>
+## Sulfonamides, Co-trimoxazole and Quinolones
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Sulfonamides (1935) are bacteriostatic, inhibit folate synthesis from PABA and are inactivated by pus (OMS Reference, p169).
+- Crystalluria is prevented by fluids and alkaline urine (p169).
+- Co-trimoxazole: two bacteriostatic drugs make a bactericidal pair (p170).
+- Sulfadiazine crosses the blood-brain barrier; used to prevent post-traumatic meningitis (p169).
+- Fluoroquinolones are bactericidal, active against MRSA; most are renally excreted except pefloxacin (p170).
+
+> [!TIP]
+> **Clinical Pearl:** Give at least 2 L of fluid a day with sulfadiazine to protect the kidneys.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the sulfonamides and quinolones used in oral surgery.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Co-trimoxazole.
+2. **[Predicted]** Sulfadiazine.
+3. **[Predicted]** Fluoroquinolones.
+4. **[Predicted]** Nalidixic acid.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Adult dose of co-trimoxazole?
+2. **[Predicted]** Loading dose of sulfadiazine?
+3. **[Predicted]** Which quinolone is unsuitable for systemic infection?
+
+
+#### 2. Sulfonamides: Action and Kinetics
+
+(`OMS Reference` [p169])
+
+- Introduced **1935**; bacteriostatic; inactivated by pus; inhibit bacterial synthesis of folic acid from PABA.
+- Well absorbed orally, widely distributed; cross placenta and into milk.
+- Excreted by glomerular filtration with water reabsorption, so urine concentration exceeds blood: **crystalluria** and renal damage, avoided by high fluid intake and urine alkalinisation.
+
+
+#### 3. Sulfonamides: Toxicity and Precautions
+
+(`OMS Reference` [p169])
+
+| System | Effects |
+|---|---|
+| Allergy | Rash, exfoliative dermatitis, Stevens-Johnson syndrome, polyarteritis nodosa, peripheral neuritis, photosensitivity |
+| Blood | Macrocytic anemia (folinic acid block); rarely marrow depression, acute hemolytic anemia, agranulocytosis, aplastic anemia |
+| Kidney | Crystals: bloody urine, renal pain, reduced flow |
+
+- Prolonged therapy: regular blood tests including differential white count.
+- Pregnancy and lactation: may cause kernicterus by displacing bilirubin (printed as babies "during their initial month of intrauterine life"), more fetal malformations; in milk may cause diarrhea, rash, jaundice, kernicterus. **Not recommended.**
+- May make oral contraceptives ineffective.
+
+
+#### 4. Sulfadiazine
+
+(`OMS Reference` [p169])
+
+- Crosses the blood-brain barrier with high CSF levels; prophylaxis against post-traumatic meningitis.
+- **Loading 3 g, then 1 g 6 hourly for 7 to 10 days**; IV 1 g 6 hourly.
+- Fluid at least **2 L per day**.
+
+
+#### 5. Co-trimoxazole
+
+(`OMS Reference` [p170])
+
+- Sulfamethoxazole plus trimethoprim (Bactrim, Septran); blocks conversion of folic to folinic acid needed for DNA and RNA.
+- Active against *S. pyogenes* and most staphylococci.
+- Use: acute exacerbation of postirradiation osteomyelitis secondary to osteoradionecrosis; mixed actinomycotic infections with penicillin.
+- Oral. **Adult:** tablet of trimethoprim 80 mg and sulfamethoxazole 400 mg, **two tablets 12 hourly**. **Child:** 20 mg and 100 mg tablets; dissolve in water, useful with intermaxillary fixation.
+
+
+#### 6. Nalidixic Acid
+
+(`OMS Reference` [p170])
+
+- Quinolones inhibit bacterial DNA synthesis.
+- Effective against Gram-negatives (*E. coli*, *Shigella*, many *Proteus*); less against *Aerobacter* and *Klebsiella*.
+- Well absorbed; protein bound; renal excretion.
+- Adverse: nausea, vomiting, diarrhea; pruritus, rash, urticaria, fever, eosinophilia, photosensitivity; headache, malaise, drowsiness, myalgia; overdose may convulse children.
+- 250 and 500 mg tablets and syrup; **4 g daily in four doses**.
+- Avoid: cerebral arteriosclerosis, Parkinsonism, hepatic or renal impairment, pregnancy, young children.
+
+
+#### 7. Fluoroquinolones
+
+(`OMS Reference` [p170])
+
+- Nalidixic acid relatives containing fluorine: acrosoxacin, enoxacin, cinaxon, norfloxacin, ciprofloxacin, ofloxacin, pefloxacin, lomefloxacin, sparfloxacin.
+- Broad, **bactericidal**: staphylococci including MRSA, streptococci including *S. pneumoniae*, Enterobacteriaceae (*E. coli*, *Klebsiella*, *P. mirabilis*) including many resistant to penicillins, cephalosporins, aminoglycosides.
+- Well absorbed; all but **pefloxacin** excreted by kidney.
+- All except norfloxacin treat serious systemic infections; **norfloxacin** (low serum levels) only urinary and gut infections.
+- Well tolerated: nausea, vomiting, diarrhea, anorexia, abdominal discomfort; confusion, agitation, hallucinations; allergy rare.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the folate pathway from PABA to DNA with the two blocks of co-trimoxazole marked. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Sulfonamide versus fluoroquinolone
+
+| Feature | Sulfonamide | Fluoroquinolone |
+| --- | --- | --- |
+| Effect | Bacteriostatic | Bactericidal |
+| Target | Folate synthesis | DNA synthesis |
+| Special hazard | Crystalluria | CNS effects |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the folate pathway from PABA to DNA with the two blocks of co-trimoxazole marked.
+
+
+### High-Yield Viva Voce Pearls
+- Year sulfonamides were introduced? (Answer: 1935)
+- Mechanism of sulfonamides? (Answer: Block folic acid synthesis from PABA)
+- Effect of pus on them? (Answer: Inactivates them)
+- How to prevent crystalluria? (Answer: High fluid intake and alkaline urine)
+- Loading dose of sulfadiazine? (Answer: 3 g)
+- Use of sulfadiazine? (Answer: Prophylaxis of post-traumatic meningitis)
+- Two drugs of co-trimoxazole? (Answer: Sulfamethoxazole and trimethoprim)
+- Adult co-trimoxazole dose? (Answer: Two 80/400 mg tablets 12 hourly)
+- Dose of nalidixic acid? (Answer: 4 g daily in four doses)
+- Why fluoroquinolone? (Answer: Fluorine in structure)
+- Quinolone not for systemic infection? (Answer: Norfloxacin)
+- Quinolone not renally excreted? (Answer: Pefloxacin)
+- Kernicterus is due to? (Answer: Displacement of bilirubin from albumin)
+
+
+---
+
+<a id='prin_ch08_antivirals'></a>
+## Antiviral Drugs
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- DNA viruses include HSV, VZV, HBV, CMV; RNA viruses include rubella, measles, dengue, HIV (OMS Reference, p170).
+- Acyclovir is a guanosine analogue for HSV and VZV (p171).
+- Oral dose 200 mg five times a day for 7 days; bioavailability 15 to 30% (p171).
+- Acyclovir does not reduce postherpetic neuralgia (p171).
+- Ganciclovir is kept for CMV in immunocompromised patients because of toxicity (p171).
+
+> [!TIP]
+> **Clinical Pearl:** Start acyclovir in the prodrome: late treatment does little.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Classify antiviral agents and describe acyclovir.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Acyclovir.
+2. **[Predicted]** Treatment of herpes infections.
+3. **[Predicted]** Ganciclovir.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Prodrug of acyclovir?
+2. **[Predicted]** Which antiviral is used for CMV?
+3. **[Predicted]** Adverse effects of IV acyclovir?
+
+
+#### 2. Viruses and Antiviral Classification
+
+(`OMS Reference` [p170-p171])
+
+| Type | Examples |
+|---|---|
+| DNA viruses | Herpes simplex, varicella zoster, smallpox, hepatitis B, human cytomegalovirus |
+| RNA viruses | Rubella, measles, dengue, HIV |
+
+**Antiviral classes**
+
+1. Interfering with nucleic acid synthesis: idoxuridine, acyclovir
+2. Thiosemicarbazones: methisazone
+3. Natural substances: interferon
+4. Miscellaneous: amantadine, antiviral antibiotics, gamma globulin
+
+
+#### 3. Acyclovir
+
+(`OMS Reference` [p171])
+
+- Cyclovir, Zovirax: **guanosine analogue**, potent, low toxicity.
+- For HSV types I and II and VZV; inhibits viral DNA synthesis in herpes zoster; **does not reduce postherpetic neuralgia**.
+- **Oral 200 mg five times a day for 7 days**, or IV infusion.
+- Start soon after lesions appear or in the prodrome.
+- Oral bioavailability **15 to 30%**.
+
+| Patient | When to treat |
+|---|---|
+| Immunocompetent | Early or widespread lesions |
+| Immunocompromised | At any stage (risk of dissemination) |
+
+
+#### 4. Adverse Effects and Forms
+
+(`OMS Reference` [p171])
+
+- Generally well tolerated. IV: thrombophlebitis, raised urea and creatinine, CNS toxicity (delirium, tremor, abnormal EEG, psychiatric disturbance).
+- Avoid in pregnancy.
+- Cream, 3% eye ointment, tablets, infusion powder.
+
+
+#### 5. Valacyclovir, Famciclovir, Ganciclovir
+
+(`OMS Reference` [p171])
+
+- **Valacyclovir and famciclovir:** prodrugs of cyclovir and pencyclovir, used similarly.
+- **Ganciclovir:** guanine analogue, virustatic, IV; limited to immunocompromised CMV infection; neutropenia, thrombocytopenia, gastrointestinal and gonadal toxicity.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a time line of a herpes lesion showing prodrome, vesicles and crust, with the window for starting acyclovir. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Acyclovir versus ganciclovir
+
+| Feature | Acyclovir | Ganciclovir |
+| --- | --- | --- |
+| Target | HSV, VZV | CMV |
+| Toxicity | Low | Marrow, gonad |
+| Route | Oral, IV, topical | IV |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a time line of a herpes lesion showing prodrome, vesicles and crust, with the window for starting acyclovir.
+
+
+### High-Yield Viva Voce Pearls
+- Acyclovir is an analogue of? (Answer: Guanosine)
+- Viruses it treats? (Answer: HSV and VZV)
+- Oral dose? (Answer: 200 mg five times a day for 7 days)
+- Oral bioavailability? (Answer: 15 to 30 percent)
+- Does it reduce postherpetic neuralgia? (Answer: No)
+- Prodrug for cyclovir? (Answer: Valacyclovir)
+- Prodrug for pencyclovir? (Answer: Famciclovir)
+- Drug for CMV? (Answer: Ganciclovir)
+- IV toxicity of acyclovir? (Answer: Thrombophlebitis, raised urea and creatinine, CNS)
+- Is it safe in pregnancy? (Answer: Avoid)
+- Name a thiosemicarbazone. (Answer: Methisazone)
+- Two RNA viruses? (Answer: Measles and HIV)
+
+
+---
+
+<a id='prin_ch08_aminoglycosides_vancomycin'></a>
+## Aminoglycosides and Vancomycin
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- Bactericidal protein synthesis inhibitors effective against Gram-negatives; given parenterally (OMS Reference, p171).
+- Toxic to the VIII cranial nerve and kidneys (p171).
+- Gentamycin adult dose 3 to 7 mg/kg/day in 2 to 3 doses (p171).
+- Gentamycin is destroyed in solution with ampicillin (p171).
+- Vancomycin 500 mg 6 hourly or 1 g 12 hourly by slow IV infusion (p172).
+
+> [!TIP]
+> **Clinical Pearl:** Infuse vancomycin slowly: fast infusion causes flushing and rash.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the aminoglycosides and vancomycin.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Gentamycin.
+2. **[Predicted]** Toxicity of aminoglycosides.
+3. **[Predicted]** Vancomycin.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Why give gentamycin IM?
+2. **[Predicted]** Dose of vancomycin?
+3. **[Predicted]** Toxic serum level of gentamycin as printed?
+
+
+#### 2. Aminoglycoside Group
+
+(`OMS Reference` [p171])
+
+- Gentamycin, vancomycin (listed here), streptomycin, kanamycin, neomycin, tobramycin.
+- Bactericidal, similar structure, active against many Gram-negatives especially penicillin resistant; toxic, parenteral; severe infections.
+- Toxic to **vestibular and cochlear VIII nerve and kidneys**, from accumulation in renal impairment.
+- Act by inhibiting protein synthesis.
+
+**Extra (not from the source):** vancomycin is usually classed as a glycopeptide acting on the cell wall (the book's Table 8.2 lists it as a cell wall inhibitor).
+
+
+#### 3. Gentamycin
+
+(`OMS Reference` [p171-p172])
+
+- Preferably IM for better absorption control and no high serum peaks; IV by infusion.
+- Wide Gram-positive and Gram-negative spectrum including penicillinase resistant staphylococci; with ampicillin covers a wide range.
+- **Give ampicillin and gentamycin separately:** in one solution gentamycin is destroyed.
+- Orofacial use: severe anaerobic infections; formerly mainly endocarditis prophylaxis.
+
+| Group | Dose |
+|---|---|
+| Adult | 3 to 7 mg/kg/day in 2 to 3 divided doses |
+| Child | 1 to 3 mg/kg/day in 2 to 3 divided doses |
+
+- Ototoxic if serum exceeds "10 mg/mL" (printed), transient tinnitus; nephrotoxic if used over a week; allergy: stop and change.
+- Safety in pregnancy not established; not recommended in lactation.
+
+**Extra (not from the source):** the toxic level is normally quoted as about 10 micrograms per mL; the printed unit is wrong. The printed child dose is lower than usual paediatric dosing; check a formulary.
+
+
+#### 4. Vancomycin
+
+(`OMS Reference` [p172])
+
+- Properties like gentamycin; bactericidal against most Gram-positives including many streptococci and some Gram-negatives.
+- **Indications:** severe orofacial infections; penicillin allergy; endocarditis risk.
+- Slow intermittent IV infusion. **Adult: 500 mg 6 hourly or 1 g 12 hourly. Child: up to 44 mg/kg/day** in divided doses.
+- Adverse: allergy including anaphylaxis, deafness, tinnitus, hypotension, injection site irritation; rapid infusion: pruritus, generalized flushing, erythematous macular rash.
+- Pregnancy: not recommended unless benefit outweighs risk; excreted in milk, not recommended in nursing.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: an ear and a kidney marked as targets of aminoglycoside toxicity, with the gentamycin dose beside them. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Gentamycin versus vancomycin
+
+| Feature | Gentamycin | Vancomycin |
+| --- | --- | --- |
+| Main action against | Wide, Gram-negative included | Gram-positive |
+| Route | IM preferred | Slow IV |
+| Key toxicity | Ear and kidney | Flushing on rapid infusion, deafness |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** an ear and a kidney marked as targets of aminoglycoside toxicity, with the gentamycin dose beside them.
+
+
+### High-Yield Viva Voce Pearls
+- Are aminoglycosides cidal? (Answer: Yes)
+- Two organs of toxicity? (Answer: VIII nerve and kidneys)
+- Preferred route of gentamycin? (Answer: IM)
+- Adult gentamycin dose? (Answer: 3 to 7 mg/kg/day in 2 to 3 doses)
+- Child gentamycin dose as printed? (Answer: 1 to 3 mg/kg/day)
+- Why separate ampicillin and gentamycin? (Answer: Gentamycin is destroyed in the solution)
+- Nephrotoxicity after how long? (Answer: Use beyond a week)
+- Vancomycin adult dose? (Answer: 500 mg 6 hourly or 1 g 12 hourly)
+- Vancomycin child dose? (Answer: Up to 44 mg/kg/day)
+- Use in penicillin allergy? (Answer: Vancomycin)
+- Reaction to rapid infusion? (Answer: Pruritus, flushing, macular rash)
+- Is vancomycin safe in lactation? (Answer: Not recommended)
+
+
+---
+
+<a id='prin_ch08_polyenes'></a>
+## Antifungals: Amphotericin B and Nystatin
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- Two groups of antimycotics: polyenes (nystatin, amphotericin B) and azoles (OMS Reference, p172).
+- Polyenes act on ergosterol; fungicidal or fungistatic by concentration (p172).
+- Amphotericin B: nephrotoxicity, hypokalemia, anemia; IV 0.25 mg/kg/day (p172).
+- Nystatin: topical agent for superficial Candida, tablets of 500,000 IU (p172-p173).
+- Pastilles suit denture stomatitis but their sucrose raises caries risk (p173).
+
+> [!TIP]
+> **Clinical Pearl:** Contact time is everything in topical antifungal therapy: slow forms work better than rinses.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Classify antifungal agents and describe the polyenes used in oral candidiasis.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Nystatin.
+2. **[Predicted]** Amphotericin B.
+3. **[Predicted]** Topical treatment of denture stomatitis.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Target sterol of polyenes?
+2. **[Predicted]** Drug interaction of amphotericin B?
+3. **[Predicted]** Strength of nystatin suspension?
+
+
+#### 2. Classification
+
+(`OMS Reference` [p172])
+
+Few antimycotics with minimal toxicity exist; used for forms of oral candidiasis.
+
+1. **Polyenes:** nystatin and amphotericin B
+2. **Azoles:** imidazoles and triazoles
+
+
+#### 3. Amphotericin B
+
+(`OMS Reference` [p172])
+
+- Interacts with **ergosterol** (binds it better than mammalian sterols); fungicidal or fungistatic by concentration.
+- Most fungi pathogenic to humans including *Candida*.
+- Poorly absorbed from gut; IV or topical.
+- Adverse: **nephrotoxicity** (commonest systemic), hypokalemia, mild anemia; rarely hypersensitivity and anaphylaxis.
+- Potentiates nephrotoxicity of aminoglycosides and cyclosporins; with glucocorticoids, electrolyte disturbance, especially hypokalemia.
+- Ointment, suspension, cream, lozenges.
+
+| Form | Dose |
+|---|---|
+| Oral systemic (adult) | 100 to 200 mg 6 hourly |
+| Lozenges | 8 hourly, maximum 80 mg a day |
+| Oral suspension | 1 mL 8 hourly after food, held on the lesions |
+| IV infusion (adults and children) | 0.25 mg/kg/day |
+
+
+#### 4. Nystatin
+
+(`OMS Reference` [p172-p173])
+
+- Most popular for superficial *C. albicans*; topical, also orally for mucocutaneous infection. Similar to amphotericin B; cidal and static by concentration.
+- Adverse effects, as printed: "It causes systemic toxicity."
+- Creams, tablets, suspensions, rinses, gels, pastilles.
+- **Ointment** for angular cheilitis; **tablets 500,000 IU** for oral candidiasis; suspension for young and noncompliant patients.
+- Rinses work poorly (short contact) and their sugar raises caries risk.
+- Pastilles and lozenges are sucked slowly: longer action, better compliance than suspension; ideal for **Candida associated denture stomatitis**, but sucrose raises caries risk.
+- Sugar free slow release form (kept in the mouth, not swallowed): rapid improvement, more effective than pastilles, effect up to a week.
+
+**Extra (not from the source):** nystatin is hardly absorbed from the gut; "systemic toxicity" applies to parenteral use, which is not done.
+
+
+#### 5. Topical Regimens
+
+(`OMS Reference` [p173])
+
+| Preparation | Use |
+|---|---|
+| Dissolved vaginal pessaries (100,000 IU) | One pastille four times a day |
+| Ointment or cream | To commissures three times daily |
+| Oral suspension 100,000 units/mL | Four times daily, continued several days after healing |
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a fungal cell membrane with ergosterol and a polyene forming a pore that leaks potassium. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Amphotericin B versus nystatin
+
+| Feature | Amphotericin B | Nystatin |
+| --- | --- | --- |
+| Use | Topical and systemic | Mainly topical |
+| Key toxicity | Kidney | Little on topical use |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a fungal cell membrane with ergosterol and a polyene forming a pore that leaks potassium.
+
+
+### High-Yield Viva Voce Pearls
+- Two groups of antimycotics? (Answer: Polyenes and azoles)
+- Target of polyenes? (Answer: Ergosterol)
+- Main toxicity of amphotericin B? (Answer: Nephrotoxicity)
+- Electrolyte disturbance? (Answer: Hypokalemia)
+- IV dose of amphotericin B? (Answer: 0.25 mg/kg/day)
+- Lozenge limit of amphotericin? (Answer: 80 mg a day)
+- Nystatin tablet strength? (Answer: 500,000 IU)
+- Nystatin suspension strength? (Answer: 100,000 units per mL)
+- Best form for denture stomatitis? (Answer: Pastille)
+- Drawback of pastilles? (Answer: Sucrose raises caries risk)
+- Use of nystatin ointment? (Answer: Angular cheilitis)
+- Why are rinses weak? (Answer: Short contact time)
+
+
+---
+
+<a id='prin_ch08_azoles'></a>
+## Azole Antifungals
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Imidazoles (clotrimazole, miconazole, ketoconazole and others) and triazoles (fluconazole, itraconazole) (OMS Reference, p173).
+- Azoles inhibit cytochrome P450 enzymes of fungal membrane synthesis (p173).
+- Fluconazole is the drug of choice for oropharyngeal candidiasis in HIV (p173-p174).
+- Itraconazole is the drug of choice for fluconazole resistant Candida (p174).
+- All azoles are fungistatic and may be hepatotoxic (p174).
+
+> [!TIP]
+> **Clinical Pearl:** Azoles raise warfarin effect: check the INR.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the azole antifungals used in oral candidiasis.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Fluconazole.
+2. **[Predicted]** Ketoconazole.
+3. **[Predicted]** Miconazole lacquer.
+4. **[Predicted]** Disadvantages of azoles.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Drug of choice in HIV candidiasis?
+2. **[Predicted]** Strength of miconazole lacquer?
+3. **[Predicted]** Adult dose of itraconazole?
+
+
+#### 2. Groups and Action
+
+(`OMS Reference` [p173])
+
+| Group | Members |
+|---|---|
+| Imidazoles | Clotrimazole, econazole, fenticonazole, isoconazole, ketoconazole, miconazole, sulconazole, tioconazole |
+| Triazoles | Fluconazole, itraconazole |
+
+- Inhibit cytochrome P450 enzymes involved in fungal cell membrane synthesis.
+- Local: clotrimazole, econazole, fenticonazole, isoconazole, miconazole, sulconazole, tioconazole. Miconazole also orally (oral and gut). Ketoconazole, fluconazole, itraconazole local and systemic.
+
+
+#### 3. Clotrimazole and Miconazole
+
+(`OMS Reference` [p173])
+
+**Clotrimazole**
+
+- Mainly fungistatic; anticandidal and antistaphylococcal; superficial infections of mouth, skin, vagina; cream useful in angular cheilitis (dual action).
+- Mild, rare adverse effects: skin irritation, nausea, vomiting.
+- **1% cream three times daily; 10 mg lozenges five times a day.**
+
+**Miconazole**
+
+- Broad, including *C. albicans* and staphylococci; useful in angular cheilitis; topical, IV or intrathecal; all types of oral candidiasis. Systemic use replaced by less toxic drugs.
+- Rare effects topically; IV thrombophlebitis; azoles enhance warfarin.
+- Tablets, oral gel, IV, topical and vaginal; cream for angular cheilitis.
+- **Lacquer (Dumicoat 50 mg/g)** for denture stomatitis: one bottle on the cleaned dried upper surface of the upper denture, repeated twice at one week intervals; a single application to the fitting surface lowers *Candida* for a long time.
+
+
+#### 4. Ketoconazole
+
+(`OMS Reference` [p173-p174])
+
+- Wide spectrum including *Candida*; readily absorbed orally unlike other imidazoles.
+- Main indication: secondary oral candidiasis such as chronic mucocutaneous candidiasis.
+- Adverse: nausea, vomiting; rarely hepatotoxicity; lowers testosterone synthesis (painful gynecomastia, loss of libido, sometimes hair loss); potential teratogen.
+- Interactions: terfenadine, astemizole (arrhythmia, tachycardia); cyclosporin (profound immunosuppression, renal failure); rifampicin lowers ketoconazole.
+- Tablets, suspension, cream. **2% cream three times a day** to commissures in chronic hyperplastic candidiasis; **systemic 200 to 400 mg daily**.
+
+
+#### 5. Fluconazole
+
+(`OMS Reference` [p174])
+
+- Water soluble, no low gastric pH needed, poorly protein bound, renal elimination (about **80% unchanged**), excellent oral absorption.
+- Drug of choice for candidiasis in HIV disease, in **200 mg weekly** doses.
+- Well tolerated: nausea, headache, GI discomfort; raised liver enzymes, rash. Avoid in pregnancy (embryotoxic).
+- Interactions fewer but similar: do not give with terfenadine or astemizole; raises levels of many drugs (cyclosporin: immunosuppression, leukopenia, renal dysfunction); with phenytoin, warfarin, hypoglycemics gives toxic levels and prolonged prothrombin time.
+- Capsule and IV. **Oropharyngeal: 50 mg daily 7 to 14 days; esophageal: 50 mg daily 14 to 30 days.**
+
+
+#### 6. Itraconazole and Drawbacks of Azoles
+
+(`OMS Reference` [p174])
+
+**Itraconazole**
+
+- Water insoluble, lipophilic; needs lower pH for ionization than ketoconazole; highly protein bound, biliary excretion; well absorbed.
+- Oral candidiasis from *C. albicans*, *C. krusei*, *C. glabrata*; the last two resist fluconazole, so it is the choice in fluconazole resistant *Candida*.
+- Well tolerated; interactions like fluconazole.
+- Capsule and solution: **100 mg daily for 15 days** (oropharyngeal).
+
+**Disadvantages of azoles**
+
+- All fungistatic (matters in immunocompromise)
+- None entirely beneficial
+- Expensive
+- Hepatotoxicity may be common to all; endocrine toxicity at high doses
+- Resistance to triazoles, especially fluconazole, a serious problem in HIV
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a comparison chart of the five named azoles with preparation and dose for oral candidiasis. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Fluconazole versus ketoconazole
+
+| Feature | Fluconazole | Ketoconazole |
+| --- | --- | --- |
+| Gastric acid | Not needed | Needed for ionization |
+| Excretion | Renal, mostly unchanged | Hepatic |
+| Endocrine effects | Not stated | Lowers testosterone |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a comparison chart of the five named azoles with preparation and dose for oral candidiasis.
+
+
+### High-Yield Viva Voce Pearls
+- Two triazoles? (Answer: Fluconazole and itraconazole)
+- Mechanism of azoles? (Answer: Inhibit cytochrome P450 in membrane synthesis)
+- Clotrimazole lozenge dose? (Answer: 10 mg five times a day)
+- Miconazole lacquer strength? (Answer: 50 mg per g)
+- Ketoconazole systemic dose? (Answer: 200 to 400 mg daily)
+- Ketoconazole endocrine effect? (Answer: Gynecomastia from low testosterone)
+- Fluconazole weekly dose in HIV? (Answer: 200 mg)
+- Fluconazole excreted unchanged? (Answer: About 80 percent)
+- Fluconazole for oropharyngeal candidiasis? (Answer: 50 mg daily 7 to 14 days)
+- Choice in fluconazole resistance? (Answer: Itraconazole)
+- Itraconazole dose? (Answer: 100 mg daily for 15 days)
+- Are azoles fungicidal? (Answer: No, fungistatic)
+- Azole effect on warfarin? (Answer: Enhances anticoagulation)
+
+
+---
+
+<a id='prin_ch08_metronidazole_clindamycin'></a>
+## Metronidazole, Lincomycin and Clindamycin
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- Metronidazole treats anaerobic infections and ANUG, often with amoxicillin (OMS Reference, p174).
+- Blood tests if metronidazole therapy exceeds 10 days; contraindicated with phenytoin (p175).
+- Clindamycin is more active and less toxic than lincomycin; both bacteriostatic (p175).
+- Both reach bone and are second line in osteomyelitis (p175).
+- Pseudomembranous colitis means stop the drug (p175).
+
+> [!TIP]
+> **Clinical Pearl:** Bloody, mucoid diarrhea after clindamycin: stop it at once.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe metronidazole and clindamycin in oral surgery.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Metronidazole.
+2. **[Predicted]** Clindamycin.
+3. **[Predicted]** Pseudomembranous colitis.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Drug with metronidazole for orofacial infection?
+2. **[Predicted]** Colour of urine with metronidazole?
+3. **[Predicted]** Does clindamycin reach CSF?
+
+
+#### 2. Metronidazole: Use and Spectrum
+
+(`OMS Reference` [p174-p175])
+
+- Effective in anaerobic infections and ANUG.
+- With a penicillin, usually **amoxicillin**, for acute orofacial infections with an anaerobic part; with cephalosporins when penicillin is contraindicated.
+- Very effective against many Gram-positive and Gram-negative bacteria including *Bacteroides*, clostridia, spirochetes.
+- Also used successfully in chronic destructive periodontal disease and juvenile periodontitis.
+
+
+#### 3. Metronidazole: Kinetics and Toxicity
+
+(`OMS Reference` [p175])
+
+- Absorbed from gut, competes with food; widely distributed; crosses placenta and into milk.
+- Urinary excretion (**red-brown urine**); delayed in hepatic or renal impairment; saliva and milk levels like plasma.
+- No human carcinogenicity; teratogenicity possible.
+- Blood dyscrasias: blood tests if over **10 days**; avoid with existing dyscrasia.
+- CNS disease (depression, psychosis): convulsions, dizziness, vestibular symptoms, hypotension, hallucinations.
+- **Contraindicated with phenytoin.**
+- Enhances warfarin and prolongs coagulation: physician supervision.
+
+
+#### 4. Lincomycin and Clindamycin
+
+(`OMS Reference` [p175])
+
+- Lincomycin described 1963, then clindamycin: more active, fewer effects; oral clindamycin has replaced oral lincomycin; lincomycin kept for parenteral use.
+- Bacteriostatic protein synthesis inhibitors; most Gram-positives and many Gram-negatives including *Bacteroides*, anaerobic streptococci, clostridia.
+- Well distributed including bone but not CSF; cross placenta and into milk; second line in osteomyelitis.
+- Clindamycin well absorbed with or without food; lincomycin 1 hour before or 2 hours after meals; IM and IV forms.
+- Renal or biliary excretion after liver metabolism; renal or hepatic disease prolongs levels.
+
+
+#### 5. Toxicity of Lincosamides
+
+(`OMS Reference` [p175])
+
+- Nausea, vomiting, diarrhea; candidiasis (do not use with *Candida* infection).
+- Neutropenia, leucopenia, agranulocytosis, thrombocytopenic purpura; investigate if over **6 days**.
+- **Pseudomembranous colitis:** diarrhea, abdominal pain, fever, blood and mucus in stool: stop the antibiotic.
+- Safe in pregnancy and lactation; in lactation alternative drugs appear in lower concentration in milk.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: two side by side boxes of metronidazole and clindamycin with spectrum, monitoring and major warnings. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Metronidazole versus clindamycin
+
+| Feature | Metronidazole | Clindamycin |
+| --- | --- | --- |
+| Main target | Anaerobes, ANUG | Gram-positives and anaerobes |
+| Blood monitoring | Over 10 days | Over 6 days |
+| Hazard | CNS, phenytoin, warfarin | Pseudomembranous colitis |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** two side by side boxes of metronidazole and clindamycin with spectrum, monitoring and major warnings.
+
+
+### High-Yield Viva Voce Pearls
+- Main use of metronidazole? (Answer: Anaerobic infections and ANUG)
+- Partner drug of metronidazole? (Answer: Amoxicillin)
+- Colour of urine? (Answer: Red-brown)
+- Contraindicated drug with metronidazole? (Answer: Phenytoin)
+- Blood tests after how long on metronidazole? (Answer: Over 10 days)
+- Effect on warfarin? (Answer: Enhanced, longer coagulation time)
+- Year lincomycin was described? (Answer: 1963)
+- Which is more active, lincomycin or clindamycin? (Answer: Clindamycin)
+- Do they cross into CSF? (Answer: No)
+- Second line use? (Answer: Osteomyelitis)
+- Serious gut complication? (Answer: Pseudomembranous colitis)
+- Blood tests if lincosamide exceeds? (Answer: 6 days)
+
+
+---
+
+<a id='prin_ch08_endocarditis_prophylaxis'></a>
+## Antibiotic Prophylaxis Against Bacterial Endocarditis
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Standard regimen: amoxicillin 2 g (children 50 mg/kg) orally 1 hour before (OMS Reference, p176).
+- Penicillin allergy: clindamycin or erythromycin 600 mg (children 20 mg/kg) 1 hour before (p176).
+- High risk: prosthetic valves, previous endocarditis, complex cyanotic disease, surgical shunts (p176).
+- Prophylaxis for extractions, periodontal procedures, implants and intraligamentary injections (p176).
+- ADA and AAOS advise against routine prophylaxis for prosthetic joints (p175).
+
+> [!TIP]
+> **Clinical Pearl:** Learn the table, then know that current guidelines restrict prophylaxis to the highest risk group.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe antibiotic prophylaxis for infective endocarditis in dental practice.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Cardiac conditions needing prophylaxis.
+2. **[Predicted]** Regimens for penicillin allergic patients.
+3. **[Predicted]** Dental procedures needing prophylaxis.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Adult dose of amoxicillin?
+2. **[Predicted]** Is prophylaxis needed for suture removal?
+3. **[Predicted]** Is prophylaxis needed for a pacemaker?
+
+
+#### 2. Background
+
+(`OMS Reference` [p175])
+
+- The American Heart Association and American Dental Association recently modified their endocarditis prophylaxis protocols.
+- The ADA and American Academy of Orthopedic Surgeons recommend against routine prophylaxis for prosthetic joint replacements.
+
+
+#### 3. Cardiac Conditions (Table 8.6)
+
+(`OMS Reference` [p176])
+
+| Recommended: high risk | Recommended: moderate risk | Not recommended: negligible risk |
+|---|---|---|
+| Prosthetic cardiac valves | Most other congenital cardiac malformations | Isolated secundum atrial septal defect |
+| Previous bacterial endocarditis | Acquired valvular dysfunction, e.g. rheumatic heart disease | Surgical repair of ASD or PDA |
+| Complex cyanotic congenital heart disease | Hypertrophic cardiomyopathy | Previous coronary bypass graft |
+| Surgically constructed systemic-pulmonary shunts or conduits | Mitral valve prolapse | Mitral valve prolapse without regurgitation |
+| | | Physiologic or innocent murmurs |
+| | | Previous Kawasaki disease |
+| | | Previous rheumatic fever |
+| | | Pacemakers and implanted defibrillators |
+
+**Extra (not from the source):** this table matches the older (1997) scheme. The 2007 AHA guideline, cited in the chapter bibliography, restricts prophylaxis to the highest risk patients.
+
+
+#### 4. Regimens (Table 8.7)
+
+(`OMS Reference` [p176])
+
+| Situation | Drug | Regimen |
+|---|---|---|
+| Standard | Amoxicillin | Adult 2.0 g; child 50 mg/kg orally 1 hour before |
+| Cannot take oral | Ampicillin | Adult 2.0 g IM/IV; child 50 mg/kg IM/IV within 30 to 60 minutes before |
+| Cannot take oral | Cefazolin or ceftriaxone | Adult 1.0 g IM/IV; child 50 mg/kg IM/IV |
+| Penicillin allergy | Clindamycin or erythromycin | Adult 600 mg; child 20 mg/kg orally 1 hour before |
+| Penicillin allergy | Cephalexin or cefadroxil | Adult 2.0 g; child 50 mg/kg orally 1 hour before |
+| Penicillin allergy | Azithromycin or clarithromycin | Adult 500 mg; child 15 mg/kg orally 1 hour before |
+| Allergic and cannot take oral | Clindamycin or ceftriaxone | Adult 600 mg; child 15 to 20 mg/kg IV 1 hour before |
+| Allergic and cannot take oral | Cefazolin | Adult 1.0 g; child 50 mg/kg IM/IV within 30 minutes before |
+
+**Extra (not from the source):** cephalosporins should not be used after anaphylaxis, angioedema or urticaria to penicillin; current guidelines also no longer advise clindamycin for this purpose.
+
+
+#### 5. Procedures (Box 8.1)
+
+(`OMS Reference` [p176])
+
+**Prophylaxis recommended**
+
+- Dental extractions
+- Periodontal procedures: surgery, scaling and root planing, probing, recall maintenance
+- Implant placement and reimplantation of avulsed teeth
+- Endodontic instrumentation or surgery only beyond the apex
+- Subgingival antibiotic fibres or strips
+- Initial placement of orthodontic bands (not brackets)
+- Intraligamentary local anesthetic injections
+- Prophylactic cleaning of teeth or implants where bleeding is expected
+- Restorative dentistry (extensive fillings, crown and bridge) with or without retraction cord
+
+**Prophylaxis not recommended**
+
+- Restorative dentistry (operative and prosthodontics) with or without retraction cord
+- Non-intraligamentary local anesthetic injections
+- Intracanal endodontics, post placement and build up
+- Rubber dam placement
+- Postoperative suture removal
+- Placement of removable prostheses or orthodontic appliances
+- Oral impressions, fluoride treatments, oral radiographs
+- Orthodontic appliance adjustment
+- Shedding of primary teeth
+
+**Note:** restorative dentistry appears in both lists as printed; the recommended entry is for extensive work, the excluded entry for ordinary operative work.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a flowchart: cardiac risk, then procedure type, then oral ability and penicillin allergy, ending in the regimen. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Oral versus parenteral regimen
+
+| Feature | Oral | Parenteral |
+| --- | --- | --- |
+| Standard drug | Amoxicillin 2 g | Ampicillin 2 g |
+| Allergy | Clindamycin 600 mg | Clindamycin 600 mg IV |
+| Timing | 1 hour before | 30 to 60 minutes before |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a flowchart: cardiac risk, then procedure type, then oral ability and penicillin allergy, ending in the regimen.
+
+
+### High-Yield Viva Voce Pearls
+- Standard adult regimen? (Answer: Amoxicillin 2 g orally 1 hour before)
+- Child dose of amoxicillin? (Answer: 50 mg/kg)
+- Ampicillin IM/IV adult dose? (Answer: 2 g within 30 to 60 minutes before)
+- Clindamycin adult dose? (Answer: 600 mg)
+- Azithromycin adult dose? (Answer: 500 mg)
+- Cephalexin adult dose? (Answer: 2 g)
+- Two high risk conditions? (Answer: Prosthetic valve and previous endocarditis)
+- Is a pacemaker an indication? (Answer: No)
+- Is previous rheumatic fever alone an indication? (Answer: No)
+- Extraction needs prophylaxis? (Answer: Yes, in at risk patients)
+- Suture removal? (Answer: No)
+- Intraligamentary injection? (Answer: Yes)
+- Orthodontic brackets? (Answer: No, only initial band placement)
 
 
 ---
@@ -56736,6 +58609,7 @@ Draw in exam: the plasma sterilizer cycle and a comparison of ultrasonic and pla
 - Sutures (Ch 5): monofilament for contamination; 10-0 polyamide for microsurgery; interrupted bites 3 mm; mucosa out in 5-7 days (OMS Reference, p112-p119).
 - Asepsis (Ch 6): 121 C 15 psi 15 min; hot air 160 C 60-120 min; glass beads 220 C 10 s; glutaraldehyde 2% 6-10 h; fumigate with 40% formalin (OMS Reference, p127-p136).
 - Infection control (Ch 7): universal precautions for all; HIV needlestick 0.4%, HBV 6-30%; HBIg within 48 h; PEP 28 days; segregate waste by colour (OMS Reference, p147-p157).
+- Antimicrobials (Ch 8): course at least 4-5 days; amoxicillin 2 g 1 h before for endocarditis prophylaxis; acyclovir 200 mg 5 times a day; fluconazole for HIV candidiasis (OMS Reference, p162-p176).
 
 > [!TIP]
 > **Clinical Pearl:** Keep three number sets sharp: the nerve resting potential (-70 to -90 mV), the dose limits (4.4 or 7.0 mg/kg lignocaine; 0.2 or 0.04 mg epinephrine) and the injection depths (PSA 16 mm, Gow-Gates 25 mm, Vazirani-Akinosi 25-30 mm).
@@ -57509,6 +59383,21 @@ Draw in exam: the plasma sterilizer cycle and a comparison of ultrasonic and pla
 | Needlestick risk | HIV 0.4%, mucosa 0.04%, HBV 6-30% `[p155]` |
 | HBIg; protective titer | within 48 h; over 100 mU/mL `[p153]` |
 | Spill | 1% sodium hypochlorite 30 min `[p154]` |
+
+
+#### Antimicrobials (Ch 8): Doses
+
+| Drug | Dose as printed (`OMS Reference`) |
+|---|---|
+| Amoxicillin prophylaxis | **2 g** (child 50 mg/kg) 1 h before `[p176]` |
+| Clindamycin prophylaxis | 600 mg (child 20 mg/kg) `[p176]` |
+| Sulfadiazine | 3 g loading, 1 g 6 hourly `[p169]` |
+| Co-trimoxazole | 2 tablets 80/400 mg 12 hourly `[p170]` |
+| Acyclovir | 200 mg 5 times a day for 7 days `[p171]` |
+| Gentamycin | 3-7 mg/kg/day `[p171]` |
+| Vancomycin | 500 mg 6 hourly or 1 g 12 hourly `[p172]` |
+| Fluconazole | 50 mg daily 7-14 days `[p174]` |
+| Itraconazole | 100 mg daily 15 days `[p174]` |
 
 
 ### High-Yield Viva Voce Pearls
