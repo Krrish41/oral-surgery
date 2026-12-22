@@ -158,3 +158,11 @@ _sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)
 from content.inf_extras import INF_CHEAT_KEY_POINTS, INF_CHEAT_SECTIONS
 CHAPTERS[0]['key_points'].extend(INF_CHEAT_KEY_POINTS)
 CHAPTERS[0]['sections'].extend(INF_CHEAT_SECTIONS[k] for k in sorted(INF_CHEAT_SECTIONS))
+
+
+# --- Section 8: Preprosthetic Surgery (content/prepros_extras.py) ---
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from content.prepros_extras import PREPROS_CHEAT_KEY_POINTS, PREPROS_CHEAT_SECTIONS
+CHAPTERS[0]['key_points'].extend(PREPROS_CHEAT_KEY_POINTS)
+CHAPTERS[0]['sections'].extend(PREPROS_CHEAT_SECTIONS[k] for k in sorted(PREPROS_CHEAT_SECTIONS))

@@ -615,3 +615,11 @@ _sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)
 from content.inf_extras import INF_SCHEMATICS, INF_FLASHCARDS
 _SCHEMATICS.update(INF_SCHEMATICS)
 FLASHCARDS.update(INF_FLASHCARDS)
+
+
+# --- Section 8: Preprosthetic Surgery (content/prepros_extras.py) ---
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from content.prepros_extras import PREPROS_SCHEMATICS, PREPROS_FLASHCARDS
+_SCHEMATICS.update(PREPROS_SCHEMATICS)
+FLASHCARDS.update(PREPROS_FLASHCARDS)

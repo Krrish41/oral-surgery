@@ -67,33 +67,45 @@
 62. [Nonsurgical Management of Condylar Fractures](#trauma_ch35_nonsurgical_management_of_condylar_fractures) - *Maxillofacial Trauma*
 63. [Surgical Correction of Condylar Fractures: Indications, Approaches and Fixation by Wiring or Miniplates](#trauma_ch35_surgical_correction_of_condylar_fractures) - *Maxillofacial Trauma*
 64. [Malunion (Dysarthrosis, Meta-arthrosis) and Pseudoarthrosis of the Mandibular Condyle](#trauma_ch35_malunion_dysarthrosis_meta_arthrosis_pseudoarthrosis) - *Maxillofacial Trauma*
-65. [Etiology, Classification and Pathways of Odontogenic Infection: Abscess versus Cellulitis, Acute and Chronic Forms](#inf_ch42_etiology_classification_pathways_abscess_cellulitis) - *Orofacial Infections*
-66. [Microbiology of Odontogenic Infections and Antibiotic Therapy: Indications, Selection and Choice of Drug](#inf_ch42_microbiology_and_antibiotic_therapy_of_odontogenic_infection) - *Orofacial Infections*
-67. [Spread of Orofacial Infection: Routes, Lymph Nodes, Factors, Barriers and Anatomical Considerations](#inf_ch42_spread_of_orofacial_infection_lymph_nodes_barriers) - *Orofacial Infections*
-68. [Evaluation of the Patient with Orofacial Infection: History, Examination, Clinical Features and Imaging](#inf_ch42_evaluation_of_patient_with_orofacial_infection_imaging) - *Orofacial Infections*
-69. [Principles of Management of Acute Extensive Orofacial Infection: Airway, Admission, Drainage, Hilton's Method and Supportive Care](#inf_ch42_principles_of_management_incision_drainage_hiltons_method) - *Orofacial Infections*
-70. [Fascial Spaces of the Head and Neck: Organization of Cervical Fascia, Grodinsky and Holyoke Spaces and Classification of Spaces](#inf_ch42_fascial_spaces_cervical_fascia_classification) - *Orofacial Infections*
-71. [Primary Maxillary Spaces: Upper Lip, Canine Fossa, Palatal, Buccal and Infratemporal Space Infections](#inf_ch42_primary_maxillary_spaces_lip_canine_palatal_buccal_infratemporal) - *Orofacial Infections*
-72. [Primary Mandibular Spaces: Submental, Submandibular and Sublingual Space Infections](#inf_ch42_primary_mandibular_spaces_submental_submandibular_sublingual) - *Orofacial Infections*
-73. [Secondary Fascial Spaces: Temporal, Parotid, Masticatory and Submasseteric Space Infections](#inf_ch42_secondary_spaces_temporal_parotid_masticatory_submasseteric) - *Orofacial Infections*
-74. [Pterygomandibular, Lateral Pharyngeal, Retropharyngeal and Peritonsillar Spaces: Anatomy, Features and Drainage](#inf_ch42_pterygomandibular_lateral_pharyngeal_retropharyngeal_peritonsillar) - *Orofacial Infections*
-75. [Pericoronitis and Pericoronal Abscess: Definition, Etiology, Clinical Features and Spread](#inf_ch42_pericoronitis_pericoronal_abscess) - *Orofacial Infections*
-76. [Ludwig's Angina: Definition, Etiology, Pathology, Microbiology, Clinical Features, Spread and Fate](#inf_ch42_ludwigs_angina_definition_etiology_microbiology_clinical_features) - *Orofacial Infections*
-77. [Ludwig's Angina: Principles of Treatment, Airway Maintenance, Surgical Decompression, Antibiotics and Protocol](#inf_ch42_ludwigs_angina_principles_of_treatment_airway_drainage_antibiotics) - *Orofacial Infections*
-78. [Life-Threatening Complications: Carotid Sheath, Brain Abscess, Meningitis, Mediastinitis and Cavernous Sinus Thrombophlebitis](#inf_ch42_complications_carotid_sheath_brain_abscess_meningitis_mediastinitis_cavernous_sinus) - *Orofacial Infections*
-79. [Osteomyelitis of the Jaws: Definition, Predisposing Factors, Etiology, Pathogenesis, Blood Supply and Microbiology](#inf_ch43_osteomyelitis_definition_predisposing_pathogenesis_microbiology) - *Orofacial Infections*
-80. [Classification and Staging of Osteomyelitis: Hudson, Vibhagool and Cierny Systems](#inf_ch43_classification_and_staging_of_osteomyelitis) - *Orofacial Infections*
-81. [Acute Pyogenic Osteomyelitis: Microbiology, Etiology and Clinical Features](#inf_ch43_acute_pyogenic_osteomyelitis_etiology_clinical_features) - *Orofacial Infections*
-82. [Chronic Osteomyelitis: Clinical Features, Radiographic Findings and Imaging (CT, Radioisotope, PET)](#inf_ch43_chronic_osteomyelitis_radiographic_findings_and_imaging) - *Orofacial Infections*
-83. [Management of Osteomyelitis: Principles, Conservative Treatment, Antibiotic Regimens and Complications](#inf_ch43_diagnosis_conservative_management_antibiotic_regimens_complications) - *Orofacial Infections*
-84. [Hyperbaric Oxygen Therapy in Osteomyelitis and Osteoradionecrosis: Principle, Protocols, Contraindications and Complications](#inf_ch43_hyperbaric_oxygen_therapy_in_osteomyelitis_and_orn) - *Orofacial Infections*
-85. [Surgical Management of Osteomyelitis: Drainage, Debridement, Decortication, Sequestrectomy, Saucerization, Resection and Reconstruction](#inf_ch43_surgical_management_decortication_sequestrectomy_saucerization_resection) - *Orofacial Infections*
-86. [Infantile Osteomyelitis, Garre's Sclerosing Osteomyelitis and Chronic Sclerosing Osteomyelitis](#inf_ch43_infantile_garres_and_chronic_sclerosing_osteomyelitis) - *Orofacial Infections*
-87. [Actinomycotic Osteomyelitis of the Jaws: Definition, Types, Pathogenesis, Clinical Features, Diagnosis and Management](#inf_ch43_actinomycotic_osteomyelitis_of_the_jaws) - *Orofacial Infections*
-88. [Tuberculous Osteomyelitis of the Jaw Bones: Etiopathogenesis, Clinical Presentation and the Ten-Point Protocol](#inf_ch43_tuberculous_osteomyelitis_of_the_jaw_bones) - *Orofacial Infections*
-89. [Osteoradionecrosis of the Facial Bones: Radiation Effects, Definition, Incidence, Etiopathology, Clinical and Radiological Features](#inf_ch43_osteoradionecrosis_radiation_effects_definition_etiopathology_clinical_features) - *Orofacial Infections*
-90. [Osteoradionecrosis: Treatment, Marx Staging Protocol (Flowchart 43.1) and Prevention (Pre- and Postirradiation Dental Care)](#inf_ch43_osteoradionecrosis_treatment_staging_algorithm_and_prevention) - *Orofacial Infections*
-91. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+65. [Preprosthetic Surgery: Definition, Objectives, Ideal Denture Base, Examination and Treatment Planning](#prepros_ch36_definition_objectives_denture_base_examination) - *Preprosthetic Surgery*
+66. [Pathophysiology of Edentulous Bone Loss: Causes, Rate and Patterns of Residual Ridge Resorption](#prepros_ch36_edentulous_bone_loss_resorption_patterns) - *Preprosthetic Surgery*
+67. [Alveolectomy and Alveoloplasty: Simple, Intraseptal (Dean), Obwegeser Modification and Secondary](#prepros_ch36_alveolectomy_and_alveoloplasty) - *Preprosthetic Surgery*
+68. [Unfavorable Undercuts and Exostoses: Genial Tubercle, Mylohyoid Ridge, Palatal and Mandibular Tori](#prepros_ch36_genial_tubercle_mylohyoid_ridge_and_tori) - *Preprosthetic Surgery*
+69. [Maxillary Tuberosity Reduction and Soft Tissue Surgery: Flabby Ridge, Denture Hyperplasia, Epulis Fissurata, Papillary Hyperplasia](#prepros_ch36_tuberosity_reduction_and_soft_tissue_surgery) - *Preprosthetic Surgery*
+70. [Frenectomy: Maxillary Labial and Lingual Frenum (Ankyloglossia), Techniques and Complications](#prepros_ch36_frenectomy_labial_and_lingual) - *Preprosthetic Surgery*
+71. [Ridge Extension: Vestibuloplasty of the Labial and Buccal Vestibule (Submucosal, Pocket Inlay, Kazanjian, Godwin, Clark, Obwegeser)](#prepros_ch36_vestibuloplasty_labial_buccal_techniques) - *Preprosthetic Surgery*
+72. [Lingual Vestibuloplasty (Floor of Mouth Lowering): Trauner, Caldwell and Obwegeser Techniques](#prepros_ch36_lingual_vestibuloplasty_floor_of_mouth_lowering) - *Preprosthetic Surgery*
+73. [Ridge Augmentation: Aims, Materials, Superior and Inferior Border, Interpositional, Onlay, Visor and Pedicled Osteotomy](#prepros_ch36_ridge_augmentation_mandibular_and_maxillary) - *Preprosthetic Surgery*
+74. [Sinus Lift, Augmentation with Orthognathic Surgery and Posterior Maxillary Segmental Osteotomy](#prepros_ch36_sinus_lift_orthognathic_augmentation_pmso) - *Preprosthetic Surgery*
+75. [Distraction Osteogenesis for Preprosthetic Purpose and Piezosurgical Ridge Splitting](#prepros_ch36_distraction_osteogenesis_and_ridge_split) - *Preprosthetic Surgery*
+76. [Mental Nerve Transposition and Repositioning of the Inferior Alveolar Nerve](#prepros_ch36_mental_nerve_and_inferior_alveolar_nerve_repositioning) - *Preprosthetic Surgery*
+77. [Etiology, Classification and Pathways of Odontogenic Infection: Abscess versus Cellulitis, Acute and Chronic Forms](#inf_ch42_etiology_classification_pathways_abscess_cellulitis) - *Orofacial Infections*
+78. [Microbiology of Odontogenic Infections and Antibiotic Therapy: Indications, Selection and Choice of Drug](#inf_ch42_microbiology_and_antibiotic_therapy_of_odontogenic_infection) - *Orofacial Infections*
+79. [Spread of Orofacial Infection: Routes, Lymph Nodes, Factors, Barriers and Anatomical Considerations](#inf_ch42_spread_of_orofacial_infection_lymph_nodes_barriers) - *Orofacial Infections*
+80. [Evaluation of the Patient with Orofacial Infection: History, Examination, Clinical Features and Imaging](#inf_ch42_evaluation_of_patient_with_orofacial_infection_imaging) - *Orofacial Infections*
+81. [Principles of Management of Acute Extensive Orofacial Infection: Airway, Admission, Drainage, Hilton's Method and Supportive Care](#inf_ch42_principles_of_management_incision_drainage_hiltons_method) - *Orofacial Infections*
+82. [Fascial Spaces of the Head and Neck: Organization of Cervical Fascia, Grodinsky and Holyoke Spaces and Classification of Spaces](#inf_ch42_fascial_spaces_cervical_fascia_classification) - *Orofacial Infections*
+83. [Primary Maxillary Spaces: Upper Lip, Canine Fossa, Palatal, Buccal and Infratemporal Space Infections](#inf_ch42_primary_maxillary_spaces_lip_canine_palatal_buccal_infratemporal) - *Orofacial Infections*
+84. [Primary Mandibular Spaces: Submental, Submandibular and Sublingual Space Infections](#inf_ch42_primary_mandibular_spaces_submental_submandibular_sublingual) - *Orofacial Infections*
+85. [Secondary Fascial Spaces: Temporal, Parotid, Masticatory and Submasseteric Space Infections](#inf_ch42_secondary_spaces_temporal_parotid_masticatory_submasseteric) - *Orofacial Infections*
+86. [Pterygomandibular, Lateral Pharyngeal, Retropharyngeal and Peritonsillar Spaces: Anatomy, Features and Drainage](#inf_ch42_pterygomandibular_lateral_pharyngeal_retropharyngeal_peritonsillar) - *Orofacial Infections*
+87. [Pericoronitis and Pericoronal Abscess: Definition, Etiology, Clinical Features and Spread](#inf_ch42_pericoronitis_pericoronal_abscess) - *Orofacial Infections*
+88. [Ludwig's Angina: Definition, Etiology, Pathology, Microbiology, Clinical Features, Spread and Fate](#inf_ch42_ludwigs_angina_definition_etiology_microbiology_clinical_features) - *Orofacial Infections*
+89. [Ludwig's Angina: Principles of Treatment, Airway Maintenance, Surgical Decompression, Antibiotics and Protocol](#inf_ch42_ludwigs_angina_principles_of_treatment_airway_drainage_antibiotics) - *Orofacial Infections*
+90. [Life-Threatening Complications: Carotid Sheath, Brain Abscess, Meningitis, Mediastinitis and Cavernous Sinus Thrombophlebitis](#inf_ch42_complications_carotid_sheath_brain_abscess_meningitis_mediastinitis_cavernous_sinus) - *Orofacial Infections*
+91. [Osteomyelitis of the Jaws: Definition, Predisposing Factors, Etiology, Pathogenesis, Blood Supply and Microbiology](#inf_ch43_osteomyelitis_definition_predisposing_pathogenesis_microbiology) - *Orofacial Infections*
+92. [Classification and Staging of Osteomyelitis: Hudson, Vibhagool and Cierny Systems](#inf_ch43_classification_and_staging_of_osteomyelitis) - *Orofacial Infections*
+93. [Acute Pyogenic Osteomyelitis: Microbiology, Etiology and Clinical Features](#inf_ch43_acute_pyogenic_osteomyelitis_etiology_clinical_features) - *Orofacial Infections*
+94. [Chronic Osteomyelitis: Clinical Features, Radiographic Findings and Imaging (CT, Radioisotope, PET)](#inf_ch43_chronic_osteomyelitis_radiographic_findings_and_imaging) - *Orofacial Infections*
+95. [Management of Osteomyelitis: Principles, Conservative Treatment, Antibiotic Regimens and Complications](#inf_ch43_diagnosis_conservative_management_antibiotic_regimens_complications) - *Orofacial Infections*
+96. [Hyperbaric Oxygen Therapy in Osteomyelitis and Osteoradionecrosis: Principle, Protocols, Contraindications and Complications](#inf_ch43_hyperbaric_oxygen_therapy_in_osteomyelitis_and_orn) - *Orofacial Infections*
+97. [Surgical Management of Osteomyelitis: Drainage, Debridement, Decortication, Sequestrectomy, Saucerization, Resection and Reconstruction](#inf_ch43_surgical_management_decortication_sequestrectomy_saucerization_resection) - *Orofacial Infections*
+98. [Infantile Osteomyelitis, Garre's Sclerosing Osteomyelitis and Chronic Sclerosing Osteomyelitis](#inf_ch43_infantile_garres_and_chronic_sclerosing_osteomyelitis) - *Orofacial Infections*
+99. [Actinomycotic Osteomyelitis of the Jaws: Definition, Types, Pathogenesis, Clinical Features, Diagnosis and Management](#inf_ch43_actinomycotic_osteomyelitis_of_the_jaws) - *Orofacial Infections*
+100. [Tuberculous Osteomyelitis of the Jaw Bones: Etiopathogenesis, Clinical Presentation and the Ten-Point Protocol](#inf_ch43_tuberculous_osteomyelitis_of_the_jaw_bones) - *Orofacial Infections*
+101. [Osteoradionecrosis of the Facial Bones: Radiation Effects, Definition, Incidence, Etiopathology, Clinical and Radiological Features](#inf_ch43_osteoradionecrosis_radiation_effects_definition_etiopathology_clinical_features) - *Orofacial Infections*
+102. [Osteoradionecrosis: Treatment, Marx Staging Protocol (Flowchart 43.1) and Prevention (Pre- and Postirradiation Dental Care)](#inf_ch43_osteoradionecrosis_treatment_staging_algorithm_and_prevention) - *Orofacial Infections*
+103. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -12378,6 +12390,1736 @@ Draw in exam: three small joint sketches labelled dysarthrosis (deformed nonarti
 
 ---
 
+<a id='prepros_ch36_definition_objectives_denture_base_examination'></a>
+## Preprosthetic Surgery: Definition, Objectives, Ideal Denture Base, Examination and Treatment Planning
+**Category:** Preprosthetic Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Preprosthetic surgery is carried out to reform or redesign soft and hard tissues by eliminating biological hindrances so that a comfortable and stable prosthesis can be received (OMS Reference, p621).
+- Objective: a better anatomic environment and proper supporting structures for denture construction, with maximum preservation of hard and soft tissue; planning should start before extraction whenever possible (p621).
+- Ideal ridge: broad U-shaped bone with parallel cortices, firm keratinized mucosa, no undercuts, sharp ridges, scar bands, high attachments, redundancies or pathology, and correct jaw relation in all three planes (p623).
+- Radiology: orthopantograph and lateral cephalogram; CT, dental CT or CBCT in difficult cases; diagnostic models mounted on an articulator at proper vertical dimension (p625).
+- Procedures are basic (LA, day care) or advanced (hospitalization, GA), and aim at ridge correction, ridge extension or ridge augmentation (p625).
+
+> [!TIP]
+> **Clinical Pearl:** Examine the ridge before you plan the knife: bone height and contour, quality of the covering mucosa, muscle and frenal attachments, pathology and the three-plane jaw relation decide whether the patient needs correction, extension or augmentation.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Define preprosthetic surgery. Give its objectives and aims and describe the examination and treatment planning of a patient needing it.
+2. **[Predicted]** Classify preprosthetic surgical procedures. What are the characteristics of an ideal denture base area?
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Aims of preprosthetic surgery.
+2. **[Predicted]** Ideal denture base area.
+3. **[Predicted]** Denture base areas of concern.
+4. **[Predicted]** Facial esthetic examination before preprosthetic surgery.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Define oral prosthetics.
+2. **[Predicted]** Name the denture base areas of concern in the mandible.
+3. **[Predicted]** Which radiographs are needed?
+4. **[Predicted]** Basic versus advanced procedures?
+
+
+#### 2. Introduction and Definitions
+
+(`OMS Reference` [p621])
+
+Since the end of World War II, better materials, more accurate processing and a better understanding of oral physiology have increased the successful use of prosthetic appliances in edentulous patients.
+
+> **Oral and maxillofacial prosthetics:** "By definition oral "prosthetics" is the replacement of missing teeth (lost or congenitally absent) and contiguous oral and maxillofacial tissues, with artificial substitute." (`OMS Reference` [p621])
+
+The principles of **form and function** guide prosthodontics towards the most natural cosmetic and functional result. A significant number of patients can never use dentures effectively because of **bone atrophy, soft tissue hypertrophy or localized soft and hard tissue problems** (or all of them) that have progressed beyond prosthetic accommodation. Frenal attachments, exostoses and tori cause no trouble while teeth are present, but after tooth loss they hinder denture stability and reduce masticatory function.
+
+> **Preprosthetic surgery** "is carried out to reform/redesign soft/hard tissues, by eliminating biological hinderances to receive comfortable and stable prosthesis." (`OMS Reference` [p621])
+
+It reforms the denture bearing area to create an oral environment that supports a functional and esthetically acceptable appliance, and modifies ridge anatomy to aid retention of conventional dentures. Since intraosseous implants became available, additional procedures are also done to receive implants.
+
+
+#### 3. Objective and Aims
+
+(`OMS Reference` [p621])
+
+**Objective:** "to provide a better anatomic environment and to create proper supporting structures for denture construction." The ultimate goal is **rehabilitation:** restoration of the best possible masticatory function with restoration or improvement of dental and facial esthetics. **Maximum preservation of hard and soft tissues of the denture base** is of utmost importance, and planning should start much before extraction whenever possible.
+
+**Aims**
+
+- Conserve oral structures to provide tissue to withstand masticatory forces and achieve functional esthetics.
+- Provide an optimum ridge in height, width and contour (adequate bone support).
+- Provide adequate soft tissue support: a correct/optimum vestibular depth.
+- Eliminate pre-existing bony deformities: tori, prominent mylohyoid ridge, genial tubercle.
+- Correct the maxillary and mandibular ridge relationship.
+- Eliminate pre-existing soft tissue deformities: epulis, flabby ridges, hyperplastic tissues.
+- Relocate frenal and muscle attachments.
+- Relocate the mental nerve.
+- Lateralize the inferior alveolar nerve.
+
+
+#### 4. Denture Base Areas of Concern and the Ideal Ridge
+
+(`OMS Reference` [p622-p623])
+
+| Jaw | Areas of concern |
+|---|---|
+| **Maxilla** | Alveolar ridge, labial and buccal vestibular area, palatal vault, frenal/muscle attachments, tuberosity area, level of the floor of the maxillary sinus and nasal floor |
+| **Mandible** | Alveolar ridge, labial, buccal and lingual vestibules, retromolar area, mylohyoid ridge, frenal/muscle attachments, level of genial tubercles, level of mental/inferior alveolar nerve |
+
+**Characteristics of an ideal denture base area** (both ridges) `[p623]`
+
+- **Adequate bone support:** broad **U-shaped** alveolar ridge with buccal and lingual/palatal cortices as parallel as possible.
+- **Adequate firm soft tissue coverage:** keratinized firm mucosa of uniform thickness; supple firm/compressible tissue without irregularities is necessary for maximum peripheral seal.
+- No bony or soft tissue undercuts or protuberances.
+- No sharp ridges.
+- No peripheral fibrous bands (scars) preventing proper seating.
+- No high muscle or frenal attachments at the crest to dislodge the denture.
+- No soft tissue redundancies or hypertrophies on ridges or in sulci.
+- No intraoral or extraoral pathology.
+- Proper maxillary to mandibular ridge relationship in all three planes: **anteroposterior, vertical and transverse.**
+
+
+#### 5. Treatment Planning, History and Psychological Assessment
+
+(`OMS Reference` [p623-p624])
+
+Planning needs coordination between the **prosthodontist and the oral and maxillofacial surgeon**, who discuss the requirements for function and esthetics. It includes a thorough **medical, surgical and dental history**, medical and dental clinical examination, radiographs and, where indicated, dental casts.
+
+- Most patients are **elderly:** record a thorough medical history, earlier surgical, medical and hospitalization history, vital signs, general functional capacity and psychological status.
+- **Long-term medications** may interfere with the surgical plan; temporary modification or withdrawal may be needed. Many drugs cause **xerostomia:** caries and periodontal problems in the partially edentulous, and burning sensation with full dentures from loss of salivary lubrication.
+- **Psychological make up:** know the patient's expectations, willingness and acceptance of a full denture. An unwilling, uncooperative patient is problematic; **cooperation, will power and motivation are mandatory** for success.
+- Assess attitude to **oral hygiene** (partial denture, crown and bridge, full denture or implant prosthesis); a patient willing to learn helps the choice of appliance. Know parafunctional and food/eating habits.
+
+
+#### 6. Clinical and Radiological Examination
+
+(`OMS Reference` [p624-p625])
+
+**Facial esthetic examination** (note the degree of each): unsupported upper lip; poor vermilion show; loss of or decreased nasolabial fold; poor/obtuse nasolabial angle with poor projection; excessive lower lip show.
+
+**Intraoral examination** (inspection and palpation of both ridges and the whole oral cavity including the posterior pharynx):
+
+- Ridge form: amount and contour of bone.
+- Quality and quantity of soft tissue over denture bearing areas (vestibular depth and area).
+- Frenal/muscle attachments in relation to the crest.
+- Soft tissue and bony pathology.
+- Maxillary to mandibular arch relationship in all three planes.
+
+**Systematic evaluation of ridge and supporting tissue:** ridge form and contour; height and width; flabby or mobile tissue; gross irregularities; exostosis, undercuts, prominences, tori, sharp mylohyoid ridge with severe resorption of external oblique ridge; depth and soft tissue of buccal, labial and lingual vestibules; palatal vault; tuberosity (undercuts, hyperplastic or flabby tissue; excess height or width, fibrous or bony, can impair arch space); interarch relationship; adequate post-tuberosity notching.
+
+**Supporting soft tissue** `[p624-p625]`: amount of keratinized tissue firmly attached to bone (versus tissue unsupported by bone, poorly keratinized or freely movable); inflammation, scars, ulcers, hyperplasia from ill-fitting dentures; frenal attachments (a high maxillary labial frenum needs excessive notching and can be unesthetic with a high smile line; high mandibular lingual frena may affect removable partial denture design); buccal and lingual vestibular depth; on the lingual side the **mylohyoid and genioglossus** attachments; **tongue size and movement** (denture stability).
+
+**Radiological evaluation** `[p625]`: orthopantograph (panoramic) and lateral cephalogram; in difficult cases CT, dental CT or CBCT, and 3D CT if cost permits. Look for bony lesions, impacted teeth, cysts, tumors, root pieces; trabecular pattern; distance of neurovascular bundle from the crest; level of mental foramen; size and pneumatization of the maxillary sinus.
+
+**Diagnostic models:** mounted on an articulator at the proper vertical dimension and studied.
+
+
+#### 7. Classification of Preprosthetic Procedures
+
+(`OMS Reference` [p625])
+
+Procedures are (1) **basic procedures**, done under LA as day care, and (2) **advanced surgery procedures**, needing hospitalization and general anesthesia. They are carried out for **alveolar ridge correction, ridge extension and ridge augmentation.**
+
+**Table 36.3: Alveolar ridge correction** `[p625]`
+
+| Bony surgeries | Soft tissue surgeries |
+|---|---|
+| Labial alveolectomy | Removal of redundant crestal flabby soft tissue |
+| Primary alveoloplasty | Frenectomy: labial and lingual |
+| Secondary alveoloplasty | Excision of epulis fissuratum and palatal papillary hyperplasia, denture hyperplasia |
+| Excision of tori: mandibular, palatal | |
+| Reduction of genial tubercle | |
+| Reduction of mylohyoid ridge | |
+| Maxillary tuberosity reduction and exostosis removal | |
+| Removal of undercuts in maxilla/mandible | |
+
+
+#### 8. Points to Remember (textbook list)
+
+(`OMS Reference` [p654])
+
+Objective of preprosthetic surgery; preprosthetic surgical procedures; alveolar ridge correction; ridge extension procedure; ridge augmentation procedures; soft tissue correction surgeries; sinus lift/grafting; distraction osteogenesis for preprosthetic purpose; ridge split before implant placement; mental/inferior alveolar nerve transposition.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a flow chart of preprosthetic surgery: ridge correction (bony and soft tissue), ridge extension (vestibuloplasty) and ridge augmentation, with the ideal U-shaped ridge in cross-section. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Basic versus Advanced Preprosthetic Procedures
+
+| Feature | Basic | Advanced |
+| --- | --- | --- |
+| Anesthesia | Local anesthesia | General anesthesia |
+| Setting | Day care | Hospitalization |
+| Source | OMS Reference [p625] |  |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a flow chart of preprosthetic surgery: ridge correction (bony and soft tissue), ridge extension (vestibuloplasty) and ridge augmentation, with the ideal U-shaped ridge in cross-section.
+
+
+### High-Yield Viva Voce Pearls
+- Define preprosthetic surgery. (Answer: Surgery to reform or redesign soft and hard tissues by eliminating biological hindrances, to receive a comfortable and stable prosthesis. [p621])
+- Define oral prosthetics. (Answer: Replacement of missing teeth and contiguous oral and maxillofacial tissues with artificial substitute. [p621])
+- What is the objective of preprosthetic surgery? (Answer: A better anatomic environment and proper supporting structures for denture construction. [p621])
+- When should planning begin? (Answer: Much before extraction of teeth, whenever possible. [p621])
+- Name the maxillary denture base areas of concern. (Answer: Ridge, labial and buccal vestibule, palatal vault, attachments, tuberosity, sinus and nasal floor levels. [p622])
+- Which ridge shape is ideal? (Answer: Broad U-shaped with parallel cortices. [p623])
+- Why is compressible firm mucosa needed? (Answer: For maximum peripheral seal. [p623])
+- Name five facial esthetic findings. (Answer: Unsupported upper lip, poor vermilion show, loss of nasolabial fold, obtuse nasolabial angle, excessive lower lip show. [p624])
+- Why do drugs causing xerostomia matter? (Answer: Caries and periodontal problems in partial dentition; burning sensation under full dentures. [p624])
+- Which lingual attachments are checked? (Answer: Mylohyoid and genioglossus. [p625])
+- Which radiographs are routine? (Answer: Orthopantograph and lateral cephalogram; CBCT or CT in difficult cases. [p625])
+- How are diagnostic models studied? (Answer: Mounted on an articulator at proper vertical dimension. [p625])
+- Name the three purposes of procedures. (Answer: Ridge correction, ridge extension, ridge augmentation. [p625])
+
+
+---
+
+<a id='prepros_ch36_edentulous_bone_loss_resorption_patterns'></a>
+## Pathophysiology of Edentulous Bone Loss: Causes, Rate and Patterns of Residual Ridge Resorption
+**Category:** Preprosthetic Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- Alveolar atrophy is the regression of the tooth-supporting crescent-shaped osseous part of the jaws after loss of teeth (OMS Reference, p622).
+- Causes of bone loss: physiologic, environmental, pathologic or a combination; metabolic factors, ageing, trauma, periodontal disease, combination problems, disuse and long-term denture wear (p622).
+- Tallgren (1972): most loss in the first year of denture wearing (10 times later years); EBL up to 1 mm per year, greatest in 12 to 18 months; mandible loses 4 times more than maxilla (p622).
+- Maxilla resorbs upward and inward (width reduces); mandible resorbs downward and outward with rapid flattening of the ridge (p623).
+- Mercier (1995): Type I minor remodelling; Type II knife-edged; Type III basal bone ridge; Type IV basal bone resorption with pencil-thin flat jaw (p623).
+
+> [!TIP]
+> **Clinical Pearl:** Compressive denture forces resorb bone and tension forces deposit it; an ill-fitting denture therefore accelerates the very atrophy that made it ill-fitting.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the causes, rate and patterns of residual alveolar ridge resorption and their prosthetic significance.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Alveolar atrophy.
+2. **[Predicted]** Mercier's classification of ridge resorption.
+3. **[Predicted]** Osteoporosis versus osteomalacia in jaw bone loss.
+4. **[Predicted]** Patterns of resorption of maxilla and mandible.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What did Tallgren find?
+2. **[Predicted]** How much more does the mandible resorb?
+3. **[Predicted]** What does the rate of resorption depend on?
+
+
+#### 2. Definition and Causes of Bone Loss
+
+(`OMS Reference` [p622])
+
+Complete denture retention and stability depend on well adapted fit, hydrostatic pressure/peripheral seal and the contour, height and width of the alveolar process. Progressive bone loss harms stability, retention and serviceability.
+
+> **Alveolar atrophy:** "It is the regression of the teeth supporting crescent-shaped osseous part of the upper and lower jaw, after the loss of teeth." (`OMS Reference` [p622])
+
+**Causes:** physiologic, environmental, pathologic, or a combination.
+
+- **Metabolic factors:** Table 36.1 below.
+- **Ageing:** continuous pneumatization of the maxillary sinus in the posterior maxilla; continuous resorption of the ridges after extractions.
+- **Trauma:** during extraction or otherwise; affects the dentoalveolar process and overlying tissue.
+- **Periodontal disease:** generalized, irregular bone loss; usually more vertical than horizontal (roots maintain width).
+- **Combination problems:** upper full denture against natural lower dentition causes pressure resorption of the upper ridge, vertical and horizontal, especially anteriorly.
+- **Disuse atrophy:** of less importance than loss in denture wearers.
+- **Long-term denture usage:** **tension forces cause bone apposition** and **compressive forces cause resorption**; they act on the edentulous jaw until a balance is met.
+
+**Table 36.1: Metabolic factors of bone loss** `[p622]`
+
+| Osteoporosis | Osteomalacia (calcium/vitamin D deficiency) |
+|---|---|
+| Loss of bone mass, with thinning of cortex and volume loss of cancellous bone | Loss of bone volume |
+| Ratio of organic to mineral matrix is normal | Increased ratio of unmineralized organic matrix (osteoid) to mineralized matrix |
+| Senile and postmenopausal osteoporosis, hyperparathyroidism, Cushing's syndrome | Vitamin D deficiency, renal osteodystrophy, secondary hyperparathyroidism, malnutrition |
+
+
+#### 3. Rate of Resorption
+
+(`OMS Reference` [p622])
+
+The rate of resorption of residual alveolar ridges depends on:
+
+- size, shape and density of the ridge;
+- cellular activity of osteoblasts and osteoclasts;
+- duration, frequency and direction of previous occlusal forces;
+- forces generated by the present prosthesis;
+- the patient's resistance to these forces.
+
+Denture forces on the bearing areas are **compressive**, resulting in resorption; **ill-fitting dentures give excessive compressive forces.**
+
+
+#### 4. Patterns of Bone Loss
+
+(`OMS Reference` [p622-p623]; Fig. 36.1)
+
+**Tallgren (1972):** most bone loss occurs in the **first year of denture wearing**, **10 times** greater than in following years (probably a period of reaching equilibrium). Edentulous bone loss (EBL) is **up to 1 mm/year**, greatest within **12 to 18 months** after extraction, and **4 times more in the mandible than the maxilla** (the maxilla spreads compressive forces over a wider area). The direction of resorption differs between the jaws.
+
+| Maxilla | Mandible |
+|---|---|
+| Resorbs on the **buccal and inferior** portion of the ridge; loss is **upward and inward** | Resorbs **downwards and outwards**, rapid flattening of the ridge |
+| Anterior: less horizontal loss; posterior drift of the anterior crest is seen more than in the edentulous mandible (as printed) | Starts on the alveolar part; faster in labial and buccal parts |
+| Posterior: inward drift of the posterior crest; width reduced | Rest of the basal bone remains unchanged |
+| Palatal vault depth decreases; very thin bone may remain between sinus floor and nasal cavity | |
+
+- Extractions done at different times with long gaps give an **irregular ridge.**
+- **Skeletal morphology:** long faces have more alveolar height than short faces; **short face patients have greater biting force** and so more bone loss. Pre-existing skeletal deformity disturbs the ridge relationship.
+
+
+#### 5. Mercier Classification (1995)
+
+(`OMS Reference` [p623])
+
+**Table 36.2: Resorptive pattern of the edentulous ridge**
+
+| Stage | Ridge change | Type |
+|---|---|---|
+| 1 | Ridge wide enough at its crest to accommodate the recently extracted teeth | **Type I:** minor ridge modelling; adequate height and width |
+| 2 | Ridge becomes thin and pointed | **Type II:** sharp atrophic knife-edged residual ridge, deficient in height and width |
+| 3 | Pointed ridge flattens to the level of the basal bone | **Type III:** basal bone ridge; concave form in posterior mandible, sharp bony ridge with flabby mobile soft tissue in maxilla |
+| 4 | Flattened ridge becomes concave as basal bone resorbs | **Type IV:** basal bone resorption; pencil-thin flat mandible/maxilla |
+
+
+#### Must-Draw Diagram
+
+Draw in exam: coronal or sagittal sections showing Mercier Types I to IV, with arrows for the upward-inward maxillary and downward-outward mandibular resorption. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Maxillary versus Mandibular Resorption
+
+| Feature | Maxilla | Mandible |
+| --- | --- | --- |
+| Direction | Upward and inward | Downward and outward |
+| Relative amount (Tallgren) | 1 | 4 times more |
+| Surface | Buccal and inferior | Labial and buccal of alveolar part |
+| Source | OMS Reference [p622-p623] |  |
+
+
+##### Osteoporosis versus Osteomalacia (Table 36.1)
+
+| Feature | Osteoporosis | Osteomalacia |
+| --- | --- | --- |
+| Matrix to mineral ratio | Normal | Increased osteoid |
+| Causes | Senile, postmenopausal, hyperparathyroidism, Cushing's | Vitamin D deficiency, renal osteodystrophy, secondary hyperparathyroidism, malnutrition |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** coronal or sagittal sections showing Mercier Types I to IV, with arrows for the upward-inward maxillary and downward-outward mandibular resorption.
+
+
+### High-Yield Viva Voce Pearls
+- Define alveolar atrophy. (Answer: Regression of the tooth-supporting crescent-shaped bone of the jaws after loss of teeth. [p622])
+- Name the causes of bone loss. (Answer: Physiologic, environmental, pathologic or a combination. [p622])
+- Which forces deposit bone? (Answer: Tension forces; compressive forces resorb it. [p622])
+- Which pattern does periodontal bone loss show? (Answer: Irregular, more vertical than horizontal. [p622])
+- What is the combination problem? (Answer: Upper full denture against natural lower teeth causing resorption of the upper ridge. [p622])
+- Give Tallgren's first-year figure. (Answer: Loss is 10 times that of following years. [p622])
+- Yearly edentulous bone loss? (Answer: Up to 1 mm, greatest within 12 to 18 months of extraction. [p622])
+- Why does the maxilla resorb less? (Answer: It distributes compressive forces over a wider area. [p622])
+- Direction of maxillary resorption? (Answer: Upward and inward; width reduces. [p623])
+- Direction of mandibular resorption? (Answer: Downward and outward. [p623])
+- Which face type loses more bone? (Answer: Short face, because of greater biting force. [p623])
+- What is Mercier Type II? (Answer: Sharp atrophic knife-edged ridge. [p623])
+- What is Mercier Type IV? (Answer: Basal bone resorption with pencil-thin flat jaw. [p623])
+
+
+---
+
+<a id='prepros_ch36_alveolectomy_and_alveoloplasty'></a>
+## Alveolectomy and Alveoloplasty: Simple, Intraseptal (Dean), Obwegeser Modification and Secondary
+**Category:** Preprosthetic Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Alveolectomy is the surgical removal or trimming of the alveolar process; alveoloplasty is surgical recontouring of the alveolar process (OMS Reference, p625).
+- Primary alveoloplasty is done at the time of single or multiple extractions; conservation is the key; digital compression after extraction is simple compression alveoloplasty (p626).
+- Dean's intraseptal alveoloplasty: maxilla (anterior), reduces gross overjet, no flap, removes intraseptal bone and greensticks the labial cortex palatally with periosteum attached (p626-p628).
+- Obwegeser's modification (1966) repositions both labial and palatal cortices for a gross overjet (p628).
+- In severe periodontitis do alveoloplasty 4 to 6 weeks after multiple extractions (p626).
+
+> [!TIP]
+> **Clinical Pearl:** Remember that cancellous bone resorbs faster than compact bone and that every millimetre trimmed is lost denture support: trim the minimum and keep the periosteum attached wherever the technique allows.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Define alveoloplasty. Describe the various techniques of alveoloplasty.
+2. **[Predicted]** Describe Dean's intraseptal alveoloplasty with its indications, steps and advantages.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Alveolectomy.
+2. **[Predicted]** Simple compression alveoloplasty.
+3. **[Predicted]** Obwegeser's modification of intraseptal alveoloplasty.
+4. **[Predicted]** Alveoloplasty after postextraction healing.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Define alveolectomy.
+2. **[Predicted]** Which jaw is Dean's technique used in?
+3. **[Predicted]** When is alveoloplasty delayed?
+
+
+#### 2. Definitions
+
+(`OMS Reference` [p625-p626])
+
+> **Alveolectomy:** "Surgical removal or trimming of the alveolar process is termed as alveolectomy." (`OMS Reference` [p625])
+
+> **Alveoloplasty:** "Alveoloplasty refers to surgical recontouring of the alveolar process." (`OMS Reference` [p625])
+
+**Alveolectomy (labial):** after extraction, sharp margins at the interdental, interseptal or labiobuccal crest are trimmed with a rongeur or round bur and smoothed with a bone file, judiciously and minimally; **too much bone loss gives a poor denture base** (Figs 36.2A to E).
+
+**Aim of alveoloplasty:** take care of bony projections, sharp crestal bone or undercuts, and recontour the ridge for the best tissue contour for denture support while keeping as much bone and soft tissue as possible (broad ridges give maximum distribution of masticatory load). **Cancellous bone resorbs faster than compact bone.**
+
+
+#### 3. Primary (Simple) Alveoloplasty
+
+(`OMS Reference` [p626]; Figs 36.3A, B)
+
+**Primary alveoloplasty is always done at the time of single or multiple extractions.** Conservation is the key. Minimum resorption occurs if, after simple extraction, **digital compression of the alveolar cortices** is done immediately: **simple compression alveoloplasty.**
+
+**Multiple adjacent extractions** (no other bony irregularity):
+
+1. Extract the teeth.
+2. Compress buccal and lingual plates with firm digital pressure.
+3. Reposition the gingiva and palpate the whole ridge for sharp spicules or undercuts.
+4. Trim with rongeur and smooth edges with a bone file.
+5. Trim excess redundant tissue with surgical scissors and place interrupted sutures.
+
+- Undercuts can be removed by raising a **mucoperiosteal flap** and reducing the buccal cortex with rongeurs or a rotary bur.
+- In **severe periodontitis**, alveoloplasty is done **4 to 6 weeks after** multiple extractions.
+
+
+#### 4. Intraseptal (Dean's) Alveoloplasty
+
+(`OMS Reference` [p626-p628]; Figs 36.4A to G)
+
+**Features and indications**
+
+- Used in the **maxilla only** (mainly anterior); usually to reduce **gross maxillary overjet.**
+- Reduces the volume of cancellous bone while keeping the stress bearing cortical bone intact.
+- **No mucoperiosteal flap**; done immediately after extraction of anterior teeth (or early postextraction).
+- Keeps periosteal attachment to the labial plate (less resorption, better remodelling).
+- Reduces a buccal undercut or labial prominence without significantly reducing ridge height; **less resorption than buccal reduction; best long-term results.**
+- Indicated when bone height is adequate but a buccal undercut is present on the maxillary ridge.
+- Two steps: (1) removal of intraseptal bone, (2) repositioning of the labial cortex. An immediate denture can be planned.
+
+**Procedure**
+
+1. Atraumatic extraction, sparing the labial cortex.
+2. Cut the interdental septal bone canine to canine with a straight fissure bur or rongeur.
+3. With the same bur make **vertical cuts only in the labial cortex** at the distal end of both canine sockets, without perforating labial mucosa.
+4. With periosteal elevator/osteotome at the base of the canine sockets, **fracture the labial cortex** (greenstick fracture, attached to labial mucosa).
+5. Compress the fractured cortex palatally with digital pressure so labial and palatal plates approximate.
+6. File sharp margins at the new crest.
+7. Interrupted or continuous suturing; prefabricated splint may be placed (Fig. 36.4G).
+
+
+#### 5. Obwegeser's Modification (1966)
+
+(`OMS Reference` [p628]; Figs 36.5A to G)
+
+**Repositioning of both labial and palatal cortices**, used when maxillary overjet is gross and compression of the labial cortex alone is not enough.
+
+1. After cutting the intraseptal bone, widen the socket base with an **inverted cone vulcanite bur.**
+2. With a small disk or bur make **horizontal cuts** at the base of the sockets in labial and palatal cortices.
+3. With a straight fissure bur make **vertical cuts** bilaterally in both cortices distal to the canine sockets.
+4. Compress both cortices together with digital pressure and suture.
+
+**Immediate denture:** make it in **clear acrylic** as a template for pressure points; trim blanching areas before suturing and check that the denture does not rock.
+
+
+#### 6. Alveoloplasty after Postextraction Healing (Secondary)
+
+(`OMS Reference` [p628])
+
+Teeth extracted at different times leave an irregular ridge, knife-edged or with painful spicules.
+
+1. Crestal incision; reflect the mucoperiosteal flap carefully (sharp points make separation difficult; sideways separation with a periosteal elevator helps); releasing incisions if needed.
+2. Trim sharp areas or large undercuts with rongeur or round bur.
+3. Suture.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: Dean's alveoloplasty in steps: extraction sockets, septal bone removal canine to canine, distal vertical labial cuts, greenstick fracture and compression, sutures. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Dean's Technique versus Buccal Cortex Reduction
+
+| Feature | Intraseptal (Dean) | Buccal reduction |
+| --- | --- | --- |
+| Flap | Not raised | Mucoperiosteal flap raised |
+| Periosteum on labial plate | Maintained | Stripped |
+| Ridge height and resorption | Height kept; less resorption | More resorption |
+| Source | OMS Reference [p626] |  |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Dean's alveoloplasty in steps: extraction sockets, septal bone removal canine to canine, distal vertical labial cuts, greenstick fracture and compression, sutures.
+
+
+### High-Yield Viva Voce Pearls
+- Define alveolectomy. (Answer: Surgical removal or trimming of the alveolar process. [p625])
+- Define alveoloplasty. (Answer: Surgical recontouring of the alveolar process. [p625])
+- What happens with over-trimming? (Answer: A poor denture base results. [p625])
+- What is simple compression alveoloplasty? (Answer: Digital compression of alveolar cortices immediately after extraction. [p626])
+- Which bone resorbs faster? (Answer: Cancellous bone. [p626])
+- When is primary alveoloplasty done? (Answer: At the time of single or multiple extractions. [p626])
+- When in severe periodontitis? (Answer: 4 to 6 weeks after multiple extractions. [p626])
+- Main indication of Dean's technique? (Answer: Reduction of gross maxillary overjet or labial undercut with adequate height. [p626])
+- Is a flap raised in Dean's technique? (Answer: No; periosteum stays on the labial plate. [p626])
+- Where are the vertical cuts made? (Answer: In the labial cortex only, distal to both canine sockets. [p626])
+- What kind of fracture is produced? (Answer: Greenstick fracture of labial cortex attached to mucosa. [p628])
+- Obwegeser's modification of 1966? (Answer: Both labial and palatal cortices are repositioned for gross overjet. [p628])
+- Which bur widens the socket base? (Answer: Inverted cone vulcanite bur. [p628])
+- Why a clear acrylic immediate denture? (Answer: To show pressure areas as blanching. [p628])
+
+
+---
+
+<a id='prepros_ch36_genial_tubercle_mylohyoid_ridge_and_tori'></a>
+## Unfavorable Undercuts and Exostoses: Genial Tubercle, Mylohyoid Ridge, Palatal and Mandibular Tori
+**Category:** Preprosthetic Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Severe atrophy (Type 3 or 4) exposes lingual prominences: genial tubercle and sharp mylohyoid ridge, causing unstable painful dentures and ulceration (OMS Reference, p628).
+- Torus: exostosis of cortical or cortico-cancellous bone, localized, usually benign, asymptomatic and slow growing; origin unknown (p630).
+- Palatal torus: midline, 20% females and 10% males; mandibular torus: 8% of population, equal sexes, bilateral lingual premolar region in 80% (p630).
+- Palatal torus is never excised en masse, because of the nasal floor: divide into segments with a bur and remove with chisel and mallet (p631-p632).
+- Mandibular torus: lingual flap only, groove on the medial aspect, cleavage with osteotome; danger to the submandibular duct and floor of mouth (p632-p633).
+
+> [!TIP]
+> **Clinical Pearl:** The two feared complications are oronasal perforation on the palate (hence sectioning the torus) and life-threatening floor of mouth hemorrhage or infection with airway obstruction after mandibular torus surgery.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Define torus. Give the indications, technique and complications of removal of palatal and mandibular tori.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Reduction of genial tubercles.
+2. **[Predicted]** Mylohyoid ridge reduction.
+3. **[Predicted]** Indications for removal of tori.
+4. **[Predicted]** Palatal torus.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Incidence of mandibular tori?
+2. **[Predicted]** Which block for palatal torus removal?
+3. **[Predicted]** Why is a palatal torus not removed in one piece?
+
+
+#### 2. Elimination of Unfavorable Undercuts
+
+(`OMS Reference` [p628])
+
+With severe mandibular atrophy (type 3 or 4), prominences hinder denture construction, usually on the **lingual aspect:** genial tubercle and sharp mylohyoid ridge. The patient wearing old dentures presents with instability, severe lingual pain at the mylohyoid ridge, sometimes ulceration or inflammation. **Ask the patient to stop using the dentures** and plan surgery.
+
+
+#### 3. Reduction of the Genial Tubercles
+
+(`OMS Reference` [p628]; Fig. 36.6)
+
+The genial tubercles (bony attachment of the **genioglossus**) come to lie almost at the crest; the shelf-like projection dislodges the lower denture with the slightest tongue movement (no lingual peripheral seal) and often ulcerates.
+
+1. Local anesthetic infiltration; **crestal incision canine to canine.**
+2. **No labial reflection.**
+3. Full thickness mucoperiosteal flap to expose the tubercle.
+4. Remove the muscle attachment by sharp dissection.
+5. Excise the tubercle with rotary instruments or rongeurs; smooth with bone file.
+6. Copious irrigation and suturing.
+
+
+#### 4. Reduction of the Mylohyoid Ridge
+
+(`OMS Reference` [p628-p630]; Figs 36.7A to E)
+
+Usually a concavity lies just below the crest with a prominent mylohyoid ridge below. Done under **pterygomandibular block.**
+
+1. Crestal incision in the posterior ridge.
+2. **Oblique releasing incision at the distal end toward the buccal cheek**, to avoid the **lingual nerve.**
+3. Reflect the mucoperiosteal flap lingually to expose the medial surface at the ridge.
+4. Protect floor of mouth tissue and lingual mucoperiosteum with the flat blade of a tongue depressor between flap and bone.
+5. Dissect mylohyoid fibers away and reduce the ridge with osteotome or round bur; smooth with bone file.
+6. Return the flap, check the whole lingual vestibule with digital pressure for sharp areas, suture.
+
+
+#### 5. Tori: Definition, Sites, Incidence and Indications for Removal
+
+(`OMS Reference` [p630])
+
+> **Torus** "is exostosis/overgrowth of cortical/cortico-cancellous bone, which is localized to particular area, usually benign and asymptomatic and slow growing. Origin is unknown." (`OMS Reference` [p630])
+
+| Feature | Maxillary (palatal) torus | Mandibular torus |
+|---|---|---|
+| Site | Midline of palate | Lingual, premolar region |
+| Incidence | **20% females, 10% males** | **8%** of population, equal in both sexes |
+| Form | Single smooth elevation to multiloculated pedunculated masses (single-domed, spindle-shaped, nodular, lobular, multiple) | **Bilateral in 80%**; single, multiple or multilobulated |
+
+With teeth present tori are of no consequence and usually cause no speech problem; after extraction an upper denture or lower partial/full denture cannot be made unless they are excised.
+
+**Indications for reduction or excision:** extremely large torus filling the palatal vault; large torus extending beyond the postdam area; ulceration, trauma or hyperkeratinization of the mucosa; deep bony undercuts; interference with speech or deglutition; psychological reasons (cancer phobia); food lodgement under folds and projections.
+
+
+#### 6. Excision of Palatal Torus
+
+(`OMS Reference` [p630-p632]; Figs 36.8, 36.9)
+
+1. **Bilateral greater palatine and incisive nerve block.**
+2. **Anteroposterior linear midline incision**, with **Y-shaped releasing incisions** at one or both ends.
+3. Handle the thin lobulated mucosa carefully; raise two mucoperiosteal flaps from the midline sideways; retraction sutures on both.
+4. **Never excise en masse** (proximity to nasal floor: oronasal communication).
+5. Divide into segments with a bur (vertical and horizontal cuts) and remove pieces with chisel and mallet.
+6. Finish with a large round bur used judiciously; trim excess soft tissue.
+7. Continuous **over and under** suture with fine absorbable material on an atraumatic needle.
+8. Prefabricated acrylic stent or iodoform tie-over pack to prevent hematoma.
+
+**Complications** `[p632]`: intraoperative: bleeding from greater palatine vessels, fracture of the palatal shelf, oronasal or oroantral perforation. Postoperative: hematoma, sloughing/necrosis of palatal mucosa, gaping or nonhealing wound, oroantral/oronasal fistula.
+
+
+#### 7. Excision of Mandibular Tori
+
+(`OMS Reference` [p632-p633]; Figs 36.10A, B)
+
+1. **Pterygomandibular block with local infiltration.**
+2. Edentulous: incision over the alveolar ridge in the lower premolar region. Dentulous: **lingual sulcus incision without releasing incision** (prevents lingual nerve damage).
+3. Raise the flap **only on the lingual aspect**, without perforating over the torus.
+4. With a bur make a **purchase groove** on the medial aspect of the torus, parallel to the medial surface of the mandible, base to superior margin.
+5. Place an osteotome in the groove and tap gently to cleave off the whole torus.
+6. Smooth with round bur/bone file; irrigate and suture.
+
+**Complications:** intraoperative: injury to the **submandibular salivary duct**, excessive bleeding, laceration of the mylohyoid, tearing of the flap. Postoperative `[p633]`: **life-threatening hemorrhage in the floor of the mouth, infection, airway obstruction** (as printed).
+
+
+#### Must-Draw Diagram
+
+Draw in exam: palatal torus incision (midline with Y releasing ends) and segmental sectioning, plus the lingual groove and osteotome for a mandibular torus. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Palatal versus Mandibular Torus Excision
+
+| Feature | Palatal | Mandibular |
+| --- | --- | --- |
+| Anesthesia | Bilateral greater palatine and incisive blocks | Pterygomandibular block and infiltration |
+| Incision | Midline with Y releases | Crestal (edentulous) or lingual sulcus without release |
+| Removal | Sectioned into pieces | Single piece cleaved with osteotome |
+| Main danger | Oronasal perforation | Submandibular duct, floor of mouth hemorrhage |
+| Source | OMS Reference [p630-p633] |  |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** palatal torus incision (midline with Y releasing ends) and segmental sectioning, plus the lingual groove and osteotome for a mandibular torus.
+
+
+### High-Yield Viva Voce Pearls
+- Define torus. (Answer: Localized exostosis of cortical or cortico-cancellous bone, usually benign, asymptomatic, slow growing, of unknown origin. [p630])
+- Incidence of palatal torus? (Answer: 20% in females, 10% in males. [p630])
+- Incidence of mandibular tori? (Answer: 8% of the population, equal sex incidence, bilateral in 80%. [p630])
+- Give four indications for torus removal. (Answer: Large torus filling the vault or crossing the postdam, ulceration, deep undercuts, interference with speech or swallowing, cancer phobia, food lodgement. [p630])
+- Which blocks for palatal torus? (Answer: Bilateral greater palatine and incisive. [p630])
+- Why section a palatal torus? (Answer: To avoid oronasal communication through the nasal floor. [p631-p632])
+- Which suture is used on the palate? (Answer: Continuous over and under with fine absorbable material. [p632])
+- Which duct is at risk in mandibular torus surgery? (Answer: Submandibular salivary duct. [p632])
+- Why no releasing incision in dentulous patients? (Answer: To prevent lingual nerve damage. [p632])
+- What attaches to the genial tubercle? (Answer: Genioglossus muscle. [p628])
+- Why does a prominent genial tubercle dislodge the denture? (Answer: Tongue movement lifts it since there is no lingual seal. [p628])
+- Releasing incision for mylohyoid ridge reduction? (Answer: Distal, oblique, toward the buccal cheek, avoiding the lingual nerve. [p628])
+- Anesthesia for mylohyoid ridge reduction? (Answer: Pterygomandibular block. [p628])
+
+
+---
+
+<a id='prepros_ch36_tuberosity_reduction_and_soft_tissue_surgery'></a>
+## Maxillary Tuberosity Reduction and Soft Tissue Surgery: Flabby Ridge, Denture Hyperplasia, Epulis Fissurata, Papillary Hyperplasia
+**Category:** Preprosthetic Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- Excess tuberosity bone or soft tissue can leave insufficient interarch space for a lower denture; take OPG or periapical films for bone, soft tissue and sinus floor (OMS Reference, p633).
+- Tuberosity reduction uses crestal elliptical incisions from tuberosity to premolar area with tangential submucosal wedge removal (p633).
+- Flabby crestal tissue: maxilla at the enlarged tuberosity, mandible at the enlarged retromolar pad (p634-p635).
+- Epulis fissurata is excess pedunculated vestibular tissue from an overextended or ill-fitting denture: sharp excision, electrocautery, cryosurgery or laser (p635).
+- Palatal papillary hyperplasia: chronic denture irritation with possible Candida; relieve denture, give antifungal, then supraperiosteal excision with electrocautery (p635).
+
+> [!TIP]
+> **Clinical Pearl:** For every denture-induced soft tissue lesion, stop or relieve the offending denture first; excision under a denture that still traumatizes will simply recur.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the soft tissue preprosthetic surgeries of the alveolar ridge and tuberosity.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Maxillary tuberosity reduction.
+2. **[Predicted]** Epulis fissurata.
+3. **[Predicted]** Palatal papillary hyperplasia.
+4. **[Predicted]** Flabby ridge.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which nerve blocks for tuberosity reduction?
+2. **[Predicted]** What is done if the sinus is perforated?
+3. **[Predicted]** Common site of redundant tissue in the mandible?
+
+
+#### 2. Maxillary Tuberosity: Problem, Investigation and Aims
+
+(`OMS Reference` [p633]; Figs 36.11, 36.12)
+
+Excess horizontal and vertical bony or soft tissue in the tuberosity may interfere with denture construction: bony undercut, mobile or redundant soft tissue or hyperplastic fibrous tissue (or both), protruding into the intermaxillary space so there is **insufficient space for the lower denture.**
+
+**Radiographs** (OPG or intraoral periapical): extent of bone and soft tissue; level of the maxillary sinus floor.
+
+**Aims:** remove bony/soft tissue irregularities; create adequate interarch space posteriorly.
+
+
+#### 3. Tuberosity Reduction Technique
+
+(`OMS Reference` [p633-p634])
+
+1. LA: infiltration, or **posterior superior alveolar and greater palatine blocks.**
+2. **Crestal elliptical incisions** from the tuberosity to the premolar area.
+3. Undermine the mucoperiosteum and remove the tissue between the incisions.
+4. **Fibrous excess:** thin the medial margins of both incisions tangentially, removing a wedge of fibrous tissue down to the crest.
+5. **Mainly bony excess:** reflect the rest of the mucoperiosteum to the vestibular depth.
+6. Remove excess bone or buccal exostosis from the crest and buccal plate (if undercut) with chisel, mallet or burs.
+7. Trim excess soft tissue along the incision edges.
+8. Suture and place a stent.
+9. **Sinus perforation:** place a **collagen matrix** before suturing.
+
+
+#### 4. Removal of Redundant Crestal Soft Tissue (Flabby Ridge)
+
+(`OMS Reference` [p634-p635]; Figs 36.13)
+
+Fibrous hyperplastic tissue gives a **flabby, wobbly ridge** and, whether dense fibromatous or soft redundant, an unstable denture base. Sites: **maxilla: enlarged tuberosity; mandible: enlarged retromolar pad.**
+
+
+#### 5. Denture Granuloma or Hyperplasia
+
+(`OMS Reference` [p635])
+
+Seen on the palate, at the vestibular depth (obliterating the sulcus) or lingual to lower dentures; inflamed, fibrous and hyperplastic.
+
+- **Elliptical incisions** on either side, then **submucosal resection** of excess tissue by tangential excision, or two parallel incisions on buccal and lingual aspects.
+- The patient must **stop using the ill-fitting denture.**
+
+
+#### 6. Epulis Fissurata and Palatal Papillary Hyperplasia
+
+(`OMS Reference` [p635])
+
+**Epulis fissurata:** benign, pedunculated excess or redundant tissue of the vestibule, frequently from an overextended denture border or ill-fitting denture. Treatment: **sharp excision, electrocauterization, cryosurgery or laser excision.**
+
+**Palatal papillary hyperplasia:** chronic irritation under an ill-fitting denture, possibly with superimposed **Candida** infection. Relieve the denture in the area, prescribe **antifungals** before excision, then **supraperiosteal excision with electrocautery.**
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the elliptical crestal incision over the tuberosity with tangential wedge removal and closure. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Epulis Fissurata versus Palatal Papillary Hyperplasia
+
+| Feature | Epulis fissurata | Papillary hyperplasia |
+| --- | --- | --- |
+| Site | Vestibule | Palate |
+| Cause | Overextended or ill-fitting denture | Chronic irritation under denture, Candida |
+| Treatment | Sharp, cautery, cryo or laser excision | Relieve denture, antifungal, supraperiosteal electrocautery excision |
+| Source | OMS Reference [p635] |  |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the elliptical crestal incision over the tuberosity with tangential wedge removal and closure.
+
+
+### High-Yield Viva Voce Pearls
+- Why reduce the maxillary tuberosity? (Answer: Excess tissue leaves insufficient interarch space for the lower denture. [p633])
+- What do radiographs show before surgery? (Answer: Extent of bone and soft tissue and the sinus floor level. [p633])
+- Which blocks are used? (Answer: Posterior superior alveolar and greater palatine, or infiltration. [p633])
+- Incision for tuberosity reduction? (Answer: Crestal elliptical incision from tuberosity to premolar area. [p633])
+- How is fibrous excess removed? (Answer: Tangential thinning of medial margins to remove a wedge down to bone. [p633])
+- Instruments for bony excess? (Answer: Chisel, mallet or burs. [p633-p634])
+- Management of sinus perforation? (Answer: Collagen matrix before suturing. [p634])
+- Mandibular site of redundant crestal tissue? (Answer: Enlarged retromolar pad. [p635])
+- Define epulis fissurata. (Answer: Benign pedunculated redundant vestibular tissue related to an overextended or ill-fitting denture. [p635])
+- Modes of excising epulis fissurata? (Answer: Sharp excision, electrocautery, cryosurgery, laser. [p635])
+- Organism in papillary hyperplasia? (Answer: Superimposed Candida. [p635])
+- First step in denture hyperplasia? (Answer: Stop using the ill-fitting denture. [p635])
+
+
+---
+
+<a id='prepros_ch36_frenectomy_labial_and_lingual'></a>
+## Frenectomy: Maxillary Labial and Lingual Frenum (Ankyloglossia), Techniques and Complications
+**Category:** Preprosthetic Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- A frenal attachment is a thin band of fibrous tissue and a few muscle fibers covered by mucous membrane (OMS Reference, p635).
+- Indication: high labial or buccal bands near the crest displace dentures or ulcerate; relieve the border or, if persistent, do frenectomy (p635).
+- Labial frenum: cross-diamond excision when tissue is ample; Z-plasty for broad frenum with short vestibule; V-Y for localized lengthening; semilunar supraperiosteal for broad premolar-molar frena (p635-p636).
+- Lingual frenum (tongue tie, ankyloglossia): aim is speech, denture construction and tongue mobility; bilateral lingual nerve block and infiltration (p636).
+- Complications: superior lingual vessels, Wharton's duct or papilla, floor of mouth hematoma, pain, restricted tongue movement, partial dysphasia (p637).
+
+> [!TIP]
+> **Clinical Pearl:** In lingual frenectomy the structure to protect is the submandibular duct orifice beside the frenum; the two hemostats mark the limits of the diamond and keep the incision away from it.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the indications and techniques of labial and lingual frenectomy with their complications.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Labial frenectomy.
+2. **[Predicted]** Z-plasty in frenectomy.
+3. **[Predicted]** Ankyloglossia.
+4. **[Predicted]** Complications of lingual frenectomy.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Define frenal attachment.
+2. **[Predicted]** Which incision suits a broad frenum with shallow vestibule?
+3. **[Predicted]** Which block is used for lingual frenectomy?
+
+
+#### 2. Definition and Indications
+
+(`OMS Reference` [p635])
+
+> **Frenal attachment** "is a thin band of fibrous tissue and a few muscle fibers covered by mucous membrane." (`OMS Reference` [p635])
+
+The **maxillary midline frenum** is most common; lingual frenum in some patients; maxillary and mandibular frena also in premolar-molar areas.
+
+**Indications:** high labial frena or fibrous bands near the crest in buccal regions often displace dentures in function and may ulcerate from denture impingement. One option is to relieve the denture border; for persistent problems, **frenectomy.**
+
+
+#### 3. Maxillary Midline (Labial) Frenectomy
+
+(`OMS Reference` [p635-p636]; Figs 36.14A to C)
+
+It usually extends from the upper lip to the crest and sometimes to the incisive papilla.
+
+**Cross-diamond excision** (ample tissue): grasp the base of the frenum at the crest with a hemostat, incise below and above the hemostat, excise the fibrous band, close with interrupted sutures; the small defect at the crest may granulate.
+
+**Z-plasty:** when the frenum is **broad and the vestibule short**; removes the frenum and deepens the vestibule (some vertical lengthening) and lessens tension of the scar band.
+
+**V-Y incision:** for lengthening a localized area.
+
+**Broad premolar-molar frena:** semilunar incision at the mucogingival junction with **supraperiosteal dissection**; suture the superior edge to periosteum at the depth of the vestibule; the raw area below heals by secondary epithelialization; a **prefabricated stent** is necessary.
+
+
+#### 4. Lingual Frenectomy
+
+(`OMS Reference` [p636-p637]; Figs 36.15, 36.16)
+
+The lingual frenum attaches to the alveolar crest and joins the tongue below its tip in edentulous patients; in dentulous patients it attaches to the lingual gingiva behind the mandibular incisors. Also called **tongue tie or ankyloglossia.**
+
+**Aims:** correct speech; before denture construction; improve tongue mobility.
+
+**Technique**
+
+1. **Bilateral lingual nerve block** with local infiltration.
+2. **Tongue traction suture** for visibility, control and stabilization.
+3. One hemostat at the anterior attachment of the frenum to the tongue, another at the inferior attachment to the ridge.
+4. **Cross-diamond incision** along the edges of both hemostats.
+5. Submucosal dissection on both sides to undermine lingual and sublingual mucosa.
+6. Dissect genioglossus fibers if necessary; **avoid the submandibular duct orifice.**
+7. Suture in a vertical manner.
+
+
+#### 5. Complications of Lingual Frenectomy
+
+(`OMS Reference` [p637])
+
+- **Intraoperative:** injury to superior lingual vessels; injury to Wharton's duct or papilla.
+- **Postoperative:** hematoma in the floor of the mouth; pain and restricted tongue movements; partial dysphasia.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: cross-diamond, Z-plasty and V-Y incisions with their closures. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Frenectomy Incisions
+
+| Technique | Use |
+| --- | --- |
+| Cross-diamond | Ample tissue; also lingual frenum |
+| Z-plasty | Broad frenum with short vestibule |
+| V-Y | Lengthening a localized area |
+| Semilunar supraperiosteal with stent | Broad premolar-molar frena |
+| Source | OMS Reference [p635-p637] |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** cross-diamond, Z-plasty and V-Y incisions with their closures.
+
+
+### High-Yield Viva Voce Pearls
+- Define a frenal attachment. (Answer: Thin band of fibrous tissue and a few muscle fibers covered by mucous membrane. [p635])
+- Commonest frenum operated? (Answer: Maxillary midline frenum. [p635])
+- Indication for frenectomy? (Answer: Persistent denture displacement or ulceration from a high attachment. [p635])
+- Incision when tissue is plentiful? (Answer: Cross-diamond excision. [p635])
+- When is Z-plasty used? (Answer: Broad frenum with short vestibule. [p636])
+- What does V-Y achieve? (Answer: Localized lengthening. [p636])
+- Broad buccal frenum technique? (Answer: Semilunar incision, supraperiosteal dissection, stent, secondary epithelialization. [p636])
+- Other name of tongue tie? (Answer: Ankyloglossia. [p636])
+- Aims of lingual frenectomy? (Answer: Correct speech, prepare for dentures, improve tongue mobility. [p636])
+- Block for lingual frenectomy? (Answer: Bilateral lingual nerve block with infiltration. [p636])
+- Which orifice must be protected? (Answer: Submandibular (Wharton's) duct. [p637])
+- Direction of closure? (Answer: Vertical. [p637])
+
+
+---
+
+<a id='prepros_ch36_vestibuloplasty_labial_buccal_techniques'></a>
+## Ridge Extension: Vestibuloplasty of the Labial and Buccal Vestibule (Submucosal, Pocket Inlay, Kazanjian, Godwin, Clark, Obwegeser)
+**Category:** Preprosthetic Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- Vestibuloplasty deepens the vestibule without adding bone; it needs adequate alveolar bone height and is out of consideration when basal bone has resorbed (OMS Reference, p637).
+- Secondary epithelization vestibuloplasty: supraperiosteal dissection, flap sutured to periosteum, exposed periosteum heals secondarily, about 50% relapse; graft vestibuloplasty is better (p637).
+- Submucosal vestibuloplasty (MacIntosh and Obwegeser 1967): vertical midline incision, supraperiosteal tunnel, stent; checked with the mouth mirror test (p637-p638).
+- Lip switch needs 15 mm or more anterior mandibular bone height and healthy unscarred mucosa; Kazanjian (1924) is the oldest (p639).
+- Clark's flap is based on the lip and leaves the raw surface on periosteum, not on the lip; success is better than Kazanjian; Obwegeser (1959) adds a skin graft (p640).
+
+> [!TIP]
+> **Clinical Pearl:** Know where the raw surface is left: Kazanjian leaves it on the lip (scarring), Clark leaves it on the periosteum-covered bone (less pain and scarring), Obwegeser covers that with split skin.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Define vestibuloplasty. Classify it and describe the labial vestibuloplasty procedures.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Submucosal vestibuloplasty.
+2. **[Predicted]** Kazanjian's technique.
+3. **[Predicted]** Clark's technique.
+4. **[Predicted]** Maxillary pocket inlay vestibuloplasty.
+5. **[Predicted]** Mouth mirror test.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Define vestibuloplasty.
+2. **[Predicted]** How much relapse follows secondary epithelization?
+3. **[Predicted]** Bone height needed for lip switch?
+
+
+#### 2. Definition and Principles
+
+(`OMS Reference` [p637])
+
+Deepening of the vestibule is considered when vestibular depth is inadequate (mandibular atrophy, high muscle and soft tissue attachments), to increase retention and stability. **Sufficient alveolar bone height must exist**; in extreme atrophy with basal bone resorption it is out of consideration.
+
+> "Deepening of the vestibule without any addition of the bone is termed as "vestibuloplasty" or "sulcoplasty" or "sulcus deepening procedure". Vestibuloplasty is a procedure to increase the depth by uncovering the existing basal bone of the jaws surgically and by repositioning the overlying mucosa, muscle attachments to a lower position in the mandible/superior position in the maxilla." (`OMS Reference` [p637])
+
+- It can be done in maxilla, mandible or both.
+- **Secondary epithelization vestibuloplasty** is the procedure of choice for extensive scarring, epulis etc.: supraperiosteal dissection raises a flap, which is repositioned superiorly (maxilla) or inferiorly (mandible) and sutured to periosteum; the exposed periosteum heals secondarily. About **50% relapse** of depth follows.
+- **Tissue/alloplastic graft vestibuloplasty is better:** graft covers the exposed periosteum and holds the repositioned muscles.
+- Mandibular techniques are (1) labial side and (2) lingual side.
+
+
+#### 3. Classification (Table 36.4)
+
+(`OMS Reference` [p637])
+
+| Maxilla | Mandible |
+|---|---|
+| Submucosal vestibuloplasty | Submucosal vestibuloplasty |
+| Maxillary "pocket inlay" vestibuloplasty (Obwegeser) | |
+| Secondary epithelization procedure | Secondary epithelization procedure: lip switch, Kazanjian, Godwin's modification, Clark, Obwegeser's modification, lingual vestibuloplasty |
+| | Lingual: A. Trauner; B. Caldwell; C. Obwegeser (combined buccal and lingual) |
+| Tissue/alloplastic graft vestibuloplasty | Tissue/alloplastic graft vestibuloplasty |
+| Grafts: palatal/buccal mucosa, skin, alloplastic materials (collagen sheet, burn mesh etc.) | |
+
+
+#### 4. Submucosal Vestibuloplasty
+
+(`OMS Reference` [p637-p638]; Figs 36.17A, B)
+
+- For maxillary and mandibular labial and buccal vestibules.
+- First described by **MacIntosh and Obwegeser (1967).**
+- **Indication:** unstable dentures from shallow vestibule and/or high muscle attachments with **good underlying bone height and contour.**
+- **Mouth mirror test:** place a mouth mirror in the vestibule and elevate it against bone to the desired depth; if mobile tissue is present without abnormal shortening of the lip, mucosa is adequate.
+
+**Steps**
+
+1. Vertical midline incision in the labial vestibule.
+2. Supraperiosteal tunnel from right premolar to left premolar area (maxilla: separate incisions in the first molar region for further advancement).
+3. Excise or reposition the intervening submucosal tissue superiorly.
+4. Maintain the depth with preformed dentures or stents: fixed to mandible by **circummandibular** wiring and to maxilla by **peralveolar** wiring.
+
+(Fig. 36.17B shows hydroxyapatite granules inserted into the mandibular pocket to increase alveolar width.)
+
+
+#### 5. Maxillary Pocket Inlay Vestibuloplasty (Obwegeser)
+
+(`OMS Reference` [p638])
+
+Pockets are created surgically in the **maxillary buttress and piriform aperture** region and denture flange extensions into them improve total retention.
+
+1. Preoperatively modify the upper denture with extended labial flanges.
+2. Incision just above attached gingiva from one buttress to the other.
+3. Supraperiosteal dissection creating two pockets beside the piriform aperture, superiorly to the attachment of **levator anguli oris** (printed as "levator angularis"), and in the midline to the base of the aperture; avoid perforating the nasal cavity.
+4. Impression of the pouches with impression compound.
+5. Cover denture labial flanges with **split thickness skin graft**; insert.
+6. Stabilize with bilateral **circumzygomatic** and **piriform margin wires** for **one week.**
+
+**Advantages:** useful where only mandibular anteriors remain with marked loss of anterior maxillary alveolus from occlusal trauma; larger vestibular area and pocket sphincters grip undercut flanges; in severe atrophy tuberoplasty can be combined; improves deficient nasolabial fold.
+
+
+#### 6. Lip Switch: Kazanjian and Godwin
+
+(`OMS Reference` [p638-p639]; Figs 36.18 to 36.20)
+
+**Transpositional flap (lip switch) vestibuloplasty:** soft tissue from the inner lip is shifted to a favorable zone on alveolar bone to increase denture bearing area. Effective in the mandible with **anterior bone height 15 mm or more** (below 15 mm consider implants or grafts). Mucosa must be healthy, without fibrosis, scarring or hyperplasia.
+
+**Kazanjian technique (1924), the oldest**
+
+- Mucosal flap from the inner lower lip deepens the anterior mandibular labial vestibule; **premolar to premolar only.**
+- Raw area on the lip heals by secondary intention; **periosteum on bone left intact.**
+- Submucosal dissection from inner lip to mucogingival junction near the crest; supraperiosteal dissection inferiorly to remove muscle and connective tissue attachments to the desired depth; flap adapted to the new depth and fixed with sutures or stent.
+- **Drawback:** severe lip mucosal scarring may reduce lower lip flexibility (**poor long-term results**).
+
+**Godwin's modification (1947):** mucosal incision on inner lip made **longer than the proposed depth**; flap elevated and pedicled near the crest; periosteum incised near its superior portion and dissected inferiorly to the desired depth; periosteum incised again at that depth; labial periosteal margin sutured to the incised lip mucosa, then the pedicled flap sutured to periosteum at the vestibular depth. Stent may be used; extraoral dressing helps adaptation.
+
+
+#### 7. Clark's Technique and Obwegeser's Modification (1959)
+
+(`OMS Reference` [p640]; Figs 36.21A to D)
+
+**Clark's technique**
+
+- Supraperiosteal flap **based on the inner aspect of the lip.**
+- Leaves the raw surface **on the bone**, covering the lip surface: less bleeding, pain and scarring.
+- Incision slightly labial to the crest; mucosal flap undermined to the **vermilion border** for mobility and overcorrection.
+- Supraperiosteal dissection along labial bone to the desired depth.
+- Flap edge pushed into the new depth and held by sutures passed through the chin extraorally, tied over a cotton roll or rubber catheter.
+- Bone stays covered by periosteum and heals quickly by granulation.
+- **Success better than Kazanjian.**
+
+**Obwegeser's modification (1959):** as Clark, but bone with its periosteum is covered with a **split thickness skin graft** (mucosal graft also tried), held by sutures or a preoperatively made stent. Faster healing, less infection, less bone loss and scarring.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: sagittal sections of Kazanjian and Clark flaps showing incision, flap base, raw surface and retaining suture. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Kazanjian versus Clark
+
+| Feature | Kazanjian (1924) | Clark |
+| --- | --- | --- |
+| Raw surface left | Inner aspect of lip | Periosteum over bone |
+| Flap | Mucosal flap from lip adapted to new depth | Flap based on the lip, pushed into new depth |
+| Scarring | Severe lip scarring possible | Less |
+| Result | Poor long term | Better success |
+| Source | OMS Reference [p639-p640] |  |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** sagittal sections of Kazanjian and Clark flaps showing incision, flap base, raw surface and retaining suture.
+
+
+### High-Yield Viva Voce Pearls
+- Define vestibuloplasty. (Answer: Deepening of the vestibule without adding bone, by uncovering basal bone and repositioning mucosa and muscle attachments. [p637])
+- Prerequisite for vestibuloplasty? (Answer: Sufficient alveolar bone height. [p637])
+- Relapse after secondary epithelization? (Answer: About 50%. [p637])
+- Why is graft vestibuloplasty better? (Answer: Grafts cover exposed periosteum and hold the muscles. [p637])
+- Who first described submucosal vestibuloplasty? (Answer: MacIntosh and Obwegeser, 1967. [p637])
+- What is the mouth mirror test? (Answer: Elevating a mirror in the vestibule to the desired depth to check that mucosa is adequate without shortening the lip. [p637])
+- How are stents fixed? (Answer: Circummandibular wiring below, peralveolar wiring above. [p638])
+- Pocket inlay pockets are made where? (Answer: Maxillary buttress and piriform aperture. [p638])
+- How long does the pocket inlay denture stay wired? (Answer: One week. [p638])
+- Bone height for lip switch? (Answer: 15 mm or more anteriorly. [p639])
+- Oldest lip switch technique? (Answer: Kazanjian, 1924. [p639])
+- Main drawback of Kazanjian? (Answer: Lip scarring with poor long-term results. [p639])
+- Where is Clark's raw area? (Answer: On the bone covered by periosteum. [p640])
+- Obwegeser's addition to Clark? (Answer: Split thickness skin graft over periosteum (1959). [p640])
+
+
+---
+
+<a id='prepros_ch36_lingual_vestibuloplasty_floor_of_mouth_lowering'></a>
+## Lingual Vestibuloplasty (Floor of Mouth Lowering): Trauner, Caldwell and Obwegeser Techniques
+**Category:** Preprosthetic Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Problem areas on the lingual mandible: mylohyoid posteriorly and genioglossus anteriorly (OMS Reference, p640).
+- Used when mylohyoid and genioglossus attachments are close to the ridge; provides denture bearing area and removes dislodging muscles (p640).
+- Trauner: supraperiosteal dissection, mylohyoid detached and fixed deeper; guard the lingual nerve (p640).
+- Caldwell: whole lingual mucoperiosteal flap, mylohyoid ridge and genial tubercle reduced, muscles pushed down, held with rubber tubing (p640-p641).
+- Obwegeser: combined buccal and lingual vestibuloplasty with flaps sutured below the mandible, skin graft and stent with circummandibular wiring (p641).
+
+> [!TIP]
+> **Clinical Pearl:** The one-line distinction: Trauner is supraperiosteal, Caldwell is subperiosteal with bone reduction, Obwegeser does both buccal and lingual sides with a skin graft.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the procedures for deepening the lingual sulcus of the mandible.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Trauner's technique.
+2. **[Predicted]** Caldwell's technique.
+3. **[Predicted]** Obwegeser's buccal and lingual vestibuloplasty.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which muscles are detached?
+2. **[Predicted]** Which nerve is at risk?
+3. **[Predicted]** How is the flap held down?
+
+
+#### 2. Indications and Principle
+
+(`OMS Reference` [p640])
+
+**Floor of mouth extension or lowering:** lingual soft tissue attachments can interfere with rehabilitation: **mylohyoid** posteriorly and **genioglossus** anteriorly. The technique provides adequate denture bearing area and eliminates muscle attachments that dislodge the prosthesis. Used in the mandible when these attachments are close to the ridge.
+
+
+#### 3. A. Trauner's Technique
+
+(`OMS Reference` [p640])
+
+- For deepening the floor of the mouth in the **mylohyoid region.**
+- Incision on the lingual side of the ridge bilaterally in the posterior region, or from second molar to second molar.
+- **Supraperiosteal** dissection to identify mylohyoid.
+- Pass an instrument below the muscle and separate it from bone; **avoid the lingual nerve.**
+- Fix the cut edge of mylohyoid at the new lingual depth by sutures passed extraorally over the skin at the inferior border, with placement of a skin graft and preformed denture/stent.
+
+
+#### 4. B. Caldwell's Technique
+
+(`OMS Reference` [p640-p641])
+
+- Reflect the **entire lingual mucoperiosteal flap** molar to molar.
+- Reduce or remove the **mylohyoid ridge** and reduce the **genial tubercle.**
+- Push mylohyoid and superficial genioglossus fibers inferiorly.
+- Rubber tubing in the lingual vestibule; flap held at depth by sutures passed through skin at the inferior border of the mandible.
+
+
+#### 5. C. Obwegeser's Technique (Combined Buccal and Lingual)
+
+(`OMS Reference` [p641]; Figs 36.22A to E)
+
+- Incision on the alveolar ridge; mucosal flaps raised buccally and lingually.
+- Separate mylohyoid attachment and **only superficial fibers of genioglossus** lingually.
+- Suture the buccal and lingual flap edges to each other **below the inferior border** of the mandible.
+- **Skin graft** over the whole ridge.
+- Preformed acrylic stent/denture fixed with **circummandibular wiring.**
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a coronal section of the mandible with mylohyoid detached and lowered, sutures passing under the inferior border and tubing in the lingual sulcus. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Trauner, Caldwell and Obwegeser
+
+| Feature | Trauner | Caldwell | Obwegeser |
+| --- | --- | --- | --- |
+| Plane | Supraperiosteal | Mucoperiosteal (subperiosteal) | Buccal and lingual mucosal flaps |
+| Bone reduction | None described | Mylohyoid ridge and genial tubercle | None described |
+| Retention | Extraoral sutures, skin graft, stent | Rubber tubing, transcutaneous sutures | Flaps tied under mandible, skin graft, wired stent |
+| Source | OMS Reference [p640] | [p640-p641] | [p641] |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a coronal section of the mandible with mylohyoid detached and lowered, sutures passing under the inferior border and tubing in the lingual sulcus.
+
+
+### High-Yield Viva Voce Pearls
+- Which muscles hinder the lingual flange? (Answer: Mylohyoid posteriorly and genioglossus anteriorly. [p640])
+- When is lingual vestibuloplasty indicated? (Answer: When these attachments are close to the ridge. [p640])
+- Trauner's technique deepens which region? (Answer: Mylohyoid region. [p640])
+- Plane of Trauner's dissection? (Answer: Supraperiosteal. [p640])
+- Extent of Trauner's incision? (Answer: Posterior lingual ridge, or second molar to second molar. [p640])
+- Nerve at risk? (Answer: Lingual nerve. [p640])
+- Flap in Caldwell's technique? (Answer: Entire lingual mucoperiosteal flap molar to molar. [p640])
+- Bone removed in Caldwell? (Answer: Mylohyoid ridge and genial tubercle. [p640])
+- What holds the Caldwell flap? (Answer: Rubber tubing and sutures through skin at the lower border. [p641])
+- What is Obwegeser's technique? (Answer: Combined buccal and lingual vestibuloplasty. [p641])
+- Which genioglossus fibers are cut? (Answer: Only the superficial fibers. [p641])
+- How is the Obwegeser stent fixed? (Answer: Circummandibular wiring. [p641])
+
+
+---
+
+<a id='prepros_ch36_ridge_augmentation_mandibular_and_maxillary'></a>
+## Ridge Augmentation: Aims, Materials, Superior and Inferior Border, Interpositional, Onlay, Visor and Pedicled Osteotomy
+**Category:** Preprosthetic Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- Augmentation is needed when the alveolar bone has disappeared; vestibuloplasty is not possible until supportive bone is replaced (OMS Reference, p641).
+- Superior border grafting (Davis 1970): ridge height under 10 mm; two 15-16 cm ribs from 5th to 9th rib, one kerfed (p641-p642).
+- Inferior border grafting: ridge under 5-8 mm with risk of fracture; Marx and Saunders 1986, Quinn 1991; 11-17 mm gain with 5% resorption (p642-p643).
+- Visor osteotomy (Harle 1975) splits the mandible buccolingually and raises the lingual segment; modified visor (Peterson and Slade 1977) adds an anterior horizontal osteotomy (p644).
+- Autogenous iliac or rib grafts resorb 28% at 6 months, 45% at 1 year, 78% at 2 years, 89% at 3-5 years, keeping width (p648).
+
+> [!TIP]
+> **Clinical Pearl:** Height less than 10 mm points to superior border grafting; less than 5-8 mm with fracture risk points to inferior border grafting; adequate height but thin ridge points to onlay grafting.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Classify ridge augmentation procedures. Describe the methods of mandibular ridge augmentation.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Visor osteotomy.
+2. **[Predicted]** Inferior border grafting.
+3. **[Predicted]** Sandwich (interpositional) grafting.
+4. **[Predicted]** Onlay grafting with hydroxyapatite.
+5. **[Predicted]** Materials used for ridge augmentation.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Who described superior border rib grafting?
+2. **[Predicted]** What is kerfing?
+3. **[Predicted]** Resorption of autografts at 1 year?
+
+
+#### 2. Indications, Aims, Limitations and Materials
+
+(`OMS Reference` [p641])
+
+Indicated when resorption is so extreme that alveolar bone has disappeared: maxilla nearly flat with the piriform aperture just beneath the gingiva; mandible with resorbed basal bone, mental nerve almost at the crest and a very thin ridge liable to fracture. Two options: (1) augment the alveolar bone; (2) place implants.
+
+**Aims:** restore near optimum ridge height, width, form, vestibular depth and denture bearing area; protect the neurovascular bundle; establish proper interarch relationship; improve retention, stability and comfort.
+
+**Limitations:** physical condition; metabolism (healing capacity); nutritional deficiencies; availability of soft tissue cover; compliance for major surgery.
+
+**Materials:** autogenous bone (iliac crest, rib); allogenic bone (freeze dried cadaver bone); alloplastic (hydroxyapatite); metal mesh with autogenous corticocancellous bone; metal mesh with hydroxyapatite.
+
+
+#### 3. Classification (Table 36.5)
+
+(`OMS Reference` [p642])
+
+**A. Mandibular ridge augmentation**
+
+1. Superior border augmentation: bone grafts (iliac crest); cartilage grafts (rib); alloplastic grafts (hydroxyapatite).
+2. Inferior border augmentation: bone grafts (autogenous or allogenic freeze dried cadaveric mandible); cartilage grafts.
+3. Interpositional or sandwich grafts: bone, cartilage, hydroxyapatite blocks.
+4. Visor osteotomy (vertical osteotomy).
+5. Onlay grafting: autogenous, alloplastic, allogenic.
+6. Pedicled augmentation, horizontal osteotomy (recent).
+7. Ridge split for implant placement (recent).
+
+**B. Maxillary augmentation:** onlay bone grafting (autogenous/allogenic); onlay grafting of alloplast; interpositional or sandwich grafts (sinus lift; ridge split).
+
+**C. With orthognathic surgery:** mandibular osteotomy; maxillary osteotomy (Le Fort I and posterior segmental); combination.
+
+**D. Distraction osteogenesis:** vertical or anteroposterior vector (recent).
+
+
+#### 4. Superior Border Grafting (Davis 1970)
+
+(`OMS Reference` [p641-p642]; Figs 36.23A, B)
+
+- For ridge height **less than 10 mm.**
+- Two **15 to 16 cm autogenous rib grafts from the 5th to 9th rib.**
+- One rib is scored vertically on the inner cortex (**kerfing**), contoured to the mandibular ridge and fixed to the superior border by **transosseous or circummandibular wiring.**
+- The other rib is made into corticocancellous particles and moulded around it; flap closed. Iliac crest may also be used.
+
+**Disadvantages:** donor site morbidity; second surgical site; continued resorption of the graft; soft tissue dehiscence or limitation. Precarved horseshoe hydroxyapatite blocks can be used.
+
+
+#### 5. Inferior Border Grafting
+
+(`OMS Reference` [p642-p643]; Fig. 36.24)
+
+- Indicated when the ridge is **less than 5 to 8 mm** high with risk of pathological fracture.
+- First described by **Marx and Saunders (1986)** for reconstruction after resection; modified by **Quinn (1991)** for augmenting atrophic ridges before implants.
+
+**Technique:** supraclavicular incision as in bilateral neck dissection, mastoid to mastoid; subplatysmal dissection to the inferior border; periosteum incised angle to angle. A **freeze dried allogenic cadaver mandible** is hollowed and multiply perforated (for revascularization), used as a tray, filled with **autogenous iliac cancellous graft** and fixed to the inferior border with 2-0 vicryl and circummandibular fixation; tension free closure. Implants after about **4 to 6 months.**
+
+**Advantages:** no intraoral surgery so old dentures serve as transitional dentures; **11 to 17 mm** augmentation with only **5%** resorption over several years; height for implants; adequate tissue cover by the extraoral flap; lower third facial height increases with better esthetics.
+
+
+#### 6. Interpositional (Sandwich) Grafting
+
+(`OMS Reference` [p643]; Fig. 36.25)
+
+Advocated by **Danielson and Nemarich:** a horizontal osteotomy splits the residual maxilla or mandible and graft is placed in the gap. In the mandible mainly for the **anterior region between the mental foramina**; autogenous, allogenic or hydroxyapatite grafts. Prosthesis delayed **3 to 5 months**; secondary vestibuloplasty may be needed; posteriorly there must be reasonable bone above the canal.
+
+**Advantages:** less resorption than onlay; more predictable long term; less paresthesia than visor osteotomy; combines with osseointegrated implants (through the superior segment and graft into the remaining inferior segment; success up to **98%** with low resorption).
+
+
+#### 7. Onlay Grafting
+
+(`OMS Reference` [p643-p644]; Figs 36.26, 36.27)
+
+For **adequate height but inadequate width** (autogenous, allograft or alloplast).
+
+- Oldest synthetic technique: **hydroxyapatite by Obwegeser via submucosal vestibuloplasty:** through a midline tunnel, a putty of HA crystals with saline/blood is syringed in. **HA** is the prototype nonresorbable ceramic bone substitute, a calcium phosphate nearly identical to enamel and cortical bone; simple office procedure, no donor morbidity, biocompatible. Solid or porous blocks serve as onlay or interpositional grafts; HA powder with autogenous particles and **titanium mesh** for bigger defects.
+- Implants can be combined. **Symphysis block:** 6 mm horizontal and vertical without harming anterior roots; **ramus buccal shelf:** 2 to 4.5 mm cortical bone.
+- **Split thickness rib or iliac crest:** rib is uniform and placed in one piece; iliac crest in blocks or pieces.
+- **Advantages:** improves maxillary height and width; anterior and posterior use.
+- **Technique:** high vestibular incision for watertight closure and undermining; reflect the flap; **small round bur perforations** in the external cortex for bleeding, clot and neovascularization; mould graft; **barrier membrane**; score the periosteum for mobilization.
+
+
+#### 8. Visor, Modified Visor and Horizontal Pedicled Osteotomy
+
+(`OMS Reference` [p644-p646]; Figs 36.28, 36.29)
+
+**Visor (vertical) osteotomy (Harle 1975):** to raise mandibular ridge height. The mandible is split buccolingually, the **lingual section moved superiorly** and wired; cancellous graft on the outer cortex over the superior labial junction improves contour.
+
+**Modified visor (Peterson and Slade 1977):** vertical buccolingual osteotomy in the **posterior** regions and horizontal osteotomy **anteriorly.** Posterior lingual segments and the anterior fragment are pushed up and wired together; corticocancellous chips with HA granules fill the anterior gap and are moulded buccally behind.
+
+- **Advantages:** less fracture risk; better repositioning; correction of mild to moderate A-P discrepancy; more augmentation, more stably; **80% of height maintained at 3 to 5 years.**
+- **Disadvantages:** paresthesia and dysesthesia; hospitalization; donor morbidity; no dentures for 3 to 5 months.
+
+**Pedicled augmentation, horizontal pedicled osteotomy:** recent; Schettler and Holtermann (1977, printed "Holteman") reported resorption of 0 to 2 mm. After 6 to 18 months (as printed) a horizontal osteotomy pedicled on lingual tissues/muscles keeps blood supply, with sandwich grafting between segments. Healing is primary and does not depend on replacement of nonvital bone; genioglossus and suprahyoid attachments help.
+
+
+#### 9. Problems with Augmentation
+
+(`OMS Reference` [p648])
+
+Inadequate soft tissue cover; rejection of autografts (failure of union); mucosal dehiscence; graft migration; graft resorption. No material is ideal. Autogenous iliac or rib grafts: **28% resorption at 6 months, 45% at 1 year, 78% at 2 years, 89% at 3 to 5 years**; width is maintained although height is lost.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: cross-sections of superior border, inferior border, sandwich, onlay and visor augmentation side by side. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Mandibular Augmentation Choices
+
+| Procedure | Indication or feature | Key number |
+| --- | --- | --- |
+| Superior border (Davis) | Height under 10 mm | Ribs 5th-9th, 15-16 cm |
+| Inferior border | Height under 5-8 mm, fracture risk | 11-17 mm gain, 5% resorption |
+| Sandwich | Anterior mandible | Prosthesis after 3-5 months |
+| Onlay | Good height, poor width | Symphysis block 6 mm |
+| Modified visor | Combined vertical and horizontal cuts | 80% height at 3-5 years |
+| Source | OMS Reference [p641-p646] |  |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** cross-sections of superior border, inferior border, sandwich, onlay and visor augmentation side by side.
+
+
+### High-Yield Viva Voce Pearls
+- When is augmentation needed instead of vestibuloplasty? (Answer: When alveolar bone has disappeared and support must be replaced first. [p641])
+- Name augmentation materials. (Answer: Autogenous iliac and rib, freeze dried allograft, hydroxyapatite, metal mesh with bone or HA. [p641])
+- Ridge height for superior border grafting? (Answer: Less than 10 mm (Davis 1970). [p641])
+- Which ribs are used? (Answer: 5th to 9th, two pieces of 15 to 16 cm. [p641])
+- What is kerfing? (Answer: Vertical scoring of the inner rib cortex so it can be bent to the arch. [p641])
+- Indication for inferior border grafting? (Answer: Ridge less than 5 to 8 mm at risk of pathological fracture. [p642])
+- Who first described inferior border grafting? (Answer: Marx and Saunders, 1986; modified by Quinn 1991. [p642])
+- Resorption with inferior border grafting? (Answer: About 5% with 11 to 17 mm gain. [p643])
+- Who advocated sandwich grafting? (Answer: Danielson and Nemarich. [p643])
+- What is hydroxyapatite? (Answer: A nonresorbable ceramic calcium phosphate like enamel and cortical bone. [p643])
+- Who described the visor osteotomy? (Answer: Harle, 1975. [p644])
+- What is the modified visor osteotomy? (Answer: Posterior vertical and anterior horizontal osteotomy (Peterson and Slade 1977). [p644])
+- Autograft resorption at 3 to 5 years? (Answer: 89%. [p648])
+
+
+---
+
+<a id='prepros_ch36_sinus_lift_orthognathic_augmentation_pmso'></a>
+## Sinus Lift, Augmentation with Orthognathic Surgery and Posterior Maxillary Segmental Osteotomy
+**Category:** Preprosthetic Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- Sinus lift raises the sinus lining and places bone graft between lining and floor to support implants in the pneumatized atrophic posterior maxilla (OMS Reference, p646).
+- Trap door window lateral and posterior to the canine fossa; inferior cut 15-20 mm long, 3 mm above the sinus floor; anterior cut parallel to lateral nasal wall; posterior cut at the buttress (p646-p647).
+- For two-stage implant placement wait 6-9 months (p647).
+- Total Le Fort I osteotomy with interpositional grafts augments the atrophic maxilla (p648).
+- Posterior maxillary segmental osteotomy regains interocclusal clearance; cuts 5 mm above root apices (Bell and Levy) (p648-p649).
+
+> [!TIP]
+> **Clinical Pearl:** The membrane that is lifted is the schneiderian membrane; the superior cut of the trap door is deliberately left incomplete (bur holes) so that the window can hinge upward.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the sinus lift procedure.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Sinus grafting.
+2. **[Predicted]** Posterior maxillary segmental osteotomy.
+3. **[Predicted]** Problems with augmentation procedures.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Who first did sinus grafts?
+2. **[Predicted]** What is the schneiderian membrane?
+3. **[Predicted]** How far above apices is the PMSO cut?
+
+
+#### 2. Sinus Lift: Indication and Materials
+
+(`OMS Reference` [p646]; Figs 36.30)
+
+Mainly to assist placement of osseointegrated implants in the posterior maxilla, where sinus pneumatization and ridge atrophy bring the sinus floor almost to the crest. The lining at the floor is lifted and graft placed between the lining and the alveolar crest/sinus floor.
+
+- **First performed by** Tatum (1986; printed as "Totum").
+- **Materials:** autogenous and allogenic bone, tricalcium phosphate, hydroxyapatite, calcium phosphate, ceramics, calcium deficient carbonate apatites from bovine bone.
+
+
+#### 3. Sinus Lift: Technique
+
+(`OMS Reference` [p646-p647])
+
+1. Incision on the maxillary crest or slightly palatal with vertical releases from canine to tuberosity.
+2. Reflect the mucoperiosteal flap to expose the anterolateral wall.
+3. **Trap door** bony window just lateral and posterior to the **canine fossa:** inferior horizontal cut **15 to 20 mm** long, **3 mm above the sinus floor**; anterior vertical cut perpendicular to it and parallel to the lateral nasal wall; posterior vertical cut at the **maxillary buttress**; vertical cuts joined superiorly by small bur holes **without completing** the superior cut.
+4. Lift the window superiorly to expose the **schneiderian membrane** and gently raise it from floor and walls.
+5. Fill the space with graft.
+6. One stage: corticocancellous iliac crest block with the implant. Otherwise wait **6 to 9 months** before implant placement.
+
+
+#### 4. Augmentation in Combination with Orthognathic Surgery
+
+(`OMS Reference` [p648]; Figs 36.31A to C)
+
+Many osteotomies reconstruct the edentulous atrophied jaws: **anterior maxillary osteotomy**; **total Le Fort I** with interpositional grafts (implants may be fixed immediately); total maxillary osteotomy with palatal vault osteotomy to deepen the vault.
+
+
+#### 5. Posterior Maxillary Segmental Osteotomy (PMSO)
+
+(`OMS Reference` [p648-p649]; Figs 36.32A to D)
+
+An unreplaced lost tooth allows **supraeruption** of the opposing tooth and loss of interocclusal clearance. Options: extraction (conventional); intentional root canal treatment and crown shortening; orthodontic intrusion with implants; **PMSO.** PMSO is versatile, especially for bilateral distal extension RPD construction.
+
+**Bell and Levy:** the vertical osteotomy cut should be **5 mm above the apices** of the posterior teeth, safe for neurovascular regeneration of the pulps.
+
+**Procedure**
+
+1. Vestibular incision first premolar to second molar; full thickness flap.
+2. Cuts 5 mm above apices and interdentally with fine burs, sparing roots.
+3. Palatal cuts completed transantrally with osteotomes (printed "osteotomies").
+4. Anterior cut interdental; posterior cut limited to the third molar socket.
+5. Downfracture, remove bone superiorly and reposition as planned.
+6. Fix with **miniplates and screws**; evaluate clinically and radiographically at **6 months.**
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the lateral sinus wall with the trap door window, raised membrane and graft, showing the 3 mm inferior margin. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Ways to Regain Interocclusal Clearance
+
+| Option | Comment |
+| --- | --- |
+| Extraction of supraerupted teeth | Commonest conventional method |
+| Intentional RCT and crown reduction | Keeps tooth |
+| Orthodontic intrusion with implants | Slower, nonsurgical |
+| PMSO | Repositions the dentoalveolar segment |
+| Source | OMS Reference [p648] |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the lateral sinus wall with the trap door window, raised membrane and graft, showing the 3 mm inferior margin.
+
+
+### High-Yield Viva Voce Pearls
+- Purpose of sinus lift? (Answer: To gain bone for implants in the atrophic pneumatized posterior maxilla. [p646])
+- Who performed the first sinus graft? (Answer: Tatum in 1986 (printed Totum). [p646])
+- Name sinus graft materials. (Answer: Autogenous, allogenic, tricalcium phosphate, hydroxyapatite, ceramics, bovine apatite. [p646])
+- Where is the window? (Answer: Lateral and posterior to the canine fossa. [p646])
+- Length and level of the inferior cut? (Answer: 15 to 20 mm, 3 mm above the sinus floor. [p646])
+- Which membrane is elevated? (Answer: Schneiderian membrane. [p647])
+- Wait before implants in two stage lift? (Answer: 6 to 9 months. [p647])
+- Which osteotomy augments the maxilla with grafts? (Answer: Total Le Fort I. [p648])
+- What causes loss of interocclusal clearance? (Answer: Supraeruption of the unopposed tooth. [p648])
+- Bell and Levy's rule? (Answer: Cut 5 mm above the apices. [p648])
+- Extent of PMSO incision? (Answer: First premolar to second molar. [p648])
+- Fixation of the segment? (Answer: Miniplates and screws. [p649])
+
+
+---
+
+<a id='prepros_ch36_distraction_osteogenesis_and_ridge_split'></a>
+## Distraction Osteogenesis for Preprosthetic Purpose and Piezosurgical Ridge Splitting
+**Category:** Preprosthetic Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- Distraction osteogenesis forms new bone and soft tissue by slow controlled distraction of segments with preserved periosteal and medullary blood supply (OMS Reference, p649).
+- Block et al. and Chin and Toth (1996) first used it for ridge augmentation before implants; success 90.4% (p649).
+- Vertical DO: latency 5-7 days, rate 1 mm/day, consolidation 3-4 months (p650).
+- Contraindications: severe osteoporosis, no space for the device, extreme age (p649).
+- Ridge split: piezoelectric sagittal osteotomy at the crest, gradual expansion using bone elasticity, implant in the same stage with bovine hydroxyapatite in the gap (p651-p652).
+
+> [!TIP]
+> **Clinical Pearl:** In vertical distraction keep the crestal and lingual soft tissue attached to the transport segment: that pedicle is its only blood supply.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Define distraction osteogenesis. Describe its use in ridge augmentation.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Vertical distraction of the alveolar ridge.
+2. **[Predicted]** Ridge split technique.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Latency, rate and consolidation of DO?
+2. **[Predicted]** Contraindications of DO?
+3. **[Predicted]** Advantages of piezosurgical ridge expansion?
+
+
+#### 2. Definition, History, Types, Indications and Contraindications
+
+(`OMS Reference` [p649])
+
+Distraction osteogenesis uses the body's own reparative mechanisms for hard and soft tissue reconstruction; an alternative to bone grafting in selected patients, planned accurately on 3D models.
+
+> "Distraction osteogenesis is a biological process of new bone formation along with its soft tissue, in which slow and controlled distraction of bony segments with preservation of periosteal and medullary blood supply, results in elongation of bone." (`OMS Reference` [p649])
+
+Tension stimulates new bone (with simultaneous soft tissue expansion) **parallel to the vector of distraction**; miniaturized devices allow small segment DO. **Block et al. and Chin and Toth (1996)** first used it for ridge augmentation before implants; **success 90.4%.**
+
+**Types:** (1) **vertical:** vertical alveolar dimension before prosthetics; (2) **horizontal:** correct interarch relationship of atrophic ridges.
+
+**Indications:** atrophic alveolus from periodontal disease, trauma, congenital deformity, marginal resection of a jaw tumor, extraction and traumatic avulsion.
+
+**Contraindications:** severe osteoporosis; insufficient space for the device; extremely advanced age.
+
+
+#### 3. Vertical Alveolar Distraction: Procedure
+
+(`OMS Reference` [p649-p650]; Figs 36.33 to 36.36)
+
+1. LA or GA; horizontal vestibular incision at the level of the planned osteotomy.
+2. Keep **crestal and lingual soft tissue intact** for viability of the segment.
+3. Microsagittal saw: two vertical cuts parallel to adjacent roots, joined by a horizontal cut; transport segment as large as possible without compromising remaining bone.
+4. Mobilize with an osteotome and place the distractor.
+5. Activate daily to the planned height.
+
+| Phase | Value |
+|---|---|
+| Latency | **5 to 7 days** |
+| Rate | **1 mm/day** |
+| Consolidation | **3 to 4 months** |
+
+
+#### 4. Horizontal Distraction
+
+(`OMS Reference` [p650-p651]; Figs 36.37)
+
+With a **Class III** residual ridge relationship, horizontal distraction after Le Fort I osteotomy of the edentulous maxilla can be used. The book reports the first such case in the world in 2006, with intraoral distractors and 10 mm advancement (the caption text is partly unreadable).
+
+
+#### 5. Piezosurgical Ridge Expansion (Ridge Split) with Immediate Implant
+
+(`OMS Reference` [p651-p652]; Figs 36.38)
+
+Long-standing edentulism leaves a thin ridge. Alternatives: guided bone regeneration with or without particulate bone and barriers, symphysis/ramus onlay grafts, interpositional osteoplasty. Ridge expansion increases available bone volume and leaves an ideal regenerative space.
+
+**Advantages of piezoelectric expansion:** precise, tactile controlled osteotomy; single stage implants where previously impossible; valid vascular supply and rich osteoinductive cellularity from diversion of the medulla; no second donor site and no micromovement of implants in particulate graft.
+
+**Procedure**
+
+1. Raise a mucoperiosteal flap.
+2. Sagittal osteotomy at the ridge centre with a piezoelectric saw tip.
+3. Sequential expansion with thicker and longer piezo scalpels until a mobile vestibular flap is obtained, using elasticity of the plates without fracture.
+4. Implant drilling as usual; primary stability from residual host bone and intact expanded cortices.
+5. Pack the space between plates and implants with **bovine hydroxyapatite** graft.
+6. Tension free closure.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the transport segment with two vertical and one horizontal cut and distractor, with a timeline of latency, distraction and consolidation. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Distraction Osteogenesis versus Ridge Split
+
+| Feature | Distraction | Ridge split |
+| --- | --- | --- |
+| Gain | Height or interarch correction | Width |
+| Timing of implant | After consolidation | Same stage |
+| Principle | Tension on a transport segment | Elastic expansion of cortices |
+| Source | OMS Reference [p649-p650] | [p651-p652] |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the transport segment with two vertical and one horizontal cut and distractor, with a timeline of latency, distraction and consolidation.
+
+
+### High-Yield Viva Voce Pearls
+- Define distraction osteogenesis. (Answer: New bone and soft tissue formation by slow controlled distraction of segments preserving periosteal and medullary blood supply. [p649])
+- Who first used DO for ridge augmentation? (Answer: Block et al. and Chin and Toth, 1996. [p649])
+- Success rate quoted? (Answer: 90.4%. [p649])
+- Types of alveolar DO? (Answer: Vertical and horizontal. [p649])
+- Contraindications? (Answer: Severe osteoporosis, lack of space for the device, extreme age. [p649])
+- Latency period? (Answer: 5 to 7 days. [p650])
+- Distraction rate? (Answer: 1 mm per day. [p650])
+- Consolidation period? (Answer: 3 to 4 months. [p650])
+- Which soft tissue must stay attached? (Answer: Crestal and lingual. [p649])
+- Orientation of vertical cuts? (Answer: Parallel to roots of adjacent teeth. [p649])
+- Instrument for ridge split? (Answer: Piezoelectric saw and scalpels. [p652])
+- Gap filler in ridge split? (Answer: Bovine hydroxyapatite synthetic graft. [p652])
+
+
+---
+
+<a id='prepros_ch36_mental_nerve_and_inferior_alveolar_nerve_repositioning'></a>
+## Mental Nerve Transposition and Repositioning of the Inferior Alveolar Nerve
+**Category:** Preprosthetic Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Mental foramen normally lies 1.5 cm below the alveolar crest and 3 cm from the midline; in atrophy it reaches the crest and denture loading causes shooting pain (OMS Reference, p652).
+- Mental nerve transposition repositions the nerve 8-10 mm inferiorly and distally, secured with gelfoam (p652-p653).
+- IAN repositioning by lateralization or fenestration allows longer implants with bicortical fixation; first case Jensen and Nock 1987 (p653).
+- Lateralization sections the incisive branch about 5 mm from the mental foramen (p653).
+- Rosenquist, 114 patients: 95% osseointegration at 6 months, 80% neurosensory change, 84% normal at 18 months (p654).
+
+> [!TIP]
+> **Clinical Pearl:** Counsel every patient on neurosensory change before moving the nerve: most recover, but it is common (80%) and can rarely be permanent.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the nerve repositioning procedures used in preprosthetic surgery.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Mental nerve transposition.
+2. **[Predicted]** Lateralization of the inferior alveolar nerve.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Normal position of the mental foramen?
+2. **[Predicted]** Two methods of IAN repositioning?
+
+
+#### 2. Mental Nerve Transposition
+
+(`OMS Reference` [p652-p653])
+
+Useful for **hyperesthesia from denture pressure** on a resorbed ridge. Normally the mental foramen is **1.5 cm from the alveolar crest and 3 cm from the midline** of the mandibular body; with extreme atrophy it lies at or near the crest and masticatory loading causes sharp shooting pain.
+
+1. Ascertain the foramen level on radiographs.
+2. Crestal incision with buccal releasing incisions in the premolar region; reflect inferiorly to find the nerve.
+3. Dissect below the foramen to the inferior border; free the nerve gently and hold it up with a hook; mobilize terminal branches upward for access.
+4. Cut a groove/window in the **buccal cortex only**, below the foramen.
+5. Reposition the nerve **8 to 10 mm inferiorly and 8 to 10 mm distally**; secure with **gelfoam** and suture.
+
+
+#### 3. Repositioning of the Inferior Alveolar Nerve
+
+(`OMS Reference` [p653]; Figs 36.39A, B)
+
+With severe posterior mandibular atrophy, only a few millimetres may lie between crest and canal; simultaneous nerve lateralization with implants is the optimum treatment. **First case: Jensen and Nock, 1987**, sensory function normal at **5 weeks.**
+
+**Advantages:** longer implants in the same sitting; better primary stability by bicortical fixation; only a simple OPG needed; neurovascular bundle better protected during placement; no bone graft.
+
+Incision in the vestibule below the crest with a releasing incision anterior to the mental foramen; mucoperiosteal flap.
+
+- **Lateralization:** osteotomy around the nerve continued as a posterior window until the nerve is freed from its bony course; **incisive branch sectioned about 5 mm from the mental foramen**; nerve lateralized and protected with a periosteal elevator; implants placed under direct vision into basal bone; cortical window replaced; closure.
+- **Fenestration:** cortical window **posterior to the mental foramen**; nerve drawn outwards gently with a **vessel loop** while implants are placed; **resorbable membrane** between implants and nerve.
+
+
+#### 4. Results
+
+(`OMS Reference` [p654])
+
+Rosenquist et al., 114 lateralization patients: **95%** osseointegration within 6 months; **80%** had neurosensory changes; after 18 months **84%** normalized, **4%** had well tolerated hypoesthesia, **one** patient had permanent anesthesia.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the buccal cortex with mental foramen, the window below it and the nerve repositioned inferiorly and distally. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Lateralization versus Fenestration
+
+| Feature | Lateralization | Fenestration |
+| --- | --- | --- |
+| Window | Around nerve, includes mental foramen region, continued posteriorly | Posterior to mental foramen |
+| Incisive branch | Sectioned | Left in place |
+| Nerve protection | Periosteal elevator | Vessel loop and resorbable membrane |
+| Source | OMS Reference [p653] |  |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the buccal cortex with mental foramen, the window below it and the nerve repositioned inferiorly and distally.
+
+
+### High-Yield Viva Voce Pearls
+- Normal distance of mental foramen from crest and midline? (Answer: 1.5 cm and 3 cm. [p652])
+- Indication for mental nerve transposition? (Answer: Pain or hyperesthesia from denture pressure on a resorbed ridge. [p652])
+- How far is the nerve repositioned? (Answer: 8 to 10 mm inferiorly and 8 to 10 mm distally. [p653])
+- What secures the nerve? (Answer: Gelfoam. [p653])
+- Which cortex is windowed? (Answer: Buccal only. [p652-p653])
+- Two methods of IAN repositioning? (Answer: Lateralization and fenestration. [p653])
+- Who reported the first case? (Answer: Jensen and Nock, 1987. [p653])
+- Advantages of lateralization? (Answer: Longer implants, bicortical stability, no bone graft, protection of nerve. [p653])
+- Which branch is sectioned? (Answer: Incisive branch about 5 mm from the mental foramen. [p653])
+- Membrane in fenestration? (Answer: Resorbable membrane between implants and nerve. [p653])
+- Neurosensory change in Rosenquist's series? (Answer: 80%, with 84% normal at 18 months. [p654])
+- Osseointegration in that series? (Answer: 95% within 6 months. [p654])
+
+
+---
+
 <a id='inf_ch42_etiology_classification_pathways_abscess_cellulitis'></a>
 ## Etiology, Classification and Pathways of Odontogenic Infection: Abscess versus Cellulitis, Acute and Chronic Forms
 **Category:** Orofacial Infections | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
@@ -17167,6 +18909,7 @@ Draw in exam: Flowchart 43.1: ORN, Stage I (exposed bone, 30 HBO, examine the wo
 - Condylar fractures (Ch 35): 5-8% of mandibular fractures; Wassmund 1934 Types I-V (10-45, 45-90 degrees); MacLennan 1952; Lindhal 1977; Thoma 1945; Spiessel and Schroll 1972; soft diet 10-15 days; IMF 2-3 weeks; open reduction 26-G wire, immobilization 15-20 days (OMS Reference, p606-p616).
 - Orofacial infections (Ch 42): second and third molar apices lie below the mylohyoid line (submandibular), premolars and first molars above it (sublingual); Hilton's method; drain 24 hours to 2-7 days; admission if fever over 101 F; trismus under 30 mm means difficult intubation; Ludwig's angina is bilateral submandibular, sublingual and submental (OMS Reference, p851-p903).
 - Osteomyelitis and ORN (Ch 43): Nelaton 1834; acute versus chronic limit 1 month; radiographic change after 3 weeks and 30-60% mineral loss; penicillin first choice; decortication 1-2 cm (Obwegeser 1960); HBO 90 minutes at 2.4 ATA; Antikoch's four drugs; ORN mandible 2-3%, extraction trigger 60-89%, Marx Three H (OMS Reference, p904-p938).
+- Preprosthetic surgery (Ch 36): correct, extend or augment the ridge; EBL up to 1 mm/year, mandible 4 times maxilla; Dean's intraseptal alveoloplasty needs no flap; lip switch needs 15 mm bone; superior border graft under 10 mm, inferior under 5-8 mm; alveolar distraction 5-7 days latency, 1 mm/day, 3-4 months consolidation (OMS Reference, p621-p654).
 
 > [!TIP]
 > **Clinical Pearl:** Keep three number sets sharp: the nerve resting potential (-70 to -90 mV), the dose limits (4.4 or 7.0 mg/kg lignocaine; 0.2 or 0.04 mg epinephrine) and the injection depths (PSA 16 mm, Gow-Gates 25 mm, Vazirani-Akinosi 25-30 mm).
@@ -17536,6 +19279,27 @@ Draw in exam: Flowchart 43.1: ORN, Stage I (exposed bone, 30 HBO, examine the wo
 | ORN incidence | Mandible **2-3%**; extraction trigger **60-89%**; mean latency **7.5 years**, up to **20** `[p932]` |
 | ORN HBO stages | Stage I **30** then **10**; Stage II **10**; Stage III **30**; III R **10** plus **10** `[p937]` |
 | Prevention | RT delay **10-14 days**; no dentures for **1 year**; fluoride gel **15 minutes** twice daily for **2 weeks** `[p938]` |
+
+
+#### Preprosthetic Surgery (Ch 36): Numbers and Names
+
+| Item | Exact Value / Fact (`OMS Reference`) |
+|---|---|
+| Edentulous bone loss | Up to **1 mm/year**; first year **10 times** later years; mandible **4 times** maxilla `[p622]` |
+| Ridge classification | **Mercier (1995)** Types I to IV `[p623]` |
+| Alveoloplasty in severe periodontitis | **4 to 6 weeks** after extractions `[p626]` |
+| Dean's alveoloplasty | Maxilla; no flap; greenstick labial cortex `[p626-p628]` |
+| Tori incidence | Palatal **20% F, 10% M**; mandibular **8%**, bilateral **80%** `[p630]` |
+| Relapse, secondary epithelization | About **50%** `[p637]` |
+| Submucosal vestibuloplasty | MacIntosh and Obwegeser **1967** `[p637]` |
+| Lip switch bone height | **15 mm** or more; Kazanjian **1924**, Godwin **1947** `[p639]` |
+| Superior border graft | Height under **10 mm**; ribs **5th to 9th** `[p641]` |
+| Inferior border graft | Under **5-8 mm**; gain **11-17 mm**, **5%** resorption `[p642-p643]` |
+| Autograft resorption | **28%** 6 months, **45%** 1 year, **78%** 2 years, **89%** 3-5 years `[p648]` |
+| Sinus lift | Cut **15-20 mm**, **3 mm** above floor; wait **6-9 months** `[p646-p647]` |
+| PMSO | **5 mm** above apices `[p648]` |
+| Distraction | Latency **5-7 days**, **1 mm/day**, consolidation **3-4 months** `[p650]` |
+| Mental nerve | Foramen **1.5 cm** from crest; move **8-10 mm** `[p652-p653]` |
 
 
 ### High-Yield Viva Voce Pearls

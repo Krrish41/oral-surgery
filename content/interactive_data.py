@@ -328,3 +328,11 @@ _sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)
 from content.inf_extras import INF_PRESETS, INF_COMPARISONS
 CLASSIFICATION_PRESETS.update(INF_PRESETS)
 COMPARISON_PAIRS.extend(INF_COMPARISONS)
+
+
+# --- Section 8: Preprosthetic Surgery (content/prepros_extras.py) ---
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from content.prepros_extras import PREPROS_PRESETS, PREPROS_COMPARISONS
+CLASSIFICATION_PRESETS.update(PREPROS_PRESETS)
+COMPARISON_PAIRS.extend(PREPROS_COMPARISONS)
