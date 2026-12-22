@@ -4845,18 +4845,284 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
-    "title": "Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 37,
-    "readingTime": "37 min read",
+    "id": "medical-emergencies-in-the-dental-clinic-definition-patient-at-risk-and-preparedness",
+    "title": "Medical Emergencies in the Dental Clinic: Definition, Patient at Risk and Preparedness",
+    "category": "Medical Emergencies",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
     "portal": "omfs",
     "portalName": "Oral and Maxillofacial Surgery Pro",
     "paper": "Year IV \u00b7 OMFS",
     "chapter": 256,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/medical-emergencies-in-the-dental-clinic-definition-patient-at-risk-and-preparedness",
+    "order": 256,
+    "tags": [
+      "Medical Emergencies",
+      "omfs",
+      "medical-emergencies-in-the-dental-clinic-definition-patient-at-risk-and-preparedness"
+    ]
+  },
+  {
+    "id": "emergency-drug-kit-essential-and-optional-drugs-with-doses",
+    "title": "Emergency Drug Kit: Essential and Optional Drugs with Doses",
+    "category": "Medical Emergencies",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 257,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/emergency-drug-kit-essential-and-optional-drugs-with-doses",
+    "order": 257,
+    "tags": [
+      "Medical Emergencies",
+      "omfs",
+      "emergency-drug-kit-essential-and-optional-drugs-with-doses"
+    ]
+  },
+  {
+    "id": "emergency-instruments-and-equipment-aed-oxygen-airway-devices-and-monitors",
+    "title": "Emergency Instruments and Equipment: AED, Oxygen, Airway Devices and Monitors",
+    "category": "Medical Emergencies",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 258,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/emergency-instruments-and-equipment-aed-oxygen-airway-devices-and-monitors",
+    "order": 258,
+    "tags": [
+      "Medical Emergencies",
+      "omfs",
+      "emergency-instruments-and-equipment-aed-oxygen-airway-devices-and-monitors"
+    ]
+  },
+  {
+    "id": "emergency-drugs-i-adrenaline-oxygen-diazepam-salbutamol-saline-atropine-antihistamine-nitroglycerin-hydrocortisone",
+    "title": "Emergency Drugs I: Adrenaline, Oxygen, Diazepam, Salbutamol, Saline, Atropine, Antihistamine, Nitroglycerin, Hydrocortisone",
+    "category": "Medical Emergencies",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 259,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/emergency-drugs-i-adrenaline-oxygen-diazepam-salbutamol-saline-atropine-antihistamine-nitroglycerin-hydrocortisone",
+    "order": 259,
+    "tags": [
+      "Medical Emergencies",
+      "omfs",
+      "emergency-drugs-i-adrenaline-oxygen-diazepam-salbutamol-saline-atropine-antihistamine-nitroglycerin-hydrocortisone"
+    ]
+  },
+  {
+    "id": "emergency-drugs-ii-dextrose-esmolol-ephedrine-glucagon-naloxone-flumazenil-aspirin-ammonia",
+    "title": "Emergency Drugs II: Dextrose, Esmolol, Ephedrine, Glucagon, Naloxone, Flumazenil, Aspirin, Ammonia",
+    "category": "Medical Emergencies",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 260,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/emergency-drugs-ii-dextrose-esmolol-ephedrine-glucagon-naloxone-flumazenil-aspirin-ammonia",
+    "order": 260,
+    "tags": [
+      "Medical Emergencies",
+      "omfs",
+      "emergency-drugs-ii-dextrose-esmolol-ephedrine-glucagon-naloxone-flumazenil-aspirin-ammonia"
+    ]
+  },
+  {
+    "id": "basic-life-support-and-the-automatic-external-defibrillator-in-the-dental-clinic",
+    "title": "Basic Life Support and the Automatic External Defibrillator in the Dental Clinic",
+    "category": "Medical Emergencies",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 261,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/basic-life-support-and-the-automatic-external-defibrillator-in-the-dental-clinic",
+    "order": 261,
+    "tags": [
+      "Medical Emergencies",
+      "omfs",
+      "basic-life-support-and-the-automatic-external-defibrillator-in-the-dental-clinic"
+    ]
+  },
+  {
+    "id": "vasovagal-syncope-and-hyperventilation",
+    "title": "Vasovagal Syncope and Hyperventilation",
+    "category": "Medical Emergencies",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 262,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/vasovagal-syncope-and-hyperventilation",
+    "order": 262,
+    "tags": [
+      "Medical Emergencies",
+      "omfs",
+      "vasovagal-syncope-and-hyperventilation"
+    ]
+  },
+  {
+    "id": "asthma-and-bronchospasm-allergic-reaction-and-anaphylaxis",
+    "title": "Asthma and Bronchospasm; Allergic Reaction and Anaphylaxis",
+    "category": "Medical Emergencies",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 263,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/asthma-and-bronchospasm-allergic-reaction-and-anaphylaxis",
+    "order": 263,
+    "tags": [
+      "Medical Emergencies",
+      "omfs",
+      "asthma-and-bronchospasm-allergic-reaction-and-anaphylaxis"
+    ]
+  },
+  {
+    "id": "hypoglycemia-and-hyperglycemia-in-the-dental-clinic",
+    "title": "Hypoglycemia and Hyperglycemia in the Dental Clinic",
+    "category": "Medical Emergencies",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 264,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/hypoglycemia-and-hyperglycemia-in-the-dental-clinic",
+    "order": 264,
+    "tags": [
+      "Medical Emergencies",
+      "omfs",
+      "hypoglycemia-and-hyperglycemia-in-the-dental-clinic"
+    ]
+  },
+  {
+    "id": "angina-pectoris-and-acute-myocardial-infarction",
+    "title": "Angina Pectoris and Acute Myocardial Infarction",
+    "category": "Medical Emergencies",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 265,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/angina-pectoris-and-acute-myocardial-infarction",
+    "order": 265,
+    "tags": [
+      "Medical Emergencies",
+      "omfs",
+      "angina-pectoris-and-acute-myocardial-infarction"
+    ]
+  },
+  {
+    "id": "seizures-and-drug-overdose-reactions-lidocaine-opioid-benzodiazepine",
+    "title": "Seizures and Drug Overdose Reactions (Lidocaine, Opioid, Benzodiazepine)",
+    "category": "Medical Emergencies",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 266,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/seizures-and-drug-overdose-reactions-lidocaine-opioid-benzodiazepine",
+    "order": 266,
+    "tags": [
+      "Medical Emergencies",
+      "omfs",
+      "seizures-and-drug-overdose-reactions-lidocaine-opioid-benzodiazepine"
+    ]
+  },
+  {
+    "id": "choking-foreign-body-aspiration-and-cricothyrotomy",
+    "title": "Choking, Foreign Body Aspiration and Cricothyrotomy",
+    "category": "Medical Emergencies",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 267,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/choking-foreign-body-aspiration-and-cricothyrotomy",
+    "order": 267,
+    "tags": [
+      "Medical Emergencies",
+      "omfs",
+      "choking-foreign-body-aspiration-and-cricothyrotomy"
+    ]
+  },
+  {
+    "id": "hypotension-and-hypertension-in-the-dental-chair",
+    "title": "Hypotension and Hypertension in the Dental Chair",
+    "category": "Medical Emergencies",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 268,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/hypotension-and-hypertension-in-the-dental-chair",
+    "order": 268,
+    "tags": [
+      "Medical Emergencies",
+      "omfs",
+      "hypotension-and-hypertension-in-the-dental-chair"
+    ]
+  },
+  {
+    "id": "cerebrovascular-accident-and-transient-ischemic-attack",
+    "title": "Cerebrovascular Accident and Transient Ischemic Attack",
+    "category": "Medical Emergencies",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 269,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/cerebrovascular-accident-and-transient-ischemic-attack",
+    "order": 269,
+    "tags": [
+      "Medical Emergencies",
+      "omfs",
+      "cerebrovascular-accident-and-transient-ischemic-attack"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
+    "title": "Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 38,
+    "readingTime": "38 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 270,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/oral-surgery/#/topic/rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
-    "order": 256,
+    "order": 270,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "omfs",

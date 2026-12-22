@@ -265,4 +265,153 @@ EMERG_CHEAT_SECTIONS["ch50"] = {
 | Dopamine | **5-10 microgram/kg/min** in cardiogenic shock `[p1062]` |""",
 }
 
-# --- chapter 51 onwards is appended below ---
+# ---------------------------------------------------------------- Chapter 51 schematics
+def _svg_cric():
+    body = _title("Cricothyrotomy landmarks (OMS Reference p1077-p1078)")
+    body += _p("M150 40 L190 80 L230 40 L250 130 Q190 150 130 130 Z", "#e2e8f0", "#475569", 2)
+    body += _p("M140 150 Q190 165 240 150 L238 172 Q190 188 142 172 Z", "#fecaca", "#b91c1c", 2)
+    body += _p("M138 196 Q190 214 242 196 L242 224 Q190 242 138 224 Z", "#e2e8f0", "#475569", 2)
+    body += _p("M150 240 L150 300 M230 240 L230 300", stroke="#475569", width=2)
+    for y in (252, 270, 288):
+        body += _p(f"M150 {y} Q190 {y + 9} 230 {y}", stroke="#475569", width=4)
+    body += _p("M168 169 L212 169", stroke="#1e293b", width=4)
+    body += _lead(248, 90, 330, 70) + _lab(336, 72, "Thyroid cartilage", bold=True)
+    body += _lead(212, 169, 330, 130) + _lab(336, 128, "Cricothyroid membrane: horizontal", bold=True)
+    body += _lab(336, 142, "incision 1-1.5 cm in lower third")
+    body += _lead(240, 215, 330, 200) + _lab(336, 202, "Cricoid cartilage", bold=True)
+    body += _lead(230, 272, 330, 260) + _lab(336, 262, "Trachea", bold=True)
+    body += _lab(14, 322, "Vertical midline skin incision, open with nasal speculum or scalpel handle, tube 4-4.5; or 13 G needle.")
+    return _svg(640, 332, body)
+
+
+def _svg_cpr():
+    return _flow("Basic life support in the dental clinic (OMS Reference p1071-p1073)", [
+        ("1 Unresponsive", "not breathing normally: shout, call, ask for AED"),
+        ("2 Pulse", "carotid, 5 to 10 seconds"),
+        ("3 Compressions", "centre of chest, 2 inches, 100-120 per minute"),
+        ("4 Airway", "head tilt and chin lift"),
+        ("5 Breaths", "two of 1 second; ratio 30:2"),
+        ("6 AED", "pads right infraclavicular and left lateral; resume CPR"),
+    ])
+
+
+def _setup51():
+    _add("emerg_ch51_preparedness", _flow("Preventing and preparing for emergencies (OMS Reference p1065)", [
+        ("History", "medical, drug, allergy, by the dentist"), ("Vital signs", "pulse, pressure, breathing, temperature"),
+        ("ASA grade", "III and IV: consult physician"), ("Anxiety", "stress reduction, sedation"),
+        ("Kit", "crash cart, checked drugs"), ("Team", "BLS, ACLS, mock drills")]),
+         [("Define medical emergency.", "Sudden unexpected condition needing urgent care"), ("High risk ASA?", "III and IV"),
+          ("All staff need?", "BLS"), ("Anxious patient risk?", "Syncope, hyperventilation")],
+         "Readiness",
+         [("Recognize", "history", "ASA and vital signs", "Modify plan."), ("Equip", "kit", "Drugs and devices", "Ready."),
+          ("Train", "team", "BLS and drills", "Know roles.")])
+    _add("emerg_ch51_drug_kit", _flow("Emergency kit: drug and indication (OMS Reference p1066)", [
+        ("Adrenaline", "anaphylaxis, arrest"), ("Pheniramine", "allergy"), ("Nitroglycerin", "angina"),
+        ("Ephedrine", "hypotension"), ("Atropine", "bradycardia"), ("Salbutamol", "bronchospasm"),
+        ("Hydrocortisone", "allergy"), ("Glucose, dextrose, glucagon", "hypoglycemia"), ("Diazepam", "seizure"),
+        ("Aspirin", "infarction"), ("Naloxone", "opioid"), ("Flumazenil", "benzodiazepine")]),
+         [("Allergy antihistamine?", "Pheniramine"), ("Angina drug?", "Nitroglycerin"), ("Bradycardia drug?", "Atropine"), ("Seizure drug?", "Diazepam")],
+         "Essential and optional drugs",
+         [("Essential", "every clinic", "Ten items", "Table 51.1."), ("Optional", "advanced training", "Eight items", "Table 51.2.")])
+    _add("emerg_ch51_equipment", _flow("Emergency equipment (OMS Reference p1066-p1069)", [
+        ("AED", "ventricular fibrillation"), ("Oxygen", "E cylinder, 6 L/min about 2 hours"), ("Masks and Ambu bag", "positive pressure"),
+        ("Oral and nasal airways", "keep patency"), ("Laryngoscope, tubes, Magill", "tube 7 or 8"), ("Laryngeal mask", "3 or 4, blind"),
+        ("Oximeter, glucometer, monitor", "measure"), ("Suction, stethoscope, BP", "assess and clear"), ("IV set and cricothyrotomy", "access and airway")]),
+         [("Adult tube?", "7 or 8"), ("Adult laryngeal mask?", "3 or 4"), ("Cylinder type?", "E"), ("Cannula sizes?", "18-22 G")],
+         "Equipment groups",
+         [("Circulation", "heart", "AED, IV", "Shock and fluids."), ("Airway", "breathing", "Oxygen, bag, tubes", "Ventilate."),
+          ("Monitoring", "measure", "Oximeter, glucometer", "Diagnose.")])
+    _add("emerg_ch51_drugs_first", _flow("Adrenaline and oxygen doses (OMS Reference p1069-p1070)", [
+        ("Arrest", "1 mg IV every 3-5 min, flush 20 mL"), ("Low output", "2-10 microgram/min"), ("Asthma, allergy", "0.3 mg IM 1:1,000"),
+        ("Nasal prongs", "25-40% at 1-4 L/min"), ("Face mask", "35-70% at 4-15 L/min"), ("Target", "saturation above 90%")]),
+         [("Arrest adrenaline?", "1 mg IV"), ("Mask flow?", "4-15 L/min"), ("Atropinizing dose?", "3 mg"), ("Nitroglycerin dose?", "0.4 mg")],
+         "Routes",
+         [("IV", "fast", "Adrenaline, diazepam, atropine", "Titrate."), ("IM", "muscle", "Adrenaline, pheniramine", "Reliable."),
+          ("Inhaled", "airway", "Salbutamol, oxygen", "Repeatable."), ("Sublingual", "mouth", "Nitroglycerin", "Not swallowed.")])
+    _add("emerg_ch51_drugs_second", _flow("Reversal and rescue drugs (OMS Reference p1071)", [
+        ("Opioid", "naloxone 0.4 mg"), ("Benzodiazepine", "flumazenil 0.2 mg, max 1 mg"), ("Low sugar", "dextrose 50% or glucagon 1 mg"),
+        ("Infarction", "aspirin 150-300 mg chewed"), ("Syncope", "aromatic ammonia"), ("Tachycardia, high BP", "esmolol"),
+        ]),
+         [("Opioid antidote?", "Naloxone"), ("Benzodiazepine antidote?", "Flumazenil"), ("Glucagon dose?", "1 mg"), ("Ammonia use?", "Syncope")],
+         "Antidotes",
+         [("Naloxone", "opioid", "0.4 mg/mL", "Re-sedation possible."), ("Flumazenil", "benzodiazepine", "0.1 mg/mL", "Observe an hour."),
+          ("Glucagon", "glucose", "1 mg", "Needs glycogen.")])
+    _add("emerg_ch51_bls", _svg_cpr(),
+         [("Sequence?", "C-A-B"), ("Ratio?", "30:2"), ("Adult depth?", "At least 2 inches"), ("Commonest arrest rhythm?", "Ventricular fibrillation")],
+         "Life support levels",
+         [("BLS", "all staff", "CPR and AED", "Start at once."), ("ACLS", "surgeon", "Drugs and airway", "Advanced.")])
+    _add("emerg_ch51_syncope", _flow("Syncope and hyperventilation (OMS Reference p1073-p1074)", [
+        ("Syncope", "anxiety, vagal bradycardia, pale, faint"), ("Treat", "supine, legs up, ammonia, oxygen"),
+        ("Overbreathing", "PaCO2 under 35, alkalosis"), ("Cycle", "catecholamines and anxiety"),
+        ("Treat", "reassure, cupped hands, no oxygen"), ("Refractory", "diazepam or midazolam")]),
+         [("Syncope pulse?", "Slow and feeble"), ("Position?", "Supine, legs raised"), ("PaCO2 limit?", "Below 35 mm Hg"), ("Oxygen in overbreathing?", "No")],
+         "Fainting and overbreathing",
+         [("Syncope", "vagal", "Bradycardia, hypotension", "Lay flat."), ("Hyperventilation", "anxiety", "Hypocapnea", "Raise CO2.")])
+    _add("emerg_ch51_asthma_anaphylaxis", _flow("Anaphylaxis: order of action (OMS Reference p1075)", [
+        ("1 Adrenaline", "0.3 mg IM 1:1,000"), ("2 Airway and oxygen", "monitor"), ("3 Saline", "25-30 mL/kg"),
+        ("4 Hydrocortisone", "100 mg once stable"), ("5 Obstructed", "cricothyrotomy"), ("6 After", "name the allergen")]),
+         [("Anaphylaxis drug?", "Adrenaline"), ("Route?", "IM"), ("Asthma position?", "Upright"), ("Mild allergy drug?", "Pheniramine")],
+         "Allergic emergencies",
+         [("Mild", "skin", "Slow onset", "Antihistamine."), ("Anaphylaxis", "type I", "Hypotension, airway", "Adrenaline."),
+          ("Asthma", "airway", "Wheeze", "Salbutamol.")])
+    _add("emerg_ch51_glycemic", _flow("Low or high sugar (OMS Reference p1075-p1076)", [
+        ("Hypoglycemia", "sudden; cold wet skin; confusion"), ("Conscious", "sugar by mouth"), ("Unconscious", "dextrose 25-50 mL IV or glucagon 1 mg IM"),
+        ("Hyperglycemia", "slow; flushed dry skin; fruity breath"), ("Clinic", "supportive only"), ("Then", "shift to hospital")]),
+         [("Commonest cause of low sugar?", "Missed meal"), ("Cold wet skin?", "Hypoglycemia"), ("Fruity breath?", "Ketoacidosis"), ("Glucagon dose?", "1 mg")],
+         "Diabetic events",
+         [("Hypoglycemia", "common", "Sudden, dangerous", "Give glucose."), ("Hyperglycemia", "rare here", "Days to weeks", "Refer.")])
+    _add("emerg_ch51_chest_pain", _flow("Chest pain in the chair (OMS Reference p1076)", [
+        ("Stop and oxygen", "reduce demand, raise supply"), ("Nitroglycerin", "0.4 mg, every 5 min, max 3 in 15"), ("No relief", "think infarction"),
+        ("Aspirin", "150-325 mg chewed"), ("Transfer", "cardiologist early"), ("Arrest", "CPR and AED")]),
+         [("Angina duration?", "Within 5 minutes"), ("Contraindication to nitrate?", "Hypotension"), ("Aspirin dose?", "150-325 mg"), ("Damage in infarction?", "Permanent")],
+         "Cardiac pain",
+         [("Angina", "reversible", "Brief, effort related", "Nitroglycerin."), ("Infarction", "clot", "Persistent, damaging", "Aspirin and transfer.")])
+    _add("emerg_ch51_seizure_overdose", _flow("Seizure and overdose (OMS Reference p1076-p1077)", [
+        ("Protect", "on side, pad head"), ("Never", "restrain, gag or ventilate in the fit"), ("Status", "diazepam 10 mg IV over 2 min"),
+        ("Lidocaine early", "agitation, tinnitus, tremor"), ("Lidocaine late", "low pressure, slow heart, arrest"), ("Lidocaine care", "no antidote: support")]),
+         [("Status drug?", "Diazepam"), ("Active seizure length?", "1-2 minutes"), ("Lidocaine antidote?", "None"), ("Opioid antidote?", "Naloxone")],
+         "Neurological emergencies",
+         [("Epilepsy", "seizure", "Tonic-clonic", "Protect."), ("Local anesthetic", "toxicity", "Excite then depress", "Support.")])
+    _add("emerg_ch51_foreign_body", _svg_cric(),
+         [("Narrowest adult airway?", "Glottis"), ("Child under 5?", "Subglottis"), ("Infant manoeuvre?", "Back slaps, chest thrusts"), ("Incision?", "1-1.5 cm horizontal")],
+         "Choking",
+         [("Mild", "coughing", "Air moves", "Encourage cough."), ("Severe", "silent", "No speech or breath", "Thrusts."),
+          ("Failed", "surgical", "Obstruction persists", "Cricothyrotomy.")])
+    _add("emerg_ch51_bp", _flow("Blood pressure emergencies (OMS Reference p1078-p1079)", [
+        ("Low with slow pulse", "supine, atropine 0.5 mg to 3 mg"), ("Low, normal pulse", "saline, ephedrine 25 mg, phenylephrine"), ("Postural", "raise chair slowly"),
+        ("High, no symptoms", "time out, usual drug"), ("High with symptoms", "esmolol 0.5 mg/kg"), ("Stroke signs", "do not lower pressure")]),
+         [("Hypotension level?", "Systolic below 90"), ("Nifedipine sublingual?", "Not recommended"), ("Stroke and high BP?", "Do not lower"), ("Atropine maximum?", "3 mg")],
+         "Pressure problems",
+         [("Vasovagal", "slow pulse", "Atropine", "Supine first."), ("Hypovolemic", "fasting", "Fluids", "Saline."),
+          ("Hypertensive", "symptoms", "Esmolol", "Titrate.")])
+    _add("emerg_ch51_stroke", _flow("Stroke and TIA (OMS Reference p1079)", [
+        ("Who", "old, hypertensive, diabetic, atherosclerotic"), ("TIA", "slurred speech, weakness; gone within 24 h"), ("Stroke", "consciousness, speech, face, one side"),
+        ("Act", "urgent hospital transfer"), ("Meanwhile", "position, suction, monitor, oxygen"), ("Avoid", "lowering blood pressure")]),
+         [("TIA duration?", "Usually under 24 hours"), ("TIA referral?", "Neurologist at once"), ("Lower pressure?", "No"), ("Oxygen?", "Yes")],
+         "Cerebral events",
+         [("TIA", "transient", "Recovers", "Warning."), ("Stroke", "persisting", "Deficit", "Transfer.")])
+
+
+_setup51()
+
+EMERG_CHEAT_KEY_POINTS.append(
+    "Dental emergencies (Ch 51): adrenaline 0.3 mg IM for anaphylaxis; sugar for hypoglycemia; nitroglycerin 0.4 mg for angina; "
+    "diazepam 10 mg IV in status epilepticus; C-A-B and 30:2 for arrest (OMS Reference, p1065-p1079).")
+
+EMERG_CHEAT_SECTIONS["ch51"] = {
+    "title": "Medical Emergencies in the Clinic (Ch 51): Drug Doses",
+    "content": """| Emergency | First measures and dose (`OMS Reference`) |
+|---|---|
+| Syncope | Supine, legs raised, aromatic ammonia `[p1074]` |
+| Hyperventilation | Reassure, cupped hands, no oxygen `[p1074]` |
+| Asthma | Upright, salbutamol, oxygen 4-6 L/min `[p1074]` |
+| Anaphylaxis | Adrenaline **0.3 mg IM**; saline 25-30 mL/kg `[p1075]` |
+| Hypoglycemia | Oral sugar; 50% dextrose 25-50 mL; glucagon 1 mg `[p1076]` |
+| Angina, infarction | Nitroglycerin **0.4 mg**; aspirin 150-325 mg `[p1076]` |
+| Status epilepticus | Diazepam **10 mg IV** `[p1076]` |
+| Opioid, benzodiazepine | Naloxone 0.4 mg; flumazenil 0.2 mg to 1 mg `[p1077]` |
+| Hypotension with bradycardia | Atropine 0.5 mg, up to 3 mg `[p1078]` |
+| Cardiac arrest | CPR 30:2, AED, adrenaline 1 mg IV `[p1069-p1073]` |""",
+}
+
+# --- chapter 52 onwards is appended below ---

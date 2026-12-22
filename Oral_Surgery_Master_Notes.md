@@ -258,7 +258,21 @@
 253. [Management of the Patient on Oral Anticoagulants and Antiplatelet Drugs; INR](#emerg_ch50_anticoagulants) - *Medical Emergencies*
 254. [Shock: Definition, Classification, Hypovolemic Shock and Its Management](#emerg_ch50_shock) - *Medical Emergencies*
 255. [Cardiogenic, Septic and Neurogenic Shock (Vasovagal Syncope)](#emerg_ch50_shock_other) - *Medical Emergencies*
-256. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+256. [Medical Emergencies in the Dental Clinic: Definition, Patient at Risk and Preparedness](#emerg_ch51_preparedness) - *Medical Emergencies*
+257. [Emergency Drug Kit: Essential and Optional Drugs with Doses](#emerg_ch51_drug_kit) - *Medical Emergencies*
+258. [Emergency Instruments and Equipment: AED, Oxygen, Airway Devices and Monitors](#emerg_ch51_equipment) - *Medical Emergencies*
+259. [Emergency Drugs I: Adrenaline, Oxygen, Diazepam, Salbutamol, Saline, Atropine, Antihistamine, Nitroglycerin, Hydrocortisone](#emerg_ch51_drugs_first) - *Medical Emergencies*
+260. [Emergency Drugs II: Dextrose, Esmolol, Ephedrine, Glucagon, Naloxone, Flumazenil, Aspirin, Ammonia](#emerg_ch51_drugs_second) - *Medical Emergencies*
+261. [Basic Life Support and the Automatic External Defibrillator in the Dental Clinic](#emerg_ch51_bls) - *Medical Emergencies*
+262. [Vasovagal Syncope and Hyperventilation](#emerg_ch51_syncope) - *Medical Emergencies*
+263. [Asthma and Bronchospasm; Allergic Reaction and Anaphylaxis](#emerg_ch51_asthma_anaphylaxis) - *Medical Emergencies*
+264. [Hypoglycemia and Hyperglycemia in the Dental Clinic](#emerg_ch51_glycemic) - *Medical Emergencies*
+265. [Angina Pectoris and Acute Myocardial Infarction](#emerg_ch51_chest_pain) - *Medical Emergencies*
+266. [Seizures and Drug Overdose Reactions (Lidocaine, Opioid, Benzodiazepine)](#emerg_ch51_seizure_overdose) - *Medical Emergencies*
+267. [Choking, Foreign Body Aspiration and Cricothyrotomy](#emerg_ch51_foreign_body) - *Medical Emergencies*
+268. [Hypotension and Hypertension in the Dental Chair](#emerg_ch51_bp) - *Medical Emergencies*
+269. [Cerebrovascular Accident and Transient Ischemic Attack](#emerg_ch51_stroke) - *Medical Emergencies*
+270. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -42067,6 +42081,1722 @@ Draw in exam: a comparison chart of the four types of shock with the fault and f
 
 ---
 
+<a id='emerg_ch51_preparedness'></a>
+## Medical Emergencies in the Dental Clinic: Definition, Patient at Risk and Preparedness
+**Category:** Medical Emergencies | **Standard:** 15-Mark Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- Medical emergency is a sudden unexpected condition demanding urgent attention and treatment (OMS Reference, p1065).
+- Thorough medical and drug history, taken by the dentist in person, is mandatory (p1065).
+- ASA III and IV patients are at more risk of complications (p1065).
+- Anxious patients are at risk of syncope and hyperventilation (p1065).
+- Every team member should have completed a BLS provider course; an oral and maxillofacial surgeon should take ACLS (p1065).
+
+> [!TIP]
+> **Clinical Pearl:** The cheapest emergency drug is the history: most emergencies are prevented by history, examination and a modified treatment plan.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** How will you prepare a dental clinic and staff to handle medical emergencies?
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Recognition of the patient at risk.
+2. **[Predicted]** Stress reduction protocol.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Define medical emergency.
+2. **[Predicted]** Which ASA grades carry more risk?
+3. **[Predicted]** Who can have a medical emergency in the clinic?
+
+
+#### 2. Definition
+
+(`OMS Reference` [p1065])
+
+> "Medical emergency is defined as a sudden unexpected condition demanding urgent attention and treatment."
+
+- Can occur during treatment, or by chance while a patient or accompanying person is in the waiting area.
+- If not recognized and managed appropriately it can cause significant morbidity and mortality.
+- The clinic must be well equipped, and dentist and staff trained, including effective **basic life support (BLS)**.
+
+
+#### 3. Recognition of the Patient at Risk
+
+(`OMS Reference` [p1065])
+
+- Anyone can have an emergency, but recognizing risk allows the treatment plan to be modified.
+- **History:** thorough medical and drug history, mandatory, taken by the dentist in person. A questionnaire or standard history sheet may be filled by patient or staff, then reviewed by the dentist with dialogue history. Aim: current health, medical treatments, **allergy risk** and drugs being taken.
+- **Examination:** vital signs: pulse, blood pressure, respiration, temperature.
+- **ASA physical status I, II, III, IV** is a good risk indicator; **III and IV** are at more risk and may need medical review or physician consultation.
+- **Anxious and apprehensive patients:** risk of syncope and hyperventilation; recognize fear and anxiety; use a **stress reduction protocol**, including pharmacological sedation if needed.
+
+
+#### 4. Training of the Team
+
+(`OMS Reference` [p1065])
+
+- The emergency kit is prepared according to needs and training level.
+- The team must know the equipment, dosages and routes.
+- Every member should have completed a **BLS provider course**.
+- Oral and maxillofacial surgeons are recommended to take **ACLS**.
+- Dentist and dental nurse should be able to give **intramuscular and intravenous injections**.
+- The American Heart Association, Red Cross and American Dental Association run online BLS and ACLS courses.
+
+
+#### 5. Prevention and Teamwork
+
+(`OMS Reference` [p1079])
+
+- Most emergencies can be prevented by thorough history, physical examination and modification of the treatment plan.
+- Frequent **mock drills**; each member knows their exact role.
+- Stay calm and composed; no panic.
+- Periodic training, updating of skills and regular practice are the keys to a successful outcome.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a prevention flowchart: history, vital signs, ASA grade, physician consultation, stress reduction, ready kit and trained team. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### ASA grades and emergency risk
+
+| Grade | Action |
+| --- | --- |
+| ASA I and II | Routine care with history and vital signs |
+| ASA III and IV | Higher risk: medical review or physician consultation |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a prevention flowchart: history, vital signs, ASA grade, physician consultation, stress reduction, ready kit and trained team.
+
+
+### High-Yield Viva Voce Pearls
+- Define medical emergency. (Answer: A sudden unexpected condition demanding urgent attention and treatment)
+- Who should take the medical history? (Answer: The dentist in person)
+- Which vital signs? (Answer: Pulse, blood pressure, respiration, temperature)
+- Which grading predicts risk? (Answer: ASA physical status)
+- High risk ASA grades? (Answer: III and IV)
+- Anxious patients risk? (Answer: Syncope and hyperventilation)
+- Minimum course for all staff? (Answer: BLS provider)
+- Course advised for the maxillofacial surgeon? (Answer: ACLS)
+- Injection routes the dentist should master? (Answer: Intramuscular and intravenous)
+- How is team readiness kept up? (Answer: Frequent mock drills)
+- What prevents most emergencies? (Answer: History, examination and modified treatment plan)
+- Where else can an emergency occur? (Answer: In the waiting area)
+
+
+---
+
+<a id='emerg_ch51_drug_kit'></a>
+## Emergency Drug Kit: Essential and Optional Drugs with Doses
+**Category:** Medical Emergencies | **Standard:** 15-Mark Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Keep drugs in a crash cart, or a readily transportable tray or box (OMS Reference, p1065).
+- Essential list: adrenaline, pheniramine, nitroglycerin, ephedrine, atropine, salbutamol, hydrocortisone, glucose, saline or Ringer's lactate, distilled water (p1066).
+- Optional list for advanced training: esmolol, naloxone, flumazenil, dextrose 50%, glucagon, aspirin, diazepam, aromatic ammonia (p1066).
+- Adrenaline 0.3 mL of 1:1,000 IM for anaphylaxis (p1066).
+- Glucose 50 g is for the conscious patient (p1066).
+
+> [!TIP]
+> **Clinical Pearl:** Learn the kit as drug, strength, indication, dose: examiners ask one column and expect the other three.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Enumerate the drugs in a dental emergency kit with their indications and doses.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Essential emergency drugs.
+2. **[Predicted]** Optional emergency drugs.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Dose of hydrocortisone?
+2. **[Predicted]** Strength of adrenaline for cardiac arrest?
+3. **[Predicted]** Antidote for benzodiazepine?
+
+
+#### 2. Storage
+
+(`OMS Reference` [p1065])
+
+- Preferably in a designated **crash cart**.
+- If space is short, a large tray or box that is readily available and quickly transportable.
+
+
+#### 3. Table 51.1: Essential Drugs
+
+(`OMS Reference` [p1066])
+
+| No. | Drug | Indication | Dosage and route (as printed) |
+|---|---|---|---|
+| 1 | Epinephrine 1:1,000 (1 mg/mL); 1:10,000 (0.1 mg/mL) | Anaphylaxis; cardiac arrest | 0.3 mL IM; 1 mg (10 mL) in 5 minutes; 10 mL IV 1:10,000 in cardiac arrest |
+| 2 | Pheniramine maleate 22.5 mg/mL | Allergy | 1-2 mL, 45 mg IM or IV |
+| 3 | Nitroglycerin 0.4 mg tablets | Angina | Sublingual over 5 minutes; maximum 3 tablets in 15 minutes; not swallowed or chewed |
+| 4 | Ephedrine 50 mg/mL | Hypotension | IV 0.1-0.2 mL over 2-3 minutes, maximum 50 mg; or 0.5 mL IM or sublingual |
+| 5 | Atropine 0.5 mg/mL | Bradycardia | 0.5 mg sublingual, or 0.5 mg IV over 2-3 minutes; maximum 3 mg |
+| 6 | Salbutamol inhaler | Bronchospasm in asthma and allergy | 2-3 inhalations over 2 minutes; repeat as needed |
+| 7 | Hydrocortisone 100 mg/mL | Allergy | 100 mg IM or IV stat |
+| 8 | Glucose or sugar cubes 50 g | Hypoglycemia | Conscious patient chews or drinks |
+| 9 | Normal saline or Ringer's lactate 500 mL | Hypotension | IV 25-30 mL/kg |
+| 10 | Distilled water ampoules 5-10 mL | Dissolving and diluting drugs | Not applicable |
+
+
+#### 4. Table 51.2: Optional Drugs and Drugs for Advanced Clinicians
+
+(`OMS Reference` [p1066])
+
+| No. | Drug | Indication | Route and dosage (as printed) |
+|---|---|---|---|
+| 1 | Esmolol 10 mg/mL | Hypertension, narrow complex arrhythmias, supraventricular tachycardia | 0.5 mg/kg over one minute, or 10-20 mg (1-2 mL) increments IV every 1-2 minutes, titrated |
+| 2 | Naloxone 0.4 mg/mL | Opioid toxicity | 0.2-0.4 mg IV over 2-3 minutes or titrate; maximum 0.8 mg |
+| 3 | Flumazenil 0.1 mg/mL | Benzodiazepine overdose reversal (IV) | 0.2 mg over 2-3 minutes; maximum 1 mg IV |
+| 4 | Dextrose 50% | Hypoglycemia | 25-50 mL IV |
+| 5 | Glucagon 1 mg/mL | Hypoglycemia | 1 mg IM, SC or IV |
+| 6 | Aspirin 75 mg tablets | Myocardial infarction | 4 tablets chewed and swallowed |
+| 7 | Diazepam 5 mg/mL | Seizure, status epilepticus | 10 mg IV over 2 minutes |
+| 8 | Aromatic ammonia (granules or vaporoles) | Vasovagal syncope | Inhaled |
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a two-column chart of essential and optional drugs, each with indication and dose. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Antidotes in the kit
+
+| Poison or effect | Antidote | Maximum |
+| --- | --- | --- |
+| Opioid | Naloxone | 0.8 mg (table) |
+| Benzodiazepine | Flumazenil | 1 mg |
+| Lidocaine | None | Supportive care |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a two-column chart of essential and optional drugs, each with indication and dose.
+
+
+### High-Yield Viva Voce Pearls
+- Where are emergency drugs kept? (Answer: Crash cart, or a tray or box)
+- Adrenaline IM dose in anaphylaxis? (Answer: 0.3 mL of 1:1,000)
+- Adrenaline strength for cardiac arrest? (Answer: 1:10,000)
+- Pheniramine strength? (Answer: 22.5 mg/mL)
+- Nitroglycerin tablet strength? (Answer: 0.4 mg)
+- Ephedrine strength? (Answer: 50 mg/mL)
+- Atropine maximum dose? (Answer: 3 mg)
+- Hydrocortisone dose? (Answer: 100 mg IM or IV)
+- Fluid volume in hypotension? (Answer: 25-30 mL/kg)
+- Naloxone strength? (Answer: 0.4 mg/mL)
+- Flumazenil strength? (Answer: 0.1 mg/mL)
+- Diazepam dose in status epilepticus? (Answer: 10 mg IV over 2 minutes)
+- Aspirin in the kit? (Answer: 75 mg, four tablets chewed)
+
+
+---
+
+<a id='emerg_ch51_equipment'></a>
+## Emergency Instruments and Equipment: AED, Oxygen, Airway Devices and Monitors
+**Category:** Medical Emergencies | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Every clinic should have an automatic external defibrillator (OMS Reference, p1066).
+- A full E type oxygen cylinder gives 6 L/min for about 2 hours (p1066).
+- Endotracheal tube No. 7 or 8 and laryngeal mask No. 3 or 4 for adults (p1068).
+- Intravenous cannulae 18-22 G, four of different sizes (p1069).
+- Surgical cricothyrotomy needs just a scalpel and a nasal speculum (p1069).
+
+> [!TIP]
+> **Clinical Pearl:** A laryngeal mask goes in blind: it is the airway for the operator who cannot intubate.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the emergency equipment a dental clinic should have.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Automatic external defibrillator.
+2. **[Predicted]** Oxygen delivery devices.
+3. **[Predicted]** Laryngeal mask airway.
+4. **[Predicted]** Magill forceps.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What is an Ambu bag?
+2. **[Predicted]** Size of endotracheal tube in adults?
+3. **[Predicted]** What is a glucometer used for?
+
+
+#### 2. AED and Oxygen
+
+(`OMS Reference` [p1066-p1067])
+
+- **Automatic external defibrillator (AED):** the most important equipment to reverse ventricular fibrillation to normal rhythm.
+- **Oxygen:** the most important emergency lifesaving gas. Large hospitals: central piped supply. Small clinic: **E type cylinder** with flow meter and **Ventimask**, on wheels; a full cylinder gives **6 L/min for about 2 hours**.
+- **Face masks:** various sizes; can attach to the bag-valve device.
+- **Bag-valve-mask (Ambu bag):** room air positive pressure ventilation of an unconscious victim; can be enriched with oxygen.
+- **Oropharyngeal and nasopharyngeal airways:** keep the airway patent during ventilation of an unconscious patient.
+
+
+#### 3. Intubation and Airway Instruments
+
+(`OMS Reference` [p1068])
+
+| Instrument | What it is for |
+|---|---|
+| **Magill forceps** | Assists oro and nasotracheal intubation; picks foreign bodies from the oropharynx |
+| **Laryngoscope** | Visualizes the larynx at intubation |
+| **Endotracheal tubes** | Oro or nasotracheal intubation; **No. 7 or 8** in adults |
+| **Laryngeal mask airway** | Supraglottic device inserted blindly; prehospital use or when intubation skill is lacking; **No. 3 or 4** in adults |
+
+
+#### 4. Monitoring Equipment
+
+(`OMS Reference` [p1068-p1069])
+
+- **Pulse oximeter:** noninvasive oxygen saturation by finger probe.
+- **Glucometer:** chairside blood glucose; prick with a **26 G** needle and place a drop on the strip.
+- **Vital sign monitor:** blood pressure, ECG, oxygen saturation.
+- **Torch:** pupillary reflexes.
+- **Suction apparatus with tips:** secretions, vomitus, foreign body.
+- **Stethoscope:** breath and heart sounds; manual blood pressure.
+- **Sphygmomanometer:** blood pressure.
+
+
+#### 5. Access and Cricothyrotomy Set
+
+(`OMS Reference` [p1069])
+
+- **Disposable syringes and needles:** IM, IV and sublingual routes.
+- **Intravenous cannulae:** four, of different sizes, **18-22 G**.
+- **Adhesive tape:** fixes cannula and airway.
+- **Gauze and antiseptic:** skin preparation.
+- **IV stand and transfusion tubing set.**
+- **Cricothyrotomy set:** a commercial set is preferred (minimally invasive); can also be done surgically with a **scalpel and nasal speculum**.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a labelled layout of the emergency trolley: AED, oxygen, masks and bag, airways, laryngoscope and tubes, monitors, IV items, cricothyrotomy set. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Endotracheal tube versus laryngeal mask
+
+| Feature | Endotracheal tube | Laryngeal mask |
+| --- | --- | --- |
+| Insertion | Under vision with laryngoscope | Blind |
+| Adult size | 7 or 8 | 3 or 4 |
+| Skill | Higher | Lower |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a labelled layout of the emergency trolley: AED, oxygen, masks and bag, airways, laryngoscope and tubes, monitors, IV items, cricothyrotomy set.
+
+
+### High-Yield Viva Voce Pearls
+- Most important equipment for ventricular fibrillation? (Answer: AED)
+- Most important lifesaving gas? (Answer: Oxygen)
+- Cylinder type for a small clinic? (Answer: E type)
+- Duration at 6 L/min? (Answer: About 2 hours)
+- Full name of the Ambu device? (Answer: Bag-valve-mask device)
+- Use of Magill forceps? (Answer: Intubation and foreign body removal)
+- Adult endotracheal tube size? (Answer: No. 7 or 8)
+- Adult laryngeal mask size? (Answer: No. 3 or 4)
+- Needle for glucometer prick? (Answer: 26 G)
+- Cannula range in the kit? (Answer: 18-22 G)
+- Use of the torch? (Answer: Pupillary reflexes)
+- Two instruments for surgical cricothyrotomy? (Answer: Scalpel and nasal speculum)
+
+
+---
+
+<a id='emerg_ch51_drugs_first'></a>
+## Emergency Drugs I: Adrenaline, Oxygen, Diazepam, Salbutamol, Saline, Atropine, Antihistamine, Nitroglycerin, Hydrocortisone
+**Category:** Medical Emergencies | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Adrenaline in cardiac arrest: 1 mg IV bolus in 10 mL, flush with 20 mL saline, repeat every 3-5 minutes (OMS Reference, p1069).
+- Lack of oxygen is fatal within 5-6 minutes; keep saturation above 90% (p1070).
+- Nasal prongs give 25-40% at 1-4 L/min; face mask 35-70% at 4-15 L/min, never below 4 (p1070).
+- Nitroglycerin 0.4 mg sublingual, up to three times at 5 minute intervals; caution below 90-100 mm Hg systolic (p1070-p1071).
+- Hydrocortisone effect is delayed for hours, so it has very little role in the acute phase but prevents relapse (p1071).
+
+> [!TIP]
+> **Clinical Pearl:** Never withhold oxygen when it might be needed, with one exception taught in this chapter: the hyperventilating patient.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the drugs used in common dental emergencies with their doses and actions.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Adrenaline as an emergency drug.
+2. **[Predicted]** Oxygen therapy.
+3. **[Predicted]** Nitroglycerin.
+4. **[Predicted]** Atropine.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** How often is adrenaline repeated in CPR?
+2. **[Predicted]** What concentration does a face mask give?
+3. **[Predicted]** What is the side effect of salbutamol?
+
+
+#### 2. Epinephrine (Adrenaline)
+
+(`OMS Reference` [p1069-p1070])
+
+- A direct adrenergic agonist.
+- **Indications:** cardiac arrest, symptomatic bradycardia, severe hypotension, bronchospasm, anaphylaxis.
+- Outside cardiac arrest use with great caution (ventricular arrhythmias); by IV only in small titrated doses.
+- Ampoule **1:1,000 (1 mg/mL)**.
+
+| Situation | Dose |
+|---|---|
+| Cardiac arrest | IV bolus 1 mg (diluted in 10 mL saline, or as 1:10,000), then flush with 20 mL normal saline; repeat every **3-5 minutes** during CPR |
+| Profound bradycardia or hypotension | **2-10 microgram/min** infusion, titrated |
+| Intubated patient | Can be given intratracheally |
+| Asthma and allergy | **0.3 mg of 1:1,000 IM** |
+
+
+#### 3. Oxygen
+
+(`OMS Reference` [p1070])
+
+- Essential for metabolism; **lack is fatal within 5-6 minutes**.
+- Almost no adverse effect in the acute situation: do not withhold.
+- **Indications:** cardiac or respiratory arrest, angina, myocardial infarction, hypoxia of any cause.
+- Monitor with pulse oximeter; keep saturation **above 90%**.
+
+| Device | Oxygen concentration | Flow | Suited to |
+|---|---|---|---|
+| Intranasal prongs | 25-40% | 1-4 L/min | Mild hypoxia |
+| Face mask | 35-70% | 4-15 L/min, always above 4 | Moderate hypoxia |
+
+
+#### 4. Diazepam, Salbutamol and Normal Saline
+
+(`OMS Reference` [p1070])
+
+**Diazepam**
+
+- Safe, effective first-line drug for epileptic seizure.
+- Given **IV**, because IM is painful and unpredictable.
+- Usual dose **0.1 mg/kg**, titrated; excess causes respiratory depression.
+
+**Salbutamol**
+
+- Beta-2 agonist for bronchial asthma; best inhaled (inhaler or nebulizer), as often as necessary.
+- Side effects: **tachycardia, tremor, anxiety**; these set the upper limit for each patient.
+- IV occasionally in severe asthma with marked obstruction.
+
+**Normal saline 0.9%**
+
+- 154 mmol/L sodium chloride; isotonic and iso-osmolar.
+- **Fluid of choice in hypovolemia**; used to dilute drugs; 500 mL bottles.
+
+
+#### 5. Atropine and Pheniramine
+
+(`OMS Reference` [p1070])
+
+**Atropine**
+
+- Blocks vagal effects on the heart; used in asystole and severe bradycardia.
+- **3 mg** in an adult gives complete atropinization.
+- Usual dose **0.5 mg IV bolus** in asystole and sinus bradycardia.
+- Main adverse effect: sinus tachycardia, harmful in ischemic heart disease.
+
+**Extra (not from the source):** atropine is no longer recommended for asystole in AHA cardiac arrest algorithms.
+
+**Pheniramine maleate**
+
+- H1 antihistamine for mild to late-onset allergy.
+- **22.5-45 mg (1-2 mL)** IV or IM.
+
+
+#### 6. Nitroglycerin and Hydrocortisone
+
+(`OMS Reference` [p1070-p1071])
+
+**Nitroglycerin**
+
+- Forms: long-acting oral tablets, transmucosal and transcutaneous patches, IV solution; for the dental clinic the **sublingual tablet or spray**.
+- Drug of choice for chest pain with a history of angina.
+- Relaxes vascular smooth muscle, dilates systemic vessels, lowers venous return and resistance, so cardiac oxygen demand falls.
+- **0.4 mg** tablet or spray; may be repeated thrice at **5 minute** intervals; relief usually in **1-2 minutes**.
+- No relief: think of an evolving myocardial infarction.
+- Causes hypotension: caution when systolic is below **90-100 mm Hg**.
+
+**Hydrocortisone**
+
+- The source notes marked mineralocorticoid effects.
+- Useful in asthma and anaphylaxis, but benefit is delayed several hours: very little role in the acute emergency.
+- **100 mg IV**; prevents relapse.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a chart of oxygen devices with flow and concentration, and an adrenaline dose ladder by situation. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Nasal prongs versus face mask
+
+| Feature | Nasal prongs | Face mask |
+| --- | --- | --- |
+| Concentration | 25-40% | 35-70% |
+| Flow | 1-4 L/min | 4-15 L/min |
+| Hypoxia | Mild | Moderate |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a chart of oxygen devices with flow and concentration, and an adrenaline dose ladder by situation.
+
+
+### High-Yield Viva Voce Pearls
+- Adrenaline ampoule strength? (Answer: 1:1,000, 1 mg/mL)
+- IV adrenaline in cardiac arrest? (Answer: 1 mg every 3-5 minutes)
+- Flush after IV adrenaline? (Answer: 20 mL normal saline)
+- Time to death without oxygen? (Answer: 5-6 minutes)
+- Target saturation? (Answer: Above 90%)
+- Concentration by nasal prongs? (Answer: 25-40%)
+- Minimum flow for a face mask? (Answer: 4 L/min)
+- Why is diazepam not given IM? (Answer: Painful and unpredictable)
+- Sodium content of normal saline? (Answer: 154 mmol/L)
+- Atropinizing dose? (Answer: 3 mg)
+- Class of pheniramine? (Answer: H1 antihistamine)
+- Time to relief with nitroglycerin? (Answer: 1-2 minutes)
+- Why is hydrocortisone of little acute use? (Answer: Effect delayed several hours)
+
+
+---
+
+<a id='emerg_ch51_drugs_second'></a>
+## Emergency Drugs II: Dextrose, Esmolol, Ephedrine, Glucagon, Naloxone, Flumazenil, Aspirin, Ammonia
+**Category:** Medical Emergencies | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- Glucagon fails if liver glycogen is depleted (OMS Reference, p1071).
+- Naloxone 0.4 mg IM or IV reverses opioid respiratory depression (p1071).
+- Flumazenil 0.2 mg IV every 1-2 minutes to a maximum of 1 mg (p1071).
+- Aspirin 150-300 mg chewed and swallowed in evolving myocardial infarction (p1071).
+- Esmolol is an ultra short acting beta blocker, half-life under 10 minutes (p1071).
+
+> [!TIP]
+> **Clinical Pearl:** Both antidotes wear off before many of the drugs they reverse: watch for re-sedation.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Write about the antidotes and special drugs used in dental sedation emergencies.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Flumazenil.
+2. **[Predicted]** Naloxone.
+3. **[Predicted]** Glucagon.
+4. **[Predicted]** Aromatic ammonia.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** When does glucagon fail?
+2. **[Predicted]** Maximum dose of flumazenil?
+3. **[Predicted]** Why chew aspirin?
+
+
+#### 2. Dextrose, Glucagon and Distilled Water
+
+(`OMS Reference` [p1071])
+
+- **Dextrose 50%:** 25-50 mL IV for hypoglycemia in an unconscious diabetic.
+- **Glucagon:** raises glucose by converting liver glycogen into glucose; **will not work if liver glycogen is depleted**. For the unconscious hypoglycemic who cannot drink or chew. 1 mg powder with 1 mL distilled water, **IM or IV**; give oral sugar once conscious.
+- **Distilled water:** 5-10 mL ampoules for preparing parenteral drugs.
+
+
+#### 3. Esmolol and Ephedrine
+
+(`OMS Reference` [p1071])
+
+**Esmolol**
+
+- Short-acting beta blocker; half-life under **10 minutes**.
+- Short-term treatment of tachycardia and hypertension.
+- Available as 100 mg/mL, diluted to 10 mg/mL.
+- Initial IV dose **0.25 mg/kg** (17.5 mg for 70 kg) lowers pressure by an average **11/7 mm Hg**.
+- The source also gives **0.5 mg/kg** over 1 minute (Table 51.2, p1066, and p1079); both figures are kept.
+
+**Ephedrine**
+
+- Alpha and beta agonist that also releases endogenous norepinephrine.
+- Like adrenaline, but longer acting and less powerful.
+- Improves venous return and contractility: for hypotension.
+- 1 mL ampoule of 50 mg/mL; **25 mg (0.5 mL) IM or sublingual**, or IV **0.1-0.2 mL every 2-3 minutes** by tuberculin syringe, titrated to blood pressure and heart rate.
+
+
+#### 4. Naloxone and Flumazenil
+
+(`OMS Reference` [p1071])
+
+| Feature | Naloxone | Flumazenil |
+|---|---|---|
+| Action | Specific opioid antagonist | Specific benzodiazepine antagonist |
+| Reverses | Opioid respiratory depression | Sedation and respiratory depression |
+| Where needed | Clinics using opioid sedation or general anesthesia | Clinics using benzodiazepines such as midazolam |
+| Preparation | 0.4 mg/mL, single and multidose vials | 0.1 mg/mL, 5-10 mL multidose vials |
+| Dose | 0.4 mg (1 mL) IM or IV | 0.2 mg (2 mL) IV every 1-2 minutes, maximum 1 mg |
+
+
+#### 5. Aspirin and Aromatic Ammonia
+
+(`OMS Reference` [p1071])
+
+**Aspirin**
+
+- Antiplatelet that lowers mortality in evolving myocardial infarction.
+- **150-300 mg** chewed and swallowed for quick absorption.
+
+**Aromatic ammonia**
+
+- Respiratory stimulant for vasovagal syncope.
+- Granules in a closed container, or vaporoles crushed and inhaled.
+- Its noxious odour irritates the upper airway mucosa, stimulating the medullary respiratory and vasomotor centres, so respiration and blood pressure rise.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: an antidote chart: opioid to naloxone, benzodiazepine to flumazenil, with doses and maximum. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Glucose by route
+
+| Patient | Treatment |
+| --- | --- |
+| Conscious | Sugar or glucose to chew or drink |
+| Unconscious with IV access | 50% dextrose 25-50 mL |
+| Unconscious without IV | Glucagon 1 mg IM |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** an antidote chart: opioid to naloxone, benzodiazepine to flumazenil, with doses and maximum.
+
+
+### High-Yield Viva Voce Pearls
+- Volume of 50% dextrose? (Answer: 25-50 mL IV)
+- How does glucagon act? (Answer: Converts liver glycogen to glucose)
+- Dose of glucagon? (Answer: 1 mg IM or IV)
+- Half-life of esmolol? (Answer: Under 10 minutes)
+- Class of esmolol? (Answer: Beta blocker)
+- IM dose of ephedrine? (Answer: 25 mg)
+- How does ephedrine differ from adrenaline? (Answer: Longer acting and less powerful)
+- Naloxone dose? (Answer: 0.4 mg IM or IV)
+- Flumazenil maximum? (Answer: 1 mg)
+- Aspirin dose in infarction? (Answer: 150-300 mg chewed)
+- Why chew aspirin? (Answer: Quick absorption)
+- How does aromatic ammonia work? (Answer: Irritates airway and stimulates medullary centres)
+
+
+---
+
+<a id='emerg_ch51_bls'></a>
+## Basic Life Support and the Automatic External Defibrillator in the Dental Clinic
+**Category:** Medical Emergencies | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- 2015 AHA sequence is C-A-B for adults, children and infants, newborns excluded (OMS Reference, p1071).
+- Check the carotid pulse for 5 to not more than 10 seconds (p1072).
+- Compress at least 2 inches in adults and children, 1.5 inches in infants; ratio 30:2 (p1072).
+- Ventricular fibrillation is the commonest cause of adult cardiac arrest (p1073).
+- Survival falls about 10% for every minute before defibrillation (p1073).
+
+> [!TIP]
+> **Clinical Pearl:** Do not drag the patient to the floor: effective compressions can be given on the dental chair.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe basic life support for a patient who collapses in the dental chair.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Automatic external defibrillator.
+2. **[Predicted]** Chest compressions.
+3. **[Predicted]** C-A-B sequence.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What is the compression to breath ratio?
+2. **[Predicted]** Where are AED pads placed?
+3. **[Predicted]** Define defibrillation.
+
+
+#### 2. Guidelines and Sequence
+
+(`OMS Reference` [p1071])
+
+- The American Heart Association updates BLS and ACLS guidelines every **5 years**; the source cites the 2015 update.
+- Sequence changed from A-B-C to **C-A-B** (chest compression, airway, breathing) for adults, children and infants (excluding newborns).
+
+
+#### 3. Steps of CPR
+
+(`OMS Reference` [p1072])
+
+For a person who is **unresponsive and not breathing normally**:
+
+1. Shout for help or activate the emergency response system and ask for an AED.
+2. Check the **carotid pulse** for 5 seconds, not more than 10.
+3. If a pulse is not definitely felt, start chest compressions. Patient **supine on a hard surface**; effective compressions can be given on the dental chair.
+4. Heel of one hand on the centre of the chest, the other on top with fingers interlaced.
+5. Compress **at least 2 inches** in adults and children, **1.5 inches** in infants, at the rate printed as **100-200 per minute**.
+6. Open the airway with **head tilt and chin lift**.
+7. Pinch the nose, seal the mouth, give **two 1-second breaths**, watching the chest rise.
+8. Continue **30 compressions to 2 breaths** until help arrives; do not interrupt compressions for more than **10 seconds** to ventilate.
+
+**[WARNING] Source error (extra, not from the source):** the 2015 AHA rate is **100-120** compressions per minute, not 100-200. Answer 100-120.
+
+
+#### 4. Ventilation Devices
+
+(`OMS Reference` [p1072-p1073])
+
+- Mouth to mouth can be replaced by **mouth to mask** or a **bag-valve-mask (Ambu bag)**: two breaths of 1 second each while watching for chest rise.
+- A person with advanced training can secure the airway with orotracheal intubation or supraglottic devices such as the laryngeal mask.
+
+
+#### 5. Automatic External Defibrillator
+
+(`OMS Reference` [p1073])
+
+> "Defibrillation is the term used to describe a controlled electric shock administered to fibrillating heart, which may restore an organized rhythm enabling it to contract effectively."
+
+- A computerized device that analyses rhythm, decides whether a shock is needed and delivers it.
+- **Ventricular fibrillation is the commonest cause of adult cardiac arrest** and can be defibrillated.
+- Survival falls about **10% per minute** before defibrillation; every clinic should have one.
+- Voice and visual prompts guide the rescuer; minimal training; no ECG recognition needed.
+- **Pads:** one on the right of the bare chest just below the clavicle; the other to the side of the left nipple, top edge a few inches below the armpit.
+- Stand clear for the shock; **resume CPR immediately** after; check pulse after **2 minutes** of CPR.
+- If no shock is advised, resume CPR; after **five cycles** of 30:2 the AED reanalyses.
+- Continue until the victim regains consciousness or advanced help arrives.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the CPR flowchart from unresponsiveness to AED, with hand position and the two AED pad sites. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### A-B-C versus C-A-B
+
+| Feature | Old A-B-C | 2015 C-A-B |
+| --- | --- | --- |
+| First action | Airway | Chest compressions |
+| Applies to | Earlier guidance | Adults, children, infants |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the CPR flowchart from unresponsiveness to AED, with hand position and the two AED pad sites.
+
+
+### High-Yield Viva Voce Pearls
+- What does C-A-B stand for? (Answer: Chest compression, airway, breathing)
+- Which group is excluded from C-A-B? (Answer: Newborns)
+- How long to check the pulse? (Answer: 5 to 10 seconds)
+- Which pulse? (Answer: Carotid)
+- Depth in adults? (Answer: At least 2 inches)
+- Depth in infants? (Answer: 1.5 inches)
+- Ratio of compressions to breaths? (Answer: 30:2)
+- Maximum pause for breaths? (Answer: 10 seconds)
+- Airway manoeuvre? (Answer: Head tilt and chin lift)
+- Commonest cause of adult cardiac arrest? (Answer: Ventricular fibrillation)
+- Fall in survival per minute? (Answer: About 10%)
+- Right AED pad site? (Answer: Right chest just below the clavicle)
+- Action after a shock? (Answer: Resume CPR at once)
+
+
+---
+
+<a id='emerg_ch51_syncope'></a>
+## Vasovagal Syncope and Hyperventilation
+**Category:** Medical Emergencies | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- Syncope is sudden, transient loss of consciousness with spontaneous recovery, and the commonest emergency in dental practice (OMS Reference, p1073).
+- Mechanism: vagus-mediated reflex bradycardia with or without peripheral vasodilatation (p1073).
+- Treatment: supine with legs slightly raised, aromatic ammonia, airway, monitoring, oxygen (p1073-p1074).
+- Hyperventilation lowers PaCO2 below 35 mm Hg and can raise pH to 7.55 (p1074).
+- Hyperventilation is the only emergency where oxygen is not used; no paper bag (p1074).
+
+> [!TIP]
+> **Clinical Pearl:** Both patients feel faint. The syncope patient is pale with a slow pulse; the hyperventilating patient is breathing hard with a fast pulse and tingling hands.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Define syncope. Describe its pathophysiology, clinical features and management.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Vasovagal syncope.
+2. **[Predicted]** Hyperventilation.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Why is the pulse slow in syncope?
+2. **[Predicted]** How is PaCO2 raised safely?
+3. **[Predicted]** Which emergency does not need oxygen?
+
+
+#### 2. Syncope: Definition and Mechanism
+
+(`OMS Reference` [p1073])
+
+> "Syncope is defined as sudden, transient loss of consciousness with spontaneous recovery."
+
+- The **most common medical emergency** in dental practice.
+- Predisposing factors: extreme anxiety, fear, pain.
+- Inadequate blood to the brain from **vagus-mediated reflex bradycardia**, with or without peripheral vasodilatation.
+
+
+#### 3. Syncope: Features and Prevention
+
+(`OMS Reference` [p1073])
+
+- Light headedness, dizziness, pallor, nausea, sweating, visual disturbance, fainting.
+- Pulse **slow and feeble** (bradycardia and hypotension).
+- Prevention: stress reduction protocols, good communication, reassurance.
+
+
+#### 4. Syncope: Management
+
+(`OMS Reference` [p1073-p1074])
+
+1. Position **supine with legs slightly raised**.
+2. Aromatic ammonia as a respiratory stimulant: cerebral perfusion improves and consciousness returns quickly.
+3. Assess the airway; monitor vital signs.
+4. Oxygen by Ventimask or nasal cannula.
+5. Nonresolving hypotension is treated as hypotension.
+
+
+#### 5. Hyperventilation: Mechanism
+
+(`OMS Reference` [p1074])
+
+> "Some patients because of extreme anxiety and fear may start to breathe rapidly and deeply. This conscious overdrive of ventilation is known as hyperventilation."
+
+1. Excess washout of CO2: **PaCO2 below 35 mm Hg**.
+2. Hypocapnea constricts cerebral vessels: light headedness and dizziness.
+3. Continued overbreathing: **respiratory alkalosis**, pH up to **7.55**.
+4. Catecholamine release: palpitations, tachycardia, trembling, sweating.
+5. Anxiety increases breathing further: a **vicious cycle**.
+6. Tingling, muscle twitching and carpopedal tetany-like features, attributed to hypokalemia and hypocalcemia.
+
+
+#### 6. Hyperventilation: Management
+
+(`OMS Reference` [p1074])
+
+- Break the cycle: reassure and ask the patient to breathe slowly and normally.
+- **Only emergency in which oxygen is not called for.**
+- **Do not use paper bag rebreathing:** dangerously high CO2.
+- Most effective way to raise PaCO2: breathe through **cupped hands** over nose and mouth, or through a detached oxygen mask with holes for excess CO2 release.
+- Refractory cases: **diazepam or midazolam** sedation.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the hyperventilation vicious cycle, and the supine legs-raised position for syncope. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Syncope versus hyperventilation
+
+| Feature | Syncope | Hyperventilation |
+| --- | --- | --- |
+| Pulse | Slow, feeble | Fast, palpitations |
+| Breathing | Not the primary problem | Rapid and deep |
+| Consciousness | Lost briefly | Light headed, dizzy |
+| Oxygen | May be given | Not given |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the hyperventilation vicious cycle, and the supine legs-raised position for syncope.
+
+
+### High-Yield Viva Voce Pearls
+- Define syncope. (Answer: Sudden transient loss of consciousness with spontaneous recovery)
+- Commonest dental emergency? (Answer: Syncope)
+- Nerve responsible for the bradycardia? (Answer: Vagus)
+- Position in syncope? (Answer: Supine with legs slightly raised)
+- Stimulant used? (Answer: Aromatic ammonia)
+- PaCO2 in hyperventilation? (Answer: Below 35 mm Hg)
+- Acid-base change? (Answer: Respiratory alkalosis)
+- Blood pH may reach? (Answer: 7.55)
+- Why dizziness? (Answer: Cerebral vasoconstriction from hypocapnea)
+- Safe way to rebreathe? (Answer: Cupped hands over nose and mouth)
+- Why no paper bag? (Answer: Dangerously high CO2)
+- Drug in refractory cases? (Answer: Diazepam or midazolam)
+
+
+---
+
+<a id='emerg_ch51_asthma_anaphylaxis'></a>
+## Asthma and Bronchospasm; Allergic Reaction and Anaphylaxis
+**Category:** Medical Emergencies | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- Asthma is increased contractile response of small airway smooth muscle; triggers include anxiety, aerosols, aspirin and NSAIDs (OMS Reference, p1074).
+- Seat upright, give oxygen 4-6 L/min and salbutamol puffs every minute for 5 minutes (p1074-p1075).
+- Anaphylaxis is a type I reaction; epinephrine is the treatment of choice, 0.3 mg IM of 1:1,000 (p1075).
+- Pheniramine maleate 22.5-45 mg IM for slow-onset, mainly skin reactions (p1075).
+- Saline 25-30 mL/kg, hydrocortisone 100 mg after stabilization, cricothyrotomy for refractory laryngeal edema (p1075).
+
+> [!TIP]
+> **Clinical Pearl:** Asthmatic sits up, anaphylactic with low pressure lies down; both get oxygen, and adrenaline is never delayed in anaphylaxis.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Define anaphylaxis. Describe the clinical features and management of anaphylactic reaction in the dental clinic.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Acute asthmatic attack in the dental chair.
+2. **[Predicted]** Role of adrenaline in anaphylaxis.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Why IM and not subcutaneous adrenaline?
+2. **[Predicted]** Which analgesics provoke asthma?
+3. **[Predicted]** Drug of choice in mild allergy?
+
+
+#### 2. Asthma: Features and Prevention
+
+(`OMS Reference` [p1074])
+
+> "Asthma is characterized by increased contractile response of smooth muscles of small airways."
+
+- **Extrinsic** (allergic) or **intrinsic** (nonallergic).
+- Dental triggers: anxiety, aerosolized particulate matter, drugs such as **aspirin and NSAIDs**.
+- Coughing, wheezing, dyspnea, air hunger.
+- Ask known asthmatics to bring their inhaler; prophylactic use is advisable; keep a bronchodilator at the chairside.
+
+
+#### 3. Asthma: Management
+
+(`OMS Reference` [p1074-p1075])
+
+1. Seat **upright**.
+2. Oxygen **4-6 L/min** by face mask (or nasal cannula).
+3. Puffs from the patient's inhaler or the kit salbutamol, repeated **every minute for 5 minutes** or until better; inhaled drug is as effective as IV.
+4. Status asthmaticus where inhaler fails: consider **IV salbutamol**.
+5. **Hydrocortisone 100 mg IV** may prevent relapse.
+6. **Epinephrine 0.3 mg IM** as a last resort or without IV access (subcutaneous is no longer thought most efficacious).
+7. Monitor vital signs and keep saturation **above 90%**.
+
+**Seek medical help:** nonresolving wheeze, cyanosis, bradycardia, slow respiratory rate, deteriorating mental state.
+
+
+#### 4. Allergic Reaction and Anaphylaxis: Definition and Features
+
+(`OMS Reference` [p1075])
+
+> "An allergic reaction is antigen and antibody reaction to a substance (allergen) to which the patient has been previously sensitized."
+
+- Ranges from life-threatening **type I (anaphylaxis)** to **type IV** (delayed hypersensitivity).
+- Common allergens here: antibiotics, local anesthetics, latex; penicillins can cause true anaphylaxis.
+
+| System | Features |
+|---|---|
+| Skin (commonest) | Itching, redness, rash, urticaria |
+| Lungs | Severe bronchospasm |
+| Larynx | Edema and spasm: life-threatening |
+| Gut and others | Nausea, vomiting, diarrhea, rhinitis, conjunctivitis |
+| Circulation | Vasodilatation, hypotension, possible cardiac arrest |
+
+
+#### 5. Mild Allergy: Antihistamine
+
+(`OMS Reference` [p1075])
+
+- For slow-onset, mainly cutaneous reactions, **pheniramine maleate (Avil)** is the drug of choice.
+- **22.5-45 mg IM**, then **25 mg orally 3-4 times a day for 2 days**.
+- IV: dilute in **10 mL distilled water** (irritates the vein).
+
+
+#### 6. Anaphylaxis: Management
+
+(`OMS Reference` [p1075])
+
+- A true emergency. Bronchospasm or laryngeal edema calls for **early epinephrine**.
+- Epinephrine reverses the action of histamine and blocks further release.
+- **0.3 mg IM (1:1,000)**, or with venous access **1-3 mL of 1:10,000** slowly over 5 minutes, titrated closely (severe hypertension, fatal arrhythmias).
+- It is the only kit drug kept **preloaded**.
+- **IM, not subcutaneous:** skin vessels have only alpha receptors, so adrenaline constricts them and delays its own absorption; muscle vessels have beta-2 receptors that dilate and speed absorption.
+
+**Supportive care at the same time**
+
+1. Airway, vital signs, oxygen.
+2. Normal saline **25-30 mL/kg** quickly (fluid shifts out of the vessels).
+3. **Hydrocortisone 100 mg** once stabilized.
+4. Unrelieved severe laryngeal edema and spasm: **cricothyrotomy**.
+5. Tell the patient the allergen so it can be avoided.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: an anaphylaxis flowchart: stop allergen, call help, adrenaline 0.3 mg IM, airway and oxygen, saline, hydrocortisone, cricothyrotomy if needed. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Asthma versus anaphylaxis
+
+| Feature | Asthma | Anaphylaxis |
+| --- | --- | --- |
+| Blood pressure | Usually kept | Falls |
+| Skin | Usually normal | Rash, urticaria |
+| First drug | Salbutamol | Adrenaline |
+| Position | Upright | Supportive, treat hypotension |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** an anaphylaxis flowchart: stop allergen, call help, adrenaline 0.3 mg IM, airway and oxygen, saline, hydrocortisone, cricothyrotomy if needed.
+
+
+### High-Yield Viva Voce Pearls
+- What is the airway fault in asthma? (Answer: Increased contraction of small airway smooth muscle)
+- Drugs that provoke asthma? (Answer: Aspirin and other NSAIDs)
+- Position in asthma? (Answer: Upright)
+- Oxygen flow in asthma? (Answer: 4-6 L/min)
+- Frequency of salbutamol puffs? (Answer: Every minute for 5 minutes)
+- Type of hypersensitivity in anaphylaxis? (Answer: Type I)
+- Commonest organ in allergy? (Answer: Skin)
+- Drug of choice in anaphylaxis? (Answer: Epinephrine)
+- IM dose? (Answer: 0.3 mg of 1:1,000)
+- Why not subcutaneous? (Answer: Only alpha receptors there, absorption delayed)
+- Fluid volume? (Answer: 25-30 mL/kg saline)
+- Drug of choice in mild allergy? (Answer: Pheniramine maleate)
+- Only preloaded drug? (Answer: Epinephrine)
+
+
+---
+
+<a id='emerg_ch51_glycemic'></a>
+## Hypoglycemia and Hyperglycemia in the Dental Clinic
+**Category:** Medical Emergencies | **Standard:** 15-Mark Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- Hypoglycemia is commoner and sudden; hyperglycemia takes days or weeks to develop (OMS Reference, p1075).
+- Hypoglycemic skin is cold and wet; hyperglycemic skin is flushed and dry (p1075).
+- The commonest cause of hypoglycemia is a missed meal (p1076).
+- Conscious: glucose to drink or chew; unconscious: 25-50 mL of 50% dextrose IV or 1 mg glucagon IM (p1076).
+- Hyperglycemia: supportive care and shift to hospital (p1076).
+
+> [!TIP]
+> **Clinical Pearl:** When in doubt about which it is, give sugar: the book stresses that hypoglycemia is the sudden and more dangerous one, and confirm with the glucometer.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the features and management of hypoglycemia in a diabetic dental patient.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Differentiate hypoglycemia from hyperglycemia.
+2. **[Predicted]** Hypoglycemia.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Commonest cause of hypoglycemia?
+2. **[Predicted]** Which skin finding suggests it?
+3. **[Predicted]** What is given to an unconscious patient?
+
+
+#### 2. Background
+
+(`OMS Reference` [p1075])
+
+- Diabetics are prone to both hypoglycemic and hyperglycemic events; in dentistry hypoglycemia is commoner.
+- Hypoglycemia can be **sudden and more dangerous**; hyperglycemia takes **days or weeks**.
+- Lack of glucose to the brain: confusion, restlessness, headache or bizarre behaviour, then loss of consciousness.
+- Loss of consciousness from hyperglycemia is extremely unlikely in a dental clinic.
+
+
+#### 3. Differentiation
+
+(`OMS Reference` [p1075])
+
+| Sign | Hyperglycemia | Hypoglycemia |
+|---|---|---|
+| Skin | Flushed and dry | Cold and wet |
+| Blood pressure | Low (hypovolemia) | May be raised |
+| Breath | Fruity sweet odour (ketoacidosis) | Not stated |
+| Onset | Days or weeks | Sudden |
+
+A glucometer confirms the diagnosis.
+
+
+#### 4. Prevention and Management
+
+(`OMS Reference` [p1076])
+
+- **Commonest cause: missed meal.** Make sure diabetics eat before and after treatment.
+
+**Hypoglycemia**
+
+1. Conscious: glucose or sugar to drink or chew.
+2. Unconscious: **25-50 mL of 50% dextrose IV**, or **1 mg glucagon IM**.
+3. Vital signs and BLS protocol as for any unconscious patient.
+
+**Hyperglycemia**
+
+- Supportive only; shift to a nearby hospital for definitive management.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a decision chart: conscious versus unconscious hypoglycemia, and referral for hyperglycemia. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Hypoglycemia versus hyperglycemia
+
+| Feature | Hypoglycemia | Hyperglycemia |
+| --- | --- | --- |
+| Frequency in dentistry | Common | Less common |
+| Skin | Cold, wet | Flushed, dry |
+| Clinic treatment | Sugar, dextrose, glucagon | Support and refer |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a decision chart: conscious versus unconscious hypoglycemia, and referral for hyperglycemia.
+
+
+### High-Yield Viva Voce Pearls
+- Which is commoner in the dental clinic? (Answer: Hypoglycemia)
+- Which develops over days? (Answer: Hyperglycemia)
+- Skin in hypoglycemia? (Answer: Cold and wet)
+- Skin in hyperglycemia? (Answer: Flushed and dry)
+- Breath in ketoacidosis? (Answer: Fruity sweet)
+- Why is pressure low in hyperglycemia? (Answer: Hypovolemia)
+- Commonest cause of hypoglycemia? (Answer: Missed meal)
+- Chairside test? (Answer: Glucometer)
+- Conscious patient treatment? (Answer: Oral glucose)
+- IV treatment? (Answer: 25-50 mL of 50% dextrose)
+- IM alternative? (Answer: Glucagon 1 mg)
+- Hyperglycemia management? (Answer: Supportive care and hospital referral)
+
+
+---
+
+<a id='emerg_ch51_chest_pain'></a>
+## Angina Pectoris and Acute Myocardial Infarction
+**Category:** Medical Emergencies | **Standard:** 15-Mark Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Angina: chest pain from inadequate blood supply, brief, settling within 5 minutes without permanent damage (OMS Reference, p1076).
+- Infarction: clot in a coronary artery with permanent muscle damage and irritable, arrhythmia-prone myocardium (p1076).
+- Pain radiates to shoulders, arm, neck, jaw, upper abdomen (p1076).
+- Nitroglycerin 0.4 mg every 5 minutes, not more than three tablets in 15 minutes; contraindicated with hypotension (p1076).
+- Aspirin 150-325 mg chewed, then cardiologist as early as possible (p1076).
+
+> [!TIP]
+> **Clinical Pearl:** Jaw pain that comes with effort and goes with rest is not a tooth.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** How will you manage a patient who develops chest pain in the dental chair?
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Angina pectoris.
+2. **[Predicted]** Acute myocardial infarction.
+3. **[Predicted]** Nitroglycerin.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** How long does an anginal episode last?
+2. **[Predicted]** Dose of aspirin?
+3. **[Predicted]** When is nitroglycerin contraindicated?
+
+
+#### 2. Definitions and Features
+
+(`OMS Reference` [p1076])
+
+> "Angina is feeling of chest pain due to inadequate blood supply to heart."
+
+> "Acute myocardial infarction is due to development of clot in one of the coronary arteries. There is lack of blood supply to the heart muscle with permanent damage."
+
+- Angina is from narrowing or spasm of a coronary artery; directly related to stress, anxiety or exercise; settles within **5 minutes**.
+- In both: chest pain, heaviness, shortness of breath, nausea, vomiting; radiation to **shoulders, arm, neck, jaw, upper abdomen**.
+
+
+#### 3. Goals and Angina Management
+
+(`OMS Reference` [p1076])
+
+- Goal: **decrease cardiac oxygen demand or increase supply**.
+
+1. Supplemental oxygen by mask or nasal cannula.
+2. **Nitroglycerin**, the single most effective vasodilator here: **0.4 mg sublingual every 5 minutes**, not more than three tablets over 15 minutes.
+3. Side effects: flushing, pounding head, tachycardia, hypotension. **Contraindicated with concurrent hypotension.**
+
+
+#### 4. Myocardial Infarction and Arrest
+
+(`OMS Reference` [p1076])
+
+- Out of hospital: **aspirin 150-325 mg**, for example four 75 mg tablets chewed and swallowed. The source calls aspirin antifibrinolytic here.
+- Shift to a cardiologist as early as possible.
+- If it progresses to cardiac arrest: **BLS and CPR with an AED**.
+
+**Extra (not from the source):** aspirin is an **antiplatelet** drug, not an antifibrinolytic; the source's own drug section (p1071) calls it antiplatelet.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a chest pain algorithm: stop, oxygen, nitroglycerin, no relief means aspirin and transfer, arrest means CPR and AED. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Angina versus myocardial infarction
+
+| Feature | Angina | Myocardial infarction |
+| --- | --- | --- |
+| Cause | Narrowing or spasm | Clot |
+| Duration | Within 5 minutes | Persists |
+| Damage | None permanent | Permanent |
+| Nitroglycerin | Relieves | No relief |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a chest pain algorithm: stop, oxygen, nitroglycerin, no relief means aspirin and transfer, arrest means CPR and AED.
+
+
+### High-Yield Viva Voce Pearls
+- Define angina. (Answer: Chest pain due to inadequate blood supply to the heart)
+- Cause of infarction? (Answer: Clot in a coronary artery)
+- How long does angina last? (Answer: Usually within 5 minutes)
+- Sites of radiation? (Answer: Shoulders, arm, neck, jaw, upper abdomen)
+- Two goals of treatment? (Answer: Reduce oxygen demand or raise supply)
+- Nitroglycerin dose? (Answer: 0.4 mg sublingual)
+- Repeat interval? (Answer: Every 5 minutes)
+- Maximum in 15 minutes? (Answer: Three tablets)
+- Contraindication to nitroglycerin? (Answer: Hypotension)
+- Aspirin dose? (Answer: 150-325 mg chewed)
+- No relief with nitroglycerin suggests? (Answer: Evolving infarction)
+- Arrest in the chair? (Answer: CPR and AED)
+
+
+---
+
+<a id='emerg_ch51_seizure_overdose'></a>
+## Seizures and Drug Overdose Reactions (Lidocaine, Opioid, Benzodiazepine)
+**Category:** Medical Emergencies | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- Dental causes of seizure: epilepsy (most), hypoglycemia, hypoxia, local anesthetic overdose (OMS Reference, p1076).
+- Active seizure usually lasts 1-2 minutes; do not restrain, put nothing in the mouth, do not ventilate during it (p1076).
+- Status epilepticus: diazepam 10 mg IV over 2 minutes; children 0.2-0.5 mg/kg (p1076).
+- Lidocaine toxicity has no antidote; support airway and circulation (p1077).
+- Naloxone half-life 30-90 minutes and flumazenil 40-80 minutes, so re-sedation is possible (p1077).
+
+> [!TIP]
+> **Clinical Pearl:** Protect the patient from the room, not the room from the patient: turn on the side, pad the head, do not hold the limbs.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the management of a generalized seizure and of local anesthetic toxicity in the dental clinic.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Status epilepticus.
+2. **[Predicted]** Lidocaine overdose.
+3. **[Predicted]** Reversal of sedation overdose.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What should not be done during a seizure?
+2. **[Predicted]** Is there an antidote for lidocaine?
+3. **[Predicted]** Half-life of flumazenil?
+
+
+#### 2. Seizure: Definition and Features
+
+(`OMS Reference` [p1076])
+
+> "Seizure or convulsions is an abnormal electrical activity of brain, resulting in attack involving changes in consciousness, motor activity or altered sensory phenomenon."
+
+- Most patients have **epilepsy**; also hypoglycemia, hypoxia, local anesthetic overdose.
+- Tonic-clonic: muscles contract, consciousness lost, apnea, cyanosis, tongue biting; clonic phase with waves of contraction and relaxation; injury risk.
+- Mostly self-limiting; active seizure **1-2 minutes**; postictal drowsiness, fatigue, confusion.
+
+
+#### 3. Seizure: Management
+
+(`OMS Reference` [p1076])
+
+**Do not**
+
+- Restrain the movements.
+- Put any object in the mouth.
+- Attempt ventilation during the active phase.
+
+**Do**
+
+1. Turn the patient to the side to protect the airway.
+2. Place protective padding under the head.
+3. Afterwards monitor airway and vital signs; oxygen by mask or cannula.
+4. **Status epilepticus:** diazepam **10 mg IV over 2 minutes**; children **0.2-0.5 mg/kg IV**.
+5. Refer to the neurologist for anticonvulsant dose adjustment.
+
+
+#### 4. Drug Overdose: Causes and Lidocaine
+
+(`OMS Reference` [p1076-p1077])
+
+- Causes: excess dose, inadvertent intravascular injection, rapid administration.
+- Seen with local anesthetic; with sedation, opioids and benzodiazepines.
+
+| Phase of lidocaine toxicity | Features |
+|---|---|
+| Excitatory | Restlessness, agitation, confusion, blurred vision, ringing or buzzing in ears, fasciculations, tremors, seizures |
+| Depressive | Hypotension, bradycardia, respiratory and cardiac arrest |
+
+**Management:** maintain airway and circulation, oxygen, monitor vital signs, BLS. **No antidote:** support until recovery.
+
+
+#### 5. Opioid and Benzodiazepine Reversal
+
+(`OMS Reference` [p1077])
+
+| Feature | Naloxone | Flumazenil |
+|---|---|---|
+| For | Opioid respiratory depression | Midazolam and diazepam sedation |
+| Dose | 0.4 mg (1 mL) IM, IV or sublingual | 0.2 mg (2 mL) IV every 1-2 minutes, maximum 1 mg |
+| Half-life | 30-90 minutes | 40-80 minutes |
+| Caution | Shorter than most opioids except fentanyl: re-sedation | Shorter than most benzodiazepines; use only if they were given IV; observe 1 hour |
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a seizure management ladder, and the two phases of lidocaine toxicity. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Lidocaine toxicity phases
+
+| Feature | Early | Late |
+| --- | --- | --- |
+| Nervous system | Agitation, tinnitus, tremor, seizure | Depression |
+| Circulation | Not stated | Hypotension, bradycardia, arrest |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a seizure management ladder, and the two phases of lidocaine toxicity.
+
+
+### High-Yield Viva Voce Pearls
+- Commonest cause of seizure? (Answer: Epilepsy)
+- Dental causes besides epilepsy? (Answer: Hypoglycemia, hypoxia, local anesthetic overdose)
+- Usual length of active seizure? (Answer: 1-2 minutes)
+- Features after a seizure? (Answer: Drowsiness, fatigue, confusion)
+- Object in the mouth? (Answer: Never)
+- Position during seizure? (Answer: Turned to the side)
+- Diazepam in status epilepticus? (Answer: 10 mg IV over 2 minutes)
+- Children's diazepam dose? (Answer: 0.2-0.5 mg/kg IV)
+- Early sign of lidocaine toxicity in the ear? (Answer: Ringing or buzzing)
+- Antidote for lidocaine? (Answer: None)
+- Half-life of naloxone? (Answer: 30-90 minutes)
+- Observe after flumazenil for? (Answer: One hour)
+
+
+---
+
+<a id='emerg_ch51_foreign_body'></a>
+## Choking, Foreign Body Aspiration and Cricothyrotomy
+**Category:** Medical Emergencies | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- About 90% of swallowed objects pass without complications; sharp ones such as reamers and files need an urgent gastroenterologist (OMS Reference, p1077).
+- Narrowest airway: glottis in adults, subglottis in children below 5 (p1077).
+- Severe obstruction: weak cough, cannot breathe, speak or cry (p1077).
+- Children under 1 year: back slaps and chest thrusts, head down (p1077).
+- Cricothyrotomy: 1-1.5 cm horizontal incision in the lower third of the membrane; tube 4-4.5 (p1077).
+
+> [!TIP]
+> **Clinical Pearl:** A file that is coughing the patient is in the airway; a silent swallow still needs a radiograph and a specialist if it is sharp.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the management of foreign body aspiration in the dental clinic, including cricothyrotomy.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Heimlich maneuver.
+2. **[Predicted]** Cricothyrotomy.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Narrowest part of a child's airway?
+2. **[Predicted]** Why is cricothyrotomy preferred to tracheostomy?
+3. **[Predicted]** Which needle can puncture the membrane?
+
+
+#### 2. Swallowed Versus Aspirated
+
+(`OMS Reference` [p1077])
+
+- A dental instrument, extracted tooth or material may slip into the oropharynx.
+- Usually swallowed to the stomach; about **90%** pass through the gut without complications.
+- **Sharp** object (reamer, file): urgent gastroenterologist consultation.
+- Rarely enters the airway: larynx at the glottis (subglottis in children under 5), or via the trachea into a bronchus.
+- A foreign body in larynx or bronchus is an **acute emergency** needing urgent removal.
+- Airway obstruction is a leading cause of death in children below 5.
+
+
+#### 3. Mild and Severe Obstruction
+
+(`OMS Reference` [p1077])
+
+| Grade | Features |
+|---|---|
+| Mild | Cough reflex; the object may be coughed out |
+| Severe | Weak or ineffective cough; cannot breathe, speak or cry |
+
+
+#### 4. Removal
+
+(`OMS Reference` [p1077])
+
+1. Object visible in the oropharynx: **Magill forceps** or high volume suction; a laryngoscope improves vision.
+2. Encourage coughing and expectoration.
+3. Severe obstruction: **Heimlich maneuver** and abdominal thrusts.
+4. Under 1 year: **back slaps and chest thrusts**, head down.
+5. If these fail: surgical airway.
+
+
+#### 5. Cricothyrotomy
+
+(`OMS Reference` [p1077-p1078])
+
+> "Cricothyrotomy is the procedure of making an opening in cricothyroid membrane."
+
+The ASA recommends it as the procedure of choice for emergency airway: minimal complications compared with tracheostomy, quick, minimal equipment.
+
+1. Vertical midline incision with a scalpel over the cricothyroid area through skin, subcutaneous tissue and deep fascia; ignore skin-edge bleeding for now.
+2. Identify the cricothyroid membrane.
+3. Make a **1-1.5 cm horizontal incision** in its **inferior one-third**, towards the cricoid. Air may bubble.
+4. Enlarge with a nasal speculum, or insert and rotate the back end of the scalpel handle.
+5. Insert a **No. 4-4.5** tracheostomy or endotracheal tube.
+6. Attach oxygen and ventilate.
+
+**Alternative:** a **13 gauge, one inch** needle through the membrane; commercial kits are recommended for the emergency kit.
+
+Once stable, a pulmonologist removes the object. An object in one bronchus is not an acute emergency, as the patient is breathing: there is time to plan.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the neck with thyroid cartilage, cricothyroid membrane and cricoid, marking the horizontal incision. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Object in larynx versus one bronchus
+
+| Feature | Larynx | One bronchus |
+| --- | --- | --- |
+| Breathing | Partial or complete obstruction | Patient breathing |
+| Urgency | Immediate | Planned removal |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the neck with thyroid cartilage, cricothyroid membrane and cricoid, marking the horizontal incision.
+
+
+### High-Yield Viva Voce Pearls
+- Share of swallowed objects passing safely? (Answer: About 90%)
+- Sharp dental object swallowed? (Answer: Urgent gastroenterologist consultation)
+- Narrowest airway in adults? (Answer: Glottis)
+- Narrowest airway under 5 years? (Answer: Subglottis)
+- Features of severe obstruction? (Answer: Weak cough; cannot breathe, speak or cry)
+- Instrument to grasp a visible object? (Answer: Magill forceps)
+- Manoeuvre in adults? (Answer: Heimlich)
+- Manoeuvre under 1 year? (Answer: Back slaps and chest thrusts, head down)
+- Membrane opened in emergency airway? (Answer: Cricothyroid)
+- Size of membrane incision? (Answer: 1-1.5 cm horizontal)
+- Tube size? (Answer: 4-4.5)
+- Needle for puncture? (Answer: 13 gauge, one inch)
+
+
+---
+
+<a id='emerg_ch51_bp'></a>
+## Hypotension and Hypertension in the Dental Chair
+**Category:** Medical Emergencies | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Hypotension is systolic below 90 mm Hg; the commonest dental cause is vasovagal syncope (OMS Reference, p1078).
+- Orthostatic hypotension in the elderly: raise the chair slowly (p1078).
+- Atropine 0.5 mg every 5 minutes to 3 mg for hypotension with bradycardia (p1078).
+- Do not lower blood pressure if stroke is suspected (p1078).
+- Sublingual nifedipine is no longer recommended; esmolol 0.5 mg/kg over 1 minute (p1079).
+
+> [!TIP]
+> **Clinical Pearl:** Match the drug to the pulse: slow pulse gets atropine, normal or fast pulse gets fluids, ephedrine or phenylephrine.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** How will you manage hypotension and hypertensive episodes in the dental clinic?
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Postural hypotension.
+2. **[Predicted]** Hypertensive emergency in the dental chair.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which drug for hypotension with bradycardia?
+2. **[Predicted]** Why is nifedipine avoided?
+3. **[Predicted]** When must blood pressure not be lowered?
+
+
+#### 2. Hypotension: Causes and First Aid
+
+(`OMS Reference` [p1078])
+
+- **Systolic below 90 mm Hg**: inadequate cerebral perfusion and loss of consciousness.
+- Commonest dental cause: **vasovagal syncope**, with pulse usually **below 50**.
+- Supine with legs elevated usually restores it.
+- **Hypovolemia**, particularly in fasting patients.
+- **Orthostatic (postural) hypotension:** elderly patients standing after a long appointment: raise the chair slowly and let them get up slowly.
+
+
+#### 3. Hypotension: Drugs
+
+(`OMS Reference` [p1078])
+
+| Drug | When | Dose |
+|---|---|---|
+| **Atropine** | With bradycardia (vasovagal) | 0.5 mg IM or IV, every 5 minutes up to 3 mg |
+| **Normal saline** | To raise pressure | Rapid infusion |
+| **Ephedrine** | Normal heart | 25 mg IM or sublingual; may repeat in 5 minutes |
+| **Phenylephrine** | Normal heart rate or tachycardia; alpha agonist | 10 mg/mL ampoule diluted to 0.1 mg/mL; 0.1-0.2 mg (1-2 mL) increments IV slowly |
+
+The source spells the last drug "Phenylnephrine".
+
+
+#### 4. Hypertension
+
+(`OMS Reference` [p1078])
+
+- Transient rises with pain or restlessness in long procedures; rarely need more than a time out.
+- With chest pain, headache or visual disturbance, drugs may be needed.
+- **If stroke is suspected** (aphasia, paresthesia, paralysis), **do not lower the blood pressure**.
+- A known hypertensive who missed medication should take the usual dose.
+
+
+#### 5. Esmolol and Nifedipine
+
+(`OMS Reference` [p1079])
+
+- **Esmolol:** selective beta-1 blocker; brief duration (10-30 minutes); 10 mg/mL multidose vial; **0.5 mg/kg over 1 minute**, titrated with 20 mg (1-2 mL) increments every 1-2 minutes against repeated blood pressure and heart rate.
+- Also useful in narrow complex and supraventricular tachycardia.
+- **Sublingual nifedipine (opened capsule) is no longer recommended:** excessive fall in pressure can precipitate infarction or stroke.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a hypotension decision chart by pulse rate, and the rule for stroke with high blood pressure. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Atropine versus ephedrine
+
+| Feature | Atropine | Ephedrine |
+| --- | --- | --- |
+| Pulse | Slow | Normal heart |
+| Action | Vagal block | Alpha and beta agonist |
+| Dose | 0.5 mg, max 3 mg | 25 mg |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a hypotension decision chart by pulse rate, and the rule for stroke with high blood pressure.
+
+
+### High-Yield Viva Voce Pearls
+- Define hypotension. (Answer: Systolic pressure below 90 mm Hg)
+- Commonest dental cause? (Answer: Vasovagal syncope)
+- Pulse in vasovagal attack? (Answer: Usually below 50)
+- Who gets orthostatic hypotension? (Answer: Elderly after long appointments)
+- Atropine dose and maximum? (Answer: 0.5 mg, up to 3 mg)
+- Ephedrine dose? (Answer: 25 mg)
+- Action of phenylephrine? (Answer: Alpha agonist vasoconstriction)
+- Usual treatment of transient hypertension? (Answer: A time out to calm down)
+- Signs suggesting stroke? (Answer: Aphasia, paresthesia, paralysis)
+- Lower pressure in suspected stroke? (Answer: No)
+- Why is sublingual nifedipine avoided? (Answer: Excessive fall can cause infarction or stroke)
+- Esmolol dose? (Answer: 0.5 mg/kg over 1 minute)
+
+
+---
+
+<a id='emerg_ch51_stroke'></a>
+## Cerebrovascular Accident and Transient Ischemic Attack
+**Category:** Medical Emergencies | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Stroke and TIA are caused by interruption of blood supply to the brain (OMS Reference, p1079).
+- Typical patient: elderly with uncontrolled hypertension, diabetes and atherosclerosis (p1079).
+- TIA symptoms recover spontaneously, usually within 24 hours, and warn of a major stroke (p1079).
+- Stroke: altered consciousness, headache, vomiting, aphasia, facial paralysis, paraesthesia, hemiparesis (p1079).
+- Management: recognize and shift urgently to hospital, with BLS measures meanwhile (p1079).
+
+> [!TIP]
+> **Clinical Pearl:** A TIA that has fully recovered is still an urgent referral.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** How will you recognize and manage a stroke in the dental clinic?
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Transient ischemic attack.
+2. **[Predicted]** Cerebrovascular accident.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** How soon does a TIA resolve?
+2. **[Predicted]** Who is at risk?
+3. **[Predicted]** What is done while waiting for transport?
+
+
+#### 2. Definition and Risk
+
+(`OMS Reference` [p1079])
+
+> "Cerebrovascular accident (stroke) and transient ischemic attack (TIA) is caused by interruption of blood supply to brain."
+
+- Usually elderly with uncontrolled hypertension, diabetes, atherosclerosis.
+- The event may be **ischemic or hemorrhagic**.
+
+
+#### 3. Transient Ischemic Attack
+
+(`OMS Reference` [p1079])
+
+- Short lived; recovers spontaneously, usually within **24 hours**.
+- Slurred speech; temporary numbness or paralysis of face, arm or leg; monocular diplopia; loss of balance and coordination.
+- A **warning** of a major ischemic event: refer immediately to a neurologist.
+
+
+#### 4. Stroke: Features and Management
+
+(`OMS Reference` [p1079])
+
+**Features:** altered consciousness, headache, nausea, vomiting, inability to speak, facial paralysis, paraesthesia, hemipalsy.
+
+**Management**
+
+1. Recognize and shift urgently to a nearby hospital; early treatment is crucial in certain types.
+2. Meanwhile BLS: position to prevent aspiration, suction to maintain the airway, monitor vital signs, give oxygen.
+3. Do not lower blood pressure when stroke is suspected (p1078).
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a recognition chart for stroke signs with the actions taken before transfer. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### TIA versus stroke
+
+| Feature | TIA | Stroke |
+| --- | --- | --- |
+| Duration | Recovers within about 24 hours | Persists |
+| Action | Immediate neurologist referral | Urgent hospital transfer |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a recognition chart for stroke signs with the actions taken before transfer.
+
+
+### High-Yield Viva Voce Pearls
+- Cause of stroke and TIA? (Answer: Interruption of blood supply to the brain)
+- Two mechanisms? (Answer: Ischemic or hemorrhagic)
+- Risk factors? (Answer: Age, uncontrolled hypertension, diabetes, atherosclerosis)
+- TIA recovery time? (Answer: Usually within 24 hours)
+- Why is TIA important? (Answer: It warns of a major stroke)
+- Visual symptom of TIA? (Answer: Monocular diplopia)
+- Speech sign? (Answer: Slurred speech or inability to speak)
+- First priority? (Answer: Recognition and urgent transfer)
+- Why position the patient? (Answer: To prevent aspiration)
+- Is oxygen given? (Answer: Yes)
+- Lower blood pressure? (Answer: Not when stroke is suspected)
+- Who manages TIA follow up? (Answer: Neurologist)
+
+
+---
+
 <a id='chap_rapid_revision_cheat_sheet'></a>
 ## Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications
 **Category:** Rapid Revision & Cheat Sheet | **Standard:** Rapid Revision Master Cheat Sheet | **Reading Time:** 15 min read
@@ -42111,6 +43841,7 @@ Draw in exam: a comparison chart of the four types of shock with the fault and f
 - Premalignancy (Ch 47): erythroplakia up to 50%, speckled leukoplakia 20%, OSMF 7-13%, leukoplakia 3-6%, lichen planus 0.4%; high risk floor of mouth, tongue, lip (OMS Reference, p987-p999).
 - Implants (Ch 49): 47 degrees for 1 minute kills bone; torque 45 Ncm; second stage 3 months mandible, 6 months maxilla (OMS Reference, p1019-p1045).
 - Hemorrhage and shock (Ch 50): press 5 minutes; platelets above 80,000-100,000 for minor surgery; simple extraction with INR below 3.5; urine output above 40 mL/h in shock (OMS Reference, p1049-p1063).
+- Dental emergencies (Ch 51): adrenaline 0.3 mg IM for anaphylaxis; sugar for hypoglycemia; nitroglycerin 0.4 mg for angina; diazepam 10 mg IV in status epilepticus; C-A-B and 30:2 for arrest (OMS Reference, p1065-p1079).
 
 > [!TIP]
 > **Clinical Pearl:** Keep three number sets sharp: the nerve resting potential (-70 to -90 mV), the dose limits (4.4 or 7.0 mg/kg lignocaine; 0.2 or 0.04 mg epinephrine) and the injection depths (PSA 16 mm, Gow-Gates 25 mm, Vazirani-Akinosi 25-30 mm).
@@ -42741,6 +44472,22 @@ Draw in exam: a comparison chart of the four types of shock with the fault and f
 | INR | Normal **1.0**; 2.0-3.0; mechanical valve 3.0-4.5 `[p1060]` |
 | Shock grades | Under 20%, 20-40%, over 40% `[p1062]` |
 | Dopamine | **5-10 microgram/kg/min** in cardiogenic shock `[p1062]` |
+
+
+#### Medical Emergencies in the Clinic (Ch 51): Drug Doses
+
+| Emergency | First measures and dose (`OMS Reference`) |
+|---|---|
+| Syncope | Supine, legs raised, aromatic ammonia `[p1074]` |
+| Hyperventilation | Reassure, cupped hands, no oxygen `[p1074]` |
+| Asthma | Upright, salbutamol, oxygen 4-6 L/min `[p1074]` |
+| Anaphylaxis | Adrenaline **0.3 mg IM**; saline 25-30 mL/kg `[p1075]` |
+| Hypoglycemia | Oral sugar; 50% dextrose 25-50 mL; glucagon 1 mg `[p1076]` |
+| Angina, infarction | Nitroglycerin **0.4 mg**; aspirin 150-325 mg `[p1076]` |
+| Status epilepticus | Diazepam **10 mg IV** `[p1076]` |
+| Opioid, benzodiazepine | Naloxone 0.4 mg; flumazenil 0.2 mg to 1 mg `[p1077]` |
+| Hypotension with bradycardia | Atropine 0.5 mg, up to 3 mg `[p1078]` |
+| Cardiac arrest | CPR 30:2, AED, adrenaline 1 mg IV `[p1069-p1073]` |
 
 
 ### High-Yield Viva Voce Pearls
