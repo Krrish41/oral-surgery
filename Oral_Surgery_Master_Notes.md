@@ -26,124 +26,130 @@
 21. [Germectomy, Coronectomy & Complications of Impacted Tooth Surgery](#exo_ch20_germectomy_coronectomy_complications) - *Exodontia and Minor Oral Surgery*
 22. [Surgical Endodontics: Definition, Objectives, Indications & Contraindications](#exo_ch21_surgical_endodontics_indications_contraindications) - *Exodontia and Minor Oral Surgery*
 23. [Apicoectomy: Procedures, Flaps, Steps, Retropreparation, Retrograde Filling & Complications](#exo_ch21_apicoectomy_technique_retrograde_filling) - *Exodontia and Minor Oral Surgery*
-24. [General Care of the Injured Patient and Basic Principles: Priorities, Bleeding Control and Circulation](#trauma_ch29_general_care_principles_abc) - *Maxillofacial Trauma*
-25. [Airway Maintenance in Maxillofacial Trauma: Causes of Obstruction, Nonsurgical Measures and Tracheostomy](#trauma_ch29_airway_maintenance_tracheostomy) - *Maxillofacial Trauma*
-26. [Soft Tissue Injuries of the Face: Wound Management, Types of Wounds, Gunshot Injuries and Supportive Therapy](#trauma_ch29_soft_tissue_injuries_wound_management) - *Maxillofacial Trauma*
-27. [Maxillofacial Skeletal Injuries: Etiology, Preliminary Examination and History Taking](#trauma_ch30_etiology_preliminary_examination_history) - *Maxillofacial Trauma*
-28. [Local Clinical Examination of Maxillofacial Injuries: Extraoral, Intraoral, CSF Leak and Radiological Examination](#trauma_ch30_clinical_examination_radiology) - *Maxillofacial Trauma*
-29. [Fractures of the Jaw Bones: Signs and Symptoms, Principles of Treatment, Reduction (Closed and Open) and Immobilization](#trauma_ch30_fracture_signs_principles_of_treatment) - *Maxillofacial Trauma*
-30. [Intermaxillary Fixation: Dental Wiring Techniques (Essig, Gilmer, Risdon, Ivy, Stout) and Erich Arch Bars](#trauma_ch30_dental_wiring_arch_bars) - *Maxillofacial Trauma*
-31. [Splints for Jaw Fractures: Lateral Compression Splint, Gunning Splint, Peralveolar and Circumferential Wiring, Cast Metal Splint](#trauma_ch30_splints_peralveolar_circumferential_wiring) - *Maxillofacial Trauma*
-32. [Methods of Fixation: External Fixation (Head Cap, Halo), Internal Suspension, Transosseous Wiring, Antral Pack and Balloon](#trauma_ch30_methods_of_fixation_external_internal_suspension) - *Maxillofacial Trauma*
-33. [Bone Plate Osteosynthesis: Compression (AO) Plates, Champy Miniplates, Ideal Osteosynthesis Lines and Complications](#trauma_ch30_bone_plate_osteosynthesis_miniplates) - *Maxillofacial Trauma*
-34. [Applied and Surgical Anatomy of the Middle Third of the Face: Boundaries, Pillars, Nerves, Vessels and Orbit](#trauma_ch31_midface_applied_surgical_anatomy) - *Maxillofacial Trauma*
-35. [Classification of Midfacial Fractures: LeFort, Erich, Rowe and Williams, Marciani Modification and Dentoalveolar Fractures](#trauma_ch31_classification_of_midface_fractures) - *Maxillofacial Trauma*
-36. [LeFort I, II and III Fractures and Midline Separation of the Maxilla: Fracture Lines and Clinical Signs](#trauma_ch31_lefort_fractures_signs) - *Maxillofacial Trauma*
-37. [Fractures of the Zygomatic Complex: Applied Anatomy, Displacement, Classifications (Rowe, Manson, Zing, Ogata) and Signs](#trauma_ch31_zygomatic_complex_fractures) - *Maxillofacial Trauma*
-38. [Diplopia in Midface and Zygomatic Fractures: Types, Causes, Ocular Level, Forced Duction Test and Hess Chart](#trauma_ch31_diplopia_forced_duction_hess) - *Maxillofacial Trauma*
-39. [Enophthalmos, Blindness and Retrobulbar Hemorrhage in Midface Fractures](#trauma_ch31_enophthalmos_blindness_retrobulbar_hemorrhage) - *Maxillofacial Trauma*
-40. [Principles of Treatment of Midfacial Fractures and Methods of Reduction: Manual, Disimpaction Forceps and Elastic Traction](#trauma_ch32_principles_methods_of_reduction_midface) - *Maxillofacial Trauma*
-41. [Conservative and Open Treatment of Midface Fractures: Fixation by LeFort Type, Incisions and Manson's Energy Table](#trauma_ch32_conservative_open_treatment_midface) - *Maxillofacial Trauma*
-42. [Fracture of the Floor of the Orbit (Blow-out Fracture): Mechanism, Diagnosis and Treatment](#trauma_ch32_blowout_orbital_floor_fracture) - *Maxillofacial Trauma*
-43. [Treatment of Zygomatic Complex Fractures: Approaches (Gillies, Keen), Fixation Sites, Orbital Floor and Rim, Coronoid and Malunion](#trauma_ch32_zygomatic_fracture_treatment_approaches) - *Maxillofacial Trauma*
-44. [Fractures of the Nasal Bones: Types, Diagnosis, Closed Reduction (Walsham's and Asche's Forceps), Packing and Splints](#trauma_ch32_nasal_bone_fractures_treatment) - *Maxillofacial Trauma*
-45. [Applied Surgical Anatomy of the Mandible: Structure, Trajectories, Areas of Weakness, Blood Supply and Nerve Supply](#trauma_ch33_applied_anatomy_mandible) - *Maxillofacial Trauma*
-46. [Muscle Action and Displacement of Mandibular Fractures: Symphysis, Canine, Body and Edentulous Mandible](#trauma_ch33_muscle_action_displacement_mandibular_fractures) - *Maxillofacial Trauma*
-47. [Mandibular Fractures: Incidence, Etiology, Kruger's General Classification and Anatomical Classifications](#trauma_ch33_incidence_etiology_kruger_anatomical_classification) - *Maxillofacial Trauma*
-48. [Favorable and Unfavorable Fractures, Kazanjian and Converse Classification, AO (FLOSA) Classification and Grades of Severity](#trauma_ch33_favorability_kazanjian_ao_classification) - *Maxillofacial Trauma*
-49. [Mandibular Fractures in Children: Incidence, Conservative Therapy, Splints and Open Reduction](#trauma_ch34_mandibular_fractures_in_children) - *Maxillofacial Trauma*
-50. [Closed Reduction of Adult Mandibular Fractures and Indications for Open Reduction](#trauma_ch34_closed_reduction_and_open_reduction_indications) - *Maxillofacial Trauma*
-51. [Surgical Approaches to the Mandible: Intraoral Symphysis and Body Approaches and Risdon's Extraoral Incision](#trauma_ch34_surgical_approaches_to_the_mandible) - *Maxillofacial Trauma*
-52. [Transosseous Wiring: Upper Border and Lower Border Techniques and Detached Bone Fragments](#trauma_ch34_transosseous_wiring_upper_and_lower_border) - *Maxillofacial Trauma*
-53. [Teeth in the Line of Fracture: Old and Present Concepts, Management and Absolute Indications for Removal](#trauma_ch34_teeth_in_the_line_of_fracture) - *Maxillofacial Trauma*
-54. [Bone Plating in Mandibular Fractures: Noncompression Miniplate Osteosynthesis, Specifications, Technique and Complications](#trauma_ch34_bone_plating_miniplate_osteosynthesis) - *Maxillofacial Trauma*
-55. [Compression Plates (DCP and Eccentric DCP) and Reconstruction Plates in Mandibular Fractures](#trauma_ch34_compression_and_reconstruction_plates) - *Maxillofacial Trauma*
-56. [Mandibular Fractures with Multiple Facial Fractures and Fractures of the Edentulous Mandible](#trauma_ch34_multiple_facial_fractures_and_edentulous_mandible) - *Maxillofacial Trauma*
-57. [Complications of Mandibular Fracture Management: Early Complications, Malunion, Delayed Union and Nonunion](#trauma_ch34_complications_of_mandibular_fracture_management) - *Maxillofacial Trauma*
-58. [Incidence and Classification of Condylar Fractures: Unilateral or Bilateral, Rowe and Killey, MacLennan and Wassmund](#trauma_ch35_incidence_and_classification_of_condylar_fractures) - *Maxillofacial Trauma*
-59. [Comprehensive and Other Classifications of Condylar Fractures: Lindhal, Thoma, and Spiessel and Schroll](#trauma_ch35_lindhal_thoma_spiessel_classifications) - *Maxillofacial Trauma*
-60. [Etiology and Mechanism of Condylar Fractures](#trauma_ch35_etiology_and_mechanism_of_condylar_fractures) - *Maxillofacial Trauma*
-61. [Diagnostic Findings and Clinical Features of Condylar Fractures](#trauma_ch35_diagnostic_findings_of_condylar_fractures) - *Maxillofacial Trauma*
-62. [Nonsurgical Management of Condylar Fractures](#trauma_ch35_nonsurgical_management_of_condylar_fractures) - *Maxillofacial Trauma*
-63. [Surgical Correction of Condylar Fractures: Indications, Approaches and Fixation by Wiring or Miniplates](#trauma_ch35_surgical_correction_of_condylar_fractures) - *Maxillofacial Trauma*
-64. [Malunion (Dysarthrosis, Meta-arthrosis) and Pseudoarthrosis of the Mandibular Condyle](#trauma_ch35_malunion_dysarthrosis_meta_arthrosis_pseudoarthrosis) - *Maxillofacial Trauma*
-65. [Preprosthetic Surgery: Definition, Objectives, Ideal Denture Base, Examination and Treatment Planning](#prepros_ch36_definition_objectives_denture_base_examination) - *Preprosthetic Surgery*
-66. [Pathophysiology of Edentulous Bone Loss: Causes, Rate and Patterns of Residual Ridge Resorption](#prepros_ch36_edentulous_bone_loss_resorption_patterns) - *Preprosthetic Surgery*
-67. [Alveolectomy and Alveoloplasty: Simple, Intraseptal (Dean), Obwegeser Modification and Secondary](#prepros_ch36_alveolectomy_and_alveoloplasty) - *Preprosthetic Surgery*
-68. [Unfavorable Undercuts and Exostoses: Genial Tubercle, Mylohyoid Ridge, Palatal and Mandibular Tori](#prepros_ch36_genial_tubercle_mylohyoid_ridge_and_tori) - *Preprosthetic Surgery*
-69. [Maxillary Tuberosity Reduction and Soft Tissue Surgery: Flabby Ridge, Denture Hyperplasia, Epulis Fissurata, Papillary Hyperplasia](#prepros_ch36_tuberosity_reduction_and_soft_tissue_surgery) - *Preprosthetic Surgery*
-70. [Frenectomy: Maxillary Labial and Lingual Frenum (Ankyloglossia), Techniques and Complications](#prepros_ch36_frenectomy_labial_and_lingual) - *Preprosthetic Surgery*
-71. [Ridge Extension: Vestibuloplasty of the Labial and Buccal Vestibule (Submucosal, Pocket Inlay, Kazanjian, Godwin, Clark, Obwegeser)](#prepros_ch36_vestibuloplasty_labial_buccal_techniques) - *Preprosthetic Surgery*
-72. [Lingual Vestibuloplasty (Floor of Mouth Lowering): Trauner, Caldwell and Obwegeser Techniques](#prepros_ch36_lingual_vestibuloplasty_floor_of_mouth_lowering) - *Preprosthetic Surgery*
-73. [Ridge Augmentation: Aims, Materials, Superior and Inferior Border, Interpositional, Onlay, Visor and Pedicled Osteotomy](#prepros_ch36_ridge_augmentation_mandibular_and_maxillary) - *Preprosthetic Surgery*
-74. [Sinus Lift, Augmentation with Orthognathic Surgery and Posterior Maxillary Segmental Osteotomy](#prepros_ch36_sinus_lift_orthognathic_augmentation_pmso) - *Preprosthetic Surgery*
-75. [Distraction Osteogenesis for Preprosthetic Purpose and Piezosurgical Ridge Splitting](#prepros_ch36_distraction_osteogenesis_and_ridge_split) - *Preprosthetic Surgery*
-76. [Mental Nerve Transposition and Repositioning of the Inferior Alveolar Nerve](#prepros_ch36_mental_nerve_and_inferior_alveolar_nerve_repositioning) - *Preprosthetic Surgery*
-77. [Cysts of the Jaws and Soft Tissues: Definition, Classification and Cells of Origin](#cyst_ch37_definition_and_classification_of_cysts) - *Cysts and Tumors*
-78. [Cyst Initiation, Enlargement Theories, Bone Resorption and Regression](#cyst_ch37_initiation_enlargement_bone_resorption_regression) - *Cysts and Tumors*
-79. [Primordial Cyst: Clinical, Radiographic and Histological Features, Recurrence and Bramley's Management](#cyst_ch37_primordial_cyst) - *Cysts and Tumors*
-80. [Dentigerous (Follicular) Cyst: Features, Radiographic Types, Treatment and Prognosis](#cyst_ch37_dentigerous_cyst) - *Cysts and Tumors*
-81. [Lateral Periodontal, Botryoid, Glandular Odontogenic and Gingival Cysts (Adult and Newborn)](#cyst_ch37_lateral_periodontal_botryoid_glandular_gingival_cysts) - *Cysts and Tumors*
-82. [Calcifying Odontogenic Cyst (Gorlin's Cyst): Classification, Ghost Cells and Treatment](#cyst_ch37_calcifying_odontogenic_gorlin_cyst) - *Cysts and Tumors*
-83. [Radicular Cyst, Residual Cyst, Paradental Cyst and Multiple Cysts](#cyst_ch37_radicular_residual_paradental_and_multiple_cysts) - *Cysts and Tumors*
-84. [Nonodontogenic Developmental Cysts: Median Mandibular, Median Palatal, Globulomaxillary, Nasopalatine, Nasolabial and Median Lingual](#cyst_ch37_fissural_nasopalatine_nasolabial_cysts) - *Cysts and Tumors*
-85. [Pseudocysts: Solitary (Traumatic) Bone Cyst and Stafne's Idiopathic Bone Cavity](#cyst_ch37_solitary_bone_cyst_and_stafne_cavity) - *Cysts and Tumors*
-86. [Aneurysmal Bone Cyst: Features, Histology and Treatment Options Including Embolization](#cyst_ch37_aneurysmal_bone_cyst) - *Cysts and Tumors*
-87. [Cysts of the Maxillary Antrum, Mucocele and Ranula](#cyst_ch37_antral_cysts_mucocele_and_ranula) - *Cysts and Tumors*
-88. [Developmental Soft Tissue Cysts: Dermoid, Epidermoid, Branchial, Thyroglossal, Cystic Hygroma, Parasitic and Heterotopic](#cyst_ch37_dermoid_branchial_thyroglossal_hygroma_parasitic) - *Cysts and Tumors*
-89. [Diagnosis of Cysts of the Jaws: Clinical Features, Vitality Tests, Radiography, Aspiration, Biopsy and Assessment](#cyst_ch37_diagnosis_aspiration_biopsy_assessment) - *Cysts and Tumors*
-90. [Marsupialization (Decompression): Principle, Indications, Partsch I, Partsch II (Waldron) and Opening into Nose or Antrum](#cyst_ch37_marsupialization_partsch_and_modifications) - *Cysts and Tumors*
-91. [Enucleation of Cysts: Packing, Primary Closure (Intraoral and Extraoral), Reconstruction, Complications and Follow Up](#cyst_ch37_enucleation_complications_follow_up) - *Cysts and Tumors*
-92. [Benign Jaw Tumors: Definitions and Classifications (Odontogenic and Nonodontogenic)](#cyst_ch38_definitions_classification) - *Cysts and Tumors*
-93. [Clinical Evaluation of a Jaw Lesion: History, Examination, Imaging and Biopsy](#cyst_ch38_evaluation_biopsy) - *Cysts and Tumors*
-94. [Principles of Surgical Management of Jaw Tumors, Resection Terminology and Enucleation](#cyst_ch38_surgical_principles_enucleation) - *Cysts and Tumors*
-95. [Marginal (En Bloc) Resection and Peripheral Osteotomy: Intraoral and Extraoral](#cyst_ch38_marginal_resection_peripheral_osteotomy) - *Cysts and Tumors*
-96. [Segmental Resection of the Mandible: Intraoral and Extraoral Approach, Disarticulation and Midline Resection](#cyst_ch38_segmental_resection_disarticulation) - *Cysts and Tumors*
-97. [Maxillectomy for Jaw Tumors: Weber-Fergusson Access, Bone Cuts, Obturator and Modifications](#cyst_ch38_maxillectomy) - *Cysts and Tumors*
-98. [Reconstruction after Jaw Resection: Need, Timing, Immediate and Delayed](#cyst_ch38_reconstruction_after_resection) - *Cysts and Tumors*
-99. [Ameloblastoma: Definition, Origin, Classification, Clinical and Radiological Features](#cyst_ch38_ameloblastoma_clinical_radiology) - *Cysts and Tumors*
-100. [Ameloblastoma: Histopathology and Variants](#cyst_ch38_ameloblastoma_histology_variants) - *Cysts and Tumors*
-101. [Ameloblastoma: Management, Margins, Maxillary Guidelines and Recurrence](#cyst_ch38_ameloblastoma_management) - *Cysts and Tumors*
-102. [Calcifying Epithelial Odontogenic (Pindborg), Squamous and Clear Cell Odontogenic Tumors](#cyst_ch38_ceot_squamous_clear_cell) - *Cysts and Tumors*
-103. [Ameloblastic Fibroma, Fibro-odontoma, Fibrodentinoma and Adenomatoid Odontogenic Tumor](#cyst_ch38_mixed_tumors_aot) - *Cysts and Tumors*
-104. [Odontoma: Compound and Complex Composite Odontoma](#cyst_ch38_odontoma) - *Cysts and Tumors*
-105. [Odontogenic Fibroma, Odontogenic Myxoma and Benign Cementoblastoma](#cyst_ch38_odontogenic_fibroma_myxoma_cementoblastoma) - *Cysts and Tumors*
-106. [Ossifying Fibroma and Juvenile Aggressive Ossifying Fibroma](#cyst_ch38_ossifying_fibroma) - *Cysts and Tumors*
-107. [Osteoma, Gardner Syndrome, Benign Osteoblastoma and Osteochondroma](#cyst_ch38_osteoma_osteoblastoma_osteochondroma) - *Cysts and Tumors*
-108. [Fibro-osseous Lesions and Fibrous Dysplasia of the Jaws](#cyst_ch38_fibrous_dysplasia) - *Cysts and Tumors*
-109. [Cemento-osseous Dysplasias: Periapical, Focal and Florid](#cyst_ch38_cemento_osseous_dysplasias) - *Cysts and Tumors*
-110. [Giant Cell Lesions of the Jaws: Cherubism and Central Giant Cell Granuloma](#cyst_ch38_cherubism_giant_cell_granuloma) - *Cysts and Tumors*
-111. [Keratocystic Odontogenic Tumor: History, Definition, Etiology, Clinical and Radiological Features](#cyst_ch38_kcot_features) - *Cysts and Tumors*
-112. [KCOT: Histopathology, Malignant Change, Recurrence, Genetics and Aspiration](#cyst_ch38_kcot_histology_recurrence) - *Cysts and Tumors*
-113. [KCOT: Treatment Modalities, Bramley's Plan, Carnoy's Solution and Recurrence Data](#cyst_ch38_kcot_treatment) - *Cysts and Tumors*
-114. [Basal Cell Nevus (Gorlin) Syndrome and Future Trends in KCOT](#cyst_ch38_basal_cell_nevus_syndrome) - *Cysts and Tumors*
-115. [Etiology, Classification and Pathways of Odontogenic Infection: Abscess versus Cellulitis, Acute and Chronic Forms](#inf_ch42_etiology_classification_pathways_abscess_cellulitis) - *Orofacial Infections*
-116. [Microbiology of Odontogenic Infections and Antibiotic Therapy: Indications, Selection and Choice of Drug](#inf_ch42_microbiology_and_antibiotic_therapy_of_odontogenic_infection) - *Orofacial Infections*
-117. [Spread of Orofacial Infection: Routes, Lymph Nodes, Factors, Barriers and Anatomical Considerations](#inf_ch42_spread_of_orofacial_infection_lymph_nodes_barriers) - *Orofacial Infections*
-118. [Evaluation of the Patient with Orofacial Infection: History, Examination, Clinical Features and Imaging](#inf_ch42_evaluation_of_patient_with_orofacial_infection_imaging) - *Orofacial Infections*
-119. [Principles of Management of Acute Extensive Orofacial Infection: Airway, Admission, Drainage, Hilton's Method and Supportive Care](#inf_ch42_principles_of_management_incision_drainage_hiltons_method) - *Orofacial Infections*
-120. [Fascial Spaces of the Head and Neck: Organization of Cervical Fascia, Grodinsky and Holyoke Spaces and Classification of Spaces](#inf_ch42_fascial_spaces_cervical_fascia_classification) - *Orofacial Infections*
-121. [Primary Maxillary Spaces: Upper Lip, Canine Fossa, Palatal, Buccal and Infratemporal Space Infections](#inf_ch42_primary_maxillary_spaces_lip_canine_palatal_buccal_infratemporal) - *Orofacial Infections*
-122. [Primary Mandibular Spaces: Submental, Submandibular and Sublingual Space Infections](#inf_ch42_primary_mandibular_spaces_submental_submandibular_sublingual) - *Orofacial Infections*
-123. [Secondary Fascial Spaces: Temporal, Parotid, Masticatory and Submasseteric Space Infections](#inf_ch42_secondary_spaces_temporal_parotid_masticatory_submasseteric) - *Orofacial Infections*
-124. [Pterygomandibular, Lateral Pharyngeal, Retropharyngeal and Peritonsillar Spaces: Anatomy, Features and Drainage](#inf_ch42_pterygomandibular_lateral_pharyngeal_retropharyngeal_peritonsillar) - *Orofacial Infections*
-125. [Pericoronitis and Pericoronal Abscess: Definition, Etiology, Clinical Features and Spread](#inf_ch42_pericoronitis_pericoronal_abscess) - *Orofacial Infections*
-126. [Ludwig's Angina: Definition, Etiology, Pathology, Microbiology, Clinical Features, Spread and Fate](#inf_ch42_ludwigs_angina_definition_etiology_microbiology_clinical_features) - *Orofacial Infections*
-127. [Ludwig's Angina: Principles of Treatment, Airway Maintenance, Surgical Decompression, Antibiotics and Protocol](#inf_ch42_ludwigs_angina_principles_of_treatment_airway_drainage_antibiotics) - *Orofacial Infections*
-128. [Life-Threatening Complications: Carotid Sheath, Brain Abscess, Meningitis, Mediastinitis and Cavernous Sinus Thrombophlebitis](#inf_ch42_complications_carotid_sheath_brain_abscess_meningitis_mediastinitis_cavernous_sinus) - *Orofacial Infections*
-129. [Osteomyelitis of the Jaws: Definition, Predisposing Factors, Etiology, Pathogenesis, Blood Supply and Microbiology](#inf_ch43_osteomyelitis_definition_predisposing_pathogenesis_microbiology) - *Orofacial Infections*
-130. [Classification and Staging of Osteomyelitis: Hudson, Vibhagool and Cierny Systems](#inf_ch43_classification_and_staging_of_osteomyelitis) - *Orofacial Infections*
-131. [Acute Pyogenic Osteomyelitis: Microbiology, Etiology and Clinical Features](#inf_ch43_acute_pyogenic_osteomyelitis_etiology_clinical_features) - *Orofacial Infections*
-132. [Chronic Osteomyelitis: Clinical Features, Radiographic Findings and Imaging (CT, Radioisotope, PET)](#inf_ch43_chronic_osteomyelitis_radiographic_findings_and_imaging) - *Orofacial Infections*
-133. [Management of Osteomyelitis: Principles, Conservative Treatment, Antibiotic Regimens and Complications](#inf_ch43_diagnosis_conservative_management_antibiotic_regimens_complications) - *Orofacial Infections*
-134. [Hyperbaric Oxygen Therapy in Osteomyelitis and Osteoradionecrosis: Principle, Protocols, Contraindications and Complications](#inf_ch43_hyperbaric_oxygen_therapy_in_osteomyelitis_and_orn) - *Orofacial Infections*
-135. [Surgical Management of Osteomyelitis: Drainage, Debridement, Decortication, Sequestrectomy, Saucerization, Resection and Reconstruction](#inf_ch43_surgical_management_decortication_sequestrectomy_saucerization_resection) - *Orofacial Infections*
-136. [Infantile Osteomyelitis, Garre's Sclerosing Osteomyelitis and Chronic Sclerosing Osteomyelitis](#inf_ch43_infantile_garres_and_chronic_sclerosing_osteomyelitis) - *Orofacial Infections*
-137. [Actinomycotic Osteomyelitis of the Jaws: Definition, Types, Pathogenesis, Clinical Features, Diagnosis and Management](#inf_ch43_actinomycotic_osteomyelitis_of_the_jaws) - *Orofacial Infections*
-138. [Tuberculous Osteomyelitis of the Jaw Bones: Etiopathogenesis, Clinical Presentation and the Ten-Point Protocol](#inf_ch43_tuberculous_osteomyelitis_of_the_jaw_bones) - *Orofacial Infections*
-139. [Osteoradionecrosis of the Facial Bones: Radiation Effects, Definition, Incidence, Etiopathology, Clinical and Radiological Features](#inf_ch43_osteoradionecrosis_radiation_effects_definition_etiopathology_clinical_features) - *Orofacial Infections*
-140. [Osteoradionecrosis: Treatment, Marx Staging Protocol (Flowchart 43.1) and Prevention (Pre- and Postirradiation Dental Care)](#inf_ch43_osteoradionecrosis_treatment_staging_algorithm_and_prevention) - *Orofacial Infections*
-141. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+24. [Anatomy of the Temporomandibular Joint: Bony Components, Capsule, Ligaments and Articular Disk](#tmj_ch22_anatomy_capsule_ligaments_disk) - *Temporomandibular Joint*
+25. [TMJ: Blood Supply, Nerve Supply, Movements and Distinctive Features](#tmj_ch22_nerve_supply_movements_features) - *Temporomandibular Joint*
+26. [Classification of Temporomandibular Joint Disorders and Trismus](#tmj_ch22_disorders_classification_trismus) - *Temporomandibular Joint*
+27. [Dislocation of the TMJ: Classification, Acute Dislocation, Reduction and Long-standing Dislocation](#tmj_ch22_acute_and_long_standing_dislocation) - *Temporomandibular Joint*
+28. [Chronic Recurrent (Habitual) Dislocation of the TMJ: Etiology, Management and Eminectomy](#tmj_ch22_recurrent_dislocation_and_eminectomy) - *Temporomandibular Joint*
+29. [Surgical Approaches to the Temporomandibular Joint and Mandibular Condyle](#tmj_ch22_surgical_approaches) - *Temporomandibular Joint*
+30. [General Care of the Injured Patient and Basic Principles: Priorities, Bleeding Control and Circulation](#trauma_ch29_general_care_principles_abc) - *Maxillofacial Trauma*
+31. [Airway Maintenance in Maxillofacial Trauma: Causes of Obstruction, Nonsurgical Measures and Tracheostomy](#trauma_ch29_airway_maintenance_tracheostomy) - *Maxillofacial Trauma*
+32. [Soft Tissue Injuries of the Face: Wound Management, Types of Wounds, Gunshot Injuries and Supportive Therapy](#trauma_ch29_soft_tissue_injuries_wound_management) - *Maxillofacial Trauma*
+33. [Maxillofacial Skeletal Injuries: Etiology, Preliminary Examination and History Taking](#trauma_ch30_etiology_preliminary_examination_history) - *Maxillofacial Trauma*
+34. [Local Clinical Examination of Maxillofacial Injuries: Extraoral, Intraoral, CSF Leak and Radiological Examination](#trauma_ch30_clinical_examination_radiology) - *Maxillofacial Trauma*
+35. [Fractures of the Jaw Bones: Signs and Symptoms, Principles of Treatment, Reduction (Closed and Open) and Immobilization](#trauma_ch30_fracture_signs_principles_of_treatment) - *Maxillofacial Trauma*
+36. [Intermaxillary Fixation: Dental Wiring Techniques (Essig, Gilmer, Risdon, Ivy, Stout) and Erich Arch Bars](#trauma_ch30_dental_wiring_arch_bars) - *Maxillofacial Trauma*
+37. [Splints for Jaw Fractures: Lateral Compression Splint, Gunning Splint, Peralveolar and Circumferential Wiring, Cast Metal Splint](#trauma_ch30_splints_peralveolar_circumferential_wiring) - *Maxillofacial Trauma*
+38. [Methods of Fixation: External Fixation (Head Cap, Halo), Internal Suspension, Transosseous Wiring, Antral Pack and Balloon](#trauma_ch30_methods_of_fixation_external_internal_suspension) - *Maxillofacial Trauma*
+39. [Bone Plate Osteosynthesis: Compression (AO) Plates, Champy Miniplates, Ideal Osteosynthesis Lines and Complications](#trauma_ch30_bone_plate_osteosynthesis_miniplates) - *Maxillofacial Trauma*
+40. [Applied and Surgical Anatomy of the Middle Third of the Face: Boundaries, Pillars, Nerves, Vessels and Orbit](#trauma_ch31_midface_applied_surgical_anatomy) - *Maxillofacial Trauma*
+41. [Classification of Midfacial Fractures: LeFort, Erich, Rowe and Williams, Marciani Modification and Dentoalveolar Fractures](#trauma_ch31_classification_of_midface_fractures) - *Maxillofacial Trauma*
+42. [LeFort I, II and III Fractures and Midline Separation of the Maxilla: Fracture Lines and Clinical Signs](#trauma_ch31_lefort_fractures_signs) - *Maxillofacial Trauma*
+43. [Fractures of the Zygomatic Complex: Applied Anatomy, Displacement, Classifications (Rowe, Manson, Zing, Ogata) and Signs](#trauma_ch31_zygomatic_complex_fractures) - *Maxillofacial Trauma*
+44. [Diplopia in Midface and Zygomatic Fractures: Types, Causes, Ocular Level, Forced Duction Test and Hess Chart](#trauma_ch31_diplopia_forced_duction_hess) - *Maxillofacial Trauma*
+45. [Enophthalmos, Blindness and Retrobulbar Hemorrhage in Midface Fractures](#trauma_ch31_enophthalmos_blindness_retrobulbar_hemorrhage) - *Maxillofacial Trauma*
+46. [Principles of Treatment of Midfacial Fractures and Methods of Reduction: Manual, Disimpaction Forceps and Elastic Traction](#trauma_ch32_principles_methods_of_reduction_midface) - *Maxillofacial Trauma*
+47. [Conservative and Open Treatment of Midface Fractures: Fixation by LeFort Type, Incisions and Manson's Energy Table](#trauma_ch32_conservative_open_treatment_midface) - *Maxillofacial Trauma*
+48. [Fracture of the Floor of the Orbit (Blow-out Fracture): Mechanism, Diagnosis and Treatment](#trauma_ch32_blowout_orbital_floor_fracture) - *Maxillofacial Trauma*
+49. [Treatment of Zygomatic Complex Fractures: Approaches (Gillies, Keen), Fixation Sites, Orbital Floor and Rim, Coronoid and Malunion](#trauma_ch32_zygomatic_fracture_treatment_approaches) - *Maxillofacial Trauma*
+50. [Fractures of the Nasal Bones: Types, Diagnosis, Closed Reduction (Walsham's and Asche's Forceps), Packing and Splints](#trauma_ch32_nasal_bone_fractures_treatment) - *Maxillofacial Trauma*
+51. [Applied Surgical Anatomy of the Mandible: Structure, Trajectories, Areas of Weakness, Blood Supply and Nerve Supply](#trauma_ch33_applied_anatomy_mandible) - *Maxillofacial Trauma*
+52. [Muscle Action and Displacement of Mandibular Fractures: Symphysis, Canine, Body and Edentulous Mandible](#trauma_ch33_muscle_action_displacement_mandibular_fractures) - *Maxillofacial Trauma*
+53. [Mandibular Fractures: Incidence, Etiology, Kruger's General Classification and Anatomical Classifications](#trauma_ch33_incidence_etiology_kruger_anatomical_classification) - *Maxillofacial Trauma*
+54. [Favorable and Unfavorable Fractures, Kazanjian and Converse Classification, AO (FLOSA) Classification and Grades of Severity](#trauma_ch33_favorability_kazanjian_ao_classification) - *Maxillofacial Trauma*
+55. [Mandibular Fractures in Children: Incidence, Conservative Therapy, Splints and Open Reduction](#trauma_ch34_mandibular_fractures_in_children) - *Maxillofacial Trauma*
+56. [Closed Reduction of Adult Mandibular Fractures and Indications for Open Reduction](#trauma_ch34_closed_reduction_and_open_reduction_indications) - *Maxillofacial Trauma*
+57. [Surgical Approaches to the Mandible: Intraoral Symphysis and Body Approaches and Risdon's Extraoral Incision](#trauma_ch34_surgical_approaches_to_the_mandible) - *Maxillofacial Trauma*
+58. [Transosseous Wiring: Upper Border and Lower Border Techniques and Detached Bone Fragments](#trauma_ch34_transosseous_wiring_upper_and_lower_border) - *Maxillofacial Trauma*
+59. [Teeth in the Line of Fracture: Old and Present Concepts, Management and Absolute Indications for Removal](#trauma_ch34_teeth_in_the_line_of_fracture) - *Maxillofacial Trauma*
+60. [Bone Plating in Mandibular Fractures: Noncompression Miniplate Osteosynthesis, Specifications, Technique and Complications](#trauma_ch34_bone_plating_miniplate_osteosynthesis) - *Maxillofacial Trauma*
+61. [Compression Plates (DCP and Eccentric DCP) and Reconstruction Plates in Mandibular Fractures](#trauma_ch34_compression_and_reconstruction_plates) - *Maxillofacial Trauma*
+62. [Mandibular Fractures with Multiple Facial Fractures and Fractures of the Edentulous Mandible](#trauma_ch34_multiple_facial_fractures_and_edentulous_mandible) - *Maxillofacial Trauma*
+63. [Complications of Mandibular Fracture Management: Early Complications, Malunion, Delayed Union and Nonunion](#trauma_ch34_complications_of_mandibular_fracture_management) - *Maxillofacial Trauma*
+64. [Incidence and Classification of Condylar Fractures: Unilateral or Bilateral, Rowe and Killey, MacLennan and Wassmund](#trauma_ch35_incidence_and_classification_of_condylar_fractures) - *Maxillofacial Trauma*
+65. [Comprehensive and Other Classifications of Condylar Fractures: Lindhal, Thoma, and Spiessel and Schroll](#trauma_ch35_lindhal_thoma_spiessel_classifications) - *Maxillofacial Trauma*
+66. [Etiology and Mechanism of Condylar Fractures](#trauma_ch35_etiology_and_mechanism_of_condylar_fractures) - *Maxillofacial Trauma*
+67. [Diagnostic Findings and Clinical Features of Condylar Fractures](#trauma_ch35_diagnostic_findings_of_condylar_fractures) - *Maxillofacial Trauma*
+68. [Nonsurgical Management of Condylar Fractures](#trauma_ch35_nonsurgical_management_of_condylar_fractures) - *Maxillofacial Trauma*
+69. [Surgical Correction of Condylar Fractures: Indications, Approaches and Fixation by Wiring or Miniplates](#trauma_ch35_surgical_correction_of_condylar_fractures) - *Maxillofacial Trauma*
+70. [Malunion (Dysarthrosis, Meta-arthrosis) and Pseudoarthrosis of the Mandibular Condyle](#trauma_ch35_malunion_dysarthrosis_meta_arthrosis_pseudoarthrosis) - *Maxillofacial Trauma*
+71. [Preprosthetic Surgery: Definition, Objectives, Ideal Denture Base, Examination and Treatment Planning](#prepros_ch36_definition_objectives_denture_base_examination) - *Preprosthetic Surgery*
+72. [Pathophysiology of Edentulous Bone Loss: Causes, Rate and Patterns of Residual Ridge Resorption](#prepros_ch36_edentulous_bone_loss_resorption_patterns) - *Preprosthetic Surgery*
+73. [Alveolectomy and Alveoloplasty: Simple, Intraseptal (Dean), Obwegeser Modification and Secondary](#prepros_ch36_alveolectomy_and_alveoloplasty) - *Preprosthetic Surgery*
+74. [Unfavorable Undercuts and Exostoses: Genial Tubercle, Mylohyoid Ridge, Palatal and Mandibular Tori](#prepros_ch36_genial_tubercle_mylohyoid_ridge_and_tori) - *Preprosthetic Surgery*
+75. [Maxillary Tuberosity Reduction and Soft Tissue Surgery: Flabby Ridge, Denture Hyperplasia, Epulis Fissurata, Papillary Hyperplasia](#prepros_ch36_tuberosity_reduction_and_soft_tissue_surgery) - *Preprosthetic Surgery*
+76. [Frenectomy: Maxillary Labial and Lingual Frenum (Ankyloglossia), Techniques and Complications](#prepros_ch36_frenectomy_labial_and_lingual) - *Preprosthetic Surgery*
+77. [Ridge Extension: Vestibuloplasty of the Labial and Buccal Vestibule (Submucosal, Pocket Inlay, Kazanjian, Godwin, Clark, Obwegeser)](#prepros_ch36_vestibuloplasty_labial_buccal_techniques) - *Preprosthetic Surgery*
+78. [Lingual Vestibuloplasty (Floor of Mouth Lowering): Trauner, Caldwell and Obwegeser Techniques](#prepros_ch36_lingual_vestibuloplasty_floor_of_mouth_lowering) - *Preprosthetic Surgery*
+79. [Ridge Augmentation: Aims, Materials, Superior and Inferior Border, Interpositional, Onlay, Visor and Pedicled Osteotomy](#prepros_ch36_ridge_augmentation_mandibular_and_maxillary) - *Preprosthetic Surgery*
+80. [Sinus Lift, Augmentation with Orthognathic Surgery and Posterior Maxillary Segmental Osteotomy](#prepros_ch36_sinus_lift_orthognathic_augmentation_pmso) - *Preprosthetic Surgery*
+81. [Distraction Osteogenesis for Preprosthetic Purpose and Piezosurgical Ridge Splitting](#prepros_ch36_distraction_osteogenesis_and_ridge_split) - *Preprosthetic Surgery*
+82. [Mental Nerve Transposition and Repositioning of the Inferior Alveolar Nerve](#prepros_ch36_mental_nerve_and_inferior_alveolar_nerve_repositioning) - *Preprosthetic Surgery*
+83. [Cysts of the Jaws and Soft Tissues: Definition, Classification and Cells of Origin](#cyst_ch37_definition_and_classification_of_cysts) - *Cysts and Tumors*
+84. [Cyst Initiation, Enlargement Theories, Bone Resorption and Regression](#cyst_ch37_initiation_enlargement_bone_resorption_regression) - *Cysts and Tumors*
+85. [Primordial Cyst: Clinical, Radiographic and Histological Features, Recurrence and Bramley's Management](#cyst_ch37_primordial_cyst) - *Cysts and Tumors*
+86. [Dentigerous (Follicular) Cyst: Features, Radiographic Types, Treatment and Prognosis](#cyst_ch37_dentigerous_cyst) - *Cysts and Tumors*
+87. [Lateral Periodontal, Botryoid, Glandular Odontogenic and Gingival Cysts (Adult and Newborn)](#cyst_ch37_lateral_periodontal_botryoid_glandular_gingival_cysts) - *Cysts and Tumors*
+88. [Calcifying Odontogenic Cyst (Gorlin's Cyst): Classification, Ghost Cells and Treatment](#cyst_ch37_calcifying_odontogenic_gorlin_cyst) - *Cysts and Tumors*
+89. [Radicular Cyst, Residual Cyst, Paradental Cyst and Multiple Cysts](#cyst_ch37_radicular_residual_paradental_and_multiple_cysts) - *Cysts and Tumors*
+90. [Nonodontogenic Developmental Cysts: Median Mandibular, Median Palatal, Globulomaxillary, Nasopalatine, Nasolabial and Median Lingual](#cyst_ch37_fissural_nasopalatine_nasolabial_cysts) - *Cysts and Tumors*
+91. [Pseudocysts: Solitary (Traumatic) Bone Cyst and Stafne's Idiopathic Bone Cavity](#cyst_ch37_solitary_bone_cyst_and_stafne_cavity) - *Cysts and Tumors*
+92. [Aneurysmal Bone Cyst: Features, Histology and Treatment Options Including Embolization](#cyst_ch37_aneurysmal_bone_cyst) - *Cysts and Tumors*
+93. [Cysts of the Maxillary Antrum, Mucocele and Ranula](#cyst_ch37_antral_cysts_mucocele_and_ranula) - *Cysts and Tumors*
+94. [Developmental Soft Tissue Cysts: Dermoid, Epidermoid, Branchial, Thyroglossal, Cystic Hygroma, Parasitic and Heterotopic](#cyst_ch37_dermoid_branchial_thyroglossal_hygroma_parasitic) - *Cysts and Tumors*
+95. [Diagnosis of Cysts of the Jaws: Clinical Features, Vitality Tests, Radiography, Aspiration, Biopsy and Assessment](#cyst_ch37_diagnosis_aspiration_biopsy_assessment) - *Cysts and Tumors*
+96. [Marsupialization (Decompression): Principle, Indications, Partsch I, Partsch II (Waldron) and Opening into Nose or Antrum](#cyst_ch37_marsupialization_partsch_and_modifications) - *Cysts and Tumors*
+97. [Enucleation of Cysts: Packing, Primary Closure (Intraoral and Extraoral), Reconstruction, Complications and Follow Up](#cyst_ch37_enucleation_complications_follow_up) - *Cysts and Tumors*
+98. [Benign Jaw Tumors: Definitions and Classifications (Odontogenic and Nonodontogenic)](#cyst_ch38_definitions_classification) - *Cysts and Tumors*
+99. [Clinical Evaluation of a Jaw Lesion: History, Examination, Imaging and Biopsy](#cyst_ch38_evaluation_biopsy) - *Cysts and Tumors*
+100. [Principles of Surgical Management of Jaw Tumors, Resection Terminology and Enucleation](#cyst_ch38_surgical_principles_enucleation) - *Cysts and Tumors*
+101. [Marginal (En Bloc) Resection and Peripheral Osteotomy: Intraoral and Extraoral](#cyst_ch38_marginal_resection_peripheral_osteotomy) - *Cysts and Tumors*
+102. [Segmental Resection of the Mandible: Intraoral and Extraoral Approach, Disarticulation and Midline Resection](#cyst_ch38_segmental_resection_disarticulation) - *Cysts and Tumors*
+103. [Maxillectomy for Jaw Tumors: Weber-Fergusson Access, Bone Cuts, Obturator and Modifications](#cyst_ch38_maxillectomy) - *Cysts and Tumors*
+104. [Reconstruction after Jaw Resection: Need, Timing, Immediate and Delayed](#cyst_ch38_reconstruction_after_resection) - *Cysts and Tumors*
+105. [Ameloblastoma: Definition, Origin, Classification, Clinical and Radiological Features](#cyst_ch38_ameloblastoma_clinical_radiology) - *Cysts and Tumors*
+106. [Ameloblastoma: Histopathology and Variants](#cyst_ch38_ameloblastoma_histology_variants) - *Cysts and Tumors*
+107. [Ameloblastoma: Management, Margins, Maxillary Guidelines and Recurrence](#cyst_ch38_ameloblastoma_management) - *Cysts and Tumors*
+108. [Calcifying Epithelial Odontogenic (Pindborg), Squamous and Clear Cell Odontogenic Tumors](#cyst_ch38_ceot_squamous_clear_cell) - *Cysts and Tumors*
+109. [Ameloblastic Fibroma, Fibro-odontoma, Fibrodentinoma and Adenomatoid Odontogenic Tumor](#cyst_ch38_mixed_tumors_aot) - *Cysts and Tumors*
+110. [Odontoma: Compound and Complex Composite Odontoma](#cyst_ch38_odontoma) - *Cysts and Tumors*
+111. [Odontogenic Fibroma, Odontogenic Myxoma and Benign Cementoblastoma](#cyst_ch38_odontogenic_fibroma_myxoma_cementoblastoma) - *Cysts and Tumors*
+112. [Ossifying Fibroma and Juvenile Aggressive Ossifying Fibroma](#cyst_ch38_ossifying_fibroma) - *Cysts and Tumors*
+113. [Osteoma, Gardner Syndrome, Benign Osteoblastoma and Osteochondroma](#cyst_ch38_osteoma_osteoblastoma_osteochondroma) - *Cysts and Tumors*
+114. [Fibro-osseous Lesions and Fibrous Dysplasia of the Jaws](#cyst_ch38_fibrous_dysplasia) - *Cysts and Tumors*
+115. [Cemento-osseous Dysplasias: Periapical, Focal and Florid](#cyst_ch38_cemento_osseous_dysplasias) - *Cysts and Tumors*
+116. [Giant Cell Lesions of the Jaws: Cherubism and Central Giant Cell Granuloma](#cyst_ch38_cherubism_giant_cell_granuloma) - *Cysts and Tumors*
+117. [Keratocystic Odontogenic Tumor: History, Definition, Etiology, Clinical and Radiological Features](#cyst_ch38_kcot_features) - *Cysts and Tumors*
+118. [KCOT: Histopathology, Malignant Change, Recurrence, Genetics and Aspiration](#cyst_ch38_kcot_histology_recurrence) - *Cysts and Tumors*
+119. [KCOT: Treatment Modalities, Bramley's Plan, Carnoy's Solution and Recurrence Data](#cyst_ch38_kcot_treatment) - *Cysts and Tumors*
+120. [Basal Cell Nevus (Gorlin) Syndrome and Future Trends in KCOT](#cyst_ch38_basal_cell_nevus_syndrome) - *Cysts and Tumors*
+121. [Etiology, Classification and Pathways of Odontogenic Infection: Abscess versus Cellulitis, Acute and Chronic Forms](#inf_ch42_etiology_classification_pathways_abscess_cellulitis) - *Orofacial Infections*
+122. [Microbiology of Odontogenic Infections and Antibiotic Therapy: Indications, Selection and Choice of Drug](#inf_ch42_microbiology_and_antibiotic_therapy_of_odontogenic_infection) - *Orofacial Infections*
+123. [Spread of Orofacial Infection: Routes, Lymph Nodes, Factors, Barriers and Anatomical Considerations](#inf_ch42_spread_of_orofacial_infection_lymph_nodes_barriers) - *Orofacial Infections*
+124. [Evaluation of the Patient with Orofacial Infection: History, Examination, Clinical Features and Imaging](#inf_ch42_evaluation_of_patient_with_orofacial_infection_imaging) - *Orofacial Infections*
+125. [Principles of Management of Acute Extensive Orofacial Infection: Airway, Admission, Drainage, Hilton's Method and Supportive Care](#inf_ch42_principles_of_management_incision_drainage_hiltons_method) - *Orofacial Infections*
+126. [Fascial Spaces of the Head and Neck: Organization of Cervical Fascia, Grodinsky and Holyoke Spaces and Classification of Spaces](#inf_ch42_fascial_spaces_cervical_fascia_classification) - *Orofacial Infections*
+127. [Primary Maxillary Spaces: Upper Lip, Canine Fossa, Palatal, Buccal and Infratemporal Space Infections](#inf_ch42_primary_maxillary_spaces_lip_canine_palatal_buccal_infratemporal) - *Orofacial Infections*
+128. [Primary Mandibular Spaces: Submental, Submandibular and Sublingual Space Infections](#inf_ch42_primary_mandibular_spaces_submental_submandibular_sublingual) - *Orofacial Infections*
+129. [Secondary Fascial Spaces: Temporal, Parotid, Masticatory and Submasseteric Space Infections](#inf_ch42_secondary_spaces_temporal_parotid_masticatory_submasseteric) - *Orofacial Infections*
+130. [Pterygomandibular, Lateral Pharyngeal, Retropharyngeal and Peritonsillar Spaces: Anatomy, Features and Drainage](#inf_ch42_pterygomandibular_lateral_pharyngeal_retropharyngeal_peritonsillar) - *Orofacial Infections*
+131. [Pericoronitis and Pericoronal Abscess: Definition, Etiology, Clinical Features and Spread](#inf_ch42_pericoronitis_pericoronal_abscess) - *Orofacial Infections*
+132. [Ludwig's Angina: Definition, Etiology, Pathology, Microbiology, Clinical Features, Spread and Fate](#inf_ch42_ludwigs_angina_definition_etiology_microbiology_clinical_features) - *Orofacial Infections*
+133. [Ludwig's Angina: Principles of Treatment, Airway Maintenance, Surgical Decompression, Antibiotics and Protocol](#inf_ch42_ludwigs_angina_principles_of_treatment_airway_drainage_antibiotics) - *Orofacial Infections*
+134. [Life-Threatening Complications: Carotid Sheath, Brain Abscess, Meningitis, Mediastinitis and Cavernous Sinus Thrombophlebitis](#inf_ch42_complications_carotid_sheath_brain_abscess_meningitis_mediastinitis_cavernous_sinus) - *Orofacial Infections*
+135. [Osteomyelitis of the Jaws: Definition, Predisposing Factors, Etiology, Pathogenesis, Blood Supply and Microbiology](#inf_ch43_osteomyelitis_definition_predisposing_pathogenesis_microbiology) - *Orofacial Infections*
+136. [Classification and Staging of Osteomyelitis: Hudson, Vibhagool and Cierny Systems](#inf_ch43_classification_and_staging_of_osteomyelitis) - *Orofacial Infections*
+137. [Acute Pyogenic Osteomyelitis: Microbiology, Etiology and Clinical Features](#inf_ch43_acute_pyogenic_osteomyelitis_etiology_clinical_features) - *Orofacial Infections*
+138. [Chronic Osteomyelitis: Clinical Features, Radiographic Findings and Imaging (CT, Radioisotope, PET)](#inf_ch43_chronic_osteomyelitis_radiographic_findings_and_imaging) - *Orofacial Infections*
+139. [Management of Osteomyelitis: Principles, Conservative Treatment, Antibiotic Regimens and Complications](#inf_ch43_diagnosis_conservative_management_antibiotic_regimens_complications) - *Orofacial Infections*
+140. [Hyperbaric Oxygen Therapy in Osteomyelitis and Osteoradionecrosis: Principle, Protocols, Contraindications and Complications](#inf_ch43_hyperbaric_oxygen_therapy_in_osteomyelitis_and_orn) - *Orofacial Infections*
+141. [Surgical Management of Osteomyelitis: Drainage, Debridement, Decortication, Sequestrectomy, Saucerization, Resection and Reconstruction](#inf_ch43_surgical_management_decortication_sequestrectomy_saucerization_resection) - *Orofacial Infections*
+142. [Infantile Osteomyelitis, Garre's Sclerosing Osteomyelitis and Chronic Sclerosing Osteomyelitis](#inf_ch43_infantile_garres_and_chronic_sclerosing_osteomyelitis) - *Orofacial Infections*
+143. [Actinomycotic Osteomyelitis of the Jaws: Definition, Types, Pathogenesis, Clinical Features, Diagnosis and Management](#inf_ch43_actinomycotic_osteomyelitis_of_the_jaws) - *Orofacial Infections*
+144. [Tuberculous Osteomyelitis of the Jaw Bones: Etiopathogenesis, Clinical Presentation and the Ten-Point Protocol](#inf_ch43_tuberculous_osteomyelitis_of_the_jaw_bones) - *Orofacial Infections*
+145. [Osteoradionecrosis of the Facial Bones: Radiation Effects, Definition, Incidence, Etiopathology, Clinical and Radiological Features](#inf_ch43_osteoradionecrosis_radiation_effects_definition_etiopathology_clinical_features) - *Orofacial Infections*
+146. [Osteoradionecrosis: Treatment, Marx Staging Protocol (Flowchart 43.1) and Prevention (Pre- and Postirradiation Dental Care)](#inf_ch43_osteoradionecrosis_treatment_staging_algorithm_and_prevention) - *Orofacial Infections*
+147. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -5073,6 +5079,1236 @@ Draw in exam: eight small panels: semilunar incision, flap reflection, bony wind
 - What instruments retract and curette? (Answer: Langenbeck retractor, periosteal elevator, angulated curettes. [p345])
 - List the intraoperative complications and bleeding control. (Answer: Bleeding, damage to the neighboring root, entry into the sinus or inferior alveolar canal; adrenaline pack 1:1,000, pressure pack or Gelfoam for bleeding. [p346])
 - List the postoperative complications. (Answer: Abscess formation, fenestration and sinus tract formation, increased mobility of the tooth. [p346])
+
+
+---
+
+<a id='tmj_ch22_anatomy_capsule_ligaments_disk'></a>
+## Anatomy of the Temporomandibular Joint: Bony Components, Capsule, Ligaments and Articular Disk
+**Category:** Temporomandibular Joint | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- The TMJ (craniomandibular joint) is the articulation between the squamous temporal bone and the mandibular condyle: a bilateral diarthrodial, complex joint of two synovial joints that must function together (OMS Reference, p351).
+- Components: mandibular (glenoid) fossa, articular eminence, condyle, separating disk, fibrous capsule and extracapsular check ligaments (p351).
+- Condyle: mediolateral 13-25 mm, anteroposterior 5.5-16 mm; 58% slightly convex, 25% flat, 12% pointed or angular, 3% rounded; covered by fibrocartilage, not hyaline cartilage (p352).
+- Lateral (temporomandibular) ligament is the check ligament: limits anterior excursion and prevents posterior dislocation; accessory ligaments are sphenomandibular and stylomandibular (p353).
+- Disk (Rees 1954): jockey's cap shape; posterior band 3 mm (thickest and widest), intermediate zone 1 mm (thinnest), anterior band 2 mm; upper joint space about 1.2 mL, lower about 0.9 mL (p354).
+
+> [!TIP]
+> **Clinical Pearl:** The roof of the glenoid fossa is paper-thin bone separating the joint from the middle cranial fossa, and the sphenomandibular ligament is the surgical landmark with the internal maxillary artery and auriculotemporal nerve between it and the mandibular neck.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the anatomy of the temporomandibular joint with a neat labelled diagram.
+2. **[Predicted]** Describe the articular disk of the TMJ: shape, zones, attachments, histology and functions.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Ligaments of the TMJ.
+2. **[Predicted]** Articular disk (meniscus).
+3. **[Predicted]** Mandibular (glenoid) fossa.
+4. **[Predicted]** Synovial membrane and synovial fluid.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Define the TMJ.
+2. **[Predicted]** Which is the check ligament?
+3. **[Predicted]** Volume of each joint compartment?
+4. **[Predicted]** What is the bilaminar zone?
+
+
+#### 2. Definition and the Articulatory System
+
+(`OMS Reference` [p351])
+
+> **Temporomandibular joint:** "The temporomandibular joint (TMJ), also known as the craniomandibular joint/articulation is peculiar to mammals. It is the articulation between the squamous part of the temporal bone and the head of the mandibular condyle." (`OMS Reference` [p351])
+
+The mandibular articulation is a **bilateral diarthrodial (freely movable) joint**. It is also a **complex joint**, because it involves two separate synovial joints (right and left), each with an **intracapsular disk or meniscus**, and both have to function in coordination.
+
+The articulation consists of a mandibular (glenoid) fossa, an articular eminence or tubercle, a condyle, a separating disk, a joint fibrous capsule and extracapsular check ligaments.
+
+**The articulatory system comprises**
+
+- Temporomandibular joint (TMJ).
+- Masticatory and accessory muscles.
+- Occlusion of the teeth.
+
+Function is governed by sensory and motor branches of the **mandibular nerve** (third division of the trigeminal) and a few fibres of the facial nerve. Normally most of the masticatory force is borne by the dentition, but with **occlusal disharmony** a great deal of force can be shifted to the joint.
+
+
+#### 3. Cranial Component: Mandibular (Glenoid) Fossa
+
+(`OMS Reference` [p351-p352])
+
+| Structure | Description and significance |
+|---|---|
+| **Limits of the fossa** | Anteriorly the articular eminence or tubercle; posteriorly a small conical **postglenoid tubercle** |
+| **Articular eminence** | Small prominence on the zygomatic arch; strongly convex anteroposteriorly, somewhat concave mediolaterally |
+| **Postglenoid tubercle** | Separates the articular surface of the fossa laterally from the **tympanic plate**, which separates the TMJ from the bony external auditory canal |
+| **Anterior articular area** | Formed by the inferior aspect of the temporal squama; smooth, oval, deeply hollowed; bone **very thin at the depth** of the fossa |
+| **Roof of the fossa** | Partition between the **middle cranial fossa** and the joint; lined by dense avascular fibrocartilage |
+| **Squamotympanic fissure** | Separates the fossa from the tympanic plate, which forms the posterior wall of the glenoid fossa |
+
+In cross-section the fossa and eminence form a **"lazy S"** posteroanteriorly.
+
+
+#### 4. Mandibular Component: the Condyle
+
+(`OMS Reference` [p352, p355])
+
+The articular part is an **ovoid condylar process (head)** on a narrow mandibular neck, **broad laterally and narrower medially**.
+
+| Measurement or feature | Value |
+|---|---|
+| Mediolateral dimension | 13 to 25 mm |
+| Anteroposterior width | 5.5 to 16 mm |
+| Slightly convex superiorly (radius of curvature greater than the pole-to-pole distance) | 58% |
+| Flat superiorly | 25% |
+| Pointed or angular | about 12% |
+| Bulbous or rounded | 3% |
+
+- The surface of the eminence that most closely approximates the condyle is consistently congruent with the condylar surface.
+- The two condyles of a patient may be asymmetric; a **flat condyle on one side with a convex condyle on the other** is the most common combination.
+- The articular part is covered by **fibrocartilaginous tissue, not hyaline cartilage**, unlike most joints.
+- The articular surfaces of condyle and eminence are covered by **dense fibrous connective tissue**, thickest on the anterior and superior surfaces of the condyle and on the posterior slope and crest of the eminence. The absence of hyaline cartilage has been wrongly read as meaning the joint is not stress bearing.
+- The **hyaline cartilage** in the condylar head is the **growth centre** of the condylar process and lies beneath the articular surface (a thin intermediate or proliferative zone). It may be indistinct in older joints, but its cells can proliferate throughout life and are important in **remodelling and repair** of the articular surface.
+
+
+#### 5. Capsule, Synovial Membrane and Synovial Fluid
+
+(`OMS Reference` [p353, p355])
+
+**Capsule:** a thin, funnel-shaped sleeve of fibrous tissue investing the joint completely; it blends with the periosteum of the mandibular neck and envelops the meniscus.
+
+| Attachment of capsule | Site |
+|---|---|
+| Above, anteriorly | Anterior border of the articular eminence |
+| Above, posteriorly | Lip of the squamotympanic fissure, anterior surface of the postglenoid process, and the circumference of the cranial articulating surface |
+| Below | Neck of the condyle, laterally and medially |
+
+**Synovium** `[p355]`
+
+- A connective tissue membrane lining the joint spaces; it is the **innermost layer of the fibrous capsule** and secretes synovial fluid. Unlike the avascular articular tissue, it has **excellent regenerative capacity**.
+- **Synovial fluid:** viscous fluid bathing both spaces; an ultrafiltrate of blood plasma plus a mucin, chiefly highly polymerised **hyaluronic acid**, which gives viscosity and absorbs tremendous shearing forces.
+- **Functions besides lubrication:** nutrition, phagocytosis and immunological response.
+- **Synovitis:** proliferation of synovial cells with release of prostaglandins and large quantities of collagenase, causing pain.
+
+
+#### 6. Ligaments
+
+(`OMS Reference` [p353])
+
+**Lateral or temporomandibular ligament** (main stabiliser, reinforces the capsule)
+
+- Runs downward and backward from the articular eminence to the external and posterior side of the condylar neck; its posterior fibres unite with the capsular fibres.
+- Collagen fibres of specific length with poor ability to stretch; maintains integrity and limits movement of the TMJ.
+- Mainly **limits anterior excursion** of the jaw and **prevents posterior dislocation**, hence called the **"check ligament"** of the TMJ.
+- If movements consistently function against it, the ligament elongates, changing joint biomechanics and leading to pathology.
+
+**Accessory ligaments** (make no contribution to joint activity)
+
+| Ligament | Course | Significance |
+|---|---|---|
+| **Sphenomandibular** | Flat band from the sphenoid spine and petrotympanic fissure, down and medial to the capsule, to the **lingula** | Remnant of **Meckel's cartilage**; important surgical landmark, as the **internal maxillary artery and auriculotemporal nerve** lie between it and the mandibular neck |
+| **Stylomandibular** | Dense thick band of **deep cervical fascia** from the styloid process to the mandibular angle | Accessory support only |
+
+
+#### 7. Articular Disk (Meniscus)
+
+(`OMS Reference` [p353-p354])
+
+The meniscus divides the articular space into two compartments; the two movements occur in separate compartments and one joint cannot operate without the other.
+
+| Compartment | Position | Volume | Movement `[p356]` |
+|---|---|---|---|
+| **Lower (inferior), condylodiskal** | Between condyle and disk | about 0.9 mL | Rotation with slight translation |
+| **Upper (superior), temporodiskal** | Between disk and temporal bone or glenoid fossa | about 1.2 mL | Translation of the condyle-disk complex |
+
+- The disk is **biconcave** in sagittal section: the superior surface is concavo-convex to match the fossa, the inferior surface concave to fit over the condyle. **Rees (1954)** likened its shape to a **schoolboy's or jockey's cap** overlapping the condylar head.
+- The upper joint space always extends farther anteriorly; it is larger and less well reinforced. The lower space is smaller and tightly reinforced by the disk attachments.
+
+**Zones (Rees 1954)**
+
+| Zone | Thickness | Note |
+|---|---|---|
+| Anterior band | about 2 mm | Moderately thick, narrow anteroposteriorly |
+| Intermediate zone | 1 mm | Thinnest |
+| Posterior band | 3 mm | Thickest and widest |
+
+The thin intermediate zone between two thicker zones gives flexibility and lets the disk alter shape from concave to convex during forward movement.
+
+**Attachments**
+
+- Medially and laterally: blends with the capsule, attached to the medial and lateral poles of the condyle.
+- Anteriorly: articular eminence above, articular margin of the condyle below; also confluent with the capsule and the fascia of the **superior head of the lateral pterygoid**.
+- Posteriorly: posterior wall of the glenoid fossa above and distal aspect of the condylar neck below: the **posterior bilaminar zone or retrodiskal tissue**.
+
+
+#### 8. Histology, Functions and the Bilaminar Zone
+
+(`OMS Reference` [p354])
+
+- A meshwork of firmly woven **avascular** fibrous connective tissue, **non-innervated** except possibly at the periphery; the collagen gives flexibility.
+- **Functions:** transmits forces from the condyle to the eminence; promotes lubrication, energy absorption and joint range of motion; main **shock absorber**, letting the bones move with minimum friction and heat; the pliable disk helps stabilise the condyle against the eminence.
+- The disk has **very little potential for repair** after insult.
+
+**Bilaminar zone:** two strata of fibres with loose areolar tissue between them.
+
+| Stratum | Attachment | Composition and role |
+|---|---|---|
+| **Superior** | Tympanic plate | Elastin rather than collagen, with fat and blood vessels; allows the disk to translate forward with the condyle |
+| **Inferior** | Posterior surface of the condyle | Fairly compact, inelastic sheets of collagen |
+
+- The posterior attachment is **richly innervated by the auriculotemporal nerve** and richly vascular; histologically it is **not designed for loading**.
+- **Vascular knee (genu vasculosa):** the very vascular region above the posterosuperior condyle, anterior to the bilaminar zone.
+- The anterior extension of the disk at its attachment to the superior belly of the lateral pterygoid is also vascular.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: sagittal section of the TMJ showing glenoid fossa, articular eminence, condyle, anterior, intermediate and posterior bands of the disk, both joint compartments, bilaminar zone, capsule, lateral pterygoid and external auditory meatus. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Upper versus Lower Joint Compartment
+
+| Feature | Upper (temporodiskal) | Lower (condylodiskal) |
+| --- | --- | --- |
+| Boundaries | Disk and glenoid fossa | Condyle and disk |
+| Volume | about 1.2 mL | about 0.9 mL |
+| Movement | Translation | Rotation with slight translation |
+| Reinforcement | Larger, less reinforced | Smaller, tightly reinforced |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** sagittal section of the TMJ showing glenoid fossa, articular eminence, condyle, anterior, intermediate and posterior bands of the disk, both joint compartments, bilaminar zone, capsule, lateral pterygoid and external auditory meatus.
+
+
+### High-Yield Viva Voce Pearls
+- Define the temporomandibular joint. (Answer: Articulation between the squamous temporal bone and the head of the mandibular condyle (OMS Reference [p351]).)
+- Why is it called a complex joint? (Answer: Two synovial joints, each with an intracapsular disk, which function in coordination (p351).)
+- What separates the fossa from the external auditory canal? (Answer: The tympanic plate, behind the postglenoid tubercle (p352).)
+- Mediolateral and anteroposterior size of the condyle? (Answer: 13 to 25 mm and 5.5 to 16 mm (p352).)
+- Commonest condylar shape? (Answer: Slightly convex superiorly, 58% (p352).)
+- What covers the articular surface of the condyle? (Answer: Fibrocartilage, not hyaline cartilage (p352).)
+- Where is the growth centre of the condyle? (Answer: Hyaline cartilage beneath the articular surface, the proliferative zone (p355).)
+- Which is the check ligament? (Answer: Lateral temporomandibular ligament (p353).)
+- Sphenomandibular ligament is a remnant of? (Answer: Meckel's cartilage (p353).)
+- Shape of the disk according to Rees? (Answer: Jockey's cap (p354).)
+- Thickness of the three zones? (Answer: Anterior 2 mm, intermediate 1 mm, posterior 3 mm (p354).)
+- Volume of the joint spaces? (Answer: Upper 1.2 mL, lower 0.9 mL (p354).)
+- What is the genu vasculosa? (Answer: The vascular knee above the posterosuperior condyle, anterior to the bilaminar zone (p354).)
+- Chief constituent of synovial fluid? (Answer: Highly polymerised hyaluronic acid (p355).)
+
+
+---
+
+<a id='tmj_ch22_nerve_supply_movements_features'></a>
+## TMJ: Blood Supply, Nerve Supply, Movements and Distinctive Features
+**Category:** Temporomandibular Joint | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Nerve supply is from the mandibular nerve: auriculotemporal (largest), masseteric and a branch of the posterior deep temporal (OMS Reference, p355).
+- Ginglymodiarthrodial joint: rotation in the lower space, translation of the condyle-disk complex in the upper space (p356).
+- Opening is dominated by the digastric with the lateral pterygoid as trigger; closure by masseter, medial pterygoid and temporalis (p356).
+- Retrusion is by the posterior fibres of temporalis; protrusion needs equal simultaneous contraction of both pterygoids (p356).
+- Classified as a complex, multiaxial, synovial, bicondylar, ginglymodiarthrodial joint, and the only joint with a rigid end point of closure (p356-p357).
+
+> [!TIP]
+> **Clinical Pearl:** The lower compartment rotates and the upper compartment translates: every question on clicking, locking and dislocation starts from that one sentence.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the movements of the temporomandibular joint and the muscles producing each movement.
+2. **[Predicted]** Why is the temporomandibular joint a unique joint? Describe its blood and nerve supply.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Nerve supply of the TMJ.
+2. **[Predicted]** Blood supply of the TMJ.
+3. **[Predicted]** Ginglymodiarthrodial joint.
+4. **[Predicted]** Disk movement during mouth opening.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Largest nerve to the TMJ?
+2. **[Predicted]** Muscle that triggers opening?
+3. **[Predicted]** What limits disk movement at full opening?
+4. **[Predicted]** Why is the TMJ surfaced with fibrocartilage?
+
+
+#### 2. Blood Supply
+
+(`OMS Reference` [p355])
+
+| Region | Source |
+|---|---|
+| Lateral aspect | Superficial temporal branch of the external carotid artery |
+| Deep and posterior retrodiskal capsule (rich supply) | Deep auricular, posterior auricular and masseteric branches of the internal maxillary artery |
+| Head of condyle | Vessels of the lateral pterygoid muscle, penetrating numerous nutrient foramina |
+
+The **venous pattern** is more diffuse, forming a plentiful plexus all around the capsule.
+
+
+#### 3. Nerve Supply
+
+(`OMS Reference` [p355])
+
+The **mandibular nerve** (third division of the fifth cranial nerve) sends three branches to the capsule.
+
+1. **Auriculotemporal nerve**, the largest: posterior, medial and lateral parts of the joint.
+2. **Masseteric nerve.**
+3. A branch from the **posterior deep temporal nerve:** anterior parts of the joint.
+
+
+#### 4. Range and Determinants of Movement
+
+(`OMS Reference` [p355-p356])
+
+The mandible can be **depressed, elevated, protruded or retruded**, and lateral excursions can be carried out. Normal patterns vary between individuals because of:
+
+- Condylar head size, shape and inclination.
+- Glenoid fossa depth and angulation.
+- Articular eminence height and inclination.
+- Length and laxity of the ligaments of the capsule.
+- Degenerative joint disease from local causes or systemic disease.
+- Strength, length, position and tonicity of the muscles of mastication and suprahyoid muscles.
+- Neuromuscular control: afferent proprioceptor and efferent motor impulses through the fifth and seventh cranial nerves can be affected by stimuli from the hypothalamic nuclei to the cerebral cortex, and vary with the patient's emotional state.
+
+
+#### 5. Ginglymoid and Diarthrodial Movement
+
+(`OMS Reference` [p356])
+
+It is a **ginglymus, diarthrodial** joint: capable of rotating around more than one axis, of hinge or rotatory movement (ginglymoid) and of gliding or translatory movement (diarthrodial). Some vertical motion is possible; alternate action of the two joints allows lateral motion, and the combination of all allows **circumduction**.
+
+- **Lower joint space** (condyle and disk): rotation and some slight translation.
+- **Upper joint space:** translation of the condyle-disk complex.
+- The **collateral ligaments** attach the disk to the condyle medially and laterally; they allow anteroposterior rotation of the disk on the condyle and restrict medial and lateral movement.
+- **At rest** the condyle articulates on the **intermediate zone** of the disk, held by constant interarticular pressure from the elevator muscles.
+
+
+#### 6. Sequence of Opening and Closing
+
+(`OMS Reference` [p356])
+
+**Opening**
+
+1. The condyle-disk complex translates down the articular eminence while the disk **rotates posteriorly** on the condyle.
+2. The **superior retrodiskal lamina** (loose connective tissue and elastic fibres) lets the complex translate forward without damaging the retrodiskal tissues.
+3. At full opening the superior retrodiskal tissue is fully stretched and exerts a **posterior retractive force** on the disk, limiting further sliding; the superior head of the lateral pterygoid contracts at the same time.
+4. Further gliding and hinging brings the condyles into contact with the most anterior parts of the disks.
+
+**Closing:** the movements are reversed. Each head glides back and hinges on its disk while the lateral pterygoid relaxes, letting the disk glide back and up into the fossa.
+
+The disk and condyle move together because of **disk morphology** and **intra-articular pressure**; a change in either can alter condyle-disk movement and lead to dysfunction.
+
+
+#### 7. Muscles Producing Each Movement
+
+(`OMS Reference` [p356])
+
+Muscle tone coordinates jaw movement; abnormal contraction of any one muscle disrupts it. The muscles of mastication (medial and lateral pterygoid, masseter, buccinator, mylohyoid, temporalis and anterior belly of digastric) are assisted by the suprahyoid and digastric muscles, especially in opening. The tongue (hypoglossal nerve) also affects jaw movement.
+
+| Movement | Muscles |
+|---|---|
+| **Opening (depression)** | Digastric dominates, assisted by suprahyoid, sternohyoid and geniohyoid; lateral pterygoid is believed to be the **"trigger"**, pulling the condyle down and forward on the eminence |
+| **Closure (elevation)** | Simultaneous contraction of masseter, medial pterygoid and temporalis |
+| **Protrusion** | Equal and simultaneous contracture of lateral and medial pterygoids |
+| **Retrusion** | Posterior fibres of temporalis, assisted by middle and deep masseter, digastric and geniohyoid |
+| **Lateral movements** | Unilateral contracture of medial and lateral pterygoid of each side, acting alternately |
+
+
+#### 8. Distinctive Characteristics of the TMJ
+
+(`OMS Reference` [p356-p357])
+
+The TMJ is classified as a **complex, multiaxial, synovial, bicondylar, ginglymodiarthrodial** joint.
+
+- Articular surfaces are covered by **avascular fibrocartilage**, not hyaline cartilage (attributed to the membranous ossification of the mandible, temporal bone and clavicle; the clavicular end of the sternoclavicular joint is also so covered).
+- Right and left articulations are connected by the mandible, so movements are coupled: movement of one directly affects the other.
+- The mandible is stabilised by **three functionally linked articulations:** the dentition and the two TMJs; any discrepancy of the dentition affects TMJ movement.
+- Function depends on a delicate neuromuscular balance.
+- It is the **only joint with a rigid end point of closure**, produced by tooth contact.
+- It is close to the upper cervical spine; cervical spine, TMJ and occlusion are functionally interrelated.
+- It is a **regional adaptive growth centre** for the mandible and middle third of the face, responding to the "functional matrix" of masticatory muscle and soft tissue. Restricted soft tissue stimulus (trauma, infection, congenital neuromuscular anomaly) restricts condylar growth and facial development.
+
+
+#### 9. How the TMJ Differs from Other Joints in Surgery
+
+(`OMS Reference` [p357])
+
+The clinician must recognise these differences when contemplating corrective or replacement surgery.
+
+- Functional stresses on the TMJ are more subtle than on most joints, but are easily modified by extraneous factors and are more influential in determining the shape of the articular elements.
+- Reconstruction of many other joints is often impossible without alloplasts; this is **not** true of the TMJ.
+- The TMJ is more intimately related to vital structures than any other articulation (except portions of the vertebral column).
+
+
+#### Must-Draw Diagram
+
+Draw in exam: three-position diagram of condyle and disk (closed, half open, fully open) with rotation in the lower space, translation in the upper space and stretch of the superior retrodiskal lamina. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Opening versus Closing
+
+| Feature | Opening | Closing |
+| --- | --- | --- |
+| Disk on condyle | Rotates posteriorly | Glides back and up into the fossa |
+| Main muscles | Digastric, lateral pterygoid | Masseter, medial pterygoid, temporalis |
+| Retrodiskal lamina | Stretched, retracts the disk | Relaxed |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** three-position diagram of condyle and disk (closed, half open, fully open) with rotation in the lower space, translation in the upper space and stretch of the superior retrodiskal lamina.
+
+
+### High-Yield Viva Voce Pearls
+- Largest nerve supplying the TMJ? (Answer: Auriculotemporal nerve (OMS Reference [p355]).)
+- Other nerves to the joint? (Answer: Masseteric and a branch of the posterior deep temporal (p355).)
+- Arterial supply of the lateral aspect? (Answer: Superficial temporal artery (p355).)
+- Which arteries supply the retrodiskal capsule? (Answer: Deep auricular, posterior auricular and masseteric (p355).)
+- What movement occurs in the lower space? (Answer: Rotation and slight translation (p356).)
+- What movement occurs in the upper space? (Answer: Translation of the condyle-disk complex (p356).)
+- Where does the condyle rest on the disk? (Answer: On the intermediate zone (p356).)
+- Muscle believed to trigger opening? (Answer: Lateral pterygoid (p356).)
+- Muscles of closure? (Answer: Masseter, medial pterygoid and temporalis (p356).)
+- Muscle of retrusion? (Answer: Posterior fibres of temporalis (p356).)
+- What limits forward sliding of the disk at full opening? (Answer: Posterior retractive force of the stretched superior retrodiskal tissue (p356).)
+- Which joint has a rigid end point of closure? (Answer: Only the TMJ, because of tooth contact (p357).)
+- Full classification of the joint? (Answer: Complex, multiaxial, synovial, bicondylar, ginglymodiarthrodial (p356).)
+
+
+---
+
+<a id='tmj_ch22_disorders_classification_trismus'></a>
+## Classification of Temporomandibular Joint Disorders and Trismus
+**Category:** Temporomandibular Joint | **Standard:** 15-Mark Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- TMJ disorders are intra-articular (intrinsic) or extra-articular (extrinsic) in origin (OMS Reference, p357).
+- Extrinsic: masticatory muscle disorders (splinting, MPD syndrome, myositis) and problems from extrinsic trauma (p357).
+- Trismus is restriction of normal mouth opening from extra-articular causes; it is also called false ankylosis (p357).
+- Classic iatrogenic trismus follows inferior alveolar nerve block: medial pterygoid hematoma and fibrosis, usually resolving in 1 to 2 weeks (p358).
+- Intrinsic: trauma, internal disk displacement, arthritis, developmental defects, ankylosis and neoplasms (p358).
+
+> [!TIP]
+> **Clinical Pearl:** When the mouth will not open, first decide whether the cause is outside the capsule (trismus, false ankylosis) or inside it (true ankylosis, disk, fracture).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Classify temporomandibular joint disorders. Define trismus and discuss its causes.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Trismus.
+2. **[Predicted]** Extra-articular disorders of the TMJ.
+3. **[Predicted]** Intrinsic disorders of the TMJ.
+4. **[Predicted]** Trismus after inferior alveolar nerve block.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Define trismus.
+2. **[Predicted]** What is false ankylosis?
+3. **[Predicted]** What is trismus hystericus?
+4. **[Predicted]** Name a drug that causes trismus.
+
+
+#### 2. Basis of Classification
+
+(`OMS Reference` [p357])
+
+1. **Intra-articular origin, or intrinsic disorders:** conditions existing within the confines of the joint capsule.
+2. **Extra-articular origin, or extrinsic disorders:** factors not directly associated with the TMJ.
+
+```
+TMJ disorders
+ Extrinsic (outside the capsule)
+ Masticatory muscle disorders
+ Problems from extrinsic trauma
+ Intrinsic (inside the capsule)
+ Trauma, disk displacement, arthritis,
+ developmental defects, ankylosis, neoplasms
+```
+
+
+#### 3. Disorders due to Extrinsic Factors
+
+(`OMS Reference` [p357])
+
+**Masticatory muscle disorders**
+
+- Protective muscle splinting.
+- Masticatory muscle spasm (MPD syndrome).
+- Masticatory muscle inflammation (myositis).
+
+**Problems that result from extrinsic trauma**
+
+- Traumatic arthritis.
+- Fracture.
+- Internal disk derangement.
+- Myositis, myospasm.
+- Tendonitis.
+- Contracture of elevator muscle (myofibrotic contractures).
+
+Because of these extra-articular factors, the function of the TMJ may be hampered.
+
+
+#### 4. Trismus: Definition
+
+(`OMS Reference` [p357])
+
+> **Trismus:** "Whenever, there is a restriction of normal oral opening or inability to open the mouth fully, the term trismus is used." (`OMS Reference` [p357])
+
+It is brought about by extra-articular causes and is also labelled **false ankylosis**.
+
+> Trismus "is also defined as a condition in which muscle spasm or contracture prevents opening of the mouth (due to infection or other conditions which alter muscle structure)." (`OMS Reference` [p357])
+
+
+#### 5. Causes of Trismus
+
+(`OMS Reference` [p357-p358])
+
+| Cause | Details |
+|---|---|
+| **Infection** | Acute odontogenic infection around the joint: pericoronitis, Ludwig's angina, submasseteric and infratemporal abscess; chronic infection of the jaws such as tuberculous osteomyelitis of the ramus or body |
+| **Trauma** | Zygomatic arch fracture impinging on the coronoid process; mandibular fracture (pain, tenderness, muscle spasm) |
+| **Inflammation** | Myositis or muscular atrophy |
+| **Myositis ossificans** | Post-traumatic hematoma within masticatory muscle, especially **masseter**, progressing to ossification and stiffness; confirmed clinically and radiographically |
+| **Tetany** | Typical carpopedal spasm with trismus, from **hypocalcemia** |
+| **Tetanus** | Lockjaw after acute *Clostridium tetani* infection, with other symptoms, from persistent tonic spasm |
+| **Neurological** | Epilepsy, brain tumour, bulbar paralysis, embolic hemorrhage in the medulla oblongata |
+| **Psychosomatic (trismus hystericus)** | Extreme fear and anxiety with hysterical fits |
+| **Drug induced** | Strychnine poisoning |
+| **Mechanical blockage** | Elongation, exostosis, osteoma or osteochondroma of the coronoid process |
+| **Extra-articular fibrosis** | Chronic cervicofacial sepsis, post-radiation therapy, ossification of the sphenomandibular ligament, scar bands and burns of face and neck, **oral submucous fibrosis** (progressive trismus) |
+
+
+#### 6. Trismus after Inferior Alveolar Nerve Block
+
+(`OMS Reference` [p358])
+
+A classical clinical example of trismus is seen occasionally after the **inferior alveolar nerve block**.
+
+1. Needle puncture causes bleeding in the **medial pterygoid** muscle.
+2. A hematoma forms, followed by fibrosis and trismus.
+3. In most cases the hematoma resolves spontaneously and jaw function returns **within a week or two**.
+4. In some cases, under sedation or general anesthesia, manipulation with a **jaw stretcher** is needed to break the adhesions and restore function.
+
+
+#### 7. Disorders due to Intrinsic Factors
+
+(`OMS Reference` [p358])
+
+| Group | Conditions |
+|---|---|
+| **Trauma** | Dislocation, subluxation; hemarthrosis; intracapsular and extracapsular fracture |
+| **Internal disk displacement** | Anterior displacement with reduction; anterior displacement without reduction |
+| **Arthritis** | Osteoarthrosis (degenerative arthritis, osteoarthritis); rheumatoid arthritis; juvenile rheumatoid arthritis; infectious arthritis |
+| **Developmental defects** | Condylar agenesis or aplasia (unilateral or bilateral); bifid condyle; condylar hypoplasia; condylar hyperplasia |
+| **Ankylosis** | Dealt with in Chapter 23 |
+| **Neoplasms, benign** | Osteoma, osteochondroma, chondroma |
+| **Neoplasms, malignant** | Chondrosarcoma, fibrosarcoma, synovial sarcoma |
+
+
+#### Must-Draw Diagram
+
+Draw in exam: classification tree of TMJ disorders split into extrinsic and intrinsic branches with the entries under each. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Trismus versus True Ankylosis
+
+| Feature | Trismus | True ankylosis |
+| --- | --- | --- |
+| Site of cause | Extra-articular | Within the joint |
+| Other name | False ankylosis | Intracapsular ankylosis |
+| Typical cause | Infection, trauma, muscle spasm, fibrosis | Fusion of the joint surfaces (Ch 23) |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** classification tree of TMJ disorders split into extrinsic and intrinsic branches with the entries under each.
+
+
+### High-Yield Viva Voce Pearls
+- Two main groups of TMJ disorders? (Answer: Intra-articular (intrinsic) and extra-articular (extrinsic) (OMS Reference [p357]).)
+- Define trismus. (Answer: Restriction of normal oral opening or inability to open the mouth fully (p357).)
+- Other name for trismus? (Answer: False ankylosis (p357).)
+- Three masticatory muscle disorders? (Answer: Protective splinting, muscle spasm (MPD syndrome) and myositis (p357).)
+- Infective causes of trismus? (Answer: Pericoronitis, Ludwig's angina, submasseteric and infratemporal abscess (p357).)
+- Which fracture blocks the coronoid? (Answer: Zygomatic arch fracture (p357).)
+- Commonest muscle for myositis ossificans? (Answer: Masseter (p357).)
+- Trismus with carpopedal spasm suggests? (Answer: Tetany from hypocalcemia (p357).)
+- Organism of lockjaw? (Answer: Clostridium tetani (p358).)
+- Drug-induced trismus? (Answer: Strychnine poisoning (p358).)
+- Which muscle is injured in post-block trismus? (Answer: Medial pterygoid (p358).)
+- Internal disk displacement types? (Answer: Anterior with reduction and anterior without reduction (p358).)
+- Benign tumours of the joint listed? (Answer: Osteoma, osteochondroma, chondroma (p358).)
+
+
+---
+
+<a id='tmj_ch22_acute_and_long_standing_dislocation'></a>
+## Dislocation of the TMJ: Classification, Acute Dislocation, Reduction and Long-standing Dislocation
+**Category:** Temporomandibular Joint | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Dislocation is displacement of the condyles past the articular eminence, which must be manually reduced; subluxation is the self-reducing form (OMS Reference, p358).
+- Anterior (anteromedial) dislocation is the commonest: acute, chronic recurrent (habitual) and long-standing (p358-p359).
+- Causes of acute dislocation: extrinsic or iatrogenic in 60%, intrinsic or self-induced in 40% (p359).
+- Unilateral: chin deviates to the opposite side; bilateral: open mouth, protruding chin, anterior open bite, molar gagging, preauricular hollows (p360-p361).
+- Reduction: thumbs wrapped in gauze on lower molars, fingers below chin, push down then back; barrel bandage 10 to 14 days (p362).
+
+> [!TIP]
+> **Clinical Pearl:** Downward pressure first, backward pressure second: the condyle has to clear the articular eminence before it can go back into the fossa.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Define and classify dislocation of the temporomandibular joint. Describe the etiology, clinical features and management of acute dislocation.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Manual reduction of TMJ dislocation.
+2. **[Predicted]** Long-standing dislocation of the TMJ.
+3. **[Predicted]** Akinbami classification of dislocation.
+4. **[Predicted]** Clinical features of bilateral acute dislocation.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Define dislocation and subluxation.
+2. **[Predicted]** When is a dislocation called long-standing?
+3. **[Predicted]** What is Awang's method?
+4. **[Predicted]** Best imaging modality for dislocation?
+
+
+#### 2. Definitions and History
+
+(`OMS Reference` [p358])
+
+> **Dislocation:** "Dislocation is defined as displacement of the condyles past the articular eminence, which must be manually reduced." (`OMS Reference` [p358])
+
+> **Subluxation:** "Subluxation refers to self-reducing displacement of the condyles out of the mandibular fossa and past the articular eminence" (`OMS Reference` [p358])
+
+- On normal unstrained opening the condyles translate to a position under the apices of the eminences; at maximum opening many normal individuals reach the anterior slope. Excursion beyond these limits is abnormal and is termed dislocation.
+- Unlike a fracture-dislocation, the **intact** condylar head is displaced out of the fossa, far anterior to the eminence, but **remains within the capsule**.
+- As printed in the source: Hippocrates first reported a mandibular dislocation as far back as 3,000 BC in Egypt, and his method of reduction is still used.
+- Condylar dislocation is uncommon: **3.1%** of all reported dislocated joints.
+- **Luxation** is also used for acute dislocation; subluxation, hypermobility or habitual chronic recurrent dislocation is used for recurrent incomplete (partial) dislocation.
+
+
+#### 3. Classification
+
+(`OMS Reference` [p358-p359])
+
+Dislocation can be unilateral or bilateral, partial or complete. **Anterior** mandibular dislocation is commoner and is classified as:
+
+- Acute dislocation (complete luxation).
+- Chronic recurrent (habitual) subluxation.
+- Long-standing or chronic protracted dislocation.
+
+**Anteromedial** acute dislocation is the most common; superior, lateral or posterior dislocation is rare.
+
+**Table 22.1: Types of dislocation** `[p359]`
+
+| Type | Reports and mechanism as printed |
+|---|---|
+| Acute dislocation, complete luxation | 79 cases reported |
+| Chronic recurrent subluxation | 311 cases reported |
+| Chronic protracted or long-standing | 35 cases reported |
+| Unilateral; bilateral | 4 cases reported; 421 cases reported |
+| Anterior dislocation, most common | 79 cases reported; masseter and temporalis elevate the mandible before the lateral pterygoid relaxes; spasm of all these muscles |
+| Superior or central | Rare, 8 cases; direct blow to a partially open mouth; fracture of the roof of the glenoid fossa with dislocation into the middle skull base |
+| Medial | 11 cases; sustained pull of the lateral pterygoid on the affected side |
+| Lateral or posterior | 2 cases; associated with mandibular fracture |
+
+**Table 22.2: Akinbami (2011) clinico-radiological types** `[p359]`
+
+| Type | Position of condylar head |
+|---|---|
+| **I** | Directly below the tip of the articular eminence |
+| **II** | In front of the tip of the eminence |
+| **III** | High up in front of the base of the eminence |
+
+
+#### 4. Causes and Predisposing Factors of Acute Dislocation
+
+(`OMS Reference` [p359-p360])
+
+In acute anterior dislocation the normal relations are completely disrupted and the condyle is fixed anterior to the eminence; it does not relocate voluntarily. It may be a single event or recur.
+
+**Extrinsic or iatrogenic (60% of cases)**
+
+- Trauma to the joint, such as a blow on the chin with the mouth open.
+- Injudicious use of a mouth gag during GA.
+- Excessive pressure on the mandible during dental extraction.
+- It may be post-traumatic, spontaneous or associated with psychiatric illness.
+
+**Intrinsic or self-induced (40% of cases)**
+
+- Excessive yawning, vomiting, singing loudly, blowing wind instruments, laughing loudly.
+- Opening too wide to eat, hysterical fits, seizures.
+
+Spasm of the lateral pterygoid and other muscles of mastication locks the condylar head anteriorly in the **infratemporal fossa**, so unassisted reduction becomes impossible.
+
+**Predisposing factors:** altered structure of the TMJ, laxity of ligaments and capsule, abnormal skeletal form; previous injuries and occlusal disharmony (capsular laxity); flattened eminence and shallow fossa; systemic disease such as Parkinson's disease, epilepsy and Ehlers-Danlos syndrome; **antipsychotic drugs** causing extrapyramidal reactions.
+
+
+#### 5. Clinical Features
+
+(`OMS Reference` [p360-p361])
+
+Dislocation is a dramatic event, unilateral or bilateral; the history may be diagnostic.
+
+| Feature | Unilateral acute | Bilateral acute |
+|---|---|---|
+| Function | Difficulty in mastication and swallowing, difficult speech, profuse drooling early | Pain, inability to close the mouth, difficulty in speech and swallowing, excessive salivation and drooling |
+| Chin | Deviates to the **contralateral** side | Protrudes; mandible postured forward, movements restricted |
+| Occlusion | Lateral cross bite and open bite on the contralateral side | Gagging of the molars with **anterior open bite** |
+| Preauricular region | Affected condyle not palpable; depression in front of the tragus (may be masked in the obese) | Distinct hollowness on both sides |
+| Other | Mouth partly open | Tense masticatory muscles; pain in the **temporal region** rather than the joint; apprehension; muscle spasm fixes the condyles |
+
+
+#### 6. Diagnosis
+
+(`OMS Reference` [p362])
+
+- Clinical history and examination are very important.
+- Confirmatory aids: plain TMJ views, plain and contrast CT, i-CAT scans, MRI, linear and rotational digital tomograms, to assess the position of the condyle.
+- **3D CT is the best imaging modality.**
+
+
+#### 7. Principles of Management
+
+(`OMS Reference` [p362])
+
+Treatment ranges from bimanual relocation to invasive surgery; conservative therapy comes first. The major problem is overcoming **severe muscle spasm**, so first reduce tension, anxiety and spasm by:
+
+1. Reassuring the patient.
+2. Tranquillizer or sedative drugs.
+3. Pressure and massage to the area.
+4. Manipulation.
+
+The longer the delay, the more difficult the reduction.
+
+**Manipulation may be done**
+
+- Without any anesthesia.
+- With local anesthesia.
+- Under GA or sedation with muscle relaxants.
+
+**Table 22.3: Treatments for acute dislocation** `[p362]`
+
+| Treatment |
+|---|
+| Manual reduction without anesthesia |
+| Manual reduction with local anesthesia plus sedation |
+| Reduction with gag reflex induced on the soft palate (Awang's method) |
+| Manual reduction with general anesthesia |
+| Assisted open reduction with general anesthesia |
+
+
+#### 8. Manipulation Procedure: Step by Step
+
+(`OMS Reference` [p362])
+
+The procedure is the same whatever the anesthesia.
+
+1. **Position:** under LA the patient sits in a dental chair; under GA the patient lies supine on the operation table.
+2. **Assure** the patient and ask them to relax completely.
+3. A few drops of **local anesthetic into the glenoid fossa** may abolish pain and allow spontaneous reduction by eliminating the neural reflex (dislocation is normally maintained by spasm secondary to capsular pain).
+4. Otherwise the operator **stands in front** of the patient and grasps the mandible with both hands.
+5. **Thumbs covered with gauze** (sudden reduction can trap them between the teeth) are placed on the **occlusal surfaces of the lower molars**, fingertips **below the chin**.
+6. With full body pressure give **downward pressure** on the posterior teeth while the fingertips give **upward pressure** under the chin.
+7. Downward pressure overcomes spasm and brings the condyle below the eminence; then **backward pressure** pushes the whole mandible posteriorly into the fossa.
+8. Close the mouth and ask the patient to keep opening restricted.
+9. **Immobilise with a barrel bandage for 10 to 14 days**; semisolid diet.
+10. **Anti-inflammatory and analgesic drugs for 3 to 5 days.**
+11. Warn the patient to avoid wide opening and to support the chin while yawning.
+
+**Awang (1987):** rapid method, inducing the **gag reflex** by probing the soft palate, which produces a reflex neuromuscular action and reduction.
+
+
+#### 9. Long-standing (Chronic Protracted) Dislocation
+
+(`OMS Reference` [p362-p363])
+
+- The term **"long-standing"** applies to cases that remain dislocated for **longer than one month**.
+- Frequently follows extraction or tonsillectomy under GA with the jaw forced open; it may go unnoticed if the patient is not examined postoperatively, or be passively accepted by the patient.
+- With time, further muscle spasm and fibrotic change in ligaments and muscles increase severity.
+
+**Management ladder**
+
+1. Conservative reduction.
+2. Reduction under GA.
+3. **Open reduction** as last resort: the joint is opened through a **preauricular incision** and manipulated under direct vision.
+4. If this fails, **eminectomy or condylectomy** to prevent future locking.
+
+**Table 22.4: Treatment of chronic protracted or long-standing dislocation** `[p363]`
+
+| Aim | Procedures |
+|---|---|
+| Conservative treatments of Table 22.3 tried first, along with | Elastic traction followed by intermaxillary fixation; traction with bone hook; mandibular guidance therapy; immobilisation after reduction for 10 to 14 days (barrel bandage, Barton bandage, MMF or cervical collar) |
+| Reposition the condyle in the fossa where TMJ movement is much restricted | Temporalis myotomy; high condylotomy |
+| Correct fusion and restore the joint where movement is completely restricted | Low condylotomy; condylectomy for chronic lateral or posterior dislocation; gap arthroplasty for superior dislocation |
+| Maintain the new joint and correct occlusion | Horizontal subsigmoid osteotomy; vertical or oblique osteotomy; inverted L-shaped osteotomy; bilateral sagittal split osteotomy |
+
+
+#### Must-Draw Diagram
+
+Draw in exam: normal position of condyle under the fossa beside the dislocated condyle anterior to the eminence, with arrows showing downward then backward movement in bimanual reduction. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Dislocation versus Subluxation
+
+| Feature | Dislocation (luxation) | Subluxation (hypermobility) |
+| --- | --- | --- |
+| Reduction | Must be manually reduced | Self-reducing |
+| Extent | Complete | Incomplete or partial |
+| Course | Single acute event or recurrent | Recurrent habitual episodes |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** normal position of condyle under the fossa beside the dislocated condyle anterior to the eminence, with arrows showing downward then backward movement in bimanual reduction.
+
+
+### High-Yield Viva Voce Pearls
+- Define dislocation. (Answer: Displacement of the condyles past the articular eminence, which must be manually reduced (OMS Reference [p358]).)
+- Define subluxation. (Answer: Self-reducing displacement of the condyles past the articular eminence (p358).)
+- Share of all joint dislocations? (Answer: 3.1% (p358).)
+- Commonest direction of acute dislocation? (Answer: Anteromedial (p358).)
+- Akinbami Type II? (Answer: Condylar head in front of the tip of the eminence (p359).)
+- Proportion of extrinsic versus intrinsic causes? (Answer: 60% and 40% (p359).)
+- Which drugs predispose to dislocation? (Answer: Antipsychotics, through extrapyramidal reactions (p360).)
+- Deviation in unilateral dislocation? (Answer: Chin towards the contralateral side (p360).)
+- Occlusion in bilateral dislocation? (Answer: Molar gagging with anterior open bite (p361).)
+- Best imaging modality? (Answer: 3D CT (p362).)
+- Where do the thumbs go in reduction? (Answer: On the occlusal surfaces of the lower molars, wrapped in gauze (p362).)
+- Order of forces in reduction? (Answer: Downward first, then backward (p362).)
+- Duration of barrel bandage? (Answer: 10 to 14 days (p362).)
+- What is Awang's method? (Answer: Reduction by inducing the gag reflex on the soft palate (p362).)
+- When is dislocation long-standing? (Answer: When it persists longer than one month (p362).)
+
+
+---
+
+<a id='tmj_ch22_recurrent_dislocation_and_eminectomy'></a>
+## Chronic Recurrent (Habitual) Dislocation of the TMJ: Etiology, Management and Eminectomy
+**Category:** Temporomandibular Joint | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- Recurrent subluxation: the condyle moves forward and back over the eminence unassisted, or the patient manipulates it back (OMS Reference, p363).
+- Triad: ligamentous and capsular flaccidity, eminential erosion and flattening, and trauma (p363).
+- Ehlers-Danlos syndrome: hyperelastic skin, fragile skin, hypermobile joints, fragile blood vessels (p363).
+- Miller and Murphy (1976) surgical categories: capsule tightening, mechanical obstacle, direct restraint, new muscle balance, removal of mechanical obstacle (p365).
+- Eminectomy (Myrhaug 1951) removes the eminence so the condyle moves freely without opening the joint; eminence lies about 1.5 cm anterior to the external auditory meatus (p366-p367).
+
+> [!TIP]
+> **Clinical Pearl:** Eminectomy works by the opposite logic of an obstacle operation: instead of stopping the condyle going forward, it lets it come back freely.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss the etiology, clinical features and management of recurrent (chronic habitual) dislocation of the temporomandibular joint.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Eminectomy.
+2. **[Predicted]** Sclerosing agents and autologous blood in TMJ hypermobility.
+3. **[Predicted]** Miller and Murphy classification of procedures.
+4. **[Predicted]** Ehlers-Danlos syndrome.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Define hypermobility of the TMJ.
+2. **[Predicted]** What is Dautry's procedure?
+3. **[Predicted]** Name the artery at risk in eminectomy.
+4. **[Predicted]** Who first reported eminectomy?
+
+
+#### 2. Definition and Clinical Picture
+
+(`OMS Reference` [p363])
+
+The term is reserved for repeated dislocation with **abnormal anterior excursion of the condyles beyond the articular eminence**, where the patient can manipulate it back; the condylar head moves unassisted, forward and backward over the eminence.
+
+> "This recurrent, incomplete, self-reducing, habitual dislocation is termed as hypermobility or chronic subluxation of the TMJ." (`OMS Reference` [p363])
+
+- **Genesis (triad):** ligamentous and capsular flaccidity; eminential erosion and flattening; trauma.
+- **Precipitated** by yawning, vomiting and laughing. Also seen in severe epilepsy, dystrophia myotonica and Ehlers-Danlos syndrome, and in teachers, speakers and musicians; it is embarrassing in public.
+- **Vicious cycle:** each episode stretches the capsular ligament further and leads to more recurrence.
+
+**Classification patterns of condylar mobility at maximal mouth opening** (from the legend of Fig. 22.17 `[p364]`)
+
+| Type | Position of condyle relative to the articular eminence |
+|---|---|
+| **I** | Behind the eminence |
+| **II** | Just under the eminence |
+| **III** | Anterior to the eminence |
+
+**Disk in subluxation** (legend of Fig. 22.16 `[p364]`): at rest the head and disk relate normally; at maximum translation the disk rotates posteriorly; in subluxation the disk is trapped forward and the disk space collapses above the head. The condition is self-reducing.
+
+**Ehlers-Danlos syndrome:** a rare inherited connective tissue disorder with recurrent TMJ dislocation. Four cardinal features: hyperelasticity of skin; fragility of skin; hypermobility of joints; fragility of blood vessels.
+
+**Chronic subluxation with pain:** excessive movement of the condyle is not necessarily painful, but some patients get sudden sharp severe pain on wide opening, sometimes enough to make them reluctant to chew.
+
+Over at least 100 years many procedures have been described; the number shows the problem is difficult, and most have proved less than successful over time.
+
+
+#### 3. Non-surgical Management
+
+(`OMS Reference` [p364-p365])
+
+**Intermaxillary fixation or limiting opening with elastics**
+
+- Total immobilisation for **3 to 4 weeks** rests the joint; liquid diet.
+- Prefabricated splints on both arches with elastic guidance restrict opening.
+- A cooperative patient restricts opening voluntarily, eating with a spoon or in small morsels.
+
+**Injections into the joint space and capsule**
+
+| Agent | Comment |
+|---|---|
+| Sodium psylliate | Gave consistently best results; no longer available |
+| Sodium morrhuate | Failed to produce good results |
+| Sodium tetradecyl sulfate | Developed for sclerosing varicose veins and hemorrhoids; use with caution (allergy, anaphylaxis) |
+| Platelet rich plasma or autologous blood | Becoming popular, to produce fibrosis of joint and capsule |
+| Botulinum toxin type A (intramuscular) | Short-lived results |
+
+Sclerosing solutions cause capsular fibrosis, but the results are short lived, so their use is **not recommended**. When pain persists with no effective sclerosant and conservative treatment fails, it becomes a surgical problem.
+
+
+#### 4. Surgical Categories (Miller and Murphy, 1976)
+
+(`OMS Reference` [p365-p366])
+
+**1. Capsule tightening** (effective only over a short period)
+
+- Capsulorrhaphy: remove a section of capsule and suture it tight.
+- Vertical incision in the capsule, then overlap and suture the edges.
+- Reinforce the capsule with a turned-down strip of temporal fascia.
+
+**2. Creation of a mechanical obstacle** near the eminence
+
+| Author | Method |
+|---|---|
+| Lindemann | Osteotomy of the eminence, turned down in front of the condyle |
+| Mayor | Graft from the zygoma over the eminence to increase size and height |
+| Silastic block or vitallium mesh | Adds height to the eminence |
+| Dautry | Osteotomy of the zygomatic arch, depressed in front of the condyle |
+| Findlay | L-shaped pins in the zygomatic process of temporal bone, projecting anterior to the condyle; small L-shaped miniplates are now used |
+
+All mechanical restraining devices have long-term disadvantages and poor success, so they are not often used.
+
+**3. Direct restraint of the condyle** (complicated, questionable long-term results)
+
+- Temporalis fascia turned down and sutured to the lateral capsule.
+- Fascia lata threaded through holes in the zygomatic arch and condyle, tightened until **half the preoperative opening** remains.
+
+**4. Creation of a new muscle balance**
+
+- **Scarification of the temporalis tendon:** through an intraoral incision from the coronoid tip to the retromolar area, divide temporalis tendon and periosteum at and below the coronoid tip, partly elevate masseter from the lateral ramus, and suture the vertical wound tightly in a horizontal manner; repeat on the other side. Scarring restricts opening.
+- **Medial pterygoid myotomy:** shortens the muscle.
+
+**5. Removal of mechanical obstacles** (meniscus, condylar head, eminence)
+
+- **Meniscectomy:** once popular, but caused protracted pain, grating, roughening of the condyle and occasional ankylosis.
+- **High condylectomy:** excise the superior condylar head **above the attachment of the lateral pterygoid**, keeping muscle balance; the shortened head is less likely to lock.
+- **Eminectomy:** first reported by **Myrhaug (1951)**; removes the eminence so the condyle moves forward and back without obstruction.
+
+
+#### 5. Eminectomy: Indications and Advantages
+
+(`OMS Reference` [p367])
+
+**Indications**
+
+- Recurrent episodes of dislocation.
+- Chronic hypermobility with severe pain.
+- Irreversible TMJ pain with clicking or grating.
+
+**Advantages:** relatively simple; the main joint cavity is not opened, so meniscus and capsule are not injured; can be done under **local anesthesia bilaterally** with gratifying results.
+
+
+#### 6. Eminectomy: Step-by-Step Technique
+
+(`OMS Reference` [p367-p368])
+
+1. The articular eminence lies about **1.5 cm anterior to the external auditory meatus**; measure and mark it with ink before incision.
+2. Undermine and turn the skin and subcutaneous flap upward, with a small horizontal incision over the zygomatic arch at the eminence, in front of the tragus.
+3. Expose the eminence by a **T-shaped incision:** horizontal limb over and parallel to the arch, vertical limb to the apex of the eminence.
+4. Reflect periosteum to expose the whole lateral eminence.
+5. Drill a series of bur holes with a small round bur at the base of the eminence, in a line parallel to the arch, directed **downward about 10 degrees** from horizontal.
+6. Connect the holes with a fissure bur as far medially as the shank permits.
+7. Section and separate the eminence with a broad osteotome.
+8. Smooth the base with a sharp bone file. The **foramen spinosum** is at the mesial aspect of the eminence: injury to the **middle meningeal artery** may cause major hemorrhage.
+9. Irrigate and suture carefully.
+10. Apply an effective pressure dressing for at least **48 to 72 hours**.
+
+
+#### 7. Table 22.5: Treatment Summary
+
+(`OMS Reference` [p368])
+
+| Heading | Measures |
+|---|---|
+| **Conservative** | Prophylactic prolonged rest of the TMJ for at least one month; intraoral or extraoral bimanual relocation |
+| **Chemical capsulorrhaphy** | Alcohol; Rivanol-aethedicaine; sodium monoruate; sodium psylliate (Sylnasol); sodium tetradecyl sulfate; autologous blood; platelet rich plasma; botulinum toxin into the lateral pterygoid |
+| **Restrict condylar movement** | Surgical capsulorrhaphy or restitution of ligaments; Mersilene, Dacron or Ethicon tapes, or fascia lata around the condylar neck; internal or external lateral pterygoid myotomy |
+| **Mechanical obstruction along the condylar path** (mandibular condyle anchoring) | Anterior repositioning or placement of the disc; downward and inward fracture of the zygomatic arch; eminoplasty with screws or L-shaped miniplates; eminoplasty with inlay grafts (Norman procedure) or onlay grafts (Dautery procedure) |
+| **Remove mechanical obstacle** | Eminectomy |
+| **Rehabilitate joint function** | Open condylotomy; total joint replacement |
+
+
+#### Must-Draw Diagram
+
+Draw in exam: three sketches of the eminence: Dautry's down-fractured zygomatic arch, an onlay graft, and an eminectomy cut at the base of the eminence angled 10 degrees downward. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Obstacle Procedures versus Eminectomy
+
+| Feature | Creating an obstacle | Eminectomy |
+| --- | --- | --- |
+| Aim | Block forward excursion | Allow free return |
+| Examples | Dautry, Mayor, Lindemann, Findlay | Myrhaug 1951 |
+| Long-term result | Poor success | Gratifying, joint cavity not opened |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** three sketches of the eminence: Dautry's down-fractured zygomatic arch, an onlay graft, and an eminectomy cut at the base of the eminence angled 10 degrees downward.
+
+
+### High-Yield Viva Voce Pearls
+- Define hypermobility of the TMJ. (Answer: Recurrent, incomplete, self-reducing, habitual dislocation (OMS Reference [p363]).)
+- Triad of recurrent subluxation? (Answer: Capsular flaccidity, eminential erosion and flattening, trauma (p363).)
+- Four features of Ehlers-Danlos syndrome? (Answer: Hyperelastic skin, fragile skin, hypermobile joints, fragile vessels (p363).)
+- How long is total immobilisation? (Answer: 3 to 4 weeks (p364).)
+- Sclerosant with the best results? (Answer: Sodium psylliate, now unavailable (p364).)
+- Who classified surgical procedures into five categories? (Answer: Miller and Murphy, 1976 (p365).)
+- What is Dautry's procedure? (Answer: Zygomatic arch osteotomy depressed in front of the condyle (p365).)
+- Limit for fascia lata tightening? (Answer: Half the preoperative opening (p365).)
+- Why keep the cut above the lateral pterygoid in high condylectomy? (Answer: So that muscle balance is not disturbed (p366).)
+- Who first reported eminectomy? (Answer: Myrhaug, 1951 (p366).)
+- Position of the eminence? (Answer: About 1.5 cm anterior to the external auditory meatus (p367).)
+- Angle of the bur in eminectomy? (Answer: Downward about 10 degrees from horizontal (p367).)
+- Vessel at risk and foramen? (Answer: Middle meningeal artery at the foramen spinosum (p367).)
+- How long is the pressure dressing kept? (Answer: At least 48 to 72 hours (p368).)
+
+
+---
+
+<a id='tmj_ch22_surgical_approaches'></a>
+## Surgical Approaches to the Temporomandibular Joint and Mandibular Condyle
+**Category:** Temporomandibular Joint | **Standard:** 15-Mark Essay Model | **Reading Time:** 15 min read
+
+### High-Yield Key Points
+- Approaches: submandibular (Risdon), postramal (Hind), postauricular, endaural, preauricular (Dingman, Blair, Thoma, Popowich modification of Al-Kayat and Bramley), hemicoronal and coronal (OMS Reference, p370).
+- Preauricular (Dingman 1951) is the most basic and standard approach (p370).
+- Facial nerve divides 1.5 to 2.8 cm below the lowest concavity of the bony external auditory canal (p373).
+- Temporal branches average 2 cm from the anterior concavity of the canal (range 0.8 to 3.5 cm): incise temporal fascia and periosteum not more than 0.8 cm in front of its anterior border (p374).
+- Submandibular incision is about 1 cm below the angle and gives poor access to the condylar head (p368-p369).
+
+> [!TIP]
+> **Clinical Pearl:** The number that protects the face is 0.8 cm: go through temporal fascia and periosteum no further forward than that from the anterior border of the external auditory canal.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Enumerate the surgical approaches to the temporomandibular joint and describe the preauricular approach in detail, with its modifications.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Al-Kayat and Bramley incision.
+2. **[Predicted]** Risdon's approach.
+3. **[Predicted]** Endaural approach.
+4. **[Predicted]** Facial nerve in TMJ surgery.
+5. **[Predicted]** Coronal approach.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Who popularised the preauricular incision?
+2. **[Predicted]** What is Blair's incision?
+3. **[Predicted]** Disadvantage of the postauricular approach?
+4. **[Predicted]** Where does the facial nerve divide?
+
+
+#### 2. Surgical Anatomy and List of Approaches
+
+(`OMS Reference` [p368, p370])
+
+Surgical access to the TMJ is exacting and needs technical skill and thorough anatomy: it lies close to the **main trunk of the facial nerve** and its temporal and facial branches, the **auriculotemporal nerve** and an abundant vascular supply.
+
+**Table 22.6: Surgical approaches to the TMJ** `[p370]`
+
+| No. | Approach |
+|---|---|
+| 1 | Submandibular (Risdon's) |
+| 2 | Postramal (Hind's) |
+| 3 | Postauricular |
+| 4 | Endaural |
+| 5 | Preauricular: Dingman's, Blair's, Thoma's, Popowich's modification of Al-Kayat and Bramley's |
+| 6 | Hemicoronal |
+| 7 | Coronal or bicoronal |
+
+
+#### 3. Postauricular and Endaural Approaches
+
+(`OMS Reference` [p368])
+
+**Postauricular**
+
+- Incision behind the external ear in the crease near the superior aspect of the pinna, extended to the tip of the mastoid process.
+- Highly cosmetic, but: small exposure with poor access and visibility; stenosis of the external auditory canal; infection of the canal or cartilage framework or both; temporary or permanent paresthesia of the pinna; deformity of the auricle.
+
+**Endaural**
+
+- Short facial skin incision extending into the external auditory meatus: begins above the level of the zygomatic arch, extends down and back into the **intercartilaginous cleft between tragus and helix**, then inward along the roof of the meatus for about **1 cm**.
+- Advantage: excellent cosmetics.
+- Disadvantages: limited access; possible meatal stenosis or chondritis.
+
+
+#### 4. Submandibular (Risdon) and Postramal (Hind) Approaches
+
+(`OMS Reference` [p368-p370])
+
+**Submandibular (Risdon)**
+
+- Incision about **1 cm below the angle** of the mandible, extending forward parallel to the lower border and curving slightly back behind the angle (planned parallel to Langer's lines).
+- Sharply incise the **pterygomasseteric sling** and reflect masseter laterally to expose condylar neck and sigmoid notch.
+- Poor access to the condylar head: procedures on the articular head and meniscus cannot be done.
+
+**Postramal (Hind)**
+
+- Indicated for the condylar neck and ramus; highly cosmetic with excellent visibility and access.
+- Incision **1 cm behind the ramus**, extending 1 cm below the lobe of the ear to the angle.
+- Separate the fascia communicating between sternomastoid, parotid and masseter (parotidomasseteric fascia) to expose the posterior border of the ramus, avoiding perforation of the **posterior facial vein** and injury to the facial nerve trunk.
+- Incise the pterygomasseteric sling at the angle; reflect masseter and parotid up and laterally to expose the condylar neck.
+- Reapproximate and suture the sling; close in layers.
+
+
+#### 5. Preauricular Approach: Step by Step
+
+(`OMS Reference` [p370-p373])
+
+The most basic and standard approach, popularised by **Dingman (1951)**; many modifications aim to avoid the auriculotemporal nerve and improve exposure.
+
+1. **Preparation:** prepare and drape to expose the whole ear and lateral canthus; shaving preauricular hair is optional; antibiotic ointment on cotton may be placed in the external auditory canal.
+2. **Marking:** outline at the junction of facial skin and helix, using the natural skin fold from the helix to the upper border of the tragus.
+3. **Vasoconstrictor:** the area is very vascular; inject subcutaneously along the incision.
+4. **Skin incision:** through skin and subcutaneous tissue to the **superficial layer of temporalis fascia**; cauterise superficial bleeders.
+5. **Flap:** above the arch, blunt dissection with a periosteal elevator lets the flap be retracted forward about **1 to 1.5 cm** at the level of the superficial layer of temporalis fascia.
+6. **Below the arch:** bluntly, then with scissors, along the external auditory cartilage in the **avascular plane** between it and the glenoid lobe of the parotid.
+7. **Fascial incision:** oblique incision through the superficial layer of temporalis fascia from the root of the zygomatic arch, just in front of the tragus, toward the upper corner of the flap; fat globules between superficial and deep layers appear.
+8. At the root of the zygoma the incision may go through fascia and periosteum; with a sharp elevator expose the lateral arch up to the articular eminence; the whole TMJ capsule is revealed.
+9. **Entering the joint:** inverted L-shaped incision in the capsule; retract the flap; extend anteroposteriorly along the lateral eminence and fossa; the vertical cut to the condylar neck lets the periosteal layer be separated downward.
+10. **Closure:** carry out the planned procedure, irrigate the joint, control hemorrhage and close in multiple layers.
+
+
+#### 6. Modifications of the Preauricular Incision
+
+(`OMS Reference` [p373])
+
+| Author | Incision | Purpose |
+|---|---|---|
+| **Blair and Ivy (1936)** | "Inverted hockey stick" over the zygomatic arch | Easier access, better visibility, exposure of arch with condyle |
+| **Thoma (1958)** | Angulated vertical incision across the arch in the fold directly in front of the ear, ending slightly above the lobe | Avoids the main trunk of the facial nerve |
+| **Al-Kayat and Bramley (1979)** | Modified preauricular approach to TMJ and arch | Respects the main branches of vessels and nerves |
+| **Popowich and Crane (1982)** | Large question-mark incision, temporal extending into preauricular | Further modification of Al-Kayat and Bramley `[p375]` |
+
+
+#### 7. Facial Nerve Relations
+
+(`OMS Reference` [p373-p374])
+
+- The facial nerve leaves the skull by the **stylomastoid foramen**, enters the parotid and usually divides into **temporofacial and cervicofacial** trunks.
+- Al-Kayat and Bramley: it divides **1.5 to 2.8 cm below the lowest concavity of the bony external auditory canal**; use this to find and avoid the main trunk.
+- Terminal branches: **temporal, zygomatic, buccal, marginal mandibular, cervical.** The temporal branches matter most in TMJ surgery.
+- At the zygomatic arch the temporal branches lie within a dense fusion of periosteum, temporal fascia and superficial fascia.
+- Distance from the anterior concavity of the external auditory canal: **average 2 cm**, range **0.8 cm to 3.5 cm**.
+- Protection: incise through temporal fascia and periosteum down to the arch **not more than 0.8 cm in front of the anterior border** of the canal.
+
+
+#### 8. Popowich and Crane Incision
+
+(`OMS Reference` [p375])
+
+- Longer and wider than conventional; excellent visibility with safety.
+- Question-mark skin incision begins about a **pinna's length** from the ear, just within the hairline, curves back and down well posterior to the main branches of the temporal vessels to meet the upper attachment of the ear; the rest is the routine preauricular incision.
+- Temporal incision through skin and superficial fascia to temporal fascia. Facial branches run in the superficial fascia, so the full length of this fascia is reflected with the skin flap.
+- Blunt dissection to about **2 cm above the arch**, where temporalis fascia splits.
+- From the root of the arch, incise the superficial layer of temporalis fascia **at 45 degrees upward and forward**.
+- Reflect periosteum, lateral layer of temporal fascia and superficial fascia as one layer; dissect downward to expose the capsule.
+
+**Advantages:** less facial nerve palsy; donor site for temporalis fascia; less hemorrhage (avascular plane); better visibility and identification of fascial planes; less postoperative edema and discomfort; muscle herniation and fibrosis avoided; good cosmesis; no auriculotemporal anesthesia or paresthesia; shorter operating time.
+
+
+#### 9. Hemicoronal and Coronal Approaches
+
+(`OMS Reference` [p375])
+
+- **Hemicoronal** (unilateral) and **bicoronal or coronal** (bilateral) incisions: more extensive but versatile access to the upper and middle facial skeleton, including zygomatic arch and TMJ, with minimum complications.
+- Most of the scar is hidden in the hairline; with preauricular extension it remains inconspicuous.
+- Useful for more extensive bilateral involvement.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: side view of the ear and mandible showing the preauricular, endaural, postauricular, Risdon, Hind and Al-Kayat and Bramley incision lines, with the facial nerve trunk and temporal branches. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Risdon versus Preauricular Approach
+
+| Feature | Submandibular (Risdon) | Preauricular (Dingman) |
+| --- | --- | --- |
+| Incision | 1 cm below the angle | Skin fold in front of the ear |
+| Reaches | Condylar neck, sigmoid notch | Capsule, disk, condylar head |
+| Limitation | Poor access to the head | Facial and auriculotemporal nerves at risk |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** side view of the ear and mandible showing the preauricular, endaural, postauricular, Risdon, Hind and Al-Kayat and Bramley incision lines, with the facial nerve trunk and temporal branches.
+
+
+### High-Yield Viva Voce Pearls
+- Enumerate the approaches to the TMJ. (Answer: Risdon, Hind, postauricular, endaural, preauricular, hemicoronal, coronal (OMS Reference [p370]).)
+- Most basic and standard approach? (Answer: Preauricular (p370).)
+- Who popularised it? (Answer: Dingman, 1951 (p370).)
+- Length of meatal extension in the endaural approach? (Answer: About 1 cm along the roof of the meatus (p368).)
+- Where is Risdon's incision? (Answer: About 1 cm below the angle of the mandible (p368).)
+- Limitation of Risdon's approach? (Answer: Cannot operate on the condylar head or meniscus (p369).)
+- Where is Hind's incision? (Answer: 1 cm behind the ramus, to 1 cm below the ear lobe region down to the angle (p370).)
+- Vein at risk in Hind's approach? (Answer: Posterior facial vein (p370).)
+- Blair and Ivy's incision? (Answer: Inverted hockey stick, 1936 (p373).)
+- Where does the facial nerve divide? (Answer: 1.5 to 2.8 cm below the lowest concavity of the bony canal (p373).)
+- Average distance of temporal branches from the canal? (Answer: 2 cm, range 0.8 to 3.5 cm (p374).)
+- Safe limit for the fascial incision? (Answer: Not more than 0.8 cm in front of the anterior border of the canal (p374).)
+- Angle of the temporalis fascia incision? (Answer: 45 degrees upward and forward (p375).)
+- Advantage of the coronal approach? (Answer: Wide access with the scar hidden in the hairline (p375).)
 
 
 ---
@@ -24157,6 +25393,7 @@ Draw in exam: Flowchart 43.1: ORN, Stage I (exposed bone, 30 HBO, examine the wo
 - Preprosthetic surgery (Ch 36): correct, extend or augment the ridge; EBL up to 1 mm/year, mandible 4 times maxilla; Dean's intraseptal alveoloplasty needs no flap; lip switch needs 15 mm bone; superior border graft under 10 mm, inferior under 5-8 mm; alveolar distraction 5-7 days latency, 1 mm/day, 3-4 months consolidation (OMS Reference, p621-p654).
 - Cysts (Ch 37): radicular 75% of jaw cysts; dentigerous 20% of epithelial cysts, follicle over 3-4 mm; primordial recurs 5-62%; pressure 70 cm water; aspirate with 18 gauge needle; marsupialize children, debilitated and near vital structures; glandular cyst recurs 30%, ABC 26-53% (OMS Reference, p657-p690).
 - Benign jaw tumors (Ch 38): ameloblastoma 18% of odontogenic tumors, mandible to maxilla 5:1, margin about 2 cm, never curette; AOT anterior maxilla with impacted canine; CEOT driven snow; myxoma tennis racket; fibrous dysplasia ground glass, no radiotherapy; CGCG check calcium and PTH; KCOT lining 5-8 cells, PTCH, Carnoy's 1.54 mm (OMS Reference, p692-p751).
+- TMJ (Ch 22): ginglymodiarthrodial joint; disk zones 2, 1, 3 mm; upper space 1.2 mL, lower 0.9 mL; dislocation reduced by downward then backward pressure, barrel bandage 10-14 days; eminence 1.5 cm in front of the meatus; incise temporal fascia within 0.8 cm of the canal (OMS Reference, p351-p375).
 
 > [!TIP]
 > **Clinical Pearl:** Keep three number sets sharp: the nerve resting potential (-70 to -90 mV), the dose limits (4.4 or 7.0 mg/kg lignocaine; 0.2 or 0.04 mg epinephrine) and the injection depths (PSA 16 mm, Gow-Gates 25 mm, Vazirani-Akinosi 25-30 mm).
@@ -24586,6 +25823,23 @@ Draw in exam: Flowchart 43.1: ORN, Stage I (exposed bone, 30 HBO, examine the wo
 | KCOT | **5-11%**; **49%** at angle; recurrence **2.5-62%** `[p740, p743]` |
 | Carnoy's solution | **60:30:10**; **3-15** min; **1.54 mm** in 5 min `[p746]` |
 | Maxillectomy | Antibiotics **5-7** days; obturator out at **15** days `[p704]` |
+
+
+#### Temporomandibular Joint (Ch 22): Numbers and Names
+
+| Item | Exact Value / Fact (`OMS Reference`) |
+|---|---|
+| Condyle size | Mediolateral **13-25 mm**, anteroposterior **5.5-16 mm** `[p352]` |
+| Condyle shape | Convex **58%**, flat **25%**, pointed **12%**, rounded **3%** `[p352]` |
+| Disk zones | Anterior **2 mm**, intermediate **1 mm**, posterior **3 mm** `[p354]` |
+| Joint volumes | Upper **1.2 mL**, lower **0.9 mL** `[p354]` |
+| Dislocation causes | Extrinsic **60%**, intrinsic **40%** `[p359]` |
+| Akinbami types | I below, II in front of, III high in front of the eminence `[p359]` |
+| After reduction | Barrel bandage **10-14 days**; analgesics **3-5 days** `[p362]` |
+| Long-standing | Longer than **one month** `[p362]` |
+| Eminectomy | Myrhaug **1951**; eminence **1.5 cm** from meatus; bur **10 degrees** down; dressing **48-72 h** `[p366-p368]` |
+| Facial nerve | Divides **1.5-2.8 cm** below the canal; temporal branch average **2 cm** (0.8-3.5) `[p373-p374]` |
+| Fascial incision limit | **0.8 cm** in front of the canal `[p374]` |
 
 
 ### High-Yield Viva Voce Pearls

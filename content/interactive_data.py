@@ -352,3 +352,11 @@ _sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)
 from content.cyst_ch38_extras import TUMOR_PRESETS, TUMOR_COMPARISONS
 CLASSIFICATION_PRESETS.update(TUMOR_PRESETS)
 COMPARISON_PAIRS.extend(TUMOR_COMPARISONS)
+
+
+# --- Section 5: Temporomandibular Joint (content/tmj_extras.py) ---
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from content.tmj_extras import TMJ_PRESETS, TMJ_COMPARISONS
+CLASSIFICATION_PRESETS.update(TMJ_PRESETS)
+COMPARISON_PAIRS.extend(TMJ_COMPARISONS)

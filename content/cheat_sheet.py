@@ -182,3 +182,11 @@ _sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)
 from content.cyst_ch38_extras import TUMOR_CHEAT_KEY_POINTS, TUMOR_CHEAT_SECTIONS
 CHAPTERS[0]['key_points'].extend(TUMOR_CHEAT_KEY_POINTS)
 CHAPTERS[0]['sections'].extend(TUMOR_CHEAT_SECTIONS[k] for k in sorted(TUMOR_CHEAT_SECTIONS))
+
+
+# --- Section 5: Temporomandibular Joint (content/tmj_extras.py) ---
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from content.tmj_extras import TMJ_CHEAT_KEY_POINTS, TMJ_CHEAT_SECTIONS
+CHAPTERS[0]['key_points'].extend(TMJ_CHEAT_KEY_POINTS)
+CHAPTERS[0]['sections'].extend(TMJ_CHEAT_SECTIONS[k] for k in sorted(TMJ_CHEAT_SECTIONS))

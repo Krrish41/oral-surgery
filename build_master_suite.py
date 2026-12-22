@@ -40,6 +40,7 @@ from content.exo_exodontia import CHAPTERS as c_exo18
 from content.exo_minor_surgery import CHAPTERS as c_exo19
 from content.exo_impacted_teeth import CHAPTERS as c_exo20
 from content.exo_surgical_endodontics import CHAPTERS as c_exo21
+from content.tmj_ch22_afflictions import CHAPTERS as c_tmj22
 from content.trauma_ch29_principles import CHAPTERS as c_trauma29
 from content.trauma_ch30_skeleton import CHAPTERS as c_trauma30
 from content.trauma_ch31_midface import CHAPTERS as c_trauma31
@@ -57,7 +58,7 @@ from content.formatter import ICONS, FAVICON_SVG, clean_latex, parse_markdown_to
 from content.interactive_data import CLASSIFICATION_PRESETS, SPOTTER_HOTSPOTS, COMPARISON_PAIRS, EXAM_RUBRIC_CRITERIA
 from content.diagrams_data import generate_svg_schematic, LAYMAN_ANALOGIES, FLASHCARDS
 
-ALL_CHAPTERS = c1 + c_exo18 + c_exo19 + c_exo20 + c_exo21 + c_trauma29 + c_trauma30 + c_trauma31 + c_trauma32 + c_trauma33 + c_trauma34 + c_trauma35 + c_prepros36 + c_cyst37 + c_cyst38 + c_inf42 + c_inf43 + c_cheat
+ALL_CHAPTERS = c1 + c_exo18 + c_exo19 + c_exo20 + c_exo21 + c_tmj22 + c_trauma29 + c_trauma30 + c_trauma31 + c_trauma32 + c_trauma33 + c_trauma34 + c_trauma35 + c_prepros36 + c_cyst37 + c_cyst38 + c_inf42 + c_inf43 + c_cheat
 
 def generate_markdown(chapters):
     md_lines = []
