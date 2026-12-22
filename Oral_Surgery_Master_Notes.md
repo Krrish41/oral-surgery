@@ -226,7 +226,16 @@
 221. [Oral Submucous Fibrosis: Clinical and Histological Classifications](#onc_ch47_osmf_staging) - *Premalignancy and Oral Cancer*
 222. [Management of Oral Submucous Fibrosis](#onc_ch47_osmf_management) - *Premalignancy and Oral Cancer*
 223. [Oral Lichen Planus, Grinspan's Syndrome and Lichenoid Reaction](#onc_ch47_lichen_planus) - *Premalignancy and Oral Cancer*
-224. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+224. [Oral Cancer: Incidence, Anatomical Subsites and Etiology](#onc_ch48_etiology) - *Premalignancy and Oral Cancer*
+225. [Oral Cancer: Routes of Spread, Clinical Features and Biopsy](#onc_ch48_spread) - *Premalignancy and Oral Cancer*
+226. [Imaging, FNAC and TNM Staging of Oral Cancer](#onc_ch48_staging) - *Premalignancy and Oral Cancer*
+227. [Management of Oral Cancer: Principles, Early Stage, Radiotherapy and Brachytherapy](#onc_ch48_early) - *Premalignancy and Oral Cancer*
+228. [Surgical Resection: Margins, Approaches, Mandibulectomy and Composite Resection](#onc_ch48_resection) - *Premalignancy and Oral Cancer*
+229. [Reconstruction After Oral Cancer Surgery](#onc_ch48_reconstruction) - *Premalignancy and Oral Cancer*
+230. [Neck Lymph Nodes: Examination, Levels and Management](#onc_ch48_neck) - *Premalignancy and Oral Cancer*
+231. [Neck Dissection: Classification and Skin Incisions](#onc_ch48_neck_dissection) - *Premalignancy and Oral Cancer*
+232. [Adjuvant Therapy, Survival and the Role of the Dental Practitioner](#onc_ch48_adjuvant) - *Premalignancy and Oral Cancer*
+233. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -37439,6 +37448,1155 @@ Draw in exam: the reticular pattern of Wickham striae on a buccal mucosa beside 
 
 ---
 
+<a id='onc_ch48_etiology'></a>
+## Oral Cancer: Incidence, Anatomical Subsites and Etiology
+**Category:** Premalignancy and Oral Cancer | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- 92% of primary oral malignancies are squamous cell carcinoma (OMS Reference, p1001).
+- About 300,000 new cases a year worldwide, two-thirds in developing countries; 45,000 deaths a year in India (p1001).
+- Indian oral cancer is gingivo-buccal: buccal mucosa, lower alveolus and retromolar trigone, from chewed tobacco and areca nut (p1001).
+- Tobacco and alcohol are the two most important risk factors and act together (p1002-p1003).
+- Nitrosamines from nicotine are the main carcinogens; 40 or more cigarettes a day gives 5-7 times risk (p1002).
+
+> [!TIP]
+> **Clinical Pearl:** In India look at the gingivobuccal sulcus first: that is where the quid rests and where the cancer starts.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss the etiology, clinical features, staging and management of oral cancer.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Anatomical subsites of oral cancer.
+2. **[Predicted]** Gingivo-buccal cancer.
+3. **[Predicted]** Role of tobacco and alcohol.
+4. **[Predicted]** HPV and oral cancer.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What proportion are squamous cell carcinomas?
+2. **[Predicted]** Name the high risk HPV types.
+3. **[Predicted]** What is paan made of?
+
+
+#### 2. Introduction and Histological Origins
+
+(`OMS Reference` [p1001])
+
+- The oral cavity is the commonest head and neck site for primary malignant tumours, and oral cancer is a leading cause of cancer morbidity and mortality in India (habits, poverty, lack of education, poor access to care).
+- Malignancies may be epithelial or mesenchymal.
+
+| Tissue of origin | Tumour |
+|---|---|
+| Oral epithelium and terminal salivary ducts | Squamous cell carcinoma |
+| Minor salivary glands | Salivary tumours |
+| Melanocytes of the basal layer | Malignant melanoma |
+| Cartilage, bone, muscle, fibrous tissue, fat | Sarcomas (the source lists osteosarcoma, chondroma, chondrosarcoma) |
+| Lymphoid tissue | Lymphoma |
+
+"Oral cancer" is nearly synonymous with squamous cell carcinoma, which forms **92%** of primary oral malignancies.
+
+
+#### 3. Incidence
+
+(`OMS Reference` [p1001])
+
+- About **300,000** new cases a year worldwide; **two-thirds** in developing countries, mostly the Indian subcontinent, where they are up to **20%** of all cancers.
+- Most present with locally advanced disease (stage III and IV), with 5 year survival of **20-50%**.
+- **145,000** deaths worldwide and **45,000** in India each year.
+- Two broad groups: tongue and floor of mouth cancers; buccal mucosa and alveolus cancers. The West (smoked tobacco, alcohol) sees more tongue and floor; India (chewed tobacco, areca nut) sees buccal mucosa, lower alveolus and retromolar trigone: the **gingivo-buccal cancers**, the "Indian oral cancer".
+
+
+#### 4. Anatomical Subsites (Fig. 48.1)
+
+(`OMS Reference` [p1001-p1002])
+
+| Subsite | Extent |
+|---|---|
+| Lip mucosa | From the vermilion border; only the surface contacting the opposing lip |
+| Buccal mucosa | Inner lining of cheeks and lips from the lip contact line to the alveolar ridge attachment and pterygomandibular raphe |
+| Lower alveolar ridge | From the buccal gutter attachment to the free mucosa of the floor; posteriorly to the ascending ramus |
+| Upper alveolar ridge | From the upper gutter attachment to the junction of the hard palate |
+| Retromolar trigone | Over the ascending ramus from behind the last molar to the apex by the maxillary tuberosity |
+| Floor of mouth | Semilunar, over mylohyoid and hyoglossus, from lower ridge to undersurface of tongue; posterior limit base of anterior tonsillar pillar |
+| Hard palate | Semilunar area inside the upper ridge over the palatine processes |
+| Anterior two-thirds of tongue | Mobile tongue in front of the circumvallate papillae to the floor junction |
+
+
+#### 5. Etiology: Tobacco and Alcohol
+
+(`OMS Reference` [p1002-p1003])
+
+- Case control and cohort studies: **tobacco and alcohol** are the two most important factors.
+- **Tobacco:** nitrosamines derived from nicotine are the main carcinogens. Smoking 40 or more cigarettes a day gives **5-7 times** the risk of a non-smoker. Type, curing (bidi) and method (reverse smoking) matter.
+- **Paan (betel quid):** betel nut and lime in a betel leaf, with tobacco, catechu and spices; induces leukoplakia that can transform. Areca nut is implicated in oral submucous fibrosis.
+- **Alcohol:** irritant or solvent that eases penetration of other carcinogens; may suppress DNA repair after nitrosamine exposure.
+- **Synergism:** combined use enhances the harm of both.
+
+
+#### 6. Etiology: Viruses, Dental Factors and Genetics
+
+(`OMS Reference` [p1003])
+
+- **HPV-16 and HPV-18** can transform epithelial cells; predominant in oropharyngeal cancer, also implicated in oral cancer.
+- **Poor hygiene and chronic trauma:** sharp teeth, ill fitting dentures, sharp crowns and bridges.
+- These act through altered growth control and cell-environment interaction, leading to invasion and metastasis. Genes involved: **oncogenes, tumour suppressor genes, DNA repair genes and apoptosis genes**. Imbalance increases proliferation or reduces apoptosis; unrepaired DNA accumulates abnormalities and cancer develops.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the eight subsites of the oral cavity on an open mouth diagram. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Indian versus Western pattern
+
+| Point | India | West |
+| --- | --- | --- |
+| Habit | Chewed tobacco, areca nut | Smoked tobacco, alcohol |
+| Main sites | Buccal mucosa, lower alveolus, retromolar | Tongue, floor of mouth |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the eight subsites of the oral cavity on an open mouth diagram.
+
+
+### High-Yield Viva Voce Pearls
+- Proportion of oral malignancies that are SCC? (Answer: 92%)
+- New cases per year worldwide? (Answer: About 300,000)
+- Deaths per year in India? (Answer: 45,000)
+- What is the Indian oral cancer? (Answer: Gingivo-buccal cancer)
+- Name the oral cavity subsites. (Answer: Lip, buccal mucosa, upper and lower alveolar ridges, retromolar trigone, floor of mouth, hard palate, anterior two-thirds of tongue)
+- Two main etiological factors? (Answer: Tobacco and alcohol)
+- Main carcinogen in tobacco? (Answer: Nitrosamines)
+- Risk with 40 or more cigarettes daily? (Answer: 5-7 times)
+- How does alcohol act? (Answer: Irritant and solvent; may impair DNA repair)
+- Which HPV types? (Answer: 16 and 18)
+- Name dental factors. (Answer: Sharp teeth, ill fitting dentures, sharp crowns, poor hygiene)
+- Which gene groups are involved? (Answer: Oncogenes, tumour suppressors, DNA repair, apoptosis genes)
+- Contents of paan? (Answer: Betel nut, lime, betel leaf, tobacco, catechu, spices)
+
+
+---
+
+<a id='onc_ch48_spread'></a>
+## Oral Cancer: Routes of Spread, Clinical Features and Biopsy
+**Category:** Premalignancy and Oral Cancer | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- Spread is by local infiltration, lymphatics and blood (OMS Reference, p1003).
+- Tongue, floor and alveolus drain first to ipsilateral submandibular, jugulodigastric and middle deep cervical nodes (p1003).
+- Midline tongue, lip and floor lesions metastasize bilaterally (p1003).
+- Recent trismus suggests infratemporal fossa invasion; long standing trismus suggests submucous fibrosis (p1004).
+- Biopsy is the minimum investigation: punch or incisional, not from the edge or necrotic area; no role for scrape cytology (p1004).
+
+> [!TIP]
+> **Clinical Pearl:** A tooth that loosens without reason, or a socket that will not heal, can be alveolar carcinoma.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the spread and clinical features of oral squamous cell carcinoma.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Lymphatic spread of oral cancer.
+2. **[Predicted]** Clinical presentation of oral cancer.
+3. **[Predicted]** Biopsy in oral cancer.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which nodes drain the retromolar trigone?
+2. **[Predicted]** Which palsy occurs in advanced tongue cancer?
+3. **[Predicted]** Why avoid the edge when biopsying?
+
+
+#### 2. Local Spread
+
+(`OMS Reference` [p1003])
+
+Squamous cell carcinoma spreads by **local infiltration** into:
+
+- Local soft tissues.
+- Perineural spaces.
+- Vessels (the internal jugular vein is often involved by direct spread from adjacent nodes).
+- Bone.
+
+
+#### 3. Lymphatic and Blood Spread
+
+(`OMS Reference` [p1003])
+
+**Lindberg (1972):** tumour emboli pass from the primary into deep lymphatics and then regional nodes.
+
+| Primary | First nodes |
+|---|---|
+| Tongue, floor of mouth, alveolar ridges | Ipsilateral submandibular, jugulodigastric and middle deep cervical ("submaxillary, subdigastric and midjugular" of Lindberg) |
+| Retromolar trigone | Submandibular, jugulodigastric, upper and middle deep cervical |
+| Lip and tongue | Submental and submandibular |
+| Tongue, lip, floor near midline | Bilateral |
+
+- Once in the deep jugular chain, spread is node to node downwards towards the mediastinum.
+- Blood borne metastasis gives distant spread. The source places the drainage points above under its blood borne heading; they describe lymphatic drainage (extra note).
+
+
+#### 4. Clinical Features
+
+(`OMS Reference` [p1003-p1004])
+
+- Classically a **non-healing ulcer** with varying pain and occasional bleeding, or an **exophytic growth**, present for weeks to months.
+- Ulcers: irregular edge and induration of the underlying tissue.
+- Exophytic: cauliflower like irregular or flat; sometimes a submucosal growth with induration.
+- Advanced: pain, bleeding, fixity.
+- Buccal cancer invading the infratemporal fossa: **recent trismus** (differentiate from long standing trismus of submucous fibrosis).
+- Advanced tongue: **hypoglossal palsy**, restricted tongue movement, difficulty in mastication and speech, pooling of saliva, friability and bleeding.
+- May present with cervical node metastasis.
+- Alveolar lesions near a non-healing extraction socket may show unexplained loosening of teeth.
+
+
+#### 5. Nutrition
+
+(`OMS Reference` [p1004])
+
+- Cancer may prevent feeding through mass or trismus.
+- Malnutrition impairs wound healing and immunity and reduces tolerance of chemotherapy, radiotherapy and surgery.
+
+
+#### 6. Biopsy
+
+(`OMS Reference` [p1004])
+
+- The **minimum investigation** needed for diagnosis.
+- **Punch biopsy**, or **incisional** biopsy if largely submucosal.
+- Do not take it from the edge (very painful) or from obviously necrotic areas.
+- **Scrape cytology has no role** in diagnosing oral squamous cell carcinoma.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the lymphatic pathways from each oral subsite to the submental, submandibular and deep cervical nodes. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Recent versus long standing trismus
+
+| Point | Recent | Long standing |
+| --- | --- | --- |
+| Meaning | Infratemporal fossa invasion | Submucous fibrosis |
+| Implication | Relative inoperability | Precancerous condition |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the lymphatic pathways from each oral subsite to the submental, submandibular and deep cervical nodes.
+
+
+### High-Yield Viva Voce Pearls
+- Name routes of spread. (Answer: Local, lymphatic, blood)
+- Which vein is often invaded? (Answer: Internal jugular)
+- First nodes for tongue cancer? (Answer: Submandibular, jugulodigastric, middle deep cervical)
+- Which lesions spread bilaterally? (Answer: Midline tongue, lip and floor)
+- Who described lymphatic tumour emboli in 1972? (Answer: Lindberg)
+- Classical presentation? (Answer: Non-healing ulcer or exophytic growth)
+- Sign of infratemporal involvement? (Answer: Recent onset trismus)
+- Advanced tongue cancer nerve sign? (Answer: Hypoglossal palsy)
+- Minimum investigation? (Answer: Biopsy)
+- Type of biopsy? (Answer: Punch or incisional)
+- Where not to biopsy? (Answer: Edge and necrotic areas)
+- Role of scrape cytology? (Answer: None)
+
+
+---
+
+<a id='onc_ch48_staging'></a>
+## Imaging, FNAC and TNM Staging of Oral Cancer
+**Category:** Premalignancy and Oral Cancer | **Standard:** 15-Mark Essay Model | **Reading Time:** 15 min read
+
+### High-Yield Key Points
+- Contrast CT with puffed cheek technique is recommended for early mandibular and sinus bone invasion (OMS Reference, p1004).
+- SPECT has the highest sensitivity (97) for bone but is expensive and not readily available (p1004-p1005).
+- FNAC diagnoses neck node metastasis; open biopsy is never performed (p1005).
+- T1 2 cm or less, T2 over 2 and under 4 cm, T3 over 4 cm; T4a and T4b by structures invaded (p1005).
+- N1 single ipsilateral under 3 cm; N2 3-6 cm, multiple or contralateral; N3 over 6 cm (p1005-p1006).
+
+> [!TIP]
+> **Clinical Pearl:** Never cut open a neck node to find out what it is: aspirate it, or you seed the field.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss the investigations and TNM staging of oral cancer.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** TNM staging of oral cancer.
+2. **[Predicted]** Imaging for mandibular invasion.
+3. **[Predicted]** Role of FNAC.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Define T4b.
+2. **[Predicted]** Define N2c.
+3. **[Predicted]** Which imaging is best for tongue lesions?
+
+
+#### 2. Imaging: Mandibular Involvement
+
+(`OMS Reference` [p1004])
+
+- Clinical examination is fairly accurate for early cancers; larger tumours need imaging, because treatment depends on the exact extent into mandible, floor, infratemporal region, tongue base and soft tissue.
+- **Orthopantomogram:** shows gross bone involvement only; misses subtle erosion and is unreliable for midline lesions.
+- **SPECT:** highest sensitivity, but expensive and not readily available.
+- **Contrast CT with puffed cheek technique:** recommended for early mandibular invasion and paranasal sinus bone.
+
+
+#### 3. Choice of Imaging (Table 48.1)
+
+(`OMS Reference` [p1005])
+
+| Purpose | Modality |
+|---|---|
+| Mandibular involvement | Orthopantomogram or CT |
+| Soft tissue spread and recurrent tumours | MRI |
+| Infratemporal fossa | CT |
+| Tongue lesions | MRI |
+
+The running text states that **CT is the modality of choice for soft tissue spread** [p1005], while Table 48.1 gives MRI. Both are kept.
+
+
+#### 4. Accuracy Comparison (Table 48.2)
+
+(`OMS Reference` [p1005])
+
+| Technique | Number of reports | Specificity (mean) | Sensitivity (mean) |
+|---|---|---|---|
+| Clinical examination | 9 | 61 | 82 |
+| Plain radiography | 18 | 81 | 76 |
+| Bone scintigraphy | 15 | 74 | 93 |
+| SPECT | 3 | 76 | 97 |
+| CT | 7 | 86 | 75 |
+| Dentascan | 3 | not given | not given |
+| MRI | 4 | 72 | 85 |
+
+
+#### 5. Infratemporal Fossa and FNAC
+
+(`OMS Reference` [p1005])
+
+- Evaluate the infratemporal fossa closely, especially with recent trismus: involvement is a sign of **relative inoperability** because clearance is difficult.
+- **FNAC** of neck nodes aids planning. **Open biopsy should never be performed**: it violates the field and can seed cancer.
+
+
+#### 6. T Staging
+
+(`OMS Reference` [p1005])
+
+| Stage | Definition |
+|---|---|
+| Tx | Primary cannot be assessed |
+| T0 | No evidence of primary |
+| Tis | Carcinoma in situ |
+| T1 | 2 cm or less in greatest diameter |
+| T2 | More than 2 cm but less than 4 cm |
+| T3 | More than 4 cm |
+| T4a | Invades cortical bone, deep or extrinsic tongue muscles (genioglossus, hyoglossus, printed "hypoglossus", palatoglossus, styloglossus), maxillary sinus or skin of face |
+| T4b | Invades masticator space, pterygoid plates or skull base and/or encases the internal carotid artery |
+
+
+#### 7. N and M Staging
+
+(`OMS Reference` [p1005-p1006])
+
+| Stage | Definition |
+|---|---|
+| Nx | Cannot be assessed |
+| N0 | No regional node metastasis |
+| N1 | Single ipsilateral node, less than 3 cm |
+| N2a | Single ipsilateral node, more than 3 cm but not more than 6 cm |
+| N2b | Multiple ipsilateral nodes, none more than 6 cm |
+| N2c | Bilateral or contralateral nodes, none more than 6 cm |
+| N3 | Node more than 6 cm |
+| Mx | Distant metastasis cannot be assessed |
+| M0 | No distant metastasis |
+| M1 | Distant metastasis present |
+
+
+#### 8. Stage Grouping (Table 48.3)
+
+(`OMS Reference` [p1005])
+
+| Stage | T, N, M |
+|---|---|
+| 0 | Tis N0 M0 |
+| I | T1 N0 M0 |
+| II | T2 N0 M0 |
+| III | T3 N0, or T1-T3 N1, M0 |
+| IVA (operable) | T4a, or N2, M0 |
+| IVB (inoperable) | T4b, or N3, M0 |
+| IVC (metastatic) | Any T, any N, M1 |
+
+The table is printed as a shaded grid and prints "Any T any N N1" for IVC, where M1 is clearly meant; the rows above are read from the grid (extra note).
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the TNM grid of stages with T down the side and N across the top. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### T4a versus T4b
+
+| Point | T4a | T4b |
+| --- | --- | --- |
+| Structures | Cortical bone, extrinsic tongue muscles, sinus, skin | Masticator space, pterygoid plates, skull base, carotid |
+| Operability | Operable (IVA) | Inoperable (IVB) |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the TNM grid of stages with T down the side and N across the top.
+
+
+### High-Yield Viva Voce Pearls
+- Recommended imaging for early mandibular invasion? (Answer: Contrast CT with puffed cheek)
+- Highest sensitivity for bone? (Answer: SPECT, 97)
+- Imaging for tongue lesions? (Answer: MRI)
+- Why is OPG limited? (Answer: Misses subtle erosion and midline lesions)
+- How are neck nodes sampled? (Answer: FNAC)
+- Why no open biopsy of nodes? (Answer: Violates the field and seeds tumour)
+- T1? (Answer: 2 cm or less)
+- T2? (Answer: Over 2 cm, under 4 cm)
+- T3? (Answer: Over 4 cm)
+- T4b? (Answer: Masticator space, pterygoid plates, skull base or carotid encasement)
+- N2c? (Answer: Bilateral or contralateral nodes not over 6 cm)
+- N3? (Answer: Over 6 cm)
+- Stage IVC? (Answer: Distant metastasis)
+
+
+---
+
+<a id='onc_ch48_early'></a>
+## Management of Oral Cancer: Principles, Early Stage, Radiotherapy and Brachytherapy
+**Category:** Premalignancy and Oral Cancer | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- Stage I and II: single modality; III and IVA: combined; IVB and IVC: palliative (OMS Reference, p1006).
+- Early cancer: surgery and radiotherapy give equal survival, but surgery is the treatment of choice (p1006).
+- Brachytherapy suits lesions under 3 cm, superficial and away from bone; local control T1 86%, T2 80% (p1006).
+- Radiotherapy causes xerostomia, caries and osteoradionecrosis and can usually be given only once (p1006).
+- Postoperative neck radiotherapy: multiple nodes, extracapsular spread, perineural or vascular invasion, residual disease, skull base extension (p1006).
+
+> [!TIP]
+> **Clinical Pearl:** Keep radiotherapy in reserve: it is usually a single shot, and surgery can be repeated.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss the principles of management of early oral cancer.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Brachytherapy.
+2. **[Predicted]** Surgery versus radiotherapy in early oral cancer.
+3. **[Predicted]** Indications for postoperative radiotherapy.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which stages get palliative care?
+2. **[Predicted]** Which machines give external beam?
+3. **[Predicted]** Who is radiotherapy reserved for?
+
+
+#### 2. Principles
+
+(`OMS Reference` [p1006])
+
+- Treatment affects esthetics and mastication, swallowing and speech.
+- **Multimodal team:** oncosurgeons, radiotherapists, medical oncologists, with radiology, pathology, speech therapy, dentistry and physiotherapy.
+
+| Stage | Treatment |
+|---|---|
+| I and II (early) | Single modality |
+| III and IVA (locally advanced, operable) | Combined modality |
+| IVB and IVC (inoperable or metastatic) | Palliative radiotherapy or chemotherapy, or symptomatic care if performance status is low |
+
+
+#### 3. Early Stage: Surgery or Radiotherapy
+
+(`OMS Reference` [p1006])
+
+Surgery, radiotherapy or both; **no difference in survival**, though each has specific indications.
+
+| Advantages of surgery | Disadvantages of radiotherapy |
+|---|---|
+| Simple | Prolonged treatment |
+| Fast | Xerostomia, dental caries, osteoradionecrosis |
+| No significant cosmetic or functional defects | Usually given only once |
+| Repeatable | Not suitable if the lesion involves or is close to bone |
+| Cost effective | |
+
+**Surgery is the treatment of choice** for early lesions. Radiotherapy is reserved for those unwilling for surgery, when surgery would cause significant cosmetic or functional defect, or who are unfit for anesthesia.
+
+
+#### 4. External Beam and Brachytherapy
+
+(`OMS Reference` [p1006])
+
+- **External beam:** sources outside the patient; telecobalt (gamma rays) or linear accelerators (photons).
+- **Brachytherapy:** interstitial radiation through catheters placed across the lesion; spares bone, salivary glands and spinal cord.
+- Nodes are under-dosed by brachytherapy alone, so external beam is added when needed.
+- Ideal lesion: **less than 3 cm**, superficially invasive, not close to bone.
+- Median local control for interstitial implants: **T1 86%, T2 80%**, comparable to surgery.
+
+
+#### 5. Postoperative Radiotherapy to the Neck
+
+(`OMS Reference` [p1006])
+
+- Multiple positive neck nodes.
+- Extracapsular extension.
+- Perivascular or perineural invasion.
+- Gross residual disease after surgery.
+- Cranial nerve involvement or extension to the skull base, tumour emboli in lymphatics.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a flowchart of stage to treatment: single modality, combined modality, palliation. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### External beam versus brachytherapy
+
+| Point | External beam | Brachytherapy |
+| --- | --- | --- |
+| Source | Outside the patient | Inside, via catheters |
+| Normal tissue | More irradiated | Spared |
+| Nodes | Can be covered | Under-dosed |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a flowchart of stage to treatment: single modality, combined modality, palliation.
+
+
+### High-Yield Viva Voce Pearls
+- Treatment of stage I and II? (Answer: Single modality)
+- Treatment of III and IVA? (Answer: Combined modality)
+- Treatment of IVB and IVC? (Answer: Palliative or symptomatic)
+- Treatment of choice in early cancer? (Answer: Surgery)
+- Is survival different between surgery and RT? (Answer: No)
+- Name RT side effects. (Answer: Xerostomia, caries, osteoradionecrosis)
+- External beam machines? (Answer: Telecobalt and linear accelerator)
+- Ideal brachytherapy lesion? (Answer: Under 3 cm, superficial, away from bone)
+- Local control for T1 and T2 implants? (Answer: 86% and 80%)
+- Why add external beam? (Answer: Nodes are under-dosed)
+- One indication for postoperative RT? (Answer: Extracapsular nodal spread)
+- Is perineural invasion an indication? (Answer: Yes)
+
+
+---
+
+<a id='onc_ch48_resection'></a>
+## Surgical Resection: Margins, Approaches, Mandibulectomy and Composite Resection
+**Category:** Premalignancy and Oral Cancer | **Standard:** 15-Mark Essay Model | **Reading Time:** 15 min read
+
+### High-Yield Key Points
+- Margin at least 1 cm in all dimensions; under 0.5 cm is compromised (OMS Reference, p1007).
+- Approaches: peroral, lip split, pull through, median or paramedian mandibulotomy (p1007).
+- Marginal mandibulectomy: 0.5-1 cm bone margin, keep at least 1 cm of mandible (p1007).
+- Contraindicated in edentulous or irradiated mandible and gross paramandibular spread (p1007).
+- Inoperability: fixed nodes, recent trismus, skull base involvement, extensive soft tissue, distant metastasis (p1011).
+
+> [!TIP]
+> **Clinical Pearl:** Leave at least a centimetre of mandible behind after a marginal cut, or it breaks later.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the surgical management of oral cancer.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Marginal mandibulectomy.
+2. **[Predicted]** Composite resection.
+3. **[Predicted]** Approaches to the oral cavity.
+4. **[Predicted]** Criteria of inoperability.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What is an adequate margin?
+2. **[Predicted]** Why is an edentulous mandible a contraindication?
+3. **[Predicted]** What is a pull through approach?
+
+
+#### 2. Resection of Early Cancers
+
+(`OMS Reference` [p1007])
+
+- **Margin:** at least **1 cm** in all dimensions (mucosa and soft tissue) when feasible; less than **0.5 cm** is compromised.
+- **Modality:** cautery, CO2 laser or knife, with equal cancer control; some report better healing with laser.
+- Jaw resection with neck dissection when required (Figs 48.7, 48.8).
+
+
+#### 3. Approaches to the Oral Cavity
+
+(`OMS Reference` [p1007])
+
+| Approach | Use |
+|---|---|
+| Peroral | Small anterior lesions only |
+| Lip split | Raises a cheek flap for posterior gingivobuccal lesions and marginal mandibulectomy |
+| Pull through | Tongue and floor lesions, particularly when the posterior margin is a problem perorally |
+| Mandibulotomy (median or paramedian) | Tongue and floor lesions close to the mandible, to get a lateral margin |
+
+
+#### 4. Marginal Mandibulectomy
+
+(`OMS Reference` [p1007])
+
+- Removal of the rim of the mandible for lesions reaching close to but not grossly involving it; judiciously for superficial bone erosion in selected cases.
+- Bone margin **0.5-1 cm**; preserve at least **1 cm** of mandible to prevent postoperative fracture.
+
+| Type | Indication |
+|---|---|
+| Horizontal mandibulectomy or alveolectomy | Gingivobuccal cancer close to the mandible |
+| Lingual plate excision | Floor of mouth or tongue lesions |
+| Buccal plate excision | Gingivobuccal lesions with minimal paramandibular spread |
+
+**Contraindications (Table 48.4):** edentulous mandible (reduced height), post-radiotherapy setting, gross paramandibular spread.
+
+
+#### 5. Locally Advanced Disease (Flowchart 48.1)
+
+(`OMS Reference` [p1011])
+
+| Group | Management |
+|---|---|
+| Operable III and IVA | Surgery followed by radiotherapy with or without chemotherapy |
+| Inoperable IVB and IVC | Palliative chemotherapy or radiotherapy, palliative RT or CT, symptomatic care |
+
+**Criteria suggesting inoperability (Table 48.5):** fixed neck nodes; recent trismus (gross infratemporal fossa invasion); skull base involvement; extensive soft tissue involvement; distant metastasis.
+
+
+#### 6. Composite Resection
+
+(`OMS Reference` [p1011-p1012])
+
+- The procedure for most locally advanced oral cancers. Margin at least **1 cm** on mucosa, soft tissue and bone; under **0.5 cm** compromised.
+- Removes:
+ 1. The entire lesion with involved mucosa, skin and mandible.
+ 2. Neck nodes, usually in continuity.
+
+**Segmental resections of the mandible**
+
+- Hemimandibulectomy.
+- Segmental mandibulectomy: posterior segmental, or middle third.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: horizontal, lingual plate and buccal plate marginal mandibulectomy cuts on a mandible cross section. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Marginal versus segmental mandibulectomy
+
+| Point | Marginal | Segmental |
+| --- | --- | --- |
+| Continuity | Kept | Lost |
+| Use | Lesion close to bone | Bone grossly involved (extra) |
+| Reconstruction | Soft tissue | Often bone |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** horizontal, lingual plate and buccal plate marginal mandibulectomy cuts on a mandible cross section.
+
+
+### High-Yield Viva Voce Pearls
+- Adequate margin? (Answer: At least 1 cm)
+- Compromised margin? (Answer: Less than 0.5 cm)
+- Which modality controls cancer better? (Answer: None; cautery, laser and knife are equal)
+- Name approaches. (Answer: Peroral, lip split, pull through, mandibulotomy)
+- Peroral approach is for? (Answer: Small anterior lesions)
+- How much mandible is preserved? (Answer: At least 1 cm)
+- Name types of marginal mandibulectomy. (Answer: Horizontal, lingual plate, buccal plate)
+- Contraindications? (Answer: Edentulous, irradiated, gross paramandibular spread)
+- Signs of inoperability? (Answer: Fixed nodes, recent trismus, skull base, extensive soft tissue, metastasis)
+- What does composite resection remove? (Answer: Primary with mucosa, skin, mandible and neck nodes)
+- Types of segmental mandibulectomy? (Answer: Posterior and middle third)
+- Operable locally advanced treatment? (Answer: Surgery then radiotherapy with or without chemotherapy)
+
+
+---
+
+<a id='onc_ch48_reconstruction'></a>
+## Reconstruction After Oral Cancer Surgery
+**Category:** Premalignancy and Oral Cancer | **Standard:** 15-Mark Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- Reconstruct every excised tissue with similar tissue (OMS Reference, p1012).
+- Objectives: primary healing, oral competence, swallowing, no aspiration, speech (p1012, Table 48.6).
+- Fibular osteocutaneous flap is the workhorse, used in over 90% of cases, up to 25 cm of bone (p1012).
+- Anterior mandibular defects need free osteocutaneous flaps (p1012).
+- Lateral defects usually need only soft tissue, for example pectoralis major, with guide bite prosthesis (p1012).
+
+> [!TIP]
+> **Clinical Pearl:** The front of the mandible must be rebuilt in bone; the side can often be managed with soft tissue and a guide flange.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss reconstruction after resection for oral cancer.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Fibular free flap.
+2. **[Predicted]** Reconstruction of mandibular defects.
+3. **[Predicted]** Objectives of reconstruction.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which flap is preferred for the mandible?
+2. **[Predicted]** How are mucosal defects closed?
+3. **[Predicted]** What prosthesis is used after lateral resection?
+
+
+#### 2. Principles and Objectives
+
+(`OMS Reference` [p1012])
+
+Reconstruct all excised tissues with similar tissue (mucosa, skin, soft tissue, bone) after composite resection, to restore function and cosmesis.
+
+**Objectives (Table 48.6):** achieve primary healing; maintain oral competence; facilitate swallowing; prevent aspiration; preserve speech.
+
+
+#### 3. Mucosal Defects
+
+(`OMS Reference` [p1012])
+
+- Leave raw to granulate.
+- Primary closure.
+- Split thickness skin graft.
+- Microvascular reconstruction.
+
+
+#### 4. Mandibular Defects
+
+(`OMS Reference` [p1012])
+
+- Options: external material (plates, silastic implants), allografts (cadaveric bone), autografts. **Autografts by microvascular free tissue transfer** are preferred.
+- **Anterior defects:** free osteocutaneous flaps from fibula (preferred), radius, scapula or iliac crest.
+- **Fibula:** more than **90%** of cases; reliable, long bone (up to **25 cm**), minimal or no donor morbidity, easy contouring due to segmental and dual blood supply.
+- **Lateral defects:** usually soft tissue replacement with myocutaneous flaps (pectoralis major), with a guide bite prosthesis and isometric exercises.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a mandible showing anterior and lateral defects with the fibula contoured in segments for the anterior one. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Anterior versus lateral defect
+
+| Point | Anterior | Lateral |
+| --- | --- | --- |
+| Bone needed | Yes | Usually not |
+| Flap | Fibula free flap | Pectoralis major |
+| Adjunct | Microvascular anastomosis | Guide bite prosthesis |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a mandible showing anterior and lateral defects with the fibula contoured in segments for the anterior one.
+
+
+### High-Yield Viva Voce Pearls
+- State the principle of reconstruction. (Answer: Replace like with like)
+- Name the objectives. (Answer: Healing, oral competence, swallowing, no aspiration, speech)
+- Options for mucosal defects? (Answer: Granulation, primary closure, skin graft, microvascular flap)
+- Preferred mandibular graft? (Answer: Autograft by microvascular transfer)
+- Workhorse flap? (Answer: Fibular osteocutaneous)
+- Bone length of fibula? (Answer: Up to 25 cm)
+- Other bone flaps? (Answer: Radial, scapular, iliac)
+- Why is the fibula easy to contour? (Answer: Segmental blood supply)
+- Lateral defect flap? (Answer: Pectoralis major myocutaneous)
+- Adjunct after lateral resection? (Answer: Guide bite prosthesis and isometric exercises)
+- External materials used? (Answer: Plates, silastic implants)
+- What is an allograft here? (Answer: Cadaveric bone)
+
+
+---
+
+<a id='onc_ch48_neck'></a>
+## Neck Lymph Nodes: Examination, Levels and Management
+**Category:** Premalignancy and Oral Cancer | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Palpate from behind, seated, starting at the base of the posterior triangle (OMS Reference, p1012).
+- Levels IA submental, IB submandibular, II to IV upper, middle, lower jugular, V posterior, VI central, VII upper mediastinal (p1013-p1014).
+- Oral cavity primaries spread early to levels I, II and III (p1014).
+- Extracapsular spread: skin invasion, fixation, cranial nerve paralysis (p1013).
+- Elective dissection when the primary predicts a significant risk of micrometastasis (p1014).
+
+> [!TIP]
+> **Clinical Pearl:** A clinically negative neck is not a safe neck: thickness over 4 mm already argues for dissection.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss the management of the neck in oral cancer.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Levels of cervical lymph nodes.
+2. **[Predicted]** Management of N0 neck.
+3. **[Predicted]** Factors affecting nodal metastasis.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which nerve divides level II?
+2. **[Predicted]** What is the boundary between III and IV?
+3. **[Predicted]** When is elective dissection preferred?
+
+
+#### 2. Clinical Examination
+
+(`OMS Reference` [p1012-p1013])
+
+- Patient seated with head and shoulders at anatomical rest; palpate from behind.
+- Start at the base of the posterior triangles and move up to the superior nuchal line; then anterior triangles up to the lower border of the mandible.
+- Then displace sternocleidomastoid posterolaterally, with the other hand flexing and rotating the cervical spine; the accessory group lies deep to the middle third.
+- **Order:** supraclavicular, posterior triangle, jugulo-omohyoid, jugulodigastric, submandibular, submental, preauricular, postauricular, occipital.
+- Note location, size, consistency and number.
+
+**Signs of extracapsular spread:** invasion of overlying skin; fixation to deeper tissues; cranial nerve paralysis.
+
+**Assessment of the clinically negative neck:** ultrasound guided FNA, contrast CT, gadolinium MRI.
+
+
+#### 3. Lymph Node Levels (AJCC 1998)
+
+(`OMS Reference` [p1013-p1014])
+
+| Level | Nodes | Boundaries |
+|---|---|---|
+| IA | Submental | Submental triangle |
+| IB | Submandibular | Submandibular triangle |
+| II | Upper deep jugular | Skull base to carotid bifurcation; IIA posterosuperior and IIB anteroinferior to the spinal accessory nerve as printed |
+| III | Middle jugular | Carotid bifurcation to omohyoid |
+| IV | Lower jugular | Omohyoid to clavicle |
+| V | Posterior triangle | |
+| VI | Anterior triangle (central compartment) | |
+| VII | Upper mediastinal | |
+
+Extra note on IIA and IIB: standard anatomy places IIA in front of and below the spinal accessory nerve and IIB behind and above it, the reverse of the printed wording. Check with your teacher before quoting it.
+
+- Oral cavity primaries: highest early risk in **levels I, II and III**; with a clinically negative neck, IV and V are generally not considered for micrometastasis.
+
+
+#### 4. Factors in Nodal Metastasis
+
+(`OMS Reference` [p1014])
+
+- Site, size, T stage and histomorphology.
+- Tongue and floor lesions carry more risk than hard palate.
+- Risk rises with T stage at any site.
+- Endophytic more than exophytic.
+- Poorly differentiated more than well differentiated.
+
+
+#### 5. Management of the Neck
+
+(`OMS Reference` [p1014-p1015])
+
+Depends on neck stage, primary T size and type of treatment for the primary. Minimal or micrometastasis may be controlled by radiotherapy alone. Comprehensive surgical clearance of enlarged nodes gives accurate histology.
+
+**Node negative (Flowchart 48.2)**
+
+- **Early (T1, T2):** observation or elective neck dissection (the printed box reads "Elective neck dissection = observe"). Dissection preferred if: T2; poor follow up; poor prognostic variables (poorly differentiated, perineural or lymphovascular invasion); tumour thicker than **4 mm**; removal of the primary needs a cheek flap.
+- **Locally advanced (T3, T4):** neck treatment mandatory (high chance of metastasis; primary usually excised by raising a cheek flap). Selective (I-III) or modified radical (I-V); **never a radical neck dissection**.
+
+**Node positive (Flowchart 48.3)**
+
+- Modified radical neck dissection (I-V).
+- Radical neck dissection only if internal jugular vein, sternocleidomastoid and spinal accessory nerve are grossly involved.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a side view of the neck with levels I to VI marked against the sternocleidomastoid, omohyoid and carotid bifurcation. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### N0 versus N positive neck
+
+| Point | N0 | N positive |
+| --- | --- | --- |
+| Early T1-T2 | Observe or elective dissection | MRND I-V |
+| Advanced T3-T4 | SND I-III or MRND | MRND; RND if structures involved |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a side view of the neck with levels I to VI marked against the sternocleidomastoid, omohyoid and carotid bifurcation.
+
+
+### High-Yield Viva Voce Pearls
+- Name level IA and IB. (Answer: Submental and submandibular)
+- Upper limit and lower limit of level II? (Answer: Skull base to carotid bifurcation)
+- Level III? (Answer: Carotid bifurcation to omohyoid)
+- Level IV? (Answer: Omohyoid to clavicle)
+- Level V? (Answer: Posterior triangle)
+- Levels at highest risk from oral cancer? (Answer: I, II, III)
+- From which side is the neck palpated? (Answer: From behind)
+- Signs of extracapsular spread? (Answer: Skin invasion, fixation, cranial nerve palsy)
+- Which lesions are more prone, endophytic or exophytic? (Answer: Endophytic)
+- Tumour thickness favouring dissection? (Answer: Over 4 mm)
+- Is radical neck dissection done for N0? (Answer: Never)
+- When is RND done? (Answer: When IJV, SCM and SAN are grossly involved)
+
+
+---
+
+<a id='onc_ch48_neck_dissection'></a>
+## Neck Dissection: Classification and Skin Incisions
+**Category:** Premalignancy and Oral Cancer | **Standard:** 15-Mark Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Radical: levels I-V with spinal accessory nerve, sternocleidomastoid and internal jugular vein sacrificed (OMS Reference, p1014).
+- Modified radical: levels I-V, one or more non-lymphatic structures; the preserved ones are named (p1014).
+- Selective: preserves one or more node groups and SAN, IJV, SCM; SND (I-III) stages oral cancer (p1015).
+- Extended: additional groups or structures such as external carotid artery or level VI (p1015).
+- Incisions: MacFee, triradiate, Hayes Martin (p1015).
+
+> [!TIP]
+> **Clinical Pearl:** The old MRND Type I, II and III names are gone: say what you preserved.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Classify neck dissections.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Radical neck dissection.
+2. **[Predicted]** Modified radical neck dissection.
+3. **[Predicted]** Selective neck dissection.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which structures are removed in RND?
+2. **[Predicted]** What is SND (I-III)?
+3. **[Predicted]** Name neck incisions.
+
+
+#### 2. Radical Neck Dissection
+
+(`OMS Reference` [p1014])
+
+Removal of all cervical lymphatics and nodes of **levels I-V** with sacrifice of the **spinal accessory nerve, sternocleidomastoid muscle and internal jugular vein**.
+
+
+#### 3. Modified Radical Neck Dissection
+
+(`OMS Reference` [p1014-p1015])
+
+- Removal of nodes of levels I-V with one or more of the non-lymphatic structures: spinal accessory nerve, internal jugular vein, sternocleidomastoid. In the source's nomenclature the structures **preserved** are named with the operation, for example "MRND (preserving the IJV and the SAN)". The printed sentence says "along with one or more of the non lymphatic structures mentioned", while its naming example refers to what is preserved.
+- The earlier names MND Type I, II and III are no longer used.
+
+
+#### 4. Selective and Extended Dissection
+
+(`OMS Reference` [p1015])
+
+- **Selective (SND):** preserves one or more node groups routinely removed in MRND, along with the SAN, IJV and SCM. Groups removed depend on the metastatic pattern of the primary. Mainly for **staging**, rarely therapeutic. Named "SND (levels)": for oral cavity, **SND (I-III)**.
+- **Extended:** removes groups or non-lymphatic structures beyond those of RND, for example external carotid artery or level VI nodes.
+
+
+#### 5. Skin Incisions (Figs 48.15A to C)
+
+(`OMS Reference` [p1015])
+
+| Incision | Shape shown |
+|---|---|
+| MacFee | Two roughly parallel horizontal neck incisions |
+| Triradiate | Three limbs meeting at a point |
+| Hayes Martin | Double Y pattern |
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the MacFee, triradiate and Hayes Martin incisions on three side views of the neck. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Types of neck dissection
+
+| Type | Levels | Structures |
+| --- | --- | --- |
+| Radical | I-V | SAN, SCM, IJV removed |
+| Modified radical | I-V | One or more preserved |
+| Selective | Some | All three preserved |
+| Extended | Beyond RND | Extra structures removed |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the MacFee, triradiate and Hayes Martin incisions on three side views of the neck.
+
+
+### High-Yield Viva Voce Pearls
+- Levels removed in RND? (Answer: I to V)
+- Structures sacrificed in RND? (Answer: SAN, SCM, IJV)
+- How is an MRND named? (Answer: By the structures preserved)
+- Are MND types I-III still used? (Answer: No)
+- What is SND used for? (Answer: Staging)
+- SND for oral cancer? (Answer: Levels I-III)
+- What is extended neck dissection? (Answer: Removal beyond the RND structures)
+- Example of extended removal? (Answer: External carotid artery or level VI)
+- Which incision has two parallel limbs? (Answer: MacFee)
+- Name a three limbed incision. (Answer: Triradiate)
+- Which incision is double Y? (Answer: Hayes Martin)
+- Which structures does SND keep? (Answer: SAN, IJV and SCM)
+
+
+---
+
+<a id='onc_ch48_adjuvant'></a>
+## Adjuvant Therapy, Survival and the Role of the Dental Practitioner
+**Category:** Premalignancy and Oral Cancer | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- High risk after surgery: T4, multiple nodes, perinodal extension, positive margins: concurrent chemoradiotherapy (OMS Reference, p1016).
+- Cisplatin 100 mg/m2 every 3 weeks or 30-40 mg/m2 weekly; low risk: radiotherapy 57-60 Gy in 30 fractions over 6 weeks (p1016).
+- Stage at presentation is the most important prognostic factor (p1016).
+- Five year survival: stage I-II 31-100%, stage III-IV 7-41% by site (p1016).
+- Before radiotherapy: prophylaxis, fluoride, extract hopeless teeth, restore carious ones (p1016).
+
+> [!TIP]
+> **Clinical Pearl:** Do the extractions before the radiation: afterwards every extraction risks osteoradionecrosis (extra link to Chapter 43).
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** What is the role of the dental surgeon in the management of oral cancer?
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Adjuvant therapy in oral cancer.
+2. **[Predicted]** Preoperative dental work-up.
+3. **[Predicted]** Dental care before radiotherapy.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which drug is given with radiotherapy?
+2. **[Predicted]** What determines prognosis most?
+3. **[Predicted]** What is dental oncology?
+
+
+#### 2. Adjuvant Treatment (Flowchart 48.4)
+
+(`OMS Reference` [p1015-p1016])
+
+Stage III and IV patients need adjuvant radiotherapy; high risk ones need radiotherapy with chemotherapy.
+
+| Risk after surgery | Treatment |
+|---|---|
+| **High:** T4 lesion, multiple positive nodes, perinodal extension, positive cut margins | Concurrent chemoradiotherapy: **cisplatin 100 mg/m2 every 3 weeks** or **30-40 mg/m2 weekly** |
+| **Low** | Radiotherapy alone, **57-60 Gy in 30 fractions over 6 weeks** |
+
+
+#### 3. Survival and Prognosis
+
+(`OMS Reference` [p1016])
+
+- **Stage at presentation** is the most important factor.
+- Stage I and II: 5 year survival **31-100%**.
+- Stage III and IV: 5 year survival **7-41%**, depending on site.
+
+
+#### 4. Role of the Dental Practitioner
+
+(`OMS Reference` [p1016])
+
+**Dental oncology** combines general dentistry, oral and maxillofacial surgery, maxillofacial prosthetics, oral medicine and oral pathology.
+
+- **Prevention and early detection:** dentists often see premalignant and early lesions; encourage tobacco cessation, refer, and examine the whole oral cavity at routine care.
+- **Before radiotherapy:** oral prophylaxis, fluoride, extract hopeless teeth, restore carious teeth.
+- **After radiotherapy:** educate to maintain oral health.
+- **Maxillofacial prostheses:** intra and extraoral, replacing teeth, nose, ear, eye; aided by osseointegrated implants.
+
+
+#### 5. Preoperative Dental Work-up
+
+(`OMS Reference` [p1016])
+
+- Many patients have very poor hygiene; achieve optimum hygiene before surgery.
+- Extract grossly septic teeth except those within or near the lesion.
+- Oral prophylaxis.
+- Postpone restorative work until after definitive surgery.
+- Take impressions for a mandibular splint or obturator before surgery.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the adjuvant flowchart for stage III and IV after surgery. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### High versus low risk
+
+| Point | High risk | Low risk |
+| --- | --- | --- |
+| Treatment | Chemoradiotherapy | Radiotherapy alone |
+| Features | T4, nodes, extension, margins | None of these |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the adjuvant flowchart for stage III and IV after surgery.
+
+
+### High-Yield Viva Voce Pearls
+- Name the high risk features. (Answer: T4, multiple nodes, perinodal extension, positive margins)
+- Drug in concurrent chemoradiotherapy? (Answer: Cisplatin)
+- Three weekly dose? (Answer: 100 mg/m2)
+- Weekly dose? (Answer: 30-40 mg/m2)
+- Radiotherapy dose for low risk? (Answer: 57-60 Gy, 30 fractions, 6 weeks)
+- Most important prognostic factor? (Answer: Stage at presentation)
+- Five year survival in early stage? (Answer: 31-100%)
+- Five year survival in advanced stage? (Answer: 7-41%)
+- Dental care before radiation? (Answer: Prophylaxis, fluoride, extractions, restorations)
+- Which teeth are not extracted preoperatively? (Answer: Those within or near the lesion)
+- Why take impressions before surgery? (Answer: For splint or obturator)
+- What enables facial prostheses? (Answer: Osseointegrated implants)
+
+
+---
+
 <a id='chap_rapid_revision_cheat_sheet'></a>
 ## Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications
 **Category:** Rapid Revision & Cheat Sheet | **Standard:** Rapid Revision Master Cheat Sheet | **Reading Time:** 15 min read
@@ -37479,6 +38637,7 @@ Draw in exam: the reticular pattern of Wickham striae on a buccal mucosa beside 
 - Facial palsy (Ch 46): lower motor neuron lesion takes the whole side, supranuclear spares the forehead; Bell's palsy gets prednisolone 1 mg/kg/day within 2-3 weeks plus eye care (OMS Reference, p974-p983).
 - Nerve injury (Ch 45): Seddon neuropraxia, axonotmesis, neurotmesis map to Sunderland 1, 2-4, 5; operate for anesthesia beyond 3 months or dysesthesia beyond 4 months (OMS Reference, p959-p969).
 - Trigeminal neuralgia (Ch 44): paroxysmal lancinating pain, trigger zones, normal sensation, V3 commonest; Sweet criteria; carbamazepine 100 mg TDS first; then neurectomy, gasserian procedures or microvascular decompression (OMS Reference, p943-p958).
+- Oral cancer (Ch 48): 92% squamous cell; margin 1 cm; levels I-III at risk; fibula for mandible; high risk gets cisplatin chemoradiotherapy (OMS Reference, p1001-p1016).
 - Premalignancy (Ch 47): erythroplakia up to 50%, speckled leukoplakia 20%, OSMF 7-13%, leukoplakia 3-6%, lichen planus 0.4%; high risk floor of mouth, tongue, lip (OMS Reference, p987-p999).
 
 > [!TIP]
@@ -38067,6 +39226,20 @@ Draw in exam: the reticular pattern of Wickham striae on a buccal mucosa beside 
 | OSMF first described | Joshi et al. **1950** `[p992]` |
 | Khanna and Andrade | **26-35**, **15-25**, **under 15 mm** `[p996]` |
 | Grinspan | **1966**: hypertension, diabetes, lichen planus `[p998]` |
+
+
+#### Oral Cancer (Ch 48): Numbers and Names
+
+| Item | Exact Value / Fact (`OMS Reference`) |
+|---|---|
+| Squamous cell share | **92%** `[p1001]` |
+| Margin | **1 cm**; under **0.5 cm** compromised `[p1007]` |
+| T1, T2, T3 | **2 cm or less**, **over 2 to under 4**, **over 4 cm** `[p1005]` |
+| N1, N3 | **under 3 cm**, **over 6 cm** `[p1005-p1006]` |
+| Fibula | Up to **25 cm**, over **90%** of cases `[p1012]` |
+| Cisplatin | **100 mg/m2** 3 weekly or **30-40** weekly `[p1016]` |
+| Adjuvant RT | **57-60 Gy**, 30 fractions `[p1016]` |
+| Survival 5 year | I-II **31-100%**, III-IV **7-41%** `[p1016]` |
 
 
 ### High-Yield Viva Voce Pearls

@@ -200,7 +200,191 @@ def _setup():
           ("Bullous", "least common", "Bulla with striae", "Ruptures easily.")])
 
 
+# ================================================================ Chapter 48
+def _svg_subsites():
+    body = _title("Subsites of the oral cavity (OMS Reference p1001-p1002)")
+    body += _mouth(210, 40)
+    items = [(320, 46, "upper lip mucosa", 180, 40, "end"), (262, 62, "upper alveolar ridge", 180, 72, "end"),
+             (232, 140, "buccal mucosa", 180, 120, "end"), (246, 182, "retromolar trigone", 180, 165, "end"),
+             (320, 82, "hard palate", 460, 66, "start"), (336, 150, "anterior 2/3 tongue", 460, 112, "start"),
+             (318, 214, "floor (under tongue)", 460, 158, "start"), (366, 222, "lower alveolar ridge", 460, 204, "start")]
+    for px, py, name, tx, ty, anchor in items:
+        body += f'<circle cx="{px}" cy="{py}" r="4" fill="#9f1239"/>'
+        if anchor == "end":
+            body += _lead(px, py, tx + 4, ty) + _lab(tx, ty + 3, name, "end", bold=True)
+        else:
+            body += _lead(px, py, tx - 4, ty) + _lab(tx, ty + 3, name, bold=True)
+    return _svg(640, 255, body)
+
+
+def _svg_nodes_spread():
+    return _flow("First echelon nodes by primary (OMS Reference p1003)", [("Tongue, floor, ridges", "ipsilateral submandibular, jugulodigastric, middle deep cervical"), ("Retromolar trigone", "submandibular, jugulodigastric, upper and middle deep cervical"), ("Lip and tongue", "submental and submandibular"), ("Midline lesions", "both sides"), ("Deep jugular chain", "downwards node to node"), ("Finally", "towards mediastinal nodes")])
+
+
+def _svg_tnm():
+    body = _title("Stage grouping, M0 (OMS Reference p1005)")
+    cols = ["N0", "N1", "N2", "N3"]
+    rows = [("Tis", ["0", "-", "-", "-"]), ("T1", ["I", "III", "IVA", "IVB"]), ("T2", ["II", "III", "IVA", "IVB"]),
+            ("T3", ["III", "III", "IVA", "IVB"]), ("T4a", ["IVA", "IVA", "IVA", "IVB"]), ("T4b", ["IVB", "IVB", "IVB", "IVB"])]
+    fill = {"0": "#f1f5f9", "I": "#dcfce7", "II": "#bbf7d0", "III": "#fef3c7", "IVA": "#fed7aa", "IVB": "#fecaca", "-": "#f8fafc"}
+    for i, c in enumerate(cols):
+        body += _lab(175 + i * 110, 40, c, "middle", "#0f172a", 11, True)
+    for r, (t, vals) in enumerate(rows):
+        y = 50 + r * 30
+        body += _lab(100, y + 19, t, "middle", "#0f172a", 11, True)
+        for i, v in enumerate(vals):
+            x = 125 + i * 110
+            body += f'<rect x="{x}" y="{y}" width="100" height="26" rx="4" fill="{fill[v]}" stroke="#64748b"/>'
+            body += _lab(x + 50, y + 18, v, "middle", "#0f172a", 11, True)
+    body += _lab(14, 252, "Any T, any N, M1 = stage IVC. T1 2 cm or less; T2 over 2 and under 4; T3 over 4 cm.", bold=True)
+    return _svg(640, 264, body)
+
+
+def _svg_margins():
+    body = _title("Marginal mandibulectomy cuts (OMS Reference p1007)")
+
+    def section(x):
+        return _p(f"M{x + 40} 60 Q{x + 90} 40 {x + 110} 80 Q{x + 130} 170 {x + 95} 210 Q{x + 60} 230 {x + 40} 200 Q{x + 20} 140 {x + 40} 60 Z", "#f5e6c8", "#92400e", 2)
+
+    body += section(20) + _p("M45 110 L140 110", stroke="#b91c1c", width=3, dash=True)
+    body += section(230) + _p("M320 60 L300 160 L355 160", stroke="#b91c1c", width=3, dash=True)
+    body += section(440) + _p("M490 50 L505 160 L455 160", stroke="#b91c1c", width=3, dash=True)
+    body += _lab(95, 245, "Horizontal (alveolectomy)", "middle", bold=True)
+    body += _lab(305, 245, "Lingual plate excision", "middle", bold=True)
+    body += _lab(515, 245, "Buccal plate excision", "middle", bold=True)
+    body += _lab(14, 268, "Cross sections, lingual side to the right (schematic). Keep at least 1 cm of mandible; bone margin 0.5-1 cm.")
+    return _svg(640, 280, body)
+
+
+def _svg_recon():
+    body = _title("Mandibular reconstruction (OMS Reference p1012)")
+    body += _p("M80 60 Q90 190 200 215 Q320 240 440 215 Q550 190 560 60", stroke="#e7c88f", width=34)
+    body += _p("M215 218 Q320 238 425 218", stroke="#f8fafc", width=36)
+    for d in ("M216 217 L274 227", "M281 229 L359 229", "M366 227 L424 217"):
+        body += _p(d, stroke="#b45309", width=22)
+    body += _lead(320, 242, 320, 262) + _lab(320, 276, "anterior defect: free fibula in contoured segments", "middle", bold=True)
+    body += _lead(100, 140, 170, 120) + _lab(176, 118, "lateral defect: soft tissue flap", bold=True)
+    body += _lab(176, 131, "(pectoralis major) and guide bite")
+    body += _lab(320, 60, "fibula up to 25 cm", "middle") + _lab(320, 76, "other donors: radius, scapula, ilium", "middle")
+    return _svg(640, 288, body)
+
+
+def _svg_levels():
+    body = _title("Neck lymph node levels (OMS Reference p1013-p1014)")
+    body += _p("M160 40 Q300 30 330 70 L340 100 Q420 130 470 260 L150 260 Q190 190 170 130 Q140 120 130 90 L160 40 Z", "#fde6d2")
+    body += _p("M330 80 L380 100 L285 255 L235 255 Z", "#fecaca", "#b91c1c")
+    body += _p("M170 130 L330 85", stroke="#475569", width=2)
+    body += _p("M200 190 L420 215", stroke="#475569", width=1.5, dash=True)
+    body += _p("M250 135 L380 142", stroke="#475569", width=1.5, dash=True)
+    for x, y, s in ((180, 135, "IA"), (235, 122, "IB"), (318, 115, "II"), (292, 175, "III"), (262, 228, "IV"), (385, 205, "V"), (210, 215, "VI")):
+        body += f'<circle cx="{x}" cy="{y}" r="13" fill="#ffffff" stroke="#0f172a"/>' + _lab(x, y + 4, s, "middle", "#0f172a", 10, True)
+    body += _lead(380, 142, 470, 130) + _lab(474, 132, "carotid bifurcation (II / III)")
+    body += _lead(420, 215, 480, 185) + _lab(484, 186, "omohyoid (III / IV)")
+    body += _lead(360, 105, 470, 90) + _lab(474, 92, "sternocleidomastoid")
+    body += _lab(14, 280, "Oral cancer: levels I-III at highest early risk. VII is upper mediastinal. IA submental, IB submandibular.")
+    return _svg(640, 292, body)
+
+
+def _svg_incisions():
+    body = _title("Skin incisions for neck dissection (OMS Reference p1015)")
+    for i, name in enumerate(("MacFee", "Triradiate", "Hayes Martin")):
+        x = 20 + i * 208
+        body += _p(f"M{x + 60} 40 Q{x + 140} 45 {x + 135} 100 L{x + 140} 150 Q{x + 160} 180 {x + 185} 225 L{x + 15} 225 Q{x + 50} 170 {x + 45} 130 Q{x + 15} 120 {x + 30} 85 Q{x + 30} 45 {x + 60} 40 Z", "#fde6d2")
+        if i == 0:
+            body += _p(f"M{x + 50} 140 Q{x + 95} 175 {x + 145} 140", stroke="#b91c1c", width=2.5)
+            body += _p(f"M{x + 40} 195 Q{x + 100} 215 {x + 165} 190", stroke="#b91c1c", width=2.5)
+        elif i == 1:
+            body += _p(f"M{x + 45} 125 L{x + 100} 160 L{x + 150} 120 M{x + 100} 160 L{x + 105} 222", stroke="#b91c1c", width=2.5)
+        else:
+            body += _p(f"M{x + 45} 125 L{x + 100} 148 L{x + 150} 120 M{x + 100} 148 L{x + 100} 188 L{x + 65} 222 M{x + 100} 188 L{x + 140} 222", stroke="#b91c1c", width=2.5)
+        body += _lab(x + 100, 245, name, "middle", "#0f172a", 10, True)
+    return _svg(640, 256, body)
+
+
+def _setup48():
+    _add("onc_ch48_etiology", _svg_subsites(),
+         [("SCC share?", "92%"), ("Indian oral cancer?", "Gingivo-buccal"), ("Carcinogen?", "Nitrosamines"), ("HPV types?", "16, 18")],
+         "Risk factors",
+         [("Tobacco", "major", "Smoked and chewed", "Nitrosamines."),
+          ("Alcohol", "major", "Solvent and irritant", "Synergistic."),
+          ("HPV", "viral", "16 and 18", "Mainly oropharynx."),
+          ("Chronic trauma", "local", "Sharp teeth, dentures", "Contributory.")])
+    _add("onc_ch48_spread", _svg_nodes_spread(),
+         [("Trismus of recent onset?", "Infratemporal fossa"), ("Minimum test?", "Biopsy"), ("Scrape cytology role?", "None"), ("Bilateral spread from?", "Midline lesions")],
+         "Routes",
+         [("Local", "infiltration", "Soft tissue, nerve, vessel, bone", "Direct."),
+          ("Lymphatic", "nodes", "Submandibular and jugular", "Commonest route."),
+          ("Blood", "distant", "Distant organs", "Late.")])
+    _add("onc_ch48_staging", _svg_tnm(),
+         [("T2 size?", "Over 2, under 4 cm"), ("N3?", "Over 6 cm"), ("IVC?", "M1"), ("Best bone sensitivity?", "SPECT")],
+         "Stage groups",
+         [("I-II", "early", "T1-T2 N0", "Single modality."),
+          ("III-IVA", "operable", "T3, N1-N2, T4a", "Combined."),
+          ("IVB-IVC", "inoperable", "T4b, N3, M1", "Palliative.")])
+    _add("onc_ch48_early",
+         _flow("Treatment by stage (OMS Reference p1006)", [("Stage I, II", "single modality: surgery preferred"), ("Stage III, IVA", "surgery plus radiotherapy, with or without chemotherapy"), ("Stage IVB, IVC", "palliative RT or CT"), ("Poor status", "symptomatic care"), ("Brachytherapy", "under 3 cm, superficial, away from bone"), ("PORT neck", "nodes, extracapsular, perineural, residual")]),
+         [("Choice in early cancer?", "Surgery"), ("Brachytherapy size?", "Under 3 cm"), ("RT bone risk?", "Osteoradionecrosis"), ("T1 implant control?", "86%")],
+         "Modalities",
+         [("Surgery", "preferred", "Fast, repeatable", "Cost effective."),
+          ("External beam", "outside", "Telecobalt or linac", "Prolonged."),
+          ("Brachytherapy", "interstitial", "Catheters", "Spares bone and glands.")])
+    _add("onc_ch48_resection", _svg_margins(),
+         [("Margin?", "1 cm"), ("Keep mandible?", "1 cm"), ("Inoperable sign?", "Fixed nodes"), ("Edentulous jaw?", "Contraindication to marginal")],
+         "Approaches",
+         [("Peroral", "small", "Anterior lesions", "No incision outside."),
+          ("Lip split", "cheek flap", "Posterior gingivobuccal", "With marginal mandibulectomy."),
+          ("Pull through", "tongue", "Posterior margin issue", "Through the neck."),
+          ("Mandibulotomy", "access", "Median or paramedian", "Lateral margin.")])
+    _add("onc_ch48_reconstruction", _svg_recon(),
+         [("Workhorse flap?", "Fibula"), ("Length?", "Up to 25 cm"), ("Lateral defect flap?", "Pectoralis major"), ("Aim?", "Like with like")],
+         "Donor options",
+         [("Fibula", "preferred", "Over 90% of cases", "Long, contourable."),
+          ("Radius", "alternative", "Osteocutaneous", "Forearm."),
+          ("Scapula", "alternative", "Osteocutaneous", "Back."),
+          ("Iliac", "alternative", "Osteocutaneous", "Hip.")])
+    _add("onc_ch48_neck", _svg_levels(),
+         [("Submental level?", "IA"), ("III lower border?", "Omohyoid"), ("Levels at risk?", "I-III"), ("Thickness cut off?", "4 mm")],
+         "Levels",
+         [("I", "submental and submandibular", "IA and IB", "Floor and ridge drainage."),
+          ("II-IV", "jugular chain", "Upper, middle, lower", "Skull base to clavicle."),
+          ("V", "posterior", "Posterior triangle", "Less often involved."),
+          ("VI-VII", "central", "Anterior and mediastinal", "Extended.")])
+    _add("onc_ch48_neck_dissection", _svg_incisions(),
+         [("RND sacrifices?", "SAN, SCM, IJV"), ("Oral SND?", "I-III"), ("Old MRND types?", "Not used"), ("Double Y incision?", "Hayes Martin")],
+         "Types",
+         [("Radical", "I-V", "All three removed", "Gross involvement."),
+          ("Modified radical", "I-V", "Structures preserved and named", "N positive."),
+          ("Selective", "I-III", "All preserved", "Staging."),
+          ("Extended", "more", "Extra structures", "Special cases.")])
+    _add("onc_ch48_adjuvant",
+         _flow("Adjuvant therapy, stage III and IV after surgery (OMS Reference p1016)", [("High risk", "T4, multiple nodes, perinodal spread, positive margins"), ("Give", "concurrent cisplatin with RT"), ("Dose", "100 mg/m2 3 weekly or 30-40 weekly"), ("Low risk", "radiotherapy alone"), ("Dose", "57-60 Gy, 30 fractions, 6 weeks"), ("Dentist", "prophylaxis, fluoride, extractions before RT")]),
+         [("Drug?", "Cisplatin"), ("RT alone dose?", "57-60 Gy"), ("Prognosis depends on?", "Stage"), ("Before RT?", "Extract hopeless teeth")],
+         "Dentist's roles",
+         [("Detect", "prevention", "Full mouth examination", "Tobacco cessation."),
+          ("Prepare", "before therapy", "Prophylaxis, fluoride, extractions", "Splint impressions."),
+          ("Rehabilitate", "after", "Prostheses, implants", "Oral health education.")])
+
+
 _setup()
+_setup48()
+
+ONC_CHEAT_KEY_POINTS.append(
+    "Oral cancer (Ch 48): 92% squamous cell; margin 1 cm; levels I-III at risk; fibula for mandible; high risk gets "
+    "cisplatin chemoradiotherapy (OMS Reference, p1001-p1016).")
+
+ONC_CHEAT_SECTIONS["ch48"] = {
+    "title": "Oral Cancer (Ch 48): Numbers and Names",
+    "content": """| Item | Exact Value / Fact (`OMS Reference`) |
+|---|---|
+| Squamous cell share | **92%** `[p1001]` |
+| Margin | **1 cm**; under **0.5 cm** compromised `[p1007]` |
+| T1, T2, T3 | **2 cm or less**, **over 2 to under 4**, **over 4 cm** `[p1005]` |
+| N1, N3 | **under 3 cm**, **over 6 cm** `[p1005-p1006]` |
+| Fibula | Up to **25 cm**, over **90%** of cases `[p1012]` |
+| Cisplatin | **100 mg/m2** 3 weekly or **30-40** weekly `[p1016]` |
+| Adjuvant RT | **57-60 Gy**, 30 fractions `[p1016]` |
+| Survival 5 year | I-II **31-100%**, III-IV **7-41%** `[p1016]` |""",
+}
 
 ONC_COMPARISONS.extend([
     {"id": "comp_onc_leuko_vs_erythro", "title": "Leukoplakia versus Erythroplakia",

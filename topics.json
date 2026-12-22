@@ -4237,18 +4237,189 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
-    "title": "Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 35,
-    "readingTime": "35 min read",
+    "id": "oral-cancer-incidence-anatomical-subsites-and-etiology",
+    "title": "Oral Cancer: Incidence, Anatomical Subsites and Etiology",
+    "category": "Premalignancy and Oral Cancer",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
     "portal": "omfs",
     "portalName": "Oral and Maxillofacial Surgery Pro",
     "paper": "Year IV \u00b7 OMFS",
     "chapter": 224,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/oral-cancer-incidence-anatomical-subsites-and-etiology",
+    "order": 224,
+    "tags": [
+      "Premalignancy and Oral Cancer",
+      "omfs",
+      "oral-cancer-incidence-anatomical-subsites-and-etiology"
+    ]
+  },
+  {
+    "id": "oral-cancer-routes-of-spread-clinical-features-and-biopsy",
+    "title": "Oral Cancer: Routes of Spread, Clinical Features and Biopsy",
+    "category": "Premalignancy and Oral Cancer",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 225,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/oral-cancer-routes-of-spread-clinical-features-and-biopsy",
+    "order": 225,
+    "tags": [
+      "Premalignancy and Oral Cancer",
+      "omfs",
+      "oral-cancer-routes-of-spread-clinical-features-and-biopsy"
+    ]
+  },
+  {
+    "id": "imaging-fnac-and-tnm-staging-of-oral-cancer",
+    "title": "Imaging, FNAC and TNM Staging of Oral Cancer",
+    "category": "Premalignancy and Oral Cancer",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 226,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/imaging-fnac-and-tnm-staging-of-oral-cancer",
+    "order": 226,
+    "tags": [
+      "Premalignancy and Oral Cancer",
+      "omfs",
+      "imaging-fnac-and-tnm-staging-of-oral-cancer"
+    ]
+  },
+  {
+    "id": "management-of-oral-cancer-principles-early-stage-radiotherapy-and-brachytherapy",
+    "title": "Management of Oral Cancer: Principles, Early Stage, Radiotherapy and Brachytherapy",
+    "category": "Premalignancy and Oral Cancer",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 227,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/management-of-oral-cancer-principles-early-stage-radiotherapy-and-brachytherapy",
+    "order": 227,
+    "tags": [
+      "Premalignancy and Oral Cancer",
+      "omfs",
+      "management-of-oral-cancer-principles-early-stage-radiotherapy-and-brachytherapy"
+    ]
+  },
+  {
+    "id": "surgical-resection-margins-approaches-mandibulectomy-and-composite-resection",
+    "title": "Surgical Resection: Margins, Approaches, Mandibulectomy and Composite Resection",
+    "category": "Premalignancy and Oral Cancer",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 228,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/surgical-resection-margins-approaches-mandibulectomy-and-composite-resection",
+    "order": 228,
+    "tags": [
+      "Premalignancy and Oral Cancer",
+      "omfs",
+      "surgical-resection-margins-approaches-mandibulectomy-and-composite-resection"
+    ]
+  },
+  {
+    "id": "reconstruction-after-oral-cancer-surgery",
+    "title": "Reconstruction After Oral Cancer Surgery",
+    "category": "Premalignancy and Oral Cancer",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 229,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/reconstruction-after-oral-cancer-surgery",
+    "order": 229,
+    "tags": [
+      "Premalignancy and Oral Cancer",
+      "omfs",
+      "reconstruction-after-oral-cancer-surgery"
+    ]
+  },
+  {
+    "id": "neck-lymph-nodes-examination-levels-and-management",
+    "title": "Neck Lymph Nodes: Examination, Levels and Management",
+    "category": "Premalignancy and Oral Cancer",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 230,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/neck-lymph-nodes-examination-levels-and-management",
+    "order": 230,
+    "tags": [
+      "Premalignancy and Oral Cancer",
+      "omfs",
+      "neck-lymph-nodes-examination-levels-and-management"
+    ]
+  },
+  {
+    "id": "neck-dissection-classification-and-skin-incisions",
+    "title": "Neck Dissection: Classification and Skin Incisions",
+    "category": "Premalignancy and Oral Cancer",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 231,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/neck-dissection-classification-and-skin-incisions",
+    "order": 231,
+    "tags": [
+      "Premalignancy and Oral Cancer",
+      "omfs",
+      "neck-dissection-classification-and-skin-incisions"
+    ]
+  },
+  {
+    "id": "adjuvant-therapy-survival-and-the-role-of-the-dental-practitioner",
+    "title": "Adjuvant Therapy, Survival and the Role of the Dental Practitioner",
+    "category": "Premalignancy and Oral Cancer",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 232,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/adjuvant-therapy-survival-and-the-role-of-the-dental-practitioner",
+    "order": 232,
+    "tags": [
+      "Premalignancy and Oral Cancer",
+      "omfs",
+      "adjuvant-therapy-survival-and-the-role-of-the-dental-practitioner"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
+    "title": "Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 36,
+    "readingTime": "36 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 233,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/oral-surgery/#/topic/rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
-    "order": 224,
+    "order": 233,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "omfs",
