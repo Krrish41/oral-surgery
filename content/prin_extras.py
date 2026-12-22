@@ -696,3 +696,133 @@ PRIN_CHEAT_SECTIONS["ch04"] = {
 | Ryle's tube | **105-110 cm**; 40, 50, 60, 70 cm marks `[p105]` |
 | Liquid nitrogen | **-196 C** `[p108]` |""",
 }
+
+
+# ================================================================ Chapter 5
+def _svg_needle():
+    body = _title("Half circle needle: parts and grasp point (OMS Reference p115-p116)")
+    body += '<path d="M180 190 A140 140 0 0 1 460 190" fill="none" stroke="#475569" stroke-width="6" stroke-linecap="round"/>'
+    body += '<path d="M180 190 L180 236" fill="none" stroke="#0369a1" stroke-width="2.5" stroke-dasharray="6 4"/>'
+    body += '<path d="M453 178 L461 208 L468 176 Z" fill="#b91c1c"/>'
+    body += _b(30, 236, 190, 36, ["Swaged end (or eye)", "suture fixed in: atraumatic"], _BLU, 9)
+    body += _b(245, 68, 150, 24, ["Body: grasping area"], _SLT, 9)
+    body += _b(440, 236, 170, 36, ["Point", "cutting, round or blunt"], _RED, 9)
+    body += _line(214, 119, 150, 90, True) + _b(20, 56, 170, 34, ["Grasp here: 1/3 from eye", "2/3 from point"], _AMB, 9)
+    return _svg(640, 284, body)
+
+
+def _svg_suture_patterns():
+    body = _title("Suture patterns seen from the surface (OMS Reference p118-p119)")
+    names = ("Interrupted", "Continuous", "Horizontal mattress", "Figure of 8")
+    for i, name in enumerate(names):
+        x = 40 + i * 150
+        body += _t(x + 50, 44, name, 10, "#0f172a", "middle", "bold")
+        body += f'<path d="M{x + 50} 56 L{x + 50} 210" fill="none" stroke="#b91c1c" stroke-width="2"/>'
+    st = ' fill="none" stroke="#1e3a8a" stroke-width="2.2"'
+    for y in (80, 130, 180):
+        body += f'<path d="M65 {y} L115 {y}"{st}/><circle cx="68" cy="{y}" r="4" fill="#1e3a8a"/>'
+    body += f'<path d="M265 70 L215 105 M265 105 L215 140 M265 140 L215 175 M265 175 L215 200"{st}/>'
+    body += f'<path d="M215 70 L265 70 M215 105 L265 105 M215 140 L265 140 M215 175 L265 175"{st} stroke-dasharray="5 4"/>'
+    body += f'<path d="M365 90 L365 160 M415 90 L415 160"{st}/><path d="M365 90 L415 90 M365 160 L415 160"{st} stroke-dasharray="5 4"/>'
+    body += '<circle cx="365" cy="90" r="4" fill="#1e3a8a"/>'
+    body += f'<path d="M515 95 L565 165 M515 165 L565 95"{st}/>'
+    body += _t(14, 236, "Red: incision. Solid blue: surface thread; dashed: buried passes; dots: knots, off the incision.", 9.5)
+    body += _t(14, 252, "Vertical mattress: the return bite is more superficial than the first (deep wounds).", 9.5)
+    return _svg(640, 264, body)
+
+
+_add("prin_ch05_classification", _flow("Classifying sutures (OMS Reference p109-p111)", [
+    ("Absorbable", "natural or synthetic"), ("Nonabsorbable", "natural, metallic, synthetic"), ("Monofilament", "single strand"),
+    ("Multifilament", "braided or twisted"), ("Coated / noncoated", "less friction when coated"), ("Size", "1-0 thick to 10-0 thin"),
+]), [("Absorbed by", "Enzymes or hydrolysis"), ("Usual dental size", "3-0, then 4-0")], "Suture Classes", [
+    ("Absorbable", "Digested", "Gut, Vicryl, PDS", "No removal needed (p109)."),
+    ("Nonabsorbable", "Walled off", "Silk, nylon, Prolene", "Encapsulated by tissue (p109)."),
+])
+_add("prin_ch05_table", _flow("Table 5.1 at a glance (OMS Reference p110-p111)", [
+    ("Natural absorbable", "gut 70/90 days; collagen 56"), ("Synthetic absorbable", "Vicryl 60-90; PDS 210"), ("Natural non-abs.", "silk, linen, cotton, steel"),
+    ("Synthetic non-abs.", "nylon, polypropylene"), ("Silk avoid", "cardiovascular surgery"), ("Steel caution", "another alloy prosthesis"),
+]), [("Plain gut", "70 days"), ("Chromic gut", "90 days"), ("PDS", "210 days")], "Material Explorer", [
+    ("Gut", "Natural", "Absorbable", "Usable with infection (p110)."),
+    ("Vicryl", "Synthetic", "Absorbable", "60-90 days, mild reaction (p110)."),
+    ("Nylon", "Synthetic", "Nonabsorbable", "Skin and microsurgery (p111)."),
+])
+_add("prin_ch05_selection", _flow("Which suture for which case (OMS Reference p111-p112)", [
+    ("Skin, fascia", "nonabsorbable"), ("Muscle, periosteum", "absorbable"), ("Contaminated", "monofilament"),
+    ("Cosmetic", "fine inert monofilament"), ("Microsurgery", "10-0 polyamide"), ("Irradiated", "no tension or mattress"),
+]), [("Microsurgery size", "10-0"), ("Response changes at", "About 3 days")], "Selection Guide", [
+    ("Healing", "Slow tissue", "Nonabsorbable", "Skin, fascia, tendon (p111)."),
+    ("Contamination", "Infection risk", "Monofilament", "Less harboring of bacteria (p112)."),
+])
+_add("prin_ch05_nonabsorbable", _flow("Nonabsorbable sutures (OMS Reference p113)", [
+    ("Silk", "best handling; degummed, waxed"), ("Linen", "10% stronger wet"), ("Cotton", "weaker than linen"),
+    ("Nylon", "memory: knots slip"), ("Polyester", "strength retained"), ("Prolene", "stretches 30%"),
+]), [("Silk sterilization", "Gamma irradiation"), ("Prolene stretch", "Up to 30%")], "Thread Explorer", [
+    ("Silk", "Braided", "Dentistry favourite", "Encapsulated in 14-21 days (p113)."),
+    ("Prolene", "Monofilament", "Inert", "Accommodates swelling (p113)."),
+])
+_add("prin_ch05_gut", _flow("Gut: strength loss (OMS Reference p113-p114)", [
+    ("In mouth, plain", "24-48 hours"), ("In mouth, chromic", "up to 5 days"), ("Plain (general)", "15 days"),
+    ("Chromic (general)", "30 days"), ("Absorbed", "usually 60-120 days"), ("Avoid", "very low intraoral pH"),
+]), [("Plain strength", "15 days"), ("Chromic strength", "30 days")], "Gut Types", [
+    ("Plain", "Fast", "15 days", "Absorbs quickly (p114)."),
+    ("Chromic", "Slower", "30 days", "Coated to delay absorption (p114)."),
+])
+_add("prin_ch05_vicryl", _flow("The Vicryl family (OMS Reference p114-p115)", [
+    ("Polyglactin 910", "90% glycolide, 10% lactide"), ("Coating", "35/65 + calcium stearate"), ("Coated Vicryl", "strength to 28 days"),
+    ("Vicryl Plus", "triclosan"), ("Vicryl Rapide", "strength gone 10-12 days"), ("Breakdown", "hydrolysis"),
+]), [("Antibacterial", "Triclosan"), ("Rapide absorbed", "42 days")], "Vicryl Variants", [
+    ("Coated", "28 days", "Violet or beige", "General absorbable closure (p114)."),
+    ("Rapide", "10-12 days", "Beige", "Mucosa needing short support (p115)."),
+])
+_add("prin_ch05_monocryl_pds", _flow("How long support lasts (OMS Reference p114-p115)", [
+    ("Vicryl Rapide", "10-12 days"), ("Monocryl", "about 3 weeks"), ("Coated Vicryl", "28 days"),
+    ("PDS II", "beyond 4 weeks"), ("PDS II mass", "gone 180-210 days"), ("Monocryl make-up", "75% glycolide, 25% caprolactone"),
+]), [("Monocryl monomers", "Glycolide, caprolactone"), ("PDS II absorption", "180-210 days")], "Monofilament Absorbables", [
+    ("Monocryl", "3 weeks", "Pliable", "Subcutaneous closure (p115)."),
+    ("PDS II", "4+ weeks", "Long support", "Hydrolyzed slowly (p115)."),
+])
+_add("prin_ch05_needles", _svg_needle(), [("Commonest needle", "Half circle"), ("Keratinized tissue", "Cutting needle")], "Needle Choice", [
+    ("Cutting", "Triangular", "Tough tissue", "Skin and palate (p116)."),
+    ("Round", "Tapered", "Soft tissue", "Muscle and fascia (p116)."),
+])
+_add("prin_ch05_principles_knots", _flow("Knot throws in order (OMS Reference p117)", [
+    ("Surgeon's 1", "two throws round holder"), ("Surgeon's 2", "one throw, opposite way"), ("Square", "four throws, ends long"),
+    ("Granny 1", "one tie"), ("Granny 2", "same direction again"), ("Granny 3", "opposite: squares and locks"),
+]), [("Needle entry", "Perpendicular"), ("Knot position", "Off the incision")], "Knot Explorer", [
+    ("Square", "Four throws", "Secure", "Standard reef knot (p117)."),
+    ("Surgeon's", "Two then one", "Synthetics", "Resists untying (p117)."),
+    ("Granny", "Slip", "Silk and gut", "Third tie squares it (p117)."),
+])
+_add("prin_ch05_techniques", _svg_suture_patterns(), [("Bite distance", "3 mm"), ("Deep wounds", "Vertical mattress")], "Technique Explorer", [
+    ("Interrupted", "Commonest", "Independent", "Selective removal possible (p118)."),
+    ("Continuous", "Rapid", "Even tension", "More watertight (p118)."),
+    ("Mattress", "Everting", "Resists pull", "Grafts and implants (p118-p119)."),
+])
+_add("prin_ch05_removal_closure", _flow("Removal and alternatives (OMS Reference p119-p120)", [
+    ("1 Lift", "suture above epithelium"), ("2 Cut", "one loop, close to surface"), ("3 Pull", "out"),
+    ("Clips", "tubular structures"), ("Staples", "5 mm from bone and vessels"), ("Dermabond", "3 layers, sets in 3 min"),
+]), [("Mucosal sutures", "5-7 days"), ("Dermabond", "2-octyl cyanoacrylate")], "Closure Options", [
+    ("Staples", "Skin", "Steel", "Fast, low reaction (p120)."),
+    ("Adhesive", "Skin", "Cyanoacrylate", "After subcutaneous closure (p120)."),
+])
+
+PRIN_COMPARISONS.extend([
+    {"id": "comp_prin_mono_vs_multifilament", "title": "Monofilament versus Multifilament",
+     "table": [["Strand", "Single", "Braided"], ["Infection", "Resists", "Wicks bacteria"]]},
+    {"id": "comp_prin_horizontal_vs_vertical_mattress", "title": "Horizontal versus Vertical Mattress",
+     "table": [["Return bite", "Same depth", "More superficial"], ["Use", "Sockets", "Deep wounds"]]},
+])
+PRIN_CHEAT_KEY_POINTS.append(
+    "Sutures (Ch 5): monofilament for contamination; 10-0 polyamide for microsurgery; interrupted bites 3 mm; mucosa out in 5-7 days (OMS Reference, p112-p119).")
+PRIN_CHEAT_SECTIONS["ch05"] = {
+    "title": "Sutures (Ch 5): Numbers",
+    "content": """| Item | Exact Value / Fact (`OMS Reference`) |
+|---|---|
+| Gut absorption (Table 5.1) | Plain **70**, chromic **90 days** `[p110]` |
+| Gut strength | Plain **15**, chromic **30 days** `[p114]` |
+| Vicryl; PDS | **60-90**; **210 days** `[p110]` |
+| Polyglactin 910 | **90:10** glycolide:lactide `[p114]` |
+| Monocryl | **75:25** glycolide:caprolactone `[p115]` |
+| Interrupted bite | **3 mm** `[p118]` |
+| Removal | Skin **7-10**, mucosa **5-7 days** `[p119]` |""",
+}
