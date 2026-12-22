@@ -235,7 +235,19 @@
 230. [Neck Lymph Nodes: Examination, Levels and Management](#onc_ch48_neck) - *Premalignancy and Oral Cancer*
 231. [Neck Dissection: Classification and Skin Incisions](#onc_ch48_neck_dissection) - *Premalignancy and Oral Cancer*
 232. [Adjuvant Therapy, Survival and the Role of the Dental Practitioner](#onc_ch48_adjuvant) - *Premalignancy and Oral Cancer*
-233. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+233. [Dental Implants: History, Definitions and Osseointegration](#impl_ch49_osseointegration) - *Implants*
+234. [Implant Rationale and Classification by Placement and Bone Volume](#impl_ch49_classification) - *Implants*
+235. [Bone Density, Prosthetic Options and Loading Protocols](#impl_ch49_density) - *Implants*
+236. [Implant Materials and Titanium Surfaces](#impl_ch49_materials) - *Implants*
+237. [Advantages of Implants and Parts of an Implant System](#impl_ch49_parts) - *Implants*
+238. [Patient Selection, Contraindications and Clinical Examination](#impl_ch49_selection) - *Implants*
+239. [Radiographic Assessment and Treatment Sequence in Implant Dentistry](#impl_ch49_imaging) - *Implants*
+240. [Armamentarium, Surgical Principles, Thermal Injury and Primary Stability](#impl_ch49_principles) - *Implants*
+241. [Surgical Guides, Preoperative Care, Anesthesia, Incisions and Flap Designs](#impl_ch49_flaps) - *Implants*
+242. [Drilling, Insertion, Postoperative Care, Second Stage and Impressions](#impl_ch49_placement) - *Implants*
+243. [Surgical Complications of Implant Therapy](#impl_ch49_complications) - *Implants*
+244. [Peri-implantitis, Explantation, Prosthetic Complications and Maintenance](#impl_ch49_periimplantitis) - *Implants*
+245. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -38597,6 +38609,1625 @@ Draw in exam: the adjuvant flowchart for stage III and IV after surgery. View th
 
 ---
 
+<a id='impl_ch49_osseointegration'></a>
+## Dental Implants: History, Definitions and Osseointegration
+**Category:** Implants | **Standard:** 15-Mark Essay Model | **Reading Time:** 15 min read
+
+### High-Yield Key Points
+- Branemark showed in 1952 that titanium could be structurally integrated into living bone and coined the term osseointegration (OMS Reference, p1019).
+- Osseointegration (GPT 8): apparent direct attachment of osseous tissue to an inert alloplastic material without intervening connective tissue (p1019).
+- Branemark: direct bone contact; Weiss: fibro-osseous ligament with early loading (p1020).
+- Micromotion above a critical threshold gives fibrous encapsulation instead of osseointegration (p1020).
+- Peri-implant collagen fibres run parallel to the implant surface and the blood supply is poorer than around teeth (p1020).
+
+> [!TIP]
+> **Clinical Pearl:** A tooth hangs from fibres; an implant is held by bone. That is why it cannot move to protect itself.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Define osseointegration and discuss the biology of the implant-bone interface.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Osseointegration.
+2. **[Predicted]** Theories of implant integration.
+3. **[Predicted]** History of dental implants.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Who coined osseointegration?
+2. **[Predicted]** What happens with excess micromotion?
+3. **[Predicted]** Define dental implant.
+
+
+#### 2. History
+
+(`OMS Reference` [p1019])
+
+| When | Who and what |
+|---|---|
+| About 3000 years ago | A copper stud nailed into an Egyptian's mouth |
+| 1931 | Dr and Mrs Popenoe excavated in Honduras and found a Mayan mandible with tooth-shaped pieces of shell in sockets |
+| 1809, 1886, 1887 | Magiolo, Edmunds and Harns tried various metals and shapes after post-extraction healing |
+| 1940 | Dahl proposed intramucosal (button) implants |
+| 1941 | Subperiosteal implants suggested |
+| 1952 | Branemark showed titanium could be structurally integrated into bone |
+| 1965 | First screw shaped implant placed in a patient |
+| 1967 | Linkow's blade vent implants |
+| 1970 | Robert and Roberts, ramus frame implants |
+
+Branemark coined "osseointegration", probably from Latin "os" (bone) and integration. It has also been called "ankylotic bond"; the source says osteointegration would be a more logical name.
+
+
+#### 3. Definitions
+
+(`OMS Reference` [p1019-p1020])
+
+**Implantation:** "insertion of any object or material, which is alloplastic in nature, either partially or completely into the body for therapeutic, experimental, diagnostic or prosthetic purpose."
+
+**Dental implant (GPT, 8th edition):** "It is a prosthetic device of alloplastic material(s) implanted into oral tissues beneath the mucosal and/or periosteal layer, and a substance that is placed into and/or upon the jaw bone to provide retention and support for a fixed or removable prosthesis."
+
+- Implants may be classified by silhouette (fin, screw, cylinder, blade, basket, root form) and by anchorage to bone: **epiosteal, endosteal, transosteal**.
+
+**Osseointegration (Branemark and co-workers, 1989):** "total integration of an implant in bone".
+
+**Osseous integration (GPT 8, 1993):** "the apparent direct attachment or connection of osseous tissue to an inert, alloplastic material without intervening connective tissue."
+
+Also given: "the formation of a direct interface between an implant and bone, without intervening soft tissue".
+
+**Osseointegrated implant:** "an endosteal implant containing pores into which osteoblasts and supporting connective tissue can migrate".
+
+In oral implantology: bone grown right up to the implant surface with no scar tissue, cartilage or ligament fibres between; the contact can be verified microscopically.
+
+
+#### 4. Theories of Integration
+
+(`OMS Reference` [p1020])
+
+| Branemark: osseointegration | Weiss: fibro-osseous integration |
+|---|---|
+| Bone laid very close to the implant with no connective tissue | A fibro-osseous ligament forms between implant and bone |
+| Titanium oxide permanently fuses with bone | Equivalent to the periodontal ligament of the gomphosis, with collagen fibres at the interface and an osteogenic effect |
+| Implant not loaded during healing | Advocates early loading |
+
+
+#### 5. The Osseointegration Process
+
+(`OMS Reference` [p1020])
+
+- Metals, ceramics and polymers have been used, in particular **titanium**.
+- Contact need not be 100%: the essence is **stability of fixation** more than histological degree of contact. It is clinically asymptomatic rigid fixation achieved and maintained during functional loading.
+- Takes several weeks or months. First evidence after a few weeks; stronger connection over months or years.
+- Prolonged adverse stimuli and overload can damage the interface and cause failure.
+- **Absence of micromotion** is necessary; above a critical threshold **fibrous encapsulation** occurs.
+- Branemark stated the implant should not be loaded during the healing period.
+
+
+#### 6. Natural Tooth and Implant Compared (Figs 49.1, 49.3)
+
+(`OMS Reference` [p1020-p1022], read from the figures and captions)
+
+| Feature | Natural tooth | Implant |
+|---|---|---|
+| Collagen fibres | From alveolar crest to cementum, gingiva and ligament, cross-hatched | Bundles run parallel to the surface |
+| Blood supply and fibroblasts | Rich | Lesser in cervical peri-implant connective tissue |
+| Bone junction | Periodontal ligament | Bone implant contact |
+
+Levels in Fig. 49.3: gingival margin; sulcus depth down to the coronal junctional epithelium; junctional epithelium down to its apical end; connective tissue contact down to the bone (upper bone edge or bone implant contact). Biological width is marked from gingival margin to bone implant contact.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a tooth and an implant side by side showing the direction of gingival and periodontal fibres. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Branemark versus Weiss
+
+| Point | Branemark | Weiss |
+| --- | --- | --- |
+| Interface | Direct bone | Fibro-osseous ligament |
+| Loading | Delayed | Early |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a tooth and an implant side by side showing the direction of gingival and periodontal fibres.
+
+
+### High-Yield Viva Voce Pearls
+- Who coined osseointegration? (Answer: Branemark)
+- When was titanium integration shown? (Answer: 1952)
+- First screw implant placed? (Answer: 1965)
+- Who proposed button implants? (Answer: Dahl, 1940)
+- Who introduced blade vent implants? (Answer: Linkow, 1967)
+- Define osseous integration (GPT). (Answer: Apparent direct attachment of osseous tissue to inert alloplastic material without intervening connective tissue)
+- What did Weiss propose? (Answer: Fibro-osseous integration)
+- Most used implant material? (Answer: Titanium)
+- Is 100% contact needed? (Answer: No; stability matters more)
+- Effect of excess micromotion? (Answer: Fibrous encapsulation)
+- Fibre direction around implant? (Answer: Parallel to the surface)
+- Three anchorage types? (Answer: Epiosteal, endosteal, transosteal)
+
+
+---
+
+<a id='impl_ch49_classification'></a>
+## Implant Rationale and Classification by Placement and Bone Volume
+**Category:** Implants | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- Epiosteal rests on bone, endosteal cuts one cortical plate into basal bone, transosteal passes through both (OMS Reference, p1021-p1022).
+- Endosteal implants are root form or plate (blade) form (p1022).
+- Misch and Judy combine Kennedy-Applegate class with bone divisions A to D (p1022).
+- Division A: height over 10 mm, length over 5-7 mm, crown to implant ratio under 1 (p1022).
+- Division B: width 2.5-5 mm, height over 10 mm, length over 15 mm, load within 20 degrees (p1022).
+
+> [!TIP]
+> **Clinical Pearl:** Name the arch space by Kennedy, then grade the bone A to D: both halves are needed.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Classify dental implants and the available bone.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Endosteal implants.
+2. **[Predicted]** Misch and Judy classification.
+3. **[Predicted]** Rationale for implant treatment.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What is a transosteal implant?
+2. **[Predicted]** Where is a blade implant used?
+3. **[Predicted]** Define division B bone.
+
+
+#### 2. Rationale
+
+(`OMS Reference` [p1021])
+
+- Aging population and longer life span.
+- Age related tooth loss.
+- Failure of fixed prostheses.
+- Unacceptable or poorly performing removable prostheses.
+- Psychological aspects of tooth loss.
+- Anatomical consequences of edentulism.
+- Conservation of adjacent tooth structure and bone.
+- Predictable long term results.
+
+
+#### 3. By Placement in the Tissues
+
+(`OMS Reference` [p1021-p1022])
+
+| Type | Definition |
+|---|---|
+| Epiosteal | Primary support by resting on bone, for example subperiosteal implants |
+| Transosteal | Penetrates both cortical plates through the whole thickness of alveolar bone |
+| Endosteal | Extends into basal bone, transecting only one cortical plate |
+
+Endosteal forms:
+
+- **Root form:** for a vertical column of bone (printed "vertical collar"); cylindrical or press fit, screw, or combination.
+- **Plate or blade form (Fig. 49.4):** for a horizontal column of bone, flat and narrow faciolingually.
+
+
+#### 4. Misch and Judy: Partially Edentulous Bone Volume
+
+(`OMS Reference` [p1022-p1023])
+
+Each Kennedy-Applegate class is divided into four divisions of bone volume. Class I is the example used.
+
+| Division | Bone | Surgical options |
+|---|---|---|
+| A (Fig. 49.5) | Height more than 10 mm, length more than 5-7 mm, crown to implant ratio less than 1 | Root form implants and independent prosthesis |
+| B (Fig. 49.6) | Moderate width 2.5-5 mm, height more than 10 mm, length more than 15 mm, ratio less than 1, load within 20 degrees of implant axis | Osteoplasty, small diameter implants, augmentation |
+| C (Fig. 49.7) | Inadequate for endosteal implants: too little width (C-w), length, height (C-h) or load angulation (C-a); crown height more than 15 mm; ratio more than 1 | C-w: osteoplasty, augmentation. C-h: subperiosteal implants, augmentation. Root form after augmentation and/or nerve repositioning |
+| D (Fig. 49.8) | Severely resorbed, involving basal or cortical supporting bone; ratio more than 5 (as printed) | Augmentation usually needed first (Fig. 49.9) |
+
+
+#### 5. Combined Arch Notation
+
+(`OMS Reference` [p1023-p1024])
+
+The source gives the combined notation for both arches:
+
+- Class II, division A in upper and B in lower; or C in upper and D in lower.
+- Class III, A upper and B lower; or C upper and D lower.
+- Class IV, A upper and B lower; or C upper and D lower.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: epiosteal, endosteal and transosteal implants in cross sections of the mandible. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Endosteal forms
+
+| Point | Root form | Blade form |
+| --- | --- | --- |
+| Bone | Vertical column | Horizontal, narrow faciolingually |
+| Shapes | Cylinder, screw, combination | Plate |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** epiosteal, endosteal and transosteal implants in cross sections of the mandible.
+
+
+### High-Yield Viva Voce Pearls
+- Which implant rests on bone? (Answer: Epiosteal (subperiosteal))
+- Which passes through both cortices? (Answer: Transosteal)
+- How many cortices does endosteal transect? (Answer: One)
+- Two endosteal forms? (Answer: Root and plate or blade)
+- Who classified implant bone volume? (Answer: Misch and Judy)
+- Classification it is based on? (Answer: Kennedy-Applegate)
+- Division A height? (Answer: More than 10 mm)
+- Division B width? (Answer: 2.5-5 mm)
+- Division B load angle? (Answer: Within 20 degrees)
+- Division C crown height? (Answer: More than 15 mm)
+- Option for C-h? (Answer: Subperiosteal implant or augmentation)
+- Division D needs? (Answer: Augmentation first)
+
+
+---
+
+<a id='impl_ch49_density'></a>
+## Bone Density, Prosthetic Options and Loading Protocols
+**Category:** Implants | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Completely edentulous arch has three segments: anterior, right posterior, left posterior (OMS Reference, p1024).
+- D1 dense cortical (oak); D2 porous cortical and coarse trabecular (white pine); D3 thin cortical, fine trabecular (balsa); D4 fine trabecular (styrofoam) (p1024).
+- FP1 crown, FP2 crown and part of root, FP3 crown and gingiva; RP4 implant supported, RP5 implant and tissue supported (p1025).
+- Delayed two stage loading waits 6 months before second stage surgery (p1025).
+- Immediate loading: same session; early loading: after 48-72 hours as printed (p1026).
+
+> [!TIP]
+> **Clinical Pearl:** D1 is oak and D4 is styrofoam: the softer the bone, the more gently you load it.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss bone density classification and loading protocols in implant dentistry.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Misch bone density.
+2. **[Predicted]** Prosthetic options FP1 to RP5.
+3. **[Predicted]** Immediate loading.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Where is D4 bone found?
+2. **[Predicted]** What is FP3?
+3. **[Predicted]** What is RP5?
+
+
+#### 2. Segments of the Edentulous Arch (Fig. 49.10)
+
+(`OMS Reference` [p1024])
+
+Misch divided each completely edentulous arch into three segments: **anterior** (between the mental foramina in the mandible), **right posterior** and **left posterior** (the patient's right and left).
+
+
+#### 3. Bone Density (Table 49.1, Figs 49.11, 49.12)
+
+(`OMS Reference` [p1024-p1025])
+
+| Density | Description | Tactile analogue | Typical site |
+|---|---|---|---|
+| D1 | Dense cortical | Oak or maple wood | Anterior mandible |
+| D2 | Porous cortical and coarse trabecular | White pine or spruce | Anterior mandible, posterior mandible, anterior maxilla |
+| D3 | Thin porous cortical and fine trabecular | Balsa wood | Anterior maxilla, posterior maxilla, posterior mandible |
+| D4 | Fine trabecular | Styrofoam | Posterior maxilla |
+
+| Type | Text description and implant advice |
+|---|---|
+| 1 | Dense compact bone, excellent stability |
+| 2 | Dense to porous compact, coarse trabecular inside; threaded or cylinder implants |
+| 3 | Porous compact, coarse trabecular (as printed); hydroxyapatite coated implants with gradual loading |
+| 4 | Very low density fine trabecular, no crestal cortex; larger implant with bone graft |
+
+Fig. 49.11 shows the four classes: dense compact with little cancellous; dense compact with coarse cancellous; thin compact with fine meshed cancellous; no compact, fine cancellous. Fig. 49.12 shows bone quality by Lekholm and Zarb (1985).
+
+
+#### 4. By Retention
+
+(`OMS Reference` [p1025])
+
+- Removable prosthesis.
+- Fixed prosthesis: screw retained or cement retained.
+- Hybrid prosthesis.
+
+
+#### 5. Prosthetic Options, Misch 1989 (Fig. 49.13)
+
+(`OMS Reference` [p1025])
+
+| Option | Description |
+|---|---|
+| FP1 | Fixed; replaces only the crown; looks like a natural tooth |
+| FP2 | Fixed; replaces crown and part of the root |
+| FP3 | Fixed; replaces crown and gingiva, often denture teeth with acrylic gingiva, or metal or porcelain |
+| RP4 | Removable overdenture supported completely by implants, front and back; in the mandible the bar is often cantilevered from implants between the mental foramina; maxilla uses more implants and little or no cantilever |
+| RP5 | Removable, mainly anterior implant support with posterior soft tissue support; fewer implants, less grafting |
+
+
+#### 6. Loading Protocols
+
+(`OMS Reference` [p1025-p1026])
+
+**Conventional, delayed or two stage:**
+
+1. Stage one: implants placed; wait **6 months** for osseointegration.
+2. Stage two: healing cap placed.
+3. After about a week, when the gingival collar has formed, impressions for a cement or screw retained prosthesis.
+
+**One stage:**
+
+- **Immediate loading:** provisional prosthesis in the same session as surgery, either out of (shy of) occlusion or in occlusion.
+- **Early loading:** prosthesis placed after a delay of **48-72 hours** (the printed text nests this under immediate loading).
+
+
+#### Must-Draw Diagram
+
+Draw in exam: cross sections of D1 to D4 bone and the three segments of an edentulous mandible. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### FP versus RP
+
+| Point | FP1-FP3 | RP4-RP5 |
+| --- | --- | --- |
+| Removed by patient | No | Yes |
+| Basis | Tissue replaced | Support |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** cross sections of D1 to D4 bone and the three segments of an edentulous mandible.
+
+
+### High-Yield Viva Voce Pearls
+- Who divided the arch into three segments? (Answer: Misch)
+- Analogue of D1? (Answer: Oak or maple)
+- Analogue of D4? (Answer: Styrofoam)
+- Where is D1 found? (Answer: Anterior mandible)
+- Where is D4 found? (Answer: Posterior maxilla)
+- Implant for type 3 bone? (Answer: Hydroxyapatite coated, gradual loading)
+- What is FP1? (Answer: Replaces crown only)
+- What is FP3? (Answer: Replaces crown and gingiva)
+- Difference between RP4 and RP5? (Answer: Full implant support versus implant plus soft tissue)
+- Waiting period in two stage protocol? (Answer: 6 months)
+- What is immediate loading? (Answer: Provisional at the surgical visit)
+- Early loading time? (Answer: 48-72 hours)
+
+
+---
+
+<a id='impl_ch49_materials'></a>
+## Implant Materials and Titanium Surfaces
+**Category:** Implants | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Pure titanium (cpTi) forms a 5-20 micrometre titanium oxide layer that is almost inert, as printed (OMS Reference, p1026).
+- Groups: metals and alloys, inert ceramics, bioactive and biodegradable ceramics, polymers (p1026).
+- Surfaces: plasma spray, sand blasting and etching, laser roughening, hydroxyapatite coating (p1026).
+- The neck of the implant is highly polished for a healthy gingival interface (p1026).
+- Biologic half life of titanium is 320 days as printed (p1026).
+
+> [!TIP]
+> **Clinical Pearl:** Rough below the bone crest for bone, polished at the neck for gum.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Classify implant materials and discuss titanium.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Titanium as an implant material.
+2. **[Predicted]** Surface treatments of implants.
+3. **[Predicted]** Bioactive ceramics.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Why is titanium inert?
+2. **[Predicted]** Formula of hydroxyapatite?
+3. **[Predicted]** Why is the neck polished?
+
+
+#### 2. Metals and Alloys
+
+(`OMS Reference` [p1026])
+
+| Material | Composition as printed |
+|---|---|
+| Titanium (pure) | 100% (cpTi) |
+| Titanium alloy | Titanium 90%, chromium 2%, molybdenum 7% |
+| Chromium cobalt alloy | Cobalt 66%, chromium 37%, molybdenum 7% |
+| Stainless steel | Iron 70%, chromium 18%, nickel 12% |
+| Tantalum, zirconium, gold, platinum | 100% pure |
+
+Extra note: the chromium cobalt percentages add to more than 100, and the titanium alloy usually quoted elsewhere is Ti-6Al-4V (aluminium and vanadium). Check with your teacher.
+
+
+#### 3. Ceramics and Polymers
+
+(`OMS Reference` [p1026])
+
+| Group | Members |
+|---|---|
+| Inert ceramics | Aluminium oxide Al2O3 (polycrystalline, single crystal), zirconium oxide ZrO2 (zirconia), titanium oxide TiO2 |
+| Calcium phosphate ceramics | Printed as CaPO4 |
+| Bioactive and biodegradable | Hydroxyapatite Ca10(PO4)6(OH)2, tricalcium phosphate Ca3(PO4)2, bioglass, calcium aluminates, carbon, carbon silicone, polycrystalline glassy carbon |
+| Polymers | Polymethyl methacrylate, polytetrafluoroethylene, polyethylene, polyethylene terephthalate, polypropylene, silicone rubber, polysulfone |
+
+
+#### 4. Why Titanium
+
+(`OMS Reference` [p1026])
+
+- Pure titanium is highly reactive; on contact with air or body fluids it becomes **titanium oxide**, probably the most bioinert material; layer **5-20 micrometres** thick as printed.
+- Some titanium is released, about **10,000 times less** than the intake from food (rough estimate), so it is not significant.
+- Biologic half life **320 days**, printed as too short to accumulate to clinical levels.
+- Strong against crushing and shearing loads; with osseointegration it is the closest to the ideal implant material.
+
+
+#### 5. Titanium Surfaces
+
+(`OMS Reference` [p1026])
+
+- Titanium plasma sprayed coating.
+- Sand blasting and surface etching.
+- Laser induced roughening.
+- Hydroxyapatite coating.
+
+The rough surface helps osseointegration but is unsuitable for the gingival cuff and causes inflammation like plaque and calculus. So the **neck** (above the bone crest, surrounded by gingiva) is **highly polished**.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: an implant showing the rough threaded body in bone and the polished neck in gingiva. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Implant body versus neck
+
+| Point | Body | Neck |
+| --- | --- | --- |
+| Surface | Rough or coated | Highly polished |
+| Tissue | Bone | Gingiva |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** an implant showing the rough threaded body in bone and the polished neck in gingiva.
+
+
+### High-Yield Viva Voce Pearls
+- Name pure titanium. (Answer: cpTi)
+- What forms on titanium in air? (Answer: Titanium oxide)
+- Is the oxide reactive? (Answer: No, almost inert)
+- Name inert ceramics. (Answer: Alumina, zirconia, titanium oxide)
+- Formula of hydroxyapatite? (Answer: Ca10(PO4)6(OH)2)
+- Formula of tricalcium phosphate? (Answer: Ca3(PO4)2)
+- Name a polymer used. (Answer: PMMA or PTFE)
+- Composition of stainless steel? (Answer: Iron 70, chromium 18, nickel 12)
+- Name surface treatments. (Answer: Plasma spray, sand blast and etch, laser, HA coating)
+- Which part is polished? (Answer: Neck)
+- Why polish the neck? (Answer: To avoid gingival inflammation)
+- Titanium half life printed? (Answer: 320 days)
+
+
+---
+
+<a id='impl_ch49_parts'></a>
+## Advantages of Implants and Parts of an Implant System
+**Category:** Implants | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- Implants maintain bone, vertical dimension, facial aesthetics, phonetics, occlusion and chewing, without cutting adjacent teeth (OMS Reference, p1027).
+- Cover screw seals the implant during osseointegration (p1027).
+- Healing abutment, 2-10 mm long, keeps the tissue open at second stage (p1027).
+- Impression post transfers implant position to the cast; analog replicates the implant in it (p1028).
+- Fixed abutments for cement retention come in 15 and 25 degrees (p1028).
+
+> [!TIP]
+> **Clinical Pearl:** Fixture in bone, abutment through the gum, crown on top; the rest are tools to get from one to the next.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the components of a dental implant system.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Cover screw and healing abutment.
+2. **[Predicted]** Advantages of dental implants.
+3. **[Predicted]** Impression post and analog.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What is a fixture?
+2. **[Predicted]** What is the use of a torque wrench?
+3. **[Predicted]** What is an implant analog?
+
+
+#### 2. Advantages
+
+(`OMS Reference` [p1027])
+
+- Maintains bone; prevents progress of residual ridge resorption.
+- Restores and maintains occlusal vertical dimension.
+- Maintains facial aesthetics and muscle tone; natural emergence profile.
+- Improved phonetics, occlusion and occlusal awareness.
+- Improved masticatory performance; maintains masticatory and facial muscles.
+- Smaller prosthesis (no palate or flanges).
+- Fixed or removable options.
+- Better stability and retention through osseointegration.
+- No need to alter adjacent teeth.
+- More permanent replacement.
+- Better psychological health and comfort.
+
+
+#### 3. Components in the Mouth (Figs 49.15 to 49.18)
+
+(`OMS Reference` [p1027-p1028])
+
+| Part | Also called | Function |
+|---|---|---|
+| Implant body | Fixture screw | Portion placed within bone |
+| Cover screw | Sealing, healing or first stage cover screw | Seals the top during osseointegration; stops tissue overgrowth |
+| Healing abutment | Temporary gingival cuff, healing collar or cap | Dome shaped; placed at second stage to keep the tissue opening until restoration; 2-10 mm long |
+| Healing cap | Comfort cap, temporary screw, abutment healing cap | Covers a transmucosal abutment, protecting threads and interface |
+| Standard abutment | Tissue or permucosal extension | Between implant and framework; support and retention for a fixed removable restoration |
+| Tapered abutment | Conical, trans- or permucosal abutment | Same role between implant and restoration |
+
+
+#### 4. Instruments and Laboratory Parts (Figs 49.19 to 49.23)
+
+(`OMS Reference` [p1028])
+
+| Part | Function |
+|---|---|
+| Hex driver | Places and removes hex screws (abutment screws, impression post, healing abutments); short for posterior, long for anterior |
+| Abutment driver or seating tool | Seats abutments into implants |
+| Impression post (pin, transfer pin, coping) | Transfers intraoral implant position to the cast |
+| Laboratory analog (fixture replica) | Replicates the implant in the cast |
+| Temporary coping or provisional abutment | Support for acrylic temporaries |
+| Fixed or straight abutment | Cement retained restorations; 15 and 25 degrees |
+| Plastic sleeve (waxing, castable coping) | Castable wax pattern former for an abutment |
+| Gold cylinder or coping | Premachined, waxed and cast directly to the transmucosal abutment interface |
+| Prosthesis retaining screw | Secures a screw retained bar or restoration to transmucosal abutments |
+| Ratchet or torque wrench | Torques implant and abutment |
+
+
+#### Must-Draw Diagram
+
+Draw in exam: an exploded view of fixture, cover screw, healing abutment, abutment, screw and crown. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Cover screw versus healing abutment
+
+| Point | Cover screw | Healing abutment |
+| --- | --- | --- |
+| Stage | First | Second |
+| Purpose | Seal during integration | Shape the gingival cuff |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** an exploded view of fixture, cover screw, healing abutment, abutment, screw and crown.
+
+
+### High-Yield Viva Voce Pearls
+- Part placed in bone? (Answer: Implant body or fixture)
+- Screw placed at first stage? (Answer: Cover screw)
+- Part placed at second stage? (Answer: Healing abutment)
+- Healing abutment length? (Answer: 2-10 mm)
+- What transfers position to the cast? (Answer: Impression post)
+- What replaces the implant in the cast? (Answer: Laboratory analog)
+- Angles of fixed abutment? (Answer: 15 and 25 degrees)
+- Tool for tightening? (Answer: Torque wrench)
+- Hex driver lengths? (Answer: Short posterior, long anterior)
+- Does an implant need adjacent tooth preparation? (Answer: No)
+- Effect on ridge resorption? (Answer: Prevents its progress)
+- What is a castable sleeve for? (Answer: Waxing an abutment)
+
+
+---
+
+<a id='impl_ch49_selection'></a>
+## Patient Selection, Contraindications and Clinical Examination
+**Category:** Implants | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Indications of Adell, Zarb and Lindquist: cannot accept or control removable dentures, poor tissue tolerance or abutments, unrealistic expectations, psychology, better function and aesthetics (OMS Reference, p1028-p1029).
+- Absolute contraindications include irradiated tissue, bisphosphonates, uncontrolled diabetes, immunocompromise and limited opening from submucous fibrosis (p1029).
+- Relative: smoking, controlled diabetes, stable cardiac disease, anticoagulants, bruxism, chronic sinusitis (p1029).
+- Leave 2 mm on each side between implant and adjacent teeth (p1029).
+- Access needed for connector plus handpiece is 4 cm (p1029).
+
+> [!TIP]
+> **Clinical Pearl:** Ask about bisphosphonates and radiotherapy before anything else.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss patient selection for dental implants.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Contraindications for implants.
+2. **[Predicted]** Examination of a partially edentulous patient.
+3. **[Predicted]** Indications for implants.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Name two relative contraindications.
+2. **[Predicted]** What is bone sounding?
+3. **[Predicted]** Space needed between tooth and implant?
+
+
+#### 2. Indications (Adell, Zarb and Lindquist)
+
+(`OMS Reference` [p1028-p1029])
+
+Selection needs an extensive medical and dental examination.
+
+- Patients who do not accept removable prostheses.
+- Patients who lack neuromuscular control.
+- Low tissue tolerance.
+- Unfavourable number and location of abutments.
+- Unrealistic expectations from complete dentures.
+- Where implants can solve psychological problems of edentulism.
+- Where they give superior function and aesthetics.
+
+Printed at the end of the examination list, and reading as further indications: single tooth replacement, deleterious effect of complete denture on tissues, high gag reflex, long edentulous span.
+
+
+#### 3. Contraindications
+
+(`OMS Reference` [p1029])
+
+| Absolute | Relative |
+|---|---|
+| Boxers and wrestlers | Smokers (stop before and after surgery) |
+| Cerebral palsy | Well controlled diabetes |
+| Irradiated tissues | Stable cardiac patients |
+| Psychogenic disorders | Antidepressants or anticoagulants |
+| Drug or alcohol dependence | Bruxism and tongue thrust (night guard, habit breaking appliance first) |
+| Immunocompromise | Treatable trismus |
+| Bisphosphonate therapy | Endocrine disorders |
+| Uncontrolled diabetes | Chronic sinusitis (maxillary implants may need direct or indirect sinus lift) |
+| Blood dyscrasias | |
+| Poor manual dexterity | |
+| Ischemic heart disease | |
+| Musculoskeletal disorders | |
+| Limited mouth opening from oral submucous fibrosis | |
+
+
+#### 4. Examination of the Partially Edentulous Patient
+
+(`OMS Reference` [p1029-p1030])
+
+- Length of edentulous span; periodontal health.
+- Access: fixture mount connector plus handpiece = **4 cm**.
+- **2 mm** between implant and each adjacent tooth, with enough bone volume.
+- Ridge crest: buccal or lingual concavity; narrow crest may need augmentation or splitting; knife edge or uneven crest may need mild alveoloplasty.
+- Mucosa: normal, atrophic, thick, dense or loose.
+- **Bone mapping or sounding** for ridge width.
+- Wax up to find the artificial crown position (**prosthetically driven placement**).
+- Interocclusal clearance; parafunction (wear facets).
+
+
+#### 5. Occlusion and the Completely Edentulous Patient
+
+(`OMS Reference` [p1030])
+
+**Occlusion**
+
+- Freeway space and path of closure.
+- Wear facets.
+- Natural contacts for occlusal stability.
+- Derangements or discrepancies.
+- Occlusal plane and supraeruption.
+- Space for abutment and prosthesis.
+
+**Completely edentulous**
+
+- Ridges and bone volume.
+- Sharp crest or tooth remnants.
+- Fibrous or flabby ridges; buccal and lingual concavities.
+- Ridge relationship; interocclusal space.
+- Shortcomings of previous dentures.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: an edentulous span with 2 mm clearance marked on each side of the implant. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Absolute versus relative
+
+| Point | Absolute | Relative |
+| --- | --- | --- |
+| Diabetes | Uncontrolled | Well controlled |
+| Mouth opening | Limited by submucous fibrosis | Treatable trismus |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** an edentulous span with 2 mm clearance marked on each side of the implant.
+
+
+### High-Yield Viva Voce Pearls
+- Who listed the indications? (Answer: Adell, Zarb and Lindquist)
+- Are irradiated tissues a contraindication? (Answer: Yes, absolute)
+- Bisphosphonate therapy? (Answer: Absolute contraindication)
+- Is smoking absolute? (Answer: No, relative)
+- Well controlled diabetes? (Answer: Relative)
+- Distance to adjacent tooth? (Answer: 2 mm)
+- Access space for instruments? (Answer: 4 cm)
+- What is bone sounding for? (Answer: Ridge width)
+- What is prosthetically driven placement? (Answer: Implant position decided by the planned crown)
+- Knife edge ridge needs? (Answer: Mild alveoloplasty)
+- What is done for bruxism? (Answer: Night guard before implant therapy)
+- Sinus problem affects which implants? (Answer: Maxillary, may need sinus lift)
+
+
+---
+
+<a id='impl_ch49_imaging'></a>
+## Radiographic Assessment and Treatment Sequence in Implant Dentistry
+**Category:** Implants | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- Imaging complements clinical examination and locates the nerve canal, nasal cavity and sinus (OMS Reference, p1030).
+- Periapical films have limited value for bone quantity and density (p1030).
+- CT gives height, width, density, distance to vital structures and implant orientation (p1030).
+- CBCT is taken seated, with less radiation, up to 600 images rebuilt into voxels (p1031).
+- A radiopaque diagnostic template can later become the surgical template (p1030).
+
+> [!TIP]
+> **Clinical Pearl:** Plan from the crown backwards, then look for the bone to hold it.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss imaging for implant planning.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** CBCT in implant dentistry.
+2. **[Predicted]** Role of panoramic radiograph.
+3. **[Predicted]** Treatment sequence for implants.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What does a lateral cephalogram add?
+2. **[Predicted]** What makes a template radiopaque?
+3. **[Predicted]** What is virtual implant surgery?
+
+
+#### 2. Aims of Radiographic Assessment
+
+(`OMS Reference` [p1030])
+
+- Complements clinical examination; analyses the space, dentition and supporting structures.
+- Shows pathology of the dentoalveolar region, basal bone, maxillary sinus and TMJ.
+- Assesses bone volume in three dimensions and, to some extent, quality.
+- Locates the inferior alveolar nerve, incisive canal, nasal cavity and sinus.
+- Measures limiting bone height and width.
+- Selects site, angulation, system, length and width.
+- Minimizes surgical risk.
+
+
+#### 3. Conventional Radiographs
+
+(`OMS Reference` [p1030])
+
+| Film | What it shows |
+|---|---|
+| Periapical | Inter-radicular space, infection in adjacent teeth or bone, critical structures; limited for quantity and density; used mainly for single tooth cases with abundant bone |
+| Cephalometric | Anterior alveolar geometry and lingual plate relation to skeleton; vertical dimension loss, interarch relation, crown to implant ratio |
+| Panoramic | Opposing landmarks, vertical bone height, gross anatomy and pathology, dental status, implant location, prosthetic outcome |
+
+
+#### 4. CT, CBCT and Software (Fig. 49.24)
+
+(`OMS Reference` [p1030-p1031])
+
+**CT**
+
+- Exact evaluation of height, width, density, distance from vital structures, position and orientation.
+- Diagnostic template: acrylic copy of the diagnostic wax up with radiopaque teeth, or teeth coated with barium sulfate, or a hole drilled through the occlusal surface filled with gutta percha. It can later be changed into a surgical template.
+
+**CBCT**
+
+- Patient seated; sectional areas can be scanned, reducing radiation.
+- Scanner rotates round the head, up to **600** images, rebuilt into three dimensional voxels.
+
+**Interactive CT software**
+
+- "Electronic surgery": cylinders simulating root form implants are placed.
+- Shows bone quality and quantity, critical structures, prospective occlusion and aesthetics, position, number and size.
+- A surgical template may be made from a stereolithographic model.
+
+
+#### 5. Basic Treatment Order
+
+(`OMS Reference` [p1031])
+
+1. Clinical and radiographic examination, medical history, tests.
+2. Diagnostic set up, provisional restoration, specialised radiographs (CBCT) if needed.
+3. Discussion of options and consent on the final restoration.
+4. Adjunctive treatment: extraction of hopeless teeth, periodontal, restorative, endodontic.
+5. Provisional or transitional prosthesis.
+6. Surgical guide or stent.
+7. Surgical placement.
+8. Time for osseointegration by bone quality and loading protocol.
+9. Prosthodontic phase.
+10. Maintenance phase.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the treatment order as a ten step flowchart. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### CT versus CBCT
+
+| Point | CT | CBCT |
+| --- | --- | --- |
+| Position | Lying (extra) | Seated |
+| Radiation | Higher | Lower |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the treatment order as a ten step flowchart.
+
+
+### High-Yield Viva Voce Pearls
+- Is imaging a substitute for examination? (Answer: No, complementary)
+- Which structures must be located? (Answer: Nerve canal, incisive canal, nasal cavity, sinus)
+- Limit of periapical films? (Answer: Bone quantity and density)
+- What shows crown to implant ratio and vertical loss? (Answer: Cephalometric film)
+- What shows vertical bone height overall? (Answer: Panoramic film)
+- Material coated on template teeth? (Answer: Barium sulfate)
+- Filling used in template hole? (Answer: Gutta percha)
+- CBCT patient position? (Answer: Seated)
+- Images in a CBCT rotation? (Answer: Up to 600)
+- Unit of CBCT data? (Answer: Voxel)
+- First step of treatment? (Answer: Examination and history)
+- Last step? (Answer: Maintenance)
+
+
+---
+
+<a id='impl_ch49_principles'></a>
+## Armamentarium, Surgical Principles, Thermal Injury and Primary Stability
+**Category:** Implants | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Bone above 47 degrees for more than 1 minute is irreversibly damaged (OMS Reference, p1033).
+- Use copious sterile saline, sharp drills, controlled speed and increasing drill diameters (p1033).
+- Primary stability: minimum insertion torque 45 Ncm, Periotest or resonance frequency analysis (p1033).
+- Micromovement up to about 100 micrometres is tolerated; beyond it fibrous encapsulation (p1033).
+- An implant loose in its site will never osseointegrate (p1033).
+
+> [!TIP]
+> **Clinical Pearl:** 47 degrees for one minute: memorise the pair.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss the surgical principles of implant placement.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Thermal injury to bone.
+2. **[Predicted]** Primary stability.
+3. **[Predicted]** Physiodispenser.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What is the critical temperature?
+2. **[Predicted]** Factors affecting primary stability?
+3. **[Predicted]** How is stability measured?
+
+
+#### 2. Armamentarium
+
+(`OMS Reference` [p1031-p1032])
+
+- Gowns for operator and patient, caps, masks, sterile gloves.
+- Suction; blood pressure apparatus and pulse oximeter.
+- Disposable needles and syringes; autoclaved implant kit; local anesthetic cartridges and needles.
+- Mouth retractors, mosquito forceps, periodontal probe, mirror and explorer.
+- Periosteal elevator, scissors, tissue holding forceps, curettes, suction tips, needle holder.
+- Bard-Parker handle with No. 11 and 15 blades.
+- Bone gauge, osteotomes, sutures (vicryl or polypropylene).
+- **Physiodispensor with reduction handpiece (20:1):** printed requirements are minimum torque 70 Ncm, up to 1,500 rpm, reduction gear 16:1, integrated pulsating pump for sterile solution and a saline bottle stand. The ratio is given as both 20:1 and 16:1.
+
+
+#### 3. Basic Factors in Implant Surgery
+
+(`OMS Reference` [p1032-p1033])
+
+- Sterile technique; no contamination of the implant surface.
+- No thermal injury while drilling.
+- Careful osteotomy so the implant is stable.
+- Aesthetic, prosthetically driven position.
+- No excessive loading during healing, according to implant type and loading protocol.
+
+
+#### 4. Avoidance of Thermal Injury
+
+(`OMS Reference` [p1033])
+
+Above **47 degrees for more than 1 minute** bone cells are irreversibly damaged: necrosis, resorption, failed osseointegration.
+
+- Cool bone and drills with copious sterile saline, internal or external irrigation through a physiodispensor.
+- Sharp drills.
+- Controlled cutting speed, **1,500-2,000 rpm** (another passage advises less than 800 rpm [p1036]).
+- Pilot drill first to mark position, then progressively larger diameters to the chosen length: less heat, and small corrections of position and angle remain possible.
+
+
+#### 5. Primary Stability
+
+(`OMS Reference` [p1033])
+
+**Judged by**
+
+- Clinical examination.
+- Minimum insertion torque of **45 Ncm**.
+- Periotest (electronic mobility measurement).
+- Resonance frequency analysis (vibration recording).
+
+An implant loose in the prepared site never osseointegrates. During early healing, movement must be avoided: the source says micromovement of 100 micrometres may still lead to osseointegration, but beyond that there is fibrous encapsulation and failure.
+
+**Depends on**
+
+- Length, diameter, design and surface of implant.
+- Cortex thickness and number of cortices engaged.
+- Density of medullary trabeculae.
+- Size of preparation compared with the implant.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the drill sequence from pilot drill to final diameter with saline irrigation. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Stable versus mobile implant
+
+| Point | Stable | Mobile |
+| --- | --- | --- |
+| Torque | 45 Ncm or more | Low |
+| Healing | Osseointegration | Fibrous encapsulation |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the drill sequence from pilot drill to final diameter with saline irrigation.
+
+
+### High-Yield Viva Voce Pearls
+- Critical bone temperature? (Answer: 47 degrees for over 1 minute)
+- Result of overheating? (Answer: Necrosis and failed osseointegration)
+- Coolant? (Answer: Sterile saline)
+- Which drill first for position? (Answer: Pilot drill)
+- Why widen gradually? (Answer: Less heat and allows angle correction)
+- Minimum insertion torque? (Answer: 45 Ncm)
+- Electronic mobility test? (Answer: Periotest)
+- Vibration based test? (Answer: Resonance frequency analysis)
+- Micromovement limit? (Answer: About 100 micrometres)
+- Name factors for stability. (Answer: Length, diameter, design, surface, cortex, trabecular density, site size)
+- Blades used? (Answer: 11 and 15)
+- Will a loose implant integrate? (Answer: No)
+
+
+---
+
+<a id='impl_ch49_flaps'></a>
+## Surgical Guides, Preoperative Care, Anesthesia, Incisions and Flap Designs
+**Category:** Implants | **Standard:** 15-Mark Essay Model | **Reading Time:** 16 min read
+
+### High-Yield Key Points
+- Stents guide mesiodistal and buccolingual position and angulation; bone, tooth or tissue supported (OMS Reference, p1034).
+- Preoperative: chlorhexidine rinse for 1 minute, 3 g amoxicillin then 5 day course, ibuprofen (p1034-p1035).
+- Midcrestal incision is used in most cases (p1035).
+- Papilla: reflect if the site is 7 mm or less; at 8 mm or more a 5-6 mm crestal incision spares it (p1035).
+- Lingual perforation at lower premolars can injure a branch of the sublingual artery (p1036).
+
+> [!TIP]
+> **Clinical Pearl:** Flapless looks easy and perforates easily: use it only with a proper guide or a fresh socket.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the surgical placement of an implant from planning to flap closure.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Surgical stents.
+2. **[Predicted]** Flap designs in implant surgery.
+3. **[Predicted]** Flapless implant placement.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which incision is commonest?
+2. **[Predicted]** What is the punch option?
+3. **[Predicted]** Which artery is at risk lingually?
+
+
+#### 2. Position and Surgical Stents (Fig. 49.26)
+
+(`OMS Reference` [p1034])
+
+- Careful planning and case selection, stents, and review of each preparation step.
+- Stents are made from diagnostic set ups or provisional prostheses; rigid and stable; they guide mesiodistal and buccolingual position and angulation.
+- Anterior: profile the buccal aspect for emergence profile.
+- Bone, tooth or tissue supported.
+- **Indicator posts** check osteotomy length; **paralleling pins** check parallelism before the final drill.
+- With normal occlusion, maxillary indicators point to the buccal cusps of lower teeth and mandibular indicators to the palatal cusps of upper teeth, so the implant meets the opposing central fossa and load runs along its long axis.
+
+
+#### 3. Preoperative Care and Anesthesia
+
+(`OMS Reference` [p1034-p1035])
+
+- Oral prophylaxis; chlorhexidine gluconate rinse (printed "1.2/2%") for 1 minute; perioral povidone iodine scrub.
+- **Amoxicillin 3 g** preoperatively, then a 5 day course.
+- Oral analgesic: **ibuprofen 200-400 mg** or comparable.
+- **Local anesthesia** is generally enough: the conscious patient can make centric and lateral movements to verify position; vasoconstrictor aids hemostasis. Sedation may be used.
+- General anesthesia for full mouth rehabilitation or extensive grafting.
+
+
+#### 4. Incision Principles
+
+(`OMS Reference` [p1035])
+
+- **Midcrestal** in most cases; extended into adjacent crevices and reflected apically.
+- Relieving incisions vertical and over sound bone to keep blood supply.
+- Avoid oblique relieving incisions over prominent roots (dehiscence, recession).
+- Care over vital structures (bleeding, paresthesia).
+- In the maxilla the crestal incision may be placed palatally: more keratinized tissue, and useful with labial grafts or membranes.
+
+| Single tooth site width | Papilla |
+|---|---|
+| 7 mm or less | Reflect |
+| 8 mm or more | A 5-6 mm crestal incision leaves papillary tissue unreflected |
+| Incisive nerve or augmentation | Wider flap including papilla |
+
+Edentulous jaws: a midline labial relieving incision eases elevation on a knife edge ridge and reduces flap tension.
+
+
+#### 5. Flap Designs
+
+(`OMS Reference` [p1035])
+
+| Design | Description and use |
+|---|---|
+| Punch | Good tissue with 2-3 mm attached keratinized gingiva; blade or punch; accurate with guide and software |
+| Half punch | Buccal tissue deficient: midcrestal full thickness flap, punch removes lingual or palatal tissue only; one stage with grafting |
+| Midcrestal | With intrasulcular extension; buccal and lingual flaps; one or two stage with grafting |
+| Palatal or lingual crestal | Buccal tissue deficient |
+| Mesial papilla preservation | Vertical release plus crestal and distal tooth intrasulcular incision; two stage and uncovering |
+| Distal papilla preservation | Vertical release plus crestal and mesial tooth intrasulcular incision; preparatory grafting |
+| Double papilla preservation | Two vertical releases joined by palatal or lingual crestal incision; two stage or uncovering good buccal tissue |
+
+
+#### 6. Flap Handling and Closure (Fig. 49.27)
+
+(`OMS Reference` [p1036])
+
+- Flapless placement risks lateral perforation in inexperienced hands; suited to single implants in extraction sockets or CAD/CAM tissue supported guides.
+- Expose the whole edentulous ridge with concavities and anatomical structures; flat sharp periosteal elevator; release tethering fibres by sharp dissection.
+- Reflect well lingual to the lower premolars: perforating the concavity can damage a branch of the **sublingual artery**.
+- Follow drilling instructions and protect the flap.
+- Irrigate out all bone debris before closure.
+- Close with minimum tension: **4-0 vicryl**; vertical mattress over grafts; Gore-Tex or polypropylene 5-0, 6-0, 7-0 need microsurgical instruments and loupes.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the midcrestal, papilla preservation and punch incisions on an occlusal view of the ridge. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Flap versus flapless
+
+| Point | Flap | Flapless |
+| --- | --- | --- |
+| View of bone | Complete | None |
+| Risk | More surgery | Lateral perforation |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the midcrestal, papilla preservation and punch incisions on an occlusal view of the ridge.
+
+
+### High-Yield Viva Voce Pearls
+- Three types of stent support? (Answer: Bone, tooth, tissue)
+- What checks parallelism? (Answer: Paralleling pins)
+- Preoperative antibiotic dose? (Answer: 3 g amoxicillin)
+- Commonest incision? (Answer: Midcrestal)
+- Narrow site of 7 mm or less? (Answer: Reflect the papilla)
+- Site of 8 mm or more? (Answer: 5-6 mm crestal incision sparing papillae)
+- Keratinized tissue needed for punch? (Answer: 2-3 mm)
+- When is half punch used? (Answer: Deficient buccal tissue)
+- Artery at risk at lower premolars? (Answer: Branch of sublingual artery)
+- Suture commonly used for flap? (Answer: 4-0 vicryl)
+- Why is local anesthesia preferred? (Answer: Patient can check jaw movements)
+- Flapless risk? (Answer: Lateral perforation)
+
+
+---
+
+<a id='impl_ch49_placement'></a>
+## Drilling, Insertion, Postoperative Care, Second Stage and Impressions
+**Category:** Implants | **Standard:** 15-Mark Essay Model | **Reading Time:** 15 min read
+
+### High-Yield Key Points
+- Round drill perforates the crest, then drills of ascending diameter at low speed (OMS Reference, p1036).
+- About 1 mm of over drilling is better than under drilling (p1037).
+- Room temperature saline; very cold saline risks thermal shock (p1038).
+- Sutures out in 5-7 days; chlorhexidine 0.2% mouthwash (p1038).
+- Brånemark second stage: 3 months in mandible, 6 months in maxilla (p1038).
+
+> [!TIP]
+> **Clinical Pearl:** Mandible 3, maxilla 6: the softer jaw waits twice as long.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the two stage implant procedure.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Second stage surgery.
+2. **[Predicted]** Postoperative instructions after implant placement.
+3. **[Predicted]** Implant impression.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which drill is first?
+2. **[Predicted]** When is the second stage done?
+3. **[Predicted]** What is a gingival former?
+
+
+#### 2. Drilling Sequence (Fig. 49.28)
+
+(`OMS Reference` [p1036-p1038])
+
+1. **Round drill** perforates the crestal cortex.
+2. Drills in ascending diameter, at low speed, generally **below 800 rpm** (another passage gives 1,500-2,000 rpm [p1033]).
+3. Depth marks on drills; confirm with the depth gauge. About **1 mm over drilling** is better than under, so bone beyond the apex is not crushed.
+4. Bone tap if the implant is not self tapping.
+
+**Irrigation:** one of the most important steps; keeps bone at body temperature and flushes debris. Normal saline at room temperature; avoid very cold saline (thermal shock).
+
+
+#### 3. Insertion and Closure
+
+(`OMS Reference` [p1038])
+
+- Implant comes sterile with a carrier; hand twisted to engage a few threads, then ratcheted to depth.
+- Remove carrier; place healing cap or cover screw.
+- **3-0 black silk** on an atraumatic curved needle, interrupted; remove after **5-7 days**. (The flap handling passage recommends 4-0 vicryl [p1036].)
+- Antibiotics and nonsteroidal analgesics for **3-7 days**.
+- **Chlorhexidine 0.2% w/v** mouthwash 3-6 times daily for 7-20 days or longer, alternating with warm saline.
+
+
+#### 4. Postoperative Instructions
+
+(`OMS Reference` [p1038])
+
+- No spitting or gargling or drinking with a straw (sinus lift).
+- No smoking or alcohol.
+- Keep fingers and tongue away.
+- Follow drug regimen; extraoral ice; sleep with head slightly raised.
+- Do not brush the surgical area.
+- Fairly soft diet; no hard or crusty food.
+- Multivitamins and vitamin C 500 mg.
+- Rinse with chlorhexidine or saline after meals from the second day.
+- Maxillary posterior implants: no swimming or nose blowing.
+- Temporary prosthesis may need adjustment; old dentures after adequate soft lining.
+
+
+#### 5. Abutment Connection (Second Stage)
+
+(`OMS Reference` [p1038])
+
+- Two stage protocol, after **3 months in the mandible and 6 months in the maxilla** (Brånemark).
+- Exposure by **scalpel, tissue punch or laser**: one long crestal incision for several fixtures, or small individual incisions where keratinized tissue is ample.
+- Remove cover screw, place healing cap for **1 week** or until a good gingival cuff forms.
+- Then remove the cap and place the impression post (open or closed tray).
+
+
+#### 6. Impressions for Loading
+
+(`OMS Reference` [p1038])
+
+1. Single stage: healing cap removed, **gingival former** screwed in for **7-17 days**. Two stage: second surgery removes the cover screw and places the former.
+2. Impression post (coping) on the implant; take the impression.
+3. Fix the implant analog to the post and pour in die stone.
+4. Remove the post and place abutments; send the cast to the laboratory for the crown.
+5. Transfer the abutment to the implant; cement or screw the prosthesis.
+6. Adjust occlusion (Fig. 49.29). Clinical cases: Figs 49.30 to 49.34.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the sequence: drill, insert, cover screw, suture, uncover, healing abutment, impression post, crown. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### One stage versus two stage
+
+| Point | One stage | Two stage |
+| --- | --- | --- |
+| Second surgery | None | Yes |
+| Top during healing | Healing cap through gum | Cover screw buried |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the sequence: drill, insert, cover screw, suture, uncover, healing abutment, impression post, crown.
+
+
+### High-Yield Viva Voce Pearls
+- First drill? (Answer: Round drill)
+- Over drilling allowed? (Answer: About 1 mm)
+- Why not very cold saline? (Answer: Thermal shock)
+- Suture for closure after insertion? (Answer: 3-0 black silk)
+- Suture removal? (Answer: 5-7 days)
+- Mouthwash strength? (Answer: Chlorhexidine 0.2%)
+- Vitamin advised? (Answer: Vitamin C 500 mg)
+- Second stage in mandible? (Answer: 3 months)
+- Second stage in maxilla? (Answer: 6 months)
+- Ways to uncover implants? (Answer: Scalpel, punch, laser)
+- Gingival former duration? (Answer: 7-17 days)
+- Cast material? (Answer: Die stone)
+
+
+---
+
+<a id='impl_ch49_complications'></a>
+## Surgical Complications of Implant Therapy
+**Category:** Implants | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Complications are preoperative conditions, intraoperative, flapless and postoperative (OMS Reference, p1042).
+- Exposed cover screw: chlorhexidine 0.12-0.2% and change to a healing abutment (p1042).
+- Early failure: poor technique, poor bone, heat from blunt drills, especially beyond 13 mm (p1043).
+- Lip numbness: inferior alveolar or mental nerve; prefer infiltration and plan with CT (p1043).
+- Resorbed mandible can fracture; premolar region is a low volume zone (p1043).
+
+> [!TIP]
+> **Clinical Pearl:** Use infiltration near the canal: a patient who still feels the nerve will warn you.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss the complications of implant surgery and their management.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Nerve injury during implant placement.
+2. **[Predicted]** Early implant failure.
+3. **[Predicted]** Wound dehiscence over implants.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which nerve numbs the lip?
+2. **[Predicted]** How is dehiscence managed?
+3. **[Predicted]** How to treat soft tissue deficiency?
+
+
+#### 2. Classification of Complications
+
+(`OMS Reference` [p1042])
+
+**Preoperative conditions:** inadequate vertical or horizontal restorative space; limited opening and interarch distance; inadequate alveolar width.
+
+**Intraoperative**
+
+- Wrong angulation; malalignment.
+- Nerve injury.
+- Sharp or narrow crest; severe resorption; curved extraction socket.
+- Infection at the site.
+- Overheating bone.
+- Perforation of sinus or nasal floor.
+- Displacement into maxillary sinus or incisive canal.
+- Implant too deep or too shallow.
+
+**Flapless:** implant fracture; excessive torque or compression leading to necrosis; poor primary stability.
+
+**Postoperative**
+
+- Pain.
+- Incision line opening.
+- Cover screw exposure.
+- Bone loss or thread exposure during healing.
+- Mobility at second stage.
+- Implant periapical lesion and retrograde peri-implantitis; osteoradionecrosis where radiotherapy and implants combine.
+- Shallow vestibule after ridge augmentation.
+
+
+#### 3. Wound Dehiscence
+
+(`OMS Reference` [p1042])
+
+Keep the exposed cover screw or implant head clean with **0.12-0.2% chlorhexidine** to prevent inflammation and marginal bone loss. Changing the cover screw to a healing abutment may help.
+
+
+#### 4. Early Implant Failure
+
+(`OMS Reference` [p1043])
+
+- Mostly poor technique, or poor density or volume.
+- Bone necrosis, pain and infection are likelier when dense bone is prepared with poor cooling and blunt drills, especially deeper than **13 mm**.
+- Pain can be severe, with a deep track through soft tissue.
+
+
+#### 5. Neurovascular Damage and Fracture
+
+(`OMS Reference` [p1043])
+
+Lower lip numbness follows injury of the **inferior alveolar or mental nerve** (Fig. 49.35). To avoid it:
+
+- Infiltration rather than block anesthesia.
+- No relieving incisions near the mental nerve.
+- No crestal incision over a superficial mental foramen in a resorbed mandible.
+- Expose, identify and protect the nerve.
+- Look for anterior loops radiographically.
+- Plan with CT; measure bone above the canal.
+- Avoid heating the bone left between implant tip and canal.
+
+**Fracture:** a severely resorbed mandible may break at or soon after surgery; use CT and avoid too many implants in low volume zones such as the mandibular first premolar region.
+
+
+#### 6. Soft Tissue Complications (Figs 49.36, 49.37)
+
+(`OMS Reference` [p1043-p1044])
+
+Mucosa round abutments should be free of inflammation, bleeding and exudate; check probing depth and radiographs regularly. Surgical correction is for overgrowth, deficiency, persistent inflammation or infection, and continuing bone loss.
+
+| Problem | Features and management |
+|---|---|
+| Hyperplasia | Excise to thin, preserving keratinized tissue; often from badly designed embrasures or overdenture bars |
+| Deficiency | Red, delicate, non-keratinized mucosa lacking attachment; soreness; free gingival graft from the palate |
+| Persistent inflammation | Often from poor implant position; soft tissue recontouring to allow hygiene and aesthetics |
+
+
+#### Must-Draw Diagram
+
+Draw in exam: an implant tip near the inferior alveolar canal with the mental nerve loop. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Hyperplasia versus deficiency
+
+| Point | Hyperplasia | Deficiency |
+| --- | --- | --- |
+| Cause | Poor embrasure or bar | Severe bone loss |
+| Treatment | Excision | Palatal free gingival graft |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** an implant tip near the inferior alveolar canal with the mental nerve loop.
+
+
+### High-Yield Viva Voce Pearls
+- Name two intraoperative complications. (Answer: Nerve injury and sinus perforation)
+- Treatment of exposed cover screw? (Answer: Chlorhexidine and healing abutment)
+- Depth with higher heat risk? (Answer: Over 13 mm)
+- Nerves causing lip numbness? (Answer: Inferior alveolar and mental)
+- Preferred anesthesia near the canal? (Answer: Infiltration)
+- What is the anterior loop? (Answer: Forward loop of the mental nerve before its exit (extra explanation))
+- Risk in resorbed mandible? (Answer: Fracture)
+- Low volume zone named? (Answer: Mandibular first premolar)
+- Treatment of hyperplasia? (Answer: Excision)
+- Graft for keratinized deficiency? (Answer: Free gingival graft from palate)
+- Flapless complication? (Answer: Excess torque necrosis or instability)
+- Displacement can occur into? (Answer: Maxillary sinus or incisive canal)
+
+
+---
+
+<a id='impl_ch49_periimplantitis'></a>
+## Peri-implantitis, Explantation, Prosthetic Complications and Maintenance
+**Category:** Implants | **Standard:** 15-Mark Essay Model | **Reading Time:** 15 min read
+
+### High-Yield Key Points
+- Peri-implantitis is an inflammatory lesion with obvious bone loss (OMS Reference, p1044).
+- Spiekermann defects: class I horizontal, II bowl shaped, III funnel shaped (p1044).
+- Explant for mobility with advanced bone loss or therapy resistant peri-implantitis (p1044).
+- Peri-implantitis is 75% in the failure cause review (p1045).
+- Recall every 4 months; 85% plaque control; radiographs every 12-18 months (p1045).
+
+> [!TIP]
+> **Clinical Pearl:** A loose screw is a message about overload: find the cause before retightening.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Define peri-implantitis and discuss its management and maintenance of implants.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Peri-implantitis.
+2. **[Predicted]** Implant maintenance protocol.
+3. **[Predicted]** Causes of implant failure.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Name Spiekermann classes.
+2. **[Predicted]** When is explantation indicated?
+3. **[Predicted]** Which probe is used?
+
+
+#### 2. Peri-implantitis (Figs 49.38, 49.39)
+
+(`OMS Reference` [p1044])
+
+An inflammatory lesion causing obvious bone loss, with inflamed marginal tissue. Bacterial colonization is a prime factor, due to:
+
+- Poor oral hygiene.
+- Cement retained subgingivally.
+- Microscopic gaps between components.
+
+Signs: inflammation, exudation, soft tissue proliferation, wide saucerization on radiographs.
+
+**Spiekermann's classification of defects:** Class I horizontal; Class II bowl shaped; Class III funnel shaped.
+
+
+#### 3. Nonsurgical Management
+
+(`OMS Reference` [p1044])
+
+- Mechanical cleaning with titanium or steel curettes or prophy jets.
+- Local: chlorhexidine chips (PerioChips); chlorhexidine lavage, citric acid or powder jet; doxycycline or metronidazole gel; Ligosan (printed "260 mg slow release ligosan or 12 days direct delivery", garbled).
+- Laser decontamination: CO2 or Er:YAG at 1.5 W.
+- Photodynamic therapy: photosensitizer dye with laser light.
+- Ozone therapy.
+- Systemic, 7 days: **metronidazole 400 mg TDS plus amoxicillin 500 mg TDS**, or **clindamycin 300 or 600 mg four times a day**.
+
+
+#### 4. Surgical Management and Explantation
+
+(`OMS Reference` [p1044])
+
+- **Resective:** clean the exposed surface with the agents above, polish with an Arkansas stone, resect soft tissue and readapt the flap with connective tissue attachment.
+- **Regenerative (still experimental):** guided bone regeneration with autologous bone, substitute and membrane.
+
+**Absolute indications for explantation**
+
+- Mobility with advanced bone loss.
+- Therapy resistant peri-implantitis.
+
+
+#### 5. Prosthetic Complications
+
+(`OMS Reference` [p1044-p1045])
+
+Screw loosening, abutment loosening and fixture fracture may signal overload from:
+
+- Poorly fitting prosthesis.
+- Poorly designed cantilevers.
+- Poor implant to crown ratio.
+- Inadequate occlusal adjustment.
+- Too few implants for the occlusal table.
+- Uncontrolled parafunction.
+
+
+#### 6. Causes of Failure (Table 49.2)
+
+(`OMS Reference` [p1045])
+
+| Reason | Share |
+|---|---|
+| Peri-implantitis | 75% |
+| Poor maintenance by patient | 58% |
+| Insufficient maxillary bone | 44% |
+| Prosthetic difficulties other than early loading | 33% |
+| Premature loading | 29% |
+| Illness or systemic disease | 29% |
+| Poor maintenance by doctor | 28% |
+| Insufficient mandibular bone | 19% |
+| Increased periodontal involvement | 16% |
+| Augmentation needed but not provided | 15% |
+
+The figures add to more than 100%, so causes overlap.
+
+
+#### 7. Long Term Maintenance
+
+(`OMS Reference` [p1045])
+
+**Patient:** plaque control; interdental brush, water jet; brush dipped in 0.12% chlorhexidine; floss or tape dipped in chlorhexidine at night; cotton swab with chlorhexidine for implants with tooth coloured or composite restorations.
+
+**Hygienist:** check plaque control and inflammation; probe gently with a plastic probe if pathology; scale supragingivally or slightly subgingivally with implant instruments; check for loose superstructure, broken screws, sore spots.
+
+**Dentist:** review every **4 months**; check for **85%** plaque control effectiveness; radiographs every **12-18 months** or as needed; if repair is needed, degranulate, detoxify and graft with guided bone regeneration, then wait **10-12 weeks** before loading; document everything.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the three Spiekermann bone defects around an implant. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Surgical options
+
+| Point | Resective | Regenerative |
+| --- | --- | --- |
+| Aim | Clean and reposition | Rebuild bone |
+| Status | Established | Experimental |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the three Spiekermann bone defects around an implant.
+
+
+### High-Yield Viva Voce Pearls
+- Define peri-implantitis. (Answer: Inflammatory lesion with obvious bone loss)
+- Radiographic appearance? (Answer: Saucerization)
+- Spiekermann class II? (Answer: Bowl shaped)
+- Spiekermann class III? (Answer: Funnel shaped)
+- Local antimicrobials? (Answer: Chlorhexidine, doxycycline, metronidazole)
+- Systemic regimen? (Answer: Metronidazole 400 and amoxicillin 500 TDS for 7 days)
+- Lasers used? (Answer: CO2 or Er:YAG)
+- Indications for explantation? (Answer: Mobility with bone loss, resistant peri-implantitis)
+- What does screw loosening suggest? (Answer: Overload)
+- Commonest failure cause listed? (Answer: Peri-implantitis, 75%)
+- Recall interval? (Answer: 4 months)
+- Radiograph interval? (Answer: 12-18 months)
+
+
+---
+
 <a id='chap_rapid_revision_cheat_sheet'></a>
 ## Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications
 **Category:** Rapid Revision & Cheat Sheet | **Standard:** Rapid Revision Master Cheat Sheet | **Reading Time:** 15 min read
@@ -38639,6 +40270,7 @@ Draw in exam: the adjuvant flowchart for stage III and IV after surgery. View th
 - Trigeminal neuralgia (Ch 44): paroxysmal lancinating pain, trigger zones, normal sensation, V3 commonest; Sweet criteria; carbamazepine 100 mg TDS first; then neurectomy, gasserian procedures or microvascular decompression (OMS Reference, p943-p958).
 - Oral cancer (Ch 48): 92% squamous cell; margin 1 cm; levels I-III at risk; fibula for mandible; high risk gets cisplatin chemoradiotherapy (OMS Reference, p1001-p1016).
 - Premalignancy (Ch 47): erythroplakia up to 50%, speckled leukoplakia 20%, OSMF 7-13%, leukoplakia 3-6%, lichen planus 0.4%; high risk floor of mouth, tongue, lip (OMS Reference, p987-p999).
+- Implants (Ch 49): 47 degrees for 1 minute kills bone; torque 45 Ncm; second stage 3 months mandible, 6 months maxilla (OMS Reference, p1019-p1045).
 
 > [!TIP]
 > **Clinical Pearl:** Keep three number sets sharp: the nerve resting potential (-70 to -90 mV), the dose limits (4.4 or 7.0 mg/kg lignocaine; 0.2 or 0.04 mg epinephrine) and the injection depths (PSA 16 mm, Gow-Gates 25 mm, Vazirani-Akinosi 25-30 mm).
@@ -39240,6 +40872,20 @@ Draw in exam: the adjuvant flowchart for stage III and IV after surgery. View th
 | Cisplatin | **100 mg/m2** 3 weekly or **30-40** weekly `[p1016]` |
 | Adjuvant RT | **57-60 Gy**, 30 fractions `[p1016]` |
 | Survival 5 year | I-II **31-100%**, III-IV **7-41%** `[p1016]` |
+
+
+#### Dental Implants (Ch 49): Numbers and Names
+
+| Item | Exact Value / Fact (`OMS Reference`) |
+|---|---|
+| Thermal injury | Above **47 degrees** for over **1 minute** `[p1033]` |
+| Insertion torque | **45 Ncm** minimum `[p1033]` |
+| Micromovement | About **100 micrometres** `[p1033]` |
+| Spacing | **2 mm** to adjacent teeth; **4 cm** access `[p1029]` |
+| Misch density | D1 oak, D2 white pine, D3 balsa, D4 styrofoam `[p1024]` |
+| Second stage | **3 months** mandible, **6 months** maxilla `[p1038]` |
+| Spiekermann | I horizontal, II bowl, III funnel `[p1044]` |
+| Recall | Every **4 months**; films **12-18 months** `[p1045]` |
 
 
 ### High-Yield Viva Voce Pearls

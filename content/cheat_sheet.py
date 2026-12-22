@@ -227,3 +227,10 @@ _sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)
 from content.onc_extras import ONC_CHEAT_KEY_POINTS, ONC_CHEAT_SECTIONS
 CHAPTERS[0]['key_points'].extend(ONC_CHEAT_KEY_POINTS)
 CHAPTERS[0]['sections'].extend(ONC_CHEAT_SECTIONS[k] for k in sorted(ONC_CHEAT_SECTIONS))
+
+# --- Section 16: Implantology (content/impl_extras.py) ---
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from content.impl_extras import IMPL_CHEAT_KEY_POINTS, IMPL_CHEAT_SECTIONS
+CHAPTERS[0]['key_points'].extend(IMPL_CHEAT_KEY_POINTS)
+CHAPTERS[0]['sections'].extend(IMPL_CHEAT_SECTIONS[k] for k in sorted(IMPL_CHEAT_SECTIONS))

@@ -684,3 +684,10 @@ _sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)
 from content.onc_extras import ONC_SCHEMATICS, ONC_FLASHCARDS
 _SCHEMATICS.update(ONC_SCHEMATICS)
 FLASHCARDS.update(ONC_FLASHCARDS)
+
+# --- Section 16: Implantology (content/impl_extras.py) ---
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from content.impl_extras import IMPL_SCHEMATICS, IMPL_FLASHCARDS
+_SCHEMATICS.update(IMPL_SCHEMATICS)
+FLASHCARDS.update(IMPL_FLASHCARDS)
