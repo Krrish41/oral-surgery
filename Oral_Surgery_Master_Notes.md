@@ -151,33 +151,43 @@
 146. [Clinical Examination, Differential Diagnosis and Sialochemistry of Salivary Swellings](#saliv_ch39_examination_dd_sialochemistry) - *Salivary Gland Disorders*
 147. [Parotidectomy: Indications, Incisions, Facial Nerve Identification and Steps](#saliv_ch39_parotidectomy_facial_nerve) - *Salivary Gland Disorders*
 148. [Submandibular Gland Excision and Complications of Salivary Gland Surgery](#saliv_ch39_submandibular_excision_complications) - *Salivary Gland Disorders*
-149. [Etiology, Classification and Pathways of Odontogenic Infection: Abscess versus Cellulitis, Acute and Chronic Forms](#inf_ch42_etiology_classification_pathways_abscess_cellulitis) - *Orofacial Infections*
-150. [Microbiology of Odontogenic Infections and Antibiotic Therapy: Indications, Selection and Choice of Drug](#inf_ch42_microbiology_and_antibiotic_therapy_of_odontogenic_infection) - *Orofacial Infections*
-151. [Spread of Orofacial Infection: Routes, Lymph Nodes, Factors, Barriers and Anatomical Considerations](#inf_ch42_spread_of_orofacial_infection_lymph_nodes_barriers) - *Orofacial Infections*
-152. [Evaluation of the Patient with Orofacial Infection: History, Examination, Clinical Features and Imaging](#inf_ch42_evaluation_of_patient_with_orofacial_infection_imaging) - *Orofacial Infections*
-153. [Principles of Management of Acute Extensive Orofacial Infection: Airway, Admission, Drainage, Hilton's Method and Supportive Care](#inf_ch42_principles_of_management_incision_drainage_hiltons_method) - *Orofacial Infections*
-154. [Fascial Spaces of the Head and Neck: Organization of Cervical Fascia, Grodinsky and Holyoke Spaces and Classification of Spaces](#inf_ch42_fascial_spaces_cervical_fascia_classification) - *Orofacial Infections*
-155. [Primary Maxillary Spaces: Upper Lip, Canine Fossa, Palatal, Buccal and Infratemporal Space Infections](#inf_ch42_primary_maxillary_spaces_lip_canine_palatal_buccal_infratemporal) - *Orofacial Infections*
-156. [Primary Mandibular Spaces: Submental, Submandibular and Sublingual Space Infections](#inf_ch42_primary_mandibular_spaces_submental_submandibular_sublingual) - *Orofacial Infections*
-157. [Secondary Fascial Spaces: Temporal, Parotid, Masticatory and Submasseteric Space Infections](#inf_ch42_secondary_spaces_temporal_parotid_masticatory_submasseteric) - *Orofacial Infections*
-158. [Pterygomandibular, Lateral Pharyngeal, Retropharyngeal and Peritonsillar Spaces: Anatomy, Features and Drainage](#inf_ch42_pterygomandibular_lateral_pharyngeal_retropharyngeal_peritonsillar) - *Orofacial Infections*
-159. [Pericoronitis and Pericoronal Abscess: Definition, Etiology, Clinical Features and Spread](#inf_ch42_pericoronitis_pericoronal_abscess) - *Orofacial Infections*
-160. [Ludwig's Angina: Definition, Etiology, Pathology, Microbiology, Clinical Features, Spread and Fate](#inf_ch42_ludwigs_angina_definition_etiology_microbiology_clinical_features) - *Orofacial Infections*
-161. [Ludwig's Angina: Principles of Treatment, Airway Maintenance, Surgical Decompression, Antibiotics and Protocol](#inf_ch42_ludwigs_angina_principles_of_treatment_airway_drainage_antibiotics) - *Orofacial Infections*
-162. [Life-Threatening Complications: Carotid Sheath, Brain Abscess, Meningitis, Mediastinitis and Cavernous Sinus Thrombophlebitis](#inf_ch42_complications_carotid_sheath_brain_abscess_meningitis_mediastinitis_cavernous_sinus) - *Orofacial Infections*
-163. [Osteomyelitis of the Jaws: Definition, Predisposing Factors, Etiology, Pathogenesis, Blood Supply and Microbiology](#inf_ch43_osteomyelitis_definition_predisposing_pathogenesis_microbiology) - *Orofacial Infections*
-164. [Classification and Staging of Osteomyelitis: Hudson, Vibhagool and Cierny Systems](#inf_ch43_classification_and_staging_of_osteomyelitis) - *Orofacial Infections*
-165. [Acute Pyogenic Osteomyelitis: Microbiology, Etiology and Clinical Features](#inf_ch43_acute_pyogenic_osteomyelitis_etiology_clinical_features) - *Orofacial Infections*
-166. [Chronic Osteomyelitis: Clinical Features, Radiographic Findings and Imaging (CT, Radioisotope, PET)](#inf_ch43_chronic_osteomyelitis_radiographic_findings_and_imaging) - *Orofacial Infections*
-167. [Management of Osteomyelitis: Principles, Conservative Treatment, Antibiotic Regimens and Complications](#inf_ch43_diagnosis_conservative_management_antibiotic_regimens_complications) - *Orofacial Infections*
-168. [Hyperbaric Oxygen Therapy in Osteomyelitis and Osteoradionecrosis: Principle, Protocols, Contraindications and Complications](#inf_ch43_hyperbaric_oxygen_therapy_in_osteomyelitis_and_orn) - *Orofacial Infections*
-169. [Surgical Management of Osteomyelitis: Drainage, Debridement, Decortication, Sequestrectomy, Saucerization, Resection and Reconstruction](#inf_ch43_surgical_management_decortication_sequestrectomy_saucerization_resection) - *Orofacial Infections*
-170. [Infantile Osteomyelitis, Garre's Sclerosing Osteomyelitis and Chronic Sclerosing Osteomyelitis](#inf_ch43_infantile_garres_and_chronic_sclerosing_osteomyelitis) - *Orofacial Infections*
-171. [Actinomycotic Osteomyelitis of the Jaws: Definition, Types, Pathogenesis, Clinical Features, Diagnosis and Management](#inf_ch43_actinomycotic_osteomyelitis_of_the_jaws) - *Orofacial Infections*
-172. [Tuberculous Osteomyelitis of the Jaw Bones: Etiopathogenesis, Clinical Presentation and the Ten-Point Protocol](#inf_ch43_tuberculous_osteomyelitis_of_the_jaw_bones) - *Orofacial Infections*
-173. [Osteoradionecrosis of the Facial Bones: Radiation Effects, Definition, Incidence, Etiopathology, Clinical and Radiological Features](#inf_ch43_osteoradionecrosis_radiation_effects_definition_etiopathology_clinical_features) - *Orofacial Infections*
-174. [Osteoradionecrosis: Treatment, Marx Staging Protocol (Flowchart 43.1) and Prevention (Pre- and Postirradiation Dental Care)](#inf_ch43_osteoradionecrosis_treatment_staging_algorithm_and_prevention) - *Orofacial Infections*
-175. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+149. [Orofacial Clefts: Definition, Incidence, Risk of Recurrence and Etiology](#cleft_ch40_incidence_etiology) - *Orofacial Clefts*
+150. [Embryology of the Face and Palate and the Theories of Cleft Formation](#cleft_ch40_embryology) - *Orofacial Clefts*
+151. [Classification of Cleft Lip and Palate, and Associated Syndromes](#cleft_ch40_classification_syndromes) - *Orofacial Clefts*
+152. [Problems of the Cleft Child: Deformity, Hearing, Teeth, Feeding and Speech](#cleft_ch40_problems_feeding_speech) - *Orofacial Clefts*
+153. [Management Protocol of the Cleft Patient: Team, Timing by Age and by Dentition](#cleft_ch40_management_protocol) - *Orofacial Clefts*
+154. [Presurgical Nasoalveolar Moulding (NAM)](#cleft_ch40_nam) - *Orofacial Clefts*
+155. [Alveolar Bone Grafting and Orthodontics in Cleft Lip and Palate](#cleft_ch40_alveolar_graft_orthodontics) - *Orofacial Clefts*
+156. [Unilateral Cleft Lip Repair: Millard's Rotation Advancement](#cleft_ch40_unilateral_lip_repair) - *Orofacial Clefts*
+157. [Bilateral Cleft Lip Repair and Columellar Lengthening](#cleft_ch40_bilateral_lip_repair) - *Orofacial Clefts*
+158. [Cleft Palate Repair: Functions of the Palate, Techniques and Postoperative Care](#cleft_ch40_palate_repair) - *Orofacial Clefts*
+159. [Etiology, Classification and Pathways of Odontogenic Infection: Abscess versus Cellulitis, Acute and Chronic Forms](#inf_ch42_etiology_classification_pathways_abscess_cellulitis) - *Orofacial Infections*
+160. [Microbiology of Odontogenic Infections and Antibiotic Therapy: Indications, Selection and Choice of Drug](#inf_ch42_microbiology_and_antibiotic_therapy_of_odontogenic_infection) - *Orofacial Infections*
+161. [Spread of Orofacial Infection: Routes, Lymph Nodes, Factors, Barriers and Anatomical Considerations](#inf_ch42_spread_of_orofacial_infection_lymph_nodes_barriers) - *Orofacial Infections*
+162. [Evaluation of the Patient with Orofacial Infection: History, Examination, Clinical Features and Imaging](#inf_ch42_evaluation_of_patient_with_orofacial_infection_imaging) - *Orofacial Infections*
+163. [Principles of Management of Acute Extensive Orofacial Infection: Airway, Admission, Drainage, Hilton's Method and Supportive Care](#inf_ch42_principles_of_management_incision_drainage_hiltons_method) - *Orofacial Infections*
+164. [Fascial Spaces of the Head and Neck: Organization of Cervical Fascia, Grodinsky and Holyoke Spaces and Classification of Spaces](#inf_ch42_fascial_spaces_cervical_fascia_classification) - *Orofacial Infections*
+165. [Primary Maxillary Spaces: Upper Lip, Canine Fossa, Palatal, Buccal and Infratemporal Space Infections](#inf_ch42_primary_maxillary_spaces_lip_canine_palatal_buccal_infratemporal) - *Orofacial Infections*
+166. [Primary Mandibular Spaces: Submental, Submandibular and Sublingual Space Infections](#inf_ch42_primary_mandibular_spaces_submental_submandibular_sublingual) - *Orofacial Infections*
+167. [Secondary Fascial Spaces: Temporal, Parotid, Masticatory and Submasseteric Space Infections](#inf_ch42_secondary_spaces_temporal_parotid_masticatory_submasseteric) - *Orofacial Infections*
+168. [Pterygomandibular, Lateral Pharyngeal, Retropharyngeal and Peritonsillar Spaces: Anatomy, Features and Drainage](#inf_ch42_pterygomandibular_lateral_pharyngeal_retropharyngeal_peritonsillar) - *Orofacial Infections*
+169. [Pericoronitis and Pericoronal Abscess: Definition, Etiology, Clinical Features and Spread](#inf_ch42_pericoronitis_pericoronal_abscess) - *Orofacial Infections*
+170. [Ludwig's Angina: Definition, Etiology, Pathology, Microbiology, Clinical Features, Spread and Fate](#inf_ch42_ludwigs_angina_definition_etiology_microbiology_clinical_features) - *Orofacial Infections*
+171. [Ludwig's Angina: Principles of Treatment, Airway Maintenance, Surgical Decompression, Antibiotics and Protocol](#inf_ch42_ludwigs_angina_principles_of_treatment_airway_drainage_antibiotics) - *Orofacial Infections*
+172. [Life-Threatening Complications: Carotid Sheath, Brain Abscess, Meningitis, Mediastinitis and Cavernous Sinus Thrombophlebitis](#inf_ch42_complications_carotid_sheath_brain_abscess_meningitis_mediastinitis_cavernous_sinus) - *Orofacial Infections*
+173. [Osteomyelitis of the Jaws: Definition, Predisposing Factors, Etiology, Pathogenesis, Blood Supply and Microbiology](#inf_ch43_osteomyelitis_definition_predisposing_pathogenesis_microbiology) - *Orofacial Infections*
+174. [Classification and Staging of Osteomyelitis: Hudson, Vibhagool and Cierny Systems](#inf_ch43_classification_and_staging_of_osteomyelitis) - *Orofacial Infections*
+175. [Acute Pyogenic Osteomyelitis: Microbiology, Etiology and Clinical Features](#inf_ch43_acute_pyogenic_osteomyelitis_etiology_clinical_features) - *Orofacial Infections*
+176. [Chronic Osteomyelitis: Clinical Features, Radiographic Findings and Imaging (CT, Radioisotope, PET)](#inf_ch43_chronic_osteomyelitis_radiographic_findings_and_imaging) - *Orofacial Infections*
+177. [Management of Osteomyelitis: Principles, Conservative Treatment, Antibiotic Regimens and Complications](#inf_ch43_diagnosis_conservative_management_antibiotic_regimens_complications) - *Orofacial Infections*
+178. [Hyperbaric Oxygen Therapy in Osteomyelitis and Osteoradionecrosis: Principle, Protocols, Contraindications and Complications](#inf_ch43_hyperbaric_oxygen_therapy_in_osteomyelitis_and_orn) - *Orofacial Infections*
+179. [Surgical Management of Osteomyelitis: Drainage, Debridement, Decortication, Sequestrectomy, Saucerization, Resection and Reconstruction](#inf_ch43_surgical_management_decortication_sequestrectomy_saucerization_resection) - *Orofacial Infections*
+180. [Infantile Osteomyelitis, Garre's Sclerosing Osteomyelitis and Chronic Sclerosing Osteomyelitis](#inf_ch43_infantile_garres_and_chronic_sclerosing_osteomyelitis) - *Orofacial Infections*
+181. [Actinomycotic Osteomyelitis of the Jaws: Definition, Types, Pathogenesis, Clinical Features, Diagnosis and Management](#inf_ch43_actinomycotic_osteomyelitis_of_the_jaws) - *Orofacial Infections*
+182. [Tuberculous Osteomyelitis of the Jaw Bones: Etiopathogenesis, Clinical Presentation and the Ten-Point Protocol](#inf_ch43_tuberculous_osteomyelitis_of_the_jaw_bones) - *Orofacial Infections*
+183. [Osteoradionecrosis of the Facial Bones: Radiation Effects, Definition, Incidence, Etiopathology, Clinical and Radiological Features](#inf_ch43_osteoradionecrosis_radiation_effects_definition_etiopathology_clinical_features) - *Orofacial Infections*
+184. [Osteoradionecrosis: Treatment, Marx Staging Protocol (Flowchart 43.1) and Prevention (Pre- and Postirradiation Dental Care)](#inf_ch43_osteoradionecrosis_treatment_staging_algorithm_and_prevention) - *Orofacial Infections*
+185. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -25279,6 +25289,1526 @@ Draw in exam: submandibular excision field with the crease incision below the ma
 
 ---
 
+<a id='cleft_ch40_incidence_etiology'></a>
+## Orofacial Clefts: Definition, Incidence, Risk of Recurrence and Etiology
+**Category:** Orofacial Clefts | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- Orofacial clefts are the most frequent craniofacial birth defects and the second commonest birth anomaly after clubfoot (OMS Reference, p799).
+- Overall incidence about 1:700 live births in non-syndromic cases; Vellore survey 1:639 (p800).
+- Left : right : bilateral = 6 : 3 : 1; males to females 3 : 2 (p800).
+- Risk: one affected child 4%, one affected parent 2-4%, two affected children 9%, one child and one parent 14-17% (p800).
+- Cause is multifactorial: genetic and environmental factors in the first trimester (p800-p801).
+
+> [!TIP]
+> **Clinical Pearl:** Cleft lip is commoner in boys, cleft palate in girls, and the left side wins.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Define cleft lip and palate. Discuss its incidence and etiology.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Etiology of cleft lip and palate.
+2. **[Predicted]** Incidence of orofacial clefts.
+3. **[Predicted]** Risk of recurrence in a family.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which side is commoner?
+2. **[Predicted]** Who is credited with the term harelip?
+3. **[Predicted]** Which vitamin excess causes clefts?
+
+
+#### 2. Definition and Terminology
+
+(`OMS Reference` [p799])
+
+> **Cleft:** "The dictionary meaning of cleft is a crack, fissure, split or a gap."
+
+> **Orofacial clefts:** "The orofacial clefts are congenital deformities, which manifest at birth. Any disturbance during the embryological formation and development and growth of orofacial region will result in the formation of orofacial clefts."
+
+- **Zones affected:** (1) upper lip, (2) alveolar ridge, (3) hard palate, (4) soft palate, (5) nose (not so common), (6) eyes (not so common).
+- Old term **lagocheilos (harelip)**, credited to **Galen** (around AD 120-200).
+- Accepted terms: cleft lip, cleft palate, or cleft lip and palate (CLP).
+- Facial aesthetics, speech, mastication, deglutition and dental occlusion can be impaired; psychological and socioeconomic effects can be severe.
+
+
+#### 3. Goals of Treatment
+
+(`OMS Reference` [p799-p800])
+
+Management needs a multidisciplinary approach, a complex long-term plan and an individual rehabilitation programme, aimed at:
+
+1. Increased survival rate.
+2. Better mastication and associated functions.
+3. Improved or normalised facial aesthetics.
+4. Better social acceptance and integration; normal psychosocial development.
+5. Better airway patency and integrity of the primary and secondary palate.
+6. Better speech and hearing.
+
+
+#### 4. Incidence
+
+(`OMS Reference` [p800])
+
+No all-India figures exist; incidence is thought to be increasing. Highest in Native North Americans, then Asians, Caucasians, Africans.
+
+| Source or group | Incidence |
+|---|---|
+| White | 1:800 live births |
+| Black | 1:2,000 |
+| Japanese and Indians | 1:700 |
+| Fogh-Andersen 1942, Denmark | 1:665 |
+| RH Ivy 1963, Pennsylvania | 1:760 |
+| M Oldfield 1959, UK | 1:600 |
+| Christian Medical College, Vellore | 1:639 |
+| **Overall, non-syndromic** | **1:700** |
+
+| Type | Prevalence per 1,000 live births |
+|---|---|
+| Cleft lip with or without palate | 0.77 (commonest facial cleft) |
+| Cleft lip alone | 0.29 |
+| Cleft lip with palate | 0.48 |
+| Isolated cleft palate | 0.31 |
+| Submucous cleft | Rare: 1:1,200 live births |
+
+
+#### 5. Sex, Side and Type
+
+(`OMS Reference` [p800])
+
+- Males more than females, **3:2**. Cleft lip commoner in males, cleft palate in females.
+- Fogh-Andersen (1956): prealveolar clefts 65% male, 35% female; postalveolar clefts "66% in females than males 35%" (the two figures are printed as they stand and do not total 100).
+- Prealveolar clefts: **unilateral 75%**, bilateral 25% (some say 9 times; unilateral to bilateral CLP reported as 4:1).
+- **Left : right : bilateral = 6 : 3 : 1.**
+- **3-5%** of CLP are syndromic, with deformities elsewhere. **50%** of deformities are combined lip and palate, about 25% of these bilateral.
+- Associated anomalies in **21-37%**: congenital heart defects (24-25%), mental retardation, musculoskeletal and facial dysmorphia, genitourinary disturbances. 400 syndromes include CLP.
+- In Denmark cleft palate alone was 25% of all cleft lip and palate.
+- Prevalence varies with parental race, geography, infant sex and socioeconomic status.
+
+
+#### 6. Risk of Having a Child with CLP
+
+(`OMS Reference` [p800])
+
+| Family history | Risk |
+|---|---|
+| Parents with one affected child | 4% |
+| One parent affected | 2-4% |
+| Parents with two affected children | 9% |
+| One child and one parent affected | 14-17% |
+
+Most cases are sporadic and multifactorial; some are X-linked, familial or autosomal dominant.
+
+
+#### 7. Etiology: Table 40.1
+
+(`OMS Reference` [p800-p801])
+
+The exact cause is unknown; genetic and environmental factors interact to disturb morphogenesis of the primary and secondary palates.
+
+1. **Genetic disorders:** over 400 syndromes.
+2. **Chromosomal aberration.**
+3. **Teratogen-induced disorders:** environmental agents interrupt normal fetal development.
+4. **Mechanically induced abnormalities:** amniotic rupture, intrauterine crowding, uterine tumours, irregularly shaped uterus.
+
+**Heredity** `[p801]`: transmission said to be through a male, sex-linked recessive gene. With a family history, preponderance of occurrence is about **40%**, but only 18-20% with cleft palate alone (Fogh-Andersen 1942). The genetic basis is significant but not predictable.
+
+
+#### 8. Environmental Factors in the First Trimester
+
+(`OMS Reference` [p801])
+
+| Group | Factors |
+|---|---|
+| Infection and radiation | Rubella; radiation exposure |
+| Drugs | Excess antibiotics, steroids, insulin (potent teratogen), antiepileptics. Avoid hormonal pills, anti-inflammatories, tetracyclines, metronidazole, trimethoprim, sulphonamides, quinine |
+| Nutrition | Deficiency of vitamins A and B (folic acid); excess vitamin A or retinoids; anaemia; anorexia |
+| Habits and stress | Stress; excess alcohol; excess tobacco chewing and smoking |
+| Other exposure | Insecticides and pesticides; maternal hypoxia |
+| Family and age | Consanguineous marriage (26%); maternal age over 30 (greater chance of a defective zygote) |
+
+
+#### Must-Draw Diagram
+
+Draw in exam: chart of the recurrence risk in four family situations, with the 6:3:1 left, right and bilateral ratio. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Cleft Lip versus Cleft Palate
+
+| Feature | Cleft lip | Cleft palate |
+| --- | --- | --- |
+| Commoner sex | Male | Female |
+| Isolated prevalence per 1,000 | 0.29 | 0.31 |
+| Family preponderance | About 40% (CLP history) | 18-20% |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** chart of the recurrence risk in four family situations, with the 6:3:1 left, right and bilateral ratio.
+
+
+### High-Yield Viva Voce Pearls
+- Meaning of cleft? (Answer: A crack, fissure, split or gap (OMS Reference [p799]).)
+- Rank among birth anomalies? (Answer: Second, after clubfoot (p799).)
+- Who coined harelip terminology? (Answer: Lagocheilos is credited to Galen (p799).)
+- Overall incidence? (Answer: 1:700 live births (p800).)
+- Vellore figure? (Answer: 1:639 (p800).)
+- Sex ratio? (Answer: Male to female 3:2 (p800).)
+- Side ratio? (Answer: Left 6, right 3, bilateral 1 (p800).)
+- Incidence of submucous cleft? (Answer: 1:1,200 (p800).)
+- Share that are syndromic? (Answer: 3 to 5% (p800).)
+- Risk with one affected child? (Answer: 4% (p800).)
+- Risk with affected child and parent? (Answer: 14 to 17% (p800).)
+- Viral cause? (Answer: Rubella (p801).)
+- Maternal age risk? (Answer: Over 30 years (p801).)
+- Influence of consanguinity? (Answer: 26% (p801).)
+
+
+---
+
+<a id='cleft_ch40_embryology'></a>
+## Embryology of the Face and Palate and the Theories of Cleft Formation
+**Category:** Orofacial Clefts | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- The face develops between the 4th and 8th weeks of gestation (OMS Reference, p801).
+- Median nasal processes coalesce in the 6th week and form premaxilla, philtrum, columella and primary palate (p801).
+- Palatine shelves appear in the 6th week and become horizontal and fuse in the 7th (p802).
+- Primary and secondary palate meet at the incisive foramen between the 7th and 10th weeks (p802).
+- No single theory of cleft formation is universally accepted (p803).
+
+> [!TIP]
+> **Clinical Pearl:** The incisive foramen is the border post: everything in front is primary palate, everything behind is secondary.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the development of the face and palate and explain how clefts are formed.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Development of the palate.
+2. **[Predicted]** Mesodermal migration theory.
+3. **[Predicted]** Fusion theory.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** When do the palatine shelves appear?
+2. **[Predicted]** What forms the philtrum?
+3. **[Predicted]** Who proposed the fusion theory?
+
+
+#### 2. Frontonasal Prominence and Nasal Placodes
+
+(`OMS Reference` [p801])
+
+- The face develops between the **4th and 8th weeks**; the midportion lies just in front of the forebrain, from the broad midline **frontonasal prominence**.
+- Thickened ectodermal **nasal placodes** arise on either side just above the stomodeum.
+- Mesoderm heaps up at their margins to form a horseshoe-shaped ridge open below, whose limbs become the **median (MNP) and lateral (LNP) nasal processes**.
+- The paired MNP merge with the frontonasal prominence to form most of the frontal process, and coalesce in the **6th week**. Their caudal prolongation forms the premaxilla, philtrum, columella, nares, lip, cartilaginous nasal septum and **primary palate**.
+- The LNP form the alar region of the nose.
+
+
+#### 3. Mandibular Arch and Maxillary Processes
+
+(`OMS Reference` [p801-p802])
+
+- The mandibular arch lies between the stomodeum and the first branchial groove; its free ends converge ventrally to complete the arch in the **6th week**. It gives the lower lip, mandible and (by paired lateral elevations) the anterior tongue.
+- **Maxillary processes (MXP):** paired masses of paraxial mesoderm budding off the mandibular arches; they enlarge ventrally, coalesce with the mesoderm of the globular process to form the upper lip, and give the cheek, maxilla, zygoma and secondary palate.
+
+
+#### 4. Development of the Secondary Palate
+
+(`OMS Reference` [p802])
+
+| Time | Event |
+|---|---|
+| 6th week | Two palatine shelves from the MXP appear, directed downward and obliquely beside the tongue |
+| 7th week | Shelves rise to a horizontal position above the tongue and fuse to form the secondary palate |
+| 7th to 10th week | Secondary palate fuses with the triangular primary palate, forming the **incisive foramen**; the nasal septum grows down to join the new palate |
+
+The secondary palate, from the maxillary process, makes up **90%** of the hard and soft palate.
+
+
+#### 5. What the Processes Form
+
+(`OMS Reference` [p802-p803])
+
+| Process | Derivatives |
+|---|---|
+| Medial nasal processes | Middle of the nose; philtrum; middle of premaxilla carrying four incisors; entire primary palate |
+| Lateral nasal processes | Alae of the nose |
+| 2 MXP + 2 MNP | Upper lip; cheek, maxilla, zygoma and secondary palate |
+
+The premaxillary segment is continuous with the nasal septum from the frontal prominence.
+
+
+#### 6. How the Cleft Forms
+
+(`OMS Reference` [p802])
+
+- In cleft lip and palate, contact and fusion between the MXP and MNP is **normal**.
+- The critical problem is **failure of the LNP to make contact with the MNP**.
+- The early MXP-MNP fusion stays intact at first but **ruptures later in 90%** of cases.
+- Clefts of the **secondary palate** are due to failure of the palatine shelves to fuse.
+
+
+#### 7. Theory 1: Fusion (Dursy-His)
+
+(`OMS Reference` [p803])
+
+- Failure of fusion of the facial processes (source date "1931, San Francisco", quoted as printed).
+- Explained the degrees of unilateral and bilateral clefts, rare midline clefts and **Simonart's band** in incomplete cleft lip.
+- **No longer in vogue:** "process" implies finger-like projections whose epithelial walls vanish on meeting; it has been shown that these are localised prominences, not processes.
+
+
+#### 8. Theory 2: Failure of Mesodermal Migration
+
+(`OMS Reference` [p803])
+
+- **Fleischmann** (Germany, 1910): "cleft palate is the arrest of the disappearance of the epithelial membrane, which remains intact, not penetrated by the adjacent mesoderm."
+- Endorsed by **Victor Veau (1935)** and supported by **Stark (1954)**.
+- As the cavities deepen, mesoderm penetrates and enlarges the prominences, turning a two-layered epithelial wall into prominences and grooves.
+- Where not enough mesoderm arrives, the groove persists; epithelial breakdown then turns it into a **cleft**.
+- No theory is universally accepted.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: frontal view of the embryonic face showing frontonasal prominence, median and lateral nasal processes, maxillary processes and mandibular arch, plus the Y-shaped junction of primary and secondary palate at the incisive foramen. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Fusion versus Mesodermal Migration Theory
+
+| Feature | Fusion theory | Mesodermal migration |
+| --- | --- | --- |
+| Authors | Dursy-His | Fleischmann, Veau, Stark |
+| Mechanism | Processes fail to fuse | Mesoderm fails to penetrate, epithelium breaks down |
+| Status | No longer in vogue | Not universally accepted |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** frontal view of the embryonic face showing frontonasal prominence, median and lateral nasal processes, maxillary processes and mandibular arch, plus the Y-shaped junction of primary and secondary palate at the incisive foramen.
+
+
+### High-Yield Viva Voce Pearls
+- Weeks of facial development? (Answer: 4th to 8th (OMS Reference [p801]).)
+- What forms the philtrum? (Answer: Median nasal processes (p801).)
+- What forms the ala? (Answer: Lateral nasal processes (p801).)
+- Origin of the maxillary process? (Answer: Paraxial mesoderm budding from the mandibular arch (p802).)
+- When do palatine shelves appear? (Answer: 6th week (p802).)
+- When do they become horizontal? (Answer: 7th week (p802).)
+- Junction of primary and secondary palate? (Answer: Incisive foramen (p802).)
+- Share of palate from the secondary palate? (Answer: 90% (p802).)
+- Critical defect in cleft lip? (Answer: LNP fails to contact MNP (p802).)
+- Cause of secondary palate cleft? (Answer: Palatine shelves fail to fuse (p802).)
+- How many incisors does the premaxilla carry? (Answer: Four (p803).)
+- Proponent of mesodermal migration in 1910? (Answer: Fleischmann (p803).)
+
+
+---
+
+<a id='cleft_ch40_classification_syndromes'></a>
+## Classification of Cleft Lip and Palate, and Associated Syndromes
+**Category:** Orofacial Clefts | **Standard:** 15-Mark Essay Model | **Reading Time:** 15 min read
+
+### High-Yield Key Points
+- Basic description: location (lip, alveolus, palate), completeness, and unilateral or bilateral (OMS Reference, p803).
+- Primary palate ends at the incisive foramen; secondary palate runs from it to the uvula (p804).
+- Davis and Ritchie (1922), Veau (1931), Rome 1967, Kernahan's striped Y and Elsahy's modification (p804-p806).
+- Submucous triad: bifid uvula, notched posterior hard palate, muscular diastasis of the velum (p804).
+- Van der Woude's syndrome is the commonest syndrome with CLP (p806).
+
+> [!TIP]
+> **Clinical Pearl:** A bifid uvula is a warning flag: feel for the posterior nasal spine before anyone removes the adenoids.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Classify cleft lip and palate.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Kernahan's striped Y classification.
+2. **[Predicted]** Veau's classification.
+3. **[Predicted]** Submucous cleft palate.
+4. **[Predicted]** Simonart's band.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Name the syndrome with lip pits.
+2. **[Predicted]** What is the landmark of the Rome classification?
+3. **[Predicted]** Veau group III?
+
+
+#### 2. Basic Description
+
+(`OMS Reference` [p803])
+
+- **Location:** lip, alveolus, palate.
+- **Completeness:** complete, incomplete or microform.
+- **Extent:** unilateral or bilateral.
+
+
+#### 3. Spectrum of Cleft Lip
+
+(`OMS Reference` [p803-p804])
+
+| Type | Features |
+|---|---|
+| Microform | Groove or furrow along the lip, vermilion notch, imperfect white roll, variable vertical shortening; nasal deformity may be seen |
+| Unilateral incomplete | Vertical cleft with intact nasal seal or **Simonart band** |
+| Unilateral complete | Disruption of lip, nostril sill and alveolus (complete primary palate) |
+| Complete bilateral | Protruding premaxilla on a vomerine stem, with or without rotation and angulation; lateral palatal shelves collapse to the midline |
+| Incomplete bilateral | Near normal nose, normal premaxilla, Simonart bands across the nasal floors; only the lip is cleft |
+
+**Simonart band** connects the alar base to the footplates of the lower lateral cartilages of the nose.
+
+
+#### 4. Spectrum of Cleft Palate and Submucous Cleft
+
+(`OMS Reference` [p804])
+
+- **Primary palate:** lip, alveolus and anterior palate up to the incisive foramen.
+- **Secondary palate:** hard and soft palate from the incisive foramen to the uvula.
+- **Isolated cleft palate** may be part of **Pierre Robin syndrome** (wide horseshoe cleft).
+- **Submucous cleft:** midline deficiency or lack of muscle; the posterior nasal spine is almost always missing. **Triad** in some: bifid uvula, notched posterior hard palate, muscular diastasis of the velum.
+- Speech problems are common, otherwise it may be asymptomatic; **15%** may develop velopharyngeal insufficiency.
+- Bifid uvula can occur without a submucous cleft.
+
+
+#### 5. Davis and Ritchie, and Veau
+
+(`OMS Reference` [p804-p805])
+
+**Davis and Ritchie (1922), anatomical**
+
+- Group I: prealveolar clefts (unilateral, bilateral, median).
+- Group II: postalveolar clefts.
+- Group III: complete alveolar clefts (unilateral, bilateral, median).
+
+**Veau (1931)**
+
+- Group I: cleft of the soft palate only.
+- Group II: cleft of hard and soft palate.
+- Group III: complete unilateral cleft, from uvula to incisive foramen, then deviating to one side through the alveolus.
+- Group IV: complete bilateral alveolar cleft.
+
+
+#### 6. Internationally Approved Classification (Rome 1967), Table 40.2
+
+(`OMS Reference` [p805-p806])
+
+Based on embryology, landmark the **incisive foramen**. First advocated by Fogh-Andersen (1942), confirmed by Kernahan and Stark (1958), later put forward by V Spina (1972) and others.
+
+| Group | Parts | Description |
+|---|---|---|
+| I: anterior (primary) palate | Lip, alveolus | Unilateral or bilateral; right or left, total or partial |
+| II: anterior and posterior (primary and secondary) palate | Lip, alveolus, hard palate | Lip and alveolus unilateral or bilateral; right or left, total or partial |
+| III: posterior (secondary) palate | Hard palate (right or left), soft palate | |
+| IV: rare facial clefts | | |
+
+**Rare facial clefts illustrated (Fig. 40.8A legend):** median mandibular cleft; proboscis (double) nose with unilateral cleft lip; coloboma of the eye with lateral facial cleft; oro-ocular cleft; oronaso-ocular cleft; lip pits.
+
+
+#### 7. Kernahan's Striped Y
+
+(`OMS Reference` [p805])
+
+Clefts are charted on a Y, which makes recording easy in a cleft clinic.
+
+| Block | Structure |
+|---|---|
+| 1 and 4 | Lip (right, left) |
+| 2 and 5 | Alveolus |
+| 3 and 6 | Hard palate from alveolus back to the incisive foramen |
+| 7 and 8 | Hard palate behind the incisive foramen |
+| 9 | Soft palate |
+
+
+#### 8. Millard's and Elsahy's Modifications
+
+(`OMS Reference` [p805])
+
+- **Millard** added two triangles to the Y, numbered **1 and 5**, for the nasal floor and renumbered the rest.
+- **Elsahy** further double-lined blocks **9 and 10** (hard palate), used **arrows** for the direction of deflection in complete clefts, added circle **12** under the stem for the **pharynx** with a dotted line for **velopharyngeal competence**, and circle **13** for the **premaxilla**, with a dotted arrowed line for its protrusion.
+
+
+#### 9. Syndromes with Cleft Lip and Palate
+
+(`OMS Reference` [p806])
+
+- Down's syndrome.
+- Waardenburg's syndrome.
+- **Van der Woude's syndrome:** the most common syndrome associated with CLP, with or without lower lip pits or blind sinuses.
+- Marfan's syndrome (printed "Marphan's").
+- Edward's syndrome.
+- Stickler's syndrome.
+- Craniofacial digital syndrome.
+- Treacher Collins syndrome.
+- Pierre Robin syndrome.
+- Klippel-Feil syndrome.
+- Crouzon's craniofacial dysostosis.
+- Apert's syndrome, Gorlin's syndrome and many more.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: Kernahan's striped Y with blocks 1 to 9 and the incisive foramen, labelled for lip, alveolus, hard palate and soft palate. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Veau versus Davis and Ritchie
+
+| Feature | Davis and Ritchie 1922 | Veau 1931 |
+| --- | --- | --- |
+| Basis | Alveolus as landmark | Extent of palatal cleft |
+| Groups | 3 | 4 |
+| Soft palate only | Within postalveolar group II | Group I |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Kernahan's striped Y with blocks 1 to 9 and the incisive foramen, labelled for lip, alveolus, hard palate and soft palate.
+
+
+### High-Yield Viva Voce Pearls
+- Define microform cleft lip. (Answer: A furrow along the lip with vermilion notch and imperfect white roll (OMS Reference [p803]).)
+- What is Simonart band? (Answer: A soft tissue bridge from alar base to the footplates of the lower lateral cartilages (p804).)
+- Posterior limit of the primary palate? (Answer: Incisive foramen (p804).)
+- Submucous triad? (Answer: Bifid uvula, notched hard palate, muscular diastasis of the velum (p804).)
+- Share with submucous cleft developing VPI? (Answer: 15% (p804).)
+- Veau group I? (Answer: Cleft of the soft palate only (p804).)
+- Veau group IV? (Answer: Complete bilateral alveolar cleft (p805).)
+- Landmark of the Rome classification? (Answer: Incisive foramen (p805).)
+- Blocks 1 and 4 of the striped Y? (Answer: Lip (p805).)
+- Block 9? (Answer: Soft palate (p805).)
+- Who added nasal floor triangles? (Answer: Millard (p805).)
+- What does Elsahy's circle 13 show? (Answer: Premaxilla and its protrusion (p805).)
+- Commonest syndrome with CLP? (Answer: Van der Woude's (p806).)
+
+
+---
+
+<a id='cleft_ch40_problems_feeding_speech'></a>
+## Problems of the Cleft Child: Deformity, Hearing, Teeth, Feeding and Speech
+**Category:** Orofacial Clefts | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- Loss of the orbicularis oris sphincter makes the cleft segments deviate (OMS Reference, p806-p807).
+- Recurrent otitis media and hearing loss in 22-88% of patients (p807).
+- The cleft usually runs between the lateral incisor and canine (p807).
+- Sucking fails for want of negative pressure; spoon feeding upright is preferred (p807).
+- Hypernasality is from velopharyngeal incompetence; consonants p, b, t, d, k and g suffer most (p807-p808).
+
+> [!TIP]
+> **Clinical Pearl:** The baby can swallow perfectly well; it is sucking that fails.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss the problems faced by a child with cleft lip and palate and their management.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Feeding a cleft child.
+2. **[Predicted]** Speech problems in cleft palate.
+3. **[Predicted]** Dental problems in cleft patients.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Why do cleft children get ear infections?
+2. **[Predicted]** Which teeth border the cleft?
+3. **[Predicted]** What is VPI?
+
+
+#### 2. Associated Deformities of Lip and Nose
+
+(`OMS Reference` [p806-p807])
+
+- Loss of the **orbicularis oris** complex: the developing parts of the maxilla deviate and accentuate the alveolar cleft.
+- All significant cleft lips have a **nostril defect**, from mild asymmetry to absent nasal floor with gross deformity of cartilage and septum.
+
+| Unilateral | Bilateral |
+|---|---|
+| Ala on the cleft side hypoplastic, flared and lower | Premaxilla and prolabium project forwards |
+| Columella pulled to the non-cleft side | Columella extremely short |
+| Vertical and horizontal maxillary hypoplasia on the cleft side | Lack of bony support to the nasal base |
+| Premaxilla and prolabium deviated away from the cleft | |
+
+- Midline and lateral structures grow with different dynamics.
+- Cleft palate may be associated with marked mandibular underdevelopment. **Pierre Robin:** cleft palate with **micrognathia and glossoptosis**; the tongue falls into the oropharynx and obstructs the newborn's airway.
+
+
+#### 3. Velopharyngeal Mechanism and Hearing
+
+(`OMS Reference` [p807])
+
+- The hard palate partitions mouth and nose; the soft palate works with the pharynx as a valve, the **velopharyngeal mechanism**, which in speech directs the air stream out through the mouth.
+- Without it speech is **hypernasal** and swallowing impaired.
+- **Levator and tensor** muscles also open the auditory tube; when this fails, middle ear infections follow. Lymphoid hyperplasia over the tubal opening adds to the hazard.
+- **Recurrent otitis media and hearing loss: 22-88%.**
+- Maxillary growth is affected, giving functional and aesthetic impairment and malocclusion.
+
+
+#### 4. Dental Problems
+
+(`OMS Reference` [p807])
+
+- Alveolar cleft disturbs primary and permanent teeth and the jaw: missing or supernumerary teeth, crowding, displacement.
+- The cleft usually extends between the **lateral incisor and canine**.
+- Teeth may be malformed or hypomineralised and can erupt at the cleft margin.
+- Hypoplastic maxilla gives **pseudoprognathism** (relative prognathism of the mandible).
+- **Early palatal closure** causes scar contraction and may severely restrict maxillary growth in all three planes, with a constricted arch and narrow vault.
+
+
+#### 5. Feeding
+
+(`OMS Reference` [p807])
+
+- Parents often blame poor nutrition on the cleft; this is a fallacy, since the child can be fed with training of the mother.
+- Babies **swallow normally** if fed towards the hypopharynx while upright.
+- Breast or bottle sucking is difficult (no negative pressure); **special nipples** with elongated, larger openings reach the hypopharynx. Avoid aspiration and regurgitation.
+- **Spoon feeding is preferred** and more hygienic; expressed breast milk can be spoon fed.
+- **Burp frequently:** air swallowed through the large velopharyngeal port makes the child feel full early.
+- Wean to spoon feeds **at least a week before** surgery.
+
+
+#### 6. Speech Problems
+
+(`OMS Reference` [p807-p808])
+
+- **80%** of CLP children are non-syndromic; if the palate is repaired by **18 months**, reasonably good speech can be expected without intervention.
+- **Hypernasality** is due to **velopharyngeal incompetence (VPI)**.
+- Most common problem: retardation of consonant sounds (**p, b, t, d, k, g**).
+- Hypernasality may persist after correction; dental malformation and abnormal tongue position add articulation errors; hearing loss aggravates them.
+- Treat early; several years of speech therapy may be needed.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: chain from cleft palate to failed velopharyngeal closure and failed tube opening, leading to nasal speech, poor sucking and otitis media. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Unilateral versus Bilateral Deformity
+
+| Feature | Unilateral | Bilateral |
+| --- | --- | --- |
+| Columella | Pulled to non-cleft side | Extremely short |
+| Premaxilla | Deviated from the cleft | Projects forwards |
+| Nose | Flared low ala on cleft side | No bony support at the base |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** chain from cleft palate to failed velopharyngeal closure and failed tube opening, leading to nasal speech, poor sucking and otitis media.
+
+
+### High-Yield Viva Voce Pearls
+- Muscle complex lost in cleft lip? (Answer: Orbicularis oris (OMS Reference [p806]).)
+- Columella in unilateral cleft? (Answer: Pulled towards the non-cleft side (p807).)
+- Features of Pierre Robin? (Answer: Cleft palate, micrognathia, glossoptosis (p807).)
+- Frequency of otitis media and hearing loss? (Answer: 22 to 88% (p807).)
+- Muscles that open the auditory tube? (Answer: Levator and tensor palatini (p807).)
+- Teeth bordering the cleft? (Answer: Lateral incisor and canine (p807).)
+- Why pseudoprognathism? (Answer: Hypoplastic maxilla (p807).)
+- Why can the child not suck? (Answer: No negative intraoral pressure (p807).)
+- Preferred feeding method? (Answer: Spoon feeding, upright (p807).)
+- Why burp often? (Answer: Swallowed air fills the stomach early (p807).)
+- When to wean before surgery? (Answer: At least one week before (p807).)
+- Cause of hypernasality? (Answer: Velopharyngeal incompetence (p808).)
+- Consonants affected? (Answer: p, b, t, d, k, g (p808).)
+
+
+---
+
+<a id='cleft_ch40_management_protocol'></a>
+## Management Protocol of the Cleft Patient: Team, Timing by Age and by Dentition
+**Category:** Orofacial Clefts | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- Aims: acceptable facial aesthetics, intelligible speech and a functional, aesthetic dentition (OMS Reference, p808).
+- Cleft lip can be diagnosed by ultrasound after 16 weeks of pregnancy (p808).
+- Lip repair 10-12 weeks (3-6 months in India); palate repair before 6-12 months (p808).
+- Alveolar bone graft before eruption of the permanent dentition; orthognathic surgery after growth ends (p809).
+- Final nose and lip revision after 21 years (p809).
+
+> [!TIP]
+> **Clinical Pearl:** One surgeon cannot do it: the cleft team runs from before birth to after twenty-one.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Outline the protocol for management of a child born with cleft lip and palate from birth to adulthood.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Cleft team.
+2. **[Predicted]** Timing of cleft surgeries.
+3. **[Predicted]** Aims of cleft management.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** When is the palate repaired?
+2. **[Predicted]** When is rhinoplasty finalised?
+3. **[Predicted]** What are pressure equalisation tubes for?
+
+
+#### 2. Aims and Objectives
+
+(`OMS Reference` [p808])
+
+- Correct the birth defect surgically for acceptable facial aesthetics.
+- Permit intelligible speech.
+- Correct the dentition for normal function and aesthetics.
+
+
+#### 3. The Multidisciplinary Team
+
+(`OMS Reference` [p808])
+
+Geneticists; craniofacial, plastic, and oral and maxillofacial surgeons; ENT surgeons; anaesthesiologist; neurosurgeons; ophthalmologists; paediatrician; speech therapist and speech-language pathologist; child psychiatrist or psychologist; orthodontist; prosthodontist; paediatric dentist; periodontist.
+
+Allied workers: trained nurses, audiologist, prosthetic laboratory technician, social workers, NGO workers.
+
+
+#### 4. Protocol by Chronological Age (Table 40.3)
+
+(`OMS Reference` [p808])
+
+| Timing | Procedure |
+|---|---|
+| After 16 weeks of pregnancy | Ultrasound diagnosis of cleft lip |
+| Prenatal | Discussion with craniofacial surgeon, geneticist, dysmorphologist |
+| Neonatal, immediately after birth | Paediatric consultation, counselling, feeding instructions; geneticist decides isolated or syndromic; life expectancy and diagnostic tests |
+| First few weeks | Team evaluation including hearing testing |
+| 0-3 months | Presurgical orthopaedics with nasoalveolar moulding (NAM); primary lip repair at 10-12 weeks (3-6 months in India) and tip rhinoplasty |
+| Before 6-12 months | Team evaluation; primary cleft palate repair with intravelar veloplasty; pressure equalisation tubes (bilateral myringotomy and tubes) for hearing impairment |
+| 3 months after palate repair | Speech and language assessment |
+| 3-6 years | Medical and behavioural review; speech therapy; middle ear treatment; fistula repair; soft palate lengthening; psychological evaluation |
+| 5-7 years | Lip and nose revision if needed; secondary rhinoplasty; pharyngeal surgery |
+
+
+#### 5. Protocol by Dentofacial Development (Table 40.4)
+
+(`OMS Reference` [p809])
+
+| Timing | Procedure |
+|---|---|
+| Before lip repair | Presurgical infant dentofacial orthopaedics: strapping or NAM appliance |
+| Primary dentition | Orthodontic maxillary expansion |
+| Mixed dentition | Orthodontic maxillary expansion and protraction |
+| Before eruption of permanent dentition | Prealveolar bone grafting |
+| Permanent dentition | Orthodontic alignment of the arches |
+| Complete eruption | Full orthodontic phase II alignment |
+| End of dentofacial growth | Orthognathic surgery or distraction osteogenesis for maxillary advancement if required |
+| After orthognathic surgery or distraction | Postsurgical detailing of occlusion |
+| After orthodontics | Implants, fixed bridge and other replacement of missing teeth |
+| After complete dental rehabilitation | Final nose and lip revision (rhinoplasty), after **21 years** |
+
+
+#### Must-Draw Diagram
+
+Draw in exam: timeline from prenatal ultrasound through NAM, lip repair, palate repair, speech therapy, bone graft, orthodontics, orthognathic surgery and final rhinoplasty. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Lip Repair versus Palate Repair Timing
+
+| Feature | Lip | Palate |
+| --- | --- | --- |
+| Age | 10-12 weeks (3-6 months in India) | Before 6-12 months |
+| Added procedure | Tip rhinoplasty | Intravelar veloplasty, ear tubes |
+| Follow up | Revision at 5-7 years | Speech review 3 months later |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** timeline from prenatal ultrasound through NAM, lip repair, palate repair, speech therapy, bone graft, orthodontics, orthognathic surgery and final rhinoplasty.
+
+
+### High-Yield Viva Voce Pearls
+- Three aims of cleft care? (Answer: Aesthetics, intelligible speech, functional dentition (OMS Reference [p808]).)
+- Earliest diagnosis? (Answer: Ultrasound after 16 weeks of pregnancy (p808).)
+- When is NAM done? (Answer: 0 to 3 months, before lip repair (p808).)
+- Lip repair age? (Answer: 10 to 12 weeks; 3 to 6 months in India (p808).)
+- Palate repair age? (Answer: Before 6 to 12 months (p808).)
+- Why ear tubes? (Answer: Hearing impairment; bilateral myringotomy and tubes (p808).)
+- Speech review after palate repair? (Answer: At 3 months (p808).)
+- Fistula repair and speech therapy age? (Answer: 3 to 6 years (p808).)
+- Secondary rhinoplasty age? (Answer: 5 to 7 years (p808).)
+- Primary dentition treatment? (Answer: Orthodontic maxillary expansion (p809).)
+- When orthognathic surgery? (Answer: At the end of dentofacial growth (p809).)
+- Final rhinoplasty? (Answer: After 21 years (p809).)
+
+
+---
+
+<a id='cleft_ch40_nam'></a>
+## Presurgical Nasoalveolar Moulding (NAM)
+**Category:** Orofacial Clefts | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- NAM protocol introduced by Grayson et al. in 1993 (OMS Reference, p809).
+- It moulds nasal cartilages and alveolar segments and lengthens the columella (p809).
+- First 2-3 months are ideal: maternal oestrogen keeps hyaluronic acid high and cartilage plastic (p809).
+- Bilateral CLP: columella 0-2 mm at birth becomes 4-7 mm (normal 3.2 mm) (p809).
+- The appliance is modified every week; bilateral cases are done in two stages (p810).
+
+> [!TIP]
+> **Clinical Pearl:** Mould while the cartilage is still soft: the window closes after about three months.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe presurgical nasoalveolar moulding: principle, aims, technique and advantages.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** NAM appliance.
+2. **[Predicted]** Presurgical infant orthopaedics.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Who introduced NAM?
+2. **[Predicted]** Why is the neonatal cartilage mouldable?
+3. **[Predicted]** What do nasal stents do?
+
+
+#### 2. Definition and Principle
+
+(`OMS Reference` [p809])
+
+> "Presurgical nasoalveolar molding protocol (NAM) was introduced by Grayson et al. in 1993. NAM is basically used to carry out active molding and repositioning of the nasal cartilages and alveolar processes and also lengthening of the deficient columella."
+
+- Nasal changes come from **nasal stents** rising from the labial vestibular flange of the intraoral plate.
+- Neonatal cartilage is very plastic and little elastic because of high **hyaluronic acid**, a component of the proteoglycan matrix.
+- Hyaluronic acid rises with oestrogen; maternal oestrogen is highest just after birth, so the **first 2-3 months** are ideal for moulding.
+
+
+#### 3. Aims and Advantages: Unilateral CLP
+
+(`OMS Reference` [p809])
+
+**Aims:** align and approximate the alveolar segments; correct the malpositioned nasal cartilages and alar base on the affected side; normalise the philtrum and columella in a controlled way.
+
+**Advantages**
+
+- Less tension on the incision line and less scar.
+- Control of alveolar contact.
+- Natural curvature of the alar rim.
+- Most important, **less surgical dissection**.
+
+
+#### 4. Aims and Advantages: Bilateral CLP
+
+(`OMS Reference` [p809])
+
+**Aims:** lengthen the columella, elongate the prolabium, move the nasal cartilages towards the tip and align the alveolar segments including the premaxilla.
+
+**Advantages and mechanics**
+
+- Stents advance the lateral alar cartilages into the tip and stretch the columellar skin.
+- Columella **0-2 mm** at birth increases to **4-7 mm** (normal at this age **3.2 mm**). **Overcorrection** offsets postsurgical relapse.
+- A **horizontal prolabial band** joining the two stents stabilises the columellar base and is the fulcrum: stents push the columella envelope up while labial tapes pull the prolabium down.
+- The elongated tissue allows the surgeon to create nasal projection and central lip length.
+
+
+#### 5. Technique
+
+(`OMS Reference` [p809-p810])
+
+1. Immediately after birth take an impression of the defect in a custom acrylic tray with an **elastomeric** material.
+2. Make a conventional moulding plate in **clear resin**.
+3. Seat it in the defect so that it compresses lips and alveolus; secure with **adhesive tapes** to the cheeks, and tape or band the right and left lip segments together.
+4. Modify **every week** as the alveolar segments mould and approximate.
+5. Add **soft denture liner** where alveolar moulding is wanted, after selective grinding.
+6. Adjust the mesiolateral position of the nasal stents as they lift the nasal tip.
+
+**Bilateral cases, staged**
+
+- Stage 1: reposition the everted premaxilla between the lateral segments with sequential plate modifications and elastic bands to the cheeks.
+- Stage 2: once the segments are approximated, build nasal stents from the anterior rim of the plate into the nostrils to support the dome and shape the alar cartilages.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: intraoral moulding plate with nasal stent rising from the labial flange and retention tapes to the cheeks. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### NAM in Unilateral versus Bilateral CLP
+
+| Feature | Unilateral | Bilateral |
+| --- | --- | --- |
+| Main aim | Align segments, correct alar base | Lengthen columella, place premaxilla |
+| Stents | Affected side | Two, joined by a prolabial band |
+| Stages | Single | Premaxilla first, then nasal stents |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** intraoral moulding plate with nasal stent rising from the labial flange and retention tapes to the cheeks.
+
+
+### High-Yield Viva Voce Pearls
+- Full form of NAM? (Answer: Presurgical nasoalveolar moulding (OMS Reference [p809]).)
+- Who and when? (Answer: Grayson et al., 1993 (p809).)
+- Where do the nasal stents arise? (Answer: Labial vestibular flange of the intraoral plate (p809).)
+- Molecule that makes neonatal cartilage plastic? (Answer: Hyaluronic acid (p809).)
+- Hormone responsible? (Answer: Maternal oestrogen (p809).)
+- Ideal period? (Answer: First 2 to 3 months (p809).)
+- Columella length at birth in bilateral CLP? (Answer: 0 to 2 mm (p809).)
+- After NAM? (Answer: 4 to 7 mm; normal 3.2 mm (p809).)
+- Why overcorrect? (Answer: To compensate relapse (p809).)
+- Impression material? (Answer: Elastomeric, in a custom acrylic tray (p809).)
+- Review interval? (Answer: Weekly (p810).)
+- Material added for alveolar moulding? (Answer: Soft denture liner (p810).)
+
+
+---
+
+<a id='cleft_ch40_alveolar_graft_orthodontics'></a>
+## Alveolar Bone Grafting and Orthodontics in Cleft Lip and Palate
+**Category:** Orofacial Clefts | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- 75% of CLP patients have an anterior alveolar bone defect (OMS Reference, p810).
+- Primary grafting before 3 years restricts maxillary growth (p810).
+- Secondary graft at 9-12 years, canine root one third to half formed (p810).
+- Source: iliac crest corticocancellous or cancellous graft (p812, p821).
+- Expansion finished 6 months before grafting; orthodontics resumes 6 weeks after (p810, p812).
+
+> [!TIP]
+> **Clinical Pearl:** Graft just before the canine erupts so the tooth walks through new bone and keeps it alive.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss alveolar bone grafting in cleft lip and palate: aims, timing and surgical protocol.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Secondary alveolar bone graft.
+2. **[Predicted]** Orthodontics in cleft patients.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Ideal age for grafting?
+2. **[Predicted]** Which tooth decides timing?
+3. **[Predicted]** Donor site?
+
+
+#### 2. Why Graft
+
+(`OMS Reference` [p810])
+
+- **75%** of CLP patients have an anterior alveolar bone defect, which affects tooth development and lets the alveolar segments collapse.
+- Reconstruction is needed for eruption of adjacent teeth, orthodontic and prosthodontic rehabilitation, and closure of symptomatic **oronasal fistulae**.
+- Earlier **primary grafting before 3 years** restricted maxillary growth and left deficient alveolar form with unerupted or unsupported teeth.
+
+
+#### 3. Advantages
+
+(`OMS Reference` [p810])
+
+- Bony support for teeth near the cleft; helps eruption and later orthodontics.
+- Uniform dental arch and ridge with good lip support.
+- Closes the oronasal fistula: less regurgitation and infection, better speech.
+- Better facial aesthetics: supports the nose and lifts the nostril on the cleft side for nasal and labial symmetry.
+- Stabilises and partly repositions the premaxilla in bilateral clefts; less maxillary collapse; less need for orthognathic surgery.
+- Bone volume for the **canine** to erupt through and for **implants**; preserves the lateral incisor.
+
+
+#### 4. Timing
+
+(`OMS Reference` [p810, p821])
+
+- Highly variable; currently **9 to 12 years**, when the permanent canine is at the height of eruption, high in the alveolus, with **one third to half** of its root formed `[p810]`.
+- Most centres favour grafting in the mixed dentition, **9 to 11 years** `[p821]`: sagittal and transverse growth of the anterior maxilla is complete by 8 years, the lateral incisor erupts at 7-8 years and the canine by 11-12 years.
+
+
+#### 5. Surgical Protocol
+
+(`OMS Reference` [p810-p812, p821])
+
+**Before surgery**
+
+1. Complete maxillary expansion, if needed, **6 months** before grafting.
+2. Adjust the roots of teeth next to the cleft away from it, keeping some bone round them.
+3. Do **not** correct large rotations of anterior teeth first (fenestration and dehiscence).
+4. Extract primary and supernumerary teeth beside the cleft at least **6 weeks** before.
+5. **Chlorhexidine gel** at the cleft site 3-4 times a day for **2 days** before.
+
+**Surgery:** corticocancellous graft from the **iliac crest**; attached gingiva is used as flaps over the gap filled with cancellous bone `[p821]`.
+
+**After surgery:** radiographic review at **15 days, 1 month and 3 months**; orthodontics resumes **6 weeks** later; alignment is started and expansion retained for **6-12 months**.
+
+
+#### 6. Closure of the Alveolar Gap in Infancy
+
+(`OMS Reference` [p819-p821])
+
+- The alveolar gap is usually closed by a single **nasal layer**; the buccal side is left raw to granulate.
+- **Skoog** used a mucoperiosteal flap over the raw surface and showed radiologically bony fusion and growth of the tooth in the segment.
+- Anterior palate is usually repaired with the lip. Closing the alveolar cleft stabilises the arch and closes the oronasal fistula.
+- In infancy a mucosal or Skoog flap works; later a **bone graft** is required, giving better periodontal support.
+
+
+#### 7. Orthodontics in Cleft Lip and Palate
+
+(`OMS Reference` [p821])
+
+- The common feature is a **constricted, distorted maxillary arch**, worse with more severe clefts.
+- After lip surgery the cleft segment moves medially by moulding and the arch collapses further; maxillary underdevelopment on the affected side adds to the malocclusion.
+- Start orthodontics in the **mixed dentition** and continue through the permanent dentition.
+- Teeth next to the cleft are malposed, often severely rotated and poorly calcified; extract unwanted or supernumerary teeth.
+- Remaining maxillomandibular discrepancy may need **maxillary advancement**, with or without mandibular pushback and genioplasty.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: occlusal view of a unilateral alveolar cleft with the graft between lateral incisor and canine, the unerupted canine above it. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Primary versus Secondary Alveolar Grafting
+
+| Feature | Primary | Secondary |
+| --- | --- | --- |
+| Age | Before 3 years | 9-12 years |
+| Effect on growth | Restricts maxilla | Growth largely complete |
+| Status | Abandoned for adverse effects | Current protocol |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** occlusal view of a unilateral alveolar cleft with the graft between lateral incisor and canine, the unerupted canine above it.
+
+
+### High-Yield Viva Voce Pearls
+- Share with an alveolar defect? (Answer: 75% (OMS Reference [p810]).)
+- Problem of primary grafting? (Answer: Restricts maxillary growth (p810).)
+- Ideal age? (Answer: 9 to 12 years (p810).)
+- Canine root development at grafting? (Answer: One third to one half (p810).)
+- Donor site? (Answer: Iliac crest (p812).)
+- When is expansion completed? (Answer: 6 months before grafting (p810).)
+- When are teeth near the cleft extracted? (Answer: At least 6 weeks before (p811).)
+- Why not derotate anterior teeth first? (Answer: Fenestration and dehiscence (p811).)
+- Antiseptic before surgery? (Answer: Chlorhexidine gel 3 to 4 times a day for 2 days (p811-p812).)
+- Radiographic review? (Answer: 15 days, 1 month, 3 months (p812).)
+- Orthodontics resumes after? (Answer: 6 weeks (p812).)
+- Retention of expansion? (Answer: 6 to 12 months (p812).)
+- Who used a mucoperiosteal flap on the alveolus? (Answer: Skoog (p820).)
+
+
+---
+
+<a id='cleft_ch40_unilateral_lip_repair'></a>
+## Unilateral Cleft Lip Repair: Millard's Rotation Advancement
+**Category:** Orofacial Clefts | **Standard:** 15-Mark Essay Model | **Reading Time:** 16 min read
+
+### High-Yield Key Points
+- Millard's rule of 10: 10 weeks of age, 10 g of haemoglobin, 10 pounds of weight (OMS Reference, p812).
+- Millard (1955): downward rotation of the medial segment and advancement of a lateral flap, preserving Cupid's bow and philtral dimple (p813).
+- Flap C lengthens the columella on the cleft side (p814).
+- Three-layer closure of skin, muscle and mucosa; rebuilding orbicularis oris is the critical step (p813).
+- Arm restraints for 2 weeks; sutures out at 5-7 days (p815).
+
+> [!TIP]
+> **Clinical Pearl:** Rotate the medial side down until the two Cupid's bow peaks are level, then advance the lateral flap into the gap.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the repair of a unilateral cleft lip by Millard's rotation advancement technique.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Millard's rule of 10.
+2. **[Predicted]** Rotation advancement flap.
+3. **[Predicted]** Primary nasal correction.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What does flap C do?
+2. **[Predicted]** What is a backcut?
+3. **[Predicted]** Suture used on the skin?
+
+
+#### 2. Timing
+
+(`OMS Reference` [p812])
+
+- From the first **48 hours** to **6 months**, by the surgeon's judgment.
+- Most follow **Millard's rule of 10:** 10 weeks, haemoglobin 10 g, weight 10 pounds.
+- Trend towards earlier repair; a few centres repair at **5-7 days**. Where neonatal postoperative care is less than ideal, as in India, apply the rule of safety.
+
+
+#### 3. Preoperative Evaluation
+
+(`OMS Reference` [p812])
+
+Paediatric and ENT check, looking for:
+
+- Upper respiratory tract infection.
+- Ear infection.
+- Malnutrition.
+- Anaemia.
+- Other congenital anomalies, especially cardiac.
+- Milestones.
+- Mental status.
+
+Parental counselling is very important.
+
+
+#### 4. Anaesthesia, Position, Marking and Infiltration
+
+(`OMS Reference` [p813])
+
+1. General anaesthesia; **Oxford tube** preferred, stitched to the middle of the lower lip to prevent distortion.
+2. Head on a rubber ring; drape.
+3. Mark with surgical ink on a sterile toothpick; **tattoo** the landmarks with a **26 gauge** needle.
+4. Infiltrate lip, ala and cheek with **1:100,000 saline-adrenaline** (printed "1 cc or 5-10 mg per kg body weight can safely be injected"; the dose sentence is unclear in the source, so confirm before quoting). Wait **5 minutes**.
+5. Magnifying loupes **1.5-2.5 times**.
+6. Skin incision with a **no. 15 blade**, completed through muscle and mucosa.
+
+
+#### 5. Principle and Markings
+
+(`OMS Reference` [p812-p814])
+
+- Millard (1955): **advance a lateral flap** into the upper part of the lip with **downward rotation of the medial segment**; preserves **Cupid's bow and philtral dimple**, places the tension of closure under the alar base, reduces nasal flare and moulds the alveolus.
+- Points **2, 1, 3** mark Cupid's bow. Incision **3 to 4** allows downward rotation. The distance 3-4 should equal **3'-4'**. Incision **3'-4'** creates the advancement flap; **4'-5'** mobilises it into the rotation gap.
+- The difference in height of the two Cupid's bow peaks on the medial element is exactly the distance the higher peak must be lowered, and the width the interdigitating flap must measure.
+- As printed: "The difference in the vertical height of 2 and 3 = amount of release necessary from incision 3-5 + x = width of the point of flap 8-9 = 10, necessary to fill the rotation gap."
+- The incision may pass well beyond the midbase of the columella, and further to the normal side if needed.
+
+
+#### 6. Flap C, Backcut and Muscle
+
+(`OMS Reference` [p813-p814])
+
+- Rotation incision gives **flap C**, cut free from the lip base on the columella and freed from the membranous septum, to advance the columella, lengthen it and reduce the backcut defect.
+- A **backcut** gives adequate closure without an oblique scar or abnormal lengthening; a standard feature of all cleft lip repairs.
+- **Realign the vertically attached muscle fibres** from oblique to horizontal so their ends meet the lateral muscle.
+- Do not widely undermine muscle on the non-cleft side (destroys philtral dimple and column). Free muscle from skin and mucosa along the edge for three-layer suturing.
+- The most critical step is **reconstructing orbicularis oris** as a continuous sphincter. Three layers: skin, muscle, mucosa, after excising hypoplastic margin tissue.
+
+
+#### 7. Primary Nasal Correction
+
+(`OMS Reference` [p814])
+
+- Controversial for fear of disturbing growth, but releasing the underdeveloped alar cartilage and rotating the ala medially, upward and inward restores anatomy and allows more normal growth.
+- Flap C into the short side of the columella adds length and contour; its lateral side still forms part of the nostril sill.
+- Free the nasal and lip attachments from the maxilla on the cleft side, radically in wide complete clefts.
+- Upper labial sulcus incision each side with wide undermining and medial mucosal advancement lets the elements meet without tension with a good sulcus.
+
+
+#### 8. Suturing Sequence
+
+(`OMS Reference` [p814-p815])
+
+1. Advance flap C into the columella and fix with **6/0 ethilon** skin sutures.
+2. Suture vermilion parings with **4/0 catgut or vicryl** to line the sulcus over the raw alveolus.
+3. Advance both lip elements by suturing their upper lining edges to the maxillary mucosa.
+4. **Key stitch:** advancement flap into the depth of the rotation backcut.
+5. Suture muscles across the cleft without tension so that skin edges come together on their own.
+6. Trim and close skin with **6/0 ethilon**; a small **Z** at the mucocutaneous junction prevents peaking.
+
+
+#### 9. Aftercare
+
+(`OMS Reference` [p815])
+
+- Clean the suture line with dilute hydrogen peroxide; antibiotic ointment.
+- Sutures out at **5-7 days**; then taping and silicone scar gel.
+- **Logan's bow** may protect the lip (the author has never used it).
+- **Arm restraints or elbow splints for 2 weeks.**
+- Spoon feeds of formula or breast milk for **5-7 days**, then a wati or glass.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: Millard markings on a unilateral cleft lip: points 1, 2, 3 of Cupid's bow, rotation incision 3 to 4 with flap C, lateral flap 3' to 4', and the closed scar. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Rotation Segment versus Advancement Flap
+
+| Feature | Medial (rotation) | Lateral (advancement) |
+| --- | --- | --- |
+| Movement | Downwards | Medially into the gap |
+| Incision | 3 to 4 with backcut, giving flap C | 3' to 4', mobilised to 5' |
+| Preserves or corrects | Cupid's bow and philtral dimple | Alar base position, nasal flare |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Millard markings on a unilateral cleft lip: points 1, 2, 3 of Cupid's bow, rotation incision 3 to 4 with flap C, lateral flap 3' to 4', and the closed scar.
+
+
+### High-Yield Viva Voce Pearls
+- State Millard's rule of 10. (Answer: 10 weeks, 10 g haemoglobin, 10 pounds (OMS Reference [p812]).)
+- Year of Millard's technique? (Answer: 1955 (p813).)
+- Preferred tube? (Answer: Oxford tube (p813).)
+- Needle for tattooing? (Answer: 26 gauge (p813).)
+- Adrenaline strength? (Answer: 1:100,000 (p813).)
+- Blade? (Answer: No. 15 (p813).)
+- Points marking Cupid's bow? (Answer: 2, 1, 3 (p812).)
+- Use of flap C? (Answer: Lengthens the cleft side columella (p814).)
+- Purpose of the backcut? (Answer: Adequate closure without oblique scar or lengthening (p814).)
+- Most critical step? (Answer: Reconstructing orbicularis oris (p813).)
+- Layers of closure? (Answer: Skin, muscle, mucosa (p813).)
+- Skin suture? (Answer: 6/0 ethilon (p814).)
+- Duration of arm restraints? (Answer: 2 weeks (p815).)
+- Suture removal? (Answer: 5 to 7 days (p815).)
+
+
+---
+
+<a id='cleft_ch40_bilateral_lip_repair'></a>
+## Bilateral Cleft Lip Repair and Columellar Lengthening
+**Category:** Orofacial Clefts | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Assess completeness, size and position of prolabium and premaxilla, and other anomalies (OMS Reference, p815).
+- Prolabium forms the whole vertical length of the middle of the lip; vermilion ridge comes from the lateral segments (p815).
+- Repair both sides simultaneously; stage only for health or anaesthetic risk (p815).
+- In Millard's bilateral repair flap C never crosses the columellar midline, to keep its blood supply (p816-p817).
+- Banked forked flaps lengthen the columella at 2-3 years (p817).
+
+> [!TIP]
+> **Clinical Pearl:** However small the prolabium, keep its vermilion and put it in the centre of the lip.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the principles and technique of repair of a bilateral cleft lip.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Principles of bilateral lip repair.
+2. **[Predicted]** Columellar lengthening.
+3. **[Predicted]** Forked flap.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What forms the middle of the lip?
+2. **[Predicted]** Why not cross the midline with flap C?
+3. **[Predicted]** When is a second side repaired?
+
+
+#### 2. Assessment
+
+(`OMS Reference` [p815])
+
+- Complete or incomplete.
+- Size and position of the prolabium and premaxilla.
+- Anomalies: lower lip pits, associated bifid nose and others.
+
+There is a lack of good tissue and the segments are widely displaced, so adequate mobilisation and good technique are essential.
+
+
+#### 3. Principles and Objectives
+
+(`OMS Reference` [p815])
+
+1. Prolabium forms the full vertical length of the middle of the lip.
+2. Preserve the vermilion ridge (white line) of the lower border of the prolabium.
+3. Turn down the thin prolabial vermilion for lining.
+4. Build up the thin central vermilion at once with vermilion muscle flaps from the lateral segments.
+5. The vermilion ridge should come from the lateral segments.
+6. Adequate upper buccal sulcus; the central lip must never look tethered to the alveolus.
+7. No lateral lip skin below the prolabium.
+8. Lengthen the short columella.
+9. Plan the columella so that no later lip re-entry is needed.
+10. Continuity of prolabium with lateral elements, joining mucosa for sulcus extension and muscle function; scar hidden in the philtral column.
+11. Early permanent alar base positioning.
+12. Correct the disparity between premaxillary and maxillary segments.
+13. Reposition a severely protruding premaxilla so it does not push the lip.
+14. Prevent collapse of the maxillary processes behind the premaxilla.
+15. Orthodontia.
+16. Bone grafting to stabilise the premaxilla.
+
+
+#### 4. One Stage Repair: Steps
+
+(`OMS Reference` [p815-p816])
+
+Simultaneous lip and nose correction avoids a second anaesthetic and speeds rehabilitation; one side at a time to convert into a unilateral cleft is almost outdated.
+
+1. Free the prolabium from the premaxilla.
+2. Free the lateral lip elements from the maxilla.
+3. Raise **forked flaps** from the prolabium.
+4. Join mucosa and muscle to each other behind the prolabium.
+5. Overlap the prolabial vermilion with lateral vermilion flaps.
+6. **Bank** the forked flaps in a subalar incision.
+
+Join the alar bases tip to tip; muscle to muscle union in the midline corrects a large defect.
+
+
+#### 5. Technique and Markings
+
+(`OMS Reference` [p816-p817])
+
+- Almost all unilateral methods can be used. A **straight line closure** is simplest and can be satisfactory. **Veau's** technique was popular with older surgeons; **Millard's** results are more pleasing.
+- In Millard's bilateral repair, **flap C never crosses the midline of the columella**, to preserve its blood supply.
+- **Point A:** medial to the lip of the alar base. **Point C:** midline of the valley of Cupid's bow on the vermilion ridge. **Point B:** 3 mm lateral to C on the vermilion ridge. A and B are marked on the lateral segments.
+- A wide prolabium allows forked flaps banked in the nasal floor for later columellar lengthening.
+- Infiltrate saline-adrenaline and proceed as for a unilateral lip.
+
+
+#### 6. Complete Bilateral Cleft: Basic Rules
+
+(`OMS Reference` [p817])
+
+The premaxilla is unattached to either maxilla: three components, two equal maxillae and a protruding central premaxilla. Its separation affects nose, philtrum, muscles, blood and nerve supply, growth and development.
+
+- Keep the lip symmetrical.
+- Retain the prolabial vermilion, however small, for the central lip.
+- Bring muscle into the prolabium and suture in the midline if possible, so the child can smile normally.
+- Have an adequate buccal sulcus. The source next prints "Prolabial lip or the central portion of the lip **must be adherent** to the alveolus", which contradicts principle 6; read it with principle 6 (the central lip must not be tethered).
+- If only one side is repaired, repair the second **3-4 months later**, matching the first.
+
+
+#### 7. Columellar Lengthening
+
+(`OMS Reference` [p817])
+
+- **Unilateral:** the cleft side is lengthened with flap C.
+- **Bilateral:** height is a problem unless the prolabium is ample. With Millard's method the **banked flaps** in the nostril floors are used in a second stage at **2-3 years**.
+- Without banked flaps, **bilateral forked flaps (Millard)** are used; this also improves the earlier scars.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: bilateral cleft lip with prolabium on the premaxilla, markings A, B and C, forked flaps and final closure. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Unilateral versus Bilateral Millard Repair
+
+| Feature | Unilateral | Bilateral |
+| --- | --- | --- |
+| Flap C | May pass beyond midbase of columella | Never crosses the midline |
+| Columella | Lengthened by flap C | Banked forked flaps at 2-3 years |
+| Central lip | Philtrum preserved | Built from the prolabium |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** bilateral cleft lip with prolabium on the premaxilla, markings A, B and C, forked flaps and final closure.
+
+
+### High-Yield Viva Voce Pearls
+- What forms the central lip height? (Answer: Prolabium (OMS Reference [p815]).)
+- Source of the new vermilion ridge? (Answer: Lateral lip segments (p815).)
+- Skin allowed below the prolabium? (Answer: No lateral lip skin (p815).)
+- Preferred staging? (Answer: Both sides simultaneously (p815).)
+- When to stage? (Answer: Poor general health or anaesthetic risk (p815).)
+- Simplest technique? (Answer: Straight line closure (p816).)
+- Position of point B? (Answer: 3 mm lateral to point C on the vermilion ridge (p817).)
+- Why flap C stays on its side? (Answer: To preserve columellar blood supply (p816-p817).)
+- Components in a complete bilateral cleft? (Answer: Two maxillae and the premaxilla (p817).)
+- Interval if staged? (Answer: 3 to 4 months (p817).)
+- When are banked flaps used? (Answer: At 2 to 3 years (p817).)
+- Who described forked flaps here? (Answer: Millard (p817).)
+
+
+---
+
+<a id='cleft_ch40_palate_repair'></a>
+## Cleft Palate Repair: Functions of the Palate, Techniques and Postoperative Care
+**Category:** Orofacial Clefts | **Standard:** 15-Mark Essay Model | **Reading Time:** 17 min read
+
+### High-Yield Key Points
+- Palate serves sucking, swallowing and speech; the object of surgery is a long, mobile palate (OMS Reference, p817-p819).
+- Swedish school: soft palate at 6-12 months, hard palate at 6-8 years; repair at 9-18 months gives hypoplastic maxilla in 25% (p819).
+- Langenbeck's pushback was modified by Veau (1931); Wardill (1933-37) devised the four flap repair (p819).
+- Mucoperiosteal flaps based on the greater palatine vessels; 1-2 cm pushback; three-layer closure (p820).
+- Never sacrifice pushback for complete closure; an anterior fistula can take an obturator (p820).
+
+> [!TIP]
+> **Clinical Pearl:** A short closed palate still speaks through the nose: length and mobility matter more than a sealed gap.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss the timing, principles and technique of cleft palate repair with its postoperative care.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Von Langenbeck palatoplasty.
+2. **[Predicted]** Wardill's repair.
+3. **[Predicted]** Velopharyngeal mechanism.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Blood supply of the palatal flaps?
+2. **[Predicted]** Mouth gags used?
+3. **[Predicted]** Why fracture the hamulus?
+
+
+#### 2. Basic Functions of the Palate
+
+(`OMS Reference` [p817-p818])
+
+**Sucking:** intraoral negative pressure; lips grasp, soft palate rises, buccinators contract and the oral cavity is closed off from the nasopharynx.
+
+**Swallowing:** starts voluntarily with the bolus carried back on the tongue, then becomes involuntary. **Palatopharyngeus** narrows the nasopharyngeal isthmus, **levator palatini** draws the soft palate up and back against the posterior pharyngeal wall, and **tensor palatini** opens the eustachian tubes.
+
+**Speech:** expired air vibrates the vocal cords; oral and nasal passages act as a resonating chamber; air is stopped in the mouth for plosives or allowed into the nose for nasal sounds.
+
+In cleft palate the two cavities are not separated, so repair aims to improve sucking, swallowing and speech.
+
+
+#### 3. Timing and History
+
+(`OMS Reference` [p819])
+
+- From stitching raw edges to today's lengthening of the palate and repositioning of palatine muscles.
+- **Swedish school:** soft palate first at **6-12 months**; hard palate not until **6-8 years**, to protect growth.
+- Early repair between **9 and 18 months** results in hypoplastic maxilla in **25%**.
+- **Veau (1931)** modified **Langenbeck's** pushback (printed "Langenback"); **Wardill (1933-37)** evolved the **four flap** method.
+
+
+#### 4. Treatment Guidelines and Objective
+
+(`OMS Reference` [p819])
+
+1. Proper preoperative evaluation.
+2. Time surgery to the assets and deficits of the individual case.
+3. The same procedure can give different results.
+4. The surgeon does not always control the rehabilitative outcome.
+5. Velopharyngeal capability depends on pharyngeal architecture and the size and activity of the velum, not the cleft type.
+
+**Object:** a mechanism to close the pharyngeal isthmus in speech and swallowing, so the aim is a **long and mobile palate**.
+
+
+#### 5. Anterior Palate and Alveolus
+
+(`OMS Reference` [p819-p820])
+
+- Anterior palate is usually closed with the lip in the first stage; a single layer is well accepted. A mucosal flap from the cleft side buccal mucosa (**Muir 1966**) can add a buccal layer.
+- The alveolar gap is closed by a single nasal layer, leaving the buccal side raw (**Skoog** covered it with a mucoperiosteal flap).
+
+
+#### 6. Operative Procedure
+
+(`OMS Reference` [p820])
+
+1. Anaesthesia; neck extension with sandbags under the shoulders.
+2. Mouth gag (**Dott-Kilner** or **East Grinstead** with cheek blades).
+3. Infiltrate saline-adrenaline **1:1 lakh** (1:100,000) along incisions and cleft margins.
+4. Raise a mucoperiosteal flap from each side: **island flaps on the greater palatine vessels**, elevated to the posterior bony margin; tease the vessels from the foramen and off the flaps for length.
+5. Pass the elevator laterally and posteriorly to separate tissues from the **medial pterygoid plate**.
+6. Dissect the palatal muscles from the posterior edge of the hard palate; slit the free edge of the soft palate.
+7. Push back the soft palate **1-2 cm**.
+8. Separate the nasal mucosa and levator aponeurosis from the bony margin and **lengthen the nasal layer too**.
+
+
+#### 7. Closure
+
+(`OMS Reference` [p820])
+
+- Soft palate with **vertical mattress** sutures; nasal knots on the nasal side, oral knots on the oral side.
+- Absorbable **chromic catgut or vicryl 4/0** on a Denis Browne needle (the source prints 4/0 for both small children and older patients).
+- Many still close two layers (nasal, oral); **three layers** (nasal mucosa, muscle, oral mucosa) under magnification is increasingly preferred.
+- **Fracture of the hamulus** to release tensor palatini is debatable; in older children when muscle will not meet without tension, fracture it and suture the muscles across.
+- Dissect a cleft uvula and suture the **musculus uvulae**.
+- Lateral donor areas are left to granulate.
+- In very wide clefts, **never sacrifice pushback** for complete closure; an anterior fistula is acceptable and can take an **obturator**.
+
+
+#### 8. Langenbeck Palatoplasty (Figure Legends)
+
+(`OMS Reference` [p819-p820])
+
+1. Bilateral unipedicled mucoperiosteal flaps on the greater palatine arteries are elevated (legend wording; extra: classical Langenbeck flaps are usually described as bipedicled).
+2. The nasal mucosa is detached from the nasal side of the shelves; the nasal floor is repaired anteriorly by suturing **vomerine mucosa** to the nasal mucosa of the cleft side.
+3. The soft palate is closed in three layers (nasal, muscular, oral); levators are freed from both mucosae and the hard palate edge and joined in the midline.
+4. Oral mucosa is closed in the midline with interrupted **horizontal mattress** sutures.
+
+
+#### 9. Postoperative Management
+
+(`OMS Reference` [p820])
+
+- Elbows splinted in extension.
+- Spoon feeding with only **strained liquids** for **10 days** (particles lodge and grow bacteria).
+- Suction with sterile catheters at the bedside for at least **24 hours**.
+- Nurse on the **side** so the tongue does not fall back.
+- Keep in hospital **10 days**, or at least under observation.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: palate with a unilateral cleft, lateral releasing incisions, mucoperiosteal flaps on the greater palatine vessels and three-layer midline closure. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Primary Lip versus Palate Aftercare
+
+| Feature | Lip repair | Palate repair |
+| --- | --- | --- |
+| Arm restraint | 2 weeks | Elbows splinted in extension |
+| Diet | Spoon feeds 5-7 days | Strained liquids 10 days |
+| Special care | Suture line cleaning | Suction 24 hours, side nursing |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** palate with a unilateral cleft, lateral releasing incisions, mucoperiosteal flaps on the greater palatine vessels and three-layer midline closure.
+
+
+### High-Yield Viva Voce Pearls
+- Three functions of the palate? (Answer: Sucking, swallowing, speech (OMS Reference [p817-p818]).)
+- Muscle that opens the eustachian tube? (Answer: Tensor palatini (p818).)
+- Swedish school timing? (Answer: Soft palate 6 to 12 months, hard palate 6 to 8 years (p819).)
+- Risk of early repair? (Answer: Hypoplastic maxilla in 25% (p819).)
+- Who devised the four flap repair? (Answer: Wardill (p819).)
+- Objective of surgery? (Answer: A long and mobile palate (p819).)
+- Vessels supplying the flaps? (Answer: Greater palatine (p820).)
+- Mouth gags? (Answer: Dott-Kilner or East Grinstead (p820).)
+- Extent of pushback? (Answer: 1 to 2 cm (p820).)
+- Three layers? (Answer: Nasal mucosa, muscle, oral mucosa (p820).)
+- Suture for the soft palate? (Answer: Vertical mattress, 4/0 chromic catgut or vicryl (p820).)
+- Why fracture the hamulus? (Answer: To release tensor palatini tension (p820).)
+- Diet after repair? (Answer: Strained liquids by spoon for 10 days (p820).)
+- Management of an anterior fistula? (Answer: Obturator (p820).)
+
+
+---
+
 <a id='inf_ch42_etiology_classification_pathways_abscess_cellulitis'></a>
 ## Etiology, Classification and Pathways of Odontogenic Infection: Abscess versus Cellulitis, Acute and Chronic Forms
 **Category:** Orofacial Infections | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
@@ -30075,6 +31605,7 @@ Draw in exam: Flowchart 43.1: ORN, Stage I (exposed bone, 30 HBO, examine the wo
 - TMJ ankylosis (Ch 23): trauma 26-75%, infection 44-68%; bird face when bilateral; Sawhney I-IV; gap at least 1 cm; Kaban resection 1-1.5 cm and coronoidectomy to 35 mm; costochondral 5th-7th rib (OMS Reference, p376-p393).
 - MPDS (Ch 24): 3:1 female, 15-40 years; trigger points and jump sign; opening 40-50 mm, protrusion and lateral 10 mm; no adrenaline in muscle injections; NSAIDs 14-21 days; stabilization splint 12-18 h; arthrocentesis with Ringer lactate to 200 mL; arthroscopy points 10/2 and 20/10 mm (OMS Reference, p394-p413).
 - Salivary glands (Ch 39): 1-1.5 L a day; stones 80-94% submandibular; 75% of tumours parotid, 80% of those benign; pleomorphic adenoma 90% of benign tumours, radioresistant; nerve trunk 1-1.5 cm deep and inferior to the tragal pointer (OMS Reference, p755-p796).
+- Cleft lip and palate (Ch 40): 1:700; left:right:bilateral 6:3:1; rule of 10 (10 weeks, 10 g, 10 lb); palate before 6-12 months; NAM in the first 2-3 months; alveolar graft 9-12 years from iliac crest (OMS Reference, p799-p821).
 
 > [!TIP]
 > **Clinical Pearl:** Keep three number sets sharp: the nerve resting potential (-70 to -90 mV), the dose limits (4.4 or 7.0 mg/kg lignocaine; 0.2 or 0.04 mg epinephrine) and the injection depths (PSA 16 mm, Gow-Gates 25 mm, Vazirani-Akinosi 25-30 mm).
@@ -30568,6 +32099,22 @@ Draw in exam: Flowchart 43.1: ORN, Stage I (exposed bone, 30 HBO, examine the wo
 | Sjogren | F:M **10:1**; Schirmer **under 5 mm** `[p780-p781]` |
 | Sialography | Carpy **1902**; **0.76-1.0 mL** parotid, **0.5-0.75 mL** submandibular `[p783, p785]` |
 | Nerve landmark | **1-1.5 cm** deep and inferior to tragal pointer `[p792]` |
+
+
+#### Cleft Lip and Palate (Ch 40): Numbers and Names
+
+| Item | Exact Value / Fact (`OMS Reference`) |
+|---|---|
+| Incidence | **1:700** non-syndromic; Vellore **1:639** `[p800]` |
+| Recurrence risk | Child **4%**, two children **9%**, child and parent **14-17%** `[p800]` |
+| Palate development | Shelves **6th** week, fuse **7th** week `[p802]` |
+| Classifications | Davis and Ritchie **1922**, Veau **1931**, Rome **1967**, Kernahan Y `[p804-p805]` |
+| Commonest syndrome | **Van der Woude's** `[p806]` |
+| NAM | Grayson **1993**; first **2-3 months** `[p809]` |
+| Rule of 10 | **10 weeks, 10 g Hb, 10 lb** `[p812]` |
+| Lip technique | Millard rotation advancement **1955** `[p813]` |
+| Palate | Langenbeck, Veau **1931**, Wardill **1933-37** `[p819]` |
+| Alveolar graft | **9-12 years**, iliac crest `[p810-p812]` |
 
 
 ### High-Yield Viva Voce Pearls

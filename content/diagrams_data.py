@@ -654,3 +654,11 @@ _sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)
 from content.saliv_extras import SALIV_SCHEMATICS, SALIV_FLASHCARDS
 _SCHEMATICS.update(SALIV_SCHEMATICS)
 FLASHCARDS.update(SALIV_FLASHCARDS)
+
+
+# --- Section 11: Orofacial Clefts (content/cleft_extras.py) ---
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from content.cleft_extras import CLEFT_SCHEMATICS, CLEFT_FLASHCARDS
+_SCHEMATICS.update(CLEFT_SCHEMATICS)
+FLASHCARDS.update(CLEFT_FLASHCARDS)
