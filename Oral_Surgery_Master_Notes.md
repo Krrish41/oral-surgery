@@ -70,294 +70,303 @@
 65. [Operating Room Protocol: Dress, Fumigation, Barriers and Zones](#prin_ch06_operating_room) - *Principles of Oral Surgery*
 66. [Surgical Hand Scrub, Hand Disinfection and Gloving](#prin_ch06_hand_scrub_gloving) - *Principles of Oral Surgery*
 67. [Preparation of the Surgical Site, Draping and Other Precautions](#prin_ch06_site_preparation) - *Principles of Oral Surgery*
-68. [Local Anesthesia: Definitions, Classification of Agents, Nerve Physiology & Mechanism of Action](#la_ch09_definitions_classification_mechanism) - *Local Anesthesia*
-69. [Pharmacology of Local Anesthetics: Lignocaine, Cartridge Composition, Epinephrine, Felypressin & Maximum Doses](#la_ch09_pharmacology_lignocaine_vasoconstrictors_doses) - *Local Anesthesia*
-70. [Armamentarium, Topical Anesthesia & Infiltration Techniques in Local Anesthesia](#la_ch09_armamentarium_topical_infiltration) - *Local Anesthesia*
-71. [Maxillary Nerve Blocks: PSA, Infraorbital, Palatine, Nasopalatine & Extraoral Maxillary Block](#la_ch09_maxillary_nerve_blocks) - *Local Anesthesia*
-72. [Mandibular Nerve Blocks: Inferior Alveolar (Pterygomandibular), Mental, Gow-Gates & Vazirani-Akinosi](#la_ch09_mandibular_nerve_blocks_ianb_gow_gates_akinosi) - *Local Anesthesia*
-73. [Complications of Local Anesthesia: Local & Systemic, Causes, Prevention & Management](#la_ch09_complications_management) - *Local Anesthesia*
-74. [Exodontia: Definitions, Techniques of Extraction, Indications & Contraindications](#exo_ch18_techniques_indications_contraindications) - *Exodontia and Minor Oral Surgery*
-75. [Extraction Forceps, Elevators & Mechanical Principles (Lever, Wedge, Wheel and Axle)](#exo_ch18_forceps_elevators_mechanical_principles) - *Exodontia and Minor Oral Surgery*
-76. [Intra-alveolar (Simple) Extraction: Preparation, Positions & Step-by-Step Procedure](#exo_ch18_simple_extraction_procedure) - *Exodontia and Minor Oral Surgery*
-77. [Complications of Tooth Extraction & Post-Extraction Care (with Appendix 1 Management)](#exo_ch18_complications_post_extraction_care) - *Exodontia and Minor Oral Surgery*
-78. [Minor Oral Surgery: Purpose, Principles, Surgical Diagnosis & Basic Necessities](#exo_ch19_principles_surgical_diagnosis_necessities) - *Exodontia and Minor Oral Surgery*
-79. [Transalveolar (Open) Extraction: Indications, Pre-extraction Assessment, Multiple Extractions & Postage Stamp Technique](#exo_ch19_transalveolar_extraction_assessment_postage_stamp) - *Exodontia and Minor Oral Surgery*
-80. [Incisions and Flap Design in Oral Surgery](#exo_ch19_incisions_flap_design) - *Exodontia and Minor Oral Surgery*
-81. [Tissue Handling, Hemostasis, Dead Space, Decontamination & Debridement](#exo_ch19_tissue_handling_hemostasis_dead_space_debridement) - *Exodontia and Minor Oral Surgery*
-82. [Impacted Teeth: Definitions, Terminology, Etiology & Theories of Impaction](#exo_ch20_impaction_definitions_etiology) - *Exodontia and Minor Oral Surgery*
-83. [Supernumerary Teeth & Frequency of Impacted Teeth](#exo_ch20_supernumerary_teeth_frequency) - *Exodontia and Minor Oral Surgery*
-84. [Indications for Removal of Impacted Third Molars, Pericoronitis & Risk-Benefit](#exo_ch20_indications_pericoronitis_risk_benefit) - *Exodontia and Minor Oral Surgery*
-85. [Classification of Impacted Teeth: AAOMS, Winter, Pell and Gregory, Quek, Maxillary Third Molar & Canine Classes](#exo_ch20_classification_impacted_teeth) - *Exodontia and Minor Oral Surgery*
-86. [Radiological Examination, Factors of Surgical Difficulty & Difficulty Indices](#exo_ch20_radiology_difficulty_indices) - *Exodontia and Minor Oral Surgery*
-87. [Surgical Removal of Impacted Teeth: Isolation, Anesthesia, Flaps, Bone Removal, Sectioning & Closure](#exo_ch20_surgical_removal_technique) - *Exodontia and Minor Oral Surgery*
-88. [Germectomy, Coronectomy & Complications of Impacted Tooth Surgery](#exo_ch20_germectomy_coronectomy_complications) - *Exodontia and Minor Oral Surgery*
-89. [Surgical Endodontics: Definition, Objectives, Indications & Contraindications](#exo_ch21_surgical_endodontics_indications_contraindications) - *Exodontia and Minor Oral Surgery*
-90. [Apicoectomy: Procedures, Flaps, Steps, Retropreparation, Retrograde Filling & Complications](#exo_ch21_apicoectomy_technique_retrograde_filling) - *Exodontia and Minor Oral Surgery*
-91. [Anatomy of the Temporomandibular Joint: Bony Components, Capsule, Ligaments and Articular Disk](#tmj_ch22_anatomy_capsule_ligaments_disk) - *Temporomandibular Joint*
-92. [TMJ: Blood Supply, Nerve Supply, Movements and Distinctive Features](#tmj_ch22_nerve_supply_movements_features) - *Temporomandibular Joint*
-93. [Classification of Temporomandibular Joint Disorders and Trismus](#tmj_ch22_disorders_classification_trismus) - *Temporomandibular Joint*
-94. [Dislocation of the TMJ: Classification, Acute Dislocation, Reduction and Long-standing Dislocation](#tmj_ch22_acute_and_long_standing_dislocation) - *Temporomandibular Joint*
-95. [Chronic Recurrent (Habitual) Dislocation of the TMJ: Etiology, Management and Eminectomy](#tmj_ch22_recurrent_dislocation_and_eminectomy) - *Temporomandibular Joint*
-96. [Surgical Approaches to the Temporomandibular Joint and Mandibular Condyle](#tmj_ch22_surgical_approaches) - *Temporomandibular Joint*
-97. [TMJ Ankylosis: Definition, Classification, Etiopathology and Pathogenesis](#tmj_ch23_definition_classification_etiology) - *Temporomandibular Joint*
-98. [TMJ Ankylosis: Clinical Features, Radiology, Sawhney and CT Grading, and Sequelae](#tmj_ch23_clinical_features_diagnosis_grading) - *Temporomandibular Joint*
-99. [Management of TMJ Ankylosis: Condylectomy, Gap Arthroplasty and Interpositional Arthroplasty](#tmj_ch23_condylectomy_gap_interpositional_arthroplasty) - *Temporomandibular Joint*
-100. [Kaban's Protocol, Temporalis Myofascial Flap and Costochondral Graft Reconstruction](#tmj_ch23_kaban_protocol_temporalis_costochondral) - *Temporomandibular Joint*
-101. [Complications of Ankylosis Surgery, Frey's Syndrome and Reankylosis](#tmj_ch23_complications_frey_syndrome_recurrence) - *Temporomandibular Joint*
-102. [Myofascial Pain Dysfunction Syndrome: Definition, History, Trigger Points and Etiopathogenesis](#tmj_ch24_mpds_definition_etiology) - *Temporomandibular Joint*
-103. [MPDS: Symptoms, History Taking and Physical Examination of the Masticatory System](#tmj_ch24_symptoms_history_examination) - *Temporomandibular Joint*
-104. [MPDS and TMJ Disorders: Radiographs, Advanced Imaging and Psychological Evaluation](#tmj_ch24_imaging_psychological_evaluation) - *Temporomandibular Joint*
-105. [Internal Derangement of the TMJ: Disk Displacement with and without Reduction](#tmj_ch24_internal_derangement) - *Temporomandibular Joint*
-106. [Management of MPDS: Objectives, Diagnostic Blocks, Medication, Physiotherapy and Stress Control](#tmj_ch24_management_medical_physiotherapy) - *Temporomandibular Joint*
-107. [TMJ Intra-articular Injection, Occlusal Splints and Arthrocentesis](#tmj_ch24_injections_splints_arthrocentesis) - *Temporomandibular Joint*
-108. [TMJ Arthroscopy and Surgical Treatment of Temporomandibular Joint Dysfunction](#tmj_ch24_arthroscopy_surgical_treatment) - *Temporomandibular Joint*
-109. [General Care of the Injured Patient and Basic Principles: Priorities, Bleeding Control and Circulation](#trauma_ch29_general_care_principles_abc) - *Maxillofacial Trauma*
-110. [Airway Maintenance in Maxillofacial Trauma: Causes of Obstruction, Nonsurgical Measures and Tracheostomy](#trauma_ch29_airway_maintenance_tracheostomy) - *Maxillofacial Trauma*
-111. [Soft Tissue Injuries of the Face: Wound Management, Types of Wounds, Gunshot Injuries and Supportive Therapy](#trauma_ch29_soft_tissue_injuries_wound_management) - *Maxillofacial Trauma*
-112. [Maxillofacial Skeletal Injuries: Etiology, Preliminary Examination and History Taking](#trauma_ch30_etiology_preliminary_examination_history) - *Maxillofacial Trauma*
-113. [Local Clinical Examination of Maxillofacial Injuries: Extraoral, Intraoral, CSF Leak and Radiological Examination](#trauma_ch30_clinical_examination_radiology) - *Maxillofacial Trauma*
-114. [Fractures of the Jaw Bones: Signs and Symptoms, Principles of Treatment, Reduction (Closed and Open) and Immobilization](#trauma_ch30_fracture_signs_principles_of_treatment) - *Maxillofacial Trauma*
-115. [Intermaxillary Fixation: Dental Wiring Techniques (Essig, Gilmer, Risdon, Ivy, Stout) and Erich Arch Bars](#trauma_ch30_dental_wiring_arch_bars) - *Maxillofacial Trauma*
-116. [Splints for Jaw Fractures: Lateral Compression Splint, Gunning Splint, Peralveolar and Circumferential Wiring, Cast Metal Splint](#trauma_ch30_splints_peralveolar_circumferential_wiring) - *Maxillofacial Trauma*
-117. [Methods of Fixation: External Fixation (Head Cap, Halo), Internal Suspension, Transosseous Wiring, Antral Pack and Balloon](#trauma_ch30_methods_of_fixation_external_internal_suspension) - *Maxillofacial Trauma*
-118. [Bone Plate Osteosynthesis: Compression (AO) Plates, Champy Miniplates, Ideal Osteosynthesis Lines and Complications](#trauma_ch30_bone_plate_osteosynthesis_miniplates) - *Maxillofacial Trauma*
-119. [Applied and Surgical Anatomy of the Middle Third of the Face: Boundaries, Pillars, Nerves, Vessels and Orbit](#trauma_ch31_midface_applied_surgical_anatomy) - *Maxillofacial Trauma*
-120. [Classification of Midfacial Fractures: LeFort, Erich, Rowe and Williams, Marciani Modification and Dentoalveolar Fractures](#trauma_ch31_classification_of_midface_fractures) - *Maxillofacial Trauma*
-121. [LeFort I, II and III Fractures and Midline Separation of the Maxilla: Fracture Lines and Clinical Signs](#trauma_ch31_lefort_fractures_signs) - *Maxillofacial Trauma*
-122. [Fractures of the Zygomatic Complex: Applied Anatomy, Displacement, Classifications (Rowe, Manson, Zing, Ogata) and Signs](#trauma_ch31_zygomatic_complex_fractures) - *Maxillofacial Trauma*
-123. [Diplopia in Midface and Zygomatic Fractures: Types, Causes, Ocular Level, Forced Duction Test and Hess Chart](#trauma_ch31_diplopia_forced_duction_hess) - *Maxillofacial Trauma*
-124. [Enophthalmos, Blindness and Retrobulbar Hemorrhage in Midface Fractures](#trauma_ch31_enophthalmos_blindness_retrobulbar_hemorrhage) - *Maxillofacial Trauma*
-125. [Principles of Treatment of Midfacial Fractures and Methods of Reduction: Manual, Disimpaction Forceps and Elastic Traction](#trauma_ch32_principles_methods_of_reduction_midface) - *Maxillofacial Trauma*
-126. [Conservative and Open Treatment of Midface Fractures: Fixation by LeFort Type, Incisions and Manson's Energy Table](#trauma_ch32_conservative_open_treatment_midface) - *Maxillofacial Trauma*
-127. [Fracture of the Floor of the Orbit (Blow-out Fracture): Mechanism, Diagnosis and Treatment](#trauma_ch32_blowout_orbital_floor_fracture) - *Maxillofacial Trauma*
-128. [Treatment of Zygomatic Complex Fractures: Approaches (Gillies, Keen), Fixation Sites, Orbital Floor and Rim, Coronoid and Malunion](#trauma_ch32_zygomatic_fracture_treatment_approaches) - *Maxillofacial Trauma*
-129. [Fractures of the Nasal Bones: Types, Diagnosis, Closed Reduction (Walsham's and Asche's Forceps), Packing and Splints](#trauma_ch32_nasal_bone_fractures_treatment) - *Maxillofacial Trauma*
-130. [Applied Surgical Anatomy of the Mandible: Structure, Trajectories, Areas of Weakness, Blood Supply and Nerve Supply](#trauma_ch33_applied_anatomy_mandible) - *Maxillofacial Trauma*
-131. [Muscle Action and Displacement of Mandibular Fractures: Symphysis, Canine, Body and Edentulous Mandible](#trauma_ch33_muscle_action_displacement_mandibular_fractures) - *Maxillofacial Trauma*
-132. [Mandibular Fractures: Incidence, Etiology, Kruger's General Classification and Anatomical Classifications](#trauma_ch33_incidence_etiology_kruger_anatomical_classification) - *Maxillofacial Trauma*
-133. [Favorable and Unfavorable Fractures, Kazanjian and Converse Classification, AO (FLOSA) Classification and Grades of Severity](#trauma_ch33_favorability_kazanjian_ao_classification) - *Maxillofacial Trauma*
-134. [Mandibular Fractures in Children: Incidence, Conservative Therapy, Splints and Open Reduction](#trauma_ch34_mandibular_fractures_in_children) - *Maxillofacial Trauma*
-135. [Closed Reduction of Adult Mandibular Fractures and Indications for Open Reduction](#trauma_ch34_closed_reduction_and_open_reduction_indications) - *Maxillofacial Trauma*
-136. [Surgical Approaches to the Mandible: Intraoral Symphysis and Body Approaches and Risdon's Extraoral Incision](#trauma_ch34_surgical_approaches_to_the_mandible) - *Maxillofacial Trauma*
-137. [Transosseous Wiring: Upper Border and Lower Border Techniques and Detached Bone Fragments](#trauma_ch34_transosseous_wiring_upper_and_lower_border) - *Maxillofacial Trauma*
-138. [Teeth in the Line of Fracture: Old and Present Concepts, Management and Absolute Indications for Removal](#trauma_ch34_teeth_in_the_line_of_fracture) - *Maxillofacial Trauma*
-139. [Bone Plating in Mandibular Fractures: Noncompression Miniplate Osteosynthesis, Specifications, Technique and Complications](#trauma_ch34_bone_plating_miniplate_osteosynthesis) - *Maxillofacial Trauma*
-140. [Compression Plates (DCP and Eccentric DCP) and Reconstruction Plates in Mandibular Fractures](#trauma_ch34_compression_and_reconstruction_plates) - *Maxillofacial Trauma*
-141. [Mandibular Fractures with Multiple Facial Fractures and Fractures of the Edentulous Mandible](#trauma_ch34_multiple_facial_fractures_and_edentulous_mandible) - *Maxillofacial Trauma*
-142. [Complications of Mandibular Fracture Management: Early Complications, Malunion, Delayed Union and Nonunion](#trauma_ch34_complications_of_mandibular_fracture_management) - *Maxillofacial Trauma*
-143. [Incidence and Classification of Condylar Fractures: Unilateral or Bilateral, Rowe and Killey, MacLennan and Wassmund](#trauma_ch35_incidence_and_classification_of_condylar_fractures) - *Maxillofacial Trauma*
-144. [Comprehensive and Other Classifications of Condylar Fractures: Lindhal, Thoma, and Spiessel and Schroll](#trauma_ch35_lindhal_thoma_spiessel_classifications) - *Maxillofacial Trauma*
-145. [Etiology and Mechanism of Condylar Fractures](#trauma_ch35_etiology_and_mechanism_of_condylar_fractures) - *Maxillofacial Trauma*
-146. [Diagnostic Findings and Clinical Features of Condylar Fractures](#trauma_ch35_diagnostic_findings_of_condylar_fractures) - *Maxillofacial Trauma*
-147. [Nonsurgical Management of Condylar Fractures](#trauma_ch35_nonsurgical_management_of_condylar_fractures) - *Maxillofacial Trauma*
-148. [Surgical Correction of Condylar Fractures: Indications, Approaches and Fixation by Wiring or Miniplates](#trauma_ch35_surgical_correction_of_condylar_fractures) - *Maxillofacial Trauma*
-149. [Malunion (Dysarthrosis, Meta-arthrosis) and Pseudoarthrosis of the Mandibular Condyle](#trauma_ch35_malunion_dysarthrosis_meta_arthrosis_pseudoarthrosis) - *Maxillofacial Trauma*
-150. [Preprosthetic Surgery: Definition, Objectives, Ideal Denture Base, Examination and Treatment Planning](#prepros_ch36_definition_objectives_denture_base_examination) - *Preprosthetic Surgery*
-151. [Pathophysiology of Edentulous Bone Loss: Causes, Rate and Patterns of Residual Ridge Resorption](#prepros_ch36_edentulous_bone_loss_resorption_patterns) - *Preprosthetic Surgery*
-152. [Alveolectomy and Alveoloplasty: Simple, Intraseptal (Dean), Obwegeser Modification and Secondary](#prepros_ch36_alveolectomy_and_alveoloplasty) - *Preprosthetic Surgery*
-153. [Unfavorable Undercuts and Exostoses: Genial Tubercle, Mylohyoid Ridge, Palatal and Mandibular Tori](#prepros_ch36_genial_tubercle_mylohyoid_ridge_and_tori) - *Preprosthetic Surgery*
-154. [Maxillary Tuberosity Reduction and Soft Tissue Surgery: Flabby Ridge, Denture Hyperplasia, Epulis Fissurata, Papillary Hyperplasia](#prepros_ch36_tuberosity_reduction_and_soft_tissue_surgery) - *Preprosthetic Surgery*
-155. [Frenectomy: Maxillary Labial and Lingual Frenum (Ankyloglossia), Techniques and Complications](#prepros_ch36_frenectomy_labial_and_lingual) - *Preprosthetic Surgery*
-156. [Ridge Extension: Vestibuloplasty of the Labial and Buccal Vestibule (Submucosal, Pocket Inlay, Kazanjian, Godwin, Clark, Obwegeser)](#prepros_ch36_vestibuloplasty_labial_buccal_techniques) - *Preprosthetic Surgery*
-157. [Lingual Vestibuloplasty (Floor of Mouth Lowering): Trauner, Caldwell and Obwegeser Techniques](#prepros_ch36_lingual_vestibuloplasty_floor_of_mouth_lowering) - *Preprosthetic Surgery*
-158. [Ridge Augmentation: Aims, Materials, Superior and Inferior Border, Interpositional, Onlay, Visor and Pedicled Osteotomy](#prepros_ch36_ridge_augmentation_mandibular_and_maxillary) - *Preprosthetic Surgery*
-159. [Sinus Lift, Augmentation with Orthognathic Surgery and Posterior Maxillary Segmental Osteotomy](#prepros_ch36_sinus_lift_orthognathic_augmentation_pmso) - *Preprosthetic Surgery*
-160. [Distraction Osteogenesis for Preprosthetic Purpose and Piezosurgical Ridge Splitting](#prepros_ch36_distraction_osteogenesis_and_ridge_split) - *Preprosthetic Surgery*
-161. [Mental Nerve Transposition and Repositioning of the Inferior Alveolar Nerve](#prepros_ch36_mental_nerve_and_inferior_alveolar_nerve_repositioning) - *Preprosthetic Surgery*
-162. [Cysts of the Jaws and Soft Tissues: Definition, Classification and Cells of Origin](#cyst_ch37_definition_and_classification_of_cysts) - *Cysts and Tumors*
-163. [Cyst Initiation, Enlargement Theories, Bone Resorption and Regression](#cyst_ch37_initiation_enlargement_bone_resorption_regression) - *Cysts and Tumors*
-164. [Primordial Cyst: Clinical, Radiographic and Histological Features, Recurrence and Bramley's Management](#cyst_ch37_primordial_cyst) - *Cysts and Tumors*
-165. [Dentigerous (Follicular) Cyst: Features, Radiographic Types, Treatment and Prognosis](#cyst_ch37_dentigerous_cyst) - *Cysts and Tumors*
-166. [Lateral Periodontal, Botryoid, Glandular Odontogenic and Gingival Cysts (Adult and Newborn)](#cyst_ch37_lateral_periodontal_botryoid_glandular_gingival_cysts) - *Cysts and Tumors*
-167. [Calcifying Odontogenic Cyst (Gorlin's Cyst): Classification, Ghost Cells and Treatment](#cyst_ch37_calcifying_odontogenic_gorlin_cyst) - *Cysts and Tumors*
-168. [Radicular Cyst, Residual Cyst, Paradental Cyst and Multiple Cysts](#cyst_ch37_radicular_residual_paradental_and_multiple_cysts) - *Cysts and Tumors*
-169. [Nonodontogenic Developmental Cysts: Median Mandibular, Median Palatal, Globulomaxillary, Nasopalatine, Nasolabial and Median Lingual](#cyst_ch37_fissural_nasopalatine_nasolabial_cysts) - *Cysts and Tumors*
-170. [Pseudocysts: Solitary (Traumatic) Bone Cyst and Stafne's Idiopathic Bone Cavity](#cyst_ch37_solitary_bone_cyst_and_stafne_cavity) - *Cysts and Tumors*
-171. [Aneurysmal Bone Cyst: Features, Histology and Treatment Options Including Embolization](#cyst_ch37_aneurysmal_bone_cyst) - *Cysts and Tumors*
-172. [Cysts of the Maxillary Antrum, Mucocele and Ranula](#cyst_ch37_antral_cysts_mucocele_and_ranula) - *Cysts and Tumors*
-173. [Developmental Soft Tissue Cysts: Dermoid, Epidermoid, Branchial, Thyroglossal, Cystic Hygroma, Parasitic and Heterotopic](#cyst_ch37_dermoid_branchial_thyroglossal_hygroma_parasitic) - *Cysts and Tumors*
-174. [Diagnosis of Cysts of the Jaws: Clinical Features, Vitality Tests, Radiography, Aspiration, Biopsy and Assessment](#cyst_ch37_diagnosis_aspiration_biopsy_assessment) - *Cysts and Tumors*
-175. [Marsupialization (Decompression): Principle, Indications, Partsch I, Partsch II (Waldron) and Opening into Nose or Antrum](#cyst_ch37_marsupialization_partsch_and_modifications) - *Cysts and Tumors*
-176. [Enucleation of Cysts: Packing, Primary Closure (Intraoral and Extraoral), Reconstruction, Complications and Follow Up](#cyst_ch37_enucleation_complications_follow_up) - *Cysts and Tumors*
-177. [Benign Jaw Tumors: Definitions and Classifications (Odontogenic and Nonodontogenic)](#cyst_ch38_definitions_classification) - *Cysts and Tumors*
-178. [Clinical Evaluation of a Jaw Lesion: History, Examination, Imaging and Biopsy](#cyst_ch38_evaluation_biopsy) - *Cysts and Tumors*
-179. [Principles of Surgical Management of Jaw Tumors, Resection Terminology and Enucleation](#cyst_ch38_surgical_principles_enucleation) - *Cysts and Tumors*
-180. [Marginal (En Bloc) Resection and Peripheral Osteotomy: Intraoral and Extraoral](#cyst_ch38_marginal_resection_peripheral_osteotomy) - *Cysts and Tumors*
-181. [Segmental Resection of the Mandible: Intraoral and Extraoral Approach, Disarticulation and Midline Resection](#cyst_ch38_segmental_resection_disarticulation) - *Cysts and Tumors*
-182. [Maxillectomy for Jaw Tumors: Weber-Fergusson Access, Bone Cuts, Obturator and Modifications](#cyst_ch38_maxillectomy) - *Cysts and Tumors*
-183. [Reconstruction after Jaw Resection: Need, Timing, Immediate and Delayed](#cyst_ch38_reconstruction_after_resection) - *Cysts and Tumors*
-184. [Ameloblastoma: Definition, Origin, Classification, Clinical and Radiological Features](#cyst_ch38_ameloblastoma_clinical_radiology) - *Cysts and Tumors*
-185. [Ameloblastoma: Histopathology and Variants](#cyst_ch38_ameloblastoma_histology_variants) - *Cysts and Tumors*
-186. [Ameloblastoma: Management, Margins, Maxillary Guidelines and Recurrence](#cyst_ch38_ameloblastoma_management) - *Cysts and Tumors*
-187. [Calcifying Epithelial Odontogenic (Pindborg), Squamous and Clear Cell Odontogenic Tumors](#cyst_ch38_ceot_squamous_clear_cell) - *Cysts and Tumors*
-188. [Ameloblastic Fibroma, Fibro-odontoma, Fibrodentinoma and Adenomatoid Odontogenic Tumor](#cyst_ch38_mixed_tumors_aot) - *Cysts and Tumors*
-189. [Odontoma: Compound and Complex Composite Odontoma](#cyst_ch38_odontoma) - *Cysts and Tumors*
-190. [Odontogenic Fibroma, Odontogenic Myxoma and Benign Cementoblastoma](#cyst_ch38_odontogenic_fibroma_myxoma_cementoblastoma) - *Cysts and Tumors*
-191. [Ossifying Fibroma and Juvenile Aggressive Ossifying Fibroma](#cyst_ch38_ossifying_fibroma) - *Cysts and Tumors*
-192. [Osteoma, Gardner Syndrome, Benign Osteoblastoma and Osteochondroma](#cyst_ch38_osteoma_osteoblastoma_osteochondroma) - *Cysts and Tumors*
-193. [Fibro-osseous Lesions and Fibrous Dysplasia of the Jaws](#cyst_ch38_fibrous_dysplasia) - *Cysts and Tumors*
-194. [Cemento-osseous Dysplasias: Periapical, Focal and Florid](#cyst_ch38_cemento_osseous_dysplasias) - *Cysts and Tumors*
-195. [Giant Cell Lesions of the Jaws: Cherubism and Central Giant Cell Granuloma](#cyst_ch38_cherubism_giant_cell_granuloma) - *Cysts and Tumors*
-196. [Keratocystic Odontogenic Tumor: History, Definition, Etiology, Clinical and Radiological Features](#cyst_ch38_kcot_features) - *Cysts and Tumors*
-197. [KCOT: Histopathology, Malignant Change, Recurrence, Genetics and Aspiration](#cyst_ch38_kcot_histology_recurrence) - *Cysts and Tumors*
-198. [KCOT: Treatment Modalities, Bramley's Plan, Carnoy's Solution and Recurrence Data](#cyst_ch38_kcot_treatment) - *Cysts and Tumors*
-199. [Basal Cell Nevus (Gorlin) Syndrome and Future Trends in KCOT](#cyst_ch38_basal_cell_nevus_syndrome) - *Cysts and Tumors*
-200. [Parotid Gland: Surgical Anatomy, Stensen's Duct and Facial Nerve Relations](#saliv_ch39_parotid_anatomy) - *Salivary Gland Disorders*
-201. [Submandibular, Sublingual and Minor Salivary Glands: Surgical Anatomy](#saliv_ch39_submandibular_sublingual_minor) - *Salivary Gland Disorders*
-202. [Salivary Physiology: Secretomotor Pathways, Composition and Functions of Saliva](#saliv_ch39_physiology_saliva) - *Salivary Gland Disorders*
-203. [Classification of Salivary Gland Diseases, Sialorrhea and Xerostomia](#saliv_ch39_classification_sialorrhea_xerostomia) - *Salivary Gland Disorders*
-204. [Sialolithiasis: Etiopathogenesis, Clinical Features, Investigations and Complications](#saliv_ch39_sialolithiasis) - *Salivary Gland Disorders*
-205. [Management of Sialolithiasis: Transoral Sialolithotomy, Lithotripsy and Sialoendoscopy](#saliv_ch39_stone_management) - *Salivary Gland Disorders*
-206. [Sialadenitis: Mumps, Acute Bacterial and Chronic Bacterial Infection](#saliv_ch39_sialadenitis_mumps_bacterial) - *Salivary Gland Disorders*
-207. [Mucocele and Ranula: Salivary Gland Cysts](#saliv_ch39_mucocele_ranula) - *Salivary Gland Disorders*
-208. [Salivary Gland Tumors: Distribution, Pleomorphic Adenoma and Warthin's Tumor](#saliv_ch39_benign_tumors) - *Salivary Gland Disorders*
-209. [Malignant Salivary Tumors and Necrotizing Sialometaplasia](#saliv_ch39_malignant_sialometaplasia) - *Salivary Gland Disorders*
-210. [Sialadenosis and Sjogren's Syndrome](#saliv_ch39_sialadenosis_sjogren) - *Salivary Gland Disorders*
-211. [Sialography: Indications, Contraindications, Technique and Interpretation](#saliv_ch39_sialography) - *Salivary Gland Disorders*
-212. [Salivary Imaging: Plain Films, Scintigraphy, CT, MRI and Ultrasound](#saliv_ch39_imaging_other) - *Salivary Gland Disorders*
-213. [Clinical Examination, Differential Diagnosis and Sialochemistry of Salivary Swellings](#saliv_ch39_examination_dd_sialochemistry) - *Salivary Gland Disorders*
-214. [Parotidectomy: Indications, Incisions, Facial Nerve Identification and Steps](#saliv_ch39_parotidectomy_facial_nerve) - *Salivary Gland Disorders*
-215. [Submandibular Gland Excision and Complications of Salivary Gland Surgery](#saliv_ch39_submandibular_excision_complications) - *Salivary Gland Disorders*
-216. [Orofacial Clefts: Definition, Incidence, Risk of Recurrence and Etiology](#cleft_ch40_incidence_etiology) - *Orofacial Clefts*
-217. [Embryology of the Face and Palate and the Theories of Cleft Formation](#cleft_ch40_embryology) - *Orofacial Clefts*
-218. [Classification of Cleft Lip and Palate, and Associated Syndromes](#cleft_ch40_classification_syndromes) - *Orofacial Clefts*
-219. [Problems of the Cleft Child: Deformity, Hearing, Teeth, Feeding and Speech](#cleft_ch40_problems_feeding_speech) - *Orofacial Clefts*
-220. [Management Protocol of the Cleft Patient: Team, Timing by Age and by Dentition](#cleft_ch40_management_protocol) - *Orofacial Clefts*
-221. [Presurgical Nasoalveolar Moulding (NAM)](#cleft_ch40_nam) - *Orofacial Clefts*
-222. [Alveolar Bone Grafting and Orthodontics in Cleft Lip and Palate](#cleft_ch40_alveolar_graft_orthodontics) - *Orofacial Clefts*
-223. [Unilateral Cleft Lip Repair: Millard's Rotation Advancement](#cleft_ch40_unilateral_lip_repair) - *Orofacial Clefts*
-224. [Bilateral Cleft Lip Repair and Columellar Lengthening](#cleft_ch40_bilateral_lip_repair) - *Orofacial Clefts*
-225. [Cleft Palate Repair: Functions of the Palate, Techniques and Postoperative Care](#cleft_ch40_palate_repair) - *Orofacial Clefts*
-226. [Maxillary Sinus: Anatomy, Blood and Nerve Supply, Growth, Physiology and Functions](#sinus_ch41_anatomy_physiology) - *Maxillary Sinus*
-227. [Applied Surgical Anatomy of the Maxillary Sinus](#sinus_ch41_applied_anatomy) - *Maxillary Sinus*
-228. [Clinical Examination and Radiology of the Maxillary Sinus](#sinus_ch41_examination_radiology) - *Maxillary Sinus*
-229. [Odontogenic Sinusitis: Etiology, Spread from Apical Abscess, Features and Management](#sinus_ch41_odontogenic_sinusitis) - *Maxillary Sinus*
-230. [Acute Maxillary Sinusitis: Signs, Symptoms, Investigations and Management](#sinus_ch41_acute_sinusitis) - *Maxillary Sinus*
-231. [Chronic Maxillary Sinusitis and Surgical Drainage of the Antrum](#sinus_ch41_chronic_sinusitis) - *Maxillary Sinus*
-232. [Oroantral Communication and Fistula: Definition and Etiology](#sinus_ch41_oaf_definition_etiology) - *Maxillary Sinus*
-233. [Oroantral Communication and Fistula: Symptoms, Signs, Confirmation and Sequelae](#sinus_ch41_oaf_clinical_features) - *Maxillary Sinus*
-234. [Management of Oroantral Communication and Fistula: Timing, Supportive and Temporary Measures](#sinus_ch41_oaf_management) - *Maxillary Sinus*
-235. [Buccal Advancement Flap (Rehrmann) and Intranasal Antrostomy](#sinus_ch41_buccal_flap) - *Maxillary Sinus*
-236. [Palatal Rotation Advancement Flap (Ashley) and Combined Flaps](#sinus_ch41_palatal_flap) - *Maxillary Sinus*
-237. [Caldwell-Luc Operation: Indications, Technique and Aftercare](#sinus_ch41_caldwell_luc) - *Maxillary Sinus*
-238. [Functional Endoscopic Sinus Surgery: History, Indications, Anand and Panje Types and Technique](#sinus_ch41_fess) - *Maxillary Sinus*
-239. [Etiology, Classification and Pathways of Odontogenic Infection: Abscess versus Cellulitis, Acute and Chronic Forms](#inf_ch42_etiology_classification_pathways_abscess_cellulitis) - *Orofacial Infections*
-240. [Microbiology of Odontogenic Infections and Antibiotic Therapy: Indications, Selection and Choice of Drug](#inf_ch42_microbiology_and_antibiotic_therapy_of_odontogenic_infection) - *Orofacial Infections*
-241. [Spread of Orofacial Infection: Routes, Lymph Nodes, Factors, Barriers and Anatomical Considerations](#inf_ch42_spread_of_orofacial_infection_lymph_nodes_barriers) - *Orofacial Infections*
-242. [Evaluation of the Patient with Orofacial Infection: History, Examination, Clinical Features and Imaging](#inf_ch42_evaluation_of_patient_with_orofacial_infection_imaging) - *Orofacial Infections*
-243. [Principles of Management of Acute Extensive Orofacial Infection: Airway, Admission, Drainage, Hilton's Method and Supportive Care](#inf_ch42_principles_of_management_incision_drainage_hiltons_method) - *Orofacial Infections*
-244. [Fascial Spaces of the Head and Neck: Organization of Cervical Fascia, Grodinsky and Holyoke Spaces and Classification of Spaces](#inf_ch42_fascial_spaces_cervical_fascia_classification) - *Orofacial Infections*
-245. [Primary Maxillary Spaces: Upper Lip, Canine Fossa, Palatal, Buccal and Infratemporal Space Infections](#inf_ch42_primary_maxillary_spaces_lip_canine_palatal_buccal_infratemporal) - *Orofacial Infections*
-246. [Primary Mandibular Spaces: Submental, Submandibular and Sublingual Space Infections](#inf_ch42_primary_mandibular_spaces_submental_submandibular_sublingual) - *Orofacial Infections*
-247. [Secondary Fascial Spaces: Temporal, Parotid, Masticatory and Submasseteric Space Infections](#inf_ch42_secondary_spaces_temporal_parotid_masticatory_submasseteric) - *Orofacial Infections*
-248. [Pterygomandibular, Lateral Pharyngeal, Retropharyngeal and Peritonsillar Spaces: Anatomy, Features and Drainage](#inf_ch42_pterygomandibular_lateral_pharyngeal_retropharyngeal_peritonsillar) - *Orofacial Infections*
-249. [Pericoronitis and Pericoronal Abscess: Definition, Etiology, Clinical Features and Spread](#inf_ch42_pericoronitis_pericoronal_abscess) - *Orofacial Infections*
-250. [Ludwig's Angina: Definition, Etiology, Pathology, Microbiology, Clinical Features, Spread and Fate](#inf_ch42_ludwigs_angina_definition_etiology_microbiology_clinical_features) - *Orofacial Infections*
-251. [Ludwig's Angina: Principles of Treatment, Airway Maintenance, Surgical Decompression, Antibiotics and Protocol](#inf_ch42_ludwigs_angina_principles_of_treatment_airway_drainage_antibiotics) - *Orofacial Infections*
-252. [Life-Threatening Complications: Carotid Sheath, Brain Abscess, Meningitis, Mediastinitis and Cavernous Sinus Thrombophlebitis](#inf_ch42_complications_carotid_sheath_brain_abscess_meningitis_mediastinitis_cavernous_sinus) - *Orofacial Infections*
-253. [Osteomyelitis of the Jaws: Definition, Predisposing Factors, Etiology, Pathogenesis, Blood Supply and Microbiology](#inf_ch43_osteomyelitis_definition_predisposing_pathogenesis_microbiology) - *Orofacial Infections*
-254. [Classification and Staging of Osteomyelitis: Hudson, Vibhagool and Cierny Systems](#inf_ch43_classification_and_staging_of_osteomyelitis) - *Orofacial Infections*
-255. [Acute Pyogenic Osteomyelitis: Microbiology, Etiology and Clinical Features](#inf_ch43_acute_pyogenic_osteomyelitis_etiology_clinical_features) - *Orofacial Infections*
-256. [Chronic Osteomyelitis: Clinical Features, Radiographic Findings and Imaging (CT, Radioisotope, PET)](#inf_ch43_chronic_osteomyelitis_radiographic_findings_and_imaging) - *Orofacial Infections*
-257. [Management of Osteomyelitis: Principles, Conservative Treatment, Antibiotic Regimens and Complications](#inf_ch43_diagnosis_conservative_management_antibiotic_regimens_complications) - *Orofacial Infections*
-258. [Hyperbaric Oxygen Therapy in Osteomyelitis and Osteoradionecrosis: Principle, Protocols, Contraindications and Complications](#inf_ch43_hyperbaric_oxygen_therapy_in_osteomyelitis_and_orn) - *Orofacial Infections*
-259. [Surgical Management of Osteomyelitis: Drainage, Debridement, Decortication, Sequestrectomy, Saucerization, Resection and Reconstruction](#inf_ch43_surgical_management_decortication_sequestrectomy_saucerization_resection) - *Orofacial Infections*
-260. [Infantile Osteomyelitis, Garre's Sclerosing Osteomyelitis and Chronic Sclerosing Osteomyelitis](#inf_ch43_infantile_garres_and_chronic_sclerosing_osteomyelitis) - *Orofacial Infections*
-261. [Actinomycotic Osteomyelitis of the Jaws: Definition, Types, Pathogenesis, Clinical Features, Diagnosis and Management](#inf_ch43_actinomycotic_osteomyelitis_of_the_jaws) - *Orofacial Infections*
-262. [Tuberculous Osteomyelitis of the Jaw Bones: Etiopathogenesis, Clinical Presentation and the Ten-Point Protocol](#inf_ch43_tuberculous_osteomyelitis_of_the_jaw_bones) - *Orofacial Infections*
-263. [Osteoradionecrosis of the Facial Bones: Radiation Effects, Definition, Incidence, Etiopathology, Clinical and Radiological Features](#inf_ch43_osteoradionecrosis_radiation_effects_definition_etiopathology_clinical_features) - *Orofacial Infections*
-264. [Osteoradionecrosis: Treatment, Marx Staging Protocol (Flowchart 43.1) and Prevention (Pre- and Postirradiation Dental Care)](#inf_ch43_osteoradionecrosis_treatment_staging_algorithm_and_prevention) - *Orofacial Infections*
-265. [Trigeminal Neuralgia: Definition, History, Etiology and Pathogenesis](#neuro_ch44_etiology) - *Facial Neuropathology*
-266. [Trigeminal Neuralgia: General and Clinical Characteristics](#neuro_ch44_clinical) - *Facial Neuropathology*
-267. [Diagnosis of Trigeminal Neuralgia: Criteria, Algorithm and Diagnostic Blocks](#neuro_ch44_diagnosis) - *Facial Neuropathology*
-268. [Medical Management of Trigeminal Neuralgia](#neuro_ch44_medical) - *Facial Neuropathology*
-269. [Surgical Treatment of Trigeminal Neuralgia: Peripheral Injections, Neurectomy, Cryotherapy and Radiofrequency](#neuro_ch44_peripheral) - *Facial Neuropathology*
-270. [Gasserian Ganglion Procedures: Hartel's Points, Glycerol, Radiofrequency and Balloon Compression](#neuro_ch44_gasserian) - *Facial Neuropathology*
-271. [Intracranial Procedures: Microvascular Decompression, Root Section, Tractotomy and Gamma Knife](#neuro_ch44_intracranial) - *Facial Neuropathology*
-272. [Sensory Disturbances: Terminology, Etiology and Incidence of Trigeminal Nerve Injury](#neuro_ch45_terminology) - *Facial Neuropathology*
-273. [Classification of Nerve Injuries: Seddon and Sunderland](#neuro_ch45_classification) - *Facial Neuropathology*
-274. [Neuritis, Neuropathic Events and Traumatic Neuromas](#neuro_ch45_neuroma) - *Facial Neuropathology*
-275. [Evaluation of Trigeminal Nerve Injury and Clinical Neurosensory Testing](#neuro_ch45_evaluation) - *Facial Neuropathology*
-276. [Management of Nerve Injuries: Microneurosurgery, Grafts and Nerve Guidance](#neuro_ch45_management) - *Facial Neuropathology*
-277. [Facial Nerve: Roots, Course, Branches and Ganglia](#neuro_ch46_anatomy) - *Facial Neuropathology*
-278. [Facial Paralysis: Upper and Lower Motor Neuron Types, Signs and Associated Syndromes](#neuro_ch46_palsy_types) - *Facial Neuropathology*
-279. [Etiology of Facial Paralysis, Iatrogenic Injury and Local Anesthetic Palsy](#neuro_ch46_etiology) - *Facial Neuropathology*
-280. [Evaluation of Facial Nerve Function, House-Brackmann Grading and Prognosis](#neuro_ch46_evaluation) - *Facial Neuropathology*
-281. [Surgical Treatment of Facial Nerve Injury: Repair, Grafting, Reanimation and Masking](#neuro_ch46_surgery) - *Facial Neuropathology*
-282. [Bell's Palsy and Ramsay-Hunt Syndrome](#neuro_ch46_bells) - *Facial Neuropathology*
-283. [Premalignant Lesions and Conditions: Definitions, WHO Classification and Risk](#onc_ch47_classification) - *Premalignancy and Oral Cancer*
-284. [Leukoplakia: Definition, Etiology, Clinical Types and Histopathology](#onc_ch47_leukoplakia) - *Premalignancy and Oral Cancer*
-285. [Management of Leukoplakia: Medical Therapy and Surgical Removal](#onc_ch47_leukoplakia_mx) - *Premalignancy and Oral Cancer*
-286. [Erythroplakia](#onc_ch47_erythroplakia) - *Premalignancy and Oral Cancer*
-287. [Oral Submucous Fibrosis: Etiopathogenesis and Clinical Features](#onc_ch47_osmf) - *Premalignancy and Oral Cancer*
-288. [Oral Submucous Fibrosis: Clinical and Histological Classifications](#onc_ch47_osmf_staging) - *Premalignancy and Oral Cancer*
-289. [Management of Oral Submucous Fibrosis](#onc_ch47_osmf_management) - *Premalignancy and Oral Cancer*
-290. [Oral Lichen Planus, Grinspan's Syndrome and Lichenoid Reaction](#onc_ch47_lichen_planus) - *Premalignancy and Oral Cancer*
-291. [Oral Cancer: Incidence, Anatomical Subsites and Etiology](#onc_ch48_etiology) - *Premalignancy and Oral Cancer*
-292. [Oral Cancer: Routes of Spread, Clinical Features and Biopsy](#onc_ch48_spread) - *Premalignancy and Oral Cancer*
-293. [Imaging, FNAC and TNM Staging of Oral Cancer](#onc_ch48_staging) - *Premalignancy and Oral Cancer*
-294. [Management of Oral Cancer: Principles, Early Stage, Radiotherapy and Brachytherapy](#onc_ch48_early) - *Premalignancy and Oral Cancer*
-295. [Surgical Resection: Margins, Approaches, Mandibulectomy and Composite Resection](#onc_ch48_resection) - *Premalignancy and Oral Cancer*
-296. [Reconstruction After Oral Cancer Surgery](#onc_ch48_reconstruction) - *Premalignancy and Oral Cancer*
-297. [Neck Lymph Nodes: Examination, Levels and Management](#onc_ch48_neck) - *Premalignancy and Oral Cancer*
-298. [Neck Dissection: Classification and Skin Incisions](#onc_ch48_neck_dissection) - *Premalignancy and Oral Cancer*
-299. [Adjuvant Therapy, Survival and the Role of the Dental Practitioner](#onc_ch48_adjuvant) - *Premalignancy and Oral Cancer*
-300. [Dental Implants: History, Definitions and Osseointegration](#impl_ch49_osseointegration) - *Implants*
-301. [Implant Rationale and Classification by Placement and Bone Volume](#impl_ch49_classification) - *Implants*
-302. [Bone Density, Prosthetic Options and Loading Protocols](#impl_ch49_density) - *Implants*
-303. [Implant Materials and Titanium Surfaces](#impl_ch49_materials) - *Implants*
-304. [Advantages of Implants and Parts of an Implant System](#impl_ch49_parts) - *Implants*
-305. [Patient Selection, Contraindications and Clinical Examination](#impl_ch49_selection) - *Implants*
-306. [Radiographic Assessment and Treatment Sequence in Implant Dentistry](#impl_ch49_imaging) - *Implants*
-307. [Armamentarium, Surgical Principles, Thermal Injury and Primary Stability](#impl_ch49_principles) - *Implants*
-308. [Surgical Guides, Preoperative Care, Anesthesia, Incisions and Flap Designs](#impl_ch49_flaps) - *Implants*
-309. [Drilling, Insertion, Postoperative Care, Second Stage and Impressions](#impl_ch49_placement) - *Implants*
-310. [Surgical Complications of Implant Therapy](#impl_ch49_complications) - *Implants*
-311. [Peri-implantitis, Explantation, Prosthetic Complications and Maintenance](#impl_ch49_periimplantitis) - *Implants*
-312. [Hemorrhage: Definition, Types and Steps of Hemostasis](#emerg_ch50_types_hemostasis) - *Medical Emergencies*
-313. [Coagulation Factors and the Coagulation Cascade](#emerg_ch50_coagulation) - *Medical Emergencies*
-314. [Evaluation of the Bleeding Patient and Screening Tests (BT, Platelets, PT, PTT)](#emerg_ch50_evaluation) - *Medical Emergencies*
-315. [Local Hemostasis: Mechanical and Thermal Methods](#emerg_ch50_local_mechanical) - *Medical Emergencies*
-316. [Chemical Local Hemostatics and Systemic Agents (Blood Products)](#emerg_ch50_agents) - *Medical Emergencies*
-317. [Control of Hemorrhage from Major Arteries and Arterial Ligation](#emerg_ch50_arteries) - *Medical Emergencies*
-318. [Hemophilia A and B: Severity, Factor Replacement and Dental Management](#emerg_ch50_hemophilia) - *Medical Emergencies*
-319. [Von Willebrand Disease and Acquired Coagulation Disorders (Vitamin K, Liver)](#emerg_ch50_vwd_acquired) - *Medical Emergencies*
-320. [Management of the Patient on Oral Anticoagulants and Antiplatelet Drugs; INR](#emerg_ch50_anticoagulants) - *Medical Emergencies*
-321. [Shock: Definition, Classification, Hypovolemic Shock and Its Management](#emerg_ch50_shock) - *Medical Emergencies*
-322. [Cardiogenic, Septic and Neurogenic Shock (Vasovagal Syncope)](#emerg_ch50_shock_other) - *Medical Emergencies*
-323. [Medical Emergencies in the Dental Clinic: Definition, Patient at Risk and Preparedness](#emerg_ch51_preparedness) - *Medical Emergencies*
-324. [Emergency Drug Kit: Essential and Optional Drugs with Doses](#emerg_ch51_drug_kit) - *Medical Emergencies*
-325. [Emergency Instruments and Equipment: AED, Oxygen, Airway Devices and Monitors](#emerg_ch51_equipment) - *Medical Emergencies*
-326. [Emergency Drugs I: Adrenaline, Oxygen, Diazepam, Salbutamol, Saline, Atropine, Antihistamine, Nitroglycerin, Hydrocortisone](#emerg_ch51_drugs_first) - *Medical Emergencies*
-327. [Emergency Drugs II: Dextrose, Esmolol, Ephedrine, Glucagon, Naloxone, Flumazenil, Aspirin, Ammonia](#emerg_ch51_drugs_second) - *Medical Emergencies*
-328. [Basic Life Support and the Automatic External Defibrillator in the Dental Clinic](#emerg_ch51_bls) - *Medical Emergencies*
-329. [Vasovagal Syncope and Hyperventilation](#emerg_ch51_syncope) - *Medical Emergencies*
-330. [Asthma and Bronchospasm; Allergic Reaction and Anaphylaxis](#emerg_ch51_asthma_anaphylaxis) - *Medical Emergencies*
-331. [Hypoglycemia and Hyperglycemia in the Dental Clinic](#emerg_ch51_glycemic) - *Medical Emergencies*
-332. [Angina Pectoris and Acute Myocardial Infarction](#emerg_ch51_chest_pain) - *Medical Emergencies*
-333. [Seizures and Drug Overdose Reactions (Lidocaine, Opioid, Benzodiazepine)](#emerg_ch51_seizure_overdose) - *Medical Emergencies*
-334. [Choking, Foreign Body Aspiration and Cricothyrotomy](#emerg_ch51_foreign_body) - *Medical Emergencies*
-335. [Hypotension and Hypertension in the Dental Chair](#emerg_ch51_bp) - *Medical Emergencies*
-336. [Cerebrovascular Accident and Transient Ischemic Attack](#emerg_ch51_stroke) - *Medical Emergencies*
-337. [Cardiac Arrest and CPR: Definition, Pathophysiology, Causes and Diagnosis](#emerg_ch52_arrest) - *Medical Emergencies*
-338. [Basic Life Support: Airway Management and Foreign Body Obstruction](#emerg_ch52_airway) - *Medical Emergencies*
-339. [Basic Life Support: Breathing and Expired Air Resuscitation](#emerg_ch52_breathing) - *Medical Emergencies*
-340. [Basic Life Support: Circulation Check and External Cardiac Compression](#emerg_ch52_compression) - *Medical Emergencies*
-341. [Advanced Cardiac Life Support: Surveys and Drug Therapy](#emerg_ch52_acls) - *Medical Emergencies*
-342. [Other CPR Drugs, Post-Arrest Complications and Outcome of Resuscitation](#emerg_ch52_outcome) - *Medical Emergencies*
-343. [Advances in Imaging: Digital Radiography, CT, MRI, PET and PET/CT](#adv_ch53_imaging) - *Recent Advances*
-344. [3D Surface Imaging, Rapid Prototyping, Stereolithography, Surgical Guides and Custom Implants](#adv_ch53_models_guides) - *Recent Advances*
-345. [Intraoperative Navigation and Robotic Surgery](#adv_ch53_navigation_robotics) - *Recent Advances*
-346. [Minimally Invasive Surgery and Endoscopy in the Maxillofacial Region](#adv_ch53_endoscopy) - *Recent Advances*
-347. [Tissue Engineering and Regeneration: BMP, Stem Cells and Scaffolds](#adv_ch53_tissue_engineering) - *Recent Advances*
-348. [Advances in Local Anesthesia: Articaine, Phentolamine Reversal and Delivery Devices](#adv_ch53_local_anesthesia) - *Recent Advances*
-349. [Advances in TMJ Surgery: Arthroscopy, One Point Arthroscopy and Buccal Pad of Fat](#adv_ch53_tmj) - *Recent Advances*
-350. [Trauma Advances I: IMF Screws, Rapid IMF, Resorbable Plates and SonicWeld](#adv_ch53_fixation_resorbable) - *Recent Advances*
-351. [Trauma Advances II: Self-drilling Screws, Locking, 3D and Condylar Plates, Porous Polyethylene](#adv_ch53_fixation_plates) - *Recent Advances*
-352. [Advances in Topical Hemostatic Agents and Tissue Sealants](#adv_ch53_hemostats) - *Recent Advances*
-353. [Atraumatic Extraction: Luxators, Periotomes, Piezotome, Easy X-TRAC and Physics Forceps](#adv_ch53_atraumatic) - *Recent Advances*
-354. [Ultrasonic and Plasma Tissue Dissection; Hydrogen Peroxide Gas Plasma Sterilization](#adv_ch53_dissection_sterilization) - *Recent Advances*
-355. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+68. [Infection, Cross Infection and the Chain of Infection](#prin_ch07_cross_infection) - *Principles of Oral Surgery*
+69. [Infections of Concern: Bacteria, Herpes Group and Other Viruses](#prin_ch07_bacterial_viral) - *Principles of Oral Surgery*
+70. [Hepatitis B and Hepatitis C](#prin_ch07_hepatitis) - *Principles of Oral Surgery*
+71. [Human Immunodeficiency Virus: Disease and Oral Manifestations](#prin_ch07_hiv) - *Principles of Oral Surgery*
+72. [Universal Precautions, Handwashing and Personal Protection](#prin_ch07_universal_precautions) - *Principles of Oral Surgery*
+73. [Surface Disinfection, Sharps, Dental Unit Water and Specimens](#prin_ch07_surfaces_equipment) - *Principles of Oral Surgery*
+74. [Needlestick Injury and Postexposure Prophylaxis](#prin_ch07_needlestick_pep) - *Principles of Oral Surgery*
+75. [Operating on an HIV Positive or High Risk Patient](#prin_ch07_hiv_theatre) - *Principles of Oral Surgery*
+76. [Biomedical Waste Disposal](#prin_ch07_waste_disposal) - *Principles of Oral Surgery*
+77. [Local Anesthesia: Definitions, Classification of Agents, Nerve Physiology & Mechanism of Action](#la_ch09_definitions_classification_mechanism) - *Local Anesthesia*
+78. [Pharmacology of Local Anesthetics: Lignocaine, Cartridge Composition, Epinephrine, Felypressin & Maximum Doses](#la_ch09_pharmacology_lignocaine_vasoconstrictors_doses) - *Local Anesthesia*
+79. [Armamentarium, Topical Anesthesia & Infiltration Techniques in Local Anesthesia](#la_ch09_armamentarium_topical_infiltration) - *Local Anesthesia*
+80. [Maxillary Nerve Blocks: PSA, Infraorbital, Palatine, Nasopalatine & Extraoral Maxillary Block](#la_ch09_maxillary_nerve_blocks) - *Local Anesthesia*
+81. [Mandibular Nerve Blocks: Inferior Alveolar (Pterygomandibular), Mental, Gow-Gates & Vazirani-Akinosi](#la_ch09_mandibular_nerve_blocks_ianb_gow_gates_akinosi) - *Local Anesthesia*
+82. [Complications of Local Anesthesia: Local & Systemic, Causes, Prevention & Management](#la_ch09_complications_management) - *Local Anesthesia*
+83. [Exodontia: Definitions, Techniques of Extraction, Indications & Contraindications](#exo_ch18_techniques_indications_contraindications) - *Exodontia and Minor Oral Surgery*
+84. [Extraction Forceps, Elevators & Mechanical Principles (Lever, Wedge, Wheel and Axle)](#exo_ch18_forceps_elevators_mechanical_principles) - *Exodontia and Minor Oral Surgery*
+85. [Intra-alveolar (Simple) Extraction: Preparation, Positions & Step-by-Step Procedure](#exo_ch18_simple_extraction_procedure) - *Exodontia and Minor Oral Surgery*
+86. [Complications of Tooth Extraction & Post-Extraction Care (with Appendix 1 Management)](#exo_ch18_complications_post_extraction_care) - *Exodontia and Minor Oral Surgery*
+87. [Minor Oral Surgery: Purpose, Principles, Surgical Diagnosis & Basic Necessities](#exo_ch19_principles_surgical_diagnosis_necessities) - *Exodontia and Minor Oral Surgery*
+88. [Transalveolar (Open) Extraction: Indications, Pre-extraction Assessment, Multiple Extractions & Postage Stamp Technique](#exo_ch19_transalveolar_extraction_assessment_postage_stamp) - *Exodontia and Minor Oral Surgery*
+89. [Incisions and Flap Design in Oral Surgery](#exo_ch19_incisions_flap_design) - *Exodontia and Minor Oral Surgery*
+90. [Tissue Handling, Hemostasis, Dead Space, Decontamination & Debridement](#exo_ch19_tissue_handling_hemostasis_dead_space_debridement) - *Exodontia and Minor Oral Surgery*
+91. [Impacted Teeth: Definitions, Terminology, Etiology & Theories of Impaction](#exo_ch20_impaction_definitions_etiology) - *Exodontia and Minor Oral Surgery*
+92. [Supernumerary Teeth & Frequency of Impacted Teeth](#exo_ch20_supernumerary_teeth_frequency) - *Exodontia and Minor Oral Surgery*
+93. [Indications for Removal of Impacted Third Molars, Pericoronitis & Risk-Benefit](#exo_ch20_indications_pericoronitis_risk_benefit) - *Exodontia and Minor Oral Surgery*
+94. [Classification of Impacted Teeth: AAOMS, Winter, Pell and Gregory, Quek, Maxillary Third Molar & Canine Classes](#exo_ch20_classification_impacted_teeth) - *Exodontia and Minor Oral Surgery*
+95. [Radiological Examination, Factors of Surgical Difficulty & Difficulty Indices](#exo_ch20_radiology_difficulty_indices) - *Exodontia and Minor Oral Surgery*
+96. [Surgical Removal of Impacted Teeth: Isolation, Anesthesia, Flaps, Bone Removal, Sectioning & Closure](#exo_ch20_surgical_removal_technique) - *Exodontia and Minor Oral Surgery*
+97. [Germectomy, Coronectomy & Complications of Impacted Tooth Surgery](#exo_ch20_germectomy_coronectomy_complications) - *Exodontia and Minor Oral Surgery*
+98. [Surgical Endodontics: Definition, Objectives, Indications & Contraindications](#exo_ch21_surgical_endodontics_indications_contraindications) - *Exodontia and Minor Oral Surgery*
+99. [Apicoectomy: Procedures, Flaps, Steps, Retropreparation, Retrograde Filling & Complications](#exo_ch21_apicoectomy_technique_retrograde_filling) - *Exodontia and Minor Oral Surgery*
+100. [Anatomy of the Temporomandibular Joint: Bony Components, Capsule, Ligaments and Articular Disk](#tmj_ch22_anatomy_capsule_ligaments_disk) - *Temporomandibular Joint*
+101. [TMJ: Blood Supply, Nerve Supply, Movements and Distinctive Features](#tmj_ch22_nerve_supply_movements_features) - *Temporomandibular Joint*
+102. [Classification of Temporomandibular Joint Disorders and Trismus](#tmj_ch22_disorders_classification_trismus) - *Temporomandibular Joint*
+103. [Dislocation of the TMJ: Classification, Acute Dislocation, Reduction and Long-standing Dislocation](#tmj_ch22_acute_and_long_standing_dislocation) - *Temporomandibular Joint*
+104. [Chronic Recurrent (Habitual) Dislocation of the TMJ: Etiology, Management and Eminectomy](#tmj_ch22_recurrent_dislocation_and_eminectomy) - *Temporomandibular Joint*
+105. [Surgical Approaches to the Temporomandibular Joint and Mandibular Condyle](#tmj_ch22_surgical_approaches) - *Temporomandibular Joint*
+106. [TMJ Ankylosis: Definition, Classification, Etiopathology and Pathogenesis](#tmj_ch23_definition_classification_etiology) - *Temporomandibular Joint*
+107. [TMJ Ankylosis: Clinical Features, Radiology, Sawhney and CT Grading, and Sequelae](#tmj_ch23_clinical_features_diagnosis_grading) - *Temporomandibular Joint*
+108. [Management of TMJ Ankylosis: Condylectomy, Gap Arthroplasty and Interpositional Arthroplasty](#tmj_ch23_condylectomy_gap_interpositional_arthroplasty) - *Temporomandibular Joint*
+109. [Kaban's Protocol, Temporalis Myofascial Flap and Costochondral Graft Reconstruction](#tmj_ch23_kaban_protocol_temporalis_costochondral) - *Temporomandibular Joint*
+110. [Complications of Ankylosis Surgery, Frey's Syndrome and Reankylosis](#tmj_ch23_complications_frey_syndrome_recurrence) - *Temporomandibular Joint*
+111. [Myofascial Pain Dysfunction Syndrome: Definition, History, Trigger Points and Etiopathogenesis](#tmj_ch24_mpds_definition_etiology) - *Temporomandibular Joint*
+112. [MPDS: Symptoms, History Taking and Physical Examination of the Masticatory System](#tmj_ch24_symptoms_history_examination) - *Temporomandibular Joint*
+113. [MPDS and TMJ Disorders: Radiographs, Advanced Imaging and Psychological Evaluation](#tmj_ch24_imaging_psychological_evaluation) - *Temporomandibular Joint*
+114. [Internal Derangement of the TMJ: Disk Displacement with and without Reduction](#tmj_ch24_internal_derangement) - *Temporomandibular Joint*
+115. [Management of MPDS: Objectives, Diagnostic Blocks, Medication, Physiotherapy and Stress Control](#tmj_ch24_management_medical_physiotherapy) - *Temporomandibular Joint*
+116. [TMJ Intra-articular Injection, Occlusal Splints and Arthrocentesis](#tmj_ch24_injections_splints_arthrocentesis) - *Temporomandibular Joint*
+117. [TMJ Arthroscopy and Surgical Treatment of Temporomandibular Joint Dysfunction](#tmj_ch24_arthroscopy_surgical_treatment) - *Temporomandibular Joint*
+118. [General Care of the Injured Patient and Basic Principles: Priorities, Bleeding Control and Circulation](#trauma_ch29_general_care_principles_abc) - *Maxillofacial Trauma*
+119. [Airway Maintenance in Maxillofacial Trauma: Causes of Obstruction, Nonsurgical Measures and Tracheostomy](#trauma_ch29_airway_maintenance_tracheostomy) - *Maxillofacial Trauma*
+120. [Soft Tissue Injuries of the Face: Wound Management, Types of Wounds, Gunshot Injuries and Supportive Therapy](#trauma_ch29_soft_tissue_injuries_wound_management) - *Maxillofacial Trauma*
+121. [Maxillofacial Skeletal Injuries: Etiology, Preliminary Examination and History Taking](#trauma_ch30_etiology_preliminary_examination_history) - *Maxillofacial Trauma*
+122. [Local Clinical Examination of Maxillofacial Injuries: Extraoral, Intraoral, CSF Leak and Radiological Examination](#trauma_ch30_clinical_examination_radiology) - *Maxillofacial Trauma*
+123. [Fractures of the Jaw Bones: Signs and Symptoms, Principles of Treatment, Reduction (Closed and Open) and Immobilization](#trauma_ch30_fracture_signs_principles_of_treatment) - *Maxillofacial Trauma*
+124. [Intermaxillary Fixation: Dental Wiring Techniques (Essig, Gilmer, Risdon, Ivy, Stout) and Erich Arch Bars](#trauma_ch30_dental_wiring_arch_bars) - *Maxillofacial Trauma*
+125. [Splints for Jaw Fractures: Lateral Compression Splint, Gunning Splint, Peralveolar and Circumferential Wiring, Cast Metal Splint](#trauma_ch30_splints_peralveolar_circumferential_wiring) - *Maxillofacial Trauma*
+126. [Methods of Fixation: External Fixation (Head Cap, Halo), Internal Suspension, Transosseous Wiring, Antral Pack and Balloon](#trauma_ch30_methods_of_fixation_external_internal_suspension) - *Maxillofacial Trauma*
+127. [Bone Plate Osteosynthesis: Compression (AO) Plates, Champy Miniplates, Ideal Osteosynthesis Lines and Complications](#trauma_ch30_bone_plate_osteosynthesis_miniplates) - *Maxillofacial Trauma*
+128. [Applied and Surgical Anatomy of the Middle Third of the Face: Boundaries, Pillars, Nerves, Vessels and Orbit](#trauma_ch31_midface_applied_surgical_anatomy) - *Maxillofacial Trauma*
+129. [Classification of Midfacial Fractures: LeFort, Erich, Rowe and Williams, Marciani Modification and Dentoalveolar Fractures](#trauma_ch31_classification_of_midface_fractures) - *Maxillofacial Trauma*
+130. [LeFort I, II and III Fractures and Midline Separation of the Maxilla: Fracture Lines and Clinical Signs](#trauma_ch31_lefort_fractures_signs) - *Maxillofacial Trauma*
+131. [Fractures of the Zygomatic Complex: Applied Anatomy, Displacement, Classifications (Rowe, Manson, Zing, Ogata) and Signs](#trauma_ch31_zygomatic_complex_fractures) - *Maxillofacial Trauma*
+132. [Diplopia in Midface and Zygomatic Fractures: Types, Causes, Ocular Level, Forced Duction Test and Hess Chart](#trauma_ch31_diplopia_forced_duction_hess) - *Maxillofacial Trauma*
+133. [Enophthalmos, Blindness and Retrobulbar Hemorrhage in Midface Fractures](#trauma_ch31_enophthalmos_blindness_retrobulbar_hemorrhage) - *Maxillofacial Trauma*
+134. [Principles of Treatment of Midfacial Fractures and Methods of Reduction: Manual, Disimpaction Forceps and Elastic Traction](#trauma_ch32_principles_methods_of_reduction_midface) - *Maxillofacial Trauma*
+135. [Conservative and Open Treatment of Midface Fractures: Fixation by LeFort Type, Incisions and Manson's Energy Table](#trauma_ch32_conservative_open_treatment_midface) - *Maxillofacial Trauma*
+136. [Fracture of the Floor of the Orbit (Blow-out Fracture): Mechanism, Diagnosis and Treatment](#trauma_ch32_blowout_orbital_floor_fracture) - *Maxillofacial Trauma*
+137. [Treatment of Zygomatic Complex Fractures: Approaches (Gillies, Keen), Fixation Sites, Orbital Floor and Rim, Coronoid and Malunion](#trauma_ch32_zygomatic_fracture_treatment_approaches) - *Maxillofacial Trauma*
+138. [Fractures of the Nasal Bones: Types, Diagnosis, Closed Reduction (Walsham's and Asche's Forceps), Packing and Splints](#trauma_ch32_nasal_bone_fractures_treatment) - *Maxillofacial Trauma*
+139. [Applied Surgical Anatomy of the Mandible: Structure, Trajectories, Areas of Weakness, Blood Supply and Nerve Supply](#trauma_ch33_applied_anatomy_mandible) - *Maxillofacial Trauma*
+140. [Muscle Action and Displacement of Mandibular Fractures: Symphysis, Canine, Body and Edentulous Mandible](#trauma_ch33_muscle_action_displacement_mandibular_fractures) - *Maxillofacial Trauma*
+141. [Mandibular Fractures: Incidence, Etiology, Kruger's General Classification and Anatomical Classifications](#trauma_ch33_incidence_etiology_kruger_anatomical_classification) - *Maxillofacial Trauma*
+142. [Favorable and Unfavorable Fractures, Kazanjian and Converse Classification, AO (FLOSA) Classification and Grades of Severity](#trauma_ch33_favorability_kazanjian_ao_classification) - *Maxillofacial Trauma*
+143. [Mandibular Fractures in Children: Incidence, Conservative Therapy, Splints and Open Reduction](#trauma_ch34_mandibular_fractures_in_children) - *Maxillofacial Trauma*
+144. [Closed Reduction of Adult Mandibular Fractures and Indications for Open Reduction](#trauma_ch34_closed_reduction_and_open_reduction_indications) - *Maxillofacial Trauma*
+145. [Surgical Approaches to the Mandible: Intraoral Symphysis and Body Approaches and Risdon's Extraoral Incision](#trauma_ch34_surgical_approaches_to_the_mandible) - *Maxillofacial Trauma*
+146. [Transosseous Wiring: Upper Border and Lower Border Techniques and Detached Bone Fragments](#trauma_ch34_transosseous_wiring_upper_and_lower_border) - *Maxillofacial Trauma*
+147. [Teeth in the Line of Fracture: Old and Present Concepts, Management and Absolute Indications for Removal](#trauma_ch34_teeth_in_the_line_of_fracture) - *Maxillofacial Trauma*
+148. [Bone Plating in Mandibular Fractures: Noncompression Miniplate Osteosynthesis, Specifications, Technique and Complications](#trauma_ch34_bone_plating_miniplate_osteosynthesis) - *Maxillofacial Trauma*
+149. [Compression Plates (DCP and Eccentric DCP) and Reconstruction Plates in Mandibular Fractures](#trauma_ch34_compression_and_reconstruction_plates) - *Maxillofacial Trauma*
+150. [Mandibular Fractures with Multiple Facial Fractures and Fractures of the Edentulous Mandible](#trauma_ch34_multiple_facial_fractures_and_edentulous_mandible) - *Maxillofacial Trauma*
+151. [Complications of Mandibular Fracture Management: Early Complications, Malunion, Delayed Union and Nonunion](#trauma_ch34_complications_of_mandibular_fracture_management) - *Maxillofacial Trauma*
+152. [Incidence and Classification of Condylar Fractures: Unilateral or Bilateral, Rowe and Killey, MacLennan and Wassmund](#trauma_ch35_incidence_and_classification_of_condylar_fractures) - *Maxillofacial Trauma*
+153. [Comprehensive and Other Classifications of Condylar Fractures: Lindhal, Thoma, and Spiessel and Schroll](#trauma_ch35_lindhal_thoma_spiessel_classifications) - *Maxillofacial Trauma*
+154. [Etiology and Mechanism of Condylar Fractures](#trauma_ch35_etiology_and_mechanism_of_condylar_fractures) - *Maxillofacial Trauma*
+155. [Diagnostic Findings and Clinical Features of Condylar Fractures](#trauma_ch35_diagnostic_findings_of_condylar_fractures) - *Maxillofacial Trauma*
+156. [Nonsurgical Management of Condylar Fractures](#trauma_ch35_nonsurgical_management_of_condylar_fractures) - *Maxillofacial Trauma*
+157. [Surgical Correction of Condylar Fractures: Indications, Approaches and Fixation by Wiring or Miniplates](#trauma_ch35_surgical_correction_of_condylar_fractures) - *Maxillofacial Trauma*
+158. [Malunion (Dysarthrosis, Meta-arthrosis) and Pseudoarthrosis of the Mandibular Condyle](#trauma_ch35_malunion_dysarthrosis_meta_arthrosis_pseudoarthrosis) - *Maxillofacial Trauma*
+159. [Preprosthetic Surgery: Definition, Objectives, Ideal Denture Base, Examination and Treatment Planning](#prepros_ch36_definition_objectives_denture_base_examination) - *Preprosthetic Surgery*
+160. [Pathophysiology of Edentulous Bone Loss: Causes, Rate and Patterns of Residual Ridge Resorption](#prepros_ch36_edentulous_bone_loss_resorption_patterns) - *Preprosthetic Surgery*
+161. [Alveolectomy and Alveoloplasty: Simple, Intraseptal (Dean), Obwegeser Modification and Secondary](#prepros_ch36_alveolectomy_and_alveoloplasty) - *Preprosthetic Surgery*
+162. [Unfavorable Undercuts and Exostoses: Genial Tubercle, Mylohyoid Ridge, Palatal and Mandibular Tori](#prepros_ch36_genial_tubercle_mylohyoid_ridge_and_tori) - *Preprosthetic Surgery*
+163. [Maxillary Tuberosity Reduction and Soft Tissue Surgery: Flabby Ridge, Denture Hyperplasia, Epulis Fissurata, Papillary Hyperplasia](#prepros_ch36_tuberosity_reduction_and_soft_tissue_surgery) - *Preprosthetic Surgery*
+164. [Frenectomy: Maxillary Labial and Lingual Frenum (Ankyloglossia), Techniques and Complications](#prepros_ch36_frenectomy_labial_and_lingual) - *Preprosthetic Surgery*
+165. [Ridge Extension: Vestibuloplasty of the Labial and Buccal Vestibule (Submucosal, Pocket Inlay, Kazanjian, Godwin, Clark, Obwegeser)](#prepros_ch36_vestibuloplasty_labial_buccal_techniques) - *Preprosthetic Surgery*
+166. [Lingual Vestibuloplasty (Floor of Mouth Lowering): Trauner, Caldwell and Obwegeser Techniques](#prepros_ch36_lingual_vestibuloplasty_floor_of_mouth_lowering) - *Preprosthetic Surgery*
+167. [Ridge Augmentation: Aims, Materials, Superior and Inferior Border, Interpositional, Onlay, Visor and Pedicled Osteotomy](#prepros_ch36_ridge_augmentation_mandibular_and_maxillary) - *Preprosthetic Surgery*
+168. [Sinus Lift, Augmentation with Orthognathic Surgery and Posterior Maxillary Segmental Osteotomy](#prepros_ch36_sinus_lift_orthognathic_augmentation_pmso) - *Preprosthetic Surgery*
+169. [Distraction Osteogenesis for Preprosthetic Purpose and Piezosurgical Ridge Splitting](#prepros_ch36_distraction_osteogenesis_and_ridge_split) - *Preprosthetic Surgery*
+170. [Mental Nerve Transposition and Repositioning of the Inferior Alveolar Nerve](#prepros_ch36_mental_nerve_and_inferior_alveolar_nerve_repositioning) - *Preprosthetic Surgery*
+171. [Cysts of the Jaws and Soft Tissues: Definition, Classification and Cells of Origin](#cyst_ch37_definition_and_classification_of_cysts) - *Cysts and Tumors*
+172. [Cyst Initiation, Enlargement Theories, Bone Resorption and Regression](#cyst_ch37_initiation_enlargement_bone_resorption_regression) - *Cysts and Tumors*
+173. [Primordial Cyst: Clinical, Radiographic and Histological Features, Recurrence and Bramley's Management](#cyst_ch37_primordial_cyst) - *Cysts and Tumors*
+174. [Dentigerous (Follicular) Cyst: Features, Radiographic Types, Treatment and Prognosis](#cyst_ch37_dentigerous_cyst) - *Cysts and Tumors*
+175. [Lateral Periodontal, Botryoid, Glandular Odontogenic and Gingival Cysts (Adult and Newborn)](#cyst_ch37_lateral_periodontal_botryoid_glandular_gingival_cysts) - *Cysts and Tumors*
+176. [Calcifying Odontogenic Cyst (Gorlin's Cyst): Classification, Ghost Cells and Treatment](#cyst_ch37_calcifying_odontogenic_gorlin_cyst) - *Cysts and Tumors*
+177. [Radicular Cyst, Residual Cyst, Paradental Cyst and Multiple Cysts](#cyst_ch37_radicular_residual_paradental_and_multiple_cysts) - *Cysts and Tumors*
+178. [Nonodontogenic Developmental Cysts: Median Mandibular, Median Palatal, Globulomaxillary, Nasopalatine, Nasolabial and Median Lingual](#cyst_ch37_fissural_nasopalatine_nasolabial_cysts) - *Cysts and Tumors*
+179. [Pseudocysts: Solitary (Traumatic) Bone Cyst and Stafne's Idiopathic Bone Cavity](#cyst_ch37_solitary_bone_cyst_and_stafne_cavity) - *Cysts and Tumors*
+180. [Aneurysmal Bone Cyst: Features, Histology and Treatment Options Including Embolization](#cyst_ch37_aneurysmal_bone_cyst) - *Cysts and Tumors*
+181. [Cysts of the Maxillary Antrum, Mucocele and Ranula](#cyst_ch37_antral_cysts_mucocele_and_ranula) - *Cysts and Tumors*
+182. [Developmental Soft Tissue Cysts: Dermoid, Epidermoid, Branchial, Thyroglossal, Cystic Hygroma, Parasitic and Heterotopic](#cyst_ch37_dermoid_branchial_thyroglossal_hygroma_parasitic) - *Cysts and Tumors*
+183. [Diagnosis of Cysts of the Jaws: Clinical Features, Vitality Tests, Radiography, Aspiration, Biopsy and Assessment](#cyst_ch37_diagnosis_aspiration_biopsy_assessment) - *Cysts and Tumors*
+184. [Marsupialization (Decompression): Principle, Indications, Partsch I, Partsch II (Waldron) and Opening into Nose or Antrum](#cyst_ch37_marsupialization_partsch_and_modifications) - *Cysts and Tumors*
+185. [Enucleation of Cysts: Packing, Primary Closure (Intraoral and Extraoral), Reconstruction, Complications and Follow Up](#cyst_ch37_enucleation_complications_follow_up) - *Cysts and Tumors*
+186. [Benign Jaw Tumors: Definitions and Classifications (Odontogenic and Nonodontogenic)](#cyst_ch38_definitions_classification) - *Cysts and Tumors*
+187. [Clinical Evaluation of a Jaw Lesion: History, Examination, Imaging and Biopsy](#cyst_ch38_evaluation_biopsy) - *Cysts and Tumors*
+188. [Principles of Surgical Management of Jaw Tumors, Resection Terminology and Enucleation](#cyst_ch38_surgical_principles_enucleation) - *Cysts and Tumors*
+189. [Marginal (En Bloc) Resection and Peripheral Osteotomy: Intraoral and Extraoral](#cyst_ch38_marginal_resection_peripheral_osteotomy) - *Cysts and Tumors*
+190. [Segmental Resection of the Mandible: Intraoral and Extraoral Approach, Disarticulation and Midline Resection](#cyst_ch38_segmental_resection_disarticulation) - *Cysts and Tumors*
+191. [Maxillectomy for Jaw Tumors: Weber-Fergusson Access, Bone Cuts, Obturator and Modifications](#cyst_ch38_maxillectomy) - *Cysts and Tumors*
+192. [Reconstruction after Jaw Resection: Need, Timing, Immediate and Delayed](#cyst_ch38_reconstruction_after_resection) - *Cysts and Tumors*
+193. [Ameloblastoma: Definition, Origin, Classification, Clinical and Radiological Features](#cyst_ch38_ameloblastoma_clinical_radiology) - *Cysts and Tumors*
+194. [Ameloblastoma: Histopathology and Variants](#cyst_ch38_ameloblastoma_histology_variants) - *Cysts and Tumors*
+195. [Ameloblastoma: Management, Margins, Maxillary Guidelines and Recurrence](#cyst_ch38_ameloblastoma_management) - *Cysts and Tumors*
+196. [Calcifying Epithelial Odontogenic (Pindborg), Squamous and Clear Cell Odontogenic Tumors](#cyst_ch38_ceot_squamous_clear_cell) - *Cysts and Tumors*
+197. [Ameloblastic Fibroma, Fibro-odontoma, Fibrodentinoma and Adenomatoid Odontogenic Tumor](#cyst_ch38_mixed_tumors_aot) - *Cysts and Tumors*
+198. [Odontoma: Compound and Complex Composite Odontoma](#cyst_ch38_odontoma) - *Cysts and Tumors*
+199. [Odontogenic Fibroma, Odontogenic Myxoma and Benign Cementoblastoma](#cyst_ch38_odontogenic_fibroma_myxoma_cementoblastoma) - *Cysts and Tumors*
+200. [Ossifying Fibroma and Juvenile Aggressive Ossifying Fibroma](#cyst_ch38_ossifying_fibroma) - *Cysts and Tumors*
+201. [Osteoma, Gardner Syndrome, Benign Osteoblastoma and Osteochondroma](#cyst_ch38_osteoma_osteoblastoma_osteochondroma) - *Cysts and Tumors*
+202. [Fibro-osseous Lesions and Fibrous Dysplasia of the Jaws](#cyst_ch38_fibrous_dysplasia) - *Cysts and Tumors*
+203. [Cemento-osseous Dysplasias: Periapical, Focal and Florid](#cyst_ch38_cemento_osseous_dysplasias) - *Cysts and Tumors*
+204. [Giant Cell Lesions of the Jaws: Cherubism and Central Giant Cell Granuloma](#cyst_ch38_cherubism_giant_cell_granuloma) - *Cysts and Tumors*
+205. [Keratocystic Odontogenic Tumor: History, Definition, Etiology, Clinical and Radiological Features](#cyst_ch38_kcot_features) - *Cysts and Tumors*
+206. [KCOT: Histopathology, Malignant Change, Recurrence, Genetics and Aspiration](#cyst_ch38_kcot_histology_recurrence) - *Cysts and Tumors*
+207. [KCOT: Treatment Modalities, Bramley's Plan, Carnoy's Solution and Recurrence Data](#cyst_ch38_kcot_treatment) - *Cysts and Tumors*
+208. [Basal Cell Nevus (Gorlin) Syndrome and Future Trends in KCOT](#cyst_ch38_basal_cell_nevus_syndrome) - *Cysts and Tumors*
+209. [Parotid Gland: Surgical Anatomy, Stensen's Duct and Facial Nerve Relations](#saliv_ch39_parotid_anatomy) - *Salivary Gland Disorders*
+210. [Submandibular, Sublingual and Minor Salivary Glands: Surgical Anatomy](#saliv_ch39_submandibular_sublingual_minor) - *Salivary Gland Disorders*
+211. [Salivary Physiology: Secretomotor Pathways, Composition and Functions of Saliva](#saliv_ch39_physiology_saliva) - *Salivary Gland Disorders*
+212. [Classification of Salivary Gland Diseases, Sialorrhea and Xerostomia](#saliv_ch39_classification_sialorrhea_xerostomia) - *Salivary Gland Disorders*
+213. [Sialolithiasis: Etiopathogenesis, Clinical Features, Investigations and Complications](#saliv_ch39_sialolithiasis) - *Salivary Gland Disorders*
+214. [Management of Sialolithiasis: Transoral Sialolithotomy, Lithotripsy and Sialoendoscopy](#saliv_ch39_stone_management) - *Salivary Gland Disorders*
+215. [Sialadenitis: Mumps, Acute Bacterial and Chronic Bacterial Infection](#saliv_ch39_sialadenitis_mumps_bacterial) - *Salivary Gland Disorders*
+216. [Mucocele and Ranula: Salivary Gland Cysts](#saliv_ch39_mucocele_ranula) - *Salivary Gland Disorders*
+217. [Salivary Gland Tumors: Distribution, Pleomorphic Adenoma and Warthin's Tumor](#saliv_ch39_benign_tumors) - *Salivary Gland Disorders*
+218. [Malignant Salivary Tumors and Necrotizing Sialometaplasia](#saliv_ch39_malignant_sialometaplasia) - *Salivary Gland Disorders*
+219. [Sialadenosis and Sjogren's Syndrome](#saliv_ch39_sialadenosis_sjogren) - *Salivary Gland Disorders*
+220. [Sialography: Indications, Contraindications, Technique and Interpretation](#saliv_ch39_sialography) - *Salivary Gland Disorders*
+221. [Salivary Imaging: Plain Films, Scintigraphy, CT, MRI and Ultrasound](#saliv_ch39_imaging_other) - *Salivary Gland Disorders*
+222. [Clinical Examination, Differential Diagnosis and Sialochemistry of Salivary Swellings](#saliv_ch39_examination_dd_sialochemistry) - *Salivary Gland Disorders*
+223. [Parotidectomy: Indications, Incisions, Facial Nerve Identification and Steps](#saliv_ch39_parotidectomy_facial_nerve) - *Salivary Gland Disorders*
+224. [Submandibular Gland Excision and Complications of Salivary Gland Surgery](#saliv_ch39_submandibular_excision_complications) - *Salivary Gland Disorders*
+225. [Orofacial Clefts: Definition, Incidence, Risk of Recurrence and Etiology](#cleft_ch40_incidence_etiology) - *Orofacial Clefts*
+226. [Embryology of the Face and Palate and the Theories of Cleft Formation](#cleft_ch40_embryology) - *Orofacial Clefts*
+227. [Classification of Cleft Lip and Palate, and Associated Syndromes](#cleft_ch40_classification_syndromes) - *Orofacial Clefts*
+228. [Problems of the Cleft Child: Deformity, Hearing, Teeth, Feeding and Speech](#cleft_ch40_problems_feeding_speech) - *Orofacial Clefts*
+229. [Management Protocol of the Cleft Patient: Team, Timing by Age and by Dentition](#cleft_ch40_management_protocol) - *Orofacial Clefts*
+230. [Presurgical Nasoalveolar Moulding (NAM)](#cleft_ch40_nam) - *Orofacial Clefts*
+231. [Alveolar Bone Grafting and Orthodontics in Cleft Lip and Palate](#cleft_ch40_alveolar_graft_orthodontics) - *Orofacial Clefts*
+232. [Unilateral Cleft Lip Repair: Millard's Rotation Advancement](#cleft_ch40_unilateral_lip_repair) - *Orofacial Clefts*
+233. [Bilateral Cleft Lip Repair and Columellar Lengthening](#cleft_ch40_bilateral_lip_repair) - *Orofacial Clefts*
+234. [Cleft Palate Repair: Functions of the Palate, Techniques and Postoperative Care](#cleft_ch40_palate_repair) - *Orofacial Clefts*
+235. [Maxillary Sinus: Anatomy, Blood and Nerve Supply, Growth, Physiology and Functions](#sinus_ch41_anatomy_physiology) - *Maxillary Sinus*
+236. [Applied Surgical Anatomy of the Maxillary Sinus](#sinus_ch41_applied_anatomy) - *Maxillary Sinus*
+237. [Clinical Examination and Radiology of the Maxillary Sinus](#sinus_ch41_examination_radiology) - *Maxillary Sinus*
+238. [Odontogenic Sinusitis: Etiology, Spread from Apical Abscess, Features and Management](#sinus_ch41_odontogenic_sinusitis) - *Maxillary Sinus*
+239. [Acute Maxillary Sinusitis: Signs, Symptoms, Investigations and Management](#sinus_ch41_acute_sinusitis) - *Maxillary Sinus*
+240. [Chronic Maxillary Sinusitis and Surgical Drainage of the Antrum](#sinus_ch41_chronic_sinusitis) - *Maxillary Sinus*
+241. [Oroantral Communication and Fistula: Definition and Etiology](#sinus_ch41_oaf_definition_etiology) - *Maxillary Sinus*
+242. [Oroantral Communication and Fistula: Symptoms, Signs, Confirmation and Sequelae](#sinus_ch41_oaf_clinical_features) - *Maxillary Sinus*
+243. [Management of Oroantral Communication and Fistula: Timing, Supportive and Temporary Measures](#sinus_ch41_oaf_management) - *Maxillary Sinus*
+244. [Buccal Advancement Flap (Rehrmann) and Intranasal Antrostomy](#sinus_ch41_buccal_flap) - *Maxillary Sinus*
+245. [Palatal Rotation Advancement Flap (Ashley) and Combined Flaps](#sinus_ch41_palatal_flap) - *Maxillary Sinus*
+246. [Caldwell-Luc Operation: Indications, Technique and Aftercare](#sinus_ch41_caldwell_luc) - *Maxillary Sinus*
+247. [Functional Endoscopic Sinus Surgery: History, Indications, Anand and Panje Types and Technique](#sinus_ch41_fess) - *Maxillary Sinus*
+248. [Etiology, Classification and Pathways of Odontogenic Infection: Abscess versus Cellulitis, Acute and Chronic Forms](#inf_ch42_etiology_classification_pathways_abscess_cellulitis) - *Orofacial Infections*
+249. [Microbiology of Odontogenic Infections and Antibiotic Therapy: Indications, Selection and Choice of Drug](#inf_ch42_microbiology_and_antibiotic_therapy_of_odontogenic_infection) - *Orofacial Infections*
+250. [Spread of Orofacial Infection: Routes, Lymph Nodes, Factors, Barriers and Anatomical Considerations](#inf_ch42_spread_of_orofacial_infection_lymph_nodes_barriers) - *Orofacial Infections*
+251. [Evaluation of the Patient with Orofacial Infection: History, Examination, Clinical Features and Imaging](#inf_ch42_evaluation_of_patient_with_orofacial_infection_imaging) - *Orofacial Infections*
+252. [Principles of Management of Acute Extensive Orofacial Infection: Airway, Admission, Drainage, Hilton's Method and Supportive Care](#inf_ch42_principles_of_management_incision_drainage_hiltons_method) - *Orofacial Infections*
+253. [Fascial Spaces of the Head and Neck: Organization of Cervical Fascia, Grodinsky and Holyoke Spaces and Classification of Spaces](#inf_ch42_fascial_spaces_cervical_fascia_classification) - *Orofacial Infections*
+254. [Primary Maxillary Spaces: Upper Lip, Canine Fossa, Palatal, Buccal and Infratemporal Space Infections](#inf_ch42_primary_maxillary_spaces_lip_canine_palatal_buccal_infratemporal) - *Orofacial Infections*
+255. [Primary Mandibular Spaces: Submental, Submandibular and Sublingual Space Infections](#inf_ch42_primary_mandibular_spaces_submental_submandibular_sublingual) - *Orofacial Infections*
+256. [Secondary Fascial Spaces: Temporal, Parotid, Masticatory and Submasseteric Space Infections](#inf_ch42_secondary_spaces_temporal_parotid_masticatory_submasseteric) - *Orofacial Infections*
+257. [Pterygomandibular, Lateral Pharyngeal, Retropharyngeal and Peritonsillar Spaces: Anatomy, Features and Drainage](#inf_ch42_pterygomandibular_lateral_pharyngeal_retropharyngeal_peritonsillar) - *Orofacial Infections*
+258. [Pericoronitis and Pericoronal Abscess: Definition, Etiology, Clinical Features and Spread](#inf_ch42_pericoronitis_pericoronal_abscess) - *Orofacial Infections*
+259. [Ludwig's Angina: Definition, Etiology, Pathology, Microbiology, Clinical Features, Spread and Fate](#inf_ch42_ludwigs_angina_definition_etiology_microbiology_clinical_features) - *Orofacial Infections*
+260. [Ludwig's Angina: Principles of Treatment, Airway Maintenance, Surgical Decompression, Antibiotics and Protocol](#inf_ch42_ludwigs_angina_principles_of_treatment_airway_drainage_antibiotics) - *Orofacial Infections*
+261. [Life-Threatening Complications: Carotid Sheath, Brain Abscess, Meningitis, Mediastinitis and Cavernous Sinus Thrombophlebitis](#inf_ch42_complications_carotid_sheath_brain_abscess_meningitis_mediastinitis_cavernous_sinus) - *Orofacial Infections*
+262. [Osteomyelitis of the Jaws: Definition, Predisposing Factors, Etiology, Pathogenesis, Blood Supply and Microbiology](#inf_ch43_osteomyelitis_definition_predisposing_pathogenesis_microbiology) - *Orofacial Infections*
+263. [Classification and Staging of Osteomyelitis: Hudson, Vibhagool and Cierny Systems](#inf_ch43_classification_and_staging_of_osteomyelitis) - *Orofacial Infections*
+264. [Acute Pyogenic Osteomyelitis: Microbiology, Etiology and Clinical Features](#inf_ch43_acute_pyogenic_osteomyelitis_etiology_clinical_features) - *Orofacial Infections*
+265. [Chronic Osteomyelitis: Clinical Features, Radiographic Findings and Imaging (CT, Radioisotope, PET)](#inf_ch43_chronic_osteomyelitis_radiographic_findings_and_imaging) - *Orofacial Infections*
+266. [Management of Osteomyelitis: Principles, Conservative Treatment, Antibiotic Regimens and Complications](#inf_ch43_diagnosis_conservative_management_antibiotic_regimens_complications) - *Orofacial Infections*
+267. [Hyperbaric Oxygen Therapy in Osteomyelitis and Osteoradionecrosis: Principle, Protocols, Contraindications and Complications](#inf_ch43_hyperbaric_oxygen_therapy_in_osteomyelitis_and_orn) - *Orofacial Infections*
+268. [Surgical Management of Osteomyelitis: Drainage, Debridement, Decortication, Sequestrectomy, Saucerization, Resection and Reconstruction](#inf_ch43_surgical_management_decortication_sequestrectomy_saucerization_resection) - *Orofacial Infections*
+269. [Infantile Osteomyelitis, Garre's Sclerosing Osteomyelitis and Chronic Sclerosing Osteomyelitis](#inf_ch43_infantile_garres_and_chronic_sclerosing_osteomyelitis) - *Orofacial Infections*
+270. [Actinomycotic Osteomyelitis of the Jaws: Definition, Types, Pathogenesis, Clinical Features, Diagnosis and Management](#inf_ch43_actinomycotic_osteomyelitis_of_the_jaws) - *Orofacial Infections*
+271. [Tuberculous Osteomyelitis of the Jaw Bones: Etiopathogenesis, Clinical Presentation and the Ten-Point Protocol](#inf_ch43_tuberculous_osteomyelitis_of_the_jaw_bones) - *Orofacial Infections*
+272. [Osteoradionecrosis of the Facial Bones: Radiation Effects, Definition, Incidence, Etiopathology, Clinical and Radiological Features](#inf_ch43_osteoradionecrosis_radiation_effects_definition_etiopathology_clinical_features) - *Orofacial Infections*
+273. [Osteoradionecrosis: Treatment, Marx Staging Protocol (Flowchart 43.1) and Prevention (Pre- and Postirradiation Dental Care)](#inf_ch43_osteoradionecrosis_treatment_staging_algorithm_and_prevention) - *Orofacial Infections*
+274. [Trigeminal Neuralgia: Definition, History, Etiology and Pathogenesis](#neuro_ch44_etiology) - *Facial Neuropathology*
+275. [Trigeminal Neuralgia: General and Clinical Characteristics](#neuro_ch44_clinical) - *Facial Neuropathology*
+276. [Diagnosis of Trigeminal Neuralgia: Criteria, Algorithm and Diagnostic Blocks](#neuro_ch44_diagnosis) - *Facial Neuropathology*
+277. [Medical Management of Trigeminal Neuralgia](#neuro_ch44_medical) - *Facial Neuropathology*
+278. [Surgical Treatment of Trigeminal Neuralgia: Peripheral Injections, Neurectomy, Cryotherapy and Radiofrequency](#neuro_ch44_peripheral) - *Facial Neuropathology*
+279. [Gasserian Ganglion Procedures: Hartel's Points, Glycerol, Radiofrequency and Balloon Compression](#neuro_ch44_gasserian) - *Facial Neuropathology*
+280. [Intracranial Procedures: Microvascular Decompression, Root Section, Tractotomy and Gamma Knife](#neuro_ch44_intracranial) - *Facial Neuropathology*
+281. [Sensory Disturbances: Terminology, Etiology and Incidence of Trigeminal Nerve Injury](#neuro_ch45_terminology) - *Facial Neuropathology*
+282. [Classification of Nerve Injuries: Seddon and Sunderland](#neuro_ch45_classification) - *Facial Neuropathology*
+283. [Neuritis, Neuropathic Events and Traumatic Neuromas](#neuro_ch45_neuroma) - *Facial Neuropathology*
+284. [Evaluation of Trigeminal Nerve Injury and Clinical Neurosensory Testing](#neuro_ch45_evaluation) - *Facial Neuropathology*
+285. [Management of Nerve Injuries: Microneurosurgery, Grafts and Nerve Guidance](#neuro_ch45_management) - *Facial Neuropathology*
+286. [Facial Nerve: Roots, Course, Branches and Ganglia](#neuro_ch46_anatomy) - *Facial Neuropathology*
+287. [Facial Paralysis: Upper and Lower Motor Neuron Types, Signs and Associated Syndromes](#neuro_ch46_palsy_types) - *Facial Neuropathology*
+288. [Etiology of Facial Paralysis, Iatrogenic Injury and Local Anesthetic Palsy](#neuro_ch46_etiology) - *Facial Neuropathology*
+289. [Evaluation of Facial Nerve Function, House-Brackmann Grading and Prognosis](#neuro_ch46_evaluation) - *Facial Neuropathology*
+290. [Surgical Treatment of Facial Nerve Injury: Repair, Grafting, Reanimation and Masking](#neuro_ch46_surgery) - *Facial Neuropathology*
+291. [Bell's Palsy and Ramsay-Hunt Syndrome](#neuro_ch46_bells) - *Facial Neuropathology*
+292. [Premalignant Lesions and Conditions: Definitions, WHO Classification and Risk](#onc_ch47_classification) - *Premalignancy and Oral Cancer*
+293. [Leukoplakia: Definition, Etiology, Clinical Types and Histopathology](#onc_ch47_leukoplakia) - *Premalignancy and Oral Cancer*
+294. [Management of Leukoplakia: Medical Therapy and Surgical Removal](#onc_ch47_leukoplakia_mx) - *Premalignancy and Oral Cancer*
+295. [Erythroplakia](#onc_ch47_erythroplakia) - *Premalignancy and Oral Cancer*
+296. [Oral Submucous Fibrosis: Etiopathogenesis and Clinical Features](#onc_ch47_osmf) - *Premalignancy and Oral Cancer*
+297. [Oral Submucous Fibrosis: Clinical and Histological Classifications](#onc_ch47_osmf_staging) - *Premalignancy and Oral Cancer*
+298. [Management of Oral Submucous Fibrosis](#onc_ch47_osmf_management) - *Premalignancy and Oral Cancer*
+299. [Oral Lichen Planus, Grinspan's Syndrome and Lichenoid Reaction](#onc_ch47_lichen_planus) - *Premalignancy and Oral Cancer*
+300. [Oral Cancer: Incidence, Anatomical Subsites and Etiology](#onc_ch48_etiology) - *Premalignancy and Oral Cancer*
+301. [Oral Cancer: Routes of Spread, Clinical Features and Biopsy](#onc_ch48_spread) - *Premalignancy and Oral Cancer*
+302. [Imaging, FNAC and TNM Staging of Oral Cancer](#onc_ch48_staging) - *Premalignancy and Oral Cancer*
+303. [Management of Oral Cancer: Principles, Early Stage, Radiotherapy and Brachytherapy](#onc_ch48_early) - *Premalignancy and Oral Cancer*
+304. [Surgical Resection: Margins, Approaches, Mandibulectomy and Composite Resection](#onc_ch48_resection) - *Premalignancy and Oral Cancer*
+305. [Reconstruction After Oral Cancer Surgery](#onc_ch48_reconstruction) - *Premalignancy and Oral Cancer*
+306. [Neck Lymph Nodes: Examination, Levels and Management](#onc_ch48_neck) - *Premalignancy and Oral Cancer*
+307. [Neck Dissection: Classification and Skin Incisions](#onc_ch48_neck_dissection) - *Premalignancy and Oral Cancer*
+308. [Adjuvant Therapy, Survival and the Role of the Dental Practitioner](#onc_ch48_adjuvant) - *Premalignancy and Oral Cancer*
+309. [Dental Implants: History, Definitions and Osseointegration](#impl_ch49_osseointegration) - *Implants*
+310. [Implant Rationale and Classification by Placement and Bone Volume](#impl_ch49_classification) - *Implants*
+311. [Bone Density, Prosthetic Options and Loading Protocols](#impl_ch49_density) - *Implants*
+312. [Implant Materials and Titanium Surfaces](#impl_ch49_materials) - *Implants*
+313. [Advantages of Implants and Parts of an Implant System](#impl_ch49_parts) - *Implants*
+314. [Patient Selection, Contraindications and Clinical Examination](#impl_ch49_selection) - *Implants*
+315. [Radiographic Assessment and Treatment Sequence in Implant Dentistry](#impl_ch49_imaging) - *Implants*
+316. [Armamentarium, Surgical Principles, Thermal Injury and Primary Stability](#impl_ch49_principles) - *Implants*
+317. [Surgical Guides, Preoperative Care, Anesthesia, Incisions and Flap Designs](#impl_ch49_flaps) - *Implants*
+318. [Drilling, Insertion, Postoperative Care, Second Stage and Impressions](#impl_ch49_placement) - *Implants*
+319. [Surgical Complications of Implant Therapy](#impl_ch49_complications) - *Implants*
+320. [Peri-implantitis, Explantation, Prosthetic Complications and Maintenance](#impl_ch49_periimplantitis) - *Implants*
+321. [Hemorrhage: Definition, Types and Steps of Hemostasis](#emerg_ch50_types_hemostasis) - *Medical Emergencies*
+322. [Coagulation Factors and the Coagulation Cascade](#emerg_ch50_coagulation) - *Medical Emergencies*
+323. [Evaluation of the Bleeding Patient and Screening Tests (BT, Platelets, PT, PTT)](#emerg_ch50_evaluation) - *Medical Emergencies*
+324. [Local Hemostasis: Mechanical and Thermal Methods](#emerg_ch50_local_mechanical) - *Medical Emergencies*
+325. [Chemical Local Hemostatics and Systemic Agents (Blood Products)](#emerg_ch50_agents) - *Medical Emergencies*
+326. [Control of Hemorrhage from Major Arteries and Arterial Ligation](#emerg_ch50_arteries) - *Medical Emergencies*
+327. [Hemophilia A and B: Severity, Factor Replacement and Dental Management](#emerg_ch50_hemophilia) - *Medical Emergencies*
+328. [Von Willebrand Disease and Acquired Coagulation Disorders (Vitamin K, Liver)](#emerg_ch50_vwd_acquired) - *Medical Emergencies*
+329. [Management of the Patient on Oral Anticoagulants and Antiplatelet Drugs; INR](#emerg_ch50_anticoagulants) - *Medical Emergencies*
+330. [Shock: Definition, Classification, Hypovolemic Shock and Its Management](#emerg_ch50_shock) - *Medical Emergencies*
+331. [Cardiogenic, Septic and Neurogenic Shock (Vasovagal Syncope)](#emerg_ch50_shock_other) - *Medical Emergencies*
+332. [Medical Emergencies in the Dental Clinic: Definition, Patient at Risk and Preparedness](#emerg_ch51_preparedness) - *Medical Emergencies*
+333. [Emergency Drug Kit: Essential and Optional Drugs with Doses](#emerg_ch51_drug_kit) - *Medical Emergencies*
+334. [Emergency Instruments and Equipment: AED, Oxygen, Airway Devices and Monitors](#emerg_ch51_equipment) - *Medical Emergencies*
+335. [Emergency Drugs I: Adrenaline, Oxygen, Diazepam, Salbutamol, Saline, Atropine, Antihistamine, Nitroglycerin, Hydrocortisone](#emerg_ch51_drugs_first) - *Medical Emergencies*
+336. [Emergency Drugs II: Dextrose, Esmolol, Ephedrine, Glucagon, Naloxone, Flumazenil, Aspirin, Ammonia](#emerg_ch51_drugs_second) - *Medical Emergencies*
+337. [Basic Life Support and the Automatic External Defibrillator in the Dental Clinic](#emerg_ch51_bls) - *Medical Emergencies*
+338. [Vasovagal Syncope and Hyperventilation](#emerg_ch51_syncope) - *Medical Emergencies*
+339. [Asthma and Bronchospasm; Allergic Reaction and Anaphylaxis](#emerg_ch51_asthma_anaphylaxis) - *Medical Emergencies*
+340. [Hypoglycemia and Hyperglycemia in the Dental Clinic](#emerg_ch51_glycemic) - *Medical Emergencies*
+341. [Angina Pectoris and Acute Myocardial Infarction](#emerg_ch51_chest_pain) - *Medical Emergencies*
+342. [Seizures and Drug Overdose Reactions (Lidocaine, Opioid, Benzodiazepine)](#emerg_ch51_seizure_overdose) - *Medical Emergencies*
+343. [Choking, Foreign Body Aspiration and Cricothyrotomy](#emerg_ch51_foreign_body) - *Medical Emergencies*
+344. [Hypotension and Hypertension in the Dental Chair](#emerg_ch51_bp) - *Medical Emergencies*
+345. [Cerebrovascular Accident and Transient Ischemic Attack](#emerg_ch51_stroke) - *Medical Emergencies*
+346. [Cardiac Arrest and CPR: Definition, Pathophysiology, Causes and Diagnosis](#emerg_ch52_arrest) - *Medical Emergencies*
+347. [Basic Life Support: Airway Management and Foreign Body Obstruction](#emerg_ch52_airway) - *Medical Emergencies*
+348. [Basic Life Support: Breathing and Expired Air Resuscitation](#emerg_ch52_breathing) - *Medical Emergencies*
+349. [Basic Life Support: Circulation Check and External Cardiac Compression](#emerg_ch52_compression) - *Medical Emergencies*
+350. [Advanced Cardiac Life Support: Surveys and Drug Therapy](#emerg_ch52_acls) - *Medical Emergencies*
+351. [Other CPR Drugs, Post-Arrest Complications and Outcome of Resuscitation](#emerg_ch52_outcome) - *Medical Emergencies*
+352. [Advances in Imaging: Digital Radiography, CT, MRI, PET and PET/CT](#adv_ch53_imaging) - *Recent Advances*
+353. [3D Surface Imaging, Rapid Prototyping, Stereolithography, Surgical Guides and Custom Implants](#adv_ch53_models_guides) - *Recent Advances*
+354. [Intraoperative Navigation and Robotic Surgery](#adv_ch53_navigation_robotics) - *Recent Advances*
+355. [Minimally Invasive Surgery and Endoscopy in the Maxillofacial Region](#adv_ch53_endoscopy) - *Recent Advances*
+356. [Tissue Engineering and Regeneration: BMP, Stem Cells and Scaffolds](#adv_ch53_tissue_engineering) - *Recent Advances*
+357. [Advances in Local Anesthesia: Articaine, Phentolamine Reversal and Delivery Devices](#adv_ch53_local_anesthesia) - *Recent Advances*
+358. [Advances in TMJ Surgery: Arthroscopy, One Point Arthroscopy and Buccal Pad of Fat](#adv_ch53_tmj) - *Recent Advances*
+359. [Trauma Advances I: IMF Screws, Rapid IMF, Resorbable Plates and SonicWeld](#adv_ch53_fixation_resorbable) - *Recent Advances*
+360. [Trauma Advances II: Self-drilling Screws, Locking, 3D and Condylar Plates, Porous Polyethylene](#adv_ch53_fixation_plates) - *Recent Advances*
+361. [Advances in Topical Hemostatic Agents and Tissue Sealants](#adv_ch53_hemostats) - *Recent Advances*
+362. [Atraumatic Extraction: Luxators, Periotomes, Piezotome, Easy X-TRAC and Physics Forceps](#adv_ch53_atraumatic) - *Recent Advances*
+363. [Ultrasonic and Plasma Tissue Dissection; Hydrogen Peroxide Gas Plasma Sterilization](#adv_ch53_dissection_sterilization) - *Recent Advances*
+364. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -9474,6 +9483,1356 @@ Draw in exam: a face with concentric arrows showing scrubbing from the center ou
 - Is disinfection enough for handpieces? (Answer: No)
 - Common industrial sterilization of disposables? (Answer: Gamma radiation)
 - Why avoid unnecessary antibiotics? (Answer: Resistance and superinfection)
+
+
+---
+
+<a id='prin_ch07_cross_infection'></a>
+## Infection, Cross Infection and the Chain of Infection
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Infection is the deposition of organisms in the tissues and their growth resulting in a host reaction (OMS Reference, p142).
+- Cross infection is transmission of infectious agents among patients and staff within a clinical environment (p142).
+- Six pathways of cross infection link patient, practitioner, clinic, family and community (p142-p143).
+- Chain of infection: pathogen, exposure portal and susceptible host must all be present (p143).
+- The likely source is a prodromal or carrier patient who looks healthy (p143).
+
+> [!TIP]
+> **Clinical Pearl:** Treat every patient as infectious: the dangerous ones usually look well.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Define cross infection. Describe its pathways, routes of transmission and the chain of infection in dental practice.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Chain of infection.
+2. **[Predicted]** Types of carriers.
+3. **[Predicted]** Objectives of infection control.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Define infective dose.
+2. **[Predicted]** What is colonization?
+3. **[Predicted]** Name the major transmission route of HBV.
+
+
+#### 2. Objective of Infection Control
+
+(`OMS Reference` [p142])
+
+- Recommendations and guidelines are reviewed regularly; policy and standard operating procedures need knowledge of risks and practical measures from best practice guidelines and government health departments.
+- Clinicians must protect patients, staff and themselves.
+- **Main objective:** elimination or reduction in spread of infection from all types of microorganisms.
+- The practitioner must care for all patients, including those with infectious disease, protect other patients and ensure safe practice by the team.
+- Sir William Osler: "Soap and water and common sense are the best disinfectants".
+
+
+#### 3. Definitions
+
+(`OMS Reference` [p142])
+
+**Infection**
+
+> "Infection is the deposition of organisms in the tissues and their growth resulting in a host reaction."
+
+- If the host response is minimal or nil it is **colonization**: for example *Staphylococcus aureus* carried in the anterior nares without reaction; the same strain may cause angular cheilitis in that person.
+
+**Infective dose:** the number of organisms required to cause an infection; depends on virulence, host susceptibility, and age, pre-existing disease and drug therapy.
+
+**Infection control** has two basic factors:
+
+1. Prevention of spread of microorganisms from their hosts (patients and clinicians)
+2. Killing or removal of microorganisms from objects and surfaces
+
+**Cross infection**
+
+> "Cross infection is defined as the transmission of infectious agents among patients and staffs, within a clinical environment."
+
+**Sources in dentistry:** patients with infectious disease, patients in the prodromal stage, healthy carriers.
+
+
+#### 4. Pathways, Carriers and Sources
+
+(`OMS Reference` [p142-p143])
+
+**Six pathways**
+
+1. Patient to practitioner
+2. Practitioner to patient
+3. Patient to patient
+4. Clinic to community
+5. Clinic to practitioner's family
+6. Community to patients
+
+- The acutely ill rarely attend; the usual source is a **prodromal** patient who appears healthy while saliva and blood are infectious. Measles, mumps and chickenpox spread this way.
+
+| Carrier | Features |
+|---|---|
+| Convalescent | Apparently recovers from acute illness; blood and secretions remain a reservoir; identified by past history |
+| Asymptomatic | Subclinical infection, unaware, no history; hard to diagnose; organisms in saliva and blood |
+
+- Classic example of both: **hepatitis B**.
+
+
+#### 5. Routes of Transmission and Chain of Infection
+
+(`OMS Reference` [p143])
+
+**Routes in the dental surgery**
+
+1. Direct contact of tissues with blood and oral secretions
+2. Indirect contact with contaminated instruments, equipment or surfaces
+3. Inhalation of aerosolized droplets or particles
+4. Direct inoculation into cuts and abrasions of skin or mucosa by contaminated sharps
+
+**Chain of infection (all three needed)**
+
+1. **Pathogen:** sufficient infectivity and dose
+2. **Exposure portal** of entry into the host
+3. **Susceptible host**
+
+**Organisms of concern**
+
+- Bacteria: staphylococci, streptococci, *M. tuberculosis*
+- Viruses: HSV-1, HSV-2, CMV, HBV, HCV, HIV
+- Others, especially upper respiratory tract agents
+
+
+#### 6. Transmission Routes (Table 7.1)
+
+(`OMS Reference` [p143])
+
+| Organism | Major transmission route |
+|---|---|
+| *Neisseria gonorrhoeae* | Inoculation |
+| *Treponema pallidum* | Inoculation |
+| *Mycobacterium tuberculosis* | Inoculation, inhalation, ingestion |
+| *Streptococcus pyogenes* | Inhalation |
+| Cytomegalovirus | Inhalation |
+| Hepatitis B, C, D | Inoculation |
+| HSV-1 and HSV-2 | Inoculation |
+| HIV | Inoculation |
+| Measles, mumps | Inhalation |
+| Influenza, rhinovirus, adenovirus | Inhalation |
+| Rubella | Inhalation |
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a chain of three linked rings (pathogen, portal of entry, susceptible host) with the four routes of transmission feeding into it. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Convalescent versus asymptomatic carrier
+
+| Feature | Convalescent | Asymptomatic |
+| --- | --- | --- |
+| Past illness | Yes, apparently recovered | No history |
+| Detection | Past history | Difficult |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a chain of three linked rings (pathogen, portal of entry, susceptible host) with the four routes of transmission feeding into it.
+
+
+### High-Yield Viva Voce Pearls
+- Define infection. (Answer: Deposition of organisms in tissues and their growth causing a host reaction)
+- What is colonization? (Answer: Organisms present with minimal or no host response)
+- Define cross infection. (Answer: Transmission of infectious agents among patients and staff in a clinical environment)
+- What is infective dose? (Answer: Number of organisms needed to cause infection)
+- How many pathways of cross infection? (Answer: Six)
+- Three links of the chain of infection? (Answer: Pathogen, exposure portal, susceptible host)
+- Likely source in a dental clinic? (Answer: A prodromal patient or healthy carrier)
+- Two types of healthy carriers? (Answer: Convalescent and asymptomatic)
+- Classic carrier disease? (Answer: Hepatitis B)
+- Route of measles? (Answer: Inhalation)
+- Route of HBV? (Answer: Inoculation)
+- Routes of TB? (Answer: Inhalation, ingestion, inoculation)
+- Two basic factors of infection control? (Answer: Prevent spread from hosts and remove organisms from objects)
+
+
+---
+
+<a id='prin_ch07_bacterial_viral'></a>
+## Infections of Concern: Bacteria, Herpes Group and Other Viruses
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- M. tuberculosis is highly resistant to heat and disinfectants because of its thick lipid coat (OMS Reference, p144).
+- Legionella multiplies in dental unit water lines; flush before and after use (p144).
+- 90% of orolabial herpes is HSV-1 and 10% HSV-2; herpetic whitlow is the dental worker's risk (p144).
+- Rubella and CMV are the hazards for nonimmune staff of child bearing age (p145).
+- Gloves and masks protect against most of these agents (p144-p145).
+
+> [!TIP]
+> **Clinical Pearl:** A painful vesicular finger in a dentist is herpetic whitlow until proven otherwise.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the infectious diseases of concern in dental practice and their control.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Herpetic whitlow.
+2. **[Predicted]** Tuberculosis and the dentist.
+3. **[Predicted]** Legionellosis and dental unit water.
+4. **[Predicted]** Rubella in dental staff.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Drug for early herpetic lesions?
+2. **[Predicted]** Which virus causes glandular fever?
+3. **[Predicted]** Disease caused by HHV-6?
+
+
+#### 2. Tuberculosis, Syphilis, Gonorrhea
+
+(`OMS Reference` [p143-p144])
+
+| Disease | Organism | Dental relevance and protection |
+|---|---|---|
+| Tuberculosis | *M. tuberculosis* | Inhalation, ingestion, inoculation; two main infections seen: tuberculous cervical lymphadenitis and pulmonary infection. BCG covers dental staff; gloves and masks; treat inhalation, sedation and anesthesia equipment with high-level disinfectant. Highly resistant due to thick lipid coat |
+| Syphilis | *Treponema pallidum* | Transmission in dental set up not reported (organism highly labile); gloves protect |
+| Gonorrhea | *N. gonorrhoeae* | Common sexually transmitted disease; no reported dental transmission; gloves protect |
+
+
+#### 3. Legionellosis
+
+(`OMS Reference` [p144])
+
+- Gram-negative bacteria in warm stagnant water; life-threatening pneumonia in the elderly.
+- Most infections subclinical; a minority cause **Legionnaire's disease** (pneumonia) or **Pontiac fever** (flu-like).
+- Waterborne, spread by aerosols; may spread in **dental unit water systems**, where *Legionella* multiplies when unused for days.
+- Flush the water system with fresh water before and after use, especially before the first patient of the morning. Staff should know the long term risk.
+
+
+#### 4. Herpes Viruses and Herpes Simplex
+
+(`OMS Reference` [p144])
+
+- At least six: HSV-1, HSV-2, varicella-zoster (VZV), Epstein-Barr (EBV), cytomegalovirus (CMV), HHV-6. DNA viruses: one exposure suffices, often lifelong latency.
+- **HSV is the commonest herpes virus transmitted to dental staff.**
+- Primary infection: fever, malaise, cervical lymphadenopathy, ulcerative gingivostomatitis.
+- Recurrence (herpes labialis): discomfort, then clusters of small vesicles that rupture and coalesce into a large ulcer.
+- **90% of orolabial lesions HSV-1, 10% HSV-2.**
+- **Herpetic whitlow:** painful finger infection with vesicles preceding skin breakdown and crusting, from a lesion or infected saliva.
+- Immunocompromised patients (HIV, immunosuppression, cancer therapy) have more frequent, longer episodes and are a common source.
+- Spread by direct contact of abraded skin or intact mucosa with lesions or secretions.
+- **Acyclovir** at premonitory signs lessens symptoms, shedding and possibly recurrences. Gloves protect adequately.
+
+
+#### 5. VZV, CMV, EBV, HHV-6
+
+(`OMS Reference` [p144-p145])
+
+| Virus | Disease | Spread and protection |
+|---|---|---|
+| Varicella-zoster | Chickenpox (primary, mild, children) and shingles (reactivation from sensory ganglia, painful especially with the trigeminal ganglion) | Chickenpox is highly contagious, airborne; nonimmune staff at risk from an incubating patient; masks and gloves give some protection |
+| Cytomegalovirus | Latent; serious in fetus, preterm neonates, immunocompromised; congenital CMV syndrome with encephalitis, microcephaly, mental retardation | Body fluids, especially saliva; most shedders healthy; no documented spread to dental staff; women of child bearing age take note; gloves and masks |
+| Epstein-Barr | Glandular fever (infectious mononucleosis) in young adults; latent in oropharyngeal or salivary epithelium | Mainly kissing, also blood; no risk to dental staff stated; masks and gloves |
+| HHV-6 | Exanthema subitum (generalized rash) | In saliva of some people; no occupational hazard reported |
+
+
+#### 6. Respiratory Viruses, Rubella, Coxsackie, HTLV-1
+
+(`OMS Reference` [p145])
+
+- **Influenza, rhino and adenoviruses:** droplet spread; dental staff at risk, though little documentary evidence; masks and gloves.
+- **Rubella (German measles):** Toga virus; damages the fetus (cataract, deafness, hepatosplenomegaly); at risk: nonimmune women staff of child bearing age; droplet spread; give **rubella vaccine (MMR)**.
+- **Coxsackie:** hand, foot and mouth disease and herpangina; matter because they cause oral ulcers and may spread in the clinic; may be subclinical, occasionally myocarditis or encephalitis; in saliva, spread by contact or aerosol; gloves and masks.
+- **HTLV-1:** RNA retrovirus (family of HIV), reported in IV drug users; role in adult T cell leukemia and tropical spastic paraparesis; blood, sexual, IV drugs; in dentistry via contaminated sharps and needle pricks.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a chart of viruses of dental concern sorted by inhalation versus inoculation, with the protective barrier for each. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Chickenpox versus shingles
+
+| Feature | Chickenpox | Shingles |
+| --- | --- | --- |
+| Stage | Primary | Reactivation |
+| Age | Mainly children | Adults, painful |
+| Source | Airborne | Latent in sensory ganglia |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a chart of viruses of dental concern sorted by inhalation versus inoculation, with the protective barrier for each.
+
+
+### High-Yield Viva Voce Pearls
+- Why is TB resistant to disinfectants? (Answer: Thick lipid coat)
+- Vaccine for dental staff against TB? (Answer: BCG)
+- Is syphilis transmission reported in dentistry? (Answer: No, organism is highly labile)
+- Two Legionella illnesses? (Answer: Legionnaire's disease and Pontiac fever)
+- Commonest herpes virus transmitted to dental staff? (Answer: Herpes simplex)
+- Proportion of orolabial herpes due to HSV-1? (Answer: 90 percent)
+- What is herpetic whitlow? (Answer: Painful vesicular HSV infection of a finger)
+- Antiviral for herpes? (Answer: Acyclovir at premonitory signs)
+- Primary disease of VZV? (Answer: Chickenpox)
+- Disease of CMV in the newborn? (Answer: Congenital CMV syndrome)
+- EBV disease? (Answer: Infectious mononucleosis)
+- HHV-6 disease? (Answer: Exanthema subitum)
+- Vaccine for rubella? (Answer: MMR)
+- Coxsackie oral diseases? (Answer: Hand, foot and mouth disease, herpangina)
+
+
+---
+
+<a id='prin_ch07_hepatitis'></a>
+## Hepatitis B and Hepatitis C
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- HBV is a DNA virus with an incubation period of 45 to 180 days, mean 75 days (OMS Reference, p145).
+- HBsAg is the main indicator of active infection; HBeAg correlates with high infectivity (p145).
+- All members of the dental team should be vaccinated against HBV (p145).
+- HCV is an RNA virus, the major cause of non-A, non-B hepatitis (p145).
+- About 80% of HCV infected people become persistent carriers (p146).
+
+> [!TIP]
+> **Clinical Pearl:** HBeAg positive blood is the most infectious sharp injury you can meet.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe hepatitis B infection, its serology, transmission and the precautions for the dental team.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Hepatitis B markers.
+2. **[Predicted]** Hepatitis C.
+3. **[Predicted]** Vaccination of dental personnel.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Mean incubation period of HBV?
+2. **[Predicted]** Which antigen indicates high infectivity?
+3. **[Predicted]** Is there a dental manifestation of HBV?
+
+
+#### 2. Hepatitis B Virus and Markers
+
+(`OMS Reference` [p145])
+
+- DNA virus causing acute hepatitis; long incubation **45 to 180 days (mean 75)**.
+- During acute infection and in carriers, particles from the liver circulate in blood.
+
+| Marker | Meaning |
+|---|---|
+| HBsAg (surface antigen) | Main indicator of active infection (serology) |
+| HBeAg (e antigen) | From core particles; continuing viral activity in liver; high infectivity |
+
+**Screen (routine hepatitis profile):** history of multiple transfusions, IV drug abuse, chronic liver disease, chronic renal failure.
+
+
+#### 3. Transmission and Prevention of HBV
+
+(`OMS Reference` [p145])
+
+- Sexual intercourse, blood transfusion, contaminated needles and sharps, mother to child.
+- No important dental or oral manifestations.
+- **All dental team members vaccinated and the schedule maintained.** CDC: hepatitis B vaccine for all exposed staff with a booster dose after 3 years (p147).
+- Seroconversion after needlestick with HBV infected blood: **6 to 30%** (p155).
+
+
+#### 4. Hepatitis C Virus
+
+(`OMS Reference` [p145-p146])
+
+- RNA virus; major cause of non-A, non-B hepatitis.
+- Predominantly blood-borne, like HBV; common in injecting drug users and recipients of unscreened blood.
+- Acute phase usually asymptomatic; only about **10%** have overt hepatitis.
+- About **80%** become persistent carriers; long term risk of cirrhosis and hepatocellular carcinoma.
+- **No prophylaxis** at present; after exposure monitor liver function and anti-HCV antibodies; early interferon-alpha may help (p153).
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a timeline of hepatitis B exposure showing incubation 45 to 180 days, the two antigens and the carrier state. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Hepatitis B versus hepatitis C
+
+| Feature | HBV | HCV |
+| --- | --- | --- |
+| Genome | DNA | RNA |
+| Vaccine | Yes | None stated |
+| Overt acute illness | With or without symptoms | About 10% |
+| Prophylaxis | Vaccine and HBIg | None |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a timeline of hepatitis B exposure showing incubation 45 to 180 days, the two antigens and the carrier state.
+
+
+### High-Yield Viva Voce Pearls
+- Type of virus in HBV? (Answer: DNA)
+- Incubation period of HBV? (Answer: 45 to 180 days, mean 75)
+- Main indicator of active HBV? (Answer: HBsAg)
+- Marker of high infectivity? (Answer: HBeAg)
+- Which patients need a hepatitis profile? (Answer: Multiple transfusions, IV drug users, chronic liver or renal disease)
+- Vaccine booster interval quoted? (Answer: After 3 years)
+- Type of virus in HCV? (Answer: RNA)
+- Proportion of HCV with overt hepatitis? (Answer: About 10 percent)
+- Proportion becoming carriers in HCV? (Answer: About 80 percent)
+- Late complications of HCV? (Answer: Cirrhosis and hepatocellular carcinoma)
+- Is there HCV prophylaxis? (Answer: No)
+- Seroconversion risk after HBV needlestick? (Answer: 6 to 30 percent)
+
+
+---
+
+<a id='prin_ch07_hiv'></a>
+## Human Immunodeficiency Virus: Disease and Oral Manifestations
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- HIV is an RNA retrovirus affecting the T helper cells (CD4) and the central nervous system (OMS Reference, p146).
+- Group I oral lesions: candidiasis, hairy leukoplakia, HIV gingivitis, NUG, HIV periodontitis, Kaposi's sarcoma, non-Hodgkin's lymphoma (p146).
+- Virus survives in dried blood or secretions for several days (p146).
+- About 30 to 40% of seropositive patients develop AIDS within 7 years (p147).
+- Universal precautions make the known HIV status irrelevant to infection control (p147).
+
+> [!TIP]
+> **Clinical Pearl:** Unexplained oral candidiasis or hairy leukoplakia should prompt you to think of HIV.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the HIV infection, its transmission, clinical features and oral manifestations.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Classification of oral lesions in HIV.
+2. **[Predicted]** Early signs of HIV disease.
+3. **[Predicted]** Kaposi's sarcoma.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which cell does HIV mainly infect?
+2. **[Predicted]** Two commonest sites of Kaposi's sarcoma in the mouth?
+3. **[Predicted]** Who should be tested and how?
+
+
+#### 2. Virus and Transmission
+
+(`OMS Reference` [p146])
+
+- RNA retrovirus infecting the immune system's major cellular component (**T helper cells**, CD4 antigen) and the CNS.
+- Spread like HBV: sexual contact, blood or blood products, mother to child.
+- HIV-1 and HIV-2 are very similar in spread and clinical effects; progression may be slower in HIV-2.
+- An infected person produces very high virus levels (printed as "10-10 virus particles per day") and is potentially infectious for life.
+- At ambient temperature the virus is protected from desiccation and may persist in dried blood or secretions for several days.
+- Testing should be done with a physician and with the patient's informed consent; exposed people need more frequent oral examinations.
+
+**Extra (not from the source):** "10-10" is a misprint of an exponent range such as 10^9 to 10^10.
+
+
+#### 3. Early Signs (WHO 1990)
+
+(`OMS Reference` [p146])
+
+1. Unexplained weight loss of more than 10% of body weight
+2. Unexplained fever for more than 1 month
+3. Unexplained chronic diarrhea
+4. Shingles (herpes zoster)
+5. Oral thrush (*Candida albicans*)
+6. Oral hairy leukoplakia
+7. Persistent generalized lymphadenopathy (PGL): enlargement for more than 3 months at several sites such as neck, axilla and groins
+
+
+#### 4. Oral Manifestations: Group I and II
+
+(`OMS Reference` [p146])
+
+**Group I: strongly associated**
+
+1. Candidiasis: erythematous, hyperplastic, pseudomembranous
+2. Hairy leukoplakia
+3. HIV gingivitis
+4. Necrotizing ulcerative gingivitis
+5. HIV periodontitis
+6. Kaposi's sarcoma
+7. Non-Hodgkin's lymphoma
+
+**Group II: less commonly associated**
+
+- Atypical ulceration (oropharyngeal)
+- Idiopathic thrombocytopenic purpura
+- Salivary gland disease: dry mouth from low flow; unilateral or bilateral major gland swelling
+- Viral infections other than EBV: CMV, HSV, human papillomavirus (condyloma acuminatum, focal epithelial hyperplasia, verruca vulgaris), VZV (herpes zoster, varicella)
+
+
+#### 5. Oral Manifestations: Group III
+
+(`OMS Reference` [p146])
+
+**Possibly associated**
+
+- Bacterial infections other than gingivitis or periodontitis: actinomycosis, *Enterobacter cloacae*, *E. coli*, *Klebsiella pneumoniae*, *Mycobacterium avium-intracellulare*, TB
+- Cat-scratch disease
+- Exacerbation of apical periodontitis
+- Fungal infections other than candidiasis: cryptococcosis, geotrichosis, histoplasmosis, mucormycosis
+- Melanotic hyperpigmentation
+- Neurologic: facial palsy, trigeminal neuralgia
+- Osteomyelitis
+- Sinusitis
+- Submandibular cellulitis
+- Squamous cell carcinoma
+- Toxic cell epidermolysis (as printed)
+
+
+#### 6. Late Disease (AIDS)
+
+(`OMS Reference` [p147])
+
+- About **30 to 40%** of seropositives develop AIDS within 7 years; it appears when the immune system is severely damaged: **opportunistic infections** and **certain tumors**.
+
+| Organ | Signs of opportunistic infection |
+|---|---|
+| Lungs | Cough, shortness of breath, chest pain |
+| Gastrointestinal | Dysphagia, nausea, vomiting, abdominal pain, severe weight loss (malabsorption), chronic severe diarrhea |
+| Brain | Headache, impaired mental function, fits, peripheral and central paralysis, incoordination, coma, visual defects |
+| Skin and mucosa | Perioral and oral ulceration; genital and perianal ulceration |
+
+**Kaposi's sarcoma:** generalized form often with AIDS (about 15% of AIDS patients in Africa); purple or red-brown plaques or nodules on skin and mucosa (mouth, lungs, gut); erythematous or violaceous macules or swellings, with or without ulcer; mainly **palate or gingiva**.
+
+**Lymphoma:** risk about 100 times normal; usually non-Hodgkin's; firm, elastic, reddish or purplish swelling; commonest sites gingiva and palate.
+
+- With universal precautions, infection control does not change for a known HBV or HIV history; refer for serology only if it helps management.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a three tier pyramid of the oral lesions of HIV, with Group I at the top and examples in each tier. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Group I, II, III oral lesions of HIV
+
+| Group | Association | Example |
+| --- | --- | --- |
+| I | Strong | Candidiasis, hairy leukoplakia, Kaposi |
+| II | Less common | Atypical ulcer, ITP, salivary disease |
+| III | Possible | Actinomycosis, facial palsy, SCC |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a three tier pyramid of the oral lesions of HIV, with Group I at the top and examples in each tier.
+
+
+### High-Yield Viva Voce Pearls
+- Type of virus in HIV? (Answer: RNA retrovirus)
+- Main target cells? (Answer: T helper (CD4) cells and the CNS)
+- Weight loss considered significant? (Answer: More than 10 percent of body weight)
+- Duration of unexplained fever? (Answer: More than 1 month)
+- What is PGL? (Answer: Lymph node enlargement over 3 months at several sites)
+- Name three Group I lesions. (Answer: Candidiasis, hairy leukoplakia, Kaposi's sarcoma)
+- Is facial palsy Group I? (Answer: No, Group III)
+- Is atypical ulceration Group I? (Answer: No, Group II)
+- Time for 30 to 40 percent to develop AIDS? (Answer: 7 years)
+- Common sites of oral Kaposi's sarcoma? (Answer: Palate and gingiva)
+- Lymphoma risk in AIDS? (Answer: About 100 times normal)
+- Survival of HIV in dried blood? (Answer: Several days)
+- What is needed before HIV testing? (Answer: Informed consent, with a physician)
+
+
+---
+
+<a id='prin_ch07_universal_precautions'></a>
+## Universal Precautions, Handwashing and Personal Protection
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- Universal precautions: consider all patients infected and follow basic procedures for every one (OMS Reference, p147).
+- Barrier technique: clinic attire, facemask, protective eyewear and gloves (p148).
+- Masks are changed between patients, when damp or after sneezing, and worn no more than 1 hour (p148).
+- About 80% of gloves may be perforated during surgery; change at least hourly (p149).
+- The ADA condemns reuse of gloves (p149).
+
+> [!TIP]
+> **Clinical Pearl:** A new pair of gloves for every patient, and never touch your face or drawers with them.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** What are universal precautions? Describe the barrier techniques used by the dental team.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Handwashing technique.
+2. **[Predicted]** Glove related problems.
+3. **[Predicted]** Facemasks.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** When must hands be washed?
+2. **[Predicted]** Alternative gloves for latex allergy?
+3. **[Predicted]** Why HVE and rubber dam?
+
+
+#### 2. Universal Precautions
+
+(`OMS Reference` [p147])
+
+> "All infected patients cannot be identified on the basis of medical history, physical examinations and laboratory investigations; hence, the philosophy is that to consider all patients to be infected with pathogenic organisms."
+
+**Components**
+
+1. Personal protective barriers (gown, facemask, eyewear, gloves) plus precautions against sharp injury
+2. Immunization: CDC recommends hepatitis B vaccination for all exposed dental team members, with a booster after 3 years
+3. Routine handwashing
+
+
+#### 3. When to Wash Hands
+
+(`OMS Reference` [p147-p148])
+
+- At the beginning of each session
+- Between patient contacts
+- Before putting on sterile gloves
+- Immediately after skin contact with blood or body fluids
+- After touching inanimate objects
+- Before touching eyes, nose, face or mouth
+- Before leaving the clinic
+- Before eating, drinking, smoking or inserting contact lenses
+- After any break in routine or asepsis, such as answering the telephone or fetching an instrument
+
+Operate soap dispensers and taps with elbows or wrists, not hands.
+
+
+#### 4. Handwash Technique and Hand Care
+
+(`OMS Reference` [p148])
+
+1. Remove all jewellery (watch, ring, bracelet)
+2. Clean nails with a plastic or wooden stick
+3. Scrub hands, nails and forearm with liquid germicidal agent
+4. Rinse thoroughly with running water
+5. Dry with a towel
+
+- Wash with an antimicrobial handwash before gloving; liquid soap plus antimicrobial is better than bar soap. Remove gloves as soon as contact is over.
+- Some glove "reactions" are bacterial irritation, not true allergy: **dry hands thoroughly** before gloving.
+- Remove torn, cut or punctured gloves at once; cover sores and cuts with waterproof adhesive dressings.
+- Staff with exudative or suppurative lesions or dermatitis stay away from patient care until healed.
+- Use hand cream at session end; keep nails short and clean.
+
+
+#### 5. Attire, Mask, Head Cap and Eyewear
+
+(`OMS Reference` [p148-p149])
+
+| Barrier | Rules |
+|---|---|
+| Clinic attire | Freshly laundered uniform or high necked, long sleeved, cuffed gown; ADA: change at least daily and when soiled; not worn outside clinic areas; discard disposables before leaving |
+| Facemask | All staff during patient care; change after sneezing, when damp and between patients; not more than **1 hour** (dampness degrades filtration); add a chin length face shield against splatter |
+| Head cap | Hair tied; long hair below collar covered or restrained; caps if contamination expected |
+| Eyewear | Solid side shields or chin length face shield when splash or splatter expected, especially with rotary cutting |
+
+
+#### 6. Gloving
+
+(`OMS Reference` [p149])
+
+- Mandatory for all patient care and all staff in contact with blood, saliva, mucosa.
+- Bare hands keep organisms, saliva and blood under nails for days; unprotected staff contract HSV, HBV, possibly HIV; gloves also reduce needlestick injury.
+- Disposable latex or polyvinyl. **Sterile** gloves for surgery, non-sterile otherwise. Over gloves or paper towels to open drawers.
+- Avoid pushing glasses, touching face, hair, nose or mask; use a barrier or change gloves.
+- Perforation destroys the barrier; buy quality assured gloves.
+- About **80%** of gloves may be perforated in surgery and half become permeable to bacteria after several hours: change **at least hourly** in long procedures.
+- New pair for each patient and for any treatment with blood or saliva contamination.
+- The ADA condemns reuse of gloves.
+- Allergy to latex (polyisoprene) or antioxidants such as mercaptobenzothiazole: use **polyurethane or vinyl** gloves; skin creams, spray microfilm or cotton liners may help.
+- Drawbacks: (1) handling small instruments such as endodontic ones; (2) loss of fine touch; (3) inflammable near open flames; (4) possible effect on setting time of some impression materials.
+
+**Note:** Chapter 6 gives glove puncture as 20 to 30% by the end of an operation (p138); this chapter gives about 80% perforated in surgery. Quote the page you use.
+
+
+#### 7. Refreshments and Contamination
+
+(`OMS Reference` [p149])
+
+- No eating, drinking or cosmetics in clinical areas or labs.
+- No uncovered jewellery; a wristwatch under the gown cuff is acceptable.
+- Clean and disinfect contaminated pens and pencils.
+- No food or drink in patient care, lab or sterilization areas.
+- Minimize droplets, splatter and aerosols; use **rubber dam** and **high volume evacuation (HVE)**.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a dental operator figure labelled with gown, mask, eye protection, head cap and gloves, with the changing rule next to each. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Sterile versus non-sterile gloves
+
+| Feature | Sterile | Non-sterile |
+| --- | --- | --- |
+| Use | Surgical procedures | Other procedures |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a dental operator figure labelled with gown, mask, eye protection, head cap and gloves, with the changing rule next to each.
+
+
+### High-Yield Viva Voce Pearls
+- Define universal precautions. (Answer: Treat all patients as infected and use basic infection control for all)
+- Components of universal precautions? (Answer: Barriers, immunization, handwashing)
+- Maximum time to wear a mask? (Answer: 1 hour)
+- When is a mask changed? (Answer: Between patients, when damp, after sneezing)
+- How often should gloves be changed in long surgery? (Answer: At least hourly)
+- Gloves perforated during surgery? (Answer: About 80 percent)
+- Glove material for latex allergy? (Answer: Polyurethane or vinyl)
+- Antioxidant that causes glove allergy? (Answer: Mercaptobenzothiazole)
+- How are taps operated? (Answer: With elbows or wrists)
+- Is a wristwatch allowed? (Answer: Only under the gown cuff)
+- Two devices that cut aerosols? (Answer: Rubber dam and high volume evacuation)
+- Sterile gloves are needed when? (Answer: In surgical procedures)
+
+
+---
+
+<a id='prin_ch07_surfaces_equipment'></a>
+## Surface Disinfection, Sharps, Dental Unit Water and Specimens
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- Intermediate level (tuberculocidal) disinfectants are for surfaces soiled by patient material (OMS Reference, p150).
+- Chlorine 500 to 800 ppm on cleaned surfaces; 70% alcohol and quats are inadequate for surface disinfection (p150).
+- Spray-wipe-spray leaves the final spray for 10 minutes (p150).
+- Dental unit water should contain no more than 200 CFU/mL (p152).
+- Rubber dam reduces aerosols, droplets and splatter (p152).
+
+> [!TIP]
+> **Clinical Pearl:** Never pass an uncapped needle hand to hand.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the disinfection of dental operatory surfaces and equipment.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Spray-wipe-spray technique.
+2. **[Predicted]** Dental unit water system biofilm.
+3. **[Predicted]** Handling sharps.
+4. **[Predicted]** Transport of biopsy specimens.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which zone surrounds the patient?
+2. **[Predicted]** Concentration of chlorine for surfaces?
+3. **[Predicted]** How long do gonococci survive on a swab?
+
+
+#### 2. Spills and Environmental Disinfection
+
+(`OMS Reference` [p149-p150])
+
+**Spills**
+
+- Remove gross inorganic material with absorbent, using a glove, then disinfect.
+- Blood on the floor: disposable impervious shoe covers.
+- Do not spray directly onto a spill (splatter).
+
+| Disinfectant level | Examples and use |
+|---|---|
+| Intermediate ("hospital disinfectant", tuberculocidal) | Phenolics, iodophors, chlorine compounds; surfaces soiled by patient material. Fresh sodium hypochlorite made daily is cheap and effective: **500 to 800 ppm** chlorine on cleaned surfaces; corrodes metals, especially aluminum |
+| Low level (not tuberculocidal) | Quaternary ammonium compounds; floors, walls, general cleaning |
+
+- Intermediate and low level agents are **not** for reprocessing critical or semicritical instruments.
+- Disinfect all surfaces between patients and at start and end of day; 70% alcohol, quats or antiseptics are considered **inadequate** for surfaces.
+- Cover surfaces with disposable impermeable barriers (plastic wrap, aluminum foil).
+- Hard to clean: light handles and controls, chair switches, evacuation controls, 3-way syringe, saliva ejector. Clean floor daily.
+- Wear heavy duty puncture resistant gloves, mask and eyewear while cleaning.
+
+**Extra (not from the source):** the chapter warns that chlorine corrodes aluminum yet also allows aluminum foil as a barrier cover; the warning applies to the solution, not to dry foil.
+
+
+#### 3. Spray-Wipe-Spray
+
+(`OMS Reference` [p150])
+
+1. Spray the surface and equipment with cleaner-disinfectant (cleaning stage)
+2. Wipe dry with paper towel and discard
+3. Spray again and leave for **10 minutes** (disinfecting stage)
+4. Set up for the next procedure
+5. Clean the chair with soap and water
+
+- Posters and boards: easy to clean, outside the splatter zone.
+- No patient charts or radiographs in operating areas; write after gloves off and hands washed.
+
+
+#### 4. Sharps and Patient Management
+
+(`OMS Reference` [p150-p151])
+
+- Needles, blades and wires contaminated with blood or saliva are potentially infective; dispose in puncture resistant containers. Orthodontic wires and bands count as sharps.
+- No unsheathed needles on tray or field; never pass an uncapped needle and syringe between assistant and surgeon.
+- Treat all patients as infection risk (universal precautions).
+- **0.2% chlorhexidine** rinse before and after treatment; rubber dam and HVE whenever possible.
+
+
+#### 5. Screening for Risk
+
+(`OMS Reference` [p151])
+
+- Take and update medical history at every visit: medications, recurrent illness, hepatitis status, unintentional weight loss, lymphadenopathy, oral soft tissue lesions, other infections.
+- Ask every patient about TB history and symptoms. **No elective care** with active or strongly suspected pulmonary TB until compliant treatment is documented.
+- Suspect TB with productive cough over **3 weeks**, bloody cough, fever, fatigue, chills, night sweats.
+- In the patient's presence: open sterile trays and handpiece, fit suction tips and saliva ejector, place the paper cup.
+- Discourage family members in the operatory.
+
+
+#### 6. Handpieces and Dental Unit Water
+
+(`OMS Reference` [p151-p152])
+
+- Handpiece interiors collect blood and debris which are expelled in the next mouth; **surface disinfection is not adequate**.
+- Non-autoclavable handpieces: wrap in gauze soaked in recommended disinfectant in a sealed bag for the set time; rinse residue with sterile water or wipe with alcohol.
+- **Disinfectant sleeves:** alcohol plus two synthetic phenols, sealed for 10 minutes.
+- **Handpiece condom:** thin disposable latex sheath over the handpiece.
+
+**Dental unit water systems**
+
+- Tubes to high speed handpiece, air-water syringe and scaler harbor bacteria, fungi, protozoa.
+- Negative pressure when switched off retracts water; organisms colonize inner tubing as **biofilms**, a reservoir; heating water adds to it; neglected lines give odor and visible particles.
+- ADA: **no more than 200 CFU/mL** in unfiltered output.
+- Marais and Brozel (1999): distilled water ineffective; electrochemically activated water effective.
+- Remedies: **antiretraction (one way check) valves**, **bacterial filters** on lines, **chemical flushing** (for example sodium hypochlorite); some units have built in disinfection.
+- **Aspirators:** clean and flush after every patient, disinfectant flush at day end; liquid waste into drains.
+
+
+#### 7. Zones, Specimens and Aerosols
+
+(`OMS Reference` [p152])
+
+| Zone | Content |
+|---|---|
+| A, high contamination | Around the patient: dental unit, waste bag, instruments, materials; assistant stays within |
+| B, low contamination | Rest of clinic |
+
+**Biopsy specimens and swabs**
+
+- Sturdy leak proof container with secure lid; label clearly; keep exterior clean (change container if contaminated).
+- Appropriate transport medium and refrigeration; avoid delay.
+- Hemolytic streptococci on a dry swab may survive only **30 minutes**; gonococci only seconds. Ask the microbiologist about urgency; hepatitis specimens need special care.
+- Rotate swab while sampling; put into the container without contaminating the rim.
+
+**Rubber dam** reduces aerosols and droplets and eliminates splatter. Aerosols come from high speed handpieces, air-water syringes, ultrasonic scalers.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a plan view of the surgery showing zone A around the chair and zone B, with the spray-wipe-spray steps written beside it. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Intermediate versus low level disinfectant
+
+| Feature | Intermediate | Low |
+| --- | --- | --- |
+| Tuberculocidal | Yes | No |
+| Use | Soiled surfaces | Floors and walls |
+| Instrument reprocessing | Not for critical | Not for critical |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a plan view of the surgery showing zone A around the chair and zone B, with the spray-wipe-spray steps written beside it.
+
+
+### High-Yield Viva Voce Pearls
+- Level of disinfectant for soiled surfaces? (Answer: Intermediate, tuberculocidal)
+- Chlorine strength for cleaned surfaces? (Answer: 500 to 800 ppm)
+- Is 70 percent alcohol adequate for surfaces? (Answer: No)
+- Contact time of the final spray? (Answer: 10 minutes)
+- Are orthodontic wires sharps? (Answer: Yes)
+- Mouth rinse before and after treatment? (Answer: 0.2 percent chlorhexidine)
+- Cough duration suspicious of TB? (Answer: More than 3 weeks)
+- ADA limit for dental unit water? (Answer: 200 CFU per mL)
+- Valve that stops water retraction? (Answer: Antiretraction one way check valve)
+- What grows in water lines? (Answer: Biofilm)
+- Survival of gonococci on a dry swab? (Answer: Seconds)
+- Survival of hemolytic streptococci? (Answer: About 30 minutes)
+- Zone A? (Answer: High contamination area around the patient)
+
+
+---
+
+<a id='prin_ch07_needlestick_pep'></a>
+## Needlestick Injury and Postexposure Prophylaxis
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- Wash with soap and water, do not scrub, encourage bleeding and protect the wound (OMS Reference, p153).
+- HIV risk: about 0.4% needlestick, 0.04% mucosal exposure; HBV seroconversion 6 to 30% (p155).
+- Unvaccinated staff exposed to HBV need HBIg within 48 hours and a vaccine course (p153).
+- Antibody titer above 100 mU/mL within the last year needs no further action (p153).
+- PEP regimens run for 28 days: basic zidovudine plus lamivudine, expanded adds a third drug (p155-p156).
+
+> [!TIP]
+> **Clinical Pearl:** The baseline HIV test is immediate; a negative result today says nothing about today's exposure.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the prevention and management of a needlestick injury in the dental clinic.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Postexposure prophylaxis for HIV.
+2. **[Predicted]** Management of HBV exposure.
+3. **[Predicted]** Prevention of sharp injuries.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** First aid after a prick?
+2. **[Predicted]** When is the HIV test repeated?
+3. **[Predicted]** Dose of zidovudine in basic PEP?
+
+
+#### 2. Prevention
+
+(`OMS Reference` [p152-p153])
+
+- Sheath or cover needles and blades when not in use.
+- Keep full control and concentration with sharps.
+- Keep gloved fingers behind blade and elevator edges and probe or needle points.
+- Retract tissue with instruments.
+- Put needles in the sharps box.
+- Take care when clearing sharps and wires.
+- Over gloving or double gloving when indicated.
+
+
+#### 3. Immediate Management
+
+(`OMS Reference` [p153])
+
+1. Remove gloves; wash the site under running water with soap.
+2. Do not scrub; encourage bleeding, then protect.
+3. Antiseptics (spirit, povidone-iodine) are controversial; some advise against them because effects on local defence are unknown.
+4. Inform the patient.
+5. Take blood of patient and injured person for HBV and HIV.
+6. The practitioner should be evaluated immediately by a physician.
+
+**If the patient is seropositive, has AIDS or refuses testing**, the health care worker should:
+
+- Be counselled and evaluated clinically and serologically as soon as possible; **baseline HIV test at once** (seroconversion has not yet occurred)
+- Report any febrile illness within **12 weeks**
+- Repeat HIV test at about **6 to 12 weeks** and periodically if seronegative
+- Follow recommendations to prevent onward transmission; see HIV counsellors about domestic relations and work
+
+
+#### 4. Hepatitis B and C Exposure
+
+(`OMS Reference` [p153, p155])
+
+| Clinician's status (patient HBV carrier or suspect) | Action |
+|---|---|
+| Never vaccinated | HB immunoglobulin (HBIg) within **48 hours** and start vaccination as soon as possible |
+| Vaccinated, antibody titer over 100 mU/mL in the previous year | No further action |
+| No test in the past year, or low titer | Booster dose, then retest titer |
+| Non-responder to vaccine | HBIg |
+
+- **HCV:** no prophylaxis; monitor liver function and anti-HCV; early interferon-alpha may help.
+- The operator should get hepatitis prophylaxis because the risk of hepatitis after contamination from a high risk patient exceeds that of HIV.
+
+
+#### 5. HIV Postexposure Prophylaxis Categories
+
+(`OMS Reference` [p155])
+
+Recommended after significant exposure to material known or strongly suspected to be HIV infected: **percutaneous inoculation, broken skin, mucous membrane including eye** (UK health departments and USA).
+
+| Exposure | Recommendation |
+|---|---|
+| Mucosa or damaged skin (chapped, dermatitis, abrasion, wound), small volume (few drops, short time) | Negligible risk; toxicity of PEP may outweigh benefit even if source titer is high or unknown |
+| Same, larger volume (several drops, major splash, several minutes or more) | Basic PEP; expanded if source titer high |
+| Percutaneous, less severe (solid needle, superficial scratch) | Basic PEP; expanded if source titer high |
+| Percutaneous, severe (large bore hollow needle, deep puncture, visible blood on device, needle from artery or vein) | Expanded regimen |
+
+
+#### 6. PEP Drug Regimens (Table 7.2)
+
+(`OMS Reference` [p156])
+
+| Type | Drugs | Regimen as printed |
+|---|---|---|
+| Basic (28 days) | Zidovudine + lamivudine | 600 mg/day (300 mg BID, 200 mg TID or 100 mg 4 hourly) + 150 mg |
+| Expanded (28 days) | As above + indinavir, nelfinavir or nevirapine | 800 mg 8 hourly, 750 mg TID, or 200 mg BID |
+
+- The 600 mg/day is the zidovudine dose and 150 mg is lamivudine (frequency not printed). The three expanded doses follow the three drugs in order: indinavir 800 mg 8 hourly, nelfinavir 750 mg TID, nevirapine 200 mg BID.
+
+**Extra (not from the source):** this is an older regimen; current national guidelines use other drugs. Learn it for the textbook answer and follow current guidance in practice.
+
+
+#### 7. Risk Figures and Need for Precautions
+
+(`OMS Reference` [p155])
+
+- HIV after needlestick about **0.4%**; after mucosal exposure **0.04%**. Needlestick is the commonest way health workers contract HIV.
+- HIV is less infective than HBV: seroconversion **6 to 30%** for HBV against 0.4% for HIV; precautions are identical.
+- Patient to patient blood-borne spread is of minimal concern with adequate equipment and universal precautions.
+- HIV has a long latent period (**5 to 10 years**) and patients look healthy.
+- **Window period:** antibodies not detectable despite high viremia, **4 to 12 weeks** after exposure; the patient is highly infectious.
+- So consider all patients potentially infected.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a flowchart after a needlestick: wash, inform, test both, then HBV branch (vaccinated or not) and HIV branch (basic or expanded PEP). View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Basic versus expanded PEP
+
+| Feature | Basic | Expanded |
+| --- | --- | --- |
+| Drugs | Zidovudine, lamivudine | Plus indinavir, nelfinavir or nevirapine |
+| Duration | 28 days | 28 days |
+| For | Less severe exposure | Severe or high titer |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a flowchart after a needlestick: wash, inform, test both, then HBV branch (vaccinated or not) and HIV branch (basic or expanded PEP).
+
+
+### High-Yield Viva Voce Pearls
+- First step after a needle prick? (Answer: Remove gloves and wash with soap and water)
+- Should you scrub the wound? (Answer: No, encourage bleeding)
+- HIV risk after needlestick? (Answer: About 0.4 percent)
+- HIV risk after mucosal exposure? (Answer: About 0.04 percent)
+- HBV seroconversion after needlestick? (Answer: 6 to 30 percent)
+- HBIg time limit? (Answer: Within 48 hours)
+- Protective antibody titer? (Answer: Over 100 mU per mL within the previous year)
+- Duration of PEP? (Answer: 28 days)
+- Drugs in basic PEP? (Answer: Zidovudine and lamivudine)
+- Third drug options in expanded PEP? (Answer: Indinavir, nelfinavir or nevirapine)
+- When is the HIV test repeated? (Answer: About 6 to 12 weeks)
+- Window period? (Answer: 4 to 12 weeks)
+- HIV latent period? (Answer: 5 to 10 years)
+
+
+---
+
+<a id='prin_ch07_hiv_theatre'></a>
+## Operating on an HIV Positive or High Risk Patient
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- Post the patient at the end of the operation list (OMS Reference, p153).
+- Two pairs of disposable sterile latex gloves; double gloving cuts skin contamination about fivefold (p154).
+- Sharps go into a kidney tray before transfer; no hand to hand passing (p154).
+- Blood spills: 1% sodium hypochlorite for 30 minutes (p154).
+- The theater need not be closed or fumigated; clean with 1% sodium hypochlorite (p154).
+
+> [!TIP]
+> **Clinical Pearl:** Wear the larger glove inside and the smaller one over it: more comfortable double gloving.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the infection control protocol while operating on an HIV positive patient.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Operating theater precautions for high risk patients.
+2. **[Predicted]** Disinfection of reusable instruments.
+3. **[Predicted]** Spill management.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Why is the patient recovered in theater?
+2. **[Predicted]** Concentration of hypochlorite for spills?
+3. **[Predicted]** Fluid in suction bottles?
+
+
+#### 2. Theater and Personnel
+
+(`OMS Reference` [p153-p154])
+
+**Theater**
+
+- Post the patient at the **end of the list** for adequate cleaning.
+- Waterproof sheet on the table.
+- Patient recovers fully in the operating room to keep contamination out of recovery.
+
+**Personnel**
+
+- Exclude staff with lacerations or abrasions on the hands.
+- Nonessential people out or kept to a minimum.
+- A nurse or technician may stay outside as an extra circulator to fetch drugs and equipment.
+- Those not operating: disposable foot covers, cap, mask, plastic gown, gloves, eyewear.
+- Operating team additionally: usual scrub and autoclaved gown, **two pairs of single use sterile latex gloves**. Contamination of skin from perforation falls about **fivefold**; larger glove inside, smaller outside.
+- Change a blood splattered mask or cap at once.
+
+
+#### 3. Surgical Technique and After Surgery
+
+(`OMS Reference` [p154])
+
+- "No touch" technique wherever possible.
+- Scissors or cutting diathermy in preference to scalpel.
+- Do not hand sharps between surgeon and assistant; place them in a receiver or kidney tray and transfer.
+- Meticulous surgery and good hemostasis.
+
+**After surgery**
+
+- Recover in theater; transfer directly to the ward.
+- Spills: mop by an experienced gloved person with old linen, towels or newspaper (to incineration in plastic bags); cover with **1% sodium hypochlorite for 30 minutes**; absorb with blotting paper into contaminated waste; wipe floor with soap and water, then 1% hypochlorite.
+- Remove shoe covers and gowns before gloves; gloves go with infected waste.
+
+
+#### 4. Waste, Instruments and Specimens
+
+(`OMS Reference` [p154])
+
+- Disposable sharps into a rigid puncture proof labelled container for incineration (printed: needles capped after shredding).
+- Nonsharp waste (gauze, IV bottles, tubing) into a large labelled bag for incineration.
+
+| Item | Treatment |
+|---|---|
+| Autoclavable instruments | Autoclave before washing, cool, wash with soap and brush, rinse, re-autoclave |
+| Non-autoclavable instruments | 2% glutaraldehyde 1 hour; discard, clean with warm water and detergent, rinse, soak in 2% glutaraldehyde 3 hours |
+| Suction bottles | 30 mL of 2% glutaraldehyde or 60 mL of 1% sodium hypochlorite; empty, rinse, autoclave |
+| Ventilator tubes | Rinse under tap 5 minutes, then 2% glutaraldehyde 2 hours |
+| Laboratory specimens | 10% formalin in leak proof jar, in a sealed bag labelled biohazard |
+| Operating room | No closure or fumigation needed; clean table, floor, walls with 1% sodium hypochlorite |
+| Hard to disinfect equipment | Cover with aluminum foil or disposable plastic |
+
+
+#### 5. Universal Precautions in Theater
+
+(`OMS Reference` [p154-p155])
+
+- Proper handwashing
+- Theater surgical attire
+- Waterproof or disposable sheet on the table
+- Apply all the above to **every** case, whatever the HIV status.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a flowchart of the theater protocol: list last, double glove, no touch technique, kidney tray transfer, spill treatment, waste bags. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Routine case versus HIV case
+
+| Feature | Routine | HIV or high risk |
+| --- | --- | --- |
+| List position | Any | Last |
+| Gloves | Single pair | Double |
+| Recovery | Recovery room | In the theater |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a flowchart of the theater protocol: list last, double glove, no touch technique, kidney tray transfer, spill treatment, waste bags.
+
+
+### High-Yield Viva Voce Pearls
+- Where is an HIV patient on the list? (Answer: At the end)
+- How many glove pairs? (Answer: Two)
+- Reduction in contamination with double gloves? (Answer: About fivefold)
+- Which glove is larger? (Answer: The inner one)
+- Preferred cutting method? (Answer: Scissors or cutting diathermy)
+- How are sharps passed? (Answer: Through a kidney tray)
+- Spill disinfectant and time? (Answer: 1 percent sodium hypochlorite for 30 minutes)
+- Glutaraldehyde for ventilator tubes? (Answer: 2 percent for 2 hours)
+- Fixative for specimens? (Answer: 10 percent formalin)
+- Must the theater be fumigated afterwards? (Answer: No)
+- Disinfectant for theater surfaces? (Answer: 1 percent sodium hypochlorite)
+- Suction bottle additive? (Answer: 30 mL of 2 percent glutaraldehyde or 60 mL of 1 percent hypochlorite)
+
+
+---
+
+<a id='prin_ch07_waste_disposal'></a>
+## Biomedical Waste Disposal
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Aims: disinfection, volume reduction, making waste unrecognizable and recyclables unusable (OMS Reference, p156).
+- Segregation is the key to hospital waste management (p156).
+- Colour coding under the Biomedical Waste Rules 1998: yellow, red, blue or white translucent, black (p156-p157).
+- Infected waste is incinerated or buried deep with bleaching powder or lime (p157).
+- Sharps go into puncture resistant containers with 1% sodium hypochlorite (p157).
+
+> [!TIP]
+> **Clinical Pearl:** Sort at the point of use: once mixed, all waste becomes infectious waste.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the segregation and disposal of biomedical waste.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Colour coding of waste.
+2. **[Predicted]** WHO classification of waste.
+3. **[Predicted]** Disposal of sharps.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Colour bag for soiled waste in a clinic?
+2. **[Predicted]** Is a matrix band biohazardous?
+3. **[Predicted]** Name the key to waste management.
+
+
+#### 2. Aims and Classification
+
+(`OMS Reference` [p156])
+
+**Aims**
+
+1. Disinfection
+2. Reduction in bulk
+3. Making surgical waste unrecognizable
+4. Making dangerous recyclables unusable
+
+**WHO classification**
+
+1. General nonhazardous
+2. Sharps
+3. Chemical and pharmaceutical
+4. Infectious
+5. Other hazardous medical wastes
+
+
+#### 3. Biohazardous and Non-biohazardous
+
+(`OMS Reference` [p156])
+
+| Biohazardous | Non-biohazardous (as listed) |
+|---|---|
+| Blood or secretion soaked items | Matrix band (but into the sharps container) |
+| Waste able to cause infection or poisoning | Masks, caps, gloves, napkins |
+| Human tissue from surgery | Impression materials |
+| Teeth and incidental tissue | X-ray packets |
+| Blood soaked cotton rolls, gauze, pellets | Surface covers |
+| Bloody gloves | |
+
+
+#### 4. Segregation and Colour Coding
+
+(`OMS Reference` [p156-p157])
+
+- Segregation sorts categories into different containers or bags. Advantages: lower treatment cost, general waste does not become infectious, lower risk to health workers, compliance with guidelines.
+- Label bags with the international biohazard symbol.
+
+**Table 7.3 (Bio-medical Waste Rules, 1998)**
+
+| Colour | Container | Waste categories | Treatment (schedule 1) |
+|---|---|---|---|
+| Yellow | Plastic bag | 1, 2, 3 and 8 | Incineration or deep burial |
+| Red | Disinfected container or plastic bag | 3, 6 and 7 | Autoclaving, microwaving or chemical treatment |
+| Blue or white translucent | Plastic bag or puncture proof container | 4 and 7 | Autoclaving, microwaving or chemical treatment, then destruction or shredding |
+| Black | Plastic bag | 5, 9 and 10 (solid) | Secured landfill |
+
+**Extra (not from the source):** the rules were replaced in 2016 with different colour allotments; quote 1998 only as the textbook answer.
+
+
+#### 5. Disposal Procedure
+
+(`OMS Reference` [p156-p157])
+
+- Household noninfective waste: thick polythene bags or plastic cans, like household waste.
+- Staff must be trained and aware of the risks.
+
+**Clinic**
+
+- Collect in a small bag, seal after the procedure; disposed in **yellow** plastic trash bags.
+- Other waste (gloves, masks, paper towels and barriers) into **blue** bags.
+- Sharps into puncture proof containers for incineration.
+- Liquid waste into a drain, flushed with water.
+
+**Hospital**
+
+- Infected items (instruments, dressings, syringes, bloodstained bedding and clothing, gloves, masks, caps used with infected or isolated patients) into **orange** bags, **two bags**, to a special chilled infection store, then incinerator.
+- Sharps: puncture resistant containers with **1% sodium hypochlorite**, sealed; needles and syringes disinfected and destroyed mechanically first.
+- Infected waste from wards, theater, OPD, labs: metallic containers decontaminated by autoclaving, then to the hospital garbage site and daily to municipal sites; clean and disinfect the containers.
+
+
+#### 6. Methods by Waste Type (Table 7.4)
+
+(`OMS Reference` [p157])
+
+| Waste | Method |
+|---|---|
+| Liquid waste, bloody body fluids, suction fluids, excretions and secretions | Deep pit, covered with bleaching powder and lime |
+| Solid wastes and dressings | Incineration |
+| Laboratory and pathology waste | Deep burial |
+
+**Infected waste:** incineration (a sophisticated burning method) or deep burial with bleaching powder or lime.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: four colour labelled containers (yellow, red, blue or white, black) with their categories and treatment. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Yellow versus red container
+
+| Feature | Yellow | Red |
+| --- | --- | --- |
+| Categories | 1, 2, 3, 8 | 3, 6, 7 |
+| Treatment | Incineration or deep burial | Autoclave, microwave, chemical |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** four colour labelled containers (yellow, red, blue or white, black) with their categories and treatment.
+
+
+### High-Yield Viva Voce Pearls
+- Aims of waste treatment? (Answer: Disinfect, reduce bulk, make unrecognizable, make recyclables unusable)
+- Key to waste management? (Answer: Segregation)
+- Yellow bag treatment? (Answer: Incineration or deep burial)
+- Red container treatment? (Answer: Autoclaving, microwaving or chemical)
+- Black bag destination? (Answer: Secured landfill)
+- Blue or white container holds? (Answer: Categories 4 and 7, for shredding after treatment)
+- Which rules set the colours? (Answer: Bio-medical Waste Rules, 1998)
+- Disinfectant inside a sharps container? (Answer: 1 percent sodium hypochlorite)
+- Disposal of extracted teeth? (Answer: Biohazardous waste)
+- Orange bags hold what? (Answer: Infected hospital waste, double bagged)
+- Liquid waste disposal? (Answer: Deep pit with bleaching powder and lime, or drain in a clinic)
+- WHO waste groups? (Answer: General, sharps, chemical and pharmaceutical, infectious, other hazardous)
 
 
 ---
@@ -55376,6 +56735,7 @@ Draw in exam: the plasma sterilizer cycle and a comparison of ultrasonic and pla
 - Instruments (Ch 4): blade 15 for flaps, 11 for stab; push stroke for periosteum; bone file pulls; drains 3-5 days (OMS Reference, p82-p104).
 - Sutures (Ch 5): monofilament for contamination; 10-0 polyamide for microsurgery; interrupted bites 3 mm; mucosa out in 5-7 days (OMS Reference, p112-p119).
 - Asepsis (Ch 6): 121 C 15 psi 15 min; hot air 160 C 60-120 min; glass beads 220 C 10 s; glutaraldehyde 2% 6-10 h; fumigate with 40% formalin (OMS Reference, p127-p136).
+- Infection control (Ch 7): universal precautions for all; HIV needlestick 0.4%, HBV 6-30%; HBIg within 48 h; PEP 28 days; segregate waste by colour (OMS Reference, p147-p157).
 
 > [!TIP]
 > **Clinical Pearl:** Keep three number sets sharp: the nerve resting potential (-70 to -90 mV), the dose limits (4.4 or 7.0 mg/kg lignocaine; 0.2 or 0.04 mg epinephrine) and the injection depths (PSA 16 mm, Gow-Gates 25 mm, Vazirani-Akinosi 25-30 mm).
@@ -56134,6 +57494,21 @@ Draw in exam: the plasma sterilizer cycle and a comparison of ultrasonic and pla
 | Boiling; hot oil | 10 min (spores 24 h); 175 C 15 min `[p131]` |
 | Fumigation | 40% formalin, 30 min, humidity over 70%, 30-40 C `[p136]` |
 | Storage | 8 inches from floor, 18 from ceiling `[p132]` |
+
+
+#### Infection Control (Ch 7): Numbers
+
+| Item | Exact Value (`OMS Reference`) |
+|---|---|
+| HBV incubation | **45-180 days**, mean 75 `[p145]` |
+| HSV-1 share of orolabial lesions | **90%** `[p144]` |
+| AIDS within 7 years | 30-40% of seropositives `[p147]` |
+| Mask wear; glove change | 1 hour `[p148]`; hourly `[p149]` |
+| Surface chlorine | **500-800 ppm** `[p150]` |
+| Water line limit | **200 CFU/mL** `[p152]` |
+| Needlestick risk | HIV 0.4%, mucosa 0.04%, HBV 6-30% `[p155]` |
+| HBIg; protective titer | within 48 h; over 100 mU/mL `[p153]` |
+| Spill | 1% sodium hypochlorite 30 min `[p154]` |
 
 
 ### High-Yield Viva Voce Pearls
