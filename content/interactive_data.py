@@ -418,3 +418,8 @@ _sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)
 from content.prin_extras import PRIN_PRESETS, PRIN_COMPARISONS
 CLASSIFICATION_PRESETS.update(PRIN_PRESETS)
 COMPARISON_PAIRS.extend(PRIN_COMPARISONS)
+
+# --- Section 3: General Anesthesia and Sedation (content/ga_extras.py) ---
+from content.ga_extras import GA_PRESETS, GA_COMPARISONS
+CLASSIFICATION_PRESETS.update(GA_PRESETS)
+COMPARISON_PAIRS.extend(GA_COMPARISONS)

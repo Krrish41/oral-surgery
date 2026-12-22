@@ -705,3 +705,8 @@ _sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)
 from content.prin_extras import PRIN_SCHEMATICS, PRIN_FLASHCARDS
 _SCHEMATICS.update(PRIN_SCHEMATICS)
 FLASHCARDS.update(PRIN_FLASHCARDS)
+
+# --- Section 3: General Anesthesia and Sedation (content/ga_extras.py) ---
+from content.ga_extras import GA_SCHEMATICS, GA_FLASHCARDS
+_SCHEMATICS.update(GA_SCHEMATICS)
+FLASHCARDS.update(GA_FLASHCARDS)

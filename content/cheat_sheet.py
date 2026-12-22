@@ -248,3 +248,8 @@ _sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)
 from content.prin_extras import PRIN_CHEAT_KEY_POINTS, PRIN_CHEAT_SECTIONS
 CHAPTERS[0]['key_points'].extend(PRIN_CHEAT_KEY_POINTS)
 CHAPTERS[0]['sections'].extend(PRIN_CHEAT_SECTIONS[k] for k in sorted(PRIN_CHEAT_SECTIONS))
+
+# --- Section 3: General Anesthesia and Sedation (content/ga_extras.py) ---
+from content.ga_extras import GA_CHEAT_KEY_POINTS, GA_CHEAT_SECTIONS
+CHAPTERS[0]['key_points'].extend(GA_CHEAT_KEY_POINTS)
+CHAPTERS[0]['sections'].extend(GA_CHEAT_SECTIONS[k] for k in sorted(GA_CHEAT_SECTIONS))
