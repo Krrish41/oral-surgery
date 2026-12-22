@@ -37,3 +37,4 @@ import content.ga_ch11_extras  # noqa: E402,F401
 import content.ga_ch12_extras  # noqa: E402,F401
 import content.ga_ch13_extras  # noqa: E402,F401
 import content.ga_ch14_extras  # noqa: E402,F401
+import content.ga_ch15_extras  # noqa: E402,F401
