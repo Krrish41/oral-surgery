@@ -220,3 +220,10 @@ _sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)
 from content.neuro_extras import NEURO_CHEAT_KEY_POINTS, NEURO_CHEAT_SECTIONS
 CHAPTERS[0]['key_points'].extend(NEURO_CHEAT_KEY_POINTS)
 CHAPTERS[0]['sections'].extend(NEURO_CHEAT_SECTIONS[k] for k in sorted(NEURO_CHEAT_SECTIONS))
+
+# --- Section 15: Oral Malignancies (content/onc_extras.py) ---
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from content.onc_extras import ONC_CHEAT_KEY_POINTS, ONC_CHEAT_SECTIONS
+CHAPTERS[0]['key_points'].extend(ONC_CHEAT_KEY_POINTS)
+CHAPTERS[0]['sections'].extend(ONC_CHEAT_SECTIONS[k] for k in sorted(ONC_CHEAT_SECTIONS))

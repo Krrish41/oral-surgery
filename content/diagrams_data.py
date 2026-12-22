@@ -677,3 +677,10 @@ _sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)
 from content.neuro_extras import NEURO_SCHEMATICS, NEURO_FLASHCARDS
 _SCHEMATICS.update(NEURO_SCHEMATICS)
 FLASHCARDS.update(NEURO_FLASHCARDS)
+
+# --- Section 15: Oral Malignancies (content/onc_extras.py) ---
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from content.onc_extras import ONC_SCHEMATICS, ONC_FLASHCARDS
+_SCHEMATICS.update(ONC_SCHEMATICS)
+FLASHCARDS.update(ONC_FLASHCARDS)

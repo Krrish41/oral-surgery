@@ -218,7 +218,15 @@
 213. [Evaluation of Facial Nerve Function, House-Brackmann Grading and Prognosis](#neuro_ch46_evaluation) - *Facial Neuropathology*
 214. [Surgical Treatment of Facial Nerve Injury: Repair, Grafting, Reanimation and Masking](#neuro_ch46_surgery) - *Facial Neuropathology*
 215. [Bell's Palsy and Ramsay-Hunt Syndrome](#neuro_ch46_bells) - *Facial Neuropathology*
-216. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+216. [Premalignant Lesions and Conditions: Definitions, WHO Classification and Risk](#onc_ch47_classification) - *Premalignancy and Oral Cancer*
+217. [Leukoplakia: Definition, Etiology, Clinical Types and Histopathology](#onc_ch47_leukoplakia) - *Premalignancy and Oral Cancer*
+218. [Management of Leukoplakia: Medical Therapy and Surgical Removal](#onc_ch47_leukoplakia_mx) - *Premalignancy and Oral Cancer*
+219. [Erythroplakia](#onc_ch47_erythroplakia) - *Premalignancy and Oral Cancer*
+220. [Oral Submucous Fibrosis: Etiopathogenesis and Clinical Features](#onc_ch47_osmf) - *Premalignancy and Oral Cancer*
+221. [Oral Submucous Fibrosis: Clinical and Histological Classifications](#onc_ch47_osmf_staging) - *Premalignancy and Oral Cancer*
+222. [Management of Oral Submucous Fibrosis](#onc_ch47_osmf_management) - *Premalignancy and Oral Cancer*
+223. [Oral Lichen Planus, Grinspan's Syndrome and Lichenoid Reaction](#onc_ch47_lichen_planus) - *Premalignancy and Oral Cancer*
+224. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -36359,6 +36367,1078 @@ Draw in exam: a face with right lower motor neuron palsy: smooth forehead, open 
 
 ---
 
+<a id='onc_ch47_classification'></a>
+## Premalignant Lesions and Conditions: Definitions, WHO Classification and Risk
+**Category:** Premalignancy and Oral Cancer | **Standard:** 15-Mark Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Premalignant lesion: a morphologically altered tissue in which oral cancer is more likely to occur than its apparently normal counterpart (OMS Reference, p987).
+- Premalignant condition: a generalized state associated with significantly increased risk of cancer (p987).
+- Progression of premalignant lesions to invasive squamous cell carcinoma: 2.7-17.5% (p987).
+- Erythroplakia is more ominous than leukoplakia, up to 50% transformation (p987).
+- High risk sites (Waldron): floor of mouth, tongue and lip (p987).
+
+> [!TIP]
+> **Clinical Pearl:** The site changes the management: the same white patch is watched on the buccal mucosa and excised on the floor of the mouth.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Classify premalignant lesions and conditions of the oral cavity and describe one in detail.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Premalignant lesion versus premalignant condition.
+2. **[Predicted]** High risk sites for oral cancer.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Define a premalignant condition.
+2. **[Predicted]** Name three premalignant lesions.
+3. **[Predicted]** Who classified them in 1972?
+
+
+#### 2. Introduction
+
+(`OMS Reference` [p987])
+
+- Oral cancer, predominantly squamous cell carcinoma, is about **3% of all malignancies** and a significant health problem in India and worldwide.
+- Certain white lesions (leukoplakias) and some red lesions (erythroplakias) have malignant potential. Changes of the oral mucosa that increase the risk of oral malignancy are called premalignant lesions or conditions.
+- Others implicated: palatal lesion of reverse smoking, oral lichen planus, oral submucous fibrosis (OSMF), discoid lupus erythematosus (DLE), dyskeratosis congenita and epidermolysis bullosa.
+- Identifying them allows carcinogenesis to be halted at this stage, avoiding the morbidity and mortality of oral cancer.
+
+
+#### 3. Definitions (WHO, 1972)
+
+(`OMS Reference` [p987])
+
+The WHO classified oral precancerous or potentially malignant disorders into two groups in 1972.
+
+> A premalignant lesion is "a morphologically altered tissue in which oral cancer is more likely to occur than its apparently normal counterpart".
+
+> A premalignant condition is "a generalized state associated with significantly increased risk of cancer".
+
+
+#### 4. Classification (Table 47.1)
+
+(`OMS Reference` [p987])
+
+| Precancerous lesion | Precancerous condition |
+|---|---|
+| Leukoplakia | Oral submucous fibrosis |
+| Erythroplakia | Lichen planus |
+| Palatal lesions of reverse smokers | Epidermolysis bullosa |
+| | Discoid lupus erythematosus |
+| | Sideropenic dysphagia (mucosal atrophy with chronic iron deficiency anemia) |
+
+Premalignant lesions are those in which carcinoma may develop. Premalignant conditions carry a risk of carcinoma at some site within the mouth, not necessarily marked by a pre-existing lesion.
+
+
+#### 5. Incidence and Risk
+
+(`OMS Reference` [p987])
+
+- Overall progression to invasive squamous cell carcinoma: **2.7-17.5%**.
+- Erythroplakia is more ominous than leukoplakia, with transformation as high as **50%**.
+- High risk sites for dysplasia and carcinoma in situ (Waldron and colleagues): **floor of mouth, tongue and lip**.
+
+
+#### 6. Malignant Transformation at a Glance
+
+(`OMS Reference` [p988-p999])
+
+| Entity | Transformation rate |
+|---|---|
+| Leukoplakia overall | 3-6% |
+| Nodular or speckled leukoplakia | 20% |
+| Erythroplakia | Up to 50% |
+| Oral submucous fibrosis | About 7-13% |
+| Oral lichen planus | About 0.4%, usually atrophic forms |
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a two column chart of precancerous lesions and precancerous conditions with transformation rates. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Lesion versus condition
+
+| Point | Lesion | Condition |
+| --- | --- | --- |
+| Nature | Altered tissue at a site | Generalized state |
+| Cancer site | In the altered tissue | Anywhere in the mouth |
+| Examples | Leukoplakia, erythroplakia | OSMF, lichen planus |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a two column chart of precancerous lesions and precancerous conditions with transformation rates.
+
+
+### High-Yield Viva Voce Pearls
+- Define premalignant lesion. (Answer: A morphologically altered tissue in which oral cancer is more likely than in its normal counterpart)
+- Define premalignant condition. (Answer: A generalized state with significantly increased risk of cancer)
+- Which body classified them and when? (Answer: WHO, 1972)
+- Name the precancerous lesions. (Answer: Leukoplakia, erythroplakia, palatal lesions of reverse smokers)
+- Name the conditions. (Answer: OSMF, lichen planus, epidermolysis bullosa, DLE, sideropenic dysphagia)
+- What percentage of malignancies is oral cancer? (Answer: About 3%)
+- Overall progression rate? (Answer: 2.7-17.5%)
+- Which lesion has the highest risk? (Answer: Erythroplakia)
+- High risk sites? (Answer: Floor of mouth, tongue, lip)
+- Who identified the high risk sites? (Answer: Waldron and colleagues)
+- Transformation in OSMF? (Answer: About 7-13%)
+- Transformation in lichen planus? (Answer: About 0.4%)
+
+
+---
+
+<a id='onc_ch47_leukoplakia'></a>
+## Leukoplakia: Definition, Etiology, Clinical Types and Histopathology
+**Category:** Premalignancy and Oral Cancer | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- WHO: a white patch or plaque that cannot be characterized clinically or pathologically as any other disease and is not associated with any physical or chemical agent except tobacco (OMS Reference, p987).
+- Tobacco is the commonest cause; chewed forms transform more often than smoked (p987-p988).
+- Prevalence in India 0.2-4.9%; age 35-45 years; males; buccal and vestibular mucosa (p988).
+- Transformation 3-6% overall and 20% in nodular or speckled lesions (p988).
+- Proliferative verrucous leukoplakia: rapid multisite, female, little tobacco, HPV and Candida, high transformation (p989).
+
+> [!TIP]
+> **Clinical Pearl:** Leukoplakia is a diagnosis of exclusion: it cannot be scraped off and it is not anything else.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Define leukoplakia. Discuss its etiology, clinical types, histopathology and management.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Clinical subtypes of leukoplakia.
+2. **[Predicted]** Proliferative verrucous leukoplakia.
+3. **[Predicted]** Speckled leukoplakia.
+4. **[Predicted]** Carcinoma in situ.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which form is most common?
+2. **[Predicted]** Which signs indicate malignant change?
+3. **[Predicted]** What is the differential diagnosis of a white patch?
+
+
+#### 2. Definition
+
+(`OMS Reference` [p987])
+
+The term literally means a "white patch". It is widely regarded as one of the most common precancerous lesions of the oral cavity and cannot be rubbed, dislodged or scraped off easily.
+
+> WHO: a "white patch or plaque that cannot be characterized clinically or pathologically as any other disease, and which is not associated with any physical or chemical agent except the use of tobacco".
+
+
+#### 3. Etiology
+
+(`OMS Reference` [p987-p988])
+
+- **Tobacco abuse** is the most common factor. Smoking causes more cases than chewing, but transformation is more frequent in chewing related leukoplakia (reported **3-6%**).
+- **Local factors:** chronic trauma, alcohol, candidiasis, syphilis, human papilloma and Epstein-Barr virus, electrogalvanism (unlike restorative metals), ultraviolet radiation, xerostomia.
+- **Systemic factors:** nutritional deficiency, anemia, endocrine dysfunction.
+
+
+#### 4. Prevalence and Clinical Manifestations
+
+(`OMS Reference` [p988])
+
+| Feature | Value |
+|---|---|
+| Region | Commoner in South-East Asia; India **0.2-4.9%** |
+| Age | **35-45 years** |
+| Sex | Males more than females |
+| Site | Buccal and vestibular mucosa most (habit related); floor of mouth least |
+
+- Mostly asymptomatic and found on routine examination; some notice a white lesion, roughness or thickening.
+- **Burning sensation** is a feature of speckled leukoplakia.
+- Subtypes: preleukoplakia, homogeneous (most common), verrucous (least common), nodular or speckled, proliferative verrucous (rare), erosive.
+
+
+#### 5. Clinical Subtypes (Table 47.2)
+
+(`OMS Reference` [p989])
+
+| Type | Features |
+|---|---|
+| **Preleukoplakia** | Precursor; prevalence 0.5-4.1%; low malignant potential; grey or greyish white, flat or fissured, indistinct borders |
+| **Erosive** | Erosion of the superficial layer is obvious |
+| **Homogeneous** | White or brownish white uniform plaque, non-scrapable, distinct borders, "cracked mud or corrugated appearance"; at tobacco contact site; few mm to extensive; loss of elasticity and pliability; loss of papillae on the dorsum of tongue |
+| **Verrucous** | At tobacco contact site; white plaque with multiple finger like projections (wrinkled surface); distinct borders; non-scrapable |
+| **Nodular or speckled** | At tobacco contact site; mixed red and white: small white keratotic nodules over an atrophic red patch; about 10 mm to extensive; less distinct borders; non-scrapable; higher transformation |
+| **Proliferative verrucous** | Special high risk form with nodular or verrucous projections; rapid multisite involvement, female predilection, minimal tobacco association, strong association with HPV and Candida; higher transformation |
+
+
+#### 6. Progression and Signs of Malignancy
+
+(`OMS Reference` [p988])
+
+Long term behaviour may be:
+
+1. Persistence without change.
+2. Spontaneous regression, especially when the habit stops.
+3. Recurrence.
+4. Malignant transformation: **3-6%** overall, **20%** in nodular or speckled lesions.
+
+**Warning signs:** nodular area, ulceration, rolled margins, induration, growth. Long term follow up is essential.
+
+
+#### 7. Differential Diagnosis and Investigations
+
+(`OMS Reference` [p988])
+
+**Differential diagnosis:** white sponge nevus, hyperplastic candidiasis, lichen planus, leukoedema, traumatic keratosis.
+
+**Investigations:** exfoliative cytology, brush biopsy, incisional biopsy, excisional biopsy.
+
+
+#### 8. Histopathology (Box 47.1)
+
+(`OMS Reference` [p988-p989])
+
+| Grade | Features |
+|---|---|
+| Hyperkeratosis | Increased ortho or para keratinization of the upper epithelial layer |
+| Epithelial dysplasia | Abnormal stratification, drop shaped rete pegs, mitotic figures, altered nuclear-cytoplasmic ratio, pleomorphism, nuclear hyperchromatism |
+| Carcinoma in situ | Malignant change within epithelium with intact basement membrane and no connective tissue invasion |
+
+- Clinical appearance does not always predict histology. Homogeneous lesions usually show keratosis, sometimes mild dysplasia; nodular or speckled lesions show varying dysplasia and sometimes frank malignancy.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the clinical types of leukoplakia side by side, and the three histological grades with the basement membrane. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Homogeneous versus speckled leukoplakia
+
+| Point | Homogeneous | Speckled |
+| --- | --- | --- |
+| Colour | White, uniform | Red and white mixed |
+| Burning | Not typical | Present |
+| Histology | Usually keratosis | Dysplasia, may be carcinoma |
+| Management | Observe at low risk sites | Treat |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the clinical types of leukoplakia side by side, and the three histological grades with the basement membrane.
+
+
+### High-Yield Viva Voce Pearls
+- Define leukoplakia (WHO). (Answer: White patch or plaque not characterizable as any other disease and not associated with any agent except tobacco)
+- Commonest etiology? (Answer: Tobacco)
+- Which tobacco form transforms more? (Answer: Chewed)
+- Name local factors. (Answer: Trauma, alcohol, candidiasis, syphilis, HPV, EBV, galvanism, UV, xerostomia)
+- Prevalence in India? (Answer: 0.2-4.9%)
+- Peak age? (Answer: 35-45 years)
+- Commonest site? (Answer: Buccal and vestibular mucosa)
+- Commonest type? (Answer: Homogeneous)
+- Type with cracked mud appearance? (Answer: Homogeneous)
+- Transformation in speckled type? (Answer: 20%)
+- Signs of malignancy? (Answer: Nodule, ulceration, rolled margins, induration, growth)
+- What is carcinoma in situ? (Answer: Malignant change with intact basement membrane)
+- Who gets proliferative verrucous leukoplakia? (Answer: Predominantly females, with little tobacco use)
+
+
+---
+
+<a id='onc_ch47_leukoplakia_mx'></a>
+## Management of Leukoplakia: Medical Therapy and Surgical Removal
+**Category:** Premalignancy and Oral Cancer | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- Treatment depends on the risk of malignancy, set by clinical subtype and site (OMS Reference, p989).
+- Homogeneous lesions away from high risk sites: habit counselling and close observation (p989).
+- Heterogeneous, high risk site or dysplastic lesions: excise, with long term follow up (p989-p991).
+- Excision includes a few mm of normal tissue, depth about 2-4 mm (p990).
+- Vitamin A analogues may give remission but do not prevent dysplasia or malignant transformation (p991).
+
+> [!TIP]
+> **Clinical Pearl:** Excise with a laser, do not fulgurate: the specimen may hide a focus of invasive carcinoma.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss the management of oral leukoplakia.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Medical management of leukoplakia.
+2. **[Predicted]** Cryotherapy in leukoplakia.
+3. **[Predicted]** Laser excision.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which antifungal duration is used?
+2. **[Predicted]** What is the depth of excision?
+3. **[Predicted]** Name antioxidants used.
+
+
+#### 2. Principles
+
+(`OMS Reference` [p989])
+
+- Treatment is dictated by the risk of progression (clinical subtype and site).
+- Homogeneous leukoplakia away from high risk sites: habit counselling and close observation.
+- Heterogeneous variants and lesions at high risk sites need treatment.
+
+**Options**
+
+1. Patient education and motivation to stop tobacco.
+2. Identify and remove predisposing factors.
+3. Antifungal agents for **2 weeks** may reduce lesion size.
+4. Periodic observation.
+5. Increase in size or change in appearance needs biopsy and histology.
+6. Dysplasia indicates excision and long term follow up.
+
+
+#### 3. Algorithm (Flowchart 47.1)
+
+(`OMS Reference` [p990])
+
+1. Remove the cause: stop tobacco, remove chronic irritation (sharp tooth, ill fitting denture).
+2. Decide the clinical and histological subtype.
+3. **Homogeneous, buccal or palatal, hyperkeratosis:** no active management, long term follow up.
+4. **Speckled or nodular; floor of mouth, lip or tongue; moderate to severe dysplasia or carcinoma in situ:** watch for increase in size, erythema or histological dysplasia.
+5. Surgical management, or medical therapy with bleomycin, beta carotene or vitamin A (topical or systemic) to prevent new lesions or cause remission.
+6. If medical therapy fails (larger lesion or dysplasia): scalpel excision, laser or cryotherapy.
+
+
+#### 4. Medical Management
+
+(`OMS Reference` [p991])
+
+- **Antioxidants:** vitamin A and analogues (tretinoin, isotretinoin, etretinate), beta carotene, vitamin E, lycopene.
+- Vitamin A analogues give variable clinical remission but **do not prevent dysplasia or malignant transformation**.
+- **Anticancer and other agents:** bleomycin, human fibroblast interferon, fluorouracil.
+
+
+#### 5. Surgical Management
+
+(`OMS Reference` [p990-p992])
+
+**Indications:** heterogeneous leukoplakia; high risk sites (floor of mouth, tongue, lip); dysplasia on histopathology.
+
+**Methods:** conventional (knife or electrocautery), laser, cryosurgery. With laser, **excise rather than fulgurate** to give tissue for examination, which may reveal invasive carcinoma.
+
+| Feature | Scalpel excision | Cryotherapy |
+|---|---|---|
+| Extent or technique | A few mm of normal tissue, depth about 2-4 mm | Repeated cycles: cooling 1.5-2 minutes, thawing 2 minutes |
+| Closure | Small: primary; moderate or large: transposition flaps, skin graft, collagen membrane | Not applicable |
+| Advantages | Specimen for pathology | No or minimal pain, less bleeding, less scarring |
+| Disadvantages | Bleeding, salivary duct or opening damage, scarring and contracture | No tissue for pathology, margin not accurate, oedema and necrosis |
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the management flowchart from habit cessation through subtype to observation, medical therapy or excision. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Excision methods
+
+| Method | Tissue for histology | Note |
+| --- | --- | --- |
+| Scalpel | Yes | 2-4 mm depth |
+| Laser excision | Yes | Do not fulgurate |
+| Cryotherapy | No | Margin uncertain |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the management flowchart from habit cessation through subtype to observation, medical therapy or excision.
+
+
+### High-Yield Viva Voce Pearls
+- What dictates treatment? (Answer: Risk of malignancy by subtype and site)
+- Homogeneous at low risk site? (Answer: Habit counselling and observation)
+- Antifungal duration? (Answer: 2 weeks)
+- When is biopsy repeated? (Answer: Increase in size or change in appearance)
+- Name antioxidants used. (Answer: Vitamin A analogues, beta carotene, vitamin E, lycopene)
+- Do vitamin A analogues prevent transformation? (Answer: No)
+- Name anticancer agents used. (Answer: Bleomycin, interferon, fluorouracil)
+- Surgical indications? (Answer: Heterogeneous, high risk site, dysplasia)
+- Depth of excision? (Answer: About 2-4 mm)
+- Cryotherapy cycle? (Answer: 1.5-2 minutes cooling, 2 minutes thaw)
+- Why excise rather than vaporize with laser? (Answer: To obtain tissue for histology)
+- How is a large defect closed? (Answer: Mucosal flaps, skin graft, collagen membrane)
+
+
+---
+
+<a id='onc_ch47_erythroplakia'></a>
+## Erythroplakia
+**Category:** Premalignancy and Oral Cancer | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Bright red velvety plaque or patch that cannot be characterized clinically or pathologically as any other disease (OMS Reference, p992).
+- Rare, about 0.02%; 6th and 7th decade (p992).
+- Floor of mouth, ventral tongue, soft palate and tonsillar fauces (p992).
+- Histology ranges from severe dysplasia to carcinoma in situ (p992).
+- Transformation may be as high as 50% (p987).
+
+> [!TIP]
+> **Clinical Pearl:** A persistent velvety red patch is dysplasia or cancer until the biopsy says otherwise.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Write a note on erythroplakia.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Erythroplakia.
+2. **[Predicted]** Differences between leukoplakia and erythroplakia.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Define erythroplakia.
+2. **[Predicted]** Name its two clinical forms.
+3. **[Predicted]** What is its differential diagnosis?
+
+
+#### 2. Definition and Etiology
+
+(`OMS Reference` [p992])
+
+The term means a red patch.
+
+> "Bright red velvety plaque or patch that cannot be characterized clinically or pathologically as any other disease".
+
+- **Tobacco** is the single most common causative factor.
+
+
+#### 3. Clinical Features
+
+(`OMS Reference` [p992])
+
+- Rare, reported incidence about **0.02%**.
+- Mostly in the **6th and 7th decades**.
+- Commonest sites: **floor of mouth, ventral tongue, soft palate, tonsillar fauces**.
+- Usually asymptomatic and found on routine examination; sometimes burning.
+- Two forms: **homogeneous** (velvety surface) and **speckled** (with white keratotic nodules).
+
+
+#### 4. Histology and Differential Diagnosis
+
+(`OMS Reference` [p992])
+
+- Severe dysplasia to carcinoma in situ; frank malignancy in advanced cases.
+- Differential diagnosis: **atrophic candidiasis** and **erosive lichen planus**.
+
+
+#### 5. Treatment
+
+(`OMS Reference` [p992])
+
+1. Patient education and motivation to stop tobacco.
+2. Identify and remove local irritants.
+3. If the lesion persists, histological examination.
+4. Dysplasia: surgical removal and long term follow up.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the high risk sites of erythroplakia on an open mouth: floor, ventral tongue, soft palate and fauces. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Leukoplakia versus erythroplakia
+
+| Point | Leukoplakia | Erythroplakia |
+| --- | --- | --- |
+| Colour | White | Red velvety |
+| Age | 35-45 years | 6th-7th decade |
+| Histology | Often hyperkeratosis | Severe dysplasia or carcinoma in situ |
+| Transformation | 3-6% | Up to 50% |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the high risk sites of erythroplakia on an open mouth: floor, ventral tongue, soft palate and fauces.
+
+
+### High-Yield Viva Voce Pearls
+- Define erythroplakia. (Answer: Bright red velvety patch not characterizable as any other disease)
+- Commonest cause? (Answer: Tobacco)
+- Incidence? (Answer: About 0.02%)
+- Age group? (Answer: 6th and 7th decade)
+- Common sites? (Answer: Floor of mouth, ventral tongue, soft palate, fauces)
+- Two forms? (Answer: Homogeneous and speckled)
+- Symptoms? (Answer: Usually none; sometimes burning)
+- Histology? (Answer: Severe dysplasia to carcinoma in situ)
+- Differential diagnosis? (Answer: Atrophic candidiasis, erosive lichen planus)
+- First step in treatment? (Answer: Stop tobacco and remove irritants)
+- Persistent lesion? (Answer: Biopsy)
+- Dysplasia found? (Answer: Excise and follow up long term)
+
+
+---
+
+<a id='onc_ch47_osmf'></a>
+## Oral Submucous Fibrosis: Etiopathogenesis and Clinical Features
+**Category:** Premalignancy and Oral Cancer | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- Commonest premalignant condition; first described by Joshi et al. in 1950 (OMS Reference, p992).
+- Areca nut is the main cause: arecoline, tannins, catechins and copper drive subepithelial fibrosis (p993).
+- Affects up to 0.4% of Indians; 3rd and 4th decades; both sexes equally (p993).
+- Starts in both buccal mucosae; blanched marble like mucosa, vertical fibrous bands, trismus (p993-p994).
+- Histology: atrophic epithelium, loss of rete pegs, submucosal inflammation, hyalinized collagen (p994, Box 47.4).
+
+> [!TIP]
+> **Clinical Pearl:** Burning with spicy food in a young areca nut chewer is the early warning, long before the mouth stops opening.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Define oral submucous fibrosis. Discuss its etiopathogenesis, clinical features, classification and management.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Etiopathogenesis of OSMF.
+2. **[Predicted]** Clinical features of OSMF.
+3. **[Predicted]** Histopathology of OSMF.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which alkaloid of areca nut is responsible?
+2. **[Predicted]** Which mucosa is affected first?
+3. **[Predicted]** Why is hearing affected?
+
+
+#### 2. Introduction and Definition
+
+(`OMS Reference` [p992-p993])
+
+- The most common premalignant condition of the oral cavity: chronic and debilitating, with generalized submucosal inflammation and fibrosis causing progressive inability to open the mouth.
+- First described by **Joshi et al. in 1950**, in a woman of Indian origin from Africa.
+
+> "An insidious, chronic mucosal condition affecting any part of oral cavity and sometimes pharynx, associated with fibroelastic transformation of juxtaepithelial connective tissue layer and epithelial atrophy leading to progressive stiffness of the oral mucosa causing trismus and inability to eat."
+
+
+#### 3. Etiological Factors (Box 47.2)
+
+(`OMS Reference` [p993])
+
+- Areca nut chewing, for example "mawa" and "paan masala" (most probable cause).
+- Tobacco abuse.
+- Chilli consumption.
+- Autoimmune disease.
+- Genetic predisposition.
+- Nutritional deficiency.
+- Oral component of scleroderma.
+- Idiopathic.
+
+It is aggravated by spicy food, chillies and nutritional deficiency. Risk rises with the duration and amount of areca nut use.
+
+
+#### 4. Pathogenesis (Flowchart 47.2)
+
+(`OMS Reference` [p993])
+
+| Constituent | Chain of events | Result |
+|---|---|---|
+| **Arecoline** | Hydrolysed (with lime) to **arecaidine**, which stimulates fibroblasts and inhibits metalloproteinase: collagen production rises and breakdown falls | Increased fibrosis |
+| **Tannins and catechins** | Increased cross linkage and stabilization of collagen; less degradation by collagenases | Increased fibrosis |
+| **High copper content** | Raised soluble copper in saliva stimulates fibroblast growth | Increased fibrosis |
+
+The boxes of the printed flowchart place the words "metalloproteinase" and "inhibits" separately; the reading above is the intended sense (extra note).
+
+
+#### 5. Epidemiology
+
+(`OMS Reference` [p993])
+
+- Common in the Indian subcontinent; affects up to **0.4%** of the Indian population.
+- Rising among the young because of easy availability and aggressive marketing of areca nut products.
+- Any age, mostly **3rd and 4th decades**; both sexes equally.
+
+
+#### 6. Clinical Features
+
+(`OMS Reference` [p993-p994])
+
+- Long term use of areca nut, paan, gutka or related products.
+- Large areas of mucosa involved: usually both buccal mucosae first, then labial, lingual and palatal; gingiva less often. Soft palate, uvula and faucial pillars in advanced cases.
+
+| Symptoms (Box 47.3) | Signs (Box 47.3) |
+|---|---|
+| Progressive reduction in mouth opening | Reduced inter-incisal distance |
+| Burning sensation, intolerance to spicy food | Blanching: "marble like appearance" |
+| Hypersalivation or dryness | Leathery mucosa with fibrous bands, mainly posterior buccal and labial ("elliptical rima oris") |
+| Difficulty in speech, swallowing and mastication | Shrunken uvula; soft palate loses mobility |
+| Hearing disturbance (fibrosis around eustachian tube opening) | Loss of tongue papillae |
+| Dysphagia (fibrosis of posterior mouth, soft palate, uvula, tongue, floor, sometimes pharynx) | Loss of tongue movement from floor involvement |
+| | Sometimes vesicles, erosions, ulcers, hyper or depigmentation |
+
+
+#### 7. Investigations, Histology and Differential Diagnosis
+
+(`OMS Reference` [p994, p996])
+
+- Clinical features are characteristic and often need no further investigation; histology if dysplasia is suspected.
+
+**Histological features (Box 47.4):** atrophic epithelium; loss of rete pegs; submucosal inflammatory infiltrate; hyalinization of collagen bundles; fibroblast proliferation and collagen hyperplasia.
+
+**Differential diagnosis:** scleroderma and sideropenic dysphagia (printed "siderophenic").
+
+**Prognosis:** progressive and worsens if the habit continues; malignant transformation about **7-13%**.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the pathogenesis flowchart: arecoline, tannins and copper each leading to fibrosis. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### OSMF versus scleroderma
+
+| Point | OSMF | Scleroderma |
+| --- | --- | --- |
+| Habit | Areca nut | Not habit related (extra) |
+| Distribution | Oral and pharyngeal mucosa | Systemic with skin (extra) |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the pathogenesis flowchart: arecoline, tannins and copper each leading to fibrosis.
+
+
+### High-Yield Viva Voce Pearls
+- Commonest premalignant condition? (Answer: Oral submucous fibrosis)
+- Who first described it? (Answer: Joshi et al., 1950)
+- Main cause? (Answer: Areca nut)
+- Active alkaloid? (Answer: Arecoline, hydrolysed to arecaidine)
+- Role of tannins? (Answer: Cross link and stabilize collagen)
+- Role of copper? (Answer: Stimulates fibroblast growth)
+- Prevalence in India? (Answer: Up to 0.4%)
+- Age and sex? (Answer: 3rd-4th decade, equal)
+- First site involved? (Answer: Both buccal mucosae)
+- Why hearing defect? (Answer: Fibrosis around the eustachian tube)
+- Describe the mucosa. (Answer: Blanched, marble like, with vertical fibrous bands)
+- Epithelial change? (Answer: Atrophy with loss of rete pegs)
+- Transformation rate? (Answer: About 7-13%)
+
+
+---
+
+<a id='onc_ch47_osmf_staging'></a>
+## Oral Submucous Fibrosis: Clinical and Histological Classifications
+**Category:** Premalignancy and Oral Cancer | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- Desa (1957): stomatitis and vesiculation, fibrosis, sequelae (OMS Reference, p994).
+- Pindborg (1989): stomatitis, fibrosis, sequelae; leukoplakia in more than 25% (p994).
+- Pindborg and Sirsat (1966): very early, early, moderately advanced, advanced, on histology alone (p994-p995).
+- Khanna and Andrade (1995): Groups I, II (26-35 mm), III (15-25 mm), IVA (under 15 mm), IVB (with leukoplakia or carcinoma) (p995-p996).
+- In advanced histology collagen is completely hyalinized and vessels are obliterated (p995).
+
+> [!TIP]
+> **Clinical Pearl:** Learn Khanna and Andrade by the ruler: 26-35, 15-25, under 15 millimetres.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Classify oral submucous fibrosis.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Khanna and Andrade classification.
+2. **[Predicted]** Pindborg and Sirsat histological staging.
+3. **[Predicted]** Pindborg clinical stages.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What is group IVB?
+2. **[Predicted]** Which stage shows marked oedema?
+3. **[Predicted]** When is hyalinization complete?
+
+
+#### 2. Clinical Classifications
+
+(`OMS Reference` [p994])
+
+**Desa JV (1957)**
+
+- Stage I: stomatitis and vesiculation.
+- Stage II: fibrosis.
+- Stage III: its sequelae.
+
+**Pindborg JJ (1989)**
+
+- **Stage I:** stomatitis with erythematous mucosa, vesicles, ulcers, melanotic pigmentation, petechiae.
+- **Stage II:** fibrosis in healing vesicles and ulcers (hallmark). Early lesions blanch; older ones have vertical and circular palpable bands in the buccal mucosa and around the mouth or lips, giving a mottled marble like appearance. Reduced opening, stiff small tongue, blanched leathery floor, fibrotic depigmented gingiva, rubbery soft palate with reduced mobility, blanched atrophic tonsils, shrunken bud like uvula, sunken cheeks out of keeping with age or nutrition.
+- **Stage III:** sequelae; leukoplakia in **more than 25%**; speech and hearing deficits from tongue and eustachian tube involvement.
+
+
+#### 3. Histological Classification: Pindborg and Sirsat (1966)
+
+(`OMS Reference` [p994-p995])
+
+| Stage | Collagen | Fibroblasts and vessels | Inflammatory cells |
+|---|---|---|---|
+| Very early | Finely fibrillar, dispersed, marked oedema | Plump young fibroblasts with abundant cytoplasm; vessels dilated and congested | Mainly polymorphs, occasional eosinophils |
+| Early | Juxtaepithelial early hyalinization; separate thick bundles | Moderate number of plump young fibroblasts; vessels dilated and congested | Lymphocytes, eosinophils, occasional plasma cells |
+| Moderately advanced | Moderately hyalinized, thickened bundles with slight residual oedema | Less fibroblastic response; vessels normal or compressed | Lymphocytes and plasma cells |
+| Advanced | Completely hyalinized smooth sheets, no oedema | Hyaline area devoid of fibroblasts; vessels obliterated or narrowed | Lymphocytes and plasma cells |
+
+
+#### 4. Khanna and Andrade (1995)
+
+(`OMS Reference` [p995-p996])
+
+A clinical and histological system developed for surgical management.
+
+| Group | Clinical | Histology |
+|---|---|---|
+| **I (very early)** | Burning, acute ulceration, recurrent stomatitis; no limitation of opening | Fine fibrillar collagen with marked oedema, dilated vessels, plump young fibroblasts, polymorphs with few eosinophils; epithelium normal |
+| **II (early)** | Mottled marble like buccal mucosa, widespread fibrous bands; interincisal **26-35 mm** | Juxtaepithelial hyalinization; thickened separate bundles; dilated congested vessels; moderate young fibroblasts; polymorphs, few eosinophils, occasional plasma cells; flattened or shortened rete pegs, varying keratinization |
+| **III (moderately advanced)** | Trismus, interincisal **15-25 mm**; pale mucosa fixed to deeper tissue; vermilion atrophy; vertical bands at soft palate, pterygomandibular raphe, anterior pillars | Juxtaepithelial hyalinization, thick bundles, residual oedema, constricted vessels, mature fibroblasts with scanty cytoplasm and spindle nuclei; lymphocytes and plasma cells; marked epithelial atrophy with loss of rete pegs |
+| **IVA (advanced)** | Severe trismus, under **15 mm**; thickened pillars, shrunken uvula, restricted tongue, circular band around lips and mouth | Not separately described |
+| **IVB (advanced)** | Most advanced; hyperkeratotic leukoplakia and/or squamous cell carcinoma | Hyalinized collagen, extensive fibrosis, obliterated vessels, total loss of rete pegs, mild to moderate atypia, extensive muscle degeneration |
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a ladder of Khanna and Andrade groups with the interincisal distance on each step. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Khanna and Andrade groups
+
+| Group | Interincisal distance | Key feature |
+| --- | --- | --- |
+| I | Not limited | Burning, stomatitis |
+| II | 26-35 mm | Marble mucosa, bands |
+| III | 15-25 mm | Trismus |
+| IVA | Under 15 mm | Severe trismus |
+| IVB | Not stated | Leukoplakia or carcinoma |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a ladder of Khanna and Andrade groups with the interincisal distance on each step.
+
+
+### High-Yield Viva Voce Pearls
+- Who gave three stages in 1957? (Answer: Desa)
+- Hallmark of Pindborg stage II? (Answer: Fibrosis)
+- Leukoplakia frequency in stage III? (Answer: More than 25%)
+- Who classified on histology in 1966? (Answer: Pindborg and Sirsat)
+- Features of very early stage? (Answer: Oedema, plump fibroblasts, polymorphs)
+- Features of advanced stage? (Answer: Complete hyalinization, no fibroblasts, obliterated vessels)
+- Who gave a surgical classification in 1995? (Answer: Khanna and Andrade)
+- Group I opening? (Answer: Not limited)
+- Group II opening? (Answer: 26-35 mm)
+- Group III opening? (Answer: 15-25 mm)
+- Group IVA opening? (Answer: Less than 15 mm)
+- Group IVB? (Answer: Leukoplakia and/or squamous cell carcinoma)
+
+
+---
+
+<a id='onc_ch47_osmf_management'></a>
+## Management of Oral Submucous Fibrosis
+**Category:** Premalignancy and Oral Cancer | **Standard:** 15-Mark Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- Early disease: conservative and medical; advanced disease: surgery plus long term physiotherapy (OMS Reference, p996).
+- Stop areca nut and tobacco, give nutritional support (p996).
+- Intralesional steroid, placental extract, hyaluronidase, interferon gamma, pentoxifylline, chymotrypsin, collagenase and antioxidants give only short term relief (p996).
+- Excision of fibrous bands is the mainstay of surgery, with interposition (p996).
+- Temporalis myotomy, coronoidectomy and third molar removal add mouth opening (p996).
+
+> [!TIP]
+> **Clinical Pearl:** Surgery without vigorous physiotherapy just builds a new scar: relapse is the rule when exercises stop.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss the management of oral submucous fibrosis.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Medical management of OSMF.
+2. **[Predicted]** Surgical options in OSMF.
+3. **[Predicted]** Buccal fat pad in OSMF.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Name drugs injected in OSMF.
+2. **[Predicted]** Which flaps are used?
+3. **[Predicted]** What prevents relapse?
+
+
+#### 2. Principles
+
+(`OMS Reference` [p996])
+
+- Depends on severity. Early cases: conservative and medical therapy. Advanced disease: surgery with long term postoperative physiotherapy and follow up.
+
+
+#### 3. Conservative and Medical Management
+
+(`OMS Reference` [p996])
+
+1. Education and motivation to stop areca nut and tobacco.
+2. Nutritional support.
+3. Drug therapy:
+ - Short term improvement in opening and burning from **intralesional steroids, placental extract, hyaluronidase, gamma interferon, pentoxifylline, chymotrypsin, collagenase** and **antioxidants**; none gives long lasting relief.
+ - Topical anesthetics and steroids may help.
+ - Long term antioxidants may improve the condition.
+
+
+#### 4. Surgical Management
+
+(`OMS Reference` [p996-p997])
+
+**Excision of fibrous bands** is the mainstay. Options:
+
+- Simple excision of bands.
+- Excision with interposition in the defect using:
+ - Split thickness skin graft.
+ - Nasolabial flap.
+ - Buccal fat pad (Fig. 47.9).
+ - Collagen membrane (Fig. 47.8).
+ - Tongue flaps.
+ - Palatal island flap.
+ - Temporalis fascial flap.
+ - Free flap (radial forearm).
+
+May be combined with **temporalis myotomy, coronoidectomy and third molar removal** to improve opening.
+
+
+#### 5. After Surgery
+
+(`OMS Reference` [p996])
+
+- Rigorous physiotherapy to eliminate surgery induced fibrosis and relapse.
+- Long term follow up of every patient for dysplasia and malignant transformation.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the treatment ladder: habit cessation, intralesional drugs, band excision with interposition, coronoidectomy and physiotherapy. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Medical versus surgical treatment
+
+| Point | Medical | Surgical |
+| --- | --- | --- |
+| Stage | Early | Advanced |
+| Benefit | Short term | Releases bands |
+| Follow up | Habit stop | Physiotherapy essential |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the treatment ladder: habit cessation, intralesional drugs, band excision with interposition, coronoidectomy and physiotherapy.
+
+
+### High-Yield Viva Voce Pearls
+- First step in treatment? (Answer: Stop areca nut and tobacco)
+- Name intralesional agents. (Answer: Steroids, placental extract, hyaluronidase)
+- Is relief from drugs lasting? (Answer: No)
+- Mainstay of surgery? (Answer: Excision of fibrous bands)
+- Name interposition materials. (Answer: Skin graft, nasolabial flap, buccal fat pad, collagen membrane)
+- Name a free flap used. (Answer: Radial forearm)
+- Which muscle is cut to aid opening? (Answer: Temporalis (myotomy))
+- Which process is removed? (Answer: Coronoid)
+- Which teeth are removed? (Answer: Third molars)
+- Why is physiotherapy essential? (Answer: To prevent fibrosis and relapse)
+- Why follow up long term? (Answer: To detect dysplasia and malignancy)
+- Drug given orally or topically for burning? (Answer: Topical anesthetics and steroids)
+
+
+---
+
+<a id='onc_ch47_lichen_planus'></a>
+## Oral Lichen Planus, Grinspan's Syndrome and Lichenoid Reaction
+**Category:** Premalignancy and Oral Cancer | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Chronic immunologic inflammatory disease of skin and mucosa; about 1% of people; 40-50% with oral lesions have skin lesions (OMS Reference, p998).
+- 4th to 6th decade, females; bilateral buccal mucosa commonest (p998).
+- Skin: flat polygonal pruritic papules with Wickham striae; Koebner phenomenon (p998).
+- Oral forms: hypertrophic, atrophic or erosive, bullous (p999).
+- Grinspan's syndrome: essential hypertension, diabetes mellitus and oral lichen planus (p998).
+- Malignant transformation about 0.4%, usually in atrophic forms (p999).
+
+> [!TIP]
+> **Clinical Pearl:** Never stop systemic steroids abruptly: taper even a five day course as the source advises.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss the clinical features and management of oral lichen planus.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Grinspan's syndrome.
+2. **[Predicted]** Wickham striae.
+3. **[Predicted]** Lichenoid reaction.
+4. **[Predicted]** Forms of oral lichen planus.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What is the Koebner phenomenon?
+2. **[Predicted]** Which form is least common?
+3. **[Predicted]** Which drugs cause lichenoid reaction?
+
+
+#### 2. Introduction
+
+(`OMS Reference` [p998])
+
+- Chronic immunologic inflammatory disease of skin and mucous membrane. Named for resemblance to lichen, a saprophyte (fungus and algae) that makes white linear patterns on rocks and wood.
+- Involves about **1%** of the population; **40-50%** of those with oral lesions also have skin lesions; oral lesions may precede or follow.
+
+
+#### 3. Etiology
+
+(`OMS Reference` [p998])
+
+Not definitely known.
+
+- Autoimmune response to basement membrane antigen.
+- Prolonged emotional stress, diabetes and trauma as risk factors in susceptible patients.
+- Hereditary tendency.
+
+
+#### 4. Clinical Features
+
+(`OMS Reference` [p998])
+
+- **4th to 6th decades**, females more often.
+- Bilateral buccal mucosa, then labial, lingual, palatal; gingiva less.
+- Roughness or thickening, burning, intolerance to spicy food; some have intense pain affecting speech, swallowing and mastication.
+- **Skin lesions:** flat polygonal macules and papules on forearm, anterior leg and genitalia with fine scaling and **Wickham striae**; very pruritic, with erosions and ulceration. Trauma produces fresh lesions (**Koebner phenomenon**).
+
+
+#### 5. Forms of Oral Lichen Planus (Table 47.3)
+
+(`OMS Reference` [p999])
+
+| Hypertrophic | Atrophic or erosive | Bullous |
+|---|---|---|
+| Different arrangements of white striae (reticular, linear, annular, lace like) | Less common | Least common |
+| Sometimes plaque like lesions with very few striae | Atrophy from erosions to deep ulceration | Bulla surrounded by some striations |
+| All forms non-scrapable | Usually with some striae | Ruptures easily to form ulcer |
+| Pliability not lost; tongue papillae may not be lost | Tender and may bleed; may have desquamative gingivitis | Tender and may bleed |
+| Sometimes with melanosis | More prone to malignant transformation | |
+
+
+#### 6. Grinspan's Syndrome
+
+(`OMS Reference` [p998])
+
+Triad of **essential hypertension, diabetes mellitus and oral lichen planus**, first reported by **Grinspan in 1966**. The nature of the association is unclear.
+
+
+#### 7. Investigations and Differential Diagnosis
+
+(`OMS Reference` [p998-p999])
+
+- Hypertrophic forms can be diagnosed clinically; atrophic, erosive and bullous forms may need histology.
+- Immunofluorescence differentiates from other ulcerative or bullous conditions.
+- Differential diagnosis: leukoplakia, candidiasis, pemphigus, pemphigoid, DLE, erythema multiforme.
+
+
+#### 8. Management
+
+(`OMS Reference` [p999])
+
+Aims: symptomatic relief, general support and an attempt to cure. Stress reduction; observe asymptomatic lesions.
+
+| Presentation | Treatment |
+|---|---|
+| Hypertrophic, no symptoms | Counselling and periodic observation |
+| Hypertrophic, mild symptoms | Counselling, topical anesthetic (5% lignocaine, 0.15% benzydamine, Tantum oral rinse), observation |
+| Plaque like | A course of antifungals |
+| Atrophic, mild to moderate | Counselling, topical anesthetic; topical steroid **0.1% triamcinolone acetonide, 0.05% fluocinonide or 0.05% clobetasol** in orabase after every meal and at bedtime; **diazepam 5 mg** at bedtime for 1-2 weeks; observation |
+| Bullous or atrophic with severe symptoms | As above plus systemic steroid: **prednisolone 20 mg twice daily for 5 days** or **betamethasone 0.5 mg thrice daily for 5 days**; taper, do not stop abruptly |
+| Stubborn lesions | Intralesional betamethasone **4 mg/mL** |
+
+**Surgery:** scalpel, cryoprobe or laser for stubborn lesions; recurrence may still occur.
+
+
+#### 9. Course, Prognosis and Lichenoid Reaction
+
+(`OMS Reference` [p999])
+
+- Unpredictable. Hypertrophic forms may stay unchanged for years; spontaneous regression may occur; rarely change to atrophic or ulcerative.
+- Atrophic forms are always symptomatic and rarely regress; they need treatment. All forms may recur.
+- Malignant transformation is rare, about **0.4%**, usually in atrophic forms.
+
+**Lichenoid reaction (Box 47.5):** an oral mucosal lesion with the clinical and histological features of lichen planus, distinguished by:
+
+- Association with a drug, contact with a metal, or food flavouring agents.
+- Resolution when the causative factor is removed.
+- Drug induced eruptions are commonest: NSAIDs, diuretics, antihypertensives, oral hypoglycemics, penicillamine.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the reticular pattern of Wickham striae on a buccal mucosa beside erosive and bullous forms. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Lichen planus versus lichenoid reaction
+
+| Point | Lichen planus | Lichenoid reaction |
+| --- | --- | --- |
+| Cause | Unknown, immunologic | Drug, metal, flavouring |
+| On removing agent | Persists | Resolves |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the reticular pattern of Wickham striae on a buccal mucosa beside erosive and bullous forms.
+
+
+### High-Yield Viva Voce Pearls
+- What proportion have skin lesions? (Answer: 40-50% of those with oral lesions)
+- Age and sex? (Answer: 4th-6th decade, females)
+- Commonest oral site? (Answer: Bilateral buccal mucosa)
+- What are Wickham striae? (Answer: Fine slightly raised whitish lines)
+- What is Koebner phenomenon? (Answer: New lesions produced by trauma)
+- Name the three oral forms. (Answer: Hypertrophic, atrophic or erosive, bullous)
+- Least common form? (Answer: Bullous)
+- Grinspan's triad? (Answer: Hypertension, diabetes, lichen planus)
+- Topical steroid strengths? (Answer: Triamcinolone 0.1%, fluocinonide 0.05%, clobetasol 0.05%)
+- Systemic prednisolone regimen? (Answer: 20 mg twice daily for 5 days then taper)
+- Transformation rate? (Answer: About 0.4%)
+- Which investigation separates bullous diseases? (Answer: Immunofluorescence)
+- Drugs causing lichenoid reaction? (Answer: NSAIDs, diuretics, antihypertensives, oral hypoglycemics, penicillamine)
+
+
+---
+
 <a id='chap_rapid_revision_cheat_sheet'></a>
 ## Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications
 **Category:** Rapid Revision & Cheat Sheet | **Standard:** Rapid Revision Master Cheat Sheet | **Reading Time:** 15 min read
@@ -36399,6 +37479,7 @@ Draw in exam: a face with right lower motor neuron palsy: smooth forehead, open 
 - Facial palsy (Ch 46): lower motor neuron lesion takes the whole side, supranuclear spares the forehead; Bell's palsy gets prednisolone 1 mg/kg/day within 2-3 weeks plus eye care (OMS Reference, p974-p983).
 - Nerve injury (Ch 45): Seddon neuropraxia, axonotmesis, neurotmesis map to Sunderland 1, 2-4, 5; operate for anesthesia beyond 3 months or dysesthesia beyond 4 months (OMS Reference, p959-p969).
 - Trigeminal neuralgia (Ch 44): paroxysmal lancinating pain, trigger zones, normal sensation, V3 commonest; Sweet criteria; carbamazepine 100 mg TDS first; then neurectomy, gasserian procedures or microvascular decompression (OMS Reference, p943-p958).
+- Premalignancy (Ch 47): erythroplakia up to 50%, speckled leukoplakia 20%, OSMF 7-13%, leukoplakia 3-6%, lichen planus 0.4%; high risk floor of mouth, tongue, lip (OMS Reference, p987-p999).
 
 > [!TIP]
 > **Clinical Pearl:** Keep three number sets sharp: the nerve resting potential (-70 to -90 mV), the dose limits (4.4 or 7.0 mg/kg lignocaine; 0.2 or 0.04 mg epinephrine) and the injection depths (PSA 16 mm, Gow-Gates 25 mm, Vazirani-Akinosi 25-30 mm).
@@ -36973,6 +38054,19 @@ Draw in exam: a face with right lower motor neuron palsy: smooth forehead, open 
 | Prednisolone | **1 mg/kg/day**, 10-14 days, within 2-3 weeks `[p983]` |
 | Botulinum toxin | Lasts **4-6 months** `[p983]` |
 | Decompression | More than **90%** loss within 2 weeks `[p983]` |
+
+
+#### Premalignancy (Ch 47): Numbers and Names
+
+| Item | Exact Value / Fact (`OMS Reference`) |
+|---|---|
+| WHO classification | **1972** `[p987]` |
+| Leukoplakia in India | **0.2-4.9%**, 35-45 years `[p988]` |
+| Excision depth | About **2-4 mm** `[p990]` |
+| Erythroplakia | **0.02%**, 6th-7th decade `[p992]` |
+| OSMF first described | Joshi et al. **1950** `[p992]` |
+| Khanna and Andrade | **26-35**, **15-25**, **under 15 mm** `[p996]` |
+| Grinspan | **1966**: hypertension, diabetes, lichen planus `[p998]` |
 
 
 ### High-Yield Viva Voce Pearls
