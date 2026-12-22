@@ -207,7 +207,12 @@
 202. [Surgical Treatment of Trigeminal Neuralgia: Peripheral Injections, Neurectomy, Cryotherapy and Radiofrequency](#neuro_ch44_peripheral) - *Facial Neuropathology*
 203. [Gasserian Ganglion Procedures: Hartel's Points, Glycerol, Radiofrequency and Balloon Compression](#neuro_ch44_gasserian) - *Facial Neuropathology*
 204. [Intracranial Procedures: Microvascular Decompression, Root Section, Tractotomy and Gamma Knife](#neuro_ch44_intracranial) - *Facial Neuropathology*
-205. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+205. [Sensory Disturbances: Terminology, Etiology and Incidence of Trigeminal Nerve Injury](#neuro_ch45_terminology) - *Facial Neuropathology*
+206. [Classification of Nerve Injuries: Seddon and Sunderland](#neuro_ch45_classification) - *Facial Neuropathology*
+207. [Neuritis, Neuropathic Events and Traumatic Neuromas](#neuro_ch45_neuroma) - *Facial Neuropathology*
+208. [Evaluation of Trigeminal Nerve Injury and Clinical Neurosensory Testing](#neuro_ch45_evaluation) - *Facial Neuropathology*
+209. [Management of Nerve Injuries: Microneurosurgery, Grafts and Nerve Guidance](#neuro_ch45_management) - *Facial Neuropathology*
+210. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -34697,6 +34702,740 @@ Draw in exam: the sites of surgical control from cortex to periphery, with the p
 
 ---
 
+<a id='neuro_ch45_terminology'></a>
+## Sensory Disturbances: Terminology, Etiology and Incidence of Trigeminal Nerve Injury
+**Category:** Facial Neuropathology | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Paresthesia is an altered, unpleasant sensation; dysesthesia is an unpleasant painful abnormal sensation, spontaneous or evoked (OMS Reference, p959).
+- Allodynia is pain from a stimulus that does not normally provoke pain (p959).
+- Third molar surgery: inferior alveolar nerve injury 1.0-7.1%, lingual nerve 0.02-0.06% (AAOMS 1993, p960).
+- Inferior alveolar, lingual and infraorbital nerves are each at risk from specific procedures (p960).
+- Most injuries recover spontaneously; some end in paresthesia or painful dysesthesia (p959).
+
+> [!TIP]
+> **Clinical Pearl:** Name the nerve and the procedure before you start: that is what the consent discussion for a lower third molar is about.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Classify nerve injuries of the trigeminal nerve and discuss their management.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Terminology of sensory disturbances.
+2. **[Predicted]** Causes of inferior alveolar nerve injury.
+3. **[Predicted]** Lingual nerve injury.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Define allodynia.
+2. **[Predicted]** Differentiate paresthesia from dysesthesia.
+3. **[Predicted]** What is ageusia?
+
+
+#### 2. Introduction
+
+(`OMS Reference` [p959])
+
+- Injury to peripheral branches of the trigeminal nerve is an ever present risk in oral and maxillofacial surgery.
+- Disturbances usually undergo spontaneous regeneration and sensory recovery, but some end in incomplete regeneration with **paresthesia**, or in a painful neuropathy, **dysesthesia**.
+- Older belief: nerve injuries do not always heal spontaneously. Microsurgical techniques and better neuroanatomy now allow repair of selected injuries when done in time by a skilled surgeon.
+- One, several or all forms of sensation may be impaired: sometimes only pain, sometimes also touch or temperature.
+
+**Myelinated peripheral nerve, layers shown in Figs. 45.1 and 45.3:** axon, myelin, endoneurium, perineurium, epineurium.
+
+
+#### 3. Terminology
+
+(`OMS Reference` [p959])
+
+| Term | Meaning |
+|---|---|
+| **Allodynia** | Pain due to a stimulus that does not normally provoke pain |
+| **Analgesia** | Absence of pain to stimulation that would normally be painful |
+| **Anesthesia** | Total loss of all types of sensation to painful or non-painful stimulation (total numbness in the nerve distribution) |
+| **Paresthesia** | Altered sensation that is not pleasant (tingling, crawling, burning, pricking, itching); the area is numb. Due to injury or severance; produced by irritation at the injury site or neuroma at the severed end |
+| **Dysesthesia** | Unpleasant painful abnormal sensation, spontaneous or evoked; numbness with burning, stabbing or burrowing pain, or phantom pain |
+| **Hyperesthesia** | Increased sensitivity to stimulus |
+| **Hypoesthesia** | Decreased sensitivity to stimulation |
+| **Hypoalgesia and hyperalgesia** | Decreased or increased response to a normally painful stimulus |
+| **Ageusia** | Loss of taste |
+| **Neuritis** | Inflammation of a nerve |
+| **Neuralgia** | Transmission of a pain impulse along the course of the nerve |
+
+
+#### 4. Etiology: Procedures That Risk Each Nerve
+
+(`OMS Reference` [p960])
+
+Injury can cause a **temporary** or a **permanent** deficit.
+
+| Nerve | Procedures and conditions |
+|---|---|
+| **Inferior alveolar** | Removal of impacted mandibular third molars or any impacted mandibular tooth, mandibular molar endodontics, endosteal implant placement, visor osteotomies, alveolectomy, body, ramus and subapical osteotomies, cyst or tumour removal, mandibular resection, fractures of body and angle, preprosthetic surgery, genioplasty, gunshot wounds, osteomyelitis |
+| **Lingual** | Mandibular third molar removal, excision of the sublingual or submandibular gland, iatrogenic instrumentation of the floor of mouth, lingual vestibule sulcoplasty, mandibular tumour removal, ramus osteotomies |
+| **Infraorbital** | Le Fort II and III osteotomies, Caldwell-Luc, orbital osteotomies, midface and orbital fractures |
+
+
+#### 5. Incidence
+
+(`OMS Reference` [p960])
+
+American Association of Oral and Maxillofacial Surgeons, **1993**, for impacted third molar removal:
+
+- Inferior alveolar nerve injury: **1.0-7.1%**.
+- Lingual nerve injury: **0.02-0.06%**.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a cross section of a peripheral nerve showing axon, myelin, endoneurium, perineurium and epineurium. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Paresthesia versus dysesthesia
+
+| Point | Paresthesia | Dysesthesia |
+| --- | --- | --- |
+| Quality | Altered, not pleasant | Unpleasant and painful |
+| Trigger | Irritation at injury or neuroma | Spontaneous or evoked |
+| Numbness | Area supplied is numb | Numbness with burning, stabbing or phantom pain |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a cross section of a peripheral nerve showing axon, myelin, endoneurium, perineurium and epineurium.
+
+
+### High-Yield Viva Voce Pearls
+- Define allodynia. (Answer: Pain due to a stimulus that does not normally provoke pain)
+- Define analgesia. (Answer: Absence of pain to a normally painful stimulus)
+- Define anesthesia. (Answer: Total loss of all types of sensation)
+- What is paresthesia? (Answer: Altered unpleasant sensation such as tingling or burning)
+- What is dysesthesia? (Answer: Unpleasant painful abnormal sensation, spontaneous or evoked)
+- What is ageusia? (Answer: Loss of taste)
+- Differentiate neuritis and neuralgia. (Answer: Neuritis is inflammation; neuralgia is pain transmitted along the nerve)
+- IAN injury rate after impacted third molar removal? (Answer: 1.0-7.1%)
+- Lingual nerve injury rate? (Answer: 0.02-0.06%)
+- Which body reported these rates? (Answer: AAOMS, 1993)
+- Which procedures risk the infraorbital nerve? (Answer: Le Fort II and III, Caldwell-Luc, orbital osteotomy, midface fractures)
+- Which gland excision risks the lingual nerve? (Answer: Sublingual or submandibular)
+
+
+---
+
+<a id='neuro_ch45_classification'></a>
+## Classification of Nerve Injuries: Seddon and Sunderland
+**Category:** Facial Neuropathology | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Seddon (1943): neuropraxia, axonotmesis, neurotmesis; Sunderland (1978): five degrees (OMS Reference, p961).
+- Neuropraxia: conduction block without axonal degeneration, recovery within 4 weeks, no surgery (p961).
+- First degree has three types: anoxia (24 hours), intrafascicular oedema (about 1 week), segmental demyelination (1-2 months) (p961-p962).
+- Second degree keeps endoneurium; third breaches endoneurium; fourth breaches perineurium; fifth divides everything (p962-p963).
+- Microreconstructive surgery is most strongly indicated for fifth degree injury (p963).
+
+> [!TIP]
+> **Clinical Pearl:** Read the layers from inside out: each higher Sunderland degree adds one more torn layer, axon, endoneurium, perineurium, epineurium.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss Seddon's and Sunderland's classification of nerve injuries with their prognosis.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Neuropraxia.
+2. **[Predicted]** Axonotmesis.
+3. **[Predicted]** Neurotmesis.
+4. **[Predicted]** Tinel's sign.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which degree has no Wallerian degeneration?
+2. **[Predicted]** Which degree forms a neuroma in continuity?
+3. **[Predicted]** Is surgery needed for second degree injury?
+
+
+#### 2. Purpose of Classification
+
+(`OMS Reference` [p960-p961])
+
+Classification helps the clinician to diagnose, plan management, decide the need and timing of surgery and estimate prognosis. Seddon (1943) and Sunderland (1978) proposed the most commonly used systems, applied to both motor and sensory nerves.
+
+
+#### 3. Seddon's Classification (Table 45.1)
+
+(`OMS Reference` [p961])
+
+- **Neuropraxia:** mild, temporary injury from compression or retraction. No axonal degeneration distal to the injury; temporary conduction block with sensory loss. Spontaneous recovery usually within 4 weeks or less; no surgery.
+- **Axonotmesis:** more significant. Some axons are disrupted and undergo Wallerian degeneration distally; the general structure of the nerve stays intact. Prolonged conduction failure; first signs of recovery after 1-3 months; recovery often less than normal (paresis, hypoesthesia); sensory injuries may develop dysesthesia.
+- **Neurotmesis:** complete severance or internal physiologic disruption of all layers. Wallerian degeneration of all axons; total permanent conduction block (paralysis, anesthesia). The gap fills with scar, preventing proximal sprouts from reaching distal endoneurial tubules. No recovery without surgery.
+
+| Feature | Neuropraxia | Axonotmesis | Neurotmesis |
+|---|---|---|---|
+| Sunderland degree | 1st | 2nd, 3rd, 4th | 5th |
+| Nerve sheath | Intact | Intact | Interrupted |
+| Axons | Intact | Interrupted | Interrupted |
+| Wallerian degeneration | None | Yes, partial | Yes, complete |
+| Conduction failure | Transitory | Prolonged | Permanent |
+| Spontaneous recovery | Complete | Partial | Poor to none |
+| Time of recovery | Within 4 weeks | Months | Begins by 3 months, if any |
+
+
+#### 4. Tinel's Sign
+
+(`OMS Reference` [p961])
+
+- Used earlier to indicate the start of nerve regeneration.
+- Elicited by percussion over the divided nerve, giving a tingling sensation in the part supplied by the peripheral section.
+- Now serial **electroneurography** diagnostic studies look for reinnervation.
+
+
+#### 5. Sunderland First Degree (Neuropraxia)
+
+(`OMS Reference` [p961-p962])
+
+Sunderland is based on pathophysiology and anatomy, incorporating Seddon's scheme with the amount of nerve tissue damaged and intact. First degree: conduction block, rapid and virtually complete return, no axonal degeneration.
+
+| Type | Cause | Mechanism | Recovery |
+|---|---|---|---|
+| **I** | Manipulation, mild traction or compression (sagittal split ramus osteotomy, IAN repositioning, lingual nerve handling in gland excision) | Anoxia from interrupted segmental or epineurial vessels; no degeneration or demyelination | Within **24 hours** of restored circulation |
+| **II** | Moderate manipulation, traction or compression | Endoneurial capillary injury causing **intrafascicular oedema** and conduction block | **1-2 days** after oedema resolves, generally **1 week** after injury |
+| **III** | Severe manipulation, traction or compression | **Segmental demyelination** or mechanical disruption of the myelin sheath | Within **1-2 months**, earlier than axonal regeneration could explain |
+
+The psychophysical response is paresthesia. **Surgery is not indicated** for first degree injuries.
+
+
+#### 6. Sunderland Second Degree
+
+(`OMS Reference` [p962])
+
+- Axonal injury with subsequent degeneration and regeneration; usually traction or compression with severe ischemia, intrafascicular oedema or demyelination.
+- **Endoneurium, perineurium and epineurium are not disrupted.**
+- Signs of sensation or function appear **2-4 months** after injury and improve over the next **8-10 months**.
+- Response: initial anesthesia and Tinel's sign, then paresthesia as recovery begins.
+- Complete recovery may take **12 months**.
+- Microreconstructive surgery is not indicated unless an extraneurial irritant inhibits recovery.
+
+
+#### 7. Sunderland Third and Fourth Degree
+
+(`OMS Reference` [p962-p963])
+
+**Third degree**
+
+- Typically traction or compression.
+- Axon damaged and **endoneurium breached** (intrafascicular disorganization); perineurium and epineurium intact.
+- First signs in **2-5 months**, and may take another **10 months**.
+- Recovery is **never complete**: cross shunting of axons and inaccurate localization of stimuli; endoneurial fibrosis may cause intrafascicular neuroma.
+
+**Fourth degree**
+
+- Traction, compression, injection injury or chemical injury; injected chemicals may irreversibly damage axons and connective tissue.
+- **Axon, endoneurium and perineurium disrupted, epineurium preserved**, with severe fascicular disorganization.
+- Poor prognosis and high probability of a **central neuroma in continuity**.
+
+
+#### 8. Sunderland Fifth Degree (Neurotmesis)
+
+(`OMS Reference` [p963])
+
+- Severe disruption of the connective tissue components with considerable tissue loss.
+- Mechanisms: laceration, avulsion, chemical injury.
+- All components damaged: axon, endoneurium, perineurium, epineurium.
+- Useful recovery unlikely; extensive fibrosis and amputation (stump) neuroma highly likely.
+- Response: immediate anesthesia, then possibly Tinel's sign and paresthesia, or allodynia, hyperesthesia, hyperalgesia, sympathetically mediated pain that may become chronic.
+- **Strongest indication for microreconstructive surgery.**
+
+
+#### 9. Fibre Susceptibility and Grades of Recovery
+
+(`OMS Reference` [p963])
+
+- Fibres for mechanoreception (touch) are **more susceptible** to compression and ischemia than A delta and C fibres.
+- After mild to moderate compression there may be loss of light and moving touch with intact pinprick and thermal discrimination.
+- Recovery groups of peripheral nerves (Fig. 45.4): complete, satisfactory, incomplete, weak, no recovery.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: five nerve cross sections showing Sunderland first to fifth degree with the torn layers labelled. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Sunderland degrees
+
+| Degree | Layer damaged | Prognosis |
+| --- | --- | --- |
+| 1 | Conduction block only | Complete |
+| 2 | Axon | Complete, up to 12 months |
+| 3 | Axon and endoneurium | Incomplete |
+| 4 | Plus perineurium | Poor, neuroma in continuity |
+| 5 | Plus epineurium | Unlikely without surgery |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** five nerve cross sections showing Sunderland first to fifth degree with the torn layers labelled.
+
+
+### High-Yield Viva Voce Pearls
+- Who classified nerve injuries into three types? (Answer: Seddon, 1943)
+- Who gave five degrees? (Answer: Sunderland, 1978)
+- What is neuropraxia? (Answer: Temporary conduction block without axonal degeneration)
+- Recovery time in neuropraxia? (Answer: Within 4 weeks)
+- What is axonotmesis? (Answer: Axon disruption with intact general nerve structure)
+- What is neurotmesis? (Answer: Complete severance of all layers)
+- Which degree breaches the endoneurium first? (Answer: Third)
+- Which degree preserves only the epineurium? (Answer: Fourth)
+- Which degree forms a neuroma in continuity? (Answer: Fourth (also fifth with continuity))
+- How is Tinel's sign elicited? (Answer: Percussion over the divided nerve causes tingling in its distribution)
+- What has replaced Tinel's sign? (Answer: Serial electroneurography)
+- Which fibres are most susceptible to compression? (Answer: Mechanoreceptive touch fibres)
+- First degree type II recovery? (Answer: About 1 week)
+- Strongest indication for surgery? (Answer: Fifth degree injury)
+
+
+---
+
+<a id='neuro_ch45_neuroma'></a>
+## Neuritis, Neuropathic Events and Traumatic Neuromas
+**Category:** Facial Neuropathology | **Standard:** 15-Mark Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- Neuritis follows tearing, pinching or laceration with infection, osteomyelitis, herpes zoster, arsenic, lead, mercury, alcohol and vitamin deficiency (OMS Reference, p963).
+- Four neuropathic events: collateral macrosprouting, peripheral neuroma, cervical sympathetic pathosis, central pathosis (p964).
+- Neuromas: amputation or stump, central (in continuity) and eccentric (lateral exophytic, stellate) (p964).
+- Stump neuroma follows fifth degree injury (p964).
+- 80% of painful neuromas are refractory to any treatment (p964).
+
+> [!TIP]
+> **Clinical Pearl:** A tender nodule at an old injury site with shooting pain is a neuroma: resect it, but warn that most painful neuromas resist treatment.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe traumatic neuromas of the trigeminal nerve.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Neuritis.
+2. **[Predicted]** Amputation neuroma.
+3. **[Predicted]** Neuroma in continuity.
+4. **[Predicted]** Neuropathic events after nerve injury.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Name the eccentric neuromas.
+2. **[Predicted]** Which vitamins are used in neuritis?
+3. **[Predicted]** What are the causes of toxic neuritis?
+
+
+#### 2. Neuritis
+
+(`OMS Reference` [p963])
+
+Neuritis designates an inflammation or disease of a nerve from a variety of conditions:
+
+- **Traumatic:** nerve torn, pinched or lacerated, especially with infection.
+- **Infective:** for example osteomyelitis; also occurs in herpes zoster.
+- **Toxic:** arsenic, lead, mercury and alcohol poisoning.
+- Vitamin deficiencies.
+
+
+#### 3. Clinical Features and Treatment of Neuritis
+
+(`OMS Reference` [p964])
+
+- Deep seated, diffuse, relatively continuous pain of varying intensity; functional loss if a motor nerve is involved.
+- Sensory area becomes **hyperesthetic**, unless the branch passes through a bony canal where oedema compresses it, giving hypoesthesia or anesthesia.
+- May last several weeks.
+
+**Symptomatic treatment:** analgesics, narcotics, physiotherapy, **vitamin B1, B6, B12**; hot moist towels, heated sand bags, electric pads, infrared lamp.
+
+
+#### 4. Neuropathic Events After Nerve Injury
+
+(`OMS Reference` [p964])
+
+Four basic events:
+
+1. Collateral macrosprouting.
+2. Peripheral neuroma.
+3. Cervical sympathetic pathosis.
+4. Central pathosis.
+
+They may show as **anesthesia dolorosa, causalgia or sympathetically mediated pain, allodynia and hyperpathia**.
+
+**Collateral macrosprouting** from the injured or, more often, adjacent uninjured nerves produces dysesthetic patterns through neuroma-like collaterals in the injured zone.
+
+
+#### 5. Neuromas
+
+(`OMS Reference` [p964])
+
+Disorganized microsprouting with a mass of collagen and randomly oriented small neural fascicles.
+
+| Type | Features |
+|---|---|
+| **Amputation or stump** | Knobby disorganized mass of axons and collagen on the proximal stump, completely separated from the distal stump; result of fifth degree injury |
+| **Central (neuroma in continuity)** | Fourth or fifth degree injury with continuity established between stumps and no breach of epineurium; fusiform expansion or fibrotic narrowing with fascicular disruption |
+| **Eccentric: lateral exophytic** | Terminal knoblike outgrowth on an intact nerve; few superficial fascicles disrupted by incomplete transection or poor coaptation; recognizable breach of epineurium |
+| **Eccentric: stellate** | Two or more branches at the injury site ending in adjacent soft tissue or mucosa; epineurium intact |
+
+Two types of eccentric neuromas of the inferior alveolar nerve are seen. **80% of painful neuromas are refractory to any treatment.**
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the four neuroma types side by side: stump, central fusiform, lateral exophytic and stellate. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Types of neuroma
+
+| Type | Continuity | Epineurium |
+| --- | --- | --- |
+| Stump | Lost | Divided |
+| Central | Maintained | Not breached |
+| Lateral exophytic | Partly | Breached |
+| Stellate | Branched | Intact |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the four neuroma types side by side: stump, central fusiform, lateral exophytic and stellate.
+
+
+### High-Yield Viva Voce Pearls
+- What is neuritis? (Answer: Inflammation or disease of a nerve)
+- Name causes of toxic neuritis. (Answer: Arsenic, lead, mercury, alcohol)
+- Which vitamins are given? (Answer: B1, B6, B12)
+- Name the four neuropathic events. (Answer: Collateral macrosprouting, peripheral neuroma, cervical sympathetic pathosis, central pathosis)
+- What is a neuroma made of? (Answer: Collagen and randomly oriented small neural fascicles)
+- What is a stump neuroma? (Answer: Disorganized mass on the proximal stump after fifth degree injury)
+- What is a central neuroma? (Answer: Neuroma in continuity)
+- Name the eccentric neuromas. (Answer: Lateral exophytic and stellate)
+- Which eccentric neuroma breaches the epineurium? (Answer: Lateral exophytic)
+- What proportion of painful neuromas are refractory? (Answer: 80%)
+- What happens to sensation when oedema compresses a nerve in a canal? (Answer: Hypoesthesia or anesthesia)
+- Name clinical forms of neuropathic pain. (Answer: Anesthesia dolorosa, causalgia, allodynia, hyperpathia)
+
+
+---
+
+<a id='neuro_ch45_evaluation'></a>
+## Evaluation of Trigeminal Nerve Injury and Clinical Neurosensory Testing
+**Category:** Facial Neuropathology | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- Recovery within 4 weeks suggests neuropraxia, 1-3 months axonotmesis, none by 12 weeks or longer neurotmesis (OMS Reference, p964).
+- Four tests: static light touch, brush directional discrimination, two-point discrimination, pin pressure nociception (p964).
+- Map the area first with a camel hair brush moving from normal skin towards the affected skin (p964).
+- Semmes-Weinstein filaments test static light touch (p964-p965).
+- Pin pressure with no response at 100 g means anesthesia (p966).
+
+> [!TIP]
+> **Clinical Pearl:** If an effective nerve block fails to abolish the pain, the cause is central, sympathetic or psychological, and repairing the nerve will not help.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** How will you evaluate a patient with sensory disturbance following third molar surgery?
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Clinical neurosensory testing.
+2. **[Predicted]** Two-point discrimination.
+3. **[Predicted]** Mapping of the sensory deficit.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which filaments are used for light touch?
+2. **[Predicted]** What force range does the pin algesimeter have?
+3. **[Predicted]** Which agent tests thermal sensation?
+
+
+#### 2. History
+
+(`OMS Reference` [p964])
+
+First ascertain the main complaint: loss of sensation, pain, abnormal sensation or functional impairment. Record:
+
+- The trauma or surgical procedure associated with the injury.
+- The date of the incident.
+- The progress of symptoms or functional complaints.
+- Progress of recovery:
+
+| Return of sensation | Meaning |
+|---|---|
+| Within the first 4 weeks | Excellent prognosis; neuropraxia |
+| Later onset, 1-3 months | Usually axonotmesis |
+| Total lack for 12 weeks or longer | Neurotmesis; poor prognosis for significant spontaneous recovery |
+
+
+#### 3. Mapping the Area
+
+(`OMS Reference` [p964])
+
+1. Brush the skin with a camel hair brush from unaffected skin towards the affected area.
+2. The patient raises a hand when the brush can no longer be felt or the sensation changes significantly.
+3. Mark the transition on the skin with an eyebrow pencil and divide into grids for topographic recording.
+4. Mark a dot in the centre of each grid to assess localization.
+
+Repeat mapping shows recovery: after bilateral sagittal split ramus osteotomy, total anesthesia at one week was smaller in area at 8 weeks (Fig. 45.5).
+
+
+#### 4. Static Light Touch Detection
+
+(`OMS Reference` [p964-p966])
+
+- **Semmes-Weinstein** filaments: nylon filaments of identical length but variable diameter in plastic handles, each calibrated so a known force is applied.
+- Patient closes the eyes, says "touch" and points to the exact spot.
+- Place the filament vertically, continue descent for 1-1.5 seconds until it bows without its side touching the skin, hold for 1 second, raise over 1-1.5 seconds.
+- Compare with the unaffected side.
+- The figure legend calls them Von Frey monofilaments, beginning with the **1.65** monofilament.
+
+
+#### 5. Brush Direction, Two-Point, Pin and Thermal Tests
+
+(`OMS Reference` [p965-p966])
+
+| Test | Instrument and method | Normal or cut off |
+|---|---|---|
+| **Brush directional discrimination** | (00) camel hair brush stroked gently over 1 cm of skin at constant rate; patient says whether felt and which direction | Record correct responses out of total trials |
+| **Two-point discrimination** | Two-point anesthesiometer with adjustable distance; sharp and blunt points. Figure legend: about 3.6 g at bending, distances of 8, 10 and 12 mm, both filaments touching together | 2 of 3 correct responses of feeling two points |
+| **Pin pressure nociception** | Pressure algesimeter made from a No. 4 tailor's needle and orthodontic strain gauge (**15-150 g**); force raised until sharpness equals the normal side | No response at **100 g** = anesthesia |
+| **Thermal discrimination** | Cotton swab saturated with **ethyl chloride** spray applied immediately; repeated randomly 3 times against placebo | 2 of 3 correct (cool, normal or not cold) |
+
+- Photographs or diagrams of the area help documentation and comparison.
+
+
+#### 6. Diagnostic Nerve Blocks
+
+(`OMS Reference` [p966])
+
+Local anesthetic blocks are indicated for painful nerve injuries. Failure to relieve pain despite an effective block suggests a **central, sympathetic or psychological** rather than a peripheral cause of dysesthesia.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a face with the area of anesthesia mapped as a grid over the lower lip and chin. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Recovery timing and grade
+
+| First return | Injury |
+| --- | --- |
+| Under 4 weeks | Neuropraxia |
+| 1-3 months | Axonotmesis |
+| None at 12 weeks | Neurotmesis |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a face with the area of anesthesia mapped as a grid over the lower lip and chin.
+
+
+### High-Yield Viva Voce Pearls
+- What is the first step in neurosensory testing? (Answer: Map the area of disturbance)
+- Name the four tests. (Answer: Static light touch, brush direction, two-point discrimination, pin pressure)
+- Which filaments test light touch? (Answer: Semmes-Weinstein (Von Frey))
+- Brush size for directional discrimination? (Answer: (00) camel hair brush)
+- Which instrument measures two-point discrimination? (Answer: Anesthesiometer)
+- Range of the pin algesimeter? (Answer: 15-150 g)
+- Pin pressure value that defines anesthesia? (Answer: No response at 100 g)
+- Agent for thermal testing? (Answer: Ethyl chloride spray)
+- Recovery within 4 weeks means? (Answer: Neuropraxia with excellent prognosis)
+- No recovery for 12 weeks means? (Answer: Neurotmesis)
+- Block fails to relieve pain: meaning? (Answer: Central, sympathetic or psychological cause)
+- What is counted as normal in two-point testing? (Answer: 2 of 3 correct responses)
+
+
+---
+
+<a id='neuro_ch45_management'></a>
+## Management of Nerve Injuries: Microneurosurgery, Grafts and Nerve Guidance
+**Category:** Facial Neuropathology | **Standard:** 15-Mark Essay Model | **Reading Time:** 15 min read
+
+### High-Yield Key Points
+- Indications: observed severance, total anesthesia beyond 3 months, dysesthesia beyond 4 months, severe hypoesthesia without improvement beyond 4 months (OMS Reference, p966).
+- Neurorrhaphy with 10-0 non-reactive epineurial sutures, without tension, after infection has subsided (p966-p967).
+- Gaps of 1-1.5 cm can be closed by mobilization in the lingual nerve only (p967).
+- Donor nerves: great auricular, sural, medial antebrachial cutaneous (p967).
+- Best results when an anesthetic nerve is operated within 3 months: 75-80% significant return by 4 months (p968).
+
+> [!TIP]
+> **Clinical Pearl:** Tension is the enemy of a nerve repair: if the ends will not meet easily, graft or use a conduit.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss the principles of microneurosurgical repair of trigeminal nerve injuries.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Indications and contraindications of microneurosurgery.
+2. **[Predicted]** Nerve grafting.
+3. **[Predicted]** Guided nerve regeneration.
+4. **[Predicted]** Bioabsorbable nerve conduits.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which suture is used?
+2. **[Predicted]** Name the donor nerves.
+3. **[Predicted]** How is the mental nerve approached?
+
+
+#### 2. Basic Principles
+
+(`OMS Reference` [p966])
+
+- Regeneration in bony canals often occurs without surgery because the canal guides growth and union.
+- If the canal is obstructed by displaced bone, a tooth fragment or interposed soft tissue or muscle, regeneration is impossible without surgery.
+- Do not perform neurorrhaphy until infection has subsided.
+- Resect all pathologic nerve ends (neuromas).
+- The nerve must be properly coapted.
+
+
+#### 3. Indications and Contraindications
+
+(`OMS Reference` [p966])
+
+| Indications for microneurosurgery | Contraindications |
+|---|---|
+| Observed nerve severance | Central neuropathic pain |
+| Total anesthesia beyond **3 months** | Dysesthesia not abolished by LA nerve block |
+| Dysesthesia beyond **4 months** | Improving sensation |
+| Severe hypoesthesia without improvement beyond **4 months** | Sensory deficit acceptable to the patient |
+| | Metabolic neuropathy |
+| | Medically compromised patient |
+| | Excessive delay after injury |
+
+
+#### 4. Principles of Repair
+
+(`OMS Reference` [p966])
+
+1. Controlled general anesthesia.
+2. Visualization.
+3. Magnification of the field.
+4. Good hemostasis.
+5. Removal of pathologic tissue or foreign material.
+6. Proper alignment.
+7. Coaptation of proximal and distal stumps.
+8. Suturing without tension.
+
+
+#### 5. Surgical Approaches
+
+(`OMS Reference` [p966])
+
+| Nerve | Approach |
+|---|---|
+| Inferior alveolar | Transoral or submandibular, by location, circumstances (intentional or unintentional injury) and surgeon preference; extraoral Risdon incision shown (Fig. 45.7) |
+| Mental | Buccal sulcus incision |
+| Lingual | Incision around the lingual aspects of premolars and molars, extending posteriorly along the superior border of the ascending ramus |
+| Infraorbital | Intraoral maxillary labio-buccal vestibular approach, or extraoral subciliary or transconjunctival |
+
+Magnification is by surgical loupes and the operating microscope.
+
+
+#### 6. Operative Steps
+
+(`OMS Reference` [p966-p967])
+
+1. Expose the nerve; remove impinging scar, bone or foreign material (**external decompression**).
+2. Open the epineurium if needed to relieve interfascicular scarring (**internal neurolysis**).
+3. Inspect internally for neuromas or discontinuity of fascicles.
+4. Excise neuromas; a discontinuity defect may result.
+5. Remove serial **1 mm** sections from both ends until viable fascicles are seen or identified on frozen section.
+6. Mobilize and advance the stumps to close the gap: gaps of **1-1.5 cm** can be closed in the lingual nerve, not in the infraorbital, mental or inferior alveolar nerves.
+7. **Neurorrhaphy:** tension free with fine **10-0** non-reactive suture, generally through the epineurium only. In pure sensory polyfascicular nerves, perineural suturing gives no special advantage.
+
+
+#### 7. Nerve Grafts and Guided Regeneration
+
+(`OMS Reference` [p967])
+
+- For a wider gap, interpose an **autogenous nerve graft** to remove tension; healing potential equals tension free neurorrhaphy.
+- Donors: **great auricular** (neck) and **sural** (lower extremity); **medial antebrachial cutaneous** (forearm) also advocated.
+- Planned repositioning of the inferior alveolar or mental nerve prevents injury during implant placement, screw fixation and alloplastic augmentation.
+- **Guided nerve regeneration:** short gaps of **1-3 cm** can be repaired without graft; axonal growth is directed through a tube of alloplastic material (polytetrafluoroethylene, polyglycolic acid, collagen with laminin gel) or autogenous tissue such as vein graft, which prevents ingrowth of scar.
+
+
+#### 8. Bioabsorbable Nerve Conduits
+
+(`OMS Reference` [p967-p968])
+
+- Autologous grafts are up to **80%** successful but add trauma to the patient.
+- A bioabsorbable nerve guidance conduit is implanted and both stumps are sutured into it.
+- It gives a physical pathway and a reservoir that holds growth factors guiding the sprouting axons of the proximal stump.
+- Development involves synthesis of new biodegradable polymers, controlled release of drugs from them, and micropatterning polymer surfaces with extracellular matrix proteins or peptides to define cell adhesion, spreading and axonal outgrowth.
+
+
+#### 9. Postoperative Care and Prognosis
+
+(`OMS Reference` [p968-p969])
+
+- Prepare the patient mentally for anesthesia in the operated nerve distribution.
+- Standard antibiotic, analgesic, fluid and discharge protocols.
+- Neck sutures removed at **5-7 days**; leg sutures at **10 days**.
+- Best prognosis for an anesthetic nerve operated within **3 months**.
+- About **75-80%** show significant subjective and objective return by **4 months**, and about **10%** more by 6 months.
+- Usual waiting period **6 months**; return of sensation in large defects may take **1 year**.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the steps of nerve repair: neuroma excision, mobilization, epineurial neurorrhaphy and interposition graft. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Repair options
+
+| Option | When | Note |
+| --- | --- | --- |
+| Neurorrhaphy | Ends meet without tension | 10-0 epineurial |
+| Nerve graft | Wider gap | Great auricular, sural |
+| Guided regeneration | 1-3 cm gap | Tube or vein graft |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the steps of nerve repair: neuroma excision, mobilization, epineurial neurorrhaphy and interposition graft.
+
+
+### High-Yield Viva Voce Pearls
+- Name the indications for microneurosurgery. (Answer: Severance, anesthesia beyond 3 months, dysesthesia or severe hypoesthesia beyond 4 months)
+- Name two contraindications. (Answer: Central neuropathic pain; improving sensation)
+- Which suture is used? (Answer: 10-0 non-reactive)
+- Through which layer is it placed? (Answer: Epineurium)
+- What is external decompression? (Answer: Removing scar, bone or foreign material impinging on the nerve)
+- What is internal neurolysis? (Answer: Opening the epineurium to relieve interfascicular scarring)
+- Which nerve allows 1-1.5 cm gap closure by mobilization? (Answer: Lingual)
+- Name donor nerves. (Answer: Great auricular, sural, medial antebrachial cutaneous)
+- Gap length for guided nerve regeneration? (Answer: 1-3 cm)
+- How is the mental nerve approached? (Answer: Buccal sulcus incision)
+- Best time to operate on an anesthetic nerve? (Answer: Within 3 months)
+- Proportion with significant return by 4 months? (Answer: 75-80%)
+
+
+---
+
 <a id='chap_rapid_revision_cheat_sheet'></a>
 ## Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications
 **Category:** Rapid Revision & Cheat Sheet | **Standard:** Rapid Revision Master Cheat Sheet | **Reading Time:** 15 min read
@@ -34734,6 +35473,7 @@ Draw in exam: the sites of surgical control from cortex to periphery, with the p
 - Salivary glands (Ch 39): 1-1.5 L a day; stones 80-94% submandibular; 75% of tumours parotid, 80% of those benign; pleomorphic adenoma 90% of benign tumours, radioresistant; nerve trunk 1-1.5 cm deep and inferior to the tragal pointer (OMS Reference, p755-p796).
 - Cleft lip and palate (Ch 40): 1:700; left:right:bilateral 6:3:1; rule of 10 (10 weeks, 10 g, 10 lb); palate before 6-12 months; NAM in the first 2-3 months; alveolar graft 9-12 years from iliac crest (OMS Reference, p799-p821).
 - Maxillary sinus (Ch 41): 15-30 mL, ostium 3-6 mm in middle meatus; OAF 5 Es fresh and 5 Ps established; chronic fistula after 14 days; close within 24 hours or defer about 3 weeks; Rehrmann buccal flap, Ashley palatal flap, Caldwell-Luc through canine fossa (OMS Reference, p825-p847).
+- Nerve injury (Ch 45): Seddon neuropraxia, axonotmesis, neurotmesis map to Sunderland 1, 2-4, 5; operate for anesthesia beyond 3 months or dysesthesia beyond 4 months (OMS Reference, p959-p969).
 - Trigeminal neuralgia (Ch 44): paroxysmal lancinating pain, trigger zones, normal sensation, V3 commonest; Sweet criteria; carbamazepine 100 mg TDS first; then neurectomy, gasserian procedures or microvascular decompression (OMS Reference, p943-p958).
 
 > [!TIP]
@@ -35279,6 +36019,21 @@ Draw in exam: the sites of surgical control from cortex to periphery, with the p
 | RF thermocoagulation | **65-75 degrees C**, 30-90 s `[p956-p957]` |
 | Balloon | **4FG** Fogarty, 0.75 mL, 1 minute `[p957]` |
 | MVD | Jannetta; **75-80%** pain free 5 years; mortality **2%** `[p957]` |
+
+
+#### Sensory Disturbances (Ch 45): Numbers and Names
+
+| Item | Exact Value / Fact (`OMS Reference`) |
+|---|---|
+| IAN and lingual injury | **1.0-7.1%** and **0.02-0.06%** `[p960]` |
+| Classifications | Seddon **1943**, Sunderland **1978** `[p961]` |
+| Neuropraxia recovery | Within **4 weeks** `[p961]` |
+| Pin test anesthesia | No response at **100 g** `[p966]` |
+| Surgery indications | Anesthesia **3 months**, dysesthesia **4 months** `[p966]` |
+| Suture | **10-0** epineurial `[p967]` |
+| Lingual mobilization gap | **1-1.5 cm** `[p967]` |
+| Guided regeneration | **1-3 cm** `[p967]` |
+| Recovery after repair | **75-80%** by 4 months `[p968]` |
 
 
 ### High-Yield Viva Voce Pearls

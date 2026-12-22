@@ -3876,6 +3876,101 @@
     ]
   },
   {
+    "id": "sensory-disturbances-terminology-etiology-and-incidence-of-trigeminal-nerve-injury",
+    "title": "Sensory Disturbances: Terminology, Etiology and Incidence of Trigeminal Nerve Injury",
+    "category": "Facial Neuropathology",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 205,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/sensory-disturbances-terminology-etiology-and-incidence-of-trigeminal-nerve-injury",
+    "order": 205,
+    "tags": [
+      "Facial Neuropathology",
+      "omfs",
+      "sensory-disturbances-terminology-etiology-and-incidence-of-trigeminal-nerve-injury"
+    ]
+  },
+  {
+    "id": "classification-of-nerve-injuries-seddon-and-sunderland",
+    "title": "Classification of Nerve Injuries: Seddon and Sunderland",
+    "category": "Facial Neuropathology",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 206,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/classification-of-nerve-injuries-seddon-and-sunderland",
+    "order": 206,
+    "tags": [
+      "Facial Neuropathology",
+      "omfs",
+      "classification-of-nerve-injuries-seddon-and-sunderland"
+    ]
+  },
+  {
+    "id": "neuritis-neuropathic-events-and-traumatic-neuromas",
+    "title": "Neuritis, Neuropathic Events and Traumatic Neuromas",
+    "category": "Facial Neuropathology",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 207,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/neuritis-neuropathic-events-and-traumatic-neuromas",
+    "order": 207,
+    "tags": [
+      "Facial Neuropathology",
+      "omfs",
+      "neuritis-neuropathic-events-and-traumatic-neuromas"
+    ]
+  },
+  {
+    "id": "evaluation-of-trigeminal-nerve-injury-and-clinical-neurosensory-testing",
+    "title": "Evaluation of Trigeminal Nerve Injury and Clinical Neurosensory Testing",
+    "category": "Facial Neuropathology",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 208,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/evaluation-of-trigeminal-nerve-injury-and-clinical-neurosensory-testing",
+    "order": 208,
+    "tags": [
+      "Facial Neuropathology",
+      "omfs",
+      "evaluation-of-trigeminal-nerve-injury-and-clinical-neurosensory-testing"
+    ]
+  },
+  {
+    "id": "management-of-nerve-injuries-microneurosurgery-grafts-and-nerve-guidance",
+    "title": "Management of Nerve Injuries: Microneurosurgery, Grafts and Nerve Guidance",
+    "category": "Facial Neuropathology",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 209,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/management-of-nerve-injuries-microneurosurgery-grafts-and-nerve-guidance",
+    "order": 209,
+    "tags": [
+      "Facial Neuropathology",
+      "omfs",
+      "management-of-nerve-injuries-microneurosurgery-grafts-and-nerve-guidance"
+    ]
+  },
+  {
     "id": "rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
     "title": "Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications",
     "category": "Rapid Revision & Cheat Sheet",
@@ -3884,10 +3979,10 @@
     "portal": "omfs",
     "portalName": "Oral and Maxillofacial Surgery Pro",
     "paper": "Year IV \u00b7 OMFS",
-    "chapter": 205,
+    "chapter": 210,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/oral-surgery/#/topic/rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
-    "order": 205,
+    "order": 210,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "omfs",

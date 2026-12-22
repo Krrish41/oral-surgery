@@ -125,7 +125,7 @@ def _svg_ginwalla():
     body += _p("M250 175 L268 205", stroke=_CUT, width=3.5)
     body += '<circle cx="112" cy="222" r="6" fill="#d9a520" stroke="#92400e"/>'
     body += _p("M92 205 Q112 196 134 205", stroke=_CUT, width=3)
-    body += _lead(262, 140, 370, 140) + _lab(374, 138, "Dr Ginwalla's inverted Y:", bold=True) + _lab(374, 150, "anterior border of ramus")
+    body += _lead(268, 126, 370, 96) + _lab(374, 94, "Dr Ginwalla's inverted Y:", bold=True) + _lab(374, 106, "anterior border of ramus")
     body += _lead(112, 230, 112, 268) + _lab(112, 280, "mental foramen and second incision", "middle")
     body += _p("M430 195 Q490 170 550 195", stroke=_CUT, width=3.5)
     body += _lab(490, 215, "Caldwell-Luc U incision", "middle", bold=True) + _lab(490, 228, "infraorbital neurectomy", "middle")
@@ -182,7 +182,140 @@ def _setup():
           ("Gamma knife", "radiation", "Long-term results not established", "Old and frail.")])
 
 
+# ================================================================ Chapter 45
+def _svg_nerve_layers():
+    body = _title("Layers of a myelinated peripheral nerve (OMS Reference p959, p962)")
+    body += '<circle cx="190" cy="140" r="105" fill="#fef3c7" stroke="#92400e" stroke-width="3"/>'
+    for cx, cy in ((150, 105), (235, 120), (170, 185)):
+        body += f'<circle cx="{cx}" cy="{cy}" r="36" fill="#fde68a" stroke="#b45309" stroke-width="2"/>'
+        for dx, dy in ((-13, -9), (13, -7), (-1, 14)):
+            body += f'<circle cx="{cx + dx}" cy="{cy + dy}" r="11" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/>'
+            body += f'<circle cx="{cx + dx}" cy="{cy + dy}" r="5.5" fill="#ffffff" stroke="#0369a1" stroke-width="4"/>'
+            body += _dot(cx + dx, cy + dy, 2.5, "#7f1d1d")
+    body += _lead(262, 70, 370, 55) + _lab(374, 58, "epineurium (whole trunk)", bold=True)
+    body += _lead(268, 112, 370, 95) + _lab(374, 98, "perineurium (each fascicle)", bold=True)
+    body += _lead(259, 127, 370, 135) + _lab(374, 138, "endoneurium (each fibre)", bold=True)
+    body += _lead(248, 113, 370, 175) + _lab(374, 178, "myelin sheath", bold=True)
+    body += _lead(234, 134, 370, 215) + _lab(374, 218, "axon", bold=True)
+    body += _lab(14, 265, "Sunderland: 1 conduction block, 2 axon, 3 endoneurium, 4 perineurium, 5 epineurium.")
+    return _svg(640, 276, body)
+
+
+def _svg_sunderland():
+    body = _title("Sunderland degrees of nerve injury (OMS Reference p961-p963)")
+    rows = [("1st", "conduction block only", "neuropraxia", "complete, within weeks"),
+            ("2nd", "axon", "axonotmesis", "complete, up to 12 months"),
+            ("3rd", "axon, endoneurium", "axonotmesis", "incomplete"),
+            ("4th", "plus perineurium", "axonotmesis", "poor, neuroma in continuity"),
+            ("5th", "plus epineurium", "neurotmesis", "needs surgery")]
+    for i, (deg, torn, sed, out) in enumerate(rows):
+        y = 34 + i * 46
+        body += _lab(14, y + 20, deg, color="#0f172a", size=11, bold=True)
+        body += f'<rect x="50" y="{y}" width="200" height="30" rx="6" fill="#fef3c7" stroke="#92400e" stroke-width="{1.2 if i == 4 else 2.5}"/>'
+        if i >= 1:
+            body += _p(f"M150 {y + 1} L150 {y + 29}", stroke="#f8fafc", width=4 + i * 5)
+        body += _p(f"M55 {y + 15} L{145 - i * 8} {y + 15}", stroke="#7f1d1d", width=4)
+        body += _p(f"M{155 + i * 8} {y + 15} L245 {y + 15}", stroke="#7f1d1d", width=4, dash=i >= 1)
+        if i == 0:
+            body += _p(f"M145 {y + 15} L155 {y + 15}", stroke="#f59e0b", width=8)
+        body += _lab(266, y + 13, torn, bold=True) + _lab(266, y + 25, "Seddon: " + sed)
+        body += _lab(450, y + 19, out)
+    return _svg(640, 270, body)
+
+
+def _svg_neuromas():
+    body = _title("Traumatic neuromas (OMS Reference p964)")
+
+    def cord(x1, x2, y):
+        return _p(f"M{x1} {y} L{x2} {y}", stroke=_NRV, width=12)
+
+    body += cord(30, 130, 70) + '<circle cx="142" cy="70" r="20" fill="#f59e0b" stroke="#92400e"/>' + cord(200, 280, 70)
+    body += _lab(150, 112, "Amputation or stump: 5th degree", "middle", bold=True)
+    body += cord(340, 610, 70) + '<ellipse cx="475" cy="70" rx="45" ry="17" fill="#f59e0b" stroke="#92400e"/>'
+    body += _lab(475, 112, "Central: neuroma in continuity", "middle", bold=True)
+    body += cord(30, 280, 180) + '<circle cx="155" cy="160" r="18" fill="#f59e0b" stroke="#92400e"/>'
+    body += _lab(155, 215, "Lateral exophytic: epineurium breached", "middle", bold=True)
+    body += cord(340, 470, 180) + '<circle cx="478" cy="180" r="14" fill="#f59e0b" stroke="#92400e"/>'
+    for y2 in (150, 180, 212):
+        body += _p(f"M486 180 Q540 {(180 + y2) / 2} 600 {y2}", stroke=_NRV, width=5)
+    body += _lab(470, 236, "Stellate: two or more branches", "middle", bold=True)
+    return _svg(640, 250, body)
+
+
+def _svg_mapping():
+    body = _title("Mapping the sensory deficit (OMS Reference p964-p966)")
+    body += _face(60, 32)
+    body += _p("M150 215 L205 215 L198 246 L150 250 Z", "none", _CUT, 2)
+    for x in (164, 178, 192):
+        body += _p(f"M{x} 215 L{x - 2} 248", stroke=_CUT, width=1)
+    for y in (227, 239):
+        body += _p(f"M150 {y} L201 {y}", stroke=_CUT, width=1)
+    body += _lead(205, 228, 300, 228)
+    for i, s in enumerate(["1 Brush from normal skin towards affected skin", "2 Mark the change with eyebrow pencil, make grids",
+                           "3 Static light touch: Semmes-Weinstein filaments", "4 Brush direction: (00) camel hair over 1 cm",
+                           "5 Two-point: 2 of 3 correct", "6 Pin: no response at 100 g = anesthesia", "7 Thermal: ethyl chloride swab"]):
+        body += _lab(300, 60 + i * 24, s, bold=True)
+    return _svg(640, 265, body)
+
+
+def _setup45():
+    _add("neuro_ch45_terminology", _svg_nerve_layers(),
+         [("Allodynia?", "Pain from a non-painful stimulus"), ("Dysesthesia?", "Painful abnormal sensation"), ("IAN injury rate?", "1.0-7.1%"), ("Lingual?", "0.02-0.06%")],
+         "Sensory terms",
+         [("Anesthesia", "loss", "All sensation lost", "Total numbness."),
+          ("Paresthesia", "altered", "Tingling, crawling, burning", "Not pleasant."),
+          ("Dysesthesia", "painful", "Spontaneous or evoked", "Burning, stabbing, phantom pain."),
+          ("Hypoesthesia", "reduced", "Decreased sensitivity", "Partial.")])
+    _add("neuro_ch45_classification", _svg_sunderland(),
+         [("Seddon's three?", "Neuropraxia, axonotmesis, neurotmesis"), ("Sunderland degrees?", "Five"), ("Neuroma in continuity?", "4th degree"), ("Surgery indicated most in?", "5th degree")],
+         "Seddon types",
+         [("Neuropraxia", "1st degree", "Block, no degeneration", "Within 4 weeks."),
+          ("Axonotmesis", "2nd to 4th", "Wallerian degeneration, sheath intact", "Months."),
+          ("Neurotmesis", "5th", "Complete severance", "No recovery without surgery.")])
+    _add("neuro_ch45_neuroma", _svg_neuromas(),
+         [("Stump neuroma follows?", "5th degree"), ("Refractory painful neuromas?", "80%"), ("Vitamins for neuritis?", "B1, B6, B12"), ("Toxic neuritis?", "Arsenic, lead, mercury, alcohol")],
+         "Neuroma types",
+         [("Stump", "amputation", "Proximal stump only", "Knobby mass."),
+          ("Central", "in continuity", "Fusiform", "4th or 5th degree."),
+          ("Lateral exophytic", "eccentric", "Epineurium breached", "Knob on intact nerve."),
+          ("Stellate", "eccentric", "Branched", "Epineurium intact.")])
+    _add("neuro_ch45_evaluation", _svg_mapping(),
+         [("First step?", "Map the area"), ("Light touch filaments?", "Semmes-Weinstein"), ("Anesthesia on pin test?", "No response at 100 g"), ("Thermal agent?", "Ethyl chloride")],
+         "Neurosensory tests",
+         [("Static light touch", "filament", "Calibrated nylon", "Point to the spot."),
+          ("Brush direction", "moving touch", "(00) brush", "Name direction."),
+          ("Two-point", "discrimination", "Anesthesiometer", "2 of 3."),
+          ("Pin pressure", "nociception", "15-150 g gauge", "100 g cut off.")])
+    _add("neuro_ch45_management",
+         _flow("Microneurosurgical repair (OMS Reference p966-p967)", [("1 Expose", "remove scar, bone, foreign body"), ("2 Neurolysis", "open epineurium if scarred"), ("3 Excise neuroma", "1 mm sections to viable fascicles"), ("4 Mobilize", "lingual gap 1-1.5 cm closes"), ("5 Suture", "10-0 epineurial, no tension"), ("6 Wider gap", "graft: great auricular or sural; conduit 1-3 cm")]),
+         [("Anesthesia: operate after?", "3 months"), ("Dysesthesia: after?", "4 months"), ("Suture?", "10-0"), ("Donors?", "Great auricular, sural")],
+         "Repair options",
+         [("Neurorrhaphy", "direct", "Tension free", "10-0 epineurial."),
+          ("Graft", "gap", "Autogenous nerve", "Great auricular, sural."),
+          ("Conduit", "guided", "PTFE, PGA, collagen, vein", "1-3 cm gaps.")])
+
+
 _setup()
+_setup45()
+
+NEURO_CHEAT_SECTIONS["ch45"] = {
+    "title": "Sensory Disturbances (Ch 45): Numbers and Names",
+    "content": """| Item | Exact Value / Fact (`OMS Reference`) |
+|---|---|
+| IAN and lingual injury | **1.0-7.1%** and **0.02-0.06%** `[p960]` |
+| Classifications | Seddon **1943**, Sunderland **1978** `[p961]` |
+| Neuropraxia recovery | Within **4 weeks** `[p961]` |
+| Pin test anesthesia | No response at **100 g** `[p966]` |
+| Surgery indications | Anesthesia **3 months**, dysesthesia **4 months** `[p966]` |
+| Suture | **10-0** epineurial `[p967]` |
+| Lingual mobilization gap | **1-1.5 cm** `[p967]` |
+| Guided regeneration | **1-3 cm** `[p967]` |
+| Recovery after repair | **75-80%** by 4 months `[p968]` |""",
+}
+
+NEURO_CHEAT_KEY_POINTS.append(
+    "Nerve injury (Ch 45): Seddon neuropraxia, axonotmesis, neurotmesis map to Sunderland 1, 2-4, 5; operate for "
+    "anesthesia beyond 3 months or dysesthesia beyond 4 months (OMS Reference, p959-p969).")
 
 NEURO_COMPARISONS.extend([
     {"id": "comp_neuro_classical_vs_symptomatic", "title": "Classical versus Symptomatic Trigeminal Neuralgia",
