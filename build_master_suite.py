@@ -62,6 +62,7 @@ from content.tmj_ch24_mpds import CHAPTERS as c_tmj24
 from content.orthog_ch25_planning import CHAPTERS as c_orthog25
 from content.orthog_ch26_orthodontics import CHAPTERS as c_orthog26
 from content.orthog_ch27_osteotomies import CHAPTERS as c_orthog27
+from content.orthog_ch28_distraction import CHAPTERS as c_orthog28
 from content.trauma_ch29_principles import CHAPTERS as c_trauma29
 from content.trauma_ch30_skeleton import CHAPTERS as c_trauma30
 from content.trauma_ch31_midface import CHAPTERS as c_trauma31
@@ -92,7 +93,7 @@ from content.formatter import ICONS, FAVICON_SVG, clean_latex, parse_markdown_to
 from content.interactive_data import CLASSIFICATION_PRESETS, SPOTTER_HOTSPOTS, COMPARISON_PAIRS, EXAM_RUBRIC_CRITERIA
 from content.diagrams_data import generate_svg_schematic, LAYMAN_ANALOGIES, FLASHCARDS
 
-ALL_CHAPTERS = c_prin01 + c_prin02 + c_prin03 + c_prin04 + c_prin05 + c_prin06 + c_prin07 + c_prin08 + c1 + c_ga10 + c_ga11 + c_ga12 + c_ga13 + c_ga14 + c_ga15 + c_ga16 + c_ga17 + c_exo18 + c_exo19 + c_exo20 + c_exo21 + c_tmj22 + c_tmj23 + c_tmj24 + c_orthog25 + c_orthog26 + c_orthog27 + c_trauma29 + c_trauma30 + c_trauma31 + c_trauma32 + c_trauma33 + c_trauma34 + c_trauma35 + c_prepros36 + c_cyst37 + c_cyst38 + c_saliv39 + c_cleft40 + c_sinus41 + c_inf42 + c_inf43 + c_neuro44 + c_neuro45 + c_neuro46 + c_onc47 + c_onc48 + c_impl49 + c_emerg50 + c_emerg51 + c_emerg52 + c_adv53 + c_cheat
+ALL_CHAPTERS = c_prin01 + c_prin02 + c_prin03 + c_prin04 + c_prin05 + c_prin06 + c_prin07 + c_prin08 + c1 + c_ga10 + c_ga11 + c_ga12 + c_ga13 + c_ga14 + c_ga15 + c_ga16 + c_ga17 + c_exo18 + c_exo19 + c_exo20 + c_exo21 + c_tmj22 + c_tmj23 + c_tmj24 + c_orthog25 + c_orthog26 + c_orthog27 + c_orthog28 + c_trauma29 + c_trauma30 + c_trauma31 + c_trauma32 + c_trauma33 + c_trauma34 + c_trauma35 + c_prepros36 + c_cyst37 + c_cyst38 + c_saliv39 + c_cleft40 + c_sinus41 + c_inf42 + c_inf43 + c_neuro44 + c_neuro45 + c_neuro46 + c_onc47 + c_onc48 + c_impl49 + c_emerg50 + c_emerg51 + c_emerg52 + c_adv53 + c_cheat
 
 def generate_markdown(chapters):
     md_lines = []
