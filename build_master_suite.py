@@ -37,6 +37,7 @@ ACCENT_CONTRAST = _PORTAL_TOK['accentContrast']
 
 from content.prin_ch01_introduction import CHAPTERS as c_prin01
 from content.prin_ch02_diagnosis import CHAPTERS as c_prin02
+from content.prin_ch03_compromised import CHAPTERS as c_prin03
 from content.la_local_anesthesia import CHAPTERS as c1
 from content.exo_exodontia import CHAPTERS as c_exo18
 from content.exo_minor_surgery import CHAPTERS as c_exo19
@@ -75,7 +76,7 @@ from content.formatter import ICONS, FAVICON_SVG, clean_latex, parse_markdown_to
 from content.interactive_data import CLASSIFICATION_PRESETS, SPOTTER_HOTSPOTS, COMPARISON_PAIRS, EXAM_RUBRIC_CRITERIA
 from content.diagrams_data import generate_svg_schematic, LAYMAN_ANALOGIES, FLASHCARDS
 
-ALL_CHAPTERS = c_prin01 + c_prin02 + c1+c_exo18 + c_exo19 + c_exo20 + c_exo21 + c_tmj22 + c_tmj23 + c_tmj24 + c_trauma29 + c_trauma30 + c_trauma31 + c_trauma32 + c_trauma33 + c_trauma34 + c_trauma35 + c_prepros36 + c_cyst37 + c_cyst38 + c_saliv39 + c_cleft40 + c_sinus41 + c_inf42 + c_inf43 + c_neuro44 + c_neuro45 + c_neuro46 + c_onc47 + c_onc48 + c_impl49 + c_emerg50 + c_emerg51 + c_emerg52 + c_adv53 + c_cheat
+ALL_CHAPTERS = c_prin01 + c_prin02 + c_prin03 + c1 + c_exo18 + c_exo19 + c_exo20 + c_exo21 + c_tmj22 + c_tmj23 + c_tmj24 + c_trauma29 + c_trauma30 + c_trauma31 + c_trauma32 + c_trauma33 + c_trauma34 + c_trauma35 + c_prepros36 + c_cyst37 + c_cyst38 + c_saliv39 + c_cleft40 + c_sinus41 + c_inf42 + c_inf43 + c_neuro44 + c_neuro45 + c_neuro46 + c_onc47 + c_onc48 + c_impl49 + c_emerg50 + c_emerg51 + c_emerg52 + c_adv53 + c_cheat
 
 def generate_markdown(chapters):
     md_lines = []

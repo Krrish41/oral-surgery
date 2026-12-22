@@ -333,3 +333,172 @@ PRIN_CHEAT_SECTIONS["ch02"] = {
 | Fixative | **10%** neutral buffered formalin, **10 volumes** `[p55]` |
 | CT axial | **5 mm** slice, **4 mm** feed `[p35]` |""",
 }
+
+
+# ================================================================ Chapter 3
+def _svg_asa():
+    body = _title("ASA physical status (OMS Reference p58)")
+    rows = (("ASA I", "normal, healthy", _GRN), ("ASA II", "mild systemic disease", _BLU), ("ASA III", "severe, limits activity, not incapacitating", _AMB),
+            ("ASA IV", "incapacitating, constant threat to life", _RED), ("ASA V", "moribund, not expected to survive 24 hours", _SLT))
+    for i, (a, b, pal) in enumerate(rows):
+        body += _b(14 + i * 30, 34 + i * 38, 330, 32, [a, b], pal, 9)
+    body += _b(500, 34, 126, 40, ["E prefix", "emergency operation"], _RED, 9)
+    body += _t(14, 244, "Stress reduction: short morning visits, sedation, profound LA, epinephrine up to 0.04 mg, pain control, follow up.", 9.5)
+    return _svg(640, 254, body)
+
+
+_add("prin_ch03_asa", _svg_asa(), [
+    ("ASA III", "Severe disease limiting activity"), ("Epinephrine limit", "0.04 mg"), ("Sedative", "Triazolam 0.125-0.25 mg"),
+], "ASA Explorer", [
+    ("ASA I and II", "Low risk", "Healthy or mild", "Routine care with ordinary precautions (p58)."),
+    ("ASA III and IV", "High risk", "Severe", "Stress reduction and physician consultation (p58)."),
+    ("ASA V", "Moribund", "24 hours", "Not expected to survive with or without surgery (p58)."),
+])
+_add("prin_ch03_anticoagulants", _flow("Anticoagulated patient: decision by PTR and INR (OMS Reference p59-p60)", [
+    ("INR 2.0-3.0", "PTR 1.5-2: do not alter dose"), ("INR 2.5-3.5", "PTR 2.0-2.5: dose may be altered"), ("INR above 3.5", "PTR above 2.5: delay invasive work"),
+    ("Every case", "confirm on the day; antibiotic cover"), ("Bleeding", "atraumatic technique, local measures"), ("Antiplatelet", "Ivy BT 1-6 min; stop only if over 20 min"),
+]), [
+    ("Vitamin K factors", "II, VII, IX, X"), ("Delay surgery at INR", "Above 3.5"), ("Platelet life", "8-10 days"),
+], "Blood Thinner Explorer", [
+    ("Oral anticoagulant", "Warfarin, acenocoumarol", "Factors II, VII, IX, X", "Monitor PTR and INR (p59)."),
+    ("Antiplatelet", "Aspirin, clopidogrel", "Cyclo-oxygenase", "Monitor PFA 100 or Ivy bleeding time (p60)."),
+])
+_add("prin_ch03_heart_disease", _flow("Chest pain in the chair (OMS Reference p60-p61)", [
+    ("1 Stop", "stop the procedure"), ("2 Nitroglycerin", "0.4 mg sublingual"), ("3 Over 2-3 min", "monitor vitals; up to 3 tablets in 15 min"),
+    ("Relieved, stable", "continue or end"), ("Relieved, unstable", "end; inform physician"), ("Persists", "transfer; be ready for CPR"),
+]), [
+    ("RHD prophylaxis", "Amoxicillin 2 g, 1 hour before"), ("After MI wait", "6 months"), ("Max cartridges", "3 of 1:100,000"),
+], "Cardiac Conditions", [
+    ("Rheumatic", "Endarteritis", "Amoxicillin 2 g", "Continue rheumatic fever penicillin (p60)."),
+    ("Angina", "Stable or unstable", "NTG 0.4 mg", "Unstable: pain and infection care only (p61)."),
+    ("Prosthetic valve", "Endocarditis, bleeding", "All procedures", "Prophylaxis and PT twice normal or less (p61)."),
+])
+_add("prin_ch03_hypertension", _flow("Blood pressure and dental action (OMS Reference p62)", [
+    ("Normal under 120/80", "regular care"), ("Pre 120-139/80-89", "care; advise lifestyle"), ("Stage I 140-159/90-99", "care; consult; reduce stress"),
+    ("Stage II 160/100+", "noninvasive only; refer"), ("Crisis above 220/120", "no dental therapy"), ("Emergency limit", "stage II care only below 180/110"),
+]), [
+    ("Define hypertension", "Above 140/90"), ("MAOI patient", "No epinephrine"), ("Cartridges", "Up to 3"),
+], "BP Explorer", [
+    ("Stage I", "140-159 / 90-99", "Regular care", "Physician consultation and stress reduction (p62)."),
+    ("Stage II", "160 / 100+", "Noninvasive", "Recheck in 5 minutes and refer (p62)."),
+    ("Crisis", "Above 220/120", "Hospital", "No dental therapy until corrected (p62)."),
+])
+_add("prin_ch03_respiratory_asthma", _flow("Before treating an asthmatic (OMS Reference p64-p65)", [
+    ("Controlled?", "elective only if well controlled"), ("Dose taken", "confirm last dose"), ("Inhaler", "own inhaler at each visit"),
+    ("Timing", "late morning or late afternoon"), ("Ready", "bronchodilator and oxygen"), ("Triggers", "anxiety, dust, supine, cotton rolls"),
+]), [
+    ("Strongest factor", "Atopy"), ("Severe asthma", "No nitrous oxide"), ("Steroid user", "Replacement and antibiotic cover"),
+], "Asthma Explorer", [
+    ("Mild to moderate", "N2O helps", "Stress reduction", "Conscious sedation prevents symptoms (p65)."),
+    ("Severe", "N2O contraindicated", "Steroids", "Airway irritation; adrenal suppression possible (p64-p65)."),
+])
+_add("prin_ch03_renal_hepatic", _flow("Kidney and liver precautions (OMS Reference p65-p66)", [
+    ("Kidney tests", "BUN, creatinine, clearance, Ca, P"), ("Kidney care", "washed cells; no potassium overload"), ("Kidney antibiotics", "amoxicillin, doxycycline, minocycline"),
+    ("Liver tests", "enzymes, bilirubin, PT, HBsAg"), ("Liver care", "vitamin K, FFP, potassium"), ("Liver avoid", "halothane"),
+]), [
+    ("Gas avoided in liver disease", "Halothane"), ("Renal blood product", "Washed packed cells"),
+], "Organ Explorer", [
+    ("Renal", "Electrolytes", "Sepsis, anemia, hypertension", "Monitor fluid and acid base balance (p65)."),
+    ("Hepatic", "Clotting", "Drug metabolism, infection risk", "Protect staff from hepatitis B and C (p66)."),
+])
+_add("prin_ch03_diabetes", _flow("Sliding insulin scale, mg% and units (OMS Reference p67)", [
+    ("80-120", "plain 5% dextrose"), ("120-180", "4 units in 5% dextrose"), ("180-250", "8 units in 5% dextrose"),
+    ("250-300", "14 units in 5% dextrose"), ("300 and above", "14 units in normal saline"), ("Low sugar, unconscious", "50% glucose IV or glucagon 1 mg IM"),
+]), [
+    ("Glucagon", "1 mg IM"), ("Carbohydrate under GA", "200 g"), ("Ketoacidosis breathing", "Kussmaul"),
+], "Glycemic Emergencies", [
+    ("Hypoglycemia", "Moist, pale", "Tachycardia, coma", "Oral sugar, 50% glucose IV or glucagon (p67)."),
+    ("Ketoacidosis", "Dehydrated", "Kussmaul", "Insulin, fluids, electrolytes (p67)."),
+])
+_add("prin_ch03_thyroid_adrenal", _flow("Endocrine crises (OMS Reference p67-p68)", [
+    ("Hypothyroid", "bradycardia, cold; myxedema coma"), ("Hyperthyroid", "tachycardia, heat; thyroid storm"), ("Storm care", "cool, IV glucose, fluids, steroids"),
+    ("Cushing", "excess: BP, sugar, poor healing"), ("Suppression", "steroids over 2 weeks in a year"), ("Prevent crisis", "IV corticosteroid cover"),
+]), [
+    ("Thyroid storm duration", "24-48 hours"), ("Steroid history", "Over 2 weeks in a year"),
+], "Endocrine Explorer", [
+    ("Thyroid", "Euthyroid is safe", "Postpone otherwise", "Elective surgery waits for euthyroid state (p67)."),
+    ("Adrenal", "Excess or lack", "Steroid cover", "Watch sugar, sodium, potassium, pressure (p68)."),
+])
+_add("prin_ch03_neuro_blood", _flow("Coagulation cascade, Flowchart 3.1 (OMS Reference p68)", [
+    ("Intrinsic", "XII to XIIa, XI to XIa"), ("Intrinsic", "IX to IXa with VIII"), ("Extrinsic", "tissue factor with VII"),
+    ("Common", "X to Xa with V"), ("Common", "prothrombin to thrombin"), ("Hemophilia", "A: factor VIII; B: factor IX"),
+]), [
+    ("Factor VIII target", "50-70%"), ("Choice of replacement", "Cryoprecipitate"), ("Anesthesia", "Infiltration, no block"),
+], "Bleeding Disorders", [
+    ("Hemophilia A", "Factor VIII", "Sex linked recessive", "Raise to 50-70% before surgery (p69-p70)."),
+    ("Hemophilia B", "Factor IX", "Christmas factor", "Distinguished by thromboplastin regeneration time (p69)."),
+    ("Leukemia", "Remission", "Infection prone", "Operate in remission with antibiotics (p69)."),
+])
+_add("prin_ch03_immune_hiv_lesions", _flow("HIV oral lesions, EEC 1990 (OMS Reference p71)", [
+    ("Group 1 strong", "candidiasis, hairy leukoplakia, LGE"), ("Group 1 strong", "necrotizing gingival disease"), ("Group 1 strong", "Kaposi sarcoma, NHL"),
+    ("Group 2 less common", "herpes, HPV, salivary, aphthae"), ("Group 2 less common", "purpura, pigment, TB"), ("Group 3 rare", "drug reaction, facial palsy, cat scratch"),
+]), [
+    ("Lesions reported", "Almost forty"), ("Workshop", "Amsterdam 1990"),
+], "Lesion Groups", [
+    ("Group 1", "Strong", "Fungal, gingival, tumors", "Most suggestive of HIV (p71)."),
+    ("Group 2", "Less common", "Viral, salivary", "Includes herpes zoster and aphthae (p71)."),
+    ("Group 3", "Rare", "Neurologic, drug reaction", "Includes cat scratch disease (p71)."),
+])
+_add("prin_ch03_hiv_testing_pep", _flow("Exposure to PEP (OMS Reference p72-p73)", [
+    ("1 First aid", "wash; flush; irrigate eyes"), ("2 Report", "treat as emergency"), ("3 Status code", "SC1, SC2 or unknown"),
+    ("4 Start PEP", "within 2 h; not after 72 h"), ("5 Drugs 4 weeks", "zidovudine + lamivudine"), ("6 Test", "0, 6 and 12 weeks"),
+]), [
+    ("PEP start", "Within 2 hours"), ("Percutaneous risk", "0.3%"), ("Confirmatory test", "Western blot"),
+], "PEP Explorer", [
+    ("Basic", "4 weeks", "AZT 600 mg + 3TC 150 mg twice", "Standard regimen (p73)."),
+    ("Expanded", "4 weeks", "Basic + protease inhibitor", "Indinavir 500 mg thrice a day (p73)."),
+])
+_add("prin_ch03_hiv_surgery", _flow("HIV positive patient in theatre (OMS Reference p74-p75)", [
+    ("List", "last case of the day"), ("Protect", "apron, eyewear, minimum staff"), ("Spill", "1% hypochlorite 30 min"),
+    ("Autoclavable", "autoclave, wash, re-autoclave"), ("Others", "glutaraldehyde 2%: 1 h then 3 h"), ("Specimen", "biohazard label, double bag"),
+]), [
+    ("CD4 above 500", "Any treatment"), ("CD4 below 200", "Emergency surgery only"), ("Spill", "1% hypochlorite, 30 min"),
+], "CD4 Explorer", [
+    ("Above 500", "Asymptomatic", "Any treatment", "Includes implant surgery (p73)."),
+    ("Below 200", "Symptomatic", "Emergency only", "Prophylaxis and physician consultation (p73)."),
+    ("Below 50", "Terminal", "Palliative", "Treat emergencies in hospital (p74)."),
+])
+_add("prin_ch03_radiotherapy", _flow("Radiotherapy complications and timing (OMS Reference p75-p77)", [
+    ("Within 1 week", "saliva falls"), ("2-3 weeks", "mucositis subsides"), ("2-4 months", "taste may recover"),
+    ("2-10 months", "radiation caries"), ("3-6 months", "trismus from fibrosis"), ("Months to years", "osteoradionecrosis above 6000 cGy"),
+]), [
+    ("Extraction before RT", "2 weeks"), ("Dentures after RT", "4-6 weeks"), ("Trismus exerciser", "Heister's jaw stretcher"),
+], "Radiotherapy Phases", [
+    ("Before", "Prevent", "No exposed bone", "Restore and extract early (p76)."),
+    ("During", "Relieve", "Mouthwashes, exercises", "Nystatin for Candida (p76)."),
+    ("After", "Protect", "Fluoride, antibiotics", "Atraumatic unavoidable extraction (p76-p77)."),
+])
+_add("prin_ch03_chemo_pregnancy", _flow("Pregnancy by trimester (OMS Reference p77)", [
+    ("First", "abortion and teratogenicity"), ("Second", "safe under local anesthesia"), ("Third", "early labour; no GA"),
+    ("Avoid", "tetracycline, salicylate, chloramphenicol"), ("Safe", "amoxicillin, ampicillin, paracetamol"), ("Lidocaine", "category B"),
+]), [
+    ("Safest trimester", "Second"), ("Category X", "Never"), ("Chemotherapy", "Antibiotic cover"),
+], "FDA Categories", [
+    ("A and B", "Low risk", "Studies show no risk", "Lidocaine, amoxicillin and paracetamol are B (p77-p78)."),
+    ("C and D", "Caution", "Risk seen", "Use only when benefit justifies (p78)."),
+    ("X", "Contraindicated", "Risk outweighs benefit", "Chloramphenicol in Table 3.6 (p78)."),
+])
+
+PRIN_COMPARISONS.extend([
+    {"id": "comp_prin_hypo_vs_dka", "title": "Hypoglycemia versus Ketoacidosis",
+     "table": [["Skin", "Moist, pale", "Dehydrated"], ["Treatment", "Glucose or glucagon", "Insulin and fluids"]]},
+    {"id": "comp_prin_hemophilia", "title": "Hemophilia A versus B",
+     "table": [["Factor", "VIII", "IX"], ["Inheritance", "Sex linked recessive", "Sex linked recessive"]]},
+])
+PRIN_CHEAT_KEY_POINTS.append(
+    "Compromised patient (Ch 3): INR above 3.5 delays surgery; no routine care 6 months after MI; PEP within 2 hours; second trimester safest (OMS Reference, p59-p77).")
+PRIN_CHEAT_SECTIONS["ch03"] = {
+    "title": "Medically Compromised Patients (Ch 3): Numbers",
+    "content": """| Item | Exact Value / Fact (`OMS Reference`) |
+|---|---|
+| Epinephrine limit | **0.04 mg** `[p58]` |
+| Delay surgery | INR above **3.5** `[p59]` |
+| Prophylaxis (RHD) | Amoxicillin **2 g**, 1 hour before `[p60]` |
+| Nitroglycerin | **0.4 mg**, 3 tablets in 15 min `[p60]` |
+| After MI | **6 months** `[p61]` |
+| Stage II BP | **160/100** or more `[p62]` |
+| Glucagon | **1 mg** IM `[p67]` |
+| Factor VIII | **50-70%** before surgery `[p69]` |
+| PEP | Within **2 h**, not after **72 h** `[p73]` |
+| Radiation threshold | **6,000 cGy** `[p76]` |""",
+}
