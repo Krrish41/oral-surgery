@@ -51,7 +51,16 @@
 46. [Muscle Action and Displacement of Mandibular Fractures: Symphysis, Canine, Body and Edentulous Mandible](#trauma_ch33_muscle_action_displacement_mandibular_fractures) - *Maxillofacial Trauma*
 47. [Mandibular Fractures: Incidence, Etiology, Kruger's General Classification and Anatomical Classifications](#trauma_ch33_incidence_etiology_kruger_anatomical_classification) - *Maxillofacial Trauma*
 48. [Favorable and Unfavorable Fractures, Kazanjian and Converse Classification, AO (FLOSA) Classification and Grades of Severity](#trauma_ch33_favorability_kazanjian_ao_classification) - *Maxillofacial Trauma*
-49. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+49. [Mandibular Fractures in Children: Incidence, Conservative Therapy, Splints and Open Reduction](#trauma_ch34_mandibular_fractures_in_children) - *Maxillofacial Trauma*
+50. [Closed Reduction of Adult Mandibular Fractures and Indications for Open Reduction](#trauma_ch34_closed_reduction_and_open_reduction_indications) - *Maxillofacial Trauma*
+51. [Surgical Approaches to the Mandible: Intraoral Symphysis and Body Approaches and Risdon's Extraoral Incision](#trauma_ch34_surgical_approaches_to_the_mandible) - *Maxillofacial Trauma*
+52. [Transosseous Wiring: Upper Border and Lower Border Techniques and Detached Bone Fragments](#trauma_ch34_transosseous_wiring_upper_and_lower_border) - *Maxillofacial Trauma*
+53. [Teeth in the Line of Fracture: Old and Present Concepts, Management and Absolute Indications for Removal](#trauma_ch34_teeth_in_the_line_of_fracture) - *Maxillofacial Trauma*
+54. [Bone Plating in Mandibular Fractures: Noncompression Miniplate Osteosynthesis, Specifications, Technique and Complications](#trauma_ch34_bone_plating_miniplate_osteosynthesis) - *Maxillofacial Trauma*
+55. [Compression Plates (DCP and Eccentric DCP) and Reconstruction Plates in Mandibular Fractures](#trauma_ch34_compression_and_reconstruction_plates) - *Maxillofacial Trauma*
+56. [Mandibular Fractures with Multiple Facial Fractures and Fractures of the Edentulous Mandible](#trauma_ch34_multiple_facial_fractures_and_edentulous_mandible) - *Maxillofacial Trauma*
+57. [Complications of Mandibular Fracture Management: Early Complications, Malunion, Delayed Union and Nonunion](#trauma_ch34_complications_of_mandibular_fracture_management) - *Maxillofacial Trauma*
+58. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -9876,6 +9885,1456 @@ Draw in exam: two small angle-fracture sketches (horizontally favorable versus u
 
 ---
 
+<a id='trauma_ch34_mandibular_fractures_in_children'></a>
+## Mandibular Fractures in Children: Incidence, Conservative Therapy, Splints and Open Reduction
+**Category:** Maxillofacial Trauma | **Standard:** 15-Mark Essay Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- Mandibular fractures are common because of the prominence and relative lack of support of the mandible; the first description was in an Egyptian papyrus of 1650 BC and Hippocrates first described reapproximation and immobilization with circumdental wires and external bandaging (OMS Reference, p586).
+- Facial fractures are under 2% before the 5th year, yet the mandible is the commonest fractured bone in children (p586).
+- Reasons for fewer fractures in children: sheltered atmosphere, decreased facial mass and proportion, soft bone, pliable cancellous bone with thin buccal and lingual plates, and taut periosteum (p586).
+- Child's advantages: faster healing and early union with excellent osteogenic and remodeling capacity; adaptation as deciduous teeth shed and permanent teeth erupt (p586).
+- Symptoms as in the adult: pain, swelling, malocclusion, abnormal mobility and step deformity in the arch; radiography is difficult in an uncooperative child (p586).
+- Greenstick and crack fractures without malocclusion need no fixation: fluids and soft food for 10-14 days (p586).
+- Lateral compression splints with circummandibular wiring for complete deciduous or mixed dentition; open reduction only for multiple displaced fractures at the angle or parasymphysis, at the lower border without damaging tooth buds (p586).
+
+> [!TIP]
+> **Clinical Pearl:** In a child, treat conservatively wherever you can: greenstick fractures are self-retentive and the child heals quickly and remodels, so restrict open reduction to multiple displaced angle or parasymphysis fractures and then plate at the lower border, well away from the developing tooth buds.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the incidence, features and management of mandibular fractures in children.
+2. **[Predicted]** Why are facial fractures less common in children? Discuss the management of a mandibular fracture in a child.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Conservative treatment of mandibular fractures in children.
+2. **[Predicted]** Lateral compression splint.
+3. **[Predicted]** Advantages of the child's mandible in fracture healing.
+4. **[Predicted]** Greenstick fracture of the mandible in children.
+5. **[Predicted]** Open reduction of mandibular fractures in children.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What is the incidence of facial fractures before the fifth year?
+2. **[Predicted]** Why is the child's facial skeleton less liable to fracture?
+3. **[Predicted]** For how long is a soft diet advised in greenstick fractures?
+4. **[Predicted]** Who first described immobilization with circumdental wires?
+5. **[Predicted]** Where is plating placed in a child's mandible?
+
+
+#### 2. Introduction and History
+
+(`OMS Reference` [p586])
+
+- Mandibular fractures are **common because of the mandible's prominence and relative lack of support**.
+- The **first description** of mandibular fracture was as early as **1650 BC**, when an **Egyptian papyrus** recorded the examination, diagnosis and treatment of mandibular fractures.
+- **Hippocrates** was the first to describe **reapproximation and immobilization via circumdental wires and external bandaging**.
+- Since these early times the treatment modalities have changed: many fractures previously treated by **closed reduction or open reduction with wire synthesis** are now commonly treated by **open reduction with plate and screw fixation**.
+
+
+#### 3. Mandibular Fractures in Children
+
+(`OMS Reference` [p586])
+
+- **Incidence** of facial fracture is **less than 2% prior to the 5th year of life**. However, **mandibular fractures in children are the most common**. The total percentage of facial fractures is less in children because of:
+
+ - **Sheltered atmosphere**, protection given to children
+ - **Decreased facial mass and proportion**
+ - **Soft consistency of bone**
+ - **Pliable cancellous bone** with a greater proportion and **thin buccal and lingual plates**
+ - **Taut periosteum**, which offers a protective mechanism against fracture and its displacement.
+
+- **Factors to the child's advantage:**
+
+ - **Faster healing and early bony union**; **excellent osteogenic and remodeling capacity**
+ - **Ability for adaptation** as the deciduous teeth are shed and permanent teeth erupt.
+
+- **Clinical symptoms** are the same as those of fractures of the lower jaw in the adult: **pain, swelling and malocclusion** are the leading symptoms; **abnormal mobility** and **step deformity in the dental arch** are seen.
+- **Radiographic examination** is usually difficult in an uncooperative child.
+
+
+#### 4. Treatment in Children: Conservative Therapy, Splints and Open Reduction
+
+(`OMS Reference` [p586])
+
+**Conservative therapy: supervised spontaneous healing**
+
+- **Greenstick fractures are self-retentive.** In **crack fractures or greenstick fractures with no malocclusion, there is no need for fixation**. Closed reduction is simple and an attractive solution for them.
+- The patient is advised **a lot of fluids and soft food for 10-14 days**.
+
+**Conservative treatment with splints**
+
+- **Lateral compression splints:** prepared and fixed to the mandibular body with **circummandibular wiring**, for children with **complete deciduous dentition or mixed dentition**.
+
+**Open reduction**
+
+- **Not usually necessary.** In **multiple displaced fractures, especially at the angle and parasymphysis region**, open reduction may be needed.
+- **Intraosseous wiring or bone plating** should be done at the **lower border of the mandible without damaging the developing teeth buds** (Figs 34.1A and B: minibone plating for a symphysis fracture in a child patient).
+
+
+#### High-Yield Viva Pearls: Examiner Q&A
+
+* **First description of mandibular fracture?** Egyptian papyrus, 1650 BC `[p586]`.
+* **Who described circumdental wires and bandaging?** Hippocrates `[p586]`.
+* **Facial fracture incidence before 5 years?** Less than 2% `[p586]`.
+* **Commonest facial fracture in children?** Mandibular `[p586]`.
+* **Protective factors in children?** Sheltered atmosphere, small facial mass, soft bone, thin plates with pliable cancellous bone, taut periosteum `[p586]`.
+* **Advantages in healing?** Faster union, osteogenic and remodeling capacity, adaptation to tooth eruption `[p586]`.
+* **Greenstick fracture is?** Self-retentive; no fixation if no malocclusion `[p586]`.
+* **Diet advice?** Fluids and soft food for 10-14 days `[p586]`.
+* **Splint for deciduous or mixed dentition?** Lateral compression splint with circummandibular wiring `[p586]`.
+* **Open reduction when?** Multiple displaced fractures, especially angle and parasymphysis `[p586]`.
+* **Where to plate or wire?** Lower border, away from tooth buds `[p586]`.
+
+
+#### Rapid-Fire One-Liners (Viva Drill)
+
+* **Why are children's fractures fewer?** *Protection, small face, soft bone, taut periosteum* `[p586]`.
+* **Symptoms in children?** *Pain, swelling, malocclusion, abnormal mobility, step deformity* `[p586]`.
+* **Difficulty in radiography?** *Uncooperative child* `[p586]`.
+* **Crack fractures?** *No fixation needed* `[p586]`.
+* **Closed reduction in children?** *Simple and attractive* `[p586]`.
+* **Lateral compression splint fixed by?** *Circummandibular wiring* `[p586]`.
+* **Trend in adults mentioned in the introduction?** *From closed reduction or wire synthesis to open reduction with plate and screw fixation* `[p586]`.
+
+
+#### Must-Draw Diagram: Management of Mandibular Fractures in Children
+
+Draw in exam: a flowchart from greenstick or crack fracture without malocclusion (soft diet 10-14 days), to fracture with malocclusion in deciduous or mixed dentition (lateral compression splint, circummandibular wiring), to multiple displaced angle or parasymphysis fractures (open reduction at the lower border avoiding tooth buds). View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Child versus Adult Mandible in Fracture
+
+| Feature | Child | Adult |
+| --- | --- | --- |
+| Fracture incidence | Facial fracture under 2% before the 5th year | Higher; mandible prominent and poorly supported |
+| Bone | Soft; pliable cancellous bone, thin plates; taut periosteum | Compact cortices with spongiosa |
+| Healing | Faster, early union, excellent remodeling | Slower; recommended immobilization about 6 weeks |
+| Typical treatment | Supervised healing, lateral compression splint | Closed reduction with IMF or open reduction with plates |
+| Source | OMS Reference [p586] | OMS Reference [p586-p587] |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Draw a flowchart of treatment options for a child's mandibular fracture: soft diet, lateral compression splint, open reduction at the lower border.
+
+
+### High-Yield Viva Voce Pearls
+- Who first described mandibular fracture treatment and immobilization? (Answer: An Egyptian papyrus of 1650 BC described examination, diagnosis and treatment; Hippocrates first described reapproximation and immobilization by circumdental wires and external bandaging. [p586])
+- What is the incidence of facial fractures in young children? (Answer: Less than 2% before the 5th year, yet mandibular fractures are the commonest in children. [p586])
+- Why are facial fractures less common in children? (Answer: Sheltered atmosphere, decreased facial mass and proportion, soft bone, pliable cancellous bone with thin plates, and taut periosteum. [p586])
+- What factors favor the child with a fracture? (Answer: Faster healing and early bony union, excellent osteogenic and remodeling capacity, and adaptation as deciduous teeth are shed and permanent teeth erupt. [p586])
+- What are the clinical features of a child's mandibular fracture? (Answer: Pain, swelling, malocclusion, abnormal mobility and step deformity in the arch, as in adults. [p586])
+- Why is radiographic examination difficult in children? (Answer: The child is often uncooperative. [p586])
+- How is a greenstick fracture treated in a child? (Answer: It is self-retentive; with no malocclusion there is no need for fixation, only fluids and soft food for 10-14 days. [p586])
+- Describe the lateral compression splint. (Answer: Prepared and fixed to the mandibular body with circummandibular wiring, for children with complete deciduous or mixed dentition. [p586])
+- When is open reduction needed in a child? (Answer: Multiple displaced fractures, especially at the angle and parasymphysis. [p586])
+- How is open reduction done in a child? (Answer: Intraosseous wiring or bone plating at the lower border without damaging the developing tooth buds. [p586])
+- What changes in modern treatment are described in the introduction? (Answer: Many fractures once treated by closed reduction or open reduction with wire synthesis are now commonly treated by open reduction with plate and screw fixation. [p586])
+- Why is the mandible commonly fractured? (Answer: Because of its prominence and relative lack of support. [p586])
+
+
+---
+
+<a id='trauma_ch34_closed_reduction_and_open_reduction_indications'></a>
+## Closed Reduction of Adult Mandibular Fractures and Indications for Open Reduction
+**Category:** Maxillofacial Trauma | **Standard:** 15-Mark Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- Most mandibular fractures can be treated by closed reduction: simple, low cost, noninvasive; significant displacement does not preclude it (OMS Reference, p586).
+- Teeth guide reduction, but occlusion can mislead with lingual inclination of fragments; check pre-existing occlusal abnormalities such as anterior open bite and wear facets (p587).
+- Indications of closed reduction: nondisplaced favorable fracture, grossly comminuted, severely atrophic edentulous mandible, lack of overlying soft tissue, children with tooth buds, coronoid fractures (p587).
+- Dental wiring or arch bars then IMF; average immobilization 6 weeks, longer in old edentulous patients (p587).
+- Edentulous: Gunning splint; many body fractures need only horizontal fixation: Risdon's horizontal wiring, Erich's arch bar with figure-of-eight wiring, cap splints, lateral compression splint (p587-p588).
+- Open reduction as first choice for displaced unfavorable fractures, multiple fractures, associated midface or condylar fractures, when IMF is contraindicated, for patient comfort and early return to work (p588).
+- Contraindications of open reduction: GA or prolonged procedure not advisable, severe comminution with soft tissue loss, gross infection, patient refusal (p588).
+
+> [!TIP]
+> **Clinical Pearl:** Teeth that meet do not prove the reduction is right: lingually tilted fragments can occlude wrongly, so always compare with the pre-existing occlusion (open bite, wear facets) before accepting the bite as the index of accurate reduction.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss the closed reduction of mandibular fractures in adults, with its indications, methods and period of immobilization.
+2. **[Predicted]** Discuss the indications and contraindications of open reduction of mandibular fractures.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Indications for closed reduction of mandibular fractures.
+2. **[Predicted]** Indications for open reduction and rigid fixation.
+3. **[Predicted]** Management of mandibular fractures in edentulous patients with splints.
+4. **[Predicted]** Advantages of open reduction and direct fixation.
+5. **[Predicted]** Historical development of management of mandibular fractures (Table 34.1).
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What is the average period of IMF for mandibular fractures?
+2. **[Predicted]** Name two contraindications of open reduction.
+3. **[Predicted]** Why can occlusion be a misleading index of reduction?
+4. **[Predicted]** Which splint is used in edentulous fractures?
+5. **[Predicted]** Who devised ideal osteosynthesis lines?
+
+
+#### 2. Closed Reduction
+
+(`OMS Reference` [p586-p588])
+
+- **Most mandibular fractures can be treated by closed reduction.** It is often advocated because of its **relative simplicity, low cost and noninvasive nature**. **A significant degree of displacement does not preclude** its use to repair a mandibular fracture `[p586]`.
+- **The presence of teeth provides an accurate guide for reduction.** Teeth may on occasion be brought into contact during reduction yet be **occluding incorrectly owing to lingual inclination of the fractured fragments**. Whenever occlusion is used as an index of accurate reduction, recognise **pre-existing occlusal abnormalities such as anterior open bite**; **wear facets** on the teeth can provide clues to previous contact areas `[p587]`.
+
+**Indications** `[p587]`
+
+- Nondisplaced favorable fracture
+- Grossly comminuted fractures
+- Severely atrophic edentulous mandible
+- Lack of soft tissue overlying the fracture site
+- Fractures in children with developing teeth buds
+- Coronoid process fractures.
+
+**Procedure and immobilization** `[p587]`
+
+- **Dental wiring or arch bars** are applied to the individual dental arches and **satisfactory occlusion is gained after reduction and intermaxillary fixation (IMF)**.
+- The recommended immobilization period correlates with the **bony callus stage of secondary bone healing**; the **average recommended period for mandibular fractures is 6 weeks**. In **old age, in edentulous mandibular fractures, a longer period of IMF is required**.
+
+**Edentulous patients and body fractures** `[p587-p588]`
+
+- In edentulous patients a **Gunning type of splint** can be used.
+- Many times in **mandibular body fractures there is no need for IMF, only horizontal type of fixation will be sufficient**: **Risdon's horizontal wiring**, **Erich's arch bar fixation with additional figure-of-eight wiring for adjoining teeth at the fracture site** give adequate fixation.
+- **Cap splints** can be constructed whenever possible. A **lateral compression splint** also helps where enough teeth are not present for adequate fixation.
+- This type of conservative closed reduction **without closing the patient's mouth is very rewarding for the patient**.
+
+
+#### 3. Table 34.1: Historical Development of Management
+
+| Year | Name | Contribution (`OMS Reference` [p587]) |
+|---|---|---|
+| 1844 | Erich and Austin | Preantibiotic era, closed reduction |
+| 1847 | Buck | Transosseous silver wiring |
+| 1943 | Gordon | Wire suturing, stainless steel intraosseous wiring plus maxillomandibular fixation (MMF) |
+| 1970 | Spiessel | AO/ASIF: compression plate |
+| 1973 | Michelet | Noncompression monocortical screws with miniplate system |
+| 1978 | Champy | Ideal osteosynthesis lines |
+
+Figures 34.2A and B (captions): closed reduction for a mandibular body fracture; intermaxillary fixation (IMF) with Gilmer's wiring after closed reduction of the body mandibular fracture `[p587]`.
+
+
+#### 4. Open Reduction: Advantages, Indications and Contraindications
+
+(`OMS Reference` [p588])
+
+**Advantages of open reduction and direct fixation**
+
+- **Reduction and fixation under direct vision.**
+- **Stable fixation** is achieved by **better approximation of the fractured fragments**.
+
+**Indications for open reduction**
+
+Open reduction was previously **reserved for displaced fractures in the angle and nontooth-bearing regions of the horizontal mandible**. With the **advent of the antibiotic era and improved fixation methods, a new paradigm has emerged**: open reduction and rigid or stable fixation may be indicated **as the procedure of first choice** when **one or all** of the following are present:
+
+- Displaced unfavorable fractures
+- Multiple fractures
+- Associated midface fractures
+- Associated condylar fractures
+- When IMF is contraindicated or not possible
+- To preclude the need for IMF for patient comfort
+- To facilitate the patient's early return to work.
+
+**Contraindications for open reduction**
+
+- General anesthesia or a more prolonged procedure is not advisable
+- Severe comminution with loss of soft tissue
+- Gross infection at the fracture site
+- Patient refusing open reduction.
+
+
+#### High-Yield Viva Pearls: Examiner Q&A
+
+* **Why is closed reduction popular?** Simple, low cost, noninvasive `[p586]`.
+* **Does displacement preclude closed reduction?** No `[p586]`.
+* **Misleading index?** Occlusion with lingually inclined fragments; check open bite and wear facets `[p587]`.
+* **Indications of closed reduction?** Nondisplaced favorable, comminuted, atrophic edentulous, no soft tissue cover, children with buds, coronoid `[p587]`.
+* **IMF period?** About 6 weeks; longer in elderly edentulous `[p587]`.
+* **Edentulous splint?** Gunning `[p587]`.
+* **Fixation without IMF?** Risdon's horizontal wiring, Erich arch bar with figure-of-eight wiring, cap splint, lateral compression splint `[p588]`.
+* **Open reduction advantages?** Direct vision, stable fixation `[p588]`.
+* **Open reduction first choice when?** Displaced unfavorable, multiple, midface or condylar fractures, IMF not possible, comfort, early work `[p588]`.
+* **Open reduction contraindicated when?** GA not advisable, severe comminution with soft tissue loss, gross infection, patient refusal `[p588]`.
+* **1978?** Champy, ideal osteosynthesis lines `[p587]`.
+
+
+#### Rapid-Fire One-Liners (Viva Drill)
+
+* **1844?** *Erich and Austin: preantibiotic era, closed reduction* `[p587]`.
+* **1847?** *Buck: transosseous silver wiring* `[p587]`.
+* **1943?** *Gordon: stainless steel intraosseous wire suturing plus MMF* `[p587]`.
+* **1970?** *Spiessel: AO/ASIF compression plate* `[p587]`.
+* **1973?** *Michelet: noncompression monocortical screws with miniplate system* `[p587]`.
+* **Retained occlusal clue?** *Wear facets* `[p587]`.
+* **Closed reduction technique?** *Wiring or arch bars, reduction, then IMF* `[p587]`.
+* **IMF length correlates with?** *Bony callus stage of secondary healing* `[p587]`.
+* **Old-age edentulous fracture?** *Longer IMF* `[p587]`.
+* **Closed treatment without closing the mouth?** *Rewarding for the patient* `[p588]`.
+
+
+#### Must-Draw Diagram: Closed versus Open Reduction Decision
+
+Draw in exam: a two-branch decision chart: closed reduction (indications, arch bars, IMF 6 weeks, Gunning or lateral compression splints) versus open reduction (first-choice indications and contraindications), with the Table 34.1 timeline. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Closed versus Open Reduction of Mandibular Fractures
+
+| Feature | Closed reduction | Open reduction and direct fixation |
+| --- | --- | --- |
+| Merits | Simple, low cost, noninvasive | Direct vision; stable fixation by better approximation; no IMF needed; early return to work |
+| Indications | Nondisplaced favorable, grossly comminuted, atrophic edentulous, lack of soft tissue cover, children with tooth buds, coronoid | Displaced unfavorable, multiple, midface or condylar fractures, IMF contraindicated or impossible, patient comfort |
+| Contraindications | Not stated for closed reduction | GA or long procedure inadvisable, severe comminution with soft tissue loss, gross infection, patient refusal |
+| Source | OMS Reference [p586-p587] | OMS Reference [p588] |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Draw a decision chart comparing closed and open reduction with their indications and contraindications, and a timeline of Table 34.1.
+
+
+### High-Yield Viva Voce Pearls
+- Why is closed reduction often advocated? (Answer: Relative simplicity, low cost and noninvasive nature; significant displacement does not preclude it. [p586])
+- How do teeth guide reduction and what is the pitfall? (Answer: Teeth give an accurate guide, but fragments may occlude incorrectly through lingual inclination; recognise pre-existing abnormalities such as anterior open bite and use wear facets as clues. [p587])
+- List the indications of closed reduction. (Answer: Nondisplaced favorable fracture, grossly comminuted fractures, severely atrophic edentulous mandible, lack of overlying soft tissue, children with developing tooth buds, coronoid process fractures. [p587])
+- Describe the closed reduction procedure and immobilization period. (Answer: Dental wiring or arch bars on each arch, reduction to satisfactory occlusion and IMF; about 6 weeks, matching the bony callus stage, longer in old edentulous patients. [p587])
+- How are edentulous and body fractures managed conservatively? (Answer: Gunning splint; often only horizontal fixation: Risdon's horizontal wiring, Erich arch bar with figure-of-eight wiring, cap splints, lateral compression splint, without closing the mouth. [p587-p588])
+- Give the historical landmarks of mandibular fracture management. (Answer: Erich and Austin 1844 closed reduction; Buck 1847 silver wiring; Gordon 1943 stainless steel wiring plus MMF; Spiessel 1970 compression plate; Michelet 1973 monocortical miniplate screws; Champy 1978 ideal osteosynthesis lines. [p587])
+- What are the advantages of open reduction and direct fixation? (Answer: Reduction and fixation under direct vision and stable fixation with better approximation. [p588])
+- When is open reduction the first choice? (Answer: Displaced unfavorable fractures, multiple fractures, associated midface or condylar fractures, when IMF is contraindicated or impossible, to avoid IMF for comfort and to allow early return to work. [p588])
+- What was the traditional indication for open reduction? (Answer: Displaced fractures in the angle and nontooth-bearing regions of the horizontal mandible. [p588])
+- List the contraindications of open reduction. (Answer: General anesthesia or prolonged procedure not advisable, severe comminution with soft tissue loss, gross infection at the fracture site, patient refusing. [p588])
+- What changed to give a new paradigm for open reduction? (Answer: The antibiotic era and improved fixation methods. [p588])
+- Why may no IMF be needed in body fractures? (Answer: Horizontal fixation alone, such as Risdon's wiring or arch bars with figure-of-eight wiring, can be sufficient. [p587-p588])
+
+
+---
+
+<a id='trauma_ch34_surgical_approaches_to_the_mandible'></a>
+## Surgical Approaches to the Mandible: Intraoral Symphysis and Body Approaches and Risdon's Extraoral Incision
+**Category:** Maxillofacial Trauma | **Standard:** 15-Mark Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- Adequate exposure allows anatomic reduction and proper hardware placement; proper incision design gives access with minimum morbidity; a laceration sometimes gives direct access (OMS Reference, p588).
+- Anterior vestibular (degloving) approach for symphysis and parasymphysis: lip everted, curvilinear incision at the depth of the vestibule, mentalis fibers divided obliquely leaving a muscle cuff on bone, mental nerves identified, layered closure, pressure dressing (p588-p590).
+- Transbuccal incision for body, angle and ramus: 3-5 mm below the mucogingival junction, perpendicular to bone, over the external oblique ridge but not above the occlusal plane (buccal fat herniation); one-layer closure (p590).
+- Risdon's incision: 2 cm below the inferior border to protect the marginal mandibular branch, in relaxed skin tension (Langer's) lines; platysma divided, facial artery and vein clamped, divided and ligated, pterygomasseteric sling divided (p590-p591).
+- Landmarks for Risdon's incision: the corner of the mouth and the eyeglobe must be visible; head turned sideways (p590).
+
+> [!TIP]
+> **Clinical Pearl:** Put the extraoral Risdon incision 2 cm below the inferior border in a skin tension line: that distance keeps you clear of the marginal mandibular branch of the facial nerve, and clamping and ligating the facial artery and vein before dividing the pterygomasseteric sling gives a bloodless route to the lower border.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the surgical approaches to the mandible for open reduction of fractures.
+2. **[Predicted]** Describe Risdon's submandibular incision for exposure of the mandibular angle and body, with the nerve and vessel relations.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Intraoral approach to symphysis and parasymphysis fractures.
+2. **[Predicted]** Transbuccal incision for fractures of the body, angle and ramus.
+3. **[Predicted]** Risdon's incision and its landmarks.
+4. **[Predicted]** Structures to be protected in approaches to the mandible.
+5. **[Predicted]** Closure after anterior vestibular approach.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Why is Risdon's incision placed 2 cm below the lower border?
+2. **[Predicted]** What is the degloving incision?
+3. **[Predicted]** Why should the transbuccal incision not go above the occlusal plane?
+4. **[Predicted]** What are Langer's lines?
+5. **[Predicted]** Which vessels are ligated in Risdon's approach?
+
+
+#### 2. Intraoral Approach: Symphysis and Parasymphysis Region
+
+(`OMS Reference` [p588-p590])
+
+> Adequate exposure of a fracture site allows anatomic reduction of the fragments and proper placement of the hardware. Proper incision design allows adequate access to the fractured mandible with minimum morbidity. In some instances, lacerations provide direct access to the fractured mandible (Figs 34.3 to 34.13). (`OMS Reference` [p588])
+
+**Anterior vestibular approach, termed the "degloving incision"** `[p588]`
+
+1. The **lower lip is everted** and an incision is created **at the depth of the vestibule in the mucosa** with a scalpel or electrocautery.
+2. The incision is **curvilinear** and extends **anteriorly into the lip**.
+3. The **mentalis muscle** becomes visible and its **fibers are divided in an oblique fashion**, leaving a **margin of muscle attached to the bone for closure**.
+4. The **periosteum is divided** and a **subperiosteal dissection** is done to **identify the mental nerves**.
+5. **Reduction and bone plate fixation** is done.
+6. **Closure is completed in layers.** A **pressure dressing** is secured to the area to **prevent hematoma formation and maintain the position of the mentalis muscle** (Figs 34.4A and B) `[p588-p590]`.
+
+
+#### 3. Intraoral Transbuccal Incision: Body, Angle and Ramus Region
+
+(`OMS Reference` [p590])
+
+1. The **mucosal incision** starts with a scalpel or electrocautery **3-5 mm below the mucogingival junction**.
+2. The incision is created **perpendicular to the bone to avoid the mental nerve** and extends **over the external oblique ridge**.
+3. The level of the incision at the external oblique ridge **should not be carried superior to the mandibular occlusal plane**, to **avoid herniation of the buccal fat pad**.
+4. The incision is carried **through the periosteum** and a **subperiosteal dissection** is performed. A **periosteal elevator** exposes the **lateral border of the ramus**; **L-shaped retractors** can be used.
+5. To **protect the facial nerve, facial artery and vein**, the dissection **should not violate the periosteal envelope**.
+6. Reduction and fixation is done. **Closure is completed in one layer** (Figs 34.5A to D).
+
+
+#### 4. Extraoral Submandibular (Risdon's) Incision
+
+(`OMS Reference` [p590-p591])
+
+**Use:** to access the **mandibular ramus, angle and posterior body** (Figs 34.6A and B).
+
+1. Patient prepared and draped in the routine surgical manner. **Important landmarks: the corner of the mouth and the eyeglobe must be visible.** The **head is turned sideways**.
+2. The incision is marked **2 cm below the inferior border of the mandible** to **avoid damage to the marginal mandibular branch of the facial nerve**. Ideally it is placed **in a relaxed skin tension line (Langer's lines)** (Fig. 34.7), giving a cosmetic scar.
+3. Skin and subcutaneous tissue are incised with a scalpel **down to the level of the platysma**; **undermining** of the skin with scissors improves retraction.
+4. The **platysma is sharply divided**, exposing the **superficial layer of the deep cervical fascia**. The plane of dissection is carried **through this layer over the superior surface of the submandibular gland**.
+5. The **facial artery and vein are identified** (Fig. 34.8); they are **clamped, divided and ligated**.
+6. The dissection continues toward the mandible, exposing the **pterygomasseteric sling posteriorly**. **Division of this layer** exposes the **inferior border of the mandible** after cutting through the final periosteal layer.
+7. **Subperiosteal dissection** is done anteroposteriorly and the desired area of the body, angle or ramus is accessed; the desired procedure is carried out. **Closure is done in layers** (Figs 34.9A to C).
+
+
+#### High-Yield Viva Pearls: Examiner Q&A
+
+* **Degloving incision is for?** Symphysis and parasymphysis, anterior vestibular approach `[p588]`.
+* **Which muscle is divided and how?** Mentalis, obliquely, leaving a cuff on the bone `[p588]`.
+* **Why the pressure dressing?** Prevent hematoma and maintain mentalis position `[p590]`.
+* **Transbuccal incision position?** 3-5 mm below the mucogingival junction, perpendicular to bone `[p590]`.
+* **Limit at the external oblique ridge?** Not above the occlusal plane, to avoid buccal fat herniation `[p590]`.
+* **Closure in transbuccal approach?** One layer `[p590]`.
+* **Risdon's incision distance?** 2 cm below the inferior border `[p590]`.
+* **Nerve protected by that distance?** Marginal mandibular branch of the facial nerve `[p590]`.
+* **Placement?** Relaxed skin tension line (Langer's lines) `[p590]`.
+* **Vessels ligated?** Facial artery and vein `[p591]`.
+* **Layer divided to reach the bone?** Pterygomasseteric sling `[p591]`.
+* **Landmarks visible?** Corner of the mouth and the eyeglobe `[p590]`.
+
+
+#### Rapid-Fire One-Liners (Viva Drill)
+
+* **Incision for the degloving approach?** *Curvilinear at the depth of the vestibule, into the lip* `[p588]`.
+* **Identify which nerves?** *Mental nerves* `[p588]`.
+* **Closure of the anterior approach?** *In layers* `[p590]`.
+* **Retractor used?** *L-shaped* `[p590]`.
+* **To protect facial nerve, artery and vein?** *Do not violate the periosteal envelope* `[p590]`.
+* **Risdon head position?** *Turned sideways* `[p590]`.
+* **Dissection down to?** *Platysma, then deep cervical fascia over the submandibular gland* `[p590]`.
+* **Closure of Risdon's incision?** *In layers* `[p591]`.
+
+
+#### Must-Draw Diagram: Approaches to the Mandible
+
+Draw in exam: a lateral mandible with the three incisions: anterior vestibular (symphysis, parasymphysis), transbuccal (body, angle, ramus) and Risdon's submandibular incision 2 cm below the lower border with the marginal mandibular nerve and facial vessels labelled. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Approaches to the Mandible
+
+| Approach | Region | Key details |
+| --- | --- | --- |
+| Anterior vestibular (degloving) | Symphysis and parasymphysis | Curvilinear vestibular incision; mentalis divided obliquely with a cuff; mental nerves identified; layered closure; pressure dressing |
+| Transbuccal | Body, angle, ramus | 3-5 mm below the mucogingival junction; perpendicular to bone; not above the occlusal plane; one-layer closure |
+| Risdon's extraoral submandibular | Ramus, angle, posterior body | 2 cm below the inferior border in Langer's lines; platysma, facial vessels ligated, pterygomasseteric sling divided; layered closure |
+| Source | OMS Reference [p588] | OMS Reference [p588-p591] |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Draw the three approaches to the mandible with the structures protected in each: mental nerves, buccal fat pad, marginal mandibular branch and facial vessels.
+
+
+### High-Yield Viva Voce Pearls
+- Why is adequate exposure important in mandibular fracture surgery? (Answer: It allows anatomic reduction of the fragments and proper placement of the hardware; proper incision design gives access with minimum morbidity. [p588])
+- Describe the anterior vestibular (degloving) approach. (Answer: Lip everted, curvilinear vestibular mucosal incision extending into the lip, oblique division of the mentalis leaving a cuff on bone, periosteum divided, subperiosteal dissection to find the mental nerves. [p588])
+- How is the anterior approach closed? (Answer: In layers, with a pressure dressing to prevent hematoma and maintain the position of the mentalis muscle. [p590])
+- Describe the transbuccal incision. (Answer: Mucosal incision 3-5 mm below the mucogingival junction, perpendicular to bone to avoid the mental nerve, over the external oblique ridge, subperiosteal dissection exposing the ramus lateral border, one-layer closure. [p590])
+- Why must the transbuccal incision stay below the occlusal plane? (Answer: To avoid herniation of the buccal fat pad. [p590])
+- How are the facial nerve, artery and vein protected in the transbuccal approach? (Answer: Do not violate the periosteal envelope. [p590])
+- What is Risdon's incision used for? (Answer: Access to the mandibular ramus, angle and posterior body. [p590])
+- What landmarks and positioning are used for Risdon's incision? (Answer: Corner of the mouth and eyeglobe visible; head turned sideways. [p590])
+- Where is Risdon's incision marked and why? (Answer: 2 cm below the inferior border to avoid the marginal mandibular branch of the facial nerve, in a relaxed skin tension line (Langer's lines). [p590])
+- List the layers in Risdon's approach. (Answer: Skin and subcutaneous tissue, platysma, superficial layer of the deep cervical fascia over the submandibular gland, facial vessels (ligated), pterygomasseteric sling, periosteum. [p590-p591])
+- What is done to the facial artery and vein? (Answer: They are identified, clamped, divided and ligated. [p591])
+- How is the lower border finally exposed? (Answer: Division of the pterygomasseteric sling and the final periosteal layer, then subperiosteal dissection anteroposteriorly. [p591])
+
+
+---
+
+<a id='trauma_ch34_transosseous_wiring_upper_and_lower_border'></a>
+## Transosseous Wiring: Upper Border and Lower Border Techniques and Detached Bone Fragments
+**Category:** Maxillofacial Trauma | **Standard:** 15-Mark Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Direct wiring across the fracture line is an age-old effective method; holes drilled on either side, 26-G stainless steel wire passed across, fracture reduced with teeth in occlusion, ends twisted, cut short and tucked into the nearest hole (OMS Reference, p591).
+- Variations depend on position of fracture, muscle forces, comminution, number of fragments and nature of the line: two-, three- and four-hole techniques; Obwegeser's and Hayton-William's figure-of-eight wiring (p591-p592).
+- Extraoral inferior border wiring indications: unfavorable grossly displaced angle fracture, severe overriding, triangular comminuted inferior border fragment, edentulous mandible fracture, malunion, nonunion (p592).
+- Upper border (transalveolar) wiring, first advocated by Sir William Kelsey Fry, passes through the third molar socket; buccal and lingual plates involved with a horizontal mattress wire; always combined with IMF (p592).
+- Lower border technique: first hole 0.5 cm from the fracture and away from the inferior alveolar nerve; four-hole technique with two double 26-G wires crisscrossed (p593-p594).
+- Steel wires remain permanently in the bone; sutures removed on the 5th to 7th day; no IMF in the immediate postoperative period, IMF next day (p594).
+- Detached bone pieces attached to periosteum or muscle are wired back; those devoid of attachment are removed unless removal would cause a gap and nonunion, in which case they are wired as a free graft (p594).
+
+> [!TIP]
+> **Clinical Pearl:** In the lower border four-hole technique place the holes at least 0.5 cm from the fracture, through both cortices and away from the inferior alveolar canal, and temporary IMF must be done before the wires are finally tightened and removed before extubation, otherwise an occlusal error is locked in.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe transosseous (intraosseous) wiring of mandibular fractures: techniques, indications and steps of the extraoral lower border method.
+2. **[Predicted]** Describe the management of an angle fracture of the mandible by open reduction and transosseous wiring.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Intraoral transalveolar (upper border) wiring.
+2. **[Predicted]** Extraoral lower border transosseous wiring: four-hole technique.
+3. **[Predicted]** Indications of extraoral incision with transosseous wiring at the inferior border.
+4. **[Predicted]** Bone-holding forceps used in mandibular osteosynthesis.
+5. **[Predicted]** Management of detached bone fragments during open reduction.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which wire gauge is used for transosseous wiring?
+2. **[Predicted]** Who advocated upper border transalveolar wiring?
+3. **[Predicted]** How far from the fracture should the first hole be drilled?
+4. **[Predicted]** When is temporary IMF removed after the procedure under GA?
+5. **[Predicted]** Does the steel wire need to be removed later?
+
+
+#### 2. Transosseous (Intraosseous) Wiring: Principle and Variations
+
+(`OMS Reference` [p591-p592])
+
+- **Direct wiring across the fracture line** is an **age-old and effective method** of fixation of jaw bone fractures; it can be done through an **intraoral or extraoral approach**.
+- **In principle:** **holes are drilled in the bony fragments on either side of the fracture line**; a length of **26-G stainless steel wire** is passed through the holes and across the fracture. The fracture must then be **reduced independently with the teeth in occlusion** before the **free ends of the wire are tightened and twisted**. The twisted ends are **cut short and tucked into the nearest drill hole**.
+- The **single strand wire fixation in this horizontal manner is the simplest form** of fixation with intraosseous wiring; it can be modified depending on:
+
+ - Position of fracture
+ - Muscle forces acting on the fragments
+ - Degree of comminution
+ - Number of fragments to be fixed
+ - Nature of the fracture line (oblique, straight, etc.).
+
+- **Variations:** **two-hole, three-hole and four-hole techniques**; **Obwegeser's figure-of-eight wiring**; **Hayton-William's modification of figure-of-eight wiring** (Fig. 34.10). These variations are mainly used at the **inferior border of the mandible through an extraoral incision** (Fig. 34.11).
+- The **intraoral incision for transosseous wiring at the upper border** is chosen for **fractures at the angle with minimum displacement** or for **edentulous areas of body fractures** `[p592]`.
+
+**Indications for extraoral incision with transosseous wiring at the inferior border** `[p592]`
+
+- Unfavorable, grossly displaced fracture at the angle of the mandible
+- Severe overriding of the fragments
+- Triangular comminuted fracture at the inferior border associated with angle fracture
+- Fracture of the edentulous mandible
+- Malunited fractures
+- Nonunion of the fracture.
+
+
+#### 3. Intraoral Transalveolar or Upper Border (Superior Border) Wiring
+
+(`OMS Reference` [p592])
+
+- **First advocated by Sir William Kelsey Fry** to control the **posterior fragment** by **drilling a hole through the alveolar process of each fragment**.
+- The wire is passed **through the extraction socket of the third molar tooth**, which is **invariably involved in the fracture line**.
+- Many times a **simple loop through only the buccal plate** may be adequate, but for better fixation **both buccal and lingual plates** of the alveolar process should be involved; the **horizontal mattress type of wiring provides optimum stability**.
+- While drilling the holes on either side at the alveolar crest, **select the site carefully so that during final twisting the thin alveolar bone does not crumble**.
+- While drilling the hole on the lingual plate, **protect the lingual nerve by placing a periosteal elevator**.
+- This type of wiring is **always combined with some form of IMF** (Figs 34.12A and B).
+
+
+#### 4. Extraoral Lower Border (Inferior Border) Transosseous Wiring
+
+(`OMS Reference` [p593-p594])
+
+1. The fragments are exposed under direct vision through **Risdon's incision** (Figs 34.10, 34.11 and 34.13). After cutting through the **pterygomasseteric sling and periosteal layer**, the bony fragments are located.
+2. The **periosteum and tissues on the medial surface are stripped from the bone for a distance of one centimeter.**
+3. The end of each fragment is secured with **bone-holding forceps** (**Crocodile bone-holding forceps, Kocher's forceps, Rowe's modified forceps or Harrison's bone-holding forceps**) and the fragments are approximated by manipulating them (Figs 34.13A and B). Any **soft tissue entrapped between the fragments or other debris** is separated or removed.
+4. A **flat ribbon retractor or tongue depressor** is placed under the medial side at the inferior border to protect underlying soft tissue; the area is exposed with **L-shaped retractors** at the upper edge of the incision.
+5. Holes are drilled with a **small round bur** with an electric engine and handpiece with **constant saline irrigation** (Fig. 34.13C).
+6. **Hole No. 1:** in the **anterior fragment, slightly away from the inferior border and at least 0.5 cm from the fracture site**, **through and through the buccal and lingual cortex**, **away from the inferior alveolar nerve**.
+7. **Four-hole technique:** **hole No. 2** is drilled **above hole No. 1** in the anterior fragment. The ribbon retractor is repositioned under the posterior fragment; **hole No. 3** is placed **near the inferior border, 0.5 cm from the fracture site**; **hole No. 4** is placed **as high as possible above the first one and just below the inferior alveolar canal**.
+8. **Two separate double wires of 26-G** are cut. **One wire** is passed from **hole No. 1**, buccal cortex to lingual cortex, through the posterior fragment to the lingual cortex and out over the buccal cortex from **hole No. 4**. **Another wire** is passed from **hole No. 2** and brought out from **hole No. 3**.
+9. The wire ends are **twisted individually in a crisscross manner** after approximating the fragments; ends are cut and finished.
+10. **Before final tightening, the assistant checks the occlusion or temporary IMF is carried out.** Wires are checked for tightness, bone-holding forceps removed, and the reduction inspected. **Wound closure is done in layers.**
+
+**Postoperative** `[p594]`
+
+- **Temporary IMF is removed before extubation** if done under GA. In the **immediate postoperative period no IMF should be given**; **next day IMF can be done**. **Sutures are removed on the 5th-7th day.**
+- The **stainless steel wires remain within the bone permanently** and removal is not necessary, since it is **inert** and does not cause inflammation or irritation unless sepsis has been introduced.
+
+(Text note: the passage says "IML"; read as IMF.)
+
+
+#### 5. Detached Fragments of Bone
+
+(`OMS Reference` [p594])
+
+- During surgery, **detached portions of cortical bone** may occasionally be found, **not obvious clinically or radiologically**.
+- Provided they are **attached to periosteum or muscle, they may be wired back into position**.
+- **Small portions of bone devoid of such attachments, with loss of blood supply, should not be retained** because they may lead to **sequestration** later; such pieces should be **removed**.
+- However, if removal would leave a **big defect between the bone ends leading to nonunion**, the bone should be **replaced and wired in position as a free graft**.
+
+
+#### High-Yield Viva Pearls: Examiner Q&A
+
+* **Wire gauge?** 26-G stainless steel `[p591]`.
+* **Finishing the wire?** Twist, cut short, tuck into the nearest hole `[p591]`.
+* **Variations of wiring?** Two-, three-, four-hole; Obwegeser's and Hayton-William's figure-of-eight `[p592]`.
+* **Upper border wiring used for?** Minimally displaced angle fractures or edentulous body `[p592]`.
+* **Who advocated transalveolar wiring?** Sir William Kelsey Fry `[p592]`.
+* **Where is the wire passed?** Through the third molar socket `[p592]`.
+* **Nerve protected on the lingual plate?** Lingual nerve, with a periosteal elevator `[p592]`.
+* **Combined with?** Some form of IMF `[p592]`.
+* **Bone-holding forceps?** Crocodile, Kocher's, Rowe's modified, Harrison's `[p593]`.
+* **Medial stripping distance?** One centimeter `[p593]`.
+* **First hole?** Anterior fragment, at least 0.5 cm from the fracture, away from the IAN `[p594]`.
+* **Hole No. 4?** As high as possible, just below the inferior alveolar canal `[p594]`.
+* **Sutures out?** 5th-7th day `[p594]`.
+* **Wire removal?** Not needed `[p594]`.
+* **Detached unattached bone fragments?** Remove, unless a gap would cause nonunion, then replace as a free graft `[p594]`.
+
+
+#### Rapid-Fire One-Liners (Viva Drill)
+
+* **Simplest wire fixation?** *Single strand horizontal* `[p591]`.
+* **Fracture reduced with?** *Teeth in occlusion* `[p591]`.
+* **Inferior border wiring through?** *Extraoral Risdon's incision* `[p592]`.
+* **Transalveolar wiring wire type?** *Horizontal mattress, buccal and lingual plates* `[p592]`.
+* **Danger in alveolar wiring?** *Thin alveolar bone may crumble on twisting* `[p592]`.
+* **Retractor protecting soft tissue at the lower border?** *Flat ribbon retractor or tongue depressor* `[p593]`.
+* **Drilling with?** *Small round bur, saline irrigation* `[p594]`.
+* **Hole through?** *Buccal and lingual cortex* `[p594]`.
+* **Wires?** *Two separate double 26-G wires, crisscross twist* `[p594]`.
+* **Under GA?** *Remove temporary IMF before extubation* `[p594]`.
+* **Immediate postoperative IMF?** *None; next day IMF can be done* `[p594]`.
+* **Cause of sequestration?** *Small avascular bone pieces left behind* `[p594]`.
+
+
+#### Must-Draw Diagram: Four-Hole Transosseous Wiring at the Lower Border
+
+Draw in exam: a lateral mandible with a fracture at the angle, four drill holes (1 and 2 in the anterior fragment, 3 and 4 in the posterior fragment, at least 0.5 cm from the fracture), the two crossed 26-G wires (1 to 4 and 2 to 3), the inferior alveolar canal and the Risdon incision line. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Upper Border versus Lower Border Transosseous Wiring
+
+| Feature | Upper border (transalveolar) | Lower border |
+| --- | --- | --- |
+| Approach | Intraoral | Extraoral Risdon's incision |
+| Suitable for | Angle fractures with minimum displacement; edentulous body areas | Unfavorable grossly displaced angle fracture, severe overriding, triangular comminuted inferior border fragment, edentulous fracture, malunion, nonunion |
+| Technique | Hole through the alveolar process; wire through the third molar socket; horizontal mattress through buccal and lingual plates | Two-hole to four-hole; holes at least 0.5 cm from the fracture; two crossed double 26-G wires |
+| Adjunct | Always combined with IMF | Occlusion checked or temporary IMF before tightening; none immediately postoperatively |
+| Source | OMS Reference [p592] | OMS Reference [p592-p594] |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Draw the four-hole lower border transosseous wiring with hole numbers 1 to 4 and the crossed 26-G wires, plus the upper border wire through the third molar socket.
+
+
+### High-Yield Viva Voce Pearls
+- Describe the principle of transosseous wiring. (Answer: Holes are drilled in the bone on either side of the fracture and a 26-G stainless steel wire passed across; the fracture is reduced with teeth in occlusion, the ends twisted, cut short and tucked into the nearest hole. [p591])
+- What factors decide variations in wiring? (Answer: Position of fracture, muscle forces, degree of comminution, number of fragments and nature of the fracture line. [p591-p592])
+- Name the wiring variations. (Answer: Two-hole, three-hole, four-hole, Obwegeser's figure-of-eight and Hayton-William's modification. [p592])
+- State the indications for extraoral lower border transosseous wiring. (Answer: Unfavorable grossly displaced angle fracture, severe overriding, triangular comminuted inferior border fragment, edentulous mandible fracture, malunion and nonunion. [p592])
+- Describe upper border (transalveolar) wiring. (Answer: First advocated by Sir William Kelsey Fry: holes through the alveolar process of each fragment, wire through the third molar socket, buccal and lingual plates involved with horizontal mattress wiring, always with IMF. [p592])
+- What precautions apply in upper border wiring? (Answer: Choose drill sites so thin alveolar bone does not crumble on twisting; protect the lingual nerve with a periosteal elevator when drilling the lingual plate. [p592])
+- Describe exposure for the lower border technique. (Answer: Risdon's incision, cut the pterygomasseteric sling and periosteum, strip medial tissue 1 cm, hold fragment ends with bone-holding forceps, remove entrapped soft tissue, protect with a ribbon retractor, expose with L-shaped retractors. [p593-p594])
+- Name the bone-holding forceps. (Answer: Crocodile, Kocher's, Rowe's modified and Harrison's bone-holding forceps. [p593])
+- Describe the drilling sequence in the four-hole technique. (Answer: Hole 1 in the anterior fragment at least 0.5 cm from the fracture, away from the IAN; hole 2 above it; hole 3 in the posterior fragment near the inferior border 0.5 cm from the fracture; hole 4 as high as possible just below the inferior alveolar canal. [p594])
+- How are the wires passed? (Answer: Two separate double 26-G wires: one from hole 1 across to hole 4 and another from hole 2 to hole 3, twisted individually in a crisscross manner after approximating the fragments. [p594])
+- What is done before final tightening and after the procedure? (Answer: Check occlusion or apply temporary IMF; after GA remove temporary IMF before extubation, none immediately postoperatively, IMF next day, sutures out on day 5-7; the wires stay permanently. [p594])
+- How are detached bone fragments handled? (Answer: Wire back if attached to periosteum or muscle; remove small avascular pieces to avoid sequestration, unless removal would leave a gap causing nonunion, in which case wire them as a free graft. [p594])
+
+
+---
+
+<a id='trauma_ch34_teeth_in_the_line_of_fracture'></a>
+## Teeth in the Line of Fracture: Old and Present Concepts, Management and Absolute Indications for Removal
+**Category:** Maxillofacial Trauma | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Old concept: teeth in the fracture line impede healing because tooth-bearing fractures are compounded via the periodontal membrane, trauma can make the tooth nonvital, previous periapical pathology may be present, and infection can complicate healing or cause nonunion (OMS Reference, p594-p595).
+- In the preantibiotic era all teeth in the line of fracture were extracted (p595).
+- Present protocol: a tooth in the line which is structurally undamaged, not subluxated and in functional position is retained and antibiotics given (p595).
+- A functionless third molar that helps stabilize the fracture should be retained (p595).
+- Management of retained teeth: good intraoral periapical radiograph, antibiotics, splint if luxated or mobile, endodontic therapy if necessary, immediate extraction if the fracture becomes infected (p595).
+- Absolute indications for removal: longitudinal crown-root fracture, complete subluxation, large periapical pathology, grossly infected fracture line, bad periodontal status with third degree mobility, functionless teeth, advanced caries, root stumps (p595).
+
+> [!TIP]
+> **Clinical Pearl:** Today the tooth in the line of fracture is saved unless it is split, avulsed, diseased or the line is grossly infected; retain a sound, functional tooth with antibiotic cover and a good periapical radiograph, and extract at once if the fracture becomes infected.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss the management of teeth in the line of mandibular fracture, with the old and present concepts and the absolute indications for removal.
+2. **[Predicted]** A patient has a fractured mandible with a molar in the fracture line. How will you decide whether to retain or extract it?
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Teeth in the line of fracture.
+2. **[Predicted]** Absolute indications for removal of a tooth in the fracture line.
+3. **[Predicted]** Management of teeth retained in the fracture line.
+4. **[Predicted]** Third molar in the line of mandibular fracture.
+5. **[Predicted]** Old versus present concepts of teeth in fracture lines.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Why were teeth in the fracture line considered an impediment to healing?
+2. **[Predicted]** What was done to teeth in the fracture line in the preantibiotic era?
+3. **[Predicted]** When should a third molar in the fracture line be retained?
+4. **[Predicted]** Name four absolute indications for extraction of a tooth in the fracture line.
+5. **[Predicted]** What is done if a retained tooth leads to an infected fracture?
+
+
+#### 2. Old Concepts and Present Protocol
+
+(`OMS Reference` [p594-p595])
+
+As per the **old concepts**, teeth in the line of fracture were considered a **potential impediment to healing** because:
+
+- Fractures in tooth-bearing areas are **always compounded via the periodontal membrane**.
+- Due to trauma the **tooth can become nonvital**.
+- **Previous periapical pathology** may be present.
+- **Infection can reach the fracture line** as a result of any of the above, **complicating healing or even leading to nonunion**.
+- In the **preantibiotic era, all teeth in the line of fracture were extracted.**
+
+**Present protocol:** a tooth in the line of fracture which is **structurally not damaged, not subluxated and in functional position in the dental arch** should be **retained and antibiotics administered**.
+
+**Controversy** also exists about **functionless third molars** involved in mandibular fractures: **if such a tooth helps in stabilizing the fracture, it should be retained** (Figs 34.14 to 34.17) `[p595]`.
+
+
+#### 3. Management of Teeth Retained in the Fracture Line and Absolute Indications for Removal
+
+(`OMS Reference` [p595])
+
+**Management of teeth retained in the fracture line**
+
+- **Good quality intraoral periapical radiograph** to assess the status and plan the treatment.
+- **Proper antibiotic therapy** started.
+- **Splinting of the tooth if luxated or mobile.**
+- **Endodontic therapy** if necessary.
+- **Immediate extraction if the fracture becomes infected.**
+
+**Absolute indications for removal of a tooth in the fracture line**
+
+- **Longitudinal fracture involving the crown and the root, splitting the tooth**
+- **Complete subluxation** of the tooth from its socket
+- **Pre-existing large periapical pathology**
+- **Grossly infected fracture line**
+- **Bad periodontal status** of the tooth and **third degree mobility due to periodontitis**
+- **Functionless teeth**
+- **Advanced caries**
+- **Root stumps.**
+
+(Only a fragment of one figure caption is legible, "a tooth should be extracted prior to fracture reduction", without its context; the captions of Figs 34.14 to 34.17 are not readable in the text layer and were not used.)
+
+
+#### High-Yield Viva Pearls: Examiner Q&A
+
+* **Why was the tooth in the line a problem?** Periodontal membrane communication, devitalization, old periapical pathology, infection and nonunion `[p594-p595]`.
+* **Preantibiotic practice?** Extract all teeth in the line `[p595]`.
+* **Present protocol?** Retain an undamaged, nonsubluxated, functional tooth with antibiotics `[p595]`.
+* **Third molar?** Retain if it stabilizes the fracture `[p595]`.
+* **Retained tooth management?** IOPA radiograph, antibiotics, splint if mobile, endodontics, extract if infected `[p595]`.
+* **Absolute indications of removal?** Split tooth, complete subluxation, large periapical pathology, grossly infected line, bad periodontal status with grade 3 mobility, functionless tooth, advanced caries, root stump `[p595]`.
+
+
+#### Rapid-Fire One-Liners (Viva Drill)
+
+* **Reason for infection route?** *Fracture compounded via the periodontal membrane* `[p594-p595]`.
+* **Tooth nonvital due to?** *Trauma* `[p595]`.
+* **Retain a tooth when?** *Structurally undamaged, not subluxated, functional* `[p595]`.
+* **Always give?** *Antibiotics with a retained tooth* `[p595]`.
+* **Mobile or luxated tooth?** *Splint it* `[p595]`.
+* **Infected fracture?** *Immediate extraction of the involved tooth* `[p595]`.
+* **Third degree mobility from periodontitis?** *Remove* `[p595]`.
+
+
+#### Must-Draw Diagram: Tooth in the Fracture Line Decision
+
+Draw in exam: a decision tree from a tooth in the fracture line: absolute removal indications (split, avulsed, periapical pathology, infected line, mobility 3, functionless, caries, stump) versus retention (undamaged, functional) with antibiotics, IOPA, splint and endodontics. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Old versus Present Concept of Teeth in the Fracture Line
+
+| Feature | Old concept (preantibiotic) | Present protocol |
+| --- | --- | --- |
+| Policy | All teeth in the line extracted | Retain an undamaged, nonsubluxated, functional tooth |
+| Rationale | Periodontal communication, nonvitality, periapical pathology, infection and nonunion | Antibiotics; tooth may help stabilize the fracture |
+| Third molar | Extracted | Retain a functionless third molar if it stabilizes the fracture |
+| Source | OMS Reference [p594-p595] | OMS Reference [p595] |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Draw a decision tree for a tooth in the fracture line with the absolute indications for removal and the steps for retention.
+
+
+### High-Yield Viva Voce Pearls
+- Why were teeth in the line of fracture considered an impediment to healing? (Answer: Tooth-bearing fractures are compounded via the periodontal membrane, the tooth may become nonvital, periapical pathology may be present, and infection reaching the line can delay healing or cause nonunion. [p594-p595])
+- What was the practice in the preantibiotic era? (Answer: All teeth in the line of fracture were extracted. [p595])
+- State the present protocol. (Answer: A tooth structurally undamaged, not subluxated and in functional position is retained and antibiotics are given. [p595])
+- What is said about third molars in the line of fracture? (Answer: A functionless third molar that helps stabilize the fracture should be retained. [p595])
+- How are retained teeth managed? (Answer: Good intraoral periapical radiograph, antibiotics, splinting if luxated or mobile, endodontic therapy if necessary and immediate extraction if the fracture becomes infected. [p595])
+- List the absolute indications for removal. (Answer: Longitudinal crown-root fracture, complete subluxation, large pre-existing periapical pathology, grossly infected fracture line, bad periodontal status with third degree mobility, functionless teeth, advanced caries, root stumps. [p595])
+- What if a retained tooth leads to infection of the fracture? (Answer: Immediate extraction. [p595])
+- Why must the tooth be assessed radiographically? (Answer: A good IOPA radiograph shows its status and helps plan treatment. [p595])
+- When is a tooth splinted? (Answer: If it is luxated or mobile. [p595])
+- When is endodontic therapy needed for a tooth in the line? (Answer: If necessary, for a retained tooth. [p595])
+- What infection route do these teeth provide? (Answer: A root denuded of periodontal membrane and the periodontal membrane itself communicate the fracture with the mouth. [p594-p595])
+- Contrast old and present practice. (Answer: Old: extract all; present: retain sound functional teeth with antibiotic cover and remove those meeting the absolute indications. [p595])
+
+
+---
+
+<a id='trauma_ch34_bone_plating_miniplate_osteosynthesis'></a>
+## Bone Plating in Mandibular Fractures: Noncompression Miniplate Osteosynthesis, Specifications, Technique and Complications
+**Category:** Maxillofacial Trauma | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Advantages of bone plating: rigid or stable fixation, no need for immobilization of the mandible, early return to home and work, soft diet and oral hygiene possible, useful in mentally challenged and physically handicapped patients, airway maintained in multiple fractures (OMS Reference, p595-p596).
+- Champy's simple noncompression plates of stainless steel or titanium with self-tapping monocortical screws; preferably 2 mm diameter, 10 mm long screws with titanium plates (p596).
+- Miniplate specifications: 4, 6, 8-16 hole plates and 4-6 hole plates with an intermediate bar; thickness 0.9 mm; minimum hole diameter 2.1 mm with a 30 degree bevel; self-tapping conical screws 5-15 mm; thread 2 mm; one turn equals 1 mm penetration; head 2.8 mm; drill 1.6 mm, 0.4 mm smaller than the screw (p597).
+- Approach is always intraoral, even in externally compounded injuries; secure occlusion by interdental wiring first in multiple fractures; manual reduction suffices in edentulous jaws (p597).
+- The plate must lie passively on the external cortex with no gap and at least two screws on each side of the fracture; drill perpendicular to the bone (p597).
+- Angle fractures: plate on the posterior fragment medial to the external oblique line; posterior screws near sagittal (p597). Canine to premolar fractures: place the plate concavity over the mental nerve exit (p598).
+- Symphysis between the mental foramina: two parallel plates 4-5 mm apart, lower plate first; comminuted fractures need longer plates with six or more screws; in multiple fractures fix the tooth-bearing section first, midline first (p598).
+
+> [!TIP]
+> **Clinical Pearl:** The plate must lie passively on the cortex with no gap and be fixed with at least two screws on each side of the fracture: a plate bent to fit the bone only by screw tightening will pull the fragments out of reduction and give malocclusion, so secure the occlusion with interdental wiring before plating and fix the midline fracture first.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe miniplate osteosynthesis of mandibular fractures: advantages, specifications, technique and complications.
+2. **[Predicted]** Discuss bone plating in mandibular fractures with reference to Champy's system.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Advantages of bone plating in mandibular fractures.
+2. **[Predicted]** Specifications of the miniplate and screws.
+3. **[Predicted]** Instrumentation for miniplate osteosynthesis.
+4. **[Predicted]** Miniplate fixation of an angle fracture.
+5. **[Predicted]** Fixation of a symphysis fracture with two plates.
+6. **[Predicted]** Complications of miniplate osteosynthesis: suture dehiscence and infection.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What is the thickness of the miniplate?
+2. **[Predicted]** Why is the drill 0.4 mm smaller than the screw?
+3. **[Predicted]** How many screws are placed on each side of the fracture?
+4. **[Predicted]** What is the gap between two parallel symphysis plates?
+5. **[Predicted]** Why should the concave segment of the plate be placed over the mental nerve exit?
+
+
+#### 2. Advantages of Bone Plating and Champy's System
+
+(`OMS Reference` [p595-p596])
+
+**Advantages of bone plating** `[p595-p596]`
+
+- **Rigid or stable fixation**
+- **Obviates the need for immobilization of the mandible**
+- **Early return to home and work**
+- **Soft diet** can be taken
+- **Maintenance of oral hygiene**
+- **Useful in mentally challenged, physically handicapped patients**
+- **Maintenance of airway in multiple fractures.**
+
+**Simple noncompression bone plates** `[p596]`
+
+- **Champy's system**, made up of **stainless steel or titanium**, can be used with **monocortical screws which are self-tapping**.
+- It is preferable to use **screws 2 mm in diameter and 10 mm in length with titanium plates** in order to **improve the rigidity of the fixation**.
+- The plates are available in **various sizes and shapes**; the **plate is selected depending on the site and type of fracture** (Figs 34.18A and B).
+
+
+#### 3. Miniplate Osteosynthesis: Instruments and Specifications
+
+(`OMS Reference` [p597])
+
+**Instruments** (Figs 34.19A and B; Fig. 34.20)
+
+- **Plate bending pliers and plate bending lever** to adapt the plate to the external cortex. The bending pliers allow the plate to be adapted over margins and surfaces by virtue of **special indentations in the plate**.
+- **Side cutting shears** to cut plates to the desired length.
+- **Screwdriver with a spring lock device** so that screws can be easily picked up from the screw rack and screwed into the mandible; tightening is finished with **another small screwdriver**.
+- **Screws and plates are made of the same metal.** The mechanical properties of the material ensure that induced **tension and torsion forces are neutralized**; in general, **physiologic forces acting directly on the bone can be tolerated**.
+
+| Specification | Value (`OMS Reference` [p597]) |
+|---|---|
+| Plates available | 4 hole, 6 hole, 8-16 hole; and 4-6 hole plates with an intermediate bar segment |
+| Plate thickness | 0.9 mm |
+| Minimum hole diameter | 2.1 mm, with a 30 degree bevel |
+| Screws | Self-tapping conical, lengths 5-15 mm |
+| Screw thread diameter | 2 mm |
+| Pitch | One turn of the screw corresponds to 1 mm penetration into the bone |
+| Screw head diameter | 2.8 mm; countersinking of the head matches the 30 degree beveled hole |
+| Drill diameter | 1.6 mm, which is 0.4 mm smaller than the screws; the 0.4 mm difference ensures firm anchorage of the self-tapping screws (Fig. 34.21) |
+
+
+#### 4. Application of Miniplate Osteosynthesis (Fig. 34.22)
+
+(`OMS Reference` [p597-p598])
+
+- **Correct fracture fixation with miniplates** is ensured in **completely dentulous jaws as well as in edentulous jaws**.
+- **As a rule the approach is always intraoral, even in cases in which jaw injuries are compounded externally.**
+- In **multiple mandibular fractures**, precise reduction and establishing occlusion is more difficult, so it is advisable to **secure the occlusion by interdental wiring before the osteosynthesis**. In the **edentulous jaw, manual reduction is generally sufficient**.
+- After reduction, the **osteosynthesis lines** should be considered. Adapt the plate with **bending pliers**. The **adapted plate should lie passively on the contour of the external cortex, without any gap between the plate and the bone**.
+- The plate is adjusted so that a **minimum of two screws can be fixed on either side of the fracture line**. **Drilling is performed through the holes in the plate perpendicular to the bone surface**; the miniplate is then fixed with the screws.
+- **Angle fractures:** the plate should be located **on the posterior fragment, medial to the external oblique line**, so that it is bent over the surface and the **posterior screws are placed in a nearly sagittal direction**. With **simultaneous alveolar process fractures or impacted wisdom teeth**, the plate may be fixed to the outer surface of the mandible corresponding in position to the **course of the line of tension** `[p597-p598]`.
+- **Fractures between canine and premolars:** the **mental nerve may be damaged** by the plate; place the **concave section of the plate between the screw holes precisely over the exit point of the nerve**. In exceptional cases **transposition of the nerve to a lower level** may be indicated `[p598]`.
+- **Symphysis between the mental foramina:** to neutralize **torsional forces**, use **two parallel plates** with a **gap of 4-5 mm**. **The lower plate is fixed first and the subapical plate later** `[p598]`.
+- **Comminuted fractures or detached triangular pieces of bone:** use **longer plates with six or more screws** `[p598]`.
+- **Multiple fractures of the body:** after reduction the fragments are held firmly by **temporary IMF**; the osteosynthesis is performed **first in the tooth-bearing section**, e.g. in **midline and angle fracture, the midline fracture is fixed first**, which makes it easier to avoid malocclusion `[p598]`.
+
+
+#### 5. Complications of Miniplate Osteosynthesis and Their Management
+
+(`OMS Reference` [p598-p600])
+
+**Suture dehiscence** `[p598, p600]`
+
+- Found if the surgery for osteosynthesis is **delayed** for some reasons (**timing of surgery**), and with **inappropriate incision in the region of the attached gingiva**; the **gap is noticed on the 4th or 8th postoperative day**.
+- Management: **sutures are removed**, the wound is cleaned with **15% hydrogen peroxide**, **frequent mouthwashes** are encouraged, and the wound is **allowed to heal by secondary intention**.
+
+**Postoperative infection** may be due to `[p600]`:
+
+- **Inadequate number of screws applied**
+- **Incorrect placement of the bone plates, outside the osteosynthesis lines**
+- **Proximity of the plates to the apical region**
+- **Inadvertent placement of screws in the tooth-bearing area**
+- **Lack of maintenance of oral hygiene postoperatively.**
+
+
+#### High-Yield Viva Pearls: Examiner Q&A
+
+* **Champy's screws?** Self-tapping monocortical, preferably 2 mm by 10 mm with titanium plates `[p596]`.
+* **Plate thickness?** 0.9 mm `[p597]`.
+* **Hole size and bevel?** 2.1 mm minimum, 30 degrees `[p597]`.
+* **Screw lengths?** 5-15 mm; thread 2 mm; head 2.8 mm `[p597]`.
+* **One screw turn?** 1 mm penetration `[p597]`.
+* **Drill?** 1.6 mm, 0.4 mm smaller than the screw `[p597]`.
+* **Plate approach?** Always intraoral `[p597]`.
+* **Plate position?** Passive on the cortex, no gap `[p597]`.
+* **Screws per side?** At least two `[p597]`.
+* **Angle fracture plate?** On the posterior fragment, medial to the external oblique line `[p597]`.
+* **Canine-premolar fracture?** Concave section over the mental nerve exit `[p598]`.
+* **Symphysis plates?** Two parallel, 4-5 mm apart, lower first `[p598]`.
+* **Multiple fractures order?** Temporary IMF, tooth-bearing section first, midline first `[p598]`.
+* **Suture dehiscence?** Day 4 or 8; remove sutures, 15% hydrogen peroxide, mouthwashes `[p600]`.
+
+
+#### Rapid-Fire One-Liners (Viva Drill)
+
+* **Bone plating avoids?** *Immobilization of the mandible* `[p595]`.
+* **Benefits in special patients?** *Mentally challenged and physically handicapped* `[p596]`.
+* **Airway?** *Better maintained in multiple fractures* `[p596]`.
+* **Bending instruments?** *Plate bending pliers and lever* `[p597]`.
+* **Cutting plates?** *Side cutting shears* `[p597]`.
+* **Screwdriver feature?** *Spring lock device* `[p597]`.
+* **Plate and screw metal?** *Same metal* `[p597]`.
+* **Drilling direction?** *Perpendicular to the bone surface* `[p597]`.
+* **Edentulous reduction?** *Manual* `[p597]`.
+* **Occlusion in multiple fractures?** *Secure by interdental wiring first* `[p597]`.
+* **Comminuted fractures?** *Longer plates, six or more screws* `[p598]`.
+* **Infection causes?** *Too few screws, plates outside osteosynthesis lines, plate near apices, screws in tooth area, poor hygiene* `[p600]`.
+
+
+#### Must-Draw Diagram: Miniplate Fixation of the Mandible
+
+Draw in exam: a lateral mandible with a miniplate across an angle fracture (posterior fragment, medial to the external oblique line), a canine-premolar plate with its concavity over the mental foramen, and two parallel symphysis plates 4-5 mm apart; add the screw and drill dimensions (2 mm thread, 1.6 mm drill, 0.9 mm plate). View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Miniplate Specifications
+
+| Part | Value | Note |
+| --- | --- | --- |
+| Plate | 0.9 mm thick; 4, 6, 8-16 hole; 4-6 hole with intermediate bar | Hole minimum 2.1 mm, bevel 30 degrees |
+| Screw | 5-15 mm long; thread 2 mm; head 2.8 mm | Self-tapping, conical; one turn equals 1 mm |
+| Drill | 1.6 mm | 0.4 mm smaller than the screw: firm anchorage |
+| Preferred (Champy) | 2 mm by 10 mm screws with titanium plates | Monocortical, self-tapping |
+| Source | OMS Reference [p596-p597] |  |
+
+
+##### Miniplate Placement by Site
+
+| Site | Placement | Reason |
+| --- | --- | --- |
+| Angle | On the posterior fragment, medial to the external oblique line; posterior screws near sagittal | Along the line of tension |
+| Canine to premolar | Concave plate section over the mental nerve exit; nerve transposition in exceptional cases | Avoid mental nerve damage |
+| Symphysis between mental foramina | Two parallel plates 4-5 mm apart, lower first | Neutralize torsional forces |
+| Comminution or detached triangular bone | Longer plates, six or more screws | Bridge the comminuted area |
+| Multiple body fractures | Temporary IMF; tooth-bearing section first; midline first | Avoid malocclusion |
+| Source | OMS Reference [p597-p598] |  |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Draw plate positions for angle, canine-premolar and symphysis fractures with screw dimensions and the mental nerve exit.
+
+
+### High-Yield Viva Voce Pearls
+- List the advantages of bone plating. (Answer: Rigid fixation, no need for mandibular immobilization, early return to home and work, soft diet, oral hygiene, useful in mentally challenged and handicapped patients, and airway maintenance in multiple fractures. [p595-p596])
+- Describe Champy's simple noncompression plates. (Answer: Stainless steel or titanium plates with self-tapping monocortical screws, preferably 2 mm diameter and 10 mm length with titanium plates for rigidity. [p596])
+- Give the specifications of the miniplate and screws. (Answer: Plates 4, 6, 8-16 hole and bar plates, 0.9 mm thick, minimum hole 2.1 mm with 30 degree bevel; self-tapping conical screws 5-15 mm, thread 2 mm, head 2.8 mm, one turn 1 mm; drill 1.6 mm. [p597])
+- Why is the drill 0.4 mm smaller than the screw? (Answer: To ensure firm anchorage of the self-tapping screws. [p597])
+- List the instruments for miniplate osteosynthesis. (Answer: Plate bending pliers and lever, side cutting shears, spring lock screwdriver with screw rack, a second small screwdriver for final tightening. [p597])
+- Describe the technique of miniplate application. (Answer: Intraoral approach; secure occlusion with interdental wiring in multiple fractures; reduce; adapt the plate passively on the external cortex with no gap; at least two screws each side; drill perpendicular to the bone. [p597])
+- Where is the plate placed in an angle fracture? (Answer: On the posterior fragment medial to the external oblique line, with posterior screws near sagittal, or on the outer surface along the line of tension when the alveolar process is also fractured or a wisdom tooth is impacted. [p597-p598])
+- How is the mental nerve protected in canine-premolar fractures? (Answer: Place the concave section between the screw holes over the nerve exit; in exceptional cases transpose the nerve lower. [p598])
+- How are symphysis fractures between the mental foramina fixed? (Answer: Two parallel plates 4-5 mm apart to neutralize torsional forces, lower plate first and then the subapical plate. [p598])
+- How are comminuted fractures plated? (Answer: Longer plates with six or more screws. [p598])
+- What sequence is followed in multiple body fractures? (Answer: Temporary IMF after reduction, osteosynthesis first in the tooth-bearing section, midline before angle. [p598])
+- Discuss suture dehiscence and postoperative infection. (Answer: Dehiscence from delayed surgery or incision on attached gingiva, seen on day 4 or 8: remove sutures, clean with 15% hydrogen peroxide, mouthwashes, secondary healing. Infection: too few screws, plates outside osteosynthesis lines, plates near apices, screws in the tooth-bearing area, poor oral hygiene. [p598, p600])
+
+
+---
+
+<a id='trauma_ch34_compression_and_reconstruction_plates'></a>
+## Compression Plates (DCP and Eccentric DCP) and Reconstruction Plates in Mandibular Fractures
+**Category:** Maxillofacial Trauma | **Standard:** 15-Mark Essay Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- A plate on the convex lower border tends to open the upper border and lingual plate on final tightening, distorting the occlusion and opening the fracture line on the other side in bilateral fractures (OMS Reference, p600-p601).
+- Spiessel 1972 and Schilli 1977 devised compression plates with at least two pear-shaped holes, the widest part near the fracture line; the screw head comes to rest in the widest, countersunk part on final tightening; compression holes one on each side of the fracture line (Spiessel, DCP) (p601).
+- Eccentric dynamic compression plate (EDCP, Schilli): oblique lateral holes direct compression toward the upper border so the fracture line does not gape (p601).
+- Compression osteosynthesis is precise and lengthy, needs an extraoral route, and bulky plates bring metal fatigue, plate fracture, bone-end necrosis and osteoporotic changes; with miniplates it is not used frequently, though theoretically most rigid (p601).
+- Reconstruction plates are capable of temporary load bearing: comminuted, defect and infected fractures and severely displaced angle fractures; they absorb functional loads, restore continuity, permit early mobilization and preserve shape, length and strength (p604).
+- Reconstruction plates must be accurately contoured (templates help); the most posterior screw holes at least 1 cm from the fragment end; four screws in each segment give maximum resistance to deformation (p604).
+
+> [!TIP]
+> **Clinical Pearl:** Compression plates are rigid but demanding: they need an extraoral route and exact application, and an inadequately contoured plate on the convex lower border opens the upper border; reserve reconstruction plates for comminuted, defect, infected or atrophic fractures and contour them accurately with four screws in each segment.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss compression plates and reconstruction plates in the management of mandibular fractures.
+2. **[Predicted]** Describe the principle, designs and complications of compression osteosynthesis of the mandible.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Dynamic compression plate (DCP).
+2. **[Predicted]** Eccentric dynamic compression plate (Schilli).
+3. **[Predicted]** Reconstruction plates: indications and principles of application.
+4. **[Predicted]** Why does a plate at the lower border open the upper border of the fracture?
+5. **[Predicted]** Complications of bulky compression plates.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Who devised compression plates and when?
+2. **[Predicted]** What is the shape of the holes in a compression plate?
+3. **[Predicted]** Indications of a reconstruction plate.
+4. **[Predicted]** How many screws are used in each segment with a reconstruction plate?
+5. **[Predicted]** How far from the fragment end is the most posterior screw hole placed?
+
+
+#### 2. Compression Plates
+
+(`OMS Reference` [p600-p601])
+
+**Problem addressed** `[p600-p601]`
+
+- Whenever a plate is applied to the **convex surface of the mandible at its lower border**, there is a tendency for the **upper border and lingual plate to open up** with final tightening of the screws. This **distorts occlusion** and, in **bilateral fractures, opens the fracture line on the other side**.
+- To overcome this and produce **more rigid fixation**, **Spiessel in 1972 and Schilli in 1977** devised various designs of **compression plates**.
+
+**Dynamic compression plate (DCP)**
+
+- Compression plates include **at least two pear-shaped holes**. The **widest diameter of the hole lies near the fracture line**.
+- The **screw is inserted in the narrow part of the hole**; at the **final movement of tightening its head comes to rest in the widest diameter**, which is **countersunk** to receive it.
+- The compression holes may be positioned **one on each side of the fracture line (Spiessel, DCP: dynamic compression plate)**.
+
+**Eccentric dynamic compression plate (EDCP)**
+
+- **Schilli** designed a plate with **oblique lateral holes** which **direct the compressing force towards the upper border**, so that when the plate is screwed firmly in place there is **no tendency for the fracture line to gape** (Figs 34.23A to D).
+
+**Limitations** `[p601]`
+
+- The entire procedure is **too precise and lengthy**; an **extraoral route is needed**.
+- Complications of bulky plates: **metal fatigue, fracture of the plate, necrosis of the bone ends, osteoporotic changes**, etc.
+- With the advent of miniplates, **original compression osteosynthesis is not done frequently**, though **theoretically it offers the most rigid fixation**.
+
+
+#### 3. Reconstruction Plates
+
+(`OMS Reference` [p604])
+
+- Reconstruction plates are **capable of temporary load bearing** and are useful in **comminuted fractures, defect fractures and infected fractures**, and in **severely displaced angle fractures**.
+- A reconstruction plate **absorbs all functional loads to restore continuity** and **permits early mobilization despite extensive fragmentation of the bone**. It also **spans the comminuted area to preserve the original shape, length and strength of the mandibular arch**.
+- Reconstruction plates **must be accurately contoured** to avoid fracture displacement and subsequent malocclusion during tightening of the screws. A **template simplifies bending** of the large plates.
+- The **most posterior screw holes to the fracture site should be placed at least 1 cm away from the fragment end**, and **four screws in each segment** provide the **maximum resistance to deformation** (Figs 34.28 to 34.30; Figs 34.28A and B: angled reconstruction plates for the mandible).
+
+
+#### High-Yield Viva Pearls: Examiner Q&A
+
+* **Lower border plate problem?** Upper border and lingual plate open on tightening; occlusion distorted `[p600-p601]`.
+* **Who devised compression plates?** Spiessel 1972, Schilli 1977 `[p601]`.
+* **Hole shape?** Pear-shaped, widest part near the fracture line `[p601]`.
+* **Screw action in the hole?** Inserted in the narrow part; the head ends in the widest countersunk part `[p601]`.
+* **DCP holes?** One on each side of the fracture line (Spiessel) `[p601]`.
+* **EDCP purpose?** Oblique lateral holes direct compression to the upper border `[p601]`.
+* **Compression plate drawbacks?** Precise, lengthy, extraoral, metal fatigue, plate fracture, bone-end necrosis, osteoporosis `[p601]`.
+* **Reconstruction plate indications?** Comminuted, defect, infected fractures, severely displaced angle `[p604]`.
+* **Reconstruction plate rules?** Accurate contouring, template, posterior screw 1 cm from fragment end, four screws per segment `[p604]`.
+
+
+#### Rapid-Fire One-Liners (Viva Drill)
+
+* **Plate site causing the tendency to open?** *Convex lower border* `[p600-p601]`.
+* **Minimum pear-shaped holes?** *Two* `[p601]`.
+* **DCP author?** *Spiessel* `[p601]`.
+* **EDCP author?** *Schilli* `[p601]`.
+* **Compression route?** *Extraoral* `[p601]`.
+* **Theoretically?** *Most rigid fixation* `[p601]`.
+* **Reconstruction plate function?** *Temporary load bearing; absorbs functional loads* `[p604]`.
+* **Purpose of the template?** *Simplifies bending of large plates* `[p604]`.
+* **Screws per segment?** *Four* `[p604]`.
+
+
+#### Must-Draw Diagram: Compression Plate Principle
+
+Draw in exam: a side view of a plate with two pear-shaped holes either side of the fracture, the screw moving from the narrow to the widest countersunk part and compressing the fragments; add the EDCP oblique holes directing force to the upper border, and a reconstruction plate with four screws per segment. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Miniplate versus Compression Plate versus Reconstruction Plate
+
+| Feature | Champy miniplate | Compression plate (DCP, EDCP) | Reconstruction plate |
+| --- | --- | --- | --- |
+| Approach | Intraoral | Extraoral | Not stated; accurately contoured, large plate |
+| Principle | Noncompression, monocortical screws | Pear-shaped holes compress the fracture; EDCP directs compression to the upper border | Temporary load bearing; absorbs functional loads |
+| Use | Most fractures including edentulous jaws | Rarely now; theoretically most rigid | Comminuted, defect, infected, severely displaced angle fractures |
+| Drawbacks | Dehiscence, infection if misplaced | Lengthy, precise, metal fatigue, plate fracture, bone-end necrosis, osteoporosis | Needs accurate contouring; 1 cm margin; four screws per segment |
+| Source | OMS Reference [p596-p600] | OMS Reference [p600-p601] | OMS Reference [p604] |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Draw the compression plate principle with a pear-shaped hole and an EDCP, and a reconstruction plate spanning a comminuted segment with four screws on each side.
+
+
+### High-Yield Viva Voce Pearls
+- Why does a plate on the convex lower border cause a problem? (Answer: The upper border and lingual plate open up on final tightening of the screws, distorting the occlusion and opening the fracture line on the other side in bilateral fractures. [p600-p601])
+- Who devised compression plates? (Answer: Spiessel in 1972 and Schilli in 1977. [p601])
+- Describe the principle of the dynamic compression plate. (Answer: At least two pear-shaped holes, the widest near the fracture line; the screw is inserted in the narrow part and its head comes to rest in the widest countersunk part on final tightening, compressing the fragments; holes one on each side of the fracture (Spiessel DCP). [p601])
+- What is the eccentric dynamic compression plate? (Answer: Schilli's plate with oblique lateral holes that direct compression toward the upper border so the fracture line does not gape. [p601])
+- What are the drawbacks of compression plates? (Answer: Precise and lengthy procedure, extraoral route, and metal fatigue, plate fracture, bone-end necrosis and osteoporotic changes with bulky plates. [p601])
+- Why are compression plates seldom used now? (Answer: With miniplates the original compression osteosynthesis is not done frequently, though it theoretically offers the most rigid fixation. [p601])
+- What are reconstruction plates and when are they used? (Answer: Plates capable of temporary load bearing for comminuted, defect and infected fractures and severely displaced angle fractures. [p604])
+- What do reconstruction plates achieve? (Answer: They absorb all functional loads, restore continuity, allow early mobilization despite fragmentation and span the comminuted area to preserve the arch's shape, length and strength. [p604])
+- How must a reconstruction plate be applied? (Answer: Accurately contoured, with a template to simplify bending; the most posterior screw holes at least 1 cm from the fragment end; four screws in each segment for maximum resistance to deformation. [p604])
+- Why must reconstruction plates be accurately contoured? (Answer: To avoid fracture displacement and malocclusion during tightening of the screws. [p604])
+- What are the pear-shaped holes of a compression plate for? (Answer: The widest diameter lies near the fracture line, and as the screw is tightened its head slides from the narrow part into the countersunk widest part, producing compression. [p601])
+- What advantage does a reconstruction plate give in comminuted fractures? (Answer: It spans the comminuted area, preserving the original shape, length and strength of the mandibular arch, and permits early mobilization. [p604])
+
+
+---
+
+<a id='trauma_ch34_multiple_facial_fractures_and_edentulous_mandible'></a>
+## Mandibular Fractures with Multiple Facial Fractures and Fractures of the Edentulous Mandible
+**Category:** Maxillofacial Trauma | **Standard:** 15-Mark Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- With multiple facial fractures follow the old adage 'inside out and from bottom to top'; treat the mandible first to restore lower facial height and lower arch continuity, which guides reduction of the other fractures (OMS Reference, p602).
+- Edentulous mandible: alveolar resorption four times greater than the maxilla, compromised inferior alveolar vascular supply, too little cancellous bone for repair, retarded healing, and open reduction strips the periosteum which impairs osteogenesis (p602-p603).
+- Small bone discrepancies after closed reduction are usually of no consequence by maturation of the bone (p603).
+- Bilateral body fractures near the posterior mylohyoid attachment give 'bucket handle' displacement under the digastric and mylohyoid; highly unstable; respiratory distress; early stabilization mandatory (p603).
+- Treatment plan: closed reduction with a mandibular prosthesis held by circummandibular wiring; in nonunion or delayed healing open reduction with titanium mesh; severely atrophic ridge fracture: open reduction with primary bone grafting (p603).
+- Nonunion shows eburnation of the fragment ends, seen on radiograph as 'elephant foot deformity'; freshen the ends, clear entrapped soft tissue, then fix (p603-p604).
+
+> [!TIP]
+> **Clinical Pearl:** In the edentulous mandible avoid stripping the periosteum because the atrophic bone depends on it; use closed reduction with the patient's mandibular prosthesis wired on where possible, and treat a nonunion by freshening the eburnated ends and clearing entrapped soft tissue before fixation or grafting.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss the problems and management of fractures of the edentulous mandible.
+2. **[Predicted]** Describe the sequence of treatment of a patient with a mandibular fracture associated with multiple facial fractures.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Bucket handle displacement in the edentulous mandible.
+2. **[Predicted]** Elephant foot deformity and eburnation.
+3. **[Predicted]** Challenges of treating edentulous mandibular fractures.
+4. **[Predicted]** Treatment plan for edentulous mandibular fractures.
+5. **[Predicted]** Sequence of treatment of multiple facial fractures.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What is the adage for treating multiple facial fractures?
+2. **[Predicted]** Why is alveolar resorption a problem in the edentulous mandible?
+3. **[Predicted]** What is eburnation?
+4. **[Predicted]** What is the elephant foot deformity?
+5. **[Predicted]** Why is the mandible treated first in multiple facial fractures?
+
+
+#### 2. Mandibular Fractures Associated with Multiple Facial Fractures (Fig. 34.24)
+
+(`OMS Reference` [p602])
+
+> The old adage "inside out and from bottom to top" sequence to be followed, when treating multiple facial fractures. (`OMS Reference` [p602])
+
+- **Mandibular fractures should be treated first** to **restore the lower facial height** as well as to **achieve the continuity of the lower arch (for guiding the reduction of other fractures)**.
+
+
+#### 3. Edentulous Mandibular Fractures: Special Challenges
+
+(`OMS Reference` [p602-p603])
+
+With **associated medical problems in these patients** there is a special challenge:
+
+- **Alveolar resorption is four times greater in the mandible than in the maxilla.**
+- **Inferior alveolar vascular supply to the bone is greatly compromised.**
+- **Too little cancellous bone for repair** (osteoblastic endosteum).
+- **Normal healing potential is retarded.**
+- **Open reduction amounts to stripping of periosteum, which impairs osteogenesis**, as there is **greater dependence on periosteal supply in the atrophic mandible.**
+- However, **small bone discrepancies (nonanatomic alignment by closed reduction) are usually of no consequence** by maturation of the bone `[p603]`.
+
+**Bucket handle displacement** `[p603]`
+
+- Because of **extreme alveolar resorption, the molar areas may be more prone to fracture**. **Bilateral fracture of the body** of the edentulous mandible can occur, **each near the posterior attachment of the mylohyoid muscle**. In the edentulous mandible the **mylohyoid attachment is relatively higher up on the lingual side**.
+- Under the pull of the **digastric and mylohyoid muscles** there is **extreme downward and backward angulation of the anterior fractured fragment**, a typical **"bucket handle" type of displacement, which is highly unstable**. It may at times cause **respiratory distress in an elderly patient**. **Early stabilization of the fracture is mandatory** (Figs 34.25 and 34.26).
+
+
+#### 4. Treatment Plan, Nonunion and Elephant Foot Deformity
+
+(`OMS Reference` [p603-p604])
+
+**Treatment plan for edentulous mandible fractures** `[p603]`
+
+- **Closed reduction with a mandibular prosthesis held in place by circummandibular wiring.**
+- **In nonunion or delayed healing, open reduction with titanium mesh.**
+- **Severely atrophic edentulous ridge fracture: open reduction with primary bone grafting.**
+
+**Nonunion** `[p603-p604]`
+
+- In edentulous mandibular fractures, **nonunion is often seen** after conservative treatment because of **impaired blood supply or presence of infection**.
+- During open reduction there is typical **"eburnation" of the ends of the fractured fragments**: the process where the **outer and inner cortex heals at both fractured ends**. Many times **soft tissue entrapment** is also found between the fracture ends, leading to nonunion.
+- On the radiograph, this eburnation is seen as **"elephant foot deformity"** in the edentulous mandible fracture (nonunion) (Fig. 34.27).
+- In such a situation **both fractured ends should be freshened up, soft tissue entrapment cleared off, and then fixation carried out.**
+
+
+#### High-Yield Viva Pearls: Examiner Q&A
+
+* **Multiple facial fractures sequence?** Inside out and from bottom to top; mandible first `[p602]`.
+* **Why mandible first?** Restores lower facial height and arch continuity to guide other reductions `[p602]`.
+* **Alveolar resorption mandible versus maxilla?** Four times greater `[p602]`.
+* **Edentulous problems?** Compromised IAN vascular supply, little cancellous bone, retarded healing, periosteal stripping impairs osteogenesis `[p602-p603]`.
+* **Small discrepancies after closed reduction?** Usually of no consequence `[p603]`.
+* **Bucket handle fracture?** Bilateral edentulous body fractures near the posterior mylohyoid attachment; digastric and mylohyoid pull; unstable; respiratory distress `[p603]`.
+* **Treatment options?** Closed reduction with prosthesis and circummandibular wiring; titanium mesh for nonunion; primary bone grafting for severe atrophy `[p603]`.
+* **Eburnation?** Outer and inner cortex healing over at the fracture ends; nonunion `[p603-p604]`.
+* **Elephant foot deformity?** Radiographic eburnation in edentulous nonunion `[p604]`.
+* **Nonunion treatment?** Freshen ends, clear entrapped soft tissue, then fix `[p604]`.
+
+
+#### Rapid-Fire One-Liners (Viva Drill)
+
+* **First fracture treated in multiple facial fractures?** *Mandible* `[p602]`.
+* **Edentulous mylohyoid attachment?** *Relatively higher on the lingual side* `[p603]`.
+* **Direction of angulation of the anterior fragment?** *Downward and backward* `[p603]`.
+* **Edentulous fracture priority?** *Early stabilization* `[p603]`.
+* **Prosthesis use?** *Held in place by circummandibular wiring* `[p603]`.
+* **Delayed healing?** *Open reduction with titanium mesh* `[p603]`.
+* **Cause of nonunion in edentulous fractures?** *Impaired blood supply, infection, entrapped soft tissue* `[p603-p604]`.
+
+
+#### Must-Draw Diagram: Edentulous Mandibular Fracture and Bucket Handle Displacement
+
+Draw in exam: an atrophic edentulous mandible with bilateral body fractures near the posterior mylohyoid attachment, the anterior segment angled downward and backward by digastric and mylohyoid, and a flowchart of the three treatment options (prosthesis with circummandibular wiring, titanium mesh, primary bone graft). View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Problems of the Edentulous Mandible and Their Surgical Implication
+
+| Problem | Detail | Implication |
+| --- | --- | --- |
+| Resorption | Four times greater than the maxilla | Molar areas more prone to fracture |
+| Blood supply | Inferior alveolar supply greatly compromised | Greater dependence on periosteum |
+| Bone | Too little cancellous bone; healing retarded | Nonunion likely after conservative treatment |
+| Open reduction | Strips periosteum, impairs osteogenesis | Keep stripping minimal |
+| Displacement | Bucket handle by digastric and mylohyoid | Early stabilization; respiratory risk |
+| Source | OMS Reference [p602-p603] |  |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Draw the bucket handle displacement of an edentulous mandible with the three treatment options and the elephant foot deformity of nonunion.
+
+
+### High-Yield Viva Voce Pearls
+- What is the sequence of treatment in multiple facial fractures? (Answer: 'Inside out and from bottom to top': the mandible first, to restore lower facial height and lower arch continuity that guide reduction of the other fractures. [p602])
+- List the challenges in treating edentulous mandibular fractures. (Answer: Alveolar resorption four times greater than in the maxilla, compromised inferior alveolar supply, too little cancellous bone, retarded healing, and periosteal stripping at open reduction impairing osteogenesis. [p602-p603])
+- Why do small bone discrepancies matter little in the edentulous mandible? (Answer: Nonanatomic alignment by closed reduction is usually of no consequence by maturation of the bone. [p603])
+- Describe bucket handle displacement. (Answer: Bilateral body fractures near the posterior mylohyoid attachment with the anterior fragment angled extremely downward and backward by the digastric and mylohyoid; highly unstable and may cause respiratory distress; early stabilization is mandatory. [p603])
+- Give the treatment plan for edentulous mandibular fractures. (Answer: Closed reduction with a mandibular prosthesis held by circummandibular wiring; open reduction with titanium mesh in nonunion or delayed healing; open reduction with primary bone grafting for severely atrophic ridge fractures. [p603])
+- Why does nonunion occur in edentulous fractures? (Answer: Impaired blood supply or infection after conservative treatment, and soft tissue entrapment between the ends. [p603-p604])
+- What is eburnation? (Answer: The process where the outer and inner cortex heal over at both fractured ends. [p604])
+- What is the elephant foot deformity? (Answer: The radiographic appearance of eburnation in nonunion of an edentulous mandibular fracture. [p604])
+- How is a nonunion of the edentulous mandible treated? (Answer: Both ends freshened, soft tissue entrapment cleared, then fixation. [p604])
+- Why is the mandible treated first when other facial fractures coexist? (Answer: It restores the lower facial height and arch continuity that guide reduction of the other fractures. [p602])
+- Why does open reduction harm an atrophic edentulous mandible? (Answer: It strips the periosteum, which impairs osteogenesis because the atrophic mandible depends greatly on its periosteal supply. [p603])
+- Why do edentulous fractures often go on to nonunion after conservative treatment? (Answer: Because of impaired blood supply or infection, with soft tissue entrapment between the ends. [p603-p604])
+
+
+---
+
+<a id='trauma_ch34_complications_of_mandibular_fracture_management'></a>
+## Complications of Mandibular Fracture Management: Early Complications, Malunion, Delayed Union and Nonunion
+**Category:** Maxillofacial Trauma | **Standard:** 15-Mark Essay Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- Infection, bleeding, lip numbness, malocclusion, nonunion, malunion, trismus, tooth loss, paresis and cosmetic compromise are reported to range as high as 40% or more; proper surgical protocols reduce them (OMS Reference, p604-p605).
+- Early (primary treatment): infection (pathological fracture, debilitated, diabetic and steroid patients prone), nerve damage (lower lip anesthesia by neuropraxia or neurotmesis of the IAN is commonest; facial nerve with penetrating injuries), displaced teeth and foreign bodies, pulpitis, gingival and periodontal complications (p605).
+- Swallowed teeth: chest radiograph and, if needed, bronchoscopy; foreign bodies in the lip soft tissue are explored and removed (p605).
+- Later: malunion, delayed union, nonunion (eburnation), sequestration of bone, traumatic myositis ossificans (rare), scars (p605).
+- Nonunion causes: infection, inadequate immobilization, unsatisfactory approximation with tissue entrapment, ultrathin edentulous mandible in an elderly debilitated patient, considerable bone and soft tissue loss, inadequate blood supply after radiotherapy, bone pathology, general diseases (p605).
+- Malunion causes: improper fixation, early removal of the immobilization device, tissue entrapment; delayed union: local factors such as infection or general factors such as osteoporosis or nutritional deficiency (p605).
+
+> [!TIP]
+> **Clinical Pearl:** Infection is the central threat: assess every fracture for host risk (pathological fracture, debility, diabetes, steroids), keep fixation rigid and the tooth-line infection controlled, and remember that a nonunion with eburnation needs its ends freshened and the entrapped tissue cleared rather than more immobilization.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the complications of mandibular fractures and their management: early complications, malunion, delayed union and nonunion.
+2. **[Predicted]** Discuss the causes and management of nonunion of mandibular fractures.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Complications during primary treatment of mandibular fractures.
+2. **[Predicted]** Malunion of the mandible: causes.
+3. **[Predicted]** Delayed union and nonunion of the mandible: causes.
+4. **[Predicted]** Nerve damage in mandibular fractures.
+5. **[Predicted]** Management of displaced teeth and foreign bodies in facial trauma.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What is the reported complication rate after mandibular fracture treatment?
+2. **[Predicted]** What is the commonest nerve complication?
+3. **[Predicted]** What does eburnation mean?
+4. **[Predicted]** Name two causes of malunion.
+5. **[Predicted]** Name four causes of nonunion.
+
+
+#### 2. Overview and Complications during Primary Treatment
+
+(`OMS Reference` [p604-p605])
+
+- **Untoward sequelae**, such as **infection, bleeding, lip numbness, malocclusion, nonunion, malunion, trismus, tooth loss, paresis and cosmetic compromise**, are reported to **range as high as 40% or more**. **Employment of proper surgical protocols will reduce postoperative complications.**
+
+**Complications during primary treatment** `[p605]`
+
+- **Infection:** lowering the patient's **local or general resistance** predisposes to infection. **Pathological fracture, debilitated patients, diabetics and patients on steroid therapy** are more prone.
+- **Nerve damage:** **anesthesia of the lower lip due to neuropraxia or neurotmesis of the inferior alveolar nerve** is the **most common complication**. **Facial nerve damage** may be seen due to **penetrating injuries**.
+- **Displaced teeth and foreign bodies:** may be **swallowed**; a **chest radiograph** should be done and, if needed, **bronchoscopy**. Foreign bodies such as **glass pieces and fragments of teeth** can get buried in the soft tissues of the lip; they should be **explored and removed**.
+- **Pulpitis.**
+- **Gingival and periodontal complications.**
+
+
+#### 3. Later Complications: Malunion, Delayed Union, Nonunion and Others
+
+(`OMS Reference` [p605])
+
+- **Malunion:** results from **improper fixation method, early removal of the immobilization device, tissue entrapment in the fragments**, etc.
+- **Delayed union:** due to **local factors such as infection** or **general factors such as osteoporosis or nutritional deficiency**.
+- **Nonunion:** radiologically **rounding off and sclerosis of the bone ends is seen; this condition is called "eburnation".** It is caused by:
+
+ - **Infection at the fracture site**
+ - **Inadequate immobilization**
+ - **Unsatisfactory approximation with tissue entrapment**
+ - **The ultrathin edentulous mandible in an elderly debilitated patient**
+ - **Considerable loss of bone and soft tissue**
+ - **Inadequate blood supply after radiotherapy**
+ - **The presence of bone pathology like tumors**, etc.
+ - **General diseases**, e.g. osteoporosis, nutritional deficiency, disorders of calcium metabolism.
+
+- **Sequestration of bone.**
+- **Traumatic myositis ossificans (rare).**
+- **Scars.**
+
+**Points to Remember (chapter end):** mandibular fractures in children and their management; management of mandibular fractures in adults; surgical approaches to the mandible; bone plating in mandibular fractures; complications of mandibular fracture management `[p605]`.
+
+
+#### High-Yield Viva Pearls: Examiner Q&A
+
+* **Complication rate?** As high as 40% or more `[p604-p605]`.
+* **Infection prone?** Pathological fracture, debilitated, diabetic, steroid patients `[p605]`.
+* **Commonest complication?** Lower lip anesthesia from IAN neuropraxia or neurotmesis `[p605]`.
+* **Facial nerve damage when?** Penetrating injuries `[p605]`.
+* **Swallowed teeth?** Chest radiograph; bronchoscopy if needed `[p605]`.
+* **Lip foreign bodies?** Explore and remove `[p605]`.
+* **Malunion causes?** Improper fixation, early removal of the device, tissue entrapment `[p605]`.
+* **Delayed union causes?** Infection; osteoporosis or nutritional deficiency `[p605]`.
+* **Eburnation?** Rounding off and sclerosis of the bone ends in nonunion `[p605]`.
+* **Rare late complication?** Traumatic myositis ossificans `[p605]`.
+
+
+#### Rapid-Fire One-Liners (Viva Drill)
+
+* **Early complications list?** *Infection, nerve damage, displaced teeth and foreign bodies, pulpitis, gingival and periodontal complications* `[p605]`.
+* **Later complications list?** *Malunion, delayed union, nonunion, sequestration, myositis ossificans, scars* `[p605]`.
+* **Radiotherapy effect?** *Inadequate blood supply, a cause of nonunion* `[p605]`.
+* **Systemic causes of nonunion?** *Osteoporosis, nutritional deficiency, calcium metabolism disorders* `[p605]`.
+* **Bone pathology causing nonunion?** *Tumors* `[p605]`.
+
+
+#### Must-Draw Diagram: Complications of Mandibular Fracture Management
+
+Draw in exam: a two-column chart of early complications (infection, nerve damage, displaced teeth and foreign bodies, pulpitis, periodontal) and later complications (malunion, delayed union, nonunion with eburnation, sequestration, myositis ossificans, scars) with the causes of each. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Malunion versus Delayed Union versus Nonunion
+
+| Complication | Causes | Sign |
+| --- | --- | --- |
+| Malunion | Improper fixation, early removal of the immobilization device, tissue entrapment | Union in a wrong position |
+| Delayed union | Local: infection; general: osteoporosis, nutritional deficiency | Slow healing |
+| Nonunion | Infection, inadequate immobilization, tissue entrapment, thin edentulous mandible in elderly, bone and soft tissue loss, post-radiotherapy, bone pathology, general disease | Rounding off and sclerosis of the ends: eburnation |
+| Source | OMS Reference [p605] |  |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Draw a chart of early and later complications of mandibular fracture treatment with their causes.
+
+
+### High-Yield Viva Voce Pearls
+- What range of complications is reported after mandibular fracture treatment? (Answer: Infection, bleeding, lip numbness, malocclusion, nonunion, malunion, trismus, tooth loss, paresis and cosmetic compromise, as high as 40% or more; proper surgical protocols reduce them. [p604-p605])
+- Which patients are prone to infection? (Answer: Those with lowered local or general resistance: pathological fracture, debilitated patients, diabetics and patients on steroid therapy. [p605])
+- What is the commonest nerve complication? (Answer: Lower lip anesthesia from neuropraxia or neurotmesis of the inferior alveolar nerve; facial nerve damage may occur with penetrating injuries. [p605])
+- How are swallowed teeth and foreign bodies handled? (Answer: Chest radiograph and bronchoscopy if needed; glass or tooth fragments buried in the lip are explored and removed. [p605])
+- List the later complications. (Answer: Malunion, delayed union, nonunion, sequestration of bone, rare traumatic myositis ossificans and scars. [p605])
+- What causes malunion? (Answer: Improper fixation, early removal of the immobilization device, tissue entrapment in the fragments. [p605])
+- What causes delayed union? (Answer: Local factors such as infection or general factors such as osteoporosis or nutritional deficiency. [p605])
+- Define nonunion and its radiographic sign. (Answer: Failure of union shown radiologically by rounding off and sclerosis of the bone ends, called eburnation. [p605])
+- List the causes of nonunion. (Answer: Infection, inadequate immobilization, unsatisfactory approximation with tissue entrapment, ultrathin edentulous mandible in an elderly debilitated patient, considerable bone and soft tissue loss, inadequate blood supply after radiotherapy, bone pathology such as tumors, general diseases such as osteoporosis, nutritional deficiency and disorders of calcium metabolism. [p605])
+- Name other complications of mandibular fracture treatment. (Answer: Pulpitis, gingival and periodontal complications, sequestration of bone, traumatic myositis ossificans and scars. [p605])
+- Why does radiotherapy predispose to nonunion? (Answer: It leaves an inadequate blood supply to the fracture site. [p605])
+- What are the points to remember at the end of the chapter? (Answer: Mandibular fractures in children and their management, management in adults, surgical approaches to the mandible, bone plating, and complications of management. [p605])
+
+
+---
+
 <a id='chap_rapid_revision_cheat_sheet'></a>
 ## Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications
 **Category:** Rapid Revision & Cheat Sheet | **Standard:** Rapid Revision Master Cheat Sheet | **Reading Time:** 15 min read
@@ -9900,6 +11359,7 @@ Draw in exam: two small angle-fracture sketches (horizontally favorable versus u
 - Midface (Ch 31): three vertical pillars (canine, zygomatic, pterygoid); LeFort I/II/III pterygoid levels; Manson 18/77/5%; binocular diplopia 10-40%; dexamethasone 3 mg/kg every 6 hours for retrobulbar hemorrhage (OMS Reference, p542-p560).
 - Midface treatment (Ch 32): skull fixation 6-8 weeks, IMF 3-4 weeks; zygoma surgery postponed 3-5 days (not over 2 weeks); Gillies 1927, Keen 1909; nasal fractures reduced within 7-10 days, pack 3-4 days, splint 5-7 days (OMS Reference, p561-p577).
 - Mandible anatomy and classification (Ch 33): angle 110-140 degrees; 44.6-74.4 kg/m to fracture; ratio 6:2:1 (Hang 1983); body 38%, condyle 29%, angle 25% (Olson 1982); Kruger's seven types; Kazanjian and Converse Class I-III; AO FLOSA; grades I-V (OMS Reference, p578-p585).
+- Mandibular fracture management (Ch 34): IMF about 6 weeks; Risdon's incision 2 cm below the lower border; 26-G transosseous wire, first hole 0.5 cm from the fracture; miniplate 0.9 mm, 2 mm screws, 1.6 mm drill; symphysis plates 4-5 mm apart; complications up to 40% (OMS Reference, p586-p605).
 
 > [!TIP]
 > **Clinical Pearl:** Keep three number sets sharp: the nerve resting potential (-70 to -90 mV), the dose limits (4.4 or 7.0 mg/kg lignocaine; 0.2 or 0.04 mg epinephrine) and the injection depths (PSA 16 mm, Gow-Gates 25 mm, Vazirani-Akinosi 25-30 mm).
@@ -10184,6 +11644,27 @@ Draw in exam: two small angle-fracture sketches (horizontally favorable versus u
 | Kazanjian and Converse | Class **I** teeth both sides; **II** one side; **III** both edentulous `[p584]` |
 | AO FLOSA | F **0-4**; L **1-8**; O **0-2**; S **0-4**; A **0-6** `[p584-p585]` |
 | Grades of severity | **I, II** closed; **III, IV** open; **V** open with bony defect `[p585]` |
+
+
+#### Management of Mandibular Fractures (Ch 34): Numbers and Rules
+
+| Item | Exact Value / Fact (`OMS Reference`) |
+|---|---|
+| Facial fractures in children | Under **2%** before the **5th year** `[p586]` |
+| Greenstick diet | Fluids and soft food **10-14 days** `[p586]` |
+| IMF period | About **6 weeks**; longer in old edentulous patients `[p587]` |
+| Table 34.1 | Erich and Austin **1844**; Buck **1847**; Gordon **1943**; Spiessel **1970**; Michelet **1973**; Champy **1978** `[p587]` |
+| Transbuccal incision | **3-5 mm** below the mucogingival junction; not above the occlusal plane `[p590]` |
+| Risdon's incision | **2 cm** below the inferior border, Langer's lines `[p590]` |
+| Transosseous wire | **26-G** stainless steel; first hole at least **0.5 cm** from the fracture `[p591, p594]` |
+| Sutures out | **5th-7th day** `[p594]` |
+| Miniplate | **0.9 mm** thick; hole **2.1 mm**, **30 degree** bevel; screws **5-15 mm**, thread **2 mm**, head **2.8 mm**; drill **1.6 mm** `[p597]` |
+| Symphysis plates | Two plates **4-5 mm** apart, lower first `[p598]` |
+| Suture dehiscence | Day **4 or 8**; **15%** hydrogen peroxide `[p600]` |
+| Compression plates | Spiessel **1972**; Schilli **1977** `[p601]` |
+| Reconstruction plate | **1 cm** from the fragment end; **four** screws per segment `[p604]` |
+| Edentulous resorption | **Four times** greater than the maxilla `[p602]` |
+| Complication rate | Up to **40%** or more `[p604]` |
 
 
 ### High-Yield Viva Voce Pearls

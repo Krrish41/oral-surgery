@@ -912,18 +912,189 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
-    "title": "Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 20,
-    "readingTime": "20 min read",
+    "id": "mandibular-fractures-in-children-incidence-conservative-therapy-splints-and-open-reduction",
+    "title": "Mandibular Fractures in Children: Incidence, Conservative Therapy, Splints and Open Reduction",
+    "category": "Maxillofacial Trauma",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
     "portal": "omfs",
     "portalName": "Oral and Maxillofacial Surgery Pro",
     "paper": "Year IV \u00b7 OMFS",
     "chapter": 49,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/mandibular-fractures-in-children-incidence-conservative-therapy-splints-and-open-reduction",
+    "order": 49,
+    "tags": [
+      "Maxillofacial Trauma",
+      "omfs",
+      "mandibular-fractures-in-children-incidence-conservative-therapy-splints-and-open-reduction"
+    ]
+  },
+  {
+    "id": "closed-reduction-of-adult-mandibular-fractures-and-indications-for-open-reduction",
+    "title": "Closed Reduction of Adult Mandibular Fractures and Indications for Open Reduction",
+    "category": "Maxillofacial Trauma",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 50,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/closed-reduction-of-adult-mandibular-fractures-and-indications-for-open-reduction",
+    "order": 50,
+    "tags": [
+      "Maxillofacial Trauma",
+      "omfs",
+      "closed-reduction-of-adult-mandibular-fractures-and-indications-for-open-reduction"
+    ]
+  },
+  {
+    "id": "surgical-approaches-to-the-mandible-intraoral-symphysis-and-body-approaches-and-risdon-s-extraoral-incision",
+    "title": "Surgical Approaches to the Mandible: Intraoral Symphysis and Body Approaches and Risdon's Extraoral Incision",
+    "category": "Maxillofacial Trauma",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 51,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/surgical-approaches-to-the-mandible-intraoral-symphysis-and-body-approaches-and-risdon-s-extraoral-incision",
+    "order": 51,
+    "tags": [
+      "Maxillofacial Trauma",
+      "omfs",
+      "surgical-approaches-to-the-mandible-intraoral-symphysis-and-body-approaches-and-risdon-s-extraoral-incision"
+    ]
+  },
+  {
+    "id": "transosseous-wiring-upper-border-and-lower-border-techniques-and-detached-bone-fragments",
+    "title": "Transosseous Wiring: Upper Border and Lower Border Techniques and Detached Bone Fragments",
+    "category": "Maxillofacial Trauma",
+    "readMinutes": 9,
+    "readingTime": "9 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 52,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/transosseous-wiring-upper-border-and-lower-border-techniques-and-detached-bone-fragments",
+    "order": 52,
+    "tags": [
+      "Maxillofacial Trauma",
+      "omfs",
+      "transosseous-wiring-upper-border-and-lower-border-techniques-and-detached-bone-fragments"
+    ]
+  },
+  {
+    "id": "teeth-in-the-line-of-fracture-old-and-present-concepts-management-and-absolute-indications-for-removal",
+    "title": "Teeth in the Line of Fracture: Old and Present Concepts, Management and Absolute Indications for Removal",
+    "category": "Maxillofacial Trauma",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 53,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/teeth-in-the-line-of-fracture-old-and-present-concepts-management-and-absolute-indications-for-removal",
+    "order": 53,
+    "tags": [
+      "Maxillofacial Trauma",
+      "omfs",
+      "teeth-in-the-line-of-fracture-old-and-present-concepts-management-and-absolute-indications-for-removal"
+    ]
+  },
+  {
+    "id": "bone-plating-in-mandibular-fractures-noncompression-miniplate-osteosynthesis-specifications-technique-and-complications",
+    "title": "Bone Plating in Mandibular Fractures: Noncompression Miniplate Osteosynthesis, Specifications, Technique and Complications",
+    "category": "Maxillofacial Trauma",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 54,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/bone-plating-in-mandibular-fractures-noncompression-miniplate-osteosynthesis-specifications-technique-and-complications",
+    "order": 54,
+    "tags": [
+      "Maxillofacial Trauma",
+      "omfs",
+      "bone-plating-in-mandibular-fractures-noncompression-miniplate-osteosynthesis-specifications-technique-and-complications"
+    ]
+  },
+  {
+    "id": "compression-plates-dcp-and-eccentric-dcp-and-reconstruction-plates-in-mandibular-fractures",
+    "title": "Compression Plates (DCP and Eccentric DCP) and Reconstruction Plates in Mandibular Fractures",
+    "category": "Maxillofacial Trauma",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 55,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/compression-plates-dcp-and-eccentric-dcp-and-reconstruction-plates-in-mandibular-fractures",
+    "order": 55,
+    "tags": [
+      "Maxillofacial Trauma",
+      "omfs",
+      "compression-plates-dcp-and-eccentric-dcp-and-reconstruction-plates-in-mandibular-fractures"
+    ]
+  },
+  {
+    "id": "mandibular-fractures-with-multiple-facial-fractures-and-fractures-of-the-edentulous-mandible",
+    "title": "Mandibular Fractures with Multiple Facial Fractures and Fractures of the Edentulous Mandible",
+    "category": "Maxillofacial Trauma",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 56,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/mandibular-fractures-with-multiple-facial-fractures-and-fractures-of-the-edentulous-mandible",
+    "order": 56,
+    "tags": [
+      "Maxillofacial Trauma",
+      "omfs",
+      "mandibular-fractures-with-multiple-facial-fractures-and-fractures-of-the-edentulous-mandible"
+    ]
+  },
+  {
+    "id": "complications-of-mandibular-fracture-management-early-complications-malunion-delayed-union-and-nonunion",
+    "title": "Complications of Mandibular Fracture Management: Early Complications, Malunion, Delayed Union and Nonunion",
+    "category": "Maxillofacial Trauma",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 57,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/complications-of-mandibular-fracture-management-early-complications-malunion-delayed-union-and-nonunion",
+    "order": 57,
+    "tags": [
+      "Maxillofacial Trauma",
+      "omfs",
+      "complications-of-mandibular-fracture-management-early-complications-malunion-delayed-union-and-nonunion"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
+    "title": "Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 21,
+    "readingTime": "21 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 58,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/oral-surgery/#/topic/rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
-    "order": 49,
+    "order": 58,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "omfs",

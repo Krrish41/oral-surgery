@@ -1240,3 +1240,386 @@ TRAUMA_CHEAT_SECTIONS["ch33"] = {
 | AO FLOSA | F **0-4**; L **1-8**; O **0-2**; S **0-4**; A **0-6** `[p584-p585]` |
 | Grades of severity | **I, II** closed; **III, IV** open; **V** open with bony defect `[p585]` |""",
 }
+
+
+# ================================================================ Chapter 34
+def _wrap(s, n):
+    out, cur = [], ""
+    for w in s.split():
+        if cur and len(cur) + 1 + len(w) > n:
+            out.append(cur)
+            cur = w
+        else:
+            cur = (cur + " " + w).strip()
+    if cur:
+        out.append(cur)
+    return out
+
+
+def _flow(title, steps, h=150, cols=3):
+    body = _t(14, 18, title, 11, "#0f172a", weight="bold")
+    pals = [_GRN, _BLU, _AMB, _RED, _SLT]
+    cw = 620 // cols
+    n = int((cw - 16) / 4.4)
+    rows = (len(steps) + cols - 1) // cols
+    y = 30
+    for r in range(rows):
+        chunk = steps[r * cols:(r + 1) * cols]
+        wrapped = [[a] + _wrap(b, n) if b else [a] for a, b in chunk]
+        bh = 12 + max(len(w) for w in wrapped) * 12
+        for c, lines in enumerate(wrapped):
+            body += _b(12 + c * cw, y, cw - 8, bh, lines, pals[(r * cols + c) % len(pals)], 8.5)
+        y += bh + 10
+    return _svg(640, y + 4, body, 640)
+
+def _svg_ch34_children():
+    return _flow("Mandibular fractures in children (OMS Reference p586)", [
+        ("Greenstick or crack", "no malocclusion: no fixation; fluids, soft food 10-14 days"),
+        ("Deciduous or mixed dentition", "lateral compression splint, circummandibular wiring"),
+        ("Multiple displaced angle or parasymphysis", "open reduction at the lower border, avoid tooth buds"),
+        ("Incidence", "under 2% before the 5th year; mandible commonest"),
+        ("Why fewer fractures", "sheltered, small face, soft bone, taut periosteum"),
+        ("Child's advantage", "fast healing, remodeling, adapts to tooth eruption"),
+    ])
+
+
+def _svg_ch34_closed_open():
+    return _flow("Closed versus open reduction (OMS Reference p586-p588)", [
+        ("Closed: indications", "nondisplaced favorable, comminuted, atrophic edentulous, no soft tissue cover, child buds, coronoid"),
+        ("Closed: method", "arch bars or wiring, IMF about 6 weeks; Gunning splint; Risdon wiring"),
+        ("Table 34.1", "1844 Erich; 1847 Buck; 1943 Gordon; 1970 Spiessel; 1973 Michelet; 1978 Champy"),
+        ("Open: first choice", "displaced unfavorable, multiple, midface, condylar, IMF not possible"),
+        ("Open: advantages", "direct vision; stable fixation; early work"),
+        ("Open: contraindicated", "GA not advisable, severe comminution, gross infection, refusal"),
+    ])
+
+
+def _svg_ch34_approaches():
+    return _flow("Approaches to the mandible (OMS Reference p588-p591)", [
+        ("Anterior vestibular", "symphysis, parasymphysis: curvilinear, mentalis cuff, mental nerves, pressure dressing"),
+        ("Transbuccal", "body, angle, ramus: 3-5 mm below the mucogingival junction, not above the occlusal plane"),
+        ("Risdon's extraoral", "2 cm below the lower border in Langer's lines; ramus, angle, posterior body"),
+        ("Layers in Risdon's", "skin, platysma, deep cervical fascia, facial vessels, pterygomasseteric sling"),
+        ("Protect", "mental nerve, buccal fat pad, marginal mandibular branch"),
+        ("Closure", "layers; one layer for the transbuccal approach"),
+    ])
+
+
+def _svg_ch34_wiring():
+    body = _t(14, 18, "Four-hole lower border transosseous wiring (OMS Reference p593-p594)", 11, "#0f172a", weight="bold")
+    body += '<path d="M40,60 L300,60 L300,140 L40,140 Z" fill="#fff" stroke="#475569" stroke-width="1.6"/>'
+    body += '<line x1="170" y1="52" x2="170" y2="148" stroke="#b91c1c" stroke-width="2.4" stroke-dasharray="6,3"/>'
+    pts = {"1": (132, 125), "2": (132, 92), "3": (208, 125), "4": (208, 80)}
+    for k, (x, y) in pts.items():
+        body += f'<circle cx="{x}" cy="{y}" r="6" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>' + _t(x - 3, y + 3, k, 8, "#1e293b")
+    body += '<line x1="132" y1="125" x2="208" y2="80" stroke="#0369a1" stroke-width="1.8"/><line x1="132" y1="92" x2="208" y2="125" stroke="#15803d" stroke-width="1.8"/>'
+    body += _t(40, 168, "inferior border", 8.5) + _t(120, 48, "fracture", 8.5, "#b91c1c") + _t(40, 188, "holes 0.5 cm from the fracture; hole 4 just below the inferior alveolar canal", 8.5)
+    for j, s in enumerate(["26-G stainless steel, two double wires", "Wire 1 to 4 and wire 2 to 3, twisted crisscross", "Check occlusion or temporary IMF first", "Remove IMF before extubation; none at once", "Sutures out day 5-7; wire stays in bone", "Upper border: Kelsey Fry, third molar socket", "Always combined with IMF"]):
+        body += _t(330, 40 + j * 20, s, 9)
+    return _svg(640, 204, body, 640)
+
+
+def _svg_ch34_teeth():
+    return _flow("Tooth in the line of fracture (OMS Reference p594-p595)", [
+        ("Old concept", "extract all teeth in the line (preantibiotic era)"),
+        ("Present protocol", "retain a sound, nonsubluxated, functional tooth with antibiotics"),
+        ("Retained tooth care", "IOPA, antibiotics, splint if mobile, endodontics, extract if infected"),
+        ("Absolute removal", "split tooth, complete subluxation, large periapical lesion, infected line"),
+        ("More removal reasons", "bad periodontal status with grade 3 mobility, functionless, advanced caries, root stump"),
+        ("Third molar", "keep a functionless one if it stabilizes the fracture"),
+    ])
+
+
+def _svg_ch34_plating():
+    body = _t(14, 18, "Miniplate osteosynthesis (OMS Reference p596-p598)", 11, "#0f172a", weight="bold")
+    rows = [("Plate", "0.9 mm; 4, 6, 8-16 hole; hole 2.1 mm, 30 degree bevel"), ("Screw", "self-tapping 5-15 mm; thread 2 mm; head 2.8 mm; 1 turn = 1 mm"), ("Drill", "1.6 mm, 0.4 mm smaller than the screw"), ("Champy", "2 mm by 10 mm screws with titanium plates")]
+    for i, (a, b) in enumerate(rows):
+        body += _b(12, 28 + i * 34, 90, 28, [a], _AMB, 9) + _t(110, 46 + i * 34, b, 9)
+    sites = [("Angle", "posterior fragment, medial to the external oblique line", _BLU), ("Canine-premolar", "concavity over the mental nerve exit", _GRN), ("Symphysis", "two plates 4-5 mm apart, lower first", _RED), ("Comminuted", "longer plate, six or more screws", _SLT)]
+    for i, (a, b, pal) in enumerate(sites):
+        body += _b(12 + (i % 2) * 312, 170 + (i // 2) * 44, 304, 36, [a, b], pal, 8.5)
+    body += _t(14, 268, "Intraoral approach; plate passive on the cortex; at least 2 screws each side; temporary IMF in multiple fractures.", 8.5)
+    return _svg(640, 280, body, 640)
+
+
+def _svg_ch34_compression():
+    return _flow("Compression and reconstruction plates (OMS Reference p600-p604)", [
+        ("Why compression", "lower border plate opens the upper border and lingual plate"),
+        ("DCP (Spiessel 1972, Schilli 1977)", "pear-shaped holes, widest near the fracture; head seats on tightening"),
+        ("EDCP (Schilli)", "oblique holes direct compression to the upper border"),
+        ("Drawbacks", "extraoral, lengthy; metal fatigue, plate fracture, bone-end necrosis"),
+        ("Reconstruction plate", "comminuted, defect, infected, severely displaced angle; load bearing"),
+        ("Rules", "accurate contour, template, 1 cm from the end, 4 screws per segment"),
+    ])
+
+
+def _svg_ch34_edentulous():
+    return _flow("Edentulous mandibular fractures (OMS Reference p602-p604)", [
+        ("Multiple facial fractures", "inside out, bottom to top; mandible first"),
+        ("Problems", "resorption 4 times maxilla; poor supply; little cancellous bone"),
+        ("Bucket handle", "digastric and mylohyoid pull: down and back; respiratory distress; stabilize early"),
+        ("Plan 1", "closed reduction, prosthesis, circummandibular wiring"),
+        ("Plan 2 and 3", "titanium mesh for nonunion; primary bone graft for severe atrophy"),
+        ("Nonunion", "eburnation; elephant foot; freshen ends, clear soft tissue"),
+    ])
+
+
+def _svg_ch34_complications():
+    return _flow("Complications of mandibular fracture management (OMS Reference p604-p605)", [
+        ("Rate", "up to 40% or more reported"),
+        ("Early", "infection, IAN or facial nerve damage, swallowed teeth, foreign bodies, pulpitis, periodontal"),
+        ("Malunion", "improper fixation, early removal, tissue entrapment"),
+        ("Delayed union", "infection; osteoporosis; nutritional deficiency"),
+        ("Nonunion", "eburnation: infection, poor immobilization, entrapment, radiotherapy, pathology"),
+        ("Others", "sequestration, traumatic myositis ossificans (rare), scars"),
+    ])
+
+
+TRAUMA_SCHEMATICS.update({
+    "trauma_ch34_mandibular_fractures_in_children": _svg_ch34_children(),
+    "trauma_ch34_closed_reduction_and_open_reduction_indications": _svg_ch34_closed_open(),
+    "trauma_ch34_surgical_approaches_to_the_mandible": _svg_ch34_approaches(),
+    "trauma_ch34_transosseous_wiring_upper_and_lower_border": _svg_ch34_wiring(),
+    "trauma_ch34_teeth_in_the_line_of_fracture": _svg_ch34_teeth(),
+    "trauma_ch34_bone_plating_miniplate_osteosynthesis": _svg_ch34_plating(),
+    "trauma_ch34_compression_and_reconstruction_plates": _svg_ch34_compression(),
+    "trauma_ch34_multiple_facial_fractures_and_edentulous_mandible": _svg_ch34_edentulous(),
+    "trauma_ch34_complications_of_mandibular_fracture_management": _svg_ch34_complications(),
+})
+
+TRAUMA_FLASHCARDS.update({
+    "trauma_ch34_mandibular_fractures_in_children": _fc([
+        ("Facial fracture incidence before 5 years?", "Under 2%; the mandible is commonest (OMS Reference [p586])."),
+        ("Greenstick fracture treatment?", "Self-retentive; no fixation if no malocclusion; fluids and soft food 10-14 days (OMS Reference [p586])."),
+        ("Splint in deciduous or mixed dentition?", "Lateral compression splint with circummandibular wiring (OMS Reference [p586])."),
+        ("Open reduction in a child?", "Multiple displaced angle or parasymphysis fractures; lower border; avoid tooth buds (OMS Reference [p586])."),
+        ("First description of mandibular fracture?", "Egyptian papyrus 1650 BC; Hippocrates described circumdental wires (OMS Reference [p586])."),
+    ]),
+    "trauma_ch34_closed_reduction_and_open_reduction_indications": _fc([
+        ("IMF period?", "About 6 weeks; longer in old edentulous patients (OMS Reference [p587])."),
+        ("Closed reduction indications?", "Nondisplaced favorable, comminuted, atrophic edentulous, no soft tissue cover, child with buds, coronoid (OMS Reference [p587])."),
+        ("Edentulous splint?", "Gunning type (OMS Reference [p587])."),
+        ("Open reduction first choice?", "Displaced unfavorable, multiple, midface or condylar fractures, IMF not possible (OMS Reference [p588])."),
+        ("Open reduction contraindications?", "GA inadvisable, severe comminution with soft tissue loss, gross infection, refusal (OMS Reference [p588])."),
+        ("1978 Champy?", "Ideal osteosynthesis lines (OMS Reference [p587])."),
+    ]),
+    "trauma_ch34_surgical_approaches_to_the_mandible": _fc([
+        ("Degloving incision?", "Anterior vestibular approach for symphysis and parasymphysis (OMS Reference [p588])."),
+        ("Transbuccal incision level?", "3-5 mm below the mucogingival junction, not above the occlusal plane (OMS Reference [p590])."),
+        ("Risdon's incision?", "2 cm below the inferior border in Langer's lines (OMS Reference [p590])."),
+        ("Vessels in Risdon's approach?", "Facial artery and vein clamped, divided and ligated (OMS Reference [p591])."),
+        ("Landmarks?", "Corner of the mouth and eyeglobe visible (OMS Reference [p590])."),
+    ]),
+    "trauma_ch34_transosseous_wiring_upper_and_lower_border": _fc([
+        ("Wire for transosseous wiring?", "26-G stainless steel (OMS Reference [p591])."),
+        ("Upper border wiring author?", "Sir William Kelsey Fry; through the third molar socket (OMS Reference [p592])."),
+        ("Lower border first hole?", "Anterior fragment, at least 0.5 cm from the fracture, away from the IAN (OMS Reference [p594])."),
+        ("Hole 4?", "As high as possible, just below the inferior alveolar canal (OMS Reference [p594])."),
+        ("Sutures removed?", "5th to 7th day; wires stay in the bone (OMS Reference [p594])."),
+        ("Avascular bone fragment?", "Remove, unless a gap would cause nonunion: then wire as a free graft (OMS Reference [p594])."),
+    ]),
+    "trauma_ch34_teeth_in_the_line_of_fracture": _fc([
+        ("Present protocol?", "Retain a sound, functional, nonsubluxated tooth with antibiotics (OMS Reference [p595])."),
+        ("Preantibiotic era?", "All teeth in the line were extracted (OMS Reference [p595])."),
+        ("Absolute removal?", "Split tooth, complete subluxation, large periapical pathology, infected line, grade 3 mobility, functionless, advanced caries, root stump (OMS Reference [p595])."),
+        ("Infected fracture with a retained tooth?", "Immediate extraction (OMS Reference [p595])."),
+    ]),
+    "trauma_ch34_bone_plating_miniplate_osteosynthesis": _fc([
+        ("Plate thickness?", "0.9 mm (OMS Reference [p597])."),
+        ("Drill versus screw?", "1.6 mm drill, 0.4 mm smaller than the screw (OMS Reference [p597])."),
+        ("Screws per side?", "At least two (OMS Reference [p597])."),
+        ("Symphysis plates?", "Two parallel plates 4-5 mm apart, lower first (OMS Reference [p598])."),
+        ("Suture dehiscence?", "Day 4 or 8; remove sutures, 15% hydrogen peroxide, mouthwashes (OMS Reference [p600])."),
+        ("Infection causes?", "Too few screws, plates off the osteosynthesis lines, near apices, screws in the tooth area, poor hygiene (OMS Reference [p600])."),
+    ]),
+    "trauma_ch34_compression_and_reconstruction_plates": _fc([
+        ("Compression plate authors?", "Spiessel 1972; Schilli 1977 (OMS Reference [p601])."),
+        ("EDCP purpose?", "Oblique holes direct compression to the upper border (OMS Reference [p601])."),
+        ("Reconstruction plate indications?", "Comminuted, defect, infected, severely displaced angle fractures (OMS Reference [p604])."),
+        ("Reconstruction plate rules?", "1 cm from the fragment end; four screws per segment (OMS Reference [p604])."),
+    ]),
+    "trauma_ch34_multiple_facial_fractures_and_edentulous_mandible": _fc([
+        ("Multiple facial fractures sequence?", "Inside out and bottom to top; mandible first (OMS Reference [p602])."),
+        ("Edentulous resorption?", "Four times greater than in the maxilla (OMS Reference [p602])."),
+        ("Elephant foot deformity?", "Radiographic eburnation in edentulous nonunion (OMS Reference [p604])."),
+        ("Edentulous treatment plan?", "Prosthesis with circummandibular wiring; titanium mesh for nonunion; primary bone graft for severe atrophy (OMS Reference [p603])."),
+    ]),
+    "trauma_ch34_complications_of_mandibular_fracture_management": _fc([
+        ("Reported complication rate?", "As high as 40% or more (OMS Reference [p604-p605])."),
+        ("Commonest nerve complication?", "Lower lip anesthesia from IAN neuropraxia or neurotmesis (OMS Reference [p605])."),
+        ("Eburnation?", "Rounding off and sclerosis of the bone ends in nonunion (OMS Reference [p605])."),
+        ("Malunion causes?", "Improper fixation, early removal of the device, tissue entrapment (OMS Reference [p605])."),
+    ]),
+})
+
+TRAUMA_PRESETS.update({
+    "trauma_ch34_mandibular_fractures_in_children": {
+        "title": "Child Mandibular Fracture Explorer",
+        "types": [
+            {"name": "Why fewer", "badge": "Under 2%", "hemodynamics": "Soft bone | Taut periosteum",
+             "summary": "Sheltered, small facial mass, pliable bone (p586)."},
+            {"name": "Conservative", "badge": "10-14 days", "hemodynamics": "Greenstick | Soft diet",
+             "summary": "Self-retentive; no fixation without malocclusion (p586)."},
+            {"name": "Splint", "badge": "Deciduous, mixed", "hemodynamics": "Lateral compression | Circummandibular",
+             "summary": "Wired to the mandibular body (p586)."},
+            {"name": "Open", "badge": "Rare", "hemodynamics": "Angle | Parasymphysis | Lower border",
+             "summary": "Avoid damaging tooth buds (p586)."},
+        ],
+    },
+    "trauma_ch34_closed_reduction_and_open_reduction_indications": {
+        "title": "Closed and Open Reduction Explorer",
+        "types": [
+            {"name": "Closed", "badge": "6 weeks", "hemodynamics": "Arch bars | IMF | Gunning",
+             "summary": "Simple, low cost, noninvasive (p586-p587)."},
+            {"name": "Without IMF", "badge": "Body", "hemodynamics": "Risdon | Erich | Cap splint",
+             "summary": "Horizontal fixation may be enough (p587-p588)."},
+            {"name": "Open indications", "badge": "First choice", "hemodynamics": "Unfavorable | Multiple | Midface | Condyle",
+             "summary": "Rigid fixation, early return to work (p588)."},
+            {"name": "Open contraindications", "badge": "Four", "hemodynamics": "GA | Comminution | Infection | Refusal",
+             "summary": "Not advisable under these conditions (p588)."},
+        ],
+    },
+    "trauma_ch34_surgical_approaches_to_the_mandible": {
+        "title": "Mandibular Approaches Explorer",
+        "types": [
+            {"name": "Anterior vestibular", "badge": "Degloving", "hemodynamics": "Symphysis | Mentalis | Mental nerves",
+             "summary": "Curvilinear vestibular incision with a mentalis cuff (p588-p590)."},
+            {"name": "Transbuccal", "badge": "Intraoral", "hemodynamics": "3-5 mm | Occlusal plane",
+             "summary": "Body, angle, ramus; one-layer closure (p590)."},
+            {"name": "Risdon", "badge": "Extraoral", "hemodynamics": "2 cm | Langer's lines",
+             "summary": "Protects the marginal mandibular branch (p590)."},
+            {"name": "Layers", "badge": "Risdon", "hemodynamics": "Platysma | Facial vessels | Sling",
+             "summary": "Vessels ligated; pterygomasseteric sling divided (p591)."},
+        ],
+    },
+    "trauma_ch34_transosseous_wiring_upper_and_lower_border": {
+        "title": "Transosseous Wiring Explorer",
+        "types": [
+            {"name": "Principle", "badge": "26-G", "hemodynamics": "Holes | Twist | Tuck",
+             "summary": "Wire across the fracture, reduced with teeth in occlusion (p591)."},
+            {"name": "Upper border", "badge": "Kelsey Fry", "hemodynamics": "Third molar socket | IMF",
+             "summary": "Horizontal mattress through buccal and lingual plates (p592)."},
+            {"name": "Lower border", "badge": "Four hole", "hemodynamics": "Risdon | 0.5 cm | Crisscross",
+             "summary": "Holes 1 to 4 with two double wires (p593-p594)."},
+            {"name": "Aftercare", "badge": "Day 5-7", "hemodynamics": "Sutures | No IMF first",
+             "summary": "Wires remain in the bone (p594)."},
+        ],
+    },
+    "trauma_ch34_teeth_in_the_line_of_fracture": {
+        "title": "Tooth in the Fracture Line Explorer",
+        "types": [
+            {"name": "Old concept", "badge": "Extract", "hemodynamics": "Preantibiotic",
+             "summary": "All teeth in the line were removed (p595)."},
+            {"name": "Present protocol", "badge": "Retain", "hemodynamics": "Undamaged | Functional | Antibiotics",
+             "summary": "Retain sound teeth with antibiotics (p595)."},
+            {"name": "Care", "badge": "Five steps", "hemodynamics": "IOPA | Splint | RCT",
+             "summary": "Extract immediately if the fracture becomes infected (p595)."},
+            {"name": "Remove", "badge": "Eight", "hemodynamics": "Split | Avulsed | Infected | Stump",
+             "summary": "Absolute indications for removal (p595)."},
+        ],
+    },
+    "trauma_ch34_bone_plating_miniplate_osteosynthesis": {
+        "title": "Miniplate Explorer",
+        "types": [
+            {"name": "Advantages", "badge": "Rigid", "hemodynamics": "No IMF | Early work",
+             "summary": "Soft diet, oral hygiene, airway maintained (p595-p596)."},
+            {"name": "Specifications", "badge": "0.9 mm", "hemodynamics": "2 mm screw | 1.6 mm drill",
+             "summary": "Self-tapping conical screws 5-15 mm (p597)."},
+            {"name": "Placement", "badge": "By site", "hemodynamics": "Angle | Mental nerve | Symphysis",
+             "summary": "Two plates in the symphysis, 4-5 mm apart (p597-p598)."},
+            {"name": "Complications", "badge": "Two", "hemodynamics": "Dehiscence | Infection",
+             "summary": "Day 4 or 8 gap; 15% hydrogen peroxide (p598-p600)."},
+        ],
+    },
+    "trauma_ch34_compression_and_reconstruction_plates": {
+        "title": "Compression and Reconstruction Plate Explorer",
+        "types": [
+            {"name": "Problem", "badge": "Lower border", "hemodynamics": "Upper border opens",
+             "summary": "Plate on the convex surface distorts occlusion (p600-p601)."},
+            {"name": "DCP", "badge": "Spiessel", "hemodynamics": "Pear-shaped holes",
+             "summary": "Head seats in the widest part on tightening (p601)."},
+            {"name": "EDCP", "badge": "Schilli", "hemodynamics": "Oblique holes",
+             "summary": "Compression directed to the upper border (p601)."},
+            {"name": "Reconstruction", "badge": "Load bearing", "hemodynamics": "1 cm | 4 screws",
+             "summary": "Comminuted, defect, infected, displaced angle fractures (p604)."},
+        ],
+    },
+    "trauma_ch34_multiple_facial_fractures_and_edentulous_mandible": {
+        "title": "Edentulous Fracture Explorer",
+        "types": [
+            {"name": "Sequence", "badge": "Bottom up", "hemodynamics": "Inside out | Mandible first",
+             "summary": "Mandible restores facial height and arch continuity (p602)."},
+            {"name": "Challenges", "badge": "Atrophy", "hemodynamics": "4x resorption | Poor supply",
+             "summary": "Periosteal stripping impairs osteogenesis (p602-p603)."},
+            {"name": "Bucket handle", "badge": "Unstable", "hemodynamics": "Digastric | Mylohyoid",
+             "summary": "Early stabilization mandatory (p603)."},
+            {"name": "Nonunion", "badge": "Elephant foot", "hemodynamics": "Eburnation",
+             "summary": "Freshen ends and clear tissue (p603-p604)."},
+        ],
+    },
+    "trauma_ch34_complications_of_mandibular_fracture_management": {
+        "title": "Mandibular Fracture Complications Explorer",
+        "types": [
+            {"name": "Early", "badge": "Five", "hemodynamics": "Infection | IAN | Foreign body",
+             "summary": "Lower lip anesthesia is commonest (p605)."},
+            {"name": "Malunion", "badge": "Fixation", "hemodynamics": "Early removal | Entrapment",
+             "summary": "Improper fixation or early removal (p605)."},
+            {"name": "Delayed union", "badge": "Local, general", "hemodynamics": "Infection | Osteoporosis",
+             "summary": "Nutritional deficiency also (p605)."},
+            {"name": "Nonunion", "badge": "Eburnation", "hemodynamics": "Infection | Radiotherapy",
+             "summary": "Rounding off and sclerosis of the ends (p605)."},
+        ],
+    },
+})
+
+TRAUMA_COMPARISONS.extend([
+    {
+        "id": "comp_closed_vs_open_reduction_mandible",
+        "title": "Closed versus Open Reduction of Mandibular Fractures",
+        "table": [
+            ["Strength", "Simple, low cost, noninvasive", "Direct vision, stable fixation, no IMF needed"],
+            ["Used for", "Nondisplaced favorable, comminuted, atrophic edentulous, coronoid, child with tooth buds", "Displaced unfavorable, multiple, midface or condylar fractures, IMF not possible"],
+        ],
+    },
+    {
+        "id": "comp_upper_vs_lower_border_wiring",
+        "title": "Upper Border versus Lower Border Transosseous Wiring",
+        "table": [
+            ["Route", "Intraoral, through the third molar socket (Kelsey Fry)", "Extraoral, Risdon's incision"],
+            ["Used for", "Minimally displaced angle or edentulous body fractures; always with IMF", "Unfavorable displaced angle, overriding, comminuted triangular border, edentulous, malunion, nonunion"],
+        ],
+    },
+    {
+        "id": "comp_miniplate_vs_compression_plate",
+        "title": "Miniplate versus Compression Plate",
+        "table": [
+            ["Approach", "Intraoral", "Extraoral"],
+            ["Principle", "Noncompression, monocortical self-tapping screws (Champy)", "Pear-shaped holes compress the fracture (Spiessel, Schilli); bulky, metal fatigue"],
+        ],
+    },
+])
+
+TRAUMA_CHEAT_KEY_POINTS.extend([
+    "Mandibular fracture management (Ch 34): IMF about 6 weeks; Risdon's incision 2 cm below the lower border; 26-G transosseous wire, first hole 0.5 cm from the fracture; miniplate 0.9 mm, 2 mm screws, 1.6 mm drill; symphysis plates 4-5 mm apart; complications up to 40% (OMS Reference, p586-p605).",
+])
+
+TRAUMA_CHEAT_SECTIONS["ch34"] = {
+    "title": "Management of Mandibular Fractures (Ch 34): Numbers and Rules",
+    "content": """| Item | Exact Value / Fact (`OMS Reference`) |
+|---|---|
+| Facial fractures in children | Under **2%** before the **5th year** `[p586]` |
+| Greenstick diet | Fluids and soft food **10-14 days** `[p586]` |
+| IMF period | About **6 weeks**; longer in old edentulous patients `[p587]` |
+| Table 34.1 | Erich and Austin **1844**; Buck **1847**; Gordon **1943**; Spiessel **1970**; Michelet **1973**; Champy **1978** `[p587]` |
+| Transbuccal incision | **3-5 mm** below the mucogingival junction; not above the occlusal plane `[p590]` |
+| Risdon's incision | **2 cm** below the inferior border, Langer's lines `[p590]` |
+| Transosseous wire | **26-G** stainless steel; first hole at least **0.5 cm** from the fracture `[p591, p594]` |
+| Sutures out | **5th-7th day** `[p594]` |
+| Miniplate | **0.9 mm** thick; hole **2.1 mm**, **30 degree** bevel; screws **5-15 mm**, thread **2 mm**, head **2.8 mm**; drill **1.6 mm** `[p597]` |
+| Symphysis plates | Two plates **4-5 mm** apart, lower first `[p598]` |
+| Suture dehiscence | Day **4 or 8**; **15%** hydrogen peroxide `[p600]` |
+| Compression plates | Spiessel **1972**; Schilli **1977** `[p601]` |
+| Reconstruction plate | **1 cm** from the fragment end; **four** screws per segment `[p604]` |
+| Edentulous resorption | **Four times** greater than the maxilla `[p602]` |
+| Complication rate | Up to **40%** or more `[p604]` |""",
+}
