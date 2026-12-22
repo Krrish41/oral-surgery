@@ -28695,7 +28695,7 @@ Draw in exam: a three branch chart of severe skeletal deformity: growth modifica
 - Lingually inclined lower and protrusive upper incisors in prognathism are nature's dental compensation (p418).
 
 > [!TIP]
-> **Clinical Pearl:** Read the profile first: concave points to mandibular excess (or maxillary deficiency), convex to mandibular deficiency.
+> **Clinical Pearl:** Read the profile first: concave points to mandibular excess, convex to mandibular deficiency.
 
 ### Comprehensive 15-Mark Structural Monograph
 
@@ -30059,7 +30059,7 @@ Draw in exam: a flow from CBCT and 3D photograph to image fusion, virtual osteot
 - Presurgical orthodontics takes 3 to 12 months; postsurgical 3 to 6 months (p440).
 
 > [!TIP]
-> **Clinical Pearl:** Tell the patient beforehand that the bite and face will look worse before surgery: it is planned.
+> **Clinical Pearl:** The bite is meant to look worse before surgery: decompensation unmasks the true skeletal deformity.
 
 ### Comprehensive 15-Mark Structural Monograph
 
@@ -32172,7 +32172,7 @@ Draw in exam: a maxilla on the Le Fort I line with arrows for superior, inferior
 - Fixation at piriform aperture and zygomaticomaxillary buttress (p481).
 
 > [!TIP]
-> **Clinical Pearl:** Seat the condyles passively before fixing the maxilla, or the bite will be wrong when IMF is released.
+> **Clinical Pearl:** Guide the mandible passively into the splint, condyles seated in the fossa, before the maxilla is fixed.
 
 ### Comprehensive 15-Mark Structural Monograph
 

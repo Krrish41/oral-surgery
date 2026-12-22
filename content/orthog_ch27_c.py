@@ -240,7 +240,7 @@ The amount is decided by clinical evaluation and posterior, anterior and lateral
             "Pterygomaxillary dysjunction with a curved osteotome behind the tuberosity (p479).",
             "Fixation at piriform aperture and zygomaticomaxillary buttress (p481).",
         ],
-        "Seat the condyles passively before fixing the maxilla, or the bite will be wrong when IMF is released.",
+        "Guide the mandible passively into the splint, condyles seated in the fossa, before the maxilla is fixed.",
         (
             ["Describe the surgical technique of Le Fort I osteotomy for superior repositioning of the maxilla."],
             ["Pterygomaxillary dysjunction.", "Le Fort I incision and reference points."],

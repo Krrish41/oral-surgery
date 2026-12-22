@@ -105,7 +105,7 @@ def _svg_ivro():
     body = _title("IVRO set back (OMS Reference p464)")
     body += _mandible(0, 10)
     body += _path("M386 68 Q396 150 380 236", _CUT, 3, dash=True)
-    body += _line(300, 108, 250, 108, color="#15803d")
+    body += _line(250, 108, 300, 108, color="#15803d")
     body += _b(462, 70, 168, 44, ["Sigmoid notch to", "angle region"], _RED, 9.5)
     body += _b(462, 128, 168, 44, ["Proximal segment", "lies lateral"], _BLU, 9.5)
     body += _b(462, 186, 168, 44, ["IMF with splint,", "intraosseous wire"], _GRN, 9.5)

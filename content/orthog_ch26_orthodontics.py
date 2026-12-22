@@ -17,7 +17,7 @@ CHAPTERS = [
             "It is called reversed orthodontics: objectives, extraction patterns and mechanics are opposite to conventional treatment (p439).",
             "Presurgical orthodontics takes 3 to 12 months; postsurgical 3 to 6 months (p440).",
         ],
-        "Tell the patient beforehand that the bite and face will look worse before surgery: it is planned.",
+        "The bite is meant to look worse before surgery: decompensation unmasks the true skeletal deformity.",
         (
             ["Discuss the role of presurgical orthodontics in orthognathic surgery."],
             ["Reversed orthodontics.", "Dental decompensation.", "Time estimation in combined treatment."],

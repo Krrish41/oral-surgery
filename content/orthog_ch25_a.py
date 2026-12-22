@@ -132,7 +132,7 @@ Undertake it only after careful patient selection and examination for final faci
             "Bird face deformity is the extreme form of mandibular deficiency (p418).",
             "Lingually inclined lower and protrusive upper incisors in prognathism are nature's dental compensation (p418).",
         ],
-        "Read the profile first: concave points to mandibular excess (or maxillary deficiency), convex to mandibular deficiency.",
+        "Read the profile first: concave points to mandibular excess, convex to mandibular deficiency.",
         (
             ["Describe the facial and dental features of mandibular excess and mandibular deficiency."],
             ["Mandibular prognathism.", "Mandibular retrognathism (micrognathism)."],
