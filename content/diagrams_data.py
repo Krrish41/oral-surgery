@@ -623,3 +623,11 @@ _sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)
 from content.prepros_extras import PREPROS_SCHEMATICS, PREPROS_FLASHCARDS
 _SCHEMATICS.update(PREPROS_SCHEMATICS)
 FLASHCARDS.update(PREPROS_FLASHCARDS)
+
+
+# --- Section 9: Cysts and Tumors (content/cyst_extras.py) ---
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from content.cyst_extras import CYST_SCHEMATICS, CYST_FLASHCARDS
+_SCHEMATICS.update(CYST_SCHEMATICS)
+FLASHCARDS.update(CYST_FLASHCARDS)

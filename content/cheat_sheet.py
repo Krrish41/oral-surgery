@@ -166,3 +166,11 @@ _sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)
 from content.prepros_extras import PREPROS_CHEAT_KEY_POINTS, PREPROS_CHEAT_SECTIONS
 CHAPTERS[0]['key_points'].extend(PREPROS_CHEAT_KEY_POINTS)
 CHAPTERS[0]['sections'].extend(PREPROS_CHEAT_SECTIONS[k] for k in sorted(PREPROS_CHEAT_SECTIONS))
+
+
+# --- Section 9: Cysts and Tumors (content/cyst_extras.py) ---
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from content.cyst_extras import CYST_CHEAT_KEY_POINTS, CYST_CHEAT_SECTIONS
+CHAPTERS[0]['key_points'].extend(CYST_CHEAT_KEY_POINTS)
+CHAPTERS[0]['sections'].extend(CYST_CHEAT_SECTIONS[k] for k in sorted(CYST_CHEAT_SECTIONS))

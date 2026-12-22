@@ -79,33 +79,48 @@
 74. [Sinus Lift, Augmentation with Orthognathic Surgery and Posterior Maxillary Segmental Osteotomy](#prepros_ch36_sinus_lift_orthognathic_augmentation_pmso) - *Preprosthetic Surgery*
 75. [Distraction Osteogenesis for Preprosthetic Purpose and Piezosurgical Ridge Splitting](#prepros_ch36_distraction_osteogenesis_and_ridge_split) - *Preprosthetic Surgery*
 76. [Mental Nerve Transposition and Repositioning of the Inferior Alveolar Nerve](#prepros_ch36_mental_nerve_and_inferior_alveolar_nerve_repositioning) - *Preprosthetic Surgery*
-77. [Etiology, Classification and Pathways of Odontogenic Infection: Abscess versus Cellulitis, Acute and Chronic Forms](#inf_ch42_etiology_classification_pathways_abscess_cellulitis) - *Orofacial Infections*
-78. [Microbiology of Odontogenic Infections and Antibiotic Therapy: Indications, Selection and Choice of Drug](#inf_ch42_microbiology_and_antibiotic_therapy_of_odontogenic_infection) - *Orofacial Infections*
-79. [Spread of Orofacial Infection: Routes, Lymph Nodes, Factors, Barriers and Anatomical Considerations](#inf_ch42_spread_of_orofacial_infection_lymph_nodes_barriers) - *Orofacial Infections*
-80. [Evaluation of the Patient with Orofacial Infection: History, Examination, Clinical Features and Imaging](#inf_ch42_evaluation_of_patient_with_orofacial_infection_imaging) - *Orofacial Infections*
-81. [Principles of Management of Acute Extensive Orofacial Infection: Airway, Admission, Drainage, Hilton's Method and Supportive Care](#inf_ch42_principles_of_management_incision_drainage_hiltons_method) - *Orofacial Infections*
-82. [Fascial Spaces of the Head and Neck: Organization of Cervical Fascia, Grodinsky and Holyoke Spaces and Classification of Spaces](#inf_ch42_fascial_spaces_cervical_fascia_classification) - *Orofacial Infections*
-83. [Primary Maxillary Spaces: Upper Lip, Canine Fossa, Palatal, Buccal and Infratemporal Space Infections](#inf_ch42_primary_maxillary_spaces_lip_canine_palatal_buccal_infratemporal) - *Orofacial Infections*
-84. [Primary Mandibular Spaces: Submental, Submandibular and Sublingual Space Infections](#inf_ch42_primary_mandibular_spaces_submental_submandibular_sublingual) - *Orofacial Infections*
-85. [Secondary Fascial Spaces: Temporal, Parotid, Masticatory and Submasseteric Space Infections](#inf_ch42_secondary_spaces_temporal_parotid_masticatory_submasseteric) - *Orofacial Infections*
-86. [Pterygomandibular, Lateral Pharyngeal, Retropharyngeal and Peritonsillar Spaces: Anatomy, Features and Drainage](#inf_ch42_pterygomandibular_lateral_pharyngeal_retropharyngeal_peritonsillar) - *Orofacial Infections*
-87. [Pericoronitis and Pericoronal Abscess: Definition, Etiology, Clinical Features and Spread](#inf_ch42_pericoronitis_pericoronal_abscess) - *Orofacial Infections*
-88. [Ludwig's Angina: Definition, Etiology, Pathology, Microbiology, Clinical Features, Spread and Fate](#inf_ch42_ludwigs_angina_definition_etiology_microbiology_clinical_features) - *Orofacial Infections*
-89. [Ludwig's Angina: Principles of Treatment, Airway Maintenance, Surgical Decompression, Antibiotics and Protocol](#inf_ch42_ludwigs_angina_principles_of_treatment_airway_drainage_antibiotics) - *Orofacial Infections*
-90. [Life-Threatening Complications: Carotid Sheath, Brain Abscess, Meningitis, Mediastinitis and Cavernous Sinus Thrombophlebitis](#inf_ch42_complications_carotid_sheath_brain_abscess_meningitis_mediastinitis_cavernous_sinus) - *Orofacial Infections*
-91. [Osteomyelitis of the Jaws: Definition, Predisposing Factors, Etiology, Pathogenesis, Blood Supply and Microbiology](#inf_ch43_osteomyelitis_definition_predisposing_pathogenesis_microbiology) - *Orofacial Infections*
-92. [Classification and Staging of Osteomyelitis: Hudson, Vibhagool and Cierny Systems](#inf_ch43_classification_and_staging_of_osteomyelitis) - *Orofacial Infections*
-93. [Acute Pyogenic Osteomyelitis: Microbiology, Etiology and Clinical Features](#inf_ch43_acute_pyogenic_osteomyelitis_etiology_clinical_features) - *Orofacial Infections*
-94. [Chronic Osteomyelitis: Clinical Features, Radiographic Findings and Imaging (CT, Radioisotope, PET)](#inf_ch43_chronic_osteomyelitis_radiographic_findings_and_imaging) - *Orofacial Infections*
-95. [Management of Osteomyelitis: Principles, Conservative Treatment, Antibiotic Regimens and Complications](#inf_ch43_diagnosis_conservative_management_antibiotic_regimens_complications) - *Orofacial Infections*
-96. [Hyperbaric Oxygen Therapy in Osteomyelitis and Osteoradionecrosis: Principle, Protocols, Contraindications and Complications](#inf_ch43_hyperbaric_oxygen_therapy_in_osteomyelitis_and_orn) - *Orofacial Infections*
-97. [Surgical Management of Osteomyelitis: Drainage, Debridement, Decortication, Sequestrectomy, Saucerization, Resection and Reconstruction](#inf_ch43_surgical_management_decortication_sequestrectomy_saucerization_resection) - *Orofacial Infections*
-98. [Infantile Osteomyelitis, Garre's Sclerosing Osteomyelitis and Chronic Sclerosing Osteomyelitis](#inf_ch43_infantile_garres_and_chronic_sclerosing_osteomyelitis) - *Orofacial Infections*
-99. [Actinomycotic Osteomyelitis of the Jaws: Definition, Types, Pathogenesis, Clinical Features, Diagnosis and Management](#inf_ch43_actinomycotic_osteomyelitis_of_the_jaws) - *Orofacial Infections*
-100. [Tuberculous Osteomyelitis of the Jaw Bones: Etiopathogenesis, Clinical Presentation and the Ten-Point Protocol](#inf_ch43_tuberculous_osteomyelitis_of_the_jaw_bones) - *Orofacial Infections*
-101. [Osteoradionecrosis of the Facial Bones: Radiation Effects, Definition, Incidence, Etiopathology, Clinical and Radiological Features](#inf_ch43_osteoradionecrosis_radiation_effects_definition_etiopathology_clinical_features) - *Orofacial Infections*
-102. [Osteoradionecrosis: Treatment, Marx Staging Protocol (Flowchart 43.1) and Prevention (Pre- and Postirradiation Dental Care)](#inf_ch43_osteoradionecrosis_treatment_staging_algorithm_and_prevention) - *Orofacial Infections*
-103. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+77. [Cysts of the Jaws and Soft Tissues: Definition, Classification and Cells of Origin](#cyst_ch37_definition_and_classification_of_cysts) - *Cysts and Tumors*
+78. [Cyst Initiation, Enlargement Theories, Bone Resorption and Regression](#cyst_ch37_initiation_enlargement_bone_resorption_regression) - *Cysts and Tumors*
+79. [Primordial Cyst: Clinical, Radiographic and Histological Features, Recurrence and Bramley's Management](#cyst_ch37_primordial_cyst) - *Cysts and Tumors*
+80. [Dentigerous (Follicular) Cyst: Features, Radiographic Types, Treatment and Prognosis](#cyst_ch37_dentigerous_cyst) - *Cysts and Tumors*
+81. [Lateral Periodontal, Botryoid, Glandular Odontogenic and Gingival Cysts (Adult and Newborn)](#cyst_ch37_lateral_periodontal_botryoid_glandular_gingival_cysts) - *Cysts and Tumors*
+82. [Calcifying Odontogenic Cyst (Gorlin's Cyst): Classification, Ghost Cells and Treatment](#cyst_ch37_calcifying_odontogenic_gorlin_cyst) - *Cysts and Tumors*
+83. [Radicular Cyst, Residual Cyst, Paradental Cyst and Multiple Cysts](#cyst_ch37_radicular_residual_paradental_and_multiple_cysts) - *Cysts and Tumors*
+84. [Nonodontogenic Developmental Cysts: Median Mandibular, Median Palatal, Globulomaxillary, Nasopalatine, Nasolabial and Median Lingual](#cyst_ch37_fissural_nasopalatine_nasolabial_cysts) - *Cysts and Tumors*
+85. [Pseudocysts: Solitary (Traumatic) Bone Cyst and Stafne's Idiopathic Bone Cavity](#cyst_ch37_solitary_bone_cyst_and_stafne_cavity) - *Cysts and Tumors*
+86. [Aneurysmal Bone Cyst: Features, Histology and Treatment Options Including Embolization](#cyst_ch37_aneurysmal_bone_cyst) - *Cysts and Tumors*
+87. [Cysts of the Maxillary Antrum, Mucocele and Ranula](#cyst_ch37_antral_cysts_mucocele_and_ranula) - *Cysts and Tumors*
+88. [Developmental Soft Tissue Cysts: Dermoid, Epidermoid, Branchial, Thyroglossal, Cystic Hygroma, Parasitic and Heterotopic](#cyst_ch37_dermoid_branchial_thyroglossal_hygroma_parasitic) - *Cysts and Tumors*
+89. [Diagnosis of Cysts of the Jaws: Clinical Features, Vitality Tests, Radiography, Aspiration, Biopsy and Assessment](#cyst_ch37_diagnosis_aspiration_biopsy_assessment) - *Cysts and Tumors*
+90. [Marsupialization (Decompression): Principle, Indications, Partsch I, Partsch II (Waldron) and Opening into Nose or Antrum](#cyst_ch37_marsupialization_partsch_and_modifications) - *Cysts and Tumors*
+91. [Enucleation of Cysts: Packing, Primary Closure (Intraoral and Extraoral), Reconstruction, Complications and Follow Up](#cyst_ch37_enucleation_complications_follow_up) - *Cysts and Tumors*
+92. [Etiology, Classification and Pathways of Odontogenic Infection: Abscess versus Cellulitis, Acute and Chronic Forms](#inf_ch42_etiology_classification_pathways_abscess_cellulitis) - *Orofacial Infections*
+93. [Microbiology of Odontogenic Infections and Antibiotic Therapy: Indications, Selection and Choice of Drug](#inf_ch42_microbiology_and_antibiotic_therapy_of_odontogenic_infection) - *Orofacial Infections*
+94. [Spread of Orofacial Infection: Routes, Lymph Nodes, Factors, Barriers and Anatomical Considerations](#inf_ch42_spread_of_orofacial_infection_lymph_nodes_barriers) - *Orofacial Infections*
+95. [Evaluation of the Patient with Orofacial Infection: History, Examination, Clinical Features and Imaging](#inf_ch42_evaluation_of_patient_with_orofacial_infection_imaging) - *Orofacial Infections*
+96. [Principles of Management of Acute Extensive Orofacial Infection: Airway, Admission, Drainage, Hilton's Method and Supportive Care](#inf_ch42_principles_of_management_incision_drainage_hiltons_method) - *Orofacial Infections*
+97. [Fascial Spaces of the Head and Neck: Organization of Cervical Fascia, Grodinsky and Holyoke Spaces and Classification of Spaces](#inf_ch42_fascial_spaces_cervical_fascia_classification) - *Orofacial Infections*
+98. [Primary Maxillary Spaces: Upper Lip, Canine Fossa, Palatal, Buccal and Infratemporal Space Infections](#inf_ch42_primary_maxillary_spaces_lip_canine_palatal_buccal_infratemporal) - *Orofacial Infections*
+99. [Primary Mandibular Spaces: Submental, Submandibular and Sublingual Space Infections](#inf_ch42_primary_mandibular_spaces_submental_submandibular_sublingual) - *Orofacial Infections*
+100. [Secondary Fascial Spaces: Temporal, Parotid, Masticatory and Submasseteric Space Infections](#inf_ch42_secondary_spaces_temporal_parotid_masticatory_submasseteric) - *Orofacial Infections*
+101. [Pterygomandibular, Lateral Pharyngeal, Retropharyngeal and Peritonsillar Spaces: Anatomy, Features and Drainage](#inf_ch42_pterygomandibular_lateral_pharyngeal_retropharyngeal_peritonsillar) - *Orofacial Infections*
+102. [Pericoronitis and Pericoronal Abscess: Definition, Etiology, Clinical Features and Spread](#inf_ch42_pericoronitis_pericoronal_abscess) - *Orofacial Infections*
+103. [Ludwig's Angina: Definition, Etiology, Pathology, Microbiology, Clinical Features, Spread and Fate](#inf_ch42_ludwigs_angina_definition_etiology_microbiology_clinical_features) - *Orofacial Infections*
+104. [Ludwig's Angina: Principles of Treatment, Airway Maintenance, Surgical Decompression, Antibiotics and Protocol](#inf_ch42_ludwigs_angina_principles_of_treatment_airway_drainage_antibiotics) - *Orofacial Infections*
+105. [Life-Threatening Complications: Carotid Sheath, Brain Abscess, Meningitis, Mediastinitis and Cavernous Sinus Thrombophlebitis](#inf_ch42_complications_carotid_sheath_brain_abscess_meningitis_mediastinitis_cavernous_sinus) - *Orofacial Infections*
+106. [Osteomyelitis of the Jaws: Definition, Predisposing Factors, Etiology, Pathogenesis, Blood Supply and Microbiology](#inf_ch43_osteomyelitis_definition_predisposing_pathogenesis_microbiology) - *Orofacial Infections*
+107. [Classification and Staging of Osteomyelitis: Hudson, Vibhagool and Cierny Systems](#inf_ch43_classification_and_staging_of_osteomyelitis) - *Orofacial Infections*
+108. [Acute Pyogenic Osteomyelitis: Microbiology, Etiology and Clinical Features](#inf_ch43_acute_pyogenic_osteomyelitis_etiology_clinical_features) - *Orofacial Infections*
+109. [Chronic Osteomyelitis: Clinical Features, Radiographic Findings and Imaging (CT, Radioisotope, PET)](#inf_ch43_chronic_osteomyelitis_radiographic_findings_and_imaging) - *Orofacial Infections*
+110. [Management of Osteomyelitis: Principles, Conservative Treatment, Antibiotic Regimens and Complications](#inf_ch43_diagnosis_conservative_management_antibiotic_regimens_complications) - *Orofacial Infections*
+111. [Hyperbaric Oxygen Therapy in Osteomyelitis and Osteoradionecrosis: Principle, Protocols, Contraindications and Complications](#inf_ch43_hyperbaric_oxygen_therapy_in_osteomyelitis_and_orn) - *Orofacial Infections*
+112. [Surgical Management of Osteomyelitis: Drainage, Debridement, Decortication, Sequestrectomy, Saucerization, Resection and Reconstruction](#inf_ch43_surgical_management_decortication_sequestrectomy_saucerization_resection) - *Orofacial Infections*
+113. [Infantile Osteomyelitis, Garre's Sclerosing Osteomyelitis and Chronic Sclerosing Osteomyelitis](#inf_ch43_infantile_garres_and_chronic_sclerosing_osteomyelitis) - *Orofacial Infections*
+114. [Actinomycotic Osteomyelitis of the Jaws: Definition, Types, Pathogenesis, Clinical Features, Diagnosis and Management](#inf_ch43_actinomycotic_osteomyelitis_of_the_jaws) - *Orofacial Infections*
+115. [Tuberculous Osteomyelitis of the Jaw Bones: Etiopathogenesis, Clinical Presentation and the Ten-Point Protocol](#inf_ch43_tuberculous_osteomyelitis_of_the_jaw_bones) - *Orofacial Infections*
+116. [Osteoradionecrosis of the Facial Bones: Radiation Effects, Definition, Incidence, Etiopathology, Clinical and Radiological Features](#inf_ch43_osteoradionecrosis_radiation_effects_definition_etiopathology_clinical_features) - *Orofacial Infections*
+117. [Osteoradionecrosis: Treatment, Marx Staging Protocol (Flowchart 43.1) and Prevention (Pre- and Postirradiation Dental Care)](#inf_ch43_osteoradionecrosis_treatment_staging_algorithm_and_prevention) - *Orofacial Infections*
+118. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -14120,6 +14135,2023 @@ Draw in exam: the buccal cortex with mental foramen, the window below it and the
 
 ---
 
+<a id='cyst_ch37_definition_and_classification_of_cysts'></a>
+## Cysts of the Jaws and Soft Tissues: Definition, Classification and Cells of Origin
+**Category:** Cysts and Tumors | **Standard:** 15-Mark Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- A cyst is a pathologic cavity or sac in hard or soft tissue that may contain fluid, semifluid, semisolid or gas and is not always lined by epithelium (OMS Reference, p657).
+- Epithelium-lined cysts are true cysts; those without epithelial lining are pseudocysts; pus appears only after secondary infection (p657).
+- Classification follows a modification of Shear (1983); WHO 2005 moved the odontogenic keratocyst (KCOT) and calcifying odontogenic cyst (CCOT) to tumors (p657).
+- Cysts are commoner in the jaws than in any other bone because of the numerous rests of odontogenic epithelium left after tooth formation (p657).
+- Cells of origin: bud/cap stage epithelium (primordial), reduced enamel epithelium (dentigerous), rests of Serres (keratocyst), rests of Malassez (lateral periodontal) (p659).
+
+> [!TIP]
+> **Clinical Pearl:** Fix the two divisions first: intraosseous versus soft tissue, then epithelial (odontogenic developmental or inflammatory, and fissural) versus nonepithelial; every named cyst has one home.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Define a cyst. Classify cysts of the jaws, oral and facial soft tissues.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Classification of odontogenic cysts.
+2. **[Predicted]** Cells of origin of odontogenic cysts.
+3. **[Predicted]** True cyst versus pseudocyst.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Define a cyst.
+2. **[Predicted]** Which cysts did WHO 2005 reclassify as tumors?
+3. **[Predicted]** Name the nonepithelial cysts.
+
+
+#### 2. Definition
+
+(`OMS Reference` [p657])
+
+> "A cyst is a pathologic cavity or sac within the hard or soft tissues that may contain fluid, semifluid/semisolid or gas and not always lined by epithelium (It may be lined by epithelium, fibrous tissue or occasionally even by neoplastic tissue.)." (`OMS Reference` [p657])
+
+It is a space occupying lesion with an outer wall of definite fibrous connective tissue around a central cavity, the **cyst lumen**; on the inner aspect there is an epithelial lining, most commonly **stratified squamous.**
+
+- Cysts with epithelial lining are **true cysts**; those without are **pseudocysts.**
+- Cyst fluid is secreted by the lining cells or derived from surrounding tissue fluid.
+- Cysts do not initially contain pus; pus develops after secondary infection.
+- They may arise in any soft or hard orofacial tissue; odontogenic cysts are centrally located in the jaw bone.
+
+
+#### 3. Classification (Flowchart 37.1 and Table 37.1)
+
+(`OMS Reference` [p657-p658])
+
+Classifications since the late 19th century were clinical and radiologic; this one is a slight modification of **Shear (1983).**
+
+**Intraosseous cysts**
+
+- **Epithelial, odontogenic, developmental:** primordial; dentigerous (follicular); lateral periodontal (lateral botryoid odontogenic); calcifying odontogenic (Gorlin).
+- **Epithelial, odontogenic, inflammatory:** radicular (apical/lateral periodontal); residual.
+- **Epithelial, nonodontogenic, fissural:** median mandibular; median palatal; globulomaxillary.
+- **Incisive canal** (nasopalatine duct or median anterior maxillary) cyst.
+- **Nonepithelial (pseudocysts):** solitary (traumatic) bone cyst; Stafne's bone cavity; aneurysmal bone cyst.
+- **Cysts of the maxillary antrum:** surgical ciliated cyst of maxilla; benign mucosal cyst of the antrum.
+
+**Soft tissue cysts**
+
+- **Odontogenic:** gingival cysts (adult, newborn).
+- **Nonodontogenic:** anterior median lingual; nasolabial (nasoalveolar).
+- **Retention (salivary):** mucocele; ranula.
+- **Developmental/congenital:** dermoid and epidermoid; lymphoepithelial (cervical/intraoral); thyroglossal duct; cystic hygroma.
+- **Parasitic:** hydatid; cysticercosis.
+- **Heterotopic:** oral cysts with gastric or intestinal epithelium.
+
+
+#### 4. Newer Classification of Odontogenic Cysts (Table 37.2)
+
+(`OMS Reference` [p657-p658])
+
+**WHO 2005** reclassified the odontogenic keratocyst as **keratocystic odontogenic tumor** (discussed with benign tumors) and the calcifying odontogenic cyst (ghost cyst, Gorlin's cyst) as **calcifying cystic odontogenic tumor (CCOT).**
+
+| Group | Members |
+|---|---|
+| Inflammatory | Radicular (apical, periapical, lateral apical); residual; paradental |
+| Developmental | Dentigerous; lateral periodontal (botryoid, gingival cyst of adult, glandular odontogenic); orthokeratinized odontogenic; gingival cyst of newborn |
+| Neoplastic | Keratocystic odontogenic tumor; calcifying cystic odontogenic tumor |
+
+
+#### 5. Cells of Origin (Table 37.3)
+
+(`OMS Reference` [p658-p659])
+
+Tissues with potential to form a cyst: tooth germ (enamel organ); dental lamina and its remnants; extensions of basal cells from oral epithelium; reduced enamel epithelium; cell rests of Malassez.
+
+| Source | Cyst |
+|---|---|
+| Bud/cap stage odontogenic epithelium | No tooth development: **primordial cyst** |
+| Reduced enamel epithelium | After crown formation: **dentigerous cyst** |
+| Remnant of dental lamina (rests of Serres) | **Odontogenic keratocyst** |
+| Hertwig's root sheath (rests of Malassez) | After root formation: **lateral periodontal cyst** |
+
+
+#### 6. Points to Remember (textbook list)
+
+(`OMS Reference` [p690])
+
+Cyst formation; classification of orofacial cysts; theories of initiation, enlargement, bone resorption and regression; intraosseous cysts; soft tissue cysts; general principles of treatment; complications of cyst surgery.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the classification tree of cysts: intraosseous (epithelial odontogenic developmental and inflammatory, fissural, nonepithelial, antral) and soft tissue. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### True Cyst versus Pseudocyst
+
+| Feature | True cyst | Pseudocyst |
+| --- | --- | --- |
+| Lining | Epithelium | No epithelium |
+| Examples | Radicular, dentigerous, fissural | Solitary bone cyst, Stafne cavity, aneurysmal bone cyst |
+| Source | OMS Reference [p657-p658] |  |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the classification tree of cysts: intraosseous (epithelial odontogenic developmental and inflammatory, fissural, nonepithelial, antral) and soft tissue.
+
+
+### High-Yield Viva Voce Pearls
+- Define a cyst. (Answer: A pathologic cavity or sac in hard or soft tissue containing fluid, semifluid or gas, not always lined by epithelium. [p657])
+- What is the cyst lumen? (Answer: The central cavity surrounded by the fibrous wall. [p657])
+- Commonest lining? (Answer: Stratified squamous epithelium. [p657])
+- What is a pseudocyst? (Answer: A cyst without epithelial lining. [p657])
+- When does a cyst contain pus? (Answer: After secondary infection. [p657])
+- Why are cysts commoner in jaws? (Answer: Numerous rests of odontogenic epithelium remain after tooth formation. [p657])
+- On whose classification is this based? (Answer: Shear 1983, slightly modified. [p657])
+- What did WHO 2005 rename the keratocyst? (Answer: Keratocystic odontogenic tumor. [p657])
+- Name the inflammatory odontogenic cysts. (Answer: Radicular, residual, paradental. [p658])
+- Name the fissural cysts. (Answer: Median mandibular, median palatal, globulomaxillary. [p658])
+- Origin of dentigerous cyst? (Answer: Reduced enamel epithelium. [p659])
+- Origin of primordial cyst? (Answer: Odontogenic epithelium at bud or cap stage, before tooth formation. [p659])
+- What are rests of Malassez derived from? (Answer: Hertwig's root sheath. [p659])
+
+
+---
+
+<a id='cyst_ch37_initiation_enlargement_bone_resorption_regression'></a>
+## Cyst Initiation, Enlargement Theories, Bone Resorption and Regression
+**Category:** Cysts and Tumors | **Standard:** 15-Mark Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Two phases: initiation (epithelial proliferation and small cavity) and enlargement or expansion (OMS Reference, p657).
+- Hydrostatic pressure in the lumen is about 70 cm of water, higher than capillary pressure; bone resorption by PGE2 and PGE3 (p659).
+- Harris (1974) first postulated cyst expansion theory; theories: mural growth, osmotic pressure, bone resorption, accumulation (p659).
+- Volume rises by secretion, transudation and exudation, and hyperosmolarity (Toller); the wall acts as a semipermeable membrane (p659-p660).
+- Thinned cortex gives egg shell crackling, then fluctuation; perforation gives a salty taste; regression follows removal of the stimulus or marsupialization (p660).
+
+> [!TIP]
+> **Clinical Pearl:** A cyst grows like an osmometer in a rigid box: protein breakdown raises osmolarity, water follows, pressure and prostaglandins resorb bone.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the pathogenesis of cyst formation and the theories of cyst enlargement.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Theories of cyst expansion.
+2. **[Predicted]** Role of osmosis in cyst enlargement.
+3. **[Predicted]** Egg shell crackling.
+4. **[Predicted]** Cyst regression.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Hydrostatic pressure inside a cyst?
+2. **[Predicted]** Which prostaglandins resorb bone?
+3. **[Predicted]** Who postulated cyst expansion theory?
+
+
+#### 2. Cyst Initiation and Formation
+
+(`OMS Reference` [p657-p659])
+
+**Phases:** (1) **cyst initiation:** proliferation of epithelial lining and a small cavity; (2) **enlargement or expansion.**
+
+The stimulus for initiation is unknown except in **inflammatory odontogenic cysts**, where infection precipitates it; in others some individuals may be predisposed to form cysts from developing odontogenic epithelium. Initiation differs for each cyst group but enlargement is probably similar for all epithelial lined cysts; little is known about bone cysts.
+
+**Formation:** the cavity becomes lined by stratified squamous epithelium; blood supply is rich peripherally and central cells lack nutrition, so they **desquamate into the centre**, producing fluid of increased osmolarity surrounded by epithelium.
+
+
+#### 3. Sequence and Theories of Enlargement
+
+(`OMS Reference` [p659])
+
+Proliferation of lining and fibrous capsule with central degeneration and liquefaction; fluid accumulation with raised **hydrostatic luminal pressure (about 70 cm of water, higher than the capillary bed)**; expansion; **osteoclastic bone resorption with release of PGE2 and PGE3.**
+
+**Harris (1974)** first postulated the theory of expansion.
+
+| Theory | Mechanism |
+|---|---|
+| Mural growth | Epithelial division raises mural pressure: (1) peripheral cell division, (2) accumulated contents |
+| Osmotic pressure | Keratin and protein accumulate intraluminally, raising osmotic pressure and fluid inflow. Hydrostatic pressure from (1) secretion, (2) transudation and exudation, (3) raised osmolarity |
+| Bone resorption | Peripheral release of bone resorption factors (BRFs) from the lining |
+| Accumulation | Contents accumulating in the lumen |
+
+**Mechanisms forwarded:** increase in volume of contents; increase in surface area of the sac (epithelial proliferation); resorption of surrounding bone and at times displacement of soft tissues. The periosteum lays down new subperiosteal bone.
+
+
+#### 4. Increase in Volume of Contents
+
+(`OMS Reference` [p659-p660])
+
+- **Secretion:** mucus secreting lining accumulates mucus.
+- **Transudation and exudation:** in inflammatory or infected cysts, capsule cells release cofactors; lymphocytes release lymphokine **osteoclast activating factor (OAF)** and monocytes release **interleukin-1**, which stimulates fibroblasts to release prostaglandins. Desquamated cells autolyse into many small molecules, raising osmolarity (**Toller**).
+- **Hyperosmolarity:** raises internal hydrostatic pressure, attracts external fluid and retains fluid.
+- Osmotic difference from serum relates to proteins: **globulins, albumin, fibrinogen and fibrin degradation products.**
+- **Hydrostatic pressure** draws in more fluid because the wall is a **semipermeable membrane**; depends on lining type, permeability and autolysis products; transmitted to adjacent bone. Acute inflammation makes capillaries highly permeable (protein rich exudate).
+- The semipermeable membrane governs access and prevents escape; Toller showed large molecules cannot escape for lack of lymphatic access.
+
+
+#### 5. Epithelial Proliferation and Bone Resorption
+
+(`OMS Reference` [p660])
+
+**Mural growth** by peripheral cell division or accumulation of contents:
+
+- Multicentric growth by local groups of cells, as in **keratocysts.**
+- **Collagenase activity** in primordial and radicular cysts (increased collagenolysis).
+- High mitotic value of some linings (keratocysts).
+- Low grade infection stimulates rests of Malassez to proliferate into **arcades**; layer number depends on cell viability, maturation and desquamation.
+
+**Bone resorption:** capsule releases factors stimulating osteoclasts, for example **prostanoids PGE2 and PGI2 and certain leukotrienes**; size differences may reflect their quantity. Raised pressure is transmitted to bone. Thinned cortex develops microcracks giving **egg shell crackling**; later the cortex resorbs, the lining lies under mucosa giving **fluctuation**; perforation lets fluid escape with a **salty taste.**
+
+
+#### 6. Cyst Regression
+
+(`OMS Reference` [p660])
+
+Any process leading to involution of the epithelium (extraction of the necrotic tooth, conversion of the lining to oral mucosa, reduction of intracystic pressure as in **marsupialization**) may let the capsule regress and the cavity fill with bone or scar.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a cyst in bone showing lining, semipermeable wall, lumen with protein, water inflow, pressure arrows and osteoclasts resorbing cortex. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Theories of Cyst Expansion
+
+| Theory | Driving force |
+| --- | --- |
+| Mural growth | Epithelial proliferation |
+| Osmotic pressure | Intraluminal protein and fluid inflow |
+| Bone resorption | Factors released by lining |
+| Accumulation | Contents collecting in lumen |
+| Source | OMS Reference [p659] |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a cyst in bone showing lining, semipermeable wall, lumen with protein, water inflow, pressure arrows and osteoclasts resorbing cortex.
+
+
+### High-Yield Viva Voce Pearls
+- Name the two phases of cyst development. (Answer: Initiation and enlargement. [p657])
+- Known stimulus for initiation? (Answer: Infection, in inflammatory odontogenic cysts. [p658])
+- Why do central cells desquamate? (Answer: They lack nutrition away from the peripheral blood supply. [p659])
+- Hydrostatic pressure in a cyst? (Answer: About 70 cm of water. [p659])
+- Prostaglandins in bone resorption? (Answer: PGE2, PGE3 and PGI2, with certain leukotrienes. [p659-p660])
+- Who first postulated expansion theory? (Answer: Harris, 1974. [p659])
+- Who studied osmolarity of cyst fluid? (Answer: Toller. [p659])
+- What is OAF? (Answer: Osteoclast activating factor released by lymphocytes. [p659])
+- Which proteins raise osmotic pressure? (Answer: Globulins, albumin, fibrinogen, fibrin degradation products. [p660])
+- Why can large molecules not escape? (Answer: No lymphatic access. [p660])
+- Cause of egg shell crackling? (Answer: Microcracks in a thinned cortex. [p660])
+- Cause of salty taste? (Answer: Cyst fluid escaping into the mouth. [p660])
+- Name a process causing regression. (Answer: Extraction of necrotic tooth or marsupialization. [p660])
+
+
+---
+
+<a id='cyst_ch37_primordial_cyst'></a>
+## Primordial Cyst: Clinical, Radiographic and Histological Features, Recurrence and Bramley's Management
+**Category:** Cysts and Tumors | **Standard:** 15-Mark Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- Robinson (1945) popularized the term: a cyst from primordial odontogenic epithelium before calcified structures form, found in place of a tooth (OMS Reference, p660).
+- About 5-10% of odontogenic cysts; 2nd to 4th decades; mandible, half at the angle extending into ramus and body (p661).
+- Aspirate is thick, granular, yellowish; lining is regular keratinized stratified squamous, 5-8 cells, no rete pegs, picket fence or tombstone basal cells (p661).
+- Recurrence 5-62%, mostly in the first 5 years (Pindborg and Hansen 1963): multiplicity, satellite cysts, fragile lining (p661).
+- Marsupialization is wrong in principle; follow Bramley: enucleation, marginal excision or resection according to size and outline (p661-p662).
+
+> [!TIP]
+> **Clinical Pearl:** A tooth missing from the normal series with an otherwise silent, anteroposteriorly spreading mandibular radiolucency should suggest a primordial cyst.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the primordial cyst under incidence, clinical features, radiology, histopathology, recurrence and treatment.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Primordial cyst.
+2. **[Predicted]** Reasons for recurrence of primordial cyst.
+3. **[Predicted]** Bramley's management of primordial cysts.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Who popularized the term primordial cyst?
+2. **[Predicted]** Why is marsupialization not used?
+3. **[Predicted]** Recurrence rate?
+
+
+#### 2. Definition, Incidence and Site
+
+(`OMS Reference` [p660-p661]; Fig. 37.1)
+
+**Robinson (1945)** first popularized the term for cysts arising from primordial odontogenic epithelium (dental lamina or its remnants, odontogenic basal cell hamartias or enamel organ) **before formation of calcified structures**, so it is found **in place of a tooth** (normal or supernumerary).
+
+- **Incidence:** about **5 to 10%** of odontogenic cysts; 2nd, 3rd and 4th decades, any age possible; slight male predilection.
+- **Site:** mandible much more than maxilla; about **one half involve the angle** with extension into ramus and body; anywhere including midline, mostly posterior to the first premolars.
+
+
+#### 3. Clinical and Radiological Features
+
+(`OMS Reference` [p661])
+
+- Small cysts are found on radiographs; patients are **remarkably symptom free** even with the whole ramus involved, because it first extends in the medullary cavity and expansion is late.
+- Displacement of teeth; dull or hollow percussion note; **a single missing tooth** should raise suspicion; adjoining teeth vital.
+- **Buccal expansion common; lingual and palatal rare.** Large mandibular cysts deflect the neurovascular bundle; acute infection causes neuropraxia with labial paresthesia or anesthesia, which recovers when tension is relieved.
+
+**Radiology:** usually **unilocular**, sometimes scalloped (apparently multilocular); hyperostotic borders; tooth usually missing; adjacent teeth displaced or diverged; maxillary cysts smaller. Periapically on vital teeth it mimics a radicular cyst; it may impede eruption and simulate a dentigerous cyst.
+
+
+#### 4. Pathogenesis, Aspirate and Histopathology
+
+(`OMS Reference` [p661])
+
+Developmental anomaly from odontogenic epithelium: dental lamina or its remnant; basal cells from overlying oral mucosa; enamel organ by degeneration of stellate reticulum.
+
+**Aspirate:** thick, granular, yellowish material.
+
+**Histology:** thin wall lined by **regular keratinized stratified squamous epithelium, usually 5 to 8 cells thick, without rete pegs**; basal cells in **picket fence** or **tombstone** pattern; lining separates easily from connective tissue; capsule thin, usually free of inflammation, may contain dental lamina-like strands, cell nests and **daughter cysts.**
+
+
+#### 5. Recurrence
+
+(`OMS Reference` [p661])
+
+Pronounced tendency to recur, first reported by **Pindborg and Hansen (1963)**: **5 to 62%**, mostly within **5 years.** Reasons: tendency to multiplicity; satellite cysts; very thin fragile lining, portions of which may be left behind.
+
+
+#### 6. Treatment (Bramley 1971, 1974)
+
+(`OMS Reference` [p661-p662])
+
+Base treatment on clinical assessment, diagnosis and aspirate tests. **Marsupialization is incorrect in principle.**
+
+| Lesion | Management |
+|---|---|
+| Small single, regular spherical | Enucleation, intraoral if access good |
+| Larger or less accessible, regular | Extraoral enucleation (intraoral would be blind); remove all fragments |
+| Unilocular with scalloped/loculated margin; small multilocular | **Marginal excision** keeping posterior and inferior borders; excise adherent mucosa or muscle too; primary closure, secondary healing, or fill with hydroxyapatite, autogenous or allogenous bone |
+| Large multilocular with or without perforation | **Resection** with primary or secondary reconstruction: stainless steel, vitallium or titanium plates, mesh; iliac crest, costochondral or allogenous grafts |
+
+Assess each case individually and review over a long follow up.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a mandible with a cyst at the angle where the third molar is missing, and the lining with palisaded basal cells. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Primordial versus Dentigerous Cyst
+
+| Feature | Primordial | Dentigerous |
+| --- | --- | --- |
+| Tooth | In place of a missing tooth | Encloses crown of unerupted tooth |
+| Lining | Keratinized, 5-8 cells | Nonkeratinized, 2-3 cells |
+| Aspirate | Thick granular yellowish | Clear yellowish, cholesterol |
+| Recurrence | 5-62% | Only if epithelium remains |
+| Source | OMS Reference [p661-p664] |  |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a mandible with a cyst at the angle where the third molar is missing, and the lining with palisaded basal cells.
+
+
+### High-Yield Viva Voce Pearls
+- Who popularized the term primordial cyst? (Answer: Robinson, 1945. [p660])
+- From what does it arise? (Answer: Primordial odontogenic epithelium before calcified tissue forms. [p660])
+- Incidence? (Answer: 5 to 10% of odontogenic cysts. [p661])
+- Commonest site? (Answer: Mandibular angle and ramus. [p661])
+- Why symptom free for long? (Answer: It extends first in the medullary cavity; expansion is late. [p661])
+- Which expansion is rare? (Answer: Lingual and palatal. [p661])
+- Percussion note over it? (Answer: Dull or hollow. [p661])
+- Aspirate? (Answer: Thick granular yellowish material. [p661])
+- Lining thickness? (Answer: 5 to 8 cell layers, no rete pegs. [p661])
+- Basal cell pattern? (Answer: Picket fence or tombstone. [p661])
+- Recurrence rate and timing? (Answer: 5 to 62%, mostly in first 5 years. [p661])
+- Why is marsupialization wrong? (Answer: High recurrence tendency. [p661])
+- Treatment of small multilocular lesions? (Answer: Marginal excision keeping posterior and inferior borders. [p662])
+
+
+---
+
+<a id='cyst_ch37_dentigerous_cyst'></a>
+## Dentigerous (Follicular) Cyst: Features, Radiographic Types, Treatment and Prognosis
+**Category:** Cysts and Tumors | **Standard:** 15-Mark Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Enlargement of the follicular space of an impacted or unerupted crown, enclosing it at the cementoenamel junction; Paget (1863) coined the term (OMS Reference, p662).
+- Commonest developmental odontogenic cyst, about 20% of epithelium lined jaw cysts; 1st to 3rd decades; lower third molar first (p662).
+- Radiology: unilocular radiolucency around a crown with sclerotic margin; circumferential, lateral and central types; higher tendency to root resorption (p662-p663).
+- Pericoronal width over 3-4 mm is considered a cyst; aspirate clear yellow fluid with cholesterol crystals; lining 2-3 layers of nonkeratinized reduced enamel epithelium (p663).
+- Treatment: marsupialization (children) or enucleation with the tooth (adults); neoplastic potential: ameloblastoma, squamous cell and mucoepidermoid carcinoma (p664).
+
+> [!TIP]
+> **Clinical Pearl:** The cyst is attached at the cementoenamel junction: that single point separates a dentigerous cyst from a radiolucency that merely overlaps a crown.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Define dentigerous cyst. Describe its clinical and radiographic features, pathogenesis, histology and management.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Radiographic types of dentigerous cyst.
+2. **[Predicted]** Marsupialization in a child with dentigerous cyst.
+3. **[Predicted]** Complications and neoplastic potential of dentigerous cyst.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Who coined the term?
+2. **[Predicted]** Commonest teeth involved?
+3. **[Predicted]** When is a follicle considered cystic?
+
+
+#### 2. Definition, Incidence and Site
+
+(`OMS Reference` [p662])
+
+> "A dentigerous cyst is one that results because of the enlargement of the follicular space of the whole or part of the crown of an impacted or unerupted tooth and it encloses the crown of an unerupted/impacted tooth at the cementoenamel junction." (`OMS Reference` [p662])
+
+**Paget (1863)** coined the term. Teeth of the adult dentition or occasionally supernumeraries.
+
+- **Incidence:** more common than primordial, less than apical cysts (second commonest cyst); commonest developmental odontogenic cyst, about **20%** of epithelium lined jaw cysts. **1st to 3rd decades**; equal sexes (some slight male), whites more than blacks.
+- **Site:** mandible more than maxilla. In descending order: **lower third molars, upper cuspids, upper third molars, lower bicuspids**; also mandibular second premolars. Rarely deciduous; occasionally supernumerary teeth or odontomas.
+
+
+#### 3. Clinical Features
+
+(`OMS Reference` [p662])
+
+- May grow large: **facial asymmetry** or **ill fitting dentures** bring the patient; pain if infected.
+- A tooth is missing (unless a supernumerary is the cause); adjacent teeth may fail to erupt, tilt or be out of line.
+- Smooth, hard, painless prominence; then thinned bone can be indented; then fragmented shell gives **egg shell crackling** (also in other large odontogenic cysts); later **fluctuation.**
+
+
+#### 4. Radiological Features
+
+(`OMS Reference` [p662-p663]; Figs 37.2 to 37.5)
+
+Unilocular radiolucency around the crown of an unerupted or impacted tooth; multilocular effect if irregular with persisting trabeculae; **well defined sclerotic margin** (poorly defined if infected). The tooth may be pushed away: lower third molar to inferior border or ramus; upper canine or incisor into the sinus, nasal floor or orbital floor. **Higher tendency to resorb adjacent roots** than other jaw cysts.
+
+**Three patterns of follicular expansion:** (1) **circumferential**, (2) **lateral**, (3) **central or coronal.**
+
+
+#### 5. Pathogenesis, Aspirate and Histology
+
+(`OMS Reference` [p663-p664])
+
+Fluid accumulates between reduced enamel epithelium or within the enamel organ after complete odontogenesis. **A pericoronal width of more than 3 to 4 mm is considered a cyst.** Another view: early degeneration of stellate reticulum, likely with enamel hypoplasia.
+
+**Aspirate:** clear yellowish fluid, possibly with cholesterol crystals; purulent if infected.
+
+**Histology:** noninflamed: loose fibrous wall with much glycosaminoglycan ground substance and inactive odontogenic rests; mural thickenings may show ameloblastic change. Lining of reduced enamel epithelium, **2 to 3 layers** of flat or nonkeratinizing cuboidal cells, attached at the cementoenamel junction; rarely keratin by metaplasia; sebaceous, mucous or ciliated cells (metaplasia), hyaline bodies, cholesterol clefts, discontinuities with inflammation. A small cyst is hard to distinguish microscopically from a follicle; exclude keratocyst or ameloblastoma.
+
+
+#### 6. Treatment, Behaviour and Prognosis
+
+(`OMS Reference` [p664])
+
+Intraoral or extraoral approach according to size, access and whether the tooth is to be saved.
+
+- **Marsupialization (Partsch surgery):** children with very large cysts where teeth are to be kept; the tooth may erupt or be brought into occlusion orthodontically.
+- **Enucleation** with the involved tooth in adults (low eruption potential).
+- **Salvage in children:** separate lining from the neck with a scalpel when root formation is complete (low risk of dislodgement).
+
+**Behaviour:** ameloblastomas are widely believed to arise in dentigerous cysts ("preameloblastic"); recurrence if epithelium remains. **Neoplastic potential:** ameloblastoma, squamous cell carcinoma, mucoepidermoid carcinoma.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: circumferential, lateral and central dentigerous cysts around a mandibular third molar with attachment at the cementoenamel junction. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Management by Age
+
+| Feature | Child | Adult |
+| --- | --- | --- |
+| Usual procedure | Marsupialization or lining separation | Enucleation with tooth |
+| Aim | Allow eruption | Remove lesion and tooth |
+| Source | OMS Reference [p664] |  |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** circumferential, lateral and central dentigerous cysts around a mandibular third molar with attachment at the cementoenamel junction.
+
+
+### High-Yield Viva Voce Pearls
+- Define dentigerous cyst. (Answer: Cyst from enlargement of the follicular space of an unerupted or impacted crown, enclosing it at the cementoenamel junction. [p662])
+- Who coined the term? (Answer: Paget, 1863. [p662])
+- Share of jaw epithelial cysts? (Answer: About 20%. [p662])
+- Commonest teeth? (Answer: Lower third molar, upper canine, upper third molar, lower premolar. [p662])
+- Peak decades? (Answer: 1st to 3rd. [p662])
+- What is egg shell crackling? (Answer: Sound and sensation of a fragmented thin bony shell on palpation. [p662])
+- Three radiographic types? (Answer: Circumferential, lateral, central (coronal). [p663])
+- Root resorption tendency? (Answer: Higher than in other jaw cysts. [p663])
+- Follicular width indicating cyst? (Answer: More than 3 to 4 mm. [p663])
+- Aspirate? (Answer: Clear yellowish fluid with cholesterol crystals. [p663])
+- Lining? (Answer: 2 to 3 layers of nonkeratinized reduced enamel epithelium. [p663])
+- Eponym for marsupialization? (Answer: Partsch surgery. [p664])
+- Tumors that may arise? (Answer: Ameloblastoma, squamous cell and mucoepidermoid carcinoma. [p664])
+
+
+---
+
+<a id='cyst_ch37_lateral_periodontal_botryoid_glandular_gingival_cysts'></a>
+## Lateral Periodontal, Botryoid, Glandular Odontogenic and Gingival Cysts (Adult and Newborn)
+**Category:** Cysts and Tumors | **Standard:** 15-Mark Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Lateral periodontal cyst lies lateral to roots of vital teeth, inflammatory and collateral primordial causes excluded; 0.7% of oral cysts (OMS Reference, p664).
+- Botryoid odontogenic cyst (Weathers and Waldron 1973): grape-like multicompartment variant, cuspid-premolar mandible (p665).
+- Glandular odontogenic cyst: middle aged and older, anterior mandible, multilocular over 1 cm, duct-like structures, 30% recurrence (p665).
+- Gingival cyst of adult: 0.5% of oral cysts, 5th-6th decade, mandibular canine-premolar attached gingiva; excision curative (p677).
+- Gingival cysts of newborn: Bohn's nodules (ridges) and Epstein's pearls (midpalatine raphe); no treatment (p677-p678).
+
+> [!TIP]
+> **Clinical Pearl:** All of these sit beside vital teeth; the aggressive one is the glandular odontogenic cyst, the harmless one the newborn gingival cyst that bursts on its own.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the lateral periodontal cyst and its variants.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Lateral periodontal cyst.
+2. **[Predicted]** Botryoid odontogenic cyst.
+3. **[Predicted]** Glandular odontogenic cyst.
+4. **[Predicted]** Gingival cysts of adults.
+5. **[Predicted]** Bohn's nodules and Epstein's pearls.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Are teeth vital in a lateral periodontal cyst?
+2. **[Predicted]** Why botryoid?
+3. **[Predicted]** Recurrence of glandular odontogenic cyst?
+
+
+#### 2. Lateral Periodontal Cyst
+
+(`OMS Reference` [p664-p665])
+
+> "Lateral periodontal cysts are found lateral to the roots of one or two vital teeth, and in which an inflammatory etiology or a collateral primordial cyst has been excluded on clinical and histological evidence." (`OMS Reference` [p664])
+
+- **Incidence:** chiefly adults, rare; **0.7% of oral cysts.**
+- **Site:** mandible more than maxilla; mandibular canine, premolar and third molar roots, then anterior maxilla.
+- **Clinical:** usually silent, found radiographically; teeth vital; gingival swelling buccally or lingually (differentiate from gingival cyst). Lingual type at the lower third molar is commoner and if infected can spread severely into the submandibular space.
+- **Radiology:** well defined round or ovoid radiolucency with sclerotic margin, lamina dura destroyed, mostly **under 1 cm**, between cervical margin and apex; at third molar roots in the bifurcation or distal.
+- **Origin:** reduced enamel epithelium, remnants of dental lamina or rests of Malassez.
+- **Aspirate:** serous caseous.
+- **Histology:** nonkeratinized stratified squamous lining with localized plaques; wall may be inflamed.
+- **Treatment:** enucleation, keeping the tooth; recurrence rare if ever.
+
+
+#### 3. Botryoid Odontogenic Cyst
+
+(`OMS Reference` [p665])
+
+Recognized by **Weathers and Waldron (1973)**, from odontogenic rests; probably a **variant of the lateral periodontal cyst.** The largest lesion looked like a **bunch of grapes.** Mandibular canine-premolar region; polycystic radiograph.
+
+**Microscopy:** multiple compartments with very thin septa; lining **1 to 2 cells** of nonkeratinizing squamous epithelium with plaque-like clear cell buds, which may form microcysts. **Behaviour:** the lateral periodontal cyst does not tend to recur (as printed).
+
+
+#### 4. Glandular Odontogenic Cyst
+
+(`OMS Reference` [p665])
+
+Not all experts accept it as a variant of the lateral periodontal cyst because it behaves much more aggressively; few cases reported.
+
+- Middle aged and older, equal sexes; anterior mandible, sometimes maxillary anteriors; may be large.
+- **Radiology:** multilocular, well circumscribed, usually **over 1 cm.**
+- **Histology:** nonkeratinizing epithelium of varying thickness with focal thickenings, superficial ciliated cuboidal cells, mucous and clear cells forming intraepithelial **duct-like or gland-like structures** (hence the name).
+- **Treatment:** enucleation; **recurrence 30%**; some recommend en bloc resection. Transformation to central mucoepidermoid carcinoma reported.
+
+
+#### 5. Gingival Cyst of the Adult
+
+(`OMS Reference` [p677])
+
+- **Etiology:** dental lamina remnants (rests of Serres); traumatic implantation; enamel organ or surface epithelial islands; cystic degeneration of deep surface projections; glandular elements.
+- **Incidence:** **0.5%** of oral cysts, 5th or 6th decade, no sex predilection.
+- **Site:** mandible more; canine-premolar region.
+- **Clinical:** attached gingiva or interdental papilla labially; painless, slow, smooth, normal or bluish, soft fluctuant; teeth vital; large ones may erode cortex superficially.
+- **Histology:** stratified squamous lining with fluid, like lateral periodontal cyst but in gingiva.
+- **Treatment:** excision curative, no recurrence.
+
+
+#### 6. Gingival Cyst of Infants and Newborn
+
+(`OMS Reference` [p677-p678])
+
+- **Bohn's nodules:** buccal or lingual aspects of the dental ridges. **Epstein's pearls:** along the midpalatine raphe, considered nonodontogenic.
+- Arise from epithelial remnants of dental lamina; frequent in neonates, rare after **3 months.**
+- Discrete white swellings, single or multiple, like a mucocele.
+- Thin stratified squamous lining, possibly parakeratinized, with desquamated keratin.
+- **No treatment:** rupture spontaneously as teeth erupt.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: positions of lateral periodontal cyst, botryoid cyst, adult gingival cyst and the newborn nodules on the ridge and raphe. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Bohn's Nodules versus Epstein's Pearls
+
+| Feature | Bohn's nodules | Epstein's pearls |
+| --- | --- | --- |
+| Site | Buccal or lingual aspect of dental ridge | Midpalatine raphe |
+| Origin | Dental lamina remnants | Considered nonodontogenic |
+| Treatment | None | None |
+| Source | OMS Reference [p677] |  |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** positions of lateral periodontal cyst, botryoid cyst, adult gingival cyst and the newborn nodules on the ridge and raphe.
+
+
+### High-Yield Viva Voce Pearls
+- Define lateral periodontal cyst. (Answer: Cyst lateral to roots of vital teeth with inflammatory and collateral primordial causes excluded. [p664])
+- Share of oral cysts? (Answer: 0.7%. [p664])
+- Usual size? (Answer: Less than 1 cm. [p664])
+- Dangerous variety? (Answer: Lingual lower third molar type, spreading to submandibular space if infected. [p664])
+- Treatment? (Answer: Enucleation keeping the tooth. [p665])
+- Who recognized the botryoid cyst? (Answer: Weathers and Waldron, 1973. [p665])
+- Meaning of botryoid? (Answer: Like a bunch of grapes. [p665])
+- Why is the glandular cyst so named? (Answer: Duct-like and gland-like structures in the epithelium. [p665])
+- Recurrence of glandular odontogenic cyst? (Answer: 30%. [p665])
+- Share of gingival cyst of adult? (Answer: 0.5% of oral cysts. [p677])
+- Rests of Serres are remnants of? (Answer: Dental lamina. [p677])
+- Where are Epstein's pearls? (Answer: Along the midpalatine raphe. [p677])
+- Treatment of newborn gingival cysts? (Answer: None; they rupture on eruption. [p678])
+
+
+---
+
+<a id='cyst_ch37_calcifying_odontogenic_gorlin_cyst'></a>
+## Calcifying Odontogenic Cyst (Gorlin's Cyst): Classification, Ghost Cells and Treatment
+**Category:** Cysts and Tumors | **Standard:** 15-Mark Essay Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- Described by Gorlin and associates (1962, 1964); WHO 2005 reclassified it as a cystic neoplasm, the ghost cell tumor (OMS Reference, p665).
+- Children and young adults, peak 2nd decade; anterior mandible; usually central, sometimes peripheral on gingiva (p665).
+- The only cyst that may produce calcifications: mixed radiolucent/radiopaque (p665).
+- Lining 6-8 cells with ameloblast-like basal cells and ghost cells that calcify (p667).
+- Simple enucleation is never followed by recurrence; wider excision if with another tumor such as ameloblastic fibroma (p667).
+
+> [!TIP]
+> **Clinical Pearl:** Do not confuse Gorlin's cyst (calcifying odontogenic cyst) with the cyst of Gorlin's syndrome, which is the keratocyst.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the calcifying odontogenic cyst.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Gorlin's cyst.
+2. **[Predicted]** Ghost cells.
+3. **[Predicted]** Classification of odontogenic ghost cell lesions.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which cyst shows calcifications?
+2. **[Predicted]** Peak age?
+3. **[Predicted]** What are ghost cells?
+
+
+#### 2. Nomenclature and Classification
+
+(`OMS Reference` [p665])
+
+**Calcifying epithelial odontogenic cyst (Gorlin's cyst).** WHO 2005 reclassified it as a cystic neoplasm, the **ghost cell tumor.** A developmental odontogenic lesion resembling the **calcifying epithelioma of Malherbe**, first described by **Gorlin and associates (1962, 1964).** Not to be confused with the keratocyst of Gorlin's syndrome.
+
+**Classification of odontogenic ghost lesions**
+
+| Group | Lesion |
+|---|---|
+| I | Simple cysts: calcifying epithelial odontogenic cyst (CEOC) |
+| II | Cysts associated with odontogenic hamartomas or benign neoplasms: CCOT |
+| III | Solid benign odontogenic neoplasms with similar cells and dentinoid |
+| IV | Malignant odontogenic neoplasms like dentinogenic ghost cell tumor: ghost cell odontogenic carcinoma |
+
+
+#### 3. Incidence, Site and Clinical Features
+
+(`OMS Reference` [p665]; Figs 37.7A, B)
+
+Very few cases; no sex predilection; wide age range, commoner in children and young adults, **peak 2nd decade.** Either jaw, most often **anterior mandible**; central, also peripheral gingival lesions.
+
+Often symptomless; **swelling** is the commonest complaint, rarely pain. Central lesions give hard bony expansion, lingual and palatal expansion may occur; cysts near periosteum cause a saucer-shaped depression; teeth may be displaced.
+
+
+#### 4. Radiology and Pathogenesis
+
+(`OMS Reference` [p665-p667]; Figs 37.7C to E)
+
+**The only cyst that may produce calcifications**, so mixed radiolucent/radiopaque. Small ones lie between roots; margins defined or irregular; uni or multilocular; cortical perforation possible; irregular specks to large calcified areas; may be associated with **complex odontoma** or unerupted tooth; root resorption may occur.
+
+**Origin:** remnants of dental lamina, stellate reticulum, reduced enamel epithelium. The lining can induce dental tissue, so odontoma, dentinoid, or ameloblastoma, odontoameloblastoma, ameloblastic fibroma or fibro-odontoma may be in the wall.
+
+
+#### 5. Histopathology
+
+(`OMS Reference` [p667]; Fig. 37.7F)
+
+Unique and pathognomonic. Odontogenic stratified squamous lining **6 to 8 cells** thick with columnar or cuboidal basal cells showing **reversal of polarity** like ameloblasts. Patches of swollen eosinophilic cells lose their nuclei leaving a clear hole: **ghost cells**, which fuse and calcify (the radiographic opacities), separated by intercellular oedema. Irregular dentin or osteodentin; sometimes melanin; foreign body giant cell reaction; odontogenic strands in wall. The solid form is the **ghost cell tumor.**
+
+
+#### 6. Treatment
+
+(`OMS Reference` [p667])
+
+- **Simple enucleation is never followed by recurrence.**
+- With another odontogenic tumor such as ameloblastic fibroma: **wider excision.** With complex odontoma: conservative removal.
+- The noncystic solid variant (odontogenic/dentinogenic ghost cell tumor) and a rare malignant **odontogenic ghost cell carcinoma** are known.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the cyst lining with palisaded ameloblast-like basal cells, stellate layer, ghost cells and calcifications. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Gorlin's Cyst versus Keratocyst of Gorlin's Syndrome
+
+| Feature | Gorlin's cyst | Syndrome keratocyst |
+| --- | --- | --- |
+| Hallmark | Ghost cells, calcification | Keratinizing lining, multiple cysts |
+| Radiology | Mixed radiolucent/opaque | Radiolucent |
+| Source | OMS Reference [p665-p667] |  |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the cyst lining with palisaded ameloblast-like basal cells, stellate layer, ghost cells and calcifications.
+
+
+### High-Yield Viva Voce Pearls
+- Who described it? (Answer: Gorlin and associates, 1962 and 1964. [p665])
+- WHO 2005 name? (Answer: A cystic neoplasm: ghost cell tumor, CCOT. [p665])
+- Which lesion does it resemble in skin? (Answer: Calcifying epithelioma of Malherbe. [p665])
+- Peak age? (Answer: Second decade. [p665])
+- Commonest site? (Answer: Anterior mandible. [p665])
+- Commonest complaint? (Answer: Swelling. [p665])
+- Only cyst with calcifications? (Answer: Calcifying odontogenic cyst. [p665])
+- Associated lesion often? (Answer: Complex odontoma or unerupted tooth. [p666])
+- Lining thickness? (Answer: 6 to 8 cells. [p667])
+- What are ghost cells? (Answer: Swollen eosinophilic cells that lost their nuclei and tend to calcify. [p667])
+- Recurrence after enucleation? (Answer: Never for the simple cyst. [p667])
+- Malignant counterpart? (Answer: Odontogenic ghost cell carcinoma. [p667])
+
+
+---
+
+<a id='cyst_ch37_radicular_residual_paradental_and_multiple_cysts'></a>
+## Radicular Cyst, Residual Cyst, Paradental Cyst and Multiple Cysts
+**Category:** Cysts and Tumors | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- Radicular cyst: inflammatory cyst from pulpal infection; commonest odontogenic cyst, 75% of jaw cysts; anterior maxilla; 3rd and 4th decades; tooth nonvital (OMS Reference, p667).
+- Lining from cell rests of Malassez: initiation (granuloma), cyst formation, enlargement (p668).
+- Aspirate straw or brownish with cholesterol clefts; stratified squamous lining up to 5 mm with inflammation and Rushton's hyaline bodies (p668).
+- Treatment: RCT with apicoectomy or extraction, enucleation with primary closure; large ones near antrum, nerve or nose may be marsupialized (p668).
+- Residual cyst remains after the causative tooth is removed; paradental cyst lies distal to a third molar or buccal to a molar with enamel extension (p668-p669).
+
+> [!TIP]
+> **Clinical Pearl:** Vitality testing decides it: a periapical cyst demands a nonvital tooth; a radiolucency around a vital apex is something else.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the radicular cyst under pathogenesis, clinical and radiographic features, histology and management.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Radicular cyst.
+2. **[Predicted]** Residual cyst.
+3. **[Predicted]** Paradental cyst.
+4. **[Predicted]** Multiple jaw cysts.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Commonest cyst of the jaws?
+2. **[Predicted]** Source of the lining?
+3. **[Predicted]** What are Rushton's bodies?
+
+
+#### 2. Definition, Incidence and Site
+
+(`OMS Reference` [p667]; Fig. 37.8)
+
+> "The radicular cyst is an inflammatory cyst which results due to infection extending from the pulp into surrounding periapical tissues." (`OMS Reference` [p667])
+
+Apical: **periapical radicular cyst**; on the side of the root of a pulpless tooth: **lateral radicular cyst** (distinguish from the developmental lateral periodontal cyst of a vital tooth).
+
+- **Commonest** odontogenic cyst, **75% of all jaw cysts**; males more; rare in 1st decade, **peak 3rd and 4th.**
+- **Site:** anterior maxilla most (incisors prone to caries, trauma, developmental pulp death, irritating restorations); maxilla **3 times** the mandible, 60 to 70% (as printed). In the mandible posterior teeth; separate small cysts may arise from each apex.
+- Figure caption (Fig. 37.8): periodontal cysts: apical **70%**, lateral **20%**, residual **10%.**
+
+
+#### 3. Clinical Features
+
+(`OMS Reference` [p667-p668])
+
+Frequently symptomless; slowly enlarging swelling; pain with suppuration. Bony hard, then springy and fluctuant. Maxilla: buccal and palatal, or only palatal from lateral incisor or palatal root; mandibular lingual expansion very rare. Mucosa normal, then dilated vessels, then **dark bluish.** Sinus discharging pus or brownish fluid if infected. Tooth **nonvital**, discolored, fractured, heavily restored or failed root canal; may be tender to percussion, mobile or displaced. Deciduous or permanent. Temporary paresthesia with infection; pathologic fracture possible.
+
+
+#### 4. Radiology and Pathogenesis
+
+(`OMS Reference` [p668])
+
+Round, pear or ovoid radiolucency with a narrow radiopaque margin continuous with the lamina dura; line lost when very large or infected; root resorption rare. Lateral cyst with accessory canal or lateral perforation.
+
+**Lining from epithelial cell rests of Malassez**, in three phases:
+
+1. **Initiation:** chronic low grade invasion from necrotic pulp forms a **periapical granuloma**, activating rests into strands, arcades or rings.
+2. **Cyst formation:** cavity lined by stratified squamous epithelium: central cells die as size increases and nutrients and oxygen fall; central cells desquamate while others orient to the nourishing connective tissue; or cells orient peripherally to isolate the necrotic centre.
+3. **Enlargement:** mural growth, fluid accumulation and retention, raised hydrostatic pressure, bone resorption.
+
+
+#### 5. Aspirate, Histology, Treatment and Prognosis
+
+(`OMS Reference` [p668])
+
+**Aspirate:** straw or brownish with cholesterol clefts and a few keratin flakes; dirty white caseous material or pus with long standing infection.
+
+**Histology:** stratified squamous lining, thin or up to **5 mm**, with polymorphs; **Rushton's hyaline bodies**, mucous or ciliated cells; collagenous and loose connective tissue capsule with acute and chronic inflammation.
+
+**Treatment:** extract the nonvital tooth, or retain by endodontics and apicoectomy; **always excise external sinus tracts** (prevent epithelial ingrowth). Usual surgery **enucleation with primary closure**; very small cysts through the socket; large cysts near antrum, inferior alveolar bundle or nose: **marsupialization.**
+
+**Prognosis:** squamous cell carcinoma may arise from the lining; **Browne and others (1972):** dysplasia and keratin metaplasia may precede it.
+
+
+#### 6. Residual Cyst
+
+(`OMS Reference` [p668-p669]; Figs 37.9)
+
+> "A residual cyst is one that is overlooked after the causative root or tooth is extracted." (`OMS Reference` [p668])
+
+**Causes:** incompletely removed periapical granuloma or cyst; unrecognized lateral dentigerous cyst left after removing an impacted tooth; cyst on a deciduous or retained tooth that exfoliates or is extracted unknowingly.
+
+- Less common than radicular; middle aged and elderly; no sex predilection; **maxilla more**, typically edentulous sites.
+- Mostly asymptomatic; large ones: pathologic fracture or encroachment.
+- Histology as the original lesion.
+- Treat as radicular cyst, **preserving edentulous ridge contour.**
+
+
+#### 7. Paradental Cyst and Multiple Cysts
+
+(`OMS Reference` [p669])
+
+**Paradental cyst:** distal to a third molar, or **mandibular infected buccal cyst** on the buccal aspect of a first molar with enamel extension into the furcation (**buccal bifurcation** or inflammatory collateral cyst). Pericoronitis stimulates rests of Malassez or reduced enamel epithelium. 2nd or 3rd decade, equal sexes; well circumscribed sclerotic radiolucency; histology like radicular; extract molar and enucleate.
+
+**Multiple cysts:** mostly dentigerous, keratocystic odontogenic tumor or radicular. Multiple radicular with several carious nonvital teeth (maxillary incisors, mandibular posteriors); multiple dentigerous symmetrically in both jaws or scattered (Figs 37.10).
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a nonvital incisor with periapical granuloma progressing to a cyst with rests of Malassez, lining and capsule. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Radicular versus Lateral Periodontal Cyst
+
+| Feature | Radicular (lateral) | Lateral periodontal |
+| --- | --- | --- |
+| Nature | Inflammatory | Developmental |
+| Tooth | Nonvital | Vital |
+| Source | OMS Reference [p664] | [p667] |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a nonvital incisor with periapical granuloma progressing to a cyst with rests of Malassez, lining and capsule.
+
+
+### High-Yield Viva Voce Pearls
+- Commonest jaw cyst? (Answer: Radicular cyst, 75%. [p667])
+- Peak age? (Answer: 3rd and 4th decades. [p667])
+- Commonest site and why? (Answer: Anterior maxilla; incisors prone to caries, trauma and restoration irritation. [p667])
+- Vitality of the tooth? (Answer: Nonvital. [p668])
+- Source of lining? (Answer: Cell rests of Malassez. [p668])
+- Three phases? (Answer: Initiation, cyst formation, enlargement. [p668])
+- Radiographic margin? (Answer: Narrow radiopaque line continuous with lamina dura. [p668])
+- Hyaline bodies are called? (Answer: Rushton's hyaline bodies. [p668])
+- Why excise sinus tracts? (Answer: To prevent epithelial ingrowth. [p668])
+- When marsupialize? (Answer: Large cysts near antrum, inferior alveolar bundle or nose. [p668])
+- Define residual cyst. (Answer: A cyst overlooked after the causative root or tooth is extracted. [p668])
+- Jaw favoured by residual cyst? (Answer: Maxilla. [p669])
+- Other names of paradental cyst? (Answer: Mandibular infected buccal, buccal bifurcation, inflammatory collateral cyst. [p669])
+
+
+---
+
+<a id='cyst_ch37_fissural_nasopalatine_nasolabial_cysts'></a>
+## Nonodontogenic Developmental Cysts: Median Mandibular, Median Palatal, Globulomaxillary, Nasopalatine, Nasolabial and Median Lingual
+**Category:** Cysts and Tumors | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- Fissural cysts arise from epithelium entrapped in lines of closure of the facial processes (OMS Reference, p669).
+- Globulomaxillary: pear-shaped radiolucency between maxillary lateral incisor and canine, apex to the crest, vital teeth, root divergence (p671).
+- Nasopalatine duct cyst: commonest maxillary developmental nonodontogenic cyst, 1% of population, heart-shaped, vital central incisors (p671).
+- A fossa shadow under 6 mm wide is a normal incisive fossa (Kay 1972) (p671).
+- Nasolabial cyst: soft tissue, above the buccal sulcus under the ala, women, 3rd-5th decades, intraoral removal (p678).
+
+> [!TIP]
+> **Clinical Pearl:** In every one of these the adjacent teeth are vital; a nonvital tooth moves the diagnosis to a radicular cyst.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Classify fissural cysts and describe the nasopalatine duct cyst.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Globulomaxillary cyst.
+2. **[Predicted]** Median palatal cyst.
+3. **[Predicted]** Median mandibular cyst.
+4. **[Predicted]** Nasolabial cyst.
+5. **[Predicted]** Anterior median lingual cyst.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Radiographic shape of nasopalatine cyst?
+2. **[Predicted]** Normal width of incisive fossa?
+3. **[Predicted]** Why is nasoalveolar a misnomer?
+
+
+#### 2. Developmental Fissural Cysts
+
+(`OMS Reference` [p669]; Fig. 37.11)
+
+Nonodontogenic cysts from **epithelial inclusions or entrapment in the lines of closure** of developing facial processes; each is correlated with its anatomic location.
+
+
+#### 3. Median Mandibular Cyst
+
+(`OMS Reference` [p670])
+
+The mandibular mesenchyme fuses beneath the epithelium, so these should not exist; probably from epithelial inclusions at the symphysis. Least common fissural cyst; no sex predilection; midline mandible; small (**1 to 3 cm**); teeth vital, may diverge; labial swelling; well defined round or ovoid with intact lamina dura; stratified squamous lining, wall may be inflamed. Differentiate from primordial or residual cyst; **enucleate without damaging incisor apices.**
+
+
+#### 4. Median Palatal Cyst
+
+(`OMS Reference` [p670-p671])
+
+Controversial: true fissural cyst of the palatal processes, or posterior extension of an incisive canal cyst (median palatine) or anterior extension (median alveolar). Rare, adults. In the alveolus: **median alveolar cyst**; between incisive fossa and posterior hard palate: **median palatal cyst.** Silent unless large (ovoid mid-palatal or mid-alveolar swelling). **Maxillary occlusal view.** Lining stratified squamous, pseudostratified ciliated columnar or cuboidal with chronic inflammation. Differentiate from midline primordial cyst; enucleate with primary closure.
+
+
+#### 5. Globulomaxillary (Lateral Fissural) Cyst
+
+(`OMS Reference` [p671])
+
+Since **Thoma (1937)** thought to arise from inclusions at fusion of the globular (now premaxillary) process of the frontonasal process with the maxillary process; controversial: may be primordial from supernumeraries, developmental periodontal, residual or lateral periodontal cysts.
+
+- Uncommon, adults, either sex; **between maxillary lateral incisor and canine.**
+- Crowns tilted together, **roots diverge**, both teeth **vital.**
+- Spherical when small; then **pear-shaped** radiolucency with apex toward the alveolar crest; lamina dura preserved.
+- Pseudostratified ciliated columnar lining (often nasal mucosa); thick wall with plasma cells and lymphocytes.
+- **Enucleation** sparing adjacent roots, primary closure.
+
+
+#### 6. Nasopalatine Duct (Incisive Canal) Cyst
+
+(`OMS Reference` [p671-p672]; Figs 37.12, 37.13)
+
+True nonodontogenic cyst from embryonic epithelial remnants in the nasopalatine canal. **Mayer (1914)** described it as a "supernumerary nasal sinus". **1% of population.**
+
+- **Commonest maxillary developmental nonodontogenic cyst**; slight male; 4th to 6th decades.
+- Anywhere along the canal, more in the lower part between central incisor apices; variant: **cyst of the palatine papilla** (soft tissue only).
+- Mostly asymptomatic (rarely beyond **1.5 to 2 cm**): recurrent midline swelling palatally or labially, fluctuant; tooth displacement; pain; **salty discharge** from a sinus near the incisive papilla; burning or numbness from pressure on nasopalatine nerves. Central incisors vital.
+- **Radiology:** well defined round, ovoid or **heart-shaped** (notched by nasal septum, superimposed nasal spine, or bilateral cysts in Stenson canals). **Kay (1972):** a fossa shadow **less than 6 mm** wide without symptoms is normal. Root divergence with intact lamina dura.
+- **Histology:** stratified squamous low down, pseudostratified columnar, cuboidal or ciliated higher; mucous glands, goblet cells and cilia point to canal origin, as do nerves and vessels in the capsule; hyaline cartilage may be seen.
+- **Aspiration** rules out a normal fossa; mucoid or pus.
+- **Treatment:** enucleation via a **palatal flap** (gingival margin or crestal incision canine to canine), salvaging the neurovascular bundle; interdental sutures; acrylic stent prevents hematoma.
+
+
+#### 7. Nasolabial Cyst
+
+(`OMS Reference` [p678])
+
+A true soft tissue fissural cyst not in bone, so **"nasoalveolar" is a misnomer**; also nasoextra-alveolar, nasal vestibule, nasal wing, mucoid cyst of nose.
+
+- Uncommon; 3rd to 5th decades; **females**; above the buccal sulcus **under the ala** at the junction of globular, lateral nasal and maxillary processes; usually unilateral.
+- Swelling lifts the nasolabial fold and obliterates the labial sulcus; bulging into inferior meatus obstructs breathing; fluctuant, painless unless infected (discharge to nose or mouth).
+- **Theories:** remnants entrapped along fusion of maxillary, median nasal and lateral nasal processes; misplaced or remnant nasolacrimal duct epithelium (lower anterior mature duct); mucous cysts of nasal floor lining or labial sulcus glands; sequestered epithelium from the groove between maxillary and lateral nasal processes.
+- Lining pseudostratified columnar, cuboidal or ciliated, sometimes squamous, with goblet cells; straw or whitish mucinous fluid.
+- **Intraoral surgical removal**, taking care at the nasal mucosa.
+
+
+#### 8. Anterior Median Lingual Cyst
+
+(`OMS Reference` [p678])
+
+Rare, almost always present since birth; anterior two thirds of the tongue; fluctuant dorsal swelling. From epithelium entrapped between the lateral lingual tubercles. Lining stratified squamous, pseudostratified ciliated columnar or cuboidal, may be parakeratinized. Incision and drainage recurs: **enucleate.**
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a palate showing the sites: nasopalatine, median palatal, median alveolar, globulomaxillary and nasolabial. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Nasopalatine versus Globulomaxillary Cyst
+
+| Feature | Nasopalatine | Globulomaxillary |
+| --- | --- | --- |
+| Site | Midline between central incisors | Between lateral incisor and canine |
+| Shape | Heart-shaped or ovoid | Inverted pear |
+| Lining | Varies with level | Pseudostratified ciliated columnar |
+| Teeth | Vital | Vital |
+| Source | OMS Reference [p671-p672] |  |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a palate showing the sites: nasopalatine, median palatal, median alveolar, globulomaxillary and nasolabial.
+
+
+### High-Yield Viva Voce Pearls
+- How do fissural cysts arise? (Answer: From epithelium entrapped in lines of closure of facial processes. [p669])
+- Size of median mandibular cyst? (Answer: About 1 to 3 cm. [p670])
+- Median alveolar versus median palatal? (Answer: In the alveolus versus between incisive fossa and posterior hard palate. [p670])
+- Who described the globulomaxillary cyst? (Answer: Thoma, 1937. [p671])
+- Shape of globulomaxillary cyst? (Answer: Pear-shaped, apex toward the crest. [p671])
+- Vitality of adjacent teeth? (Answer: Normal. [p671])
+- Commonest maxillary nonodontogenic cyst? (Answer: Nasopalatine duct cyst. [p671])
+- Who first described it? (Answer: Mayer, 1914. [p671])
+- Why heart-shaped? (Answer: Notching by nasal septum or superimposed nasal spine. [p671])
+- Upper limit of normal fossa width? (Answer: Under 6 mm (Kay 1972). [p671])
+- Flap for nasopalatine cyst? (Answer: Palatal flap canine to canine, keeping the bundle. [p672])
+- Site of nasolabial cyst? (Answer: Soft tissue under the ala of the nose. [p678])
+- Treatment of median lingual cyst? (Answer: Enucleation. [p678])
+
+
+---
+
+<a id='cyst_ch37_solitary_bone_cyst_and_stafne_cavity'></a>
+## Pseudocysts: Solitary (Traumatic) Bone Cyst and Stafne's Idiopathic Bone Cavity
+**Category:** Cysts and Tumors | **Standard:** 15-Mark Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- Solitary bone cyst (traumatic, hemorrhagic, unicameral): probably a misnomer; 10-20 years, males; mandibular canine and molar region above the canal (OMS Reference, p672-p673).
+- Characteristic scalloped dome-shaped upper border between the roots; teeth vital, lamina dura intact (p673).
+- Often an empty cavity; exploration with gentle curettage causes bleeding and healing (p673).
+- Stafne cavity: not a cyst; below the inferior alveolar canal, near third molar, males over 40, 1-3 cm with dense radiopaque margin (p673-p674).
+- Stafne cavity needs no surgery, only radiographic follow-up (p674).
+
+> [!TIP]
+> **Clinical Pearl:** Above the canal and scalloping between roots: solitary bone cyst. Below the canal and well corticated near the angle: Stafne cavity.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the nonepithelial cysts of the jaws.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Solitary bone cyst.
+2. **[Predicted]** Stafne's bone cavity.
+3. **[Predicted]** Theories of etiology of the traumatic bone cyst.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Other names of solitary bone cyst?
+2. **[Predicted]** Where is Stafne's cavity?
+3. **[Predicted]** Contents on aspiration?
+
+
+#### 2. Solitary Bone Cyst: Names and Etiology
+
+(`OMS Reference` [p672-p673]; Fig. 37.14)
+
+Also **traumatic** or **hemorrhagic extravasation bone cyst**; the term cyst is probably a misnomer. Similar lesions at proximal humerus and femoral and tibial shafts: **unicameral bone cyst.**
+
+**Theories:** trauma and intramedullary hemorrhage with failure of organization, clot liquefies; spontaneous atrophy in a central benign giant cell lesion; abnormal calcium metabolism; chronic low grade infection; ischemic necrosis of fatty marrow; aberration of local bone development. **Recent theory:** osteogenic cells fail to differentiate and form synovial tissue instead of bone.
+
+
+#### 3. Solitary Bone Cyst: Features
+
+(`OMS Reference` [p673])
+
+- Uncommon; first two decades, **10 to 20 years**; **males** (more trauma); rarity in older suggests natural cure.
+- Rare in maxilla; mostly **subapical above the inferior dental canal**, canine and molar region; sometimes incisors.
+- 1 cm to massive; usually symptomless; cortex thinned; expansion late, may first be lingual below the mylohyoid ridge; teeth vital; molar eruption may be prevented.
+- **Radiology:** unilocular; pushes up between roots giving a **scalloped dome-shaped** upper border; anterior lesions round or oval without indentation; roots may be displaced, lamina dura intact, no resorption; cortical distension uncommon.
+- **Histology:** often empty, no lining; thin membrane, granulation or clot; loose vascular fibrous tissue with hemosiderin and small multinucleate cells; osteoclastic resorption of inner bone surface.
+- **Aspirate:** deep yellow fluid with plasma proteins that clots on standing; small cysts: bloody fluid or blood; some empty or with nitrogen, oxygen and carbon dioxide.
+- **Treatment:** surgical exploration (diagnostic and curative); gentle curettage causes hemorrhage and obliteration with new bone.
+
+
+#### 4. Stafne's Idiopathic Bone Cavity
+
+(`OMS Reference` [p673-p674])
+
+Mandibular salivary gland depression; **latent or static bone cavity**; not a cyst but mimics one.
+
+**Theories:** failure of bone deposition where cartilage was, or of subperiosteal apposition at the lower border; developmental defect occupied by submandibular gland lobe; pressure atrophy of the lingual surface by the gland; constricted remains of a solitary bone cyst; localized necrosis from repeated minor pressure.
+
+- Uncommon; largest series **Stafne (1942)**; mostly **males over 40**, few children.
+- **Below the inferior alveolar canal**, in line with the third molar, toward the lower border; usually unilateral.
+- Symptomless, nonprogressive, found on radiographs.
+- Round or oval **1 to 3 cm**, below the canal, posterior to first molar, **dense radiopaque margin**; cortex may perforate at the border.
+- Empty, or contains salivary, lymph node or abnormal glandular tissue.
+- **No surgery**; regular radiographic follow up (area of weakness, possible pathologic fracture).
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a mandible showing the scalloped cyst above the canal and the oval Stafne cavity below it near the angle. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Solitary Bone Cyst versus Stafne's Cavity
+
+| Feature | Solitary bone cyst | Stafne's cavity |
+| --- | --- | --- |
+| Age | 10-20 years | Over 40 years |
+| Relation to canal | Above | Below |
+| Margin | Scalloped between roots | Dense corticated oval |
+| Treatment | Exploration and curettage | Observation |
+| Source | OMS Reference [p672-p674] |  |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a mandible showing the scalloped cyst above the canal and the oval Stafne cavity below it near the angle.
+
+
+### High-Yield Viva Voce Pearls
+- Other names of solitary bone cyst? (Answer: Traumatic, hemorrhagic extravasation, unicameral bone cyst. [p672-p673])
+- Age and sex? (Answer: 10 to 20 years, males. [p673])
+- Relation to the mandibular canal? (Answer: Above it. [p673])
+- Characteristic outline? (Answer: Scalloped dome between roots. [p673])
+- Teeth vitality and lamina dura? (Answer: Vital, intact. [p673])
+- What is found at surgery? (Answer: Often an empty cavity without lining. [p673])
+- Aspirate? (Answer: Deep yellow fluid that clots on standing, or blood, or empty. [p673])
+- Treatment? (Answer: Exploration with gentle curettage. [p673])
+- Other names of Stafne cavity? (Answer: Latent or static bone cavity, salivary gland depression. [p673])
+- Position of Stafne cavity? (Answer: Below the inferior alveolar canal in line with the third molar. [p674])
+- Usual patient? (Answer: Male over 40. [p674])
+- Management? (Answer: Follow up only. [p674])
+
+
+---
+
+<a id='cyst_ch37_aneurysmal_bone_cyst'></a>
+## Aneurysmal Bone Cyst: Features, Histology and Treatment Options Including Embolization
+**Category:** Cysts and Tumors | **Standard:** 15-Mark Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- First described by Jaffe and Lichtenstein (1942); neither a vascular aneurysm nor a true cyst; blown out rapidly growing swelling (OMS Reference, p674).
+- Long bones 50%, pelvis and vertebrae 20%; jaws about 1.9% of ABCs; mandible posterior; children and young adults (p675).
+- Ballooned cortex, honeycomb or soap bubble; dark venous blood; no bruit or pulsation (p675).
+- WHO: tumor-like expanding osteolytic lesion of blood filled spaces separated by septa with osteoid and osteoclast giant cells (p675-p676).
+- Curettage is the choice (recurrence 26-53% if incomplete); radiotherapy contraindicated; embolization for large recurrent lesions (p676-p677).
+
+> [!TIP]
+> **Clinical Pearl:** Radiotherapy is contraindicated because of postradiation sarcoma, and curettage may need external carotid ligation for hemorrhage.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the aneurysmal bone cyst of the jaws and its management.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Aneurysmal bone cyst.
+2. **[Predicted]** Embolization in vascular jaw lesions.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Why is the name misleading?
+2. **[Predicted]** Aspirate?
+3. **[Predicted]** Why is radiotherapy contraindicated?
+
+
+#### 2. Definition, Names and Etiology
+
+(`OMS Reference` [p674-p675]; Figs 37.15 to 37.17)
+
+First described by **Jaffe and Lichtenstein (1942).** An uncommon hemorrhagic bone lesion with a misleading name: no vascular aneurysm and not a true bone cyst. "Aneurysmal" stresses the **blown out** contour; "bone cyst" that on entry it is largely a blood filled cavity. Earlier names: atypical giant cell tumor, hemorrhagic osteomyelitis, ossifying hematoma, benign bone cyst. Rapidly growing swelling ballooning out of the jaw.
+
+**Theories:** history of trauma; possible relation with giant cell lesion; change in local haemodynamics; sudden venous occlusion.
+
+
+#### 3. Incidence, Clinical and Radiological Features
+
+(`OMS Reference` [p675])
+
+- Rare; long bones **50%**, pelvis and vertebrae **20%**; jaws about **1.9%** of all ABCs and about **1.5%** of nonodontogenic jaw cysts; no sex predilection; children, adolescents, young adults.
+- Mandible more; posterior more than anterior.
+- Firm swelling, **rapid enlargement**; teeth displaced but vital; egg shell crackling possible; **no bruit, not pulsatile.**
+- Unilocular oval or spherical with marked cortical **ballooning** and subperiosteal new bone; septa may give **honeycomb or soap bubble**; displaced teeth, root resorption; outer cortex may be destroyed.
+- **Aspirate:** dark venous blood.
+
+
+#### 4. Histopathology
+
+(`OMS Reference` [p675-p676])
+
+Benign, nonneoplastic, expansile, vascular, locally destructive. **WHO** classes it as a tumor-like lesion: "an expanding osteolytic lesion consisting of blood filled spaces of variable sizes separated by connective tissue septa containing trabeculae of osteoid tissue and osteoclast giant cells." Solid areas may resemble fibrous dysplasia or ossifying fibroma, or show many giant cells, fibroblasts, hemorrhage and hemosiderin.
+
+
+#### 5. Treatment
+
+(`OMS Reference` [p676-p677])
+
+- Observation with long follow up may allow spontaneous regression.
+- Bleeding persists until all vascular tissue is removed. **Curettage** is the choice; incomplete removal of large lesions recurs in **26 to 53%.**
+- Local excision with bone grafting for very large lesions.
+- **Radiotherapy contraindicated** (postradiation sarcoma).
+
+| Other method | Points |
+|---|---|
+| Curettage with cryotherapy | Massive hemorrhage may need external carotid ligation; cryosurgery reduces recurrence |
+| Intralesional calcitonin with methylprednisolone | Long repeated injections, unpredictable; steroid antistatic and fibroblastic effect plus osteoclast inhibition and trabecular stimulation |
+| Intralesional fibrosing agent (Ethibloc) | May involute completely, or adjunct to limit blood loss |
+| Embolization then en bloc resection (**Malik and Vinay Kumar 2007**) | Transfemoral angiography for feeders; percutaneous n-butyl cyanoacrylate glue (20 cc) under fluoroscopy; resection and free fibula reconstruction; for large recurrent lesions |
+
+Embolization occludes the lesion without disturbing surrounding supply, may involute the soft tissue part and causes sclerosis and ossification, apparent at **2 to 3 months.**
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a ballooned posterior mandible with blood filled spaces and septa (soap bubble). View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### ABC versus Solitary Bone Cyst
+
+| Feature | Aneurysmal | Solitary |
+| --- | --- | --- |
+| Growth | Rapid, ballooning | Silent |
+| Aspirate | Dark venous blood | Yellow fluid or empty |
+| Treatment | Curettage, embolization, resection | Exploration and curettage |
+| Source | OMS Reference [p672-p677] |  |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a ballooned posterior mandible with blood filled spaces and septa (soap bubble).
+
+
+### High-Yield Viva Voce Pearls
+- Who described ABC? (Answer: Jaffe and Lichtenstein, 1942. [p674])
+- Why is the name misleading? (Answer: Neither an aneurysm nor a true cyst. [p674])
+- Commonest skeletal site? (Answer: Long bones, 50%. [p675])
+- Jaw share of all ABCs? (Answer: About 1.9%. [p675])
+- Is it pulsatile? (Answer: No, and no bruit. [p675])
+- Radiographic description? (Answer: Ballooned cortex, honeycomb or soap bubble. [p675])
+- Aspirate? (Answer: Dark venous blood. [p675])
+- WHO definition? (Answer: Expanding osteolytic lesion of blood filled spaces separated by septa with osteoid and giant cells. [p675-p676])
+- Treatment of choice? (Answer: Curettage. [p676])
+- Recurrence if incomplete? (Answer: 26 to 53%. [p676])
+- Why not radiotherapy? (Answer: Risk of postradiation sarcoma. [p676])
+- Embolic material used? (Answer: n-butyl cyanoacrylate glue. [p677])
+
+
+---
+
+<a id='cyst_ch37_antral_cysts_mucocele_and_ranula'></a>
+## Cysts of the Maxillary Antrum, Mucocele and Ranula
+**Category:** Cysts and Tumors | **Standard:** 15-Mark Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Surgical ciliated cyst: iatrogenic, from sinus lining trapped at surgery; pseudostratified ciliated columnar; enucleate (OMS Reference, p676).
+- Benign mucosal cyst of the antrum: dome radiopacity on the sinus floor; Caldwell-Luc only if symptomatic (p676-p677).
+- Mucocele: extravasation (no lining) or retention (epithelium lined); lower lip commonest; excise with the minor gland (p678-p679).
+- Ranula: mucocele of the floor of mouth, sublingual gland trauma; plunging type passes through mylohyoid (p679).
+- Ranula: marsupialization recurs; remove the sublingual gland intraorally (p679).
+
+> [!TIP]
+> **Clinical Pearl:** For both mucocele and ranula the cure is removing the source gland; unroofing or enucleating the sac alone invites recurrence.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe mucocele and ranula with their etiology, clinical features and management.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Ranula.
+2. **[Predicted]** Mucocele.
+3. **[Predicted]** Surgical ciliated cyst of maxilla.
+4. **[Predicted]** Benign mucosal cyst of maxillary antrum.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Why is it called ranula?
+2. **[Predicted]** What is a plunging ranula?
+3. **[Predicted]** Treatment of ranula?
+
+
+#### 2. Surgical Ciliated Cyst of the Maxilla
+
+(`OMS Reference` [p676])
+
+Highly uncommon **iatrogenic** cyst: there is always previous surgery opening the maxillary sinus. Sinus epithelium trapped in the incision during closure after maxillary osteotomy, Caldwell-Luc or fractures involving the antrum. Close to but not communicating with the sinus (proved with radiopaque dye). Dull localized pain; not tooth related. Well defined radiolucent expansion with radiopaque margin. **Pseudostratified ciliated columnar** lining. **Enucleation.**
+
+
+#### 3. Benign Mucosal Cyst (Pseudocyst) of the Antrum
+
+(`OMS Reference` [p676-p677])
+
+Also mucocele or retention cyst of the antrum; mostly from infection and inflammation of mucous gland ducts. Common on routine films, 3rd decade; **floor of the sinus**, unilateral, sometimes bilateral or multiple. Mostly accidental finding; dull pain, fullness or numbness; large or lateral wall ones: nasal obstruction, yellowish discharge, postnasal drip, swelling; not tooth related. **Smooth spherical or ovoid radiopacity** in the antrum; confirm with OPG. May or may not be lined; secretory type pseudostratified ciliated columnar with mucin and chronic inflammatory cells.
+
+**Treatment:** symptomatic: **Caldwell-Luc** removal and intranasal antrostomy drainage; asymptomatic: radiographic follow up (static or regress with antibiotics, decongestants and antral lavage).
+
+
+#### 4. Mucocele
+
+(`OMS Reference` [p678-p679])
+
+Two entities: **retention cyst** (epithelium lined) and **mucus extravasation cyst** (pooled mucus, no lining, compressed connective tissue or granulation).
+
+**Etiology:** salivary duct obstruction; duct pinched or severed by trauma; trauma to acini; congenital atresia of submandibular duct orifices; cystic papillary cystadenoma.
+
+- Minor salivary glands; no age or sex predilection; retention more in older, extravasation in younger.
+- **Lower lip** commonest; anywhere except anterior half of hard palate (no glands): cheeks, ventral tongue, floor of mouth, retromolar.
+- Painless superficial well circumscribed swelling, often about 1 to 2 mm (as printed), fluctuant, translucent or bluish; cycle of **rupture, collapse and refilling** for months.
+- Extravasation: pools of eosinophilic mucin with vacuolated macrophages, granulation, lymphocytes, polymorphs, eosinophils. Retention: partly or fully lined by squamous, cuboidal or pseudostratified columnar epithelium.
+- **Treatment:** enucleation often recurs; **excise with the associated minor gland** and surrounding tissue, undermine and suture.
+
+
+#### 5. Ranula
+
+(`OMS Reference` [p679])
+
+A mucocele of the floor of the mouth beneath the tongue, named for resemblance to a **frog's belly.** Types: **superficial** and **plunging.**
+
+**Etiology:** mostly extravasation after trauma to excretory ducts of the **sublingual gland**; plunging type passes through **mylohyoid** into the submandibular region; dilated submandibular ducts from orifice atresia is another theory.
+
+**Clinical:** dome-shaped bluish lateral swelling of floor of mouth; tongue raised or displaced; may cross midline; mucus on puncture or trauma. Plunging: fluctuant extraoral submandibular swelling.
+
+**Treatment:** **marsupialization recurs**; remove the **sublingual gland intraorally** for both types.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a coronal floor of mouth showing superficial ranula above mylohyoid and plunging ranula passing below it. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Extravasation versus Retention Mucocele
+
+| Feature | Extravasation | Retention |
+| --- | --- | --- |
+| Lining | None | Epithelium |
+| Age | Younger | Older |
+| Source | OMS Reference [p678-p679] |  |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a coronal floor of mouth showing superficial ranula above mylohyoid and plunging ranula passing below it.
+
+
+### High-Yield Viva Voce Pearls
+- Why is the surgical ciliated cyst iatrogenic? (Answer: Sinus lining is trapped during closure after surgery. [p676])
+- Its lining? (Answer: Pseudostratified ciliated columnar. [p676])
+- Radiograph of antral mucosal cyst? (Answer: Smooth dome-shaped radiopacity, usually on the floor. [p677])
+- Management if asymptomatic? (Answer: Observation with periodic radiographs. [p677])
+- Surgery if symptomatic? (Answer: Caldwell-Luc with intranasal antrostomy. [p677])
+- Two types of mucocele? (Answer: Retention (lined) and extravasation (unlined). [p678])
+- Commonest site? (Answer: Lower lip. [p679])
+- Which area lacks glands? (Answer: Anterior half of hard palate. [p679])
+- Treatment of mucocele? (Answer: Excision with the associated gland. [p679])
+- Why the name ranula? (Answer: Resembles a frog's belly. [p679])
+- What is plunging ranula? (Answer: Mucus passing through mylohyoid into the submandibular region. [p679])
+- Gland removed for ranula? (Answer: Sublingual. [p679])
+
+
+---
+
+<a id='cyst_ch37_dermoid_branchial_thyroglossal_hygroma_parasitic'></a>
+## Developmental Soft Tissue Cysts: Dermoid, Epidermoid, Branchial, Thyroglossal, Cystic Hygroma, Parasitic and Heterotopic
+**Category:** Cysts and Tumors | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- Dermoid contains skin appendages; epidermoid does not; median, above or below geniohyoid and mylohyoid; dough-like feel; 5% malignant change in an element (OMS Reference, p679-p680).
+- Above geniohyoid: raised tongue; below: submental double chin (p679-p680).
+- Branchial cleft cyst: at mandibular angle anterior to sternocleidomastoid, 20-40 years; lymphoid tissue in wall (p680).
+- Thyroglossal duct cyst: midline, moves on swallowing and tongue protrusion; excise with tract and central 1-2 cm of hyoid (p681).
+- Cystic hygroma: lymphangioma in infancy, compressible, transilluminant; early excision (p681).
+
+> [!TIP]
+> **Clinical Pearl:** Movement on tongue protrusion is pathognomonic of a thyroglossal cyst; brilliant transillumination in an infant points to cystic hygroma.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the developmental cysts of the floor of the mouth and neck.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Dermoid and epidermoid cysts.
+2. **[Predicted]** Thyroglossal duct cyst.
+3. **[Predicted]** Cystic hygroma.
+4. **[Predicted]** Branchial cleft cyst.
+5. **[Predicted]** Parasitic cysts of orofacial tissues.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Difference between dermoid and epidermoid?
+2. **[Predicted]** Pathognomonic sign of thyroglossal cyst?
+3. **[Predicted]** Why remove part of the hyoid?
+
+
+#### 2. Dermoid and Epidermoid Cysts
+
+(`OMS Reference` [p679-p680]; Figs 37.18)
+
+**Dermoid:** a form of cystic teratoma, epithelium lined with skin appendages (hair, sebaceous glands, teeth). **Epidermoid:** epithelium lined without appendages.
+
+- Uncommon; young adolescents; no sex predilection.
+- Nonodontogenic developmental, from midline epithelial rests after fusion of mandibular and hyoid arches; ectoderm, mesoderm and endoderm; **5%** have malignant change in one element.
+- **Median** dermoids in floor of mouth above or below geniohyoid, superior or inferior to mylohyoid; lateral ones rare.
+- **Above geniohyoid:** elevate tongue (mastication and speech difficulty). **Below:** submental swelling, "double chin". Small in infancy, enlarge to several cm; **dough-like** feel.
+- Lined by keratinizing stratified squamous epithelium with keratin; dermoid has appendages in the wall.
+- **Excision:** intraoral for floor of mouth; large ones below mylohyoid: horizontal midline submandibular incision.
+
+
+#### 3. Branchial Cleft (Lymphoepithelial) Cyst
+
+(`OMS Reference` [p680])
+
+Branchial arch remnants; cervical commoner than intraoral (**Bhaskar 1966**).
+
+- All ages, mostly **20 to 40**; uncommon in children; no sex predilection.
+- **Angle of mandible anterior to sternocleidomastoid** or parotid region; also floor of mouth, ventral tongue, soft palate, anterior pillar, buccal vestibule.
+- Neck lesions up to 10 cm, soft fluctuant, may form fistula; intraoral **1 to 10 mm**, submucosal, mobile (confused with mucocele, lipoma, fibroma).
+- **Theories:** remnants of branchial clefts and pouches; residual cervical sinus epithelium; salivary inclusions in parotid nodes; cystic change in cervical node epithelial inclusions (benign lymphoepithelial cyst).
+- Cervical: ciliated or nonciliated pseudostratified columnar with goblet cells over lymphoid germinal centres; mucus and parakeratotic cells. Intraoral: stratified squamous, watery fluid, lymphoid envelope.
+- Aspiration or drainage recurs: **complete excision.**
+
+
+#### 4. Thyroglossal Duct Cyst
+
+(`OMS Reference` [p680-p681])
+
+- Rare; highest in infancy and 2nd decade.
+- **Midline** anywhere from **foramen cecum** to thyroid isthmus: floor of mouth, around hyoid, thyroid cartilage.
+- Thyroid rudiment forms about the 4th week between 1st and 2nd arch derivatives; the duct extends to the thyroid and disappears by about the 10th week; residues form cysts.
+- Soft, tender, movable midline swelling; **pathognomonic movement on swallowing and tongue protrusion**; dysphagia, dysphonia (printed "dysphoria") or dyspnea; **1 to 5 cm**; **25%** develop a sinus from infection; disfigurement and recurrent infection.
+- Above hyoid: stratified squamous; below: ciliated respiratory or columnar; may vary; lymphoid, thyroid or mucous tissue in wall.
+- **Complete radical excision with tract**; the **central 1 to 2 cm of hyoid** may need removal.
+
+
+#### 5. Cystic Hygroma
+
+(`OMS Reference` [p681])
+
+A **lymphangioma**: communicating cavernous lymphatic spaces form large thin walled cysts.
+
+- First months of life, at birth or before 2 years.
+- Floor of mouth, under jaw, neck, axilla.
+- Painless, **compressible**, may enlarge, stay or regress; bluish skin, **transillumination positive**; sudden enlargement with upper respiratory infection may obstruct airway (tracheostomy or surgery).
+- Dilated spaces lined by **endothelium.**
+- **Early excision** even in newborns (infiltrates muscle and nerves); no satisfactory nonsurgical treatment (sclerosants failed); remove the wall as completely as possible.
+
+
+#### 6. Parasitic and Heterotopic Cysts
+
+(`OMS Reference` [p681-p682])
+
+**Parasitic:** **hydatid** cyst of echinococcosis, larvae of *E. granulosus* (dog tapeworm); **cysticercosis** from *Taenia solium* (pork tapeworm). Larvae penetrate intestinal mucosa and spread by blood and lymph to orofacial tissues.
+
+**Oral cysts with gastric or intestinal epithelium:** extremely rare; mostly infants and children; sublingual region, apex and dorsum of tongue. **Gorlin and Jirasek** hypothesis: in the 3 to 4 mm embryo the primitive stomach lies in the mid neck near the tongue anlage, so ectoderm and endoderm mix. Lined partly by stratified squamous and partly gastric mucosa, with glands, goblet cells, sometimes muscularis mucosa. **Surgical excision.**
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a sagittal section of floor of mouth and neck with dermoid above and below geniohyoid and the thyroglossal duct course from foramen cecum. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Midline Neck and Floor Swellings
+
+| Feature | Dermoid | Thyroglossal | Cystic hygroma |
+| --- | --- | --- | --- |
+| Age | Adolescent | Infancy, 2nd decade | Infancy |
+| Sign | Dough-like | Moves with tongue protrusion | Transilluminant |
+| Treatment | Excision | Excision with tract and hyoid centre | Early excision |
+| Source | OMS Reference [p679-p681] |  |  |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a sagittal section of floor of mouth and neck with dermoid above and below geniohyoid and the thyroglossal duct course from foramen cecum.
+
+
+### High-Yield Viva Voce Pearls
+- Dermoid versus epidermoid? (Answer: Dermoid has skin appendages. [p679])
+- Muscle deciding presentation? (Answer: Geniohyoid (and mylohyoid). [p679])
+- Feel of dermoid? (Answer: Dough-like. [p680])
+- Malignant change risk? (Answer: 5% in one tissue element. [p679])
+- Site of branchial cyst? (Answer: Angle of mandible anterior to sternocleidomastoid. [p680])
+- Wall of branchial cyst? (Answer: Lymphoid tissue. [p680])
+- Origin of thyroglossal duct? (Answer: Foramen cecum. [p681])
+- Pathognomonic sign? (Answer: Movement on swallowing and tongue protrusion. [p681])
+- Hyoid removal? (Answer: Central 1 to 2 cm. [p681])
+- What is cystic hygroma? (Answer: A lymphangioma with large thin walled cystic spaces. [p681])
+- Lining of hygroma? (Answer: Endothelium. [p681])
+- Parasite of hydatid cyst? (Answer: Echinococcus granulosus. [p681])
+- Parasite of cysticercosis? (Answer: Taenia solium. [p681])
+
+
+---
+
+<a id='cyst_ch37_diagnosis_aspiration_biopsy_assessment'></a>
+## Diagnosis of Cysts of the Jaws: Clinical Features, Vitality Tests, Radiography, Aspiration, Biopsy and Assessment
+**Category:** Cysts and Tumors | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- A smooth rounded expansion of the jaw is a cyst until proved otherwise; expansion of both plates suggests a lesion other than a cyst (OMS Reference, p682).
+- Vitality tests on all related teeth before and after treatment (p682).
+- Periapical, occlusal, oblique lateral, OPG, PA mandible, Water's projection, CT and contrast (lipiodol, triosil) (p683).
+- Aspirate with an 18 gauge needle and 5 or 10 mL syringe; failure to aspirate liquid usually means a solid tumor (p683-p684).
+- Keratocyst protein under 5.0 g/100 mL with parakeratinized cells; dentigerous protein above 4.0 g/100 mL with cholesterol (p683).
+
+> [!TIP]
+> **Clinical Pearl:** Place the biopsy incision so that it can be incorporated in the definitive flap and closed over sound bone.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** How will you diagnose a cyst of the jaw? Describe the clinical features and investigations.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Aspiration in the diagnosis of cysts.
+2. **[Predicted]** Radiography of jaw cysts.
+3. **[Predicted]** Egg shell crackling.
+4. **[Predicted]** Why should cysts be treated?
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Gauge of aspiration needle?
+2. **[Predicted]** Which view for anterior antral cysts?
+3. **[Predicted]** What does failure to aspirate mean?
+
+
+#### 2. Why Treat a Cyst
+
+(`OMS Reference` [p682])
+
+Cysts tend to increase in size and disfigure; tend to get infected; weaken the jaw (pathological fracture); some undergo changes so histology is needed for certainty; can prevent eruption and disturb the dentition.
+
+
+#### 3. Clinical Features in Diagnosis
+
+(`OMS Reference` [p682])
+
+- Most are found on radiographs before expansion shows.
+- **Smooth rounded expansion: a cyst until proved otherwise.**
+- Change in denture fit with swelling: suspect cyst/tumor.
+- Missing tooth, especially in the young: dentigerous cyst.
+- Carious, discolored, fractured or heavily filled related tooth: apical periodontal cyst.
+- Tilted crowns: roots displaced by cyst/tumor.
+- Fluid escaping from a socket on extraction with a sizeable radicular cyst.
+- Infected cysts: painful tender swelling, sinuses.
+- Percussion over a solitary bone cyst: dull or hollow.
+- Fissural cysts small; periodontal cysts anywhere in the arch; dentigerous mainly third molars, canines, premolars; solitary bone cyst virtually mandibular; static cavity beneath the dental canal.
+- Large cysts deflect the neurovascular bundle; paresthesia and anesthesia rare; infection may cause neuropraxia.
+- Smooth hard painless prominence, usually labial; lingual expansion alone possible with odontogenic cysts of ramus or third molar; **expansion of both plates generally indicates a lesion other than a cyst.**
+- **Egg shell crackling:** thinned fragile outer shell; **fluctuation:** lining immediately beneath mucosa.
+
+
+#### 4. Vitality Tests
+
+(`OMS Reference` [p682])
+
+Essential **preoperatively and postoperatively** on all related teeth whatever the treatment. Vital beside primordial, fissural, solitary bone and other nonodontogenic cysts (unless coincidental disease); **nonvital** with apical periodontal cysts; **vital** with lateral periodontal cyst; infected cysts may give temporary absent response from pressure.
+
+
+#### 5. Radiography and Contrast
+
+(`OMS Reference` [p683])
+
+| View | Use |
+|---|---|
+| Periapical | Clear image of small lesions |
+| Maxillary occlusal | Palatal bone destruction |
+| Mandibular occlusal | Inner or outer plate expansion |
+| Oblique lateral, OPG | Full extent and damage to neighbours |
+| PA mandible | Lateral and medial ramus expansion; posterior antral cyst |
+| **Water's** | Anterior antral cysts |
+| CT | Large and multicystic lesions |
+
+Multilocular lesions: differentiate giant cell lesions, myxoma, hemangioma, ameloblastoma.
+
+**Radiopaque dyes** (lipiodol, triosil) injected after aspiration when size and relations are doubtful; not with force, avoid soft tissue overflow; aspirate the contrast afterwards. Also follows regression of a marsupialized lesion.
+
+
+#### 6. Aspiration (Table 37.4)
+
+(`OMS Reference` [p683-p684])
+
+Distinguishes maxillary cyst from sinus, cyst from solid tumor, ABC from central cavernous hemangioma, and cysts from one another. After topical or a little local anesthetic, use an **18 gauge** needle with a **5 or 10 mL** syringe. **Failure to aspirate liquid usually means a solid tumor.**
+
+| Pathology | Aspirate | Other findings |
+|---|---|---|
+| Dentigerous cyst | Clear pale straw fluid | Cholesterol crystals; protein over 4.0 g/100 mL (like serum) |
+| Keratocystic odontogenic tumor | Dirty creamy white viscoid suspension | Parakeratinized epithelium; protein under 5.0 g/100 mL, mostly albumin |
+| Periodontal cysts | Clear pale yellow straw fluid | Cholesterol crystals; protein 5 to 11 g/100 mL |
+| Infected cyst | Pus or brownish, seropurulent, pasty or caseous | Polymorphs, foam cells, cholesterol clefts |
+| Mucocele, ranula | Mucus | |
+| Gingival cyst | Clear fluid | |
+| Solitary bone cyst | Serous or sanguineous fluid, blood or empty | Necrotic clot |
+| Stafne's cavity | Empty, yields air | |
+| Dermoid | Thick sebaceous material | |
+| Fissural | Mucoid fluid | |
+| Vascular cyst walls | Fresh blood | |
+| Intramedullary cavernous hemangioma | Syringe full of venous blood | |
+| Arterial or AV malformation | Bright red pulsatile blood that pushes the plunger | |
+
+
+#### 7. Biopsy
+
+(`OMS Reference` [p684])
+
+Valuable for differential diagnosis and to separate cyst from tumor; under local anesthesia or conscious sedation. Place the incision with the future exposure in mind so closure is accurate and infection avoided. Send for histopathology. Generally advisable before surgery for **large lesions and when in doubt.**
+
+
+#### 8. Assessment
+
+(`OMS Reference` [p684])
+
+- Size and extent of bone loss; if fracture risk, prepare splints or intermaxillary ligation or plan immediate grafting.
+- Relation to nose, sinus, inferior dental and infraorbital nerves, orbital floor.
+- Preserve vital, periodontally sound functional teeth.
+- Nonvital teeth in sound bone: root filling and apicoectomy; nonfunctional mobile unrestorable: extract.
+- Extensive loss: consent and planned rehabilitation (reconstruction plates, grafts, hydroxyapatite).
+- Acutely infected: antibacterials or drainage before surgery.
+- Multicystic: look for a syndrome.
+- Vitality tests until bone formation is complete.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a diagnostic flow chart: history and examination, vitality, radiographs, aspiration, biopsy, assessment. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Aspirates: Dentigerous, Keratocyst and Periodontal
+
+| Feature | Dentigerous | Keratocyst | Periodontal |
+| --- | --- | --- | --- |
+| Appearance | Straw, clear | Creamy white viscoid | Straw, clear |
+| Protein per 100 mL | Over 4.0 g | Under 5.0 g | 5 to 11 g |
+| Cells or crystals | Cholesterol | Parakeratinized cells | Cholesterol |
+| Source | OMS Reference [p683] |  |  |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a diagnostic flow chart: history and examination, vitality, radiographs, aspiration, biopsy, assessment.
+
+
+### High-Yield Viva Voce Pearls
+- Smooth rounded jaw expansion means? (Answer: A cyst until proved otherwise. [p682])
+- Expansion of both cortices suggests? (Answer: A lesion other than a cyst. [p682])
+- When are vitality tests done? (Answer: Before and after treatment on all related teeth. [p682])
+- View for anterior antral cyst? (Answer: Water's projection. [p683])
+- View for palatal destruction? (Answer: Maxillary occlusal. [p683])
+- Contrast media named? (Answer: Lipiodol and triosil. [p683])
+- Needle for aspiration? (Answer: 18 gauge with 5 or 10 mL syringe. [p684])
+- Failure to aspirate means? (Answer: Usually a solid tumor. [p684])
+- Aspirate of keratocyst? (Answer: Creamy white suspension with parakeratinized cells, protein under 5 g/100 mL. [p683])
+- Protein in dentigerous cyst? (Answer: Over 4 g/100 mL. [p683])
+- Sign of AV malformation on aspiration? (Answer: Bright red pulsatile blood pushing the plunger. [p683])
+- Aspirate of Stafne cavity? (Answer: Air from an empty cavity. [p683])
+- When is biopsy advised? (Answer: Large lesions and doubtful cases. [p684])
+
+
+---
+
+<a id='cyst_ch37_marsupialization_partsch_and_modifications'></a>
+## Marsupialization (Decompression): Principle, Indications, Partsch I, Partsch II (Waldron) and Opening into Nose or Antrum
+**Category:** Cysts and Tumors | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- Marsupialization creates a surgical window in the cyst wall and evacuates contents, lowering pressure to promote shrinkage and bone fill (OMS Reference, p684).
+- Indications: young child with tooth germs, debilitated elderly, proximity to vital structures, eruption of teeth, very large cyst, vitality of many teeth (p684).
+- Partsch I: window 1 cm or larger, 0.5-1 cm from gingival margin or inverted U flap; suture lining to mucosa; pack 7-14 days (p685-p686).
+- Waldron (1941) or Partsch II: marsupialization then later enucleation (p686).
+- Disadvantages: pathologic tissue left behind, lining not fully examined, long healing and aftercare (p685).
+
+> [!TIP]
+> **Clinical Pearl:** Marsupialization trades a small operation for long aftercare and unexamined tissue: choose it when enucleation would cost a tooth, a nerve or the mandible.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Define marsupialization. Give its indications, advantages, disadvantages and technique.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Partsch II operation.
+2. **[Predicted]** Marsupialization into the antrum.
+3. **[Predicted]** Cyst plug.
+4. **[Predicted]** Whitehead's varnish.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Who described Partsch II?
+2. **[Predicted]** How long is the pack kept?
+3. **[Predicted]** Size of window?
+
+
+#### 2. Basic Methods of Treatment
+
+(`OMS Reference` [p684])
+
+1. **Marsupialization (decompression):** Partsch I; Partsch II (marsupialization then enucleation); marsupialization by opening into nose or antrum.
+2. **Enucleation:** with packing; with primary closure; with primary closure and reconstruction/bone grafting.
+
+
+#### 3. Principle and Indications
+
+(`OMS Reference` [p684])
+
+> "Marsupialization (Partsch) or decompression refers to creating a surgical window in the wall of the cyst, and evacuation of the cystic contents." (`OMS Reference` [p684])
+
+It lowers intracystic pressure and promotes shrinkage and bone fill; only the window piece is removed.
+
+- **Age:** young child with developing germs (enucleation would damage buds); elderly debilitated patient (less stressful).
+- **Vital structures:** risk of oronasal/oroantral fistula, neurovascular injury or damage to vital teeth.
+- **Eruption:** dentigerous or pseudofollicular keratocyst in the young.
+- **Size:** very large cysts where enucleation risks fracture.
+- **Vitality:** many adjacent erupted apices involved.
+
+
+#### 4. Advantages and Disadvantages
+
+(`OMS Reference` [p684-p685])
+
+**Advantages:** simple; spares vital structures; allows eruption; prevents oronasal/oroantral fistula and pathological fracture; less operating time and blood loss; lining shrinks; endosteal bone forms; ridge preserved.
+
+**Disadvantages:** pathologic tissue left in situ; entire lining not examined; slow healing; inconvenience; long follow up; irrigation; plug adjustments; pack changes; possible secondary surgery; slit-like food pockets; risk of invagination and new cyst.
+
+
+#### 5. Partsch I Technique
+
+(`OMS Reference` [p685-p686]; Figs 37.19)
+
+1. LA, or GA/conscious sedation. **Aspirate** the contents.
+2. **Incision:** circular, oval or elliptic **1 cm or larger**, **0.5 to 1 cm** from gingival margins or crest; or **inverted U flap** based at the buccal sulcus.
+3. **Thin bone:** incise through mucoperiosteum, bone and lining into the cavity. **Thick bone:** circle of bur holes joined and removed with rongeur or mosquito forceps.
+4. Remove the lining window with a scalpel against the bone edge; **send for histology**; inspect the rest; irrigate.
+5. Suture lining to oral mucosa (continuous or interrupted); or turn the U flap into the cavity and suture the rest (overlap does not matter).
+6. **Pack** with half or one inch ribbon gauze with antibiotic ointment, Whitehead's varnish, tincture benzoin or **BIPP**; lay along the floor side to side; secure with sutures; keep **7 to 14 days**; by 2 weeks the junction has healed.
+7. **Maintenance:** irrigate with antiseptic rinse from a disposable syringe.
+8. **Plug:** keeps the orifice patent and clean; stable, retentive, cannot be swallowed or inhaled; resilient first, later acrylic from a wax or compound impression (may attach to a denture); vent to prevent pressure.
+9. **Healing:** some permanent depression of the alveolus may remain.
+
+**Whitehead's varnish:** benzoin 10 g, iodoform 10 g, storax 7.5 g, balsam of Tolu 5 g, solvent ether to 100 mL.
+
+
+#### 6. Partsch II (Waldron 1941)
+
+(`OMS Reference` [p686])
+
+Two stages: marsupialize, then **enucleate** when the cavity is smaller and examine all tissue.
+
+**Indications:** bone has covered vital structures; bone fill has strengthened the jaw; patient cannot keep the cavity clean; to detect occult pathology.
+
+**Advantages:** thickened lining eases enucleation; spares vital structures; less morbidity; faster healing; residual tissue examined. **Disadvantage:** second operation and its complications.
+
+
+#### 7. Marsupialization by Opening into Nose or Antrum
+
+(`OMS Reference` [p686-p687]; Figs 37.20)
+
+For large maxillary cysts encroaching on antrum or nose.
+
+**Advantages:** primary oral closure; pressure relieved into sinus or nose; cavity becomes lined by respiratory epithelium; adjacent structures protected; normal antral and nasal anatomy restored. **Disadvantage:** oroantral or oronasal fistula if the wound breaks down.
+
+**Technique:** buccal approach; gingival curvilinear incision with **45 degree** releasing incisions; extract or root treat involved teeth; raise flap with Howarth's elevator; enlarge the bony opening with rongeurs sparing infraorbital nerve and lining; make a window in the lining (Partsch I) or enucleate it whole; **second unroofing** of antral lining to join the cavities so ciliated mucus secreting epithelium lines it; intranasal antrostomy may be added; pack with benzoin or antibiotic ribbon gauze or antral balloon; watertight primary closure.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: cross-sections of Partsch I (window, sutured margin, pack), then shrinkage and enucleation of Partsch II. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Marsupialization versus Enucleation
+
+| Feature | Marsupialization | Enucleation |
+| --- | --- | --- |
+| Lining | Left in situ | Removed entirely |
+| Histology | Window only | Whole lining |
+| Healing | Slow, open | Rapid, primary |
+| Aftercare | Packs, plug, irrigation | Little |
+| Source | OMS Reference [p684-p687] |  |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** cross-sections of Partsch I (window, sutured margin, pack), then shrinkage and enucleation of Partsch II.
+
+
+### High-Yield Viva Voce Pearls
+- Define marsupialization. (Answer: Creating a surgical window in the cyst wall and evacuating contents. [p684])
+- Effect on pressure? (Answer: Lowers intracystic pressure so the cyst shrinks and bone fills. [p684])
+- Give four indications. (Answer: Young child, debilitated elderly, near vital structures, eruption of teeth, very large cyst. [p684])
+- Main disadvantage? (Answer: Pathologic tissue left and not fully examined. [p685])
+- Size of window? (Answer: 1 cm or larger. [p685])
+- Distance from gingival margin? (Answer: 0.5 to 1 cm. [p685])
+- Pack duration? (Answer: 7 to 14 days. [p686])
+- What is BIPP? (Answer: Bismuth iodoform paraffin paste. [p686])
+- Whitehead varnish constituents? (Answer: Benzoin, iodoform, storax, balsam of Tolu in ether. [p686])
+- Why vent the plug? (Answer: To prevent pressure build up. [p686])
+- Partsch II is also called? (Answer: Waldron's method, 1941. [p686])
+- Releasing incision angle for antral method? (Answer: 45 degrees. [p686-p687])
+- What lines the cavity after opening into antrum? (Answer: Ciliated mucus secreting respiratory epithelium. [p687])
+
+
+---
+
+<a id='cyst_ch37_enucleation_complications_follow_up'></a>
+## Enucleation of Cysts: Packing, Primary Closure (Intraoral and Extraoral), Reconstruction, Complications and Follow Up
+**Category:** Cysts and Tumors | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- Enucleation lets a mucoperiosteal flap cover the cavity, which fills with clot that organizes into bone (OMS Reference, p687).
+- Intraoral: flap on sound bone, lining eased with concave surface of instrument facing it; separate along nerves, never across (p688).
+- Extraoral: incision 1.5-2 cm below the inferior border, adrenaline saline 1:300,000, protect marginal mandibular nerve (p688-p689).
+- Remove 1-2 mm of peripheral bone; Stoelinga: Carnoy's solution to reduce recurrence; drain 48-72 hours if over 4-5 cm (p689-p690).
+- Perforated destroyed mandible: reconstruction plate or graft with intermaxillary ligation 4-6 weeks; follow primordial cysts at least up to 8 years (p690).
+
+> [!TIP]
+> **Clinical Pearl:** Dissect along the nerve, never across it, and keep the curette's concave face toward the lining so the sac comes out whole.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe enucleation of jaw cysts by intraoral and extraoral approaches. Add a note on complications.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Enucleation with primary closure.
+2. **[Predicted]** Enucleation and packing.
+3. **[Predicted]** Complications of cyst surgery.
+4. **[Predicted]** Carnoy's solution in cyst surgery.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Indications of enucleation?
+2. **[Predicted]** Where is the submandibular incision placed?
+3. **[Predicted]** Duration of drain?
+
+
+#### 2. Principle, Indications, Advantages and Disadvantages
+
+(`OMS Reference` [p687])
+
+The cavity is covered by a mucoperiosteal flap, fills with clot and organizes into normal bone.
+
+**Indications:** odontogenic primordial cysts; recurrence of any cyst.
+
+**Advantages:** primary closure; rapid healing; less postoperative care; whole lining examined.
+
+**Disadvantages:** healing cannot be observed; unerupted teeth in a dentigerous cyst removed in the young; large cyst removal weakens the mandible (fracture); damage to vital structures; pulpal necrosis.
+
+
+#### 3. Enucleation and Packing
+
+(`OMS Reference` [p687-p688])
+
+When previous or present infection in a large cyst would make primary closure fail, or edges cannot be approximated: enucleate and pack as in marsupialization; heals by granulation until epithelialized. Also used secondarily for dehiscence after primary closure.
+
+
+#### 4. Intraoral Enucleation with Primary Closure
+
+(`OMS Reference` [p688]; Figs 37.21)
+
+1. LA, sedation or GA.
+2. Incision round the necks of involved teeth and one on either side (flap on sound bone), crestal if edentulous; releasing incisions into the sulcus with a broader base; buccal or palatal; three sided (trapezoidal) flap, reflected from the anterior incision working parallel to the margin. Reflection is hard at sinus tracts or eroded cortex.
+3. Remove bone (chisel and mallet or burs, rongeur to enlarge an existing window); peel thin fragments; separate lining with mosquito forceps and elevator.
+4. Ease the lining with curved curettes, **Mitchell's trimmer** or elevator, **concave surface facing the lining**; avoid rupture; peanut gauze in a hemostat for adherent areas; aspirate to shrink the sac if needed.
+5. Separate **along the nerve, never across it or from inside the cyst** (inferior alveolar, infraorbital). Remove in one piece.
+6. Extract planned teeth; apicoectomy and seal of endodontically treated teeth; remove remnants; suture nasal or antral tears with 3-0 absorbable.
+7. Haemostasis: pressure, bone wax, gelfoam, diathermy. Irrigate with saline and **povidone iodine 2%.**
+8. Leave the cavity or fill (resorbable sponge, HA, autogenous or allogenous bone); replace flap with interdental sutures.
+
+
+#### 5. Extraoral Enucleation
+
+(`OMS Reference` [p688-p690])
+
+For large inaccessible mandibular lesions (pseudofollicular dentigerous cysts of ramus, body and angle).
+
+1. GA; infiltrate saline with adrenaline **1:300,000.**
+2. Submandibular incision (may extend behind the ramus) **1.5 to 2 cm below the inferior border** through skin and subcutaneous tissue.
+3. Layered dissection: superficial cervical fascia, platysma, deep cervical fascia; protect the **marginal mandibular nerve**; clamp and ligate facial artery and vein; cauterize small bleeders.
+4. Divide the pterygomasseteric sling, incise periosteum, raise superiorly; enlarge or create a window.
+5. Enucleate or do **marginal excision (Bramley)**; histology.
+6. Curette remnants; remove **1 to 2 mm** of peripheral bone (vulcanite round bur with irrigation).
+7. **Stoelinga:** Carnoy's solution to reduce recurrence.
+8. Layered closure; in cysts beyond **4 to 5 cm** a vacuum drain for **48 to 72 hours**; skin by interrupted, vertical mattress or subcuticular sutures; pressure dressing.
+
+
+#### 6. Enucleation with Reconstruction
+
+(`OMS Reference` [p690])
+
+When cortices and inferior border are destroyed: reconstruct primarily with a stainless steel or titanium reconstruction plate, or iliac crest or costochondral grafts; watertight intra and extraoral closure; **intermaxillary ligation 4 to 6 weeks.**
+
+
+#### 7. Complications and Follow Up
+
+(`OMS Reference` [p690])
+
+**Complications:** injury to inferior alveolar nerve or adjacent teeth; oroantral communication; hematoma; pathological fracture; acute or chronic infection before surgery; wound dehiscence; loss of tooth vitality; neuropraxia in infected cysts; postoperative infection; recurrence in some cysts; dysplastic, neoplastic or malignant change.
+
+**Follow up:** at least **up to 8 years** for primordial cysts; postoperative tooth vitality; orthodontic help for unerupted or displaced teeth; long term follow up in **Gorlin's syndrome.**
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the three sided mucoperiosteal flap, bony window, curette with concave face to the lining, and the submandibular incision 1.5 to 2 cm below the border. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Intraoral versus Extraoral Approach
+
+| Feature | Intraoral | Extraoral |
+| --- | --- | --- |
+| Lesion | Small or accessible | Large ramus, angle, body |
+| Anesthesia | LA, sedation or GA | GA |
+| Special risk | Nerve, teeth, antrum | Marginal mandibular nerve, facial vessels |
+| Source | OMS Reference [p688-p689] |  |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the three sided mucoperiosteal flap, bony window, curette with concave face to the lining, and the submandibular incision 1.5 to 2 cm below the border.
+
+
+### High-Yield Viva Voce Pearls
+- Principle of enucleation? (Answer: Flap covers the cavity; clot organizes into bone. [p687])
+- Indications? (Answer: Primordial cysts and recurrent cysts. [p687])
+- When enucleate and pack? (Answer: Infected large cyst or edges not approximable; dehiscence. [p687-p688])
+- Which surface of the curette faces the lining? (Answer: The concave surface. [p688])
+- Direction of dissection near a nerve? (Answer: Along the nerve, never across. [p688])
+- Irrigant strength? (Answer: Povidone iodine 2%. [p688])
+- Adrenaline concentration extraorally? (Answer: 1:300,000. [p688])
+- Level of submandibular incision? (Answer: 1.5 to 2 cm below the inferior border. [p688])
+- Nerve to protect? (Answer: Marginal mandibular. [p689])
+- Who advocated Carnoy's solution? (Answer: Stoelinga. [p689])
+- When drain? (Answer: Cysts beyond 4 to 5 cm, for 48 to 72 hours. [p689-p690])
+- IML after reconstruction? (Answer: 4 to 6 weeks. [p690])
+- Follow up for primordial cysts? (Answer: At least up to 8 years. [p690])
+
+
+---
+
 <a id='inf_ch42_etiology_classification_pathways_abscess_cellulitis'></a>
 ## Etiology, Classification and Pathways of Odontogenic Infection: Abscess versus Cellulitis, Acute and Chronic Forms
 **Category:** Orofacial Infections | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
@@ -18910,6 +20942,7 @@ Draw in exam: Flowchart 43.1: ORN, Stage I (exposed bone, 30 HBO, examine the wo
 - Orofacial infections (Ch 42): second and third molar apices lie below the mylohyoid line (submandibular), premolars and first molars above it (sublingual); Hilton's method; drain 24 hours to 2-7 days; admission if fever over 101 F; trismus under 30 mm means difficult intubation; Ludwig's angina is bilateral submandibular, sublingual and submental (OMS Reference, p851-p903).
 - Osteomyelitis and ORN (Ch 43): Nelaton 1834; acute versus chronic limit 1 month; radiographic change after 3 weeks and 30-60% mineral loss; penicillin first choice; decortication 1-2 cm (Obwegeser 1960); HBO 90 minutes at 2.4 ATA; Antikoch's four drugs; ORN mandible 2-3%, extraction trigger 60-89%, Marx Three H (OMS Reference, p904-p938).
 - Preprosthetic surgery (Ch 36): correct, extend or augment the ridge; EBL up to 1 mm/year, mandible 4 times maxilla; Dean's intraseptal alveoloplasty needs no flap; lip switch needs 15 mm bone; superior border graft under 10 mm, inferior under 5-8 mm; alveolar distraction 5-7 days latency, 1 mm/day, 3-4 months consolidation (OMS Reference, p621-p654).
+- Cysts (Ch 37): radicular 75% of jaw cysts; dentigerous 20% of epithelial cysts, follicle over 3-4 mm; primordial recurs 5-62%; pressure 70 cm water; aspirate with 18 gauge needle; marsupialize children, debilitated and near vital structures; glandular cyst recurs 30%, ABC 26-53% (OMS Reference, p657-p690).
 
 > [!TIP]
 > **Clinical Pearl:** Keep three number sets sharp: the nerve resting potential (-70 to -90 mV), the dose limits (4.4 or 7.0 mg/kg lignocaine; 0.2 or 0.04 mg epinephrine) and the injection depths (PSA 16 mm, Gow-Gates 25 mm, Vazirani-Akinosi 25-30 mm).
@@ -19300,6 +21333,26 @@ Draw in exam: Flowchart 43.1: ORN, Stage I (exposed bone, 30 HBO, examine the wo
 | PMSO | **5 mm** above apices `[p648]` |
 | Distraction | Latency **5-7 days**, **1 mm/day**, consolidation **3-4 months** `[p650]` |
 | Mental nerve | Foramen **1.5 cm** from crest; move **8-10 mm** `[p652-p653]` |
+
+
+#### Cysts of the Jaws (Ch 37): Numbers and Names
+
+| Item | Exact Value / Fact (`OMS Reference`) |
+|---|---|
+| Hydrostatic pressure | About **70 cm water** `[p659]` |
+| Primordial cyst | **5-10%**; lining **5-8** cells; recurrence **5-62%** `[p661]` |
+| Dentigerous cyst | Paget **1863**; **20%**; follicle over **3-4 mm** `[p662-p663]` |
+| Lateral periodontal / adult gingival | **0.7%** / **0.5%** of oral cysts `[p664, p677]` |
+| Glandular odontogenic cyst | Recurrence **30%** `[p665]` |
+| Radicular cyst | **75%** of jaw cysts; 3rd-4th decade `[p667]` |
+| Normal incisive fossa | Under **6 mm** (Kay 1972) `[p671]` |
+| Aneurysmal bone cyst | Recurrence **26-53%**; no radiotherapy `[p676]` |
+| Thyroglossal cyst | Remove central **1-2 cm** of hyoid `[p681]` |
+| Aspiration | **18 gauge**, 5 or 10 mL `[p684]` |
+| Aspirate protein | Dentigerous over **4**, keratocyst under **5**, periodontal **5-11** g/100 mL `[p683]` |
+| Marsupialization | Window **1 cm**; pack **7-14 days** `[p685-p686]` |
+| Extraoral incision | **1.5-2 cm** below border; adrenaline **1:300,000** `[p688]` |
+| Primordial follow up | Up to **8 years** `[p690]` |
 
 
 ### High-Yield Viva Voce Pearls
