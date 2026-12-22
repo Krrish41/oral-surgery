@@ -5111,6 +5111,120 @@
     ]
   },
   {
+    "id": "cardiac-arrest-and-cpr-definition-pathophysiology-causes-and-diagnosis",
+    "title": "Cardiac Arrest and CPR: Definition, Pathophysiology, Causes and Diagnosis",
+    "category": "Medical Emergencies",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 270,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/cardiac-arrest-and-cpr-definition-pathophysiology-causes-and-diagnosis",
+    "order": 270,
+    "tags": [
+      "Medical Emergencies",
+      "omfs",
+      "cardiac-arrest-and-cpr-definition-pathophysiology-causes-and-diagnosis"
+    ]
+  },
+  {
+    "id": "basic-life-support-airway-management-and-foreign-body-obstruction",
+    "title": "Basic Life Support: Airway Management and Foreign Body Obstruction",
+    "category": "Medical Emergencies",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 271,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/basic-life-support-airway-management-and-foreign-body-obstruction",
+    "order": 271,
+    "tags": [
+      "Medical Emergencies",
+      "omfs",
+      "basic-life-support-airway-management-and-foreign-body-obstruction"
+    ]
+  },
+  {
+    "id": "basic-life-support-breathing-and-expired-air-resuscitation",
+    "title": "Basic Life Support: Breathing and Expired Air Resuscitation",
+    "category": "Medical Emergencies",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 272,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/basic-life-support-breathing-and-expired-air-resuscitation",
+    "order": 272,
+    "tags": [
+      "Medical Emergencies",
+      "omfs",
+      "basic-life-support-breathing-and-expired-air-resuscitation"
+    ]
+  },
+  {
+    "id": "basic-life-support-circulation-check-and-external-cardiac-compression",
+    "title": "Basic Life Support: Circulation Check and External Cardiac Compression",
+    "category": "Medical Emergencies",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 273,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/basic-life-support-circulation-check-and-external-cardiac-compression",
+    "order": 273,
+    "tags": [
+      "Medical Emergencies",
+      "omfs",
+      "basic-life-support-circulation-check-and-external-cardiac-compression"
+    ]
+  },
+  {
+    "id": "advanced-cardiac-life-support-surveys-and-drug-therapy",
+    "title": "Advanced Cardiac Life Support: Surveys and Drug Therapy",
+    "category": "Medical Emergencies",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 274,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/advanced-cardiac-life-support-surveys-and-drug-therapy",
+    "order": 274,
+    "tags": [
+      "Medical Emergencies",
+      "omfs",
+      "advanced-cardiac-life-support-surveys-and-drug-therapy"
+    ]
+  },
+  {
+    "id": "other-cpr-drugs-post-arrest-complications-and-outcome-of-resuscitation",
+    "title": "Other CPR Drugs, Post-Arrest Complications and Outcome of Resuscitation",
+    "category": "Medical Emergencies",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 275,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/other-cpr-drugs-post-arrest-complications-and-outcome-of-resuscitation",
+    "order": 275,
+    "tags": [
+      "Medical Emergencies",
+      "omfs",
+      "other-cpr-drugs-post-arrest-complications-and-outcome-of-resuscitation"
+    ]
+  },
+  {
     "id": "rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
     "title": "Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications",
     "category": "Rapid Revision & Cheat Sheet",
@@ -5119,10 +5233,10 @@
     "portal": "omfs",
     "portalName": "Oral and Maxillofacial Surgery Pro",
     "paper": "Year IV \u00b7 OMFS",
-    "chapter": 270,
+    "chapter": 276,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/oral-surgery/#/topic/rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
-    "order": 270,
+    "order": 276,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "omfs",

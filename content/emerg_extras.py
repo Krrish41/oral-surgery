@@ -414,4 +414,85 @@ EMERG_CHEAT_SECTIONS["ch51"] = {
 | Cardiac arrest | CPR 30:2, AED, adrenaline 1 mg IV `[p1069-p1073]` |""",
 }
 
-# --- chapter 52 onwards is appended below ---
+# ---------------------------------------------------------------- Chapter 52 schematics
+def _svg_compression():
+    body = _title("External cardiac compression: posture and hand site (OMS Reference p1083-p1084)")
+    body += _p("M40 230 L420 230", stroke="#475569", width=3)
+    body += _p("M60 228 Q60 190 100 190 L330 190 Q370 195 372 228 Z", "#e2e8f0", "#475569", 2)
+    body += '<circle cx="398" cy="208" r="22" fill="#fde68a" stroke="#475569" stroke-width="2"/>'
+    body += _p("M236 184 L262 184 L262 190 L236 190 Z", "#fbbf24", "#92400e", 1.5)
+    body += _p("M242 184 L246 80 M256 184 L254 80", stroke="#0369a1", width=9)
+    body += _p("M250 80 L190 110 L170 200", stroke="#0369a1", width=11)
+    body += '<circle cx="262" cy="56" r="18" fill="#bae6fd" stroke="#0369a1" stroke-width="2"/>'
+    body += _arrow("M290 110 L290 178", "#b91c1c", 3)
+    body += _lead(250, 130, 420, 80) + _lab(426, 82, "Elbows locked, arms straight", bold=True)
+    body += _lead(256, 86, 420, 56) + _lab(426, 58, "Shoulders over hands", bold=True)
+    body += _lead(262, 187, 420, 140) + _lab(426, 138, "Heel of hand, lower half", bold=True)
+    body += _lab(426, 152, "of sternum, fingers locked")
+    body += _lab(300, 130, "2 to 2.4 inches", color="#b91c1c", bold=True)
+    body += _lab(14, 258, "Rate 100-120 per minute (current standard), full release, ratio 30:2.")
+    return _svg(640, 268, body)
+
+
+def _setup52():
+    _add("emerg_ch52_arrest", _flow("Cardiac arrest: time and diagnosis (OMS Reference p1080-p1081)", [
+        ("Unresponsive", "no or abnormal breathing"), ("No central pulse", "carotid or femoral"), ("Other signs", "no heart sounds, dilated pupils, cyanosis"),
+        ("4 minutes", "brain damage begins"), ("7 minutes", "irreversible damage"), ("3-5 minutes", "defibrillate VF")]),
+         [("Define cardiac arrest.", "Inability of the heart to sustain effective output"), ("Irreversible damage?", "About 7 minutes"),
+          ("ROSC?", "Return of spontaneous circulation"), ("Indication for CPR?", "Unresponsive, not breathing normally")],
+         "Causes of arrest",
+         [("Cardiac", "heart", "Coronary disease, blocks", "Commonest group."), ("Hypoxia", "airway", "Obstruction", "Ventilate."),
+          ("Drugs and electrolytes", "chemical", "Adrenaline, potassium", "Correct.")])
+    _add("emerg_ch52_airway", _flow("Airway in basic life support (OMS Reference p1081-p1082)", [
+        ("Position", "supine on a firm surface"), ("1 Open mouth", "clear vomitus, dentures"), ("2 Head tilt, chin lift", "tongue off pharynx"),
+        ("3 Jaw thrust", "lift both mandibular angles"), ("Adjuncts", "Guedel, Safar, laryngeal mask"), ("Obstructed", "back blows, thrusts, finger sweep")]),
+         [("Triple maneuver?", "Open, tilt and lift, jaw thrust"), ("What obstructs?", "Tongue and pharyngeal tissue"), ("Back blows?", "Four"), ("Heimlich thrusts?", "6-10")],
+         "Airway methods",
+         [("Head tilt-chin lift", "two hands", "Head back", "Simple."), ("Jaw thrust", "angles", "Mandible forward", "Both hands."),
+          ("Adjunct", "device", "Oral airway, mask", "If available.")])
+    _add("emerg_ch52_breathing", _flow("Expired air resuscitation (OMS Reference p1082-p1083)", [
+        ("Check", "listen, look, auscultate"), ("Mouth to mouth", "nose pinched, 2 slow breaths"), ("Mouth to nose", "mouth cannot be sealed"),
+        ("Mouth to airway", "over an airway"), ("Barrier", "mask or face shield, one-way valve"), ("Mouth to mask", "both hands seal; oxygen port")]),
+         [("Initial breaths?", "Two"), ("Mouth to nose when?", "Mouth cannot be sealed"), ("Valve purpose?", "Protect rescuer"), ("Slow breaths why?", "Less gastric distension")],
+         "Ventilation routes",
+         [("Mouth to mouth", "direct", "Fast", "No equipment."), ("Mouth to nose", "nasal", "Trismus", "Close mouth."), ("Mouth to mask", "barrier", "Two-hand seal", "Oxygen possible.")])
+    _add("emerg_ch52_compression", _svg_compression(),
+         [("Site?", "Lower half of sternum"), ("Depth?", "2 to 2.4 inches"), ("Current rate (extra)?", "100-120"), ("Elbows?", "Locked")],
+         "Compression points",
+         [("Position", "firm", "Supine", "On chair is acceptable."), ("Hands", "heel", "Interlocked", "Lower sternum."), ("Force", "body weight", "Straight down", "Full release.")])
+    _add("emerg_ch52_acls", _flow("ACLS surveys and drugs (OMS Reference p1084-p1086)", [
+        ("First ABCD", "airway, breathing, circulation, defibrillation"), ("Second ABCD", "intubate, ventilate, IV and drugs, diagnose"), ("Adrenaline", "10 microgram/kg every 5 min"),
+        ("Atropine", "bradycardia with low pressure"), ("Lignocaine", "VT: 1 then 0.5 mg/kg"), ("Calcium, bicarbonate", "specific indications")]),
+         [("Drug of choice?", "Adrenaline"), ("Lignocaine maximum?", "3 mg/kg"), ("Calcium dose?", "10 mg/kg"), ("D of first survey?", "Defibrillation")],
+         "Arrest drugs",
+         [("Adrenaline", "pressor", "All arrests", "Coronary perfusion."), ("Atropine", "vagolytic", "Bradycardia", "0.5 mg."),
+          ("Lignocaine", "antiarrhythmic", "VT", "Infusion."), ("Bicarbonate", "buffer", "Acidosis", "Side effects.")])
+    _add("emerg_ch52_outcome", _flow("Complications and outcome of CPR (OMS Reference p1086)", [
+        ("Chest", "rib fractures, pneumothorax"), ("Abdomen", "gastric and splenic rupture"), ("Ischemia", "kidney, brain, liver"),
+        ("Good", "arrest under 6 min, CPR under 15 min"), ("Poor", "both exceeded: survival almost nil"), ("Recovery", "neurological 50%")]),
+         [("Rib complication?", "Fracture"), ("Good arrest time?", "Under 6 minutes"), ("Good CPR time?", "Under 15 minutes"), ("Neuro recovery?", "50%")],
+         "Outcome",
+         [("Favourable", "early", "Short arrest and CPR", "Satisfactory."), ("Unfavourable", "late", "Long arrest and CPR", "Poor.")])
+
+
+_setup52()
+
+EMERG_CHEAT_KEY_POINTS.append(
+    "CPR (Ch 52): brain damage at 4 minutes, irreversible at 7; adult depth 2 to 2.4 inches; current rate 100-120 and ratio 30:2 "
+    "(the chapter prints older figures) (OMS Reference, p1080-p1086).")
+
+EMERG_CHEAT_SECTIONS["ch52"] = {
+    "title": "Cardiopulmonary Resuscitation (Ch 52): Numbers",
+    "content": """| Item | Exact Value / Fact (`OMS Reference`) |
+|---|---|
+| Brain damage | About **4** minutes; irreversible about **7** `[p1080]` |
+| Defibrillation | Within **3-5 minutes** of VF `[p1080]` |
+| Back blows, thrusts | **4** and **6-10** `[p1082]` |
+| Depth | **2 to 2.4 inches** `[p1084]` |
+| Rate | Printed 100-200 and 80-100; current standard **100-120** `[p1083-p1084]` |
+| Adrenaline | **10 microgram/kg** every 5 minutes `[p1085]` |
+| Lignocaine | 1 then 0.5 mg/kg; maximum **3 mg/kg** `[p1085]` |
+| Outcome | Arrest under **6** and CPR under **15** minutes `[p1086]` |""",
+}
+
+# --- chapter 53 onwards is appended below ---
