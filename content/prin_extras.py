@@ -502,3 +502,197 @@ PRIN_CHEAT_SECTIONS["ch03"] = {
 | PEP | Within **2 h**, not after **72 h** `[p73]` |
 | Radiation threshold | **6,000 cGy** `[p76]` |""",
 }
+
+
+# ================================================================ Chapter 4
+def _svg_blades():
+    body = _title("Surgical blades and their use (OMS Reference p82)")
+    shapes = (
+        ("No. 10", "large skin incisions", "M0 34 L70 34 L70 24 Q115 8 130 30 Q110 56 70 48 L0 48 Z"),
+        ("No. 11", "stab incision", "M0 30 L70 30 L130 20 L84 50 L70 46 L0 46 Z"),
+        ("No. 12", "posterior mucogingival", "M0 30 L70 30 Q122 16 126 58 Q108 34 70 46 L0 46 Z"),
+        ("No. 15", "mucoperiosteal flap", "M0 34 L70 34 L84 30 Q112 24 110 40 Q96 52 70 46 L0 46 Z"),
+    )
+    for i, (n, use, d) in enumerate(shapes):
+        x, y = 40 + (i % 2) * 320, 40 + (i // 2) * 110
+        body += f'<g transform="translate({x},{y})"><path d="{d}" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/></g>'
+        body += _t(x + 160, y + 36, n, 11, "#0f172a", weight="bold") + _t(x + 160, y + 52, use, 9)
+    body += _t(14, 250, "Handle No. 3 = 12 cm (commonest); No. 7 = 16 cm. Load with a hemostat; pen grip.", 9.5)
+    return _svg(640, 262, body)
+
+
+def _svg_bevel():
+    body = _title("Chisel and osteotome working edges (OMS Reference p93-p94)")
+    body += _t(150, 42, "Chisel: one bevel", 10, "#0369a1", "middle", "bold") + _t(470, 42, "Osteotome: two bevels", 10, "#b91c1c", "middle", "bold")
+    body += '<path d="M120 55 L170 55 L170 190 L120 150 Z" fill="#cbd5e1" stroke="#475569" stroke-width="1.6"/>'
+    body += '<path d="M445 55 L495 55 L495 150 L470 190 L445 150 Z" fill="#cbd5e1" stroke="#475569" stroke-width="1.6"/>'
+    body += _b(40, 206, 250, 40, ["Bevel to bone: planes", "bevel away: cuts"], _BLU, 9.5) + _b(350, 206, 250, 40, ["Splits bone rather than chips it", "osteotomies, biopsy"], _RED, 9.5)
+    return _svg(640, 258, body)
+
+
+_add("prin_ch04_handling_field", _flow("From jar to drape (OMS Reference p80-p81)", [
+    ("Cheatle's", "no lock; antiseptic changed daily"), ("Sponge holder", "scrub the field; hold tongue"), ("Towel clips", "forceps type or Backhaus"),
+    ("Handle", "know name, pass firmly"), ("Clean", "moist sponge, sterile water"), ("Damages", "saline, betadine, bleach, soaps"),
+]), [
+    ("Cheatle's other name", "Transfer forceps"), ("Sponge holder", "Rampley's"), ("Backhaus joint", "Spring"),
+], "Field Instruments", [
+    ("Cheatle's", "Transfer", "No catch", "Stored in antiseptic, changed daily (p80)."),
+    ("Rampley's", "Sponge holder", "Fenestrated tip", "Scrubbing and tongue traction (p81)."),
+    ("Towel clip", "Drapes", "Box or spring joint", "Fixes drapes and cables (p81)."),
+])
+_add("prin_ch04_scalpel_scissors", _svg_blades(), [
+    ("Intraoral blade", "No. 15"), ("Stab blade", "No. 11"), ("Commonest handle", "No. 3"),
+], "Blade Selector", [
+    ("No. 10", "Skin", "Large belly", "Large skin incisions (p82)."),
+    ("No. 11", "Stab", "Pointed", "Abscess drainage (p82)."),
+    ("No. 12", "Hooked", "Mucogingival", "Posterior oral cavity (p82)."),
+    ("No. 15", "Intraoral", "Small", "Mucoperiosteal incisions (p82)."),
+])
+_add("prin_ch04_retractors", _flow("Retractors by job (OMS Reference p83-p85)", [
+    ("Langenbeck", "general, L blade"), ("Obwegeser", "ramus, forked edge"), ("Austin, Minnesota", "third molar: cheek and flap"),
+    ("Condyle", "protects medial tissue"), ("Weider", "tongue, heart shaped"), ("Seldin, malleable", "retract only; bendable strips"),
+]), [
+    ("Commonest", "Langenbeck"), ("Ramus", "Obwegeser"), ("Dull edge", "Seldin"),
+], "Retractor Explorer", [
+    ("Cheek and flap", "Third molar", "Austin, Minnesota", "Retract both at once (p83-p84)."),
+    ("Tongue", "Medial and forward", "Weider, depressor", "Avoid gagging (p84)."),
+    ("Skin edges", "Fine", "Skin hook", "Prevents dog ear (p85)."),
+])
+_add("prin_ch04_elevators", _flow("Raising a mucoperiosteal flap (OMS Reference p85-p86)", [
+    ("1 Moon's probe", "lift attached gingiva"), ("2 Pointed end", "release papillae by prying"), ("3 Broad end", "push stroke raises flap"),
+    ("Avoid", "pull stroke tears periosteum"), ("Retract", "broad end holds flap"), ("Palate", "cleft raspatory"),
+]), [
+    ("Most efficient stroke", "Push"), ("Tearing stroke", "Pull"),
+], "Stroke Types", [
+    ("Prying", "Pointed end", "Papillae", "Elevates soft tissue (p86)."),
+    ("Push", "Broad end", "Most efficient", "Reflects periosteum from bone (p86)."),
+    ("Pull", "Scrape", "Tears", "Likely to tear periosteum (p86)."),
+])
+_add("prin_ch04_hemostats_holding", _flow("Forceps by tissue (OMS Reference p86-p88)", [
+    ("Hemostat", "vessels; transverse serrations"), ("Allis", "delicate teeth; margins"), ("Babcock", "fenestrated; cyst, nodes"),
+    ("Lane", "sharp teeth; skin, muscle"), ("Tongue", "towel clip type: one point"), ("Gland", "Kocher spikes; alligator for depth"),
+]), [
+    ("Mosquito", "Small hemostat"), ("Atraumatic", "Babcock"), ("Tough tissue", "Lane"),
+], "Forceps Explorer", [
+    ("Hemostatic", "Vessels", "Three sizes", "Mosquito, Spencer Wells, Bailey (p86)."),
+    ("Tissue", "Soft tissue", "Allis, Babcock, Lane", "Chosen by toughness (p87)."),
+    ("Special", "Tongue and gland", "Kocher, alligator", "Traction and deep retrieval (p87-p88)."),
+])
+_add("prin_ch04_mouth_abscess_curettes", _flow("Hilton's method (OMS Reference p90)", [
+    ("1 Site", "most dependent part"), ("2 Incise", "skin and subcutaneous only"), ("3 Pierce", "sinus forceps through deep fascia"),
+    ("4 Open beaks", "enlarge and break loculi"), ("5 Drain", "pus escapes"), ("Trismus", "Heister stretcher, hold 5 min"),
+]), [
+    ("Hilton cuts fascia?", "No, pierced bluntly"), ("Heister hold", "5 minutes"), ("Curette origin", "curer: to cleanse"),
+], "Opening and Cleaning", [
+    ("Mouth prop", "Rubber or metal", "3-4 sizes", "Holds the mouth open (p88)."),
+    ("Mouth gag", "Under GA", "Doyen, Fergusson, Ackland", "Catch fixes opening (p90)."),
+    ("Curette", "Scraping", "Lucas, Molt", "Sockets and cysts (p90-p91)."),
+])
+_add("prin_ch04_bone_instruments", _svg_bevel(), [
+    ("Bone file stroke", "Pull"), ("Osteotome", "Bibevelled"), ("Mallet", "6 inch for minor surgery"),
+], "Bone Instruments", [
+    ("Holding", "Forceps", "Crocodile, Kocher, sequestrum", "Stabilize fragments (p91)."),
+    ("Cutting", "Spring or blade", "Rongeur, chisel, osteotome", "Remove or split bone (p92-p94)."),
+    ("Smoothing", "File", "Pull stroke", "Removes sharp margins (p93)."),
+])
+_add("prin_ch04_rotary_saws", _flow("Rotary instruments and saw (OMS Reference p94-p95)", [
+    ("Fissure burs", "557 and 703"), ("Round bur", "No. 8"), ("Handpiece", "high speed"),
+    ("Uses", "bone removal, tooth section, window"), ("Gigli saw", "wire, handles, introducer, guide"), ("Caution", "protect soft tissue"),
+]), [
+    ("Usual burs", "557, 703, No. 8"), ("Gigli saw use", "Hemimandibulectomy"),
+], "Cutting Tools", [
+    ("Bur", "Rotary", "Steel or carbide", "Fast bone removal and tooth sectioning (p94)."),
+    ("Gigli saw", "Wire", "Hand driven", "Cuts the mandible (p94)."),
+])
+_add("prin_ch04_suture_suction", _flow("Suturing and clean field (OMS Reference p95-p97)", [
+    ("Needle holder", "cross hatched, 15 cm"), ("Dean scissors", "cuts sutures"), ("Adson", "plain or toothed"),
+    ("Lister scissors", "blunt long blade"), ("Frazier tip", "No. 4 or 5, control hole"), ("Tubing", "silicone preferred"),
+]), [
+    ("Needle holder", "Mayo-Hegar"), ("Suction tip", "Frazier"), ("Toothed forceps", "Not on skin"),
+], "Suturing Tools", [
+    ("Holder", "Needle", "Box joint and catch", "Short stout beaks (p95)."),
+    ("Forceps", "Plain or toothed", "Adson, Gillie", "Choose by tissue (p96)."),
+    ("Suction", "Field", "Frazier", "Removes blood and debris (p97)."),
+])
+_add("prin_ch04_tracheostomy", _flow("Tracheostomy set in use (OMS Reference p97-p99)", [
+    ("Sharp hook", "below cricoid: steadies trachea"), ("Blunt hook", "lifts thyroid isthmus"), ("Dilator", "opens when handles close"),
+    ("Outer cannula", "flange with ties"), ("Inner cannula", "removed to clean"), ("Obturator", "guides insertion"),
+]), [
+    ("Sharp hook site", "Below cricoid"), ("Metal tube limit", "48 hours as printed"),
+], "Tube Explorer", [
+    ("Metal", "Reusable", "No cuff", "Not left beyond 48 hours as printed (p98)."),
+    ("Portex", "Disposable", "Cuffed", "Watch for pressure necrosis (p98)."),
+])
+_add("prin_ch04_trauma_instruments", _flow("Trauma instruments by bone (OMS Reference p100-p102)", [
+    ("Maxilla", "Rowe and Hayton-William"), ("Nose", "Walsham; Asche for septum"), ("Wiring", "holder, cutter, 26 G, awl"),
+    ("Fixation", "plates 1.5-2.5 mm"), ("Arch bar", "Erich: closed reduction"), ("Ligation", "nerve hook, aneurysm needle"),
+]), [
+    ("Disimpaction", "Rowe's forceps"), ("Septum", "Asche's"), ("Mandible plate", "2.5 mm"),
+], "Fracture Tools", [
+    ("Midface", "Disimpaction", "Rowe, Hayton-William", "Mobilize the maxilla (p100)."),
+    ("Nasal", "Reduction", "Walsham, Asche", "Bone and septum (p100)."),
+])
+_add("prin_ch04_orthognathic_instruments", _flow("Osteotomy instruments (OMS Reference p102-p103)", [
+    ("Subsigmoid", "sigmoid J hook"), ("Ramus, coronoid", "ramus stripper"), ("Genioplasty", "chin retractor"),
+    ("Sagittal split", "channel retractor"), ("Le Fort", "septum separator"), ("Separation", "Smith spreader, 3 blades"),
+]), [
+    ("Genioplasty", "Chin retractor"), ("Bone spreader", "Smith's"),
+], "Orthognathic Tools", [
+    ("Mandible", "Ramus and chin", "Sigmoid, stripper, channel, chin", "By osteotomy site (p102-p103)."),
+    ("Maxilla", "Le Fort", "Septum separator, spreader", "Separation and down fracture (p103)."),
+])
+_add("prin_ch04_drains", _flow("Drain types (OMS Reference p103-p106)", [
+    ("Penrose", "rubber tube; gravity only"), ("Corrugated", "after abscess; 3-5 days"), ("Feeding tube", "syringe suction"),
+    ("Foley", "balloon 5 mL"), ("Ryle's", "marks 40, 50, 60, 70 cm"), ("Hemovac", "closed suction, 800 mL"),
+]), [
+    ("Ryle's length", "105-110 cm"), ("Foley male size", "16"), ("Drain removal", "3-5 days"),
+], "Drain Explorer", [
+    ("Passive", "Gravity", "Penrose, corrugated", "Open drains (p104)."),
+    ("Active", "Negative pressure", "Feeding tube, Hemovac", "Aspirated or self suction (p104-p106)."),
+    ("Body tubes", "Bladder, stomach", "Foley, Ryle", "Long cases and feeding (p105)."),
+])
+def _svg_diathermy():
+    body = _title("Monopolar and bipolar circuits (OMS Reference p106-p107)")
+    body += _t(160, 40, "Monopolar", 10.5, "#0369a1", "middle", "bold") + _t(490, 40, "Bipolar", 10.5, "#b91c1c", "middle", "bold")
+    body += _b(95, 52, 130, 40, ["AC generator", "over 20,000 Hz"], _BLU, 9.5) + _b(425, 52, 130, 40, ["AC generator", "low power"], _RED, 9.5)
+    body += _b(20, 150, 130, 40, ["Active electrode", "small tip: heat"], _AMB, 9.5) + _b(170, 150, 130, 40, ["Indifferent plate", "back or thigh"], _SLT, 9.5)
+    body += _line(105, 92, 85, 148, True) + _line(235, 148, 215, 94, True)
+    body += _b(60, 224, 200, 30, ["Patient: current passes through"], _GRN, 9.5)
+    body += _line(85, 192, 110, 222, True) + _line(210, 222, 235, 192, True)
+    body += _line(460, 92, 460, 168) + _line(520, 92, 520, 168)
+    body += '<path d="M460 168 L483 205 M520 168 L497 205" fill="none" stroke="#475569" stroke-width="4"/>'
+    body += _b(415, 224, 150, 30, ["Tissue between the tips"], _GRN, 9.5) + _line(490, 205, 490, 222, True)
+    body += _t(14, 278, "Monopolar cuts, coagulates and fulgurates. Bipolar only coagulates and needs no plate.", 9.5)
+    return _svg(640, 290, body)
+
+
+_add("prin_ch04_diathermy_cryo", _svg_diathermy(), [
+    ("Liquid nitrogen", "-196 C"), ("Bipolar", "No indifferent electrode"), ("Generator", "Over 20,000 Hz"),
+], "Energy Devices", [
+    ("Monopolar", "Heat", "Indifferent plate", "Coagulation, cutting, fulguration (p106-p107)."),
+    ("Bipolar", "Local heat", "Forceps tips", "Safer with pacemakers (p107)."),
+    ("Cryosurgery", "Cold", "Probe", "Tumors such as ameloblastoma (p108)."),
+])
+
+PRIN_COMPARISONS.extend([
+    {"id": "comp_prin_chisel_vs_osteotome", "title": "Chisel versus Osteotome",
+     "table": [["Bevel", "Single", "Double"], ["Action", "Cuts and chips", "Splits"]]},
+    {"id": "comp_prin_mono_vs_bipolar", "title": "Monopolar versus Bipolar Diathermy",
+     "table": [["Plate", "Needed", "Not needed"], ["Function", "Cut and coagulate", "Coagulate only"]]},
+])
+PRIN_CHEAT_KEY_POINTS.append(
+    "Instruments (Ch 4): blade 15 for flaps, 11 for stab; push stroke for periosteum; bone file pulls; drains 3-5 days (OMS Reference, p82-p104).")
+PRIN_CHEAT_SECTIONS["ch04"] = {
+    "title": "Armamentarium (Ch 4): Names and Numbers",
+    "content": """| Item | Exact Value / Fact (`OMS Reference`) |
+|---|---|
+| Blades | **10** skin, **11** stab, **12** mucogingival, **15** flap `[p82]` |
+| Handle No. 3; No. 7 | **12 cm**; **16 cm** `[p82]` |
+| Burs | Fissure **557, 703**; round **No. 8** `[p94]` |
+| Needle holder | Mayo-Hegar, **15 cm** `[p95]` |
+| Suction tip | Frazier, **No. 4 or 5** `[p97]` |
+| Wire | **26 G** `[p100]` |
+| Plates | Mandible **2.5 mm** `[p101]` |
+| Ryle's tube | **105-110 cm**; 40, 50, 60, 70 cm marks `[p105]` |
+| Liquid nitrogen | **-196 C** `[p108]` |""",
+}

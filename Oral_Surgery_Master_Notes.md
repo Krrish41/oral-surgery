@@ -34,294 +34,308 @@
 29. [Treating the HIV Positive Patient: Dental Protocol and Operating Theatre Precautions](#prin_ch03_hiv_surgery) - *Principles of Oral Surgery*
 30. [The Patient Undergoing Radiation Therapy](#prin_ch03_radiotherapy) - *Principles of Oral Surgery*
 31. [Chemotherapy, Pregnancy, Lactation and FDA Drug Categories](#prin_ch03_chemo_pregnancy) - *Principles of Oral Surgery*
-32. [Local Anesthesia: Definitions, Classification of Agents, Nerve Physiology & Mechanism of Action](#la_ch09_definitions_classification_mechanism) - *Local Anesthesia*
-33. [Pharmacology of Local Anesthetics: Lignocaine, Cartridge Composition, Epinephrine, Felypressin & Maximum Doses](#la_ch09_pharmacology_lignocaine_vasoconstrictors_doses) - *Local Anesthesia*
-34. [Armamentarium, Topical Anesthesia & Infiltration Techniques in Local Anesthesia](#la_ch09_armamentarium_topical_infiltration) - *Local Anesthesia*
-35. [Maxillary Nerve Blocks: PSA, Infraorbital, Palatine, Nasopalatine & Extraoral Maxillary Block](#la_ch09_maxillary_nerve_blocks) - *Local Anesthesia*
-36. [Mandibular Nerve Blocks: Inferior Alveolar (Pterygomandibular), Mental, Gow-Gates & Vazirani-Akinosi](#la_ch09_mandibular_nerve_blocks_ianb_gow_gates_akinosi) - *Local Anesthesia*
-37. [Complications of Local Anesthesia: Local & Systemic, Causes, Prevention & Management](#la_ch09_complications_management) - *Local Anesthesia*
-38. [Exodontia: Definitions, Techniques of Extraction, Indications & Contraindications](#exo_ch18_techniques_indications_contraindications) - *Exodontia and Minor Oral Surgery*
-39. [Extraction Forceps, Elevators & Mechanical Principles (Lever, Wedge, Wheel and Axle)](#exo_ch18_forceps_elevators_mechanical_principles) - *Exodontia and Minor Oral Surgery*
-40. [Intra-alveolar (Simple) Extraction: Preparation, Positions & Step-by-Step Procedure](#exo_ch18_simple_extraction_procedure) - *Exodontia and Minor Oral Surgery*
-41. [Complications of Tooth Extraction & Post-Extraction Care (with Appendix 1 Management)](#exo_ch18_complications_post_extraction_care) - *Exodontia and Minor Oral Surgery*
-42. [Minor Oral Surgery: Purpose, Principles, Surgical Diagnosis & Basic Necessities](#exo_ch19_principles_surgical_diagnosis_necessities) - *Exodontia and Minor Oral Surgery*
-43. [Transalveolar (Open) Extraction: Indications, Pre-extraction Assessment, Multiple Extractions & Postage Stamp Technique](#exo_ch19_transalveolar_extraction_assessment_postage_stamp) - *Exodontia and Minor Oral Surgery*
-44. [Incisions and Flap Design in Oral Surgery](#exo_ch19_incisions_flap_design) - *Exodontia and Minor Oral Surgery*
-45. [Tissue Handling, Hemostasis, Dead Space, Decontamination & Debridement](#exo_ch19_tissue_handling_hemostasis_dead_space_debridement) - *Exodontia and Minor Oral Surgery*
-46. [Impacted Teeth: Definitions, Terminology, Etiology & Theories of Impaction](#exo_ch20_impaction_definitions_etiology) - *Exodontia and Minor Oral Surgery*
-47. [Supernumerary Teeth & Frequency of Impacted Teeth](#exo_ch20_supernumerary_teeth_frequency) - *Exodontia and Minor Oral Surgery*
-48. [Indications for Removal of Impacted Third Molars, Pericoronitis & Risk-Benefit](#exo_ch20_indications_pericoronitis_risk_benefit) - *Exodontia and Minor Oral Surgery*
-49. [Classification of Impacted Teeth: AAOMS, Winter, Pell and Gregory, Quek, Maxillary Third Molar & Canine Classes](#exo_ch20_classification_impacted_teeth) - *Exodontia and Minor Oral Surgery*
-50. [Radiological Examination, Factors of Surgical Difficulty & Difficulty Indices](#exo_ch20_radiology_difficulty_indices) - *Exodontia and Minor Oral Surgery*
-51. [Surgical Removal of Impacted Teeth: Isolation, Anesthesia, Flaps, Bone Removal, Sectioning & Closure](#exo_ch20_surgical_removal_technique) - *Exodontia and Minor Oral Surgery*
-52. [Germectomy, Coronectomy & Complications of Impacted Tooth Surgery](#exo_ch20_germectomy_coronectomy_complications) - *Exodontia and Minor Oral Surgery*
-53. [Surgical Endodontics: Definition, Objectives, Indications & Contraindications](#exo_ch21_surgical_endodontics_indications_contraindications) - *Exodontia and Minor Oral Surgery*
-54. [Apicoectomy: Procedures, Flaps, Steps, Retropreparation, Retrograde Filling & Complications](#exo_ch21_apicoectomy_technique_retrograde_filling) - *Exodontia and Minor Oral Surgery*
-55. [Anatomy of the Temporomandibular Joint: Bony Components, Capsule, Ligaments and Articular Disk](#tmj_ch22_anatomy_capsule_ligaments_disk) - *Temporomandibular Joint*
-56. [TMJ: Blood Supply, Nerve Supply, Movements and Distinctive Features](#tmj_ch22_nerve_supply_movements_features) - *Temporomandibular Joint*
-57. [Classification of Temporomandibular Joint Disorders and Trismus](#tmj_ch22_disorders_classification_trismus) - *Temporomandibular Joint*
-58. [Dislocation of the TMJ: Classification, Acute Dislocation, Reduction and Long-standing Dislocation](#tmj_ch22_acute_and_long_standing_dislocation) - *Temporomandibular Joint*
-59. [Chronic Recurrent (Habitual) Dislocation of the TMJ: Etiology, Management and Eminectomy](#tmj_ch22_recurrent_dislocation_and_eminectomy) - *Temporomandibular Joint*
-60. [Surgical Approaches to the Temporomandibular Joint and Mandibular Condyle](#tmj_ch22_surgical_approaches) - *Temporomandibular Joint*
-61. [TMJ Ankylosis: Definition, Classification, Etiopathology and Pathogenesis](#tmj_ch23_definition_classification_etiology) - *Temporomandibular Joint*
-62. [TMJ Ankylosis: Clinical Features, Radiology, Sawhney and CT Grading, and Sequelae](#tmj_ch23_clinical_features_diagnosis_grading) - *Temporomandibular Joint*
-63. [Management of TMJ Ankylosis: Condylectomy, Gap Arthroplasty and Interpositional Arthroplasty](#tmj_ch23_condylectomy_gap_interpositional_arthroplasty) - *Temporomandibular Joint*
-64. [Kaban's Protocol, Temporalis Myofascial Flap and Costochondral Graft Reconstruction](#tmj_ch23_kaban_protocol_temporalis_costochondral) - *Temporomandibular Joint*
-65. [Complications of Ankylosis Surgery, Frey's Syndrome and Reankylosis](#tmj_ch23_complications_frey_syndrome_recurrence) - *Temporomandibular Joint*
-66. [Myofascial Pain Dysfunction Syndrome: Definition, History, Trigger Points and Etiopathogenesis](#tmj_ch24_mpds_definition_etiology) - *Temporomandibular Joint*
-67. [MPDS: Symptoms, History Taking and Physical Examination of the Masticatory System](#tmj_ch24_symptoms_history_examination) - *Temporomandibular Joint*
-68. [MPDS and TMJ Disorders: Radiographs, Advanced Imaging and Psychological Evaluation](#tmj_ch24_imaging_psychological_evaluation) - *Temporomandibular Joint*
-69. [Internal Derangement of the TMJ: Disk Displacement with and without Reduction](#tmj_ch24_internal_derangement) - *Temporomandibular Joint*
-70. [Management of MPDS: Objectives, Diagnostic Blocks, Medication, Physiotherapy and Stress Control](#tmj_ch24_management_medical_physiotherapy) - *Temporomandibular Joint*
-71. [TMJ Intra-articular Injection, Occlusal Splints and Arthrocentesis](#tmj_ch24_injections_splints_arthrocentesis) - *Temporomandibular Joint*
-72. [TMJ Arthroscopy and Surgical Treatment of Temporomandibular Joint Dysfunction](#tmj_ch24_arthroscopy_surgical_treatment) - *Temporomandibular Joint*
-73. [General Care of the Injured Patient and Basic Principles: Priorities, Bleeding Control and Circulation](#trauma_ch29_general_care_principles_abc) - *Maxillofacial Trauma*
-74. [Airway Maintenance in Maxillofacial Trauma: Causes of Obstruction, Nonsurgical Measures and Tracheostomy](#trauma_ch29_airway_maintenance_tracheostomy) - *Maxillofacial Trauma*
-75. [Soft Tissue Injuries of the Face: Wound Management, Types of Wounds, Gunshot Injuries and Supportive Therapy](#trauma_ch29_soft_tissue_injuries_wound_management) - *Maxillofacial Trauma*
-76. [Maxillofacial Skeletal Injuries: Etiology, Preliminary Examination and History Taking](#trauma_ch30_etiology_preliminary_examination_history) - *Maxillofacial Trauma*
-77. [Local Clinical Examination of Maxillofacial Injuries: Extraoral, Intraoral, CSF Leak and Radiological Examination](#trauma_ch30_clinical_examination_radiology) - *Maxillofacial Trauma*
-78. [Fractures of the Jaw Bones: Signs and Symptoms, Principles of Treatment, Reduction (Closed and Open) and Immobilization](#trauma_ch30_fracture_signs_principles_of_treatment) - *Maxillofacial Trauma*
-79. [Intermaxillary Fixation: Dental Wiring Techniques (Essig, Gilmer, Risdon, Ivy, Stout) and Erich Arch Bars](#trauma_ch30_dental_wiring_arch_bars) - *Maxillofacial Trauma*
-80. [Splints for Jaw Fractures: Lateral Compression Splint, Gunning Splint, Peralveolar and Circumferential Wiring, Cast Metal Splint](#trauma_ch30_splints_peralveolar_circumferential_wiring) - *Maxillofacial Trauma*
-81. [Methods of Fixation: External Fixation (Head Cap, Halo), Internal Suspension, Transosseous Wiring, Antral Pack and Balloon](#trauma_ch30_methods_of_fixation_external_internal_suspension) - *Maxillofacial Trauma*
-82. [Bone Plate Osteosynthesis: Compression (AO) Plates, Champy Miniplates, Ideal Osteosynthesis Lines and Complications](#trauma_ch30_bone_plate_osteosynthesis_miniplates) - *Maxillofacial Trauma*
-83. [Applied and Surgical Anatomy of the Middle Third of the Face: Boundaries, Pillars, Nerves, Vessels and Orbit](#trauma_ch31_midface_applied_surgical_anatomy) - *Maxillofacial Trauma*
-84. [Classification of Midfacial Fractures: LeFort, Erich, Rowe and Williams, Marciani Modification and Dentoalveolar Fractures](#trauma_ch31_classification_of_midface_fractures) - *Maxillofacial Trauma*
-85. [LeFort I, II and III Fractures and Midline Separation of the Maxilla: Fracture Lines and Clinical Signs](#trauma_ch31_lefort_fractures_signs) - *Maxillofacial Trauma*
-86. [Fractures of the Zygomatic Complex: Applied Anatomy, Displacement, Classifications (Rowe, Manson, Zing, Ogata) and Signs](#trauma_ch31_zygomatic_complex_fractures) - *Maxillofacial Trauma*
-87. [Diplopia in Midface and Zygomatic Fractures: Types, Causes, Ocular Level, Forced Duction Test and Hess Chart](#trauma_ch31_diplopia_forced_duction_hess) - *Maxillofacial Trauma*
-88. [Enophthalmos, Blindness and Retrobulbar Hemorrhage in Midface Fractures](#trauma_ch31_enophthalmos_blindness_retrobulbar_hemorrhage) - *Maxillofacial Trauma*
-89. [Principles of Treatment of Midfacial Fractures and Methods of Reduction: Manual, Disimpaction Forceps and Elastic Traction](#trauma_ch32_principles_methods_of_reduction_midface) - *Maxillofacial Trauma*
-90. [Conservative and Open Treatment of Midface Fractures: Fixation by LeFort Type, Incisions and Manson's Energy Table](#trauma_ch32_conservative_open_treatment_midface) - *Maxillofacial Trauma*
-91. [Fracture of the Floor of the Orbit (Blow-out Fracture): Mechanism, Diagnosis and Treatment](#trauma_ch32_blowout_orbital_floor_fracture) - *Maxillofacial Trauma*
-92. [Treatment of Zygomatic Complex Fractures: Approaches (Gillies, Keen), Fixation Sites, Orbital Floor and Rim, Coronoid and Malunion](#trauma_ch32_zygomatic_fracture_treatment_approaches) - *Maxillofacial Trauma*
-93. [Fractures of the Nasal Bones: Types, Diagnosis, Closed Reduction (Walsham's and Asche's Forceps), Packing and Splints](#trauma_ch32_nasal_bone_fractures_treatment) - *Maxillofacial Trauma*
-94. [Applied Surgical Anatomy of the Mandible: Structure, Trajectories, Areas of Weakness, Blood Supply and Nerve Supply](#trauma_ch33_applied_anatomy_mandible) - *Maxillofacial Trauma*
-95. [Muscle Action and Displacement of Mandibular Fractures: Symphysis, Canine, Body and Edentulous Mandible](#trauma_ch33_muscle_action_displacement_mandibular_fractures) - *Maxillofacial Trauma*
-96. [Mandibular Fractures: Incidence, Etiology, Kruger's General Classification and Anatomical Classifications](#trauma_ch33_incidence_etiology_kruger_anatomical_classification) - *Maxillofacial Trauma*
-97. [Favorable and Unfavorable Fractures, Kazanjian and Converse Classification, AO (FLOSA) Classification and Grades of Severity](#trauma_ch33_favorability_kazanjian_ao_classification) - *Maxillofacial Trauma*
-98. [Mandibular Fractures in Children: Incidence, Conservative Therapy, Splints and Open Reduction](#trauma_ch34_mandibular_fractures_in_children) - *Maxillofacial Trauma*
-99. [Closed Reduction of Adult Mandibular Fractures and Indications for Open Reduction](#trauma_ch34_closed_reduction_and_open_reduction_indications) - *Maxillofacial Trauma*
-100. [Surgical Approaches to the Mandible: Intraoral Symphysis and Body Approaches and Risdon's Extraoral Incision](#trauma_ch34_surgical_approaches_to_the_mandible) - *Maxillofacial Trauma*
-101. [Transosseous Wiring: Upper Border and Lower Border Techniques and Detached Bone Fragments](#trauma_ch34_transosseous_wiring_upper_and_lower_border) - *Maxillofacial Trauma*
-102. [Teeth in the Line of Fracture: Old and Present Concepts, Management and Absolute Indications for Removal](#trauma_ch34_teeth_in_the_line_of_fracture) - *Maxillofacial Trauma*
-103. [Bone Plating in Mandibular Fractures: Noncompression Miniplate Osteosynthesis, Specifications, Technique and Complications](#trauma_ch34_bone_plating_miniplate_osteosynthesis) - *Maxillofacial Trauma*
-104. [Compression Plates (DCP and Eccentric DCP) and Reconstruction Plates in Mandibular Fractures](#trauma_ch34_compression_and_reconstruction_plates) - *Maxillofacial Trauma*
-105. [Mandibular Fractures with Multiple Facial Fractures and Fractures of the Edentulous Mandible](#trauma_ch34_multiple_facial_fractures_and_edentulous_mandible) - *Maxillofacial Trauma*
-106. [Complications of Mandibular Fracture Management: Early Complications, Malunion, Delayed Union and Nonunion](#trauma_ch34_complications_of_mandibular_fracture_management) - *Maxillofacial Trauma*
-107. [Incidence and Classification of Condylar Fractures: Unilateral or Bilateral, Rowe and Killey, MacLennan and Wassmund](#trauma_ch35_incidence_and_classification_of_condylar_fractures) - *Maxillofacial Trauma*
-108. [Comprehensive and Other Classifications of Condylar Fractures: Lindhal, Thoma, and Spiessel and Schroll](#trauma_ch35_lindhal_thoma_spiessel_classifications) - *Maxillofacial Trauma*
-109. [Etiology and Mechanism of Condylar Fractures](#trauma_ch35_etiology_and_mechanism_of_condylar_fractures) - *Maxillofacial Trauma*
-110. [Diagnostic Findings and Clinical Features of Condylar Fractures](#trauma_ch35_diagnostic_findings_of_condylar_fractures) - *Maxillofacial Trauma*
-111. [Nonsurgical Management of Condylar Fractures](#trauma_ch35_nonsurgical_management_of_condylar_fractures) - *Maxillofacial Trauma*
-112. [Surgical Correction of Condylar Fractures: Indications, Approaches and Fixation by Wiring or Miniplates](#trauma_ch35_surgical_correction_of_condylar_fractures) - *Maxillofacial Trauma*
-113. [Malunion (Dysarthrosis, Meta-arthrosis) and Pseudoarthrosis of the Mandibular Condyle](#trauma_ch35_malunion_dysarthrosis_meta_arthrosis_pseudoarthrosis) - *Maxillofacial Trauma*
-114. [Preprosthetic Surgery: Definition, Objectives, Ideal Denture Base, Examination and Treatment Planning](#prepros_ch36_definition_objectives_denture_base_examination) - *Preprosthetic Surgery*
-115. [Pathophysiology of Edentulous Bone Loss: Causes, Rate and Patterns of Residual Ridge Resorption](#prepros_ch36_edentulous_bone_loss_resorption_patterns) - *Preprosthetic Surgery*
-116. [Alveolectomy and Alveoloplasty: Simple, Intraseptal (Dean), Obwegeser Modification and Secondary](#prepros_ch36_alveolectomy_and_alveoloplasty) - *Preprosthetic Surgery*
-117. [Unfavorable Undercuts and Exostoses: Genial Tubercle, Mylohyoid Ridge, Palatal and Mandibular Tori](#prepros_ch36_genial_tubercle_mylohyoid_ridge_and_tori) - *Preprosthetic Surgery*
-118. [Maxillary Tuberosity Reduction and Soft Tissue Surgery: Flabby Ridge, Denture Hyperplasia, Epulis Fissurata, Papillary Hyperplasia](#prepros_ch36_tuberosity_reduction_and_soft_tissue_surgery) - *Preprosthetic Surgery*
-119. [Frenectomy: Maxillary Labial and Lingual Frenum (Ankyloglossia), Techniques and Complications](#prepros_ch36_frenectomy_labial_and_lingual) - *Preprosthetic Surgery*
-120. [Ridge Extension: Vestibuloplasty of the Labial and Buccal Vestibule (Submucosal, Pocket Inlay, Kazanjian, Godwin, Clark, Obwegeser)](#prepros_ch36_vestibuloplasty_labial_buccal_techniques) - *Preprosthetic Surgery*
-121. [Lingual Vestibuloplasty (Floor of Mouth Lowering): Trauner, Caldwell and Obwegeser Techniques](#prepros_ch36_lingual_vestibuloplasty_floor_of_mouth_lowering) - *Preprosthetic Surgery*
-122. [Ridge Augmentation: Aims, Materials, Superior and Inferior Border, Interpositional, Onlay, Visor and Pedicled Osteotomy](#prepros_ch36_ridge_augmentation_mandibular_and_maxillary) - *Preprosthetic Surgery*
-123. [Sinus Lift, Augmentation with Orthognathic Surgery and Posterior Maxillary Segmental Osteotomy](#prepros_ch36_sinus_lift_orthognathic_augmentation_pmso) - *Preprosthetic Surgery*
-124. [Distraction Osteogenesis for Preprosthetic Purpose and Piezosurgical Ridge Splitting](#prepros_ch36_distraction_osteogenesis_and_ridge_split) - *Preprosthetic Surgery*
-125. [Mental Nerve Transposition and Repositioning of the Inferior Alveolar Nerve](#prepros_ch36_mental_nerve_and_inferior_alveolar_nerve_repositioning) - *Preprosthetic Surgery*
-126. [Cysts of the Jaws and Soft Tissues: Definition, Classification and Cells of Origin](#cyst_ch37_definition_and_classification_of_cysts) - *Cysts and Tumors*
-127. [Cyst Initiation, Enlargement Theories, Bone Resorption and Regression](#cyst_ch37_initiation_enlargement_bone_resorption_regression) - *Cysts and Tumors*
-128. [Primordial Cyst: Clinical, Radiographic and Histological Features, Recurrence and Bramley's Management](#cyst_ch37_primordial_cyst) - *Cysts and Tumors*
-129. [Dentigerous (Follicular) Cyst: Features, Radiographic Types, Treatment and Prognosis](#cyst_ch37_dentigerous_cyst) - *Cysts and Tumors*
-130. [Lateral Periodontal, Botryoid, Glandular Odontogenic and Gingival Cysts (Adult and Newborn)](#cyst_ch37_lateral_periodontal_botryoid_glandular_gingival_cysts) - *Cysts and Tumors*
-131. [Calcifying Odontogenic Cyst (Gorlin's Cyst): Classification, Ghost Cells and Treatment](#cyst_ch37_calcifying_odontogenic_gorlin_cyst) - *Cysts and Tumors*
-132. [Radicular Cyst, Residual Cyst, Paradental Cyst and Multiple Cysts](#cyst_ch37_radicular_residual_paradental_and_multiple_cysts) - *Cysts and Tumors*
-133. [Nonodontogenic Developmental Cysts: Median Mandibular, Median Palatal, Globulomaxillary, Nasopalatine, Nasolabial and Median Lingual](#cyst_ch37_fissural_nasopalatine_nasolabial_cysts) - *Cysts and Tumors*
-134. [Pseudocysts: Solitary (Traumatic) Bone Cyst and Stafne's Idiopathic Bone Cavity](#cyst_ch37_solitary_bone_cyst_and_stafne_cavity) - *Cysts and Tumors*
-135. [Aneurysmal Bone Cyst: Features, Histology and Treatment Options Including Embolization](#cyst_ch37_aneurysmal_bone_cyst) - *Cysts and Tumors*
-136. [Cysts of the Maxillary Antrum, Mucocele and Ranula](#cyst_ch37_antral_cysts_mucocele_and_ranula) - *Cysts and Tumors*
-137. [Developmental Soft Tissue Cysts: Dermoid, Epidermoid, Branchial, Thyroglossal, Cystic Hygroma, Parasitic and Heterotopic](#cyst_ch37_dermoid_branchial_thyroglossal_hygroma_parasitic) - *Cysts and Tumors*
-138. [Diagnosis of Cysts of the Jaws: Clinical Features, Vitality Tests, Radiography, Aspiration, Biopsy and Assessment](#cyst_ch37_diagnosis_aspiration_biopsy_assessment) - *Cysts and Tumors*
-139. [Marsupialization (Decompression): Principle, Indications, Partsch I, Partsch II (Waldron) and Opening into Nose or Antrum](#cyst_ch37_marsupialization_partsch_and_modifications) - *Cysts and Tumors*
-140. [Enucleation of Cysts: Packing, Primary Closure (Intraoral and Extraoral), Reconstruction, Complications and Follow Up](#cyst_ch37_enucleation_complications_follow_up) - *Cysts and Tumors*
-141. [Benign Jaw Tumors: Definitions and Classifications (Odontogenic and Nonodontogenic)](#cyst_ch38_definitions_classification) - *Cysts and Tumors*
-142. [Clinical Evaluation of a Jaw Lesion: History, Examination, Imaging and Biopsy](#cyst_ch38_evaluation_biopsy) - *Cysts and Tumors*
-143. [Principles of Surgical Management of Jaw Tumors, Resection Terminology and Enucleation](#cyst_ch38_surgical_principles_enucleation) - *Cysts and Tumors*
-144. [Marginal (En Bloc) Resection and Peripheral Osteotomy: Intraoral and Extraoral](#cyst_ch38_marginal_resection_peripheral_osteotomy) - *Cysts and Tumors*
-145. [Segmental Resection of the Mandible: Intraoral and Extraoral Approach, Disarticulation and Midline Resection](#cyst_ch38_segmental_resection_disarticulation) - *Cysts and Tumors*
-146. [Maxillectomy for Jaw Tumors: Weber-Fergusson Access, Bone Cuts, Obturator and Modifications](#cyst_ch38_maxillectomy) - *Cysts and Tumors*
-147. [Reconstruction after Jaw Resection: Need, Timing, Immediate and Delayed](#cyst_ch38_reconstruction_after_resection) - *Cysts and Tumors*
-148. [Ameloblastoma: Definition, Origin, Classification, Clinical and Radiological Features](#cyst_ch38_ameloblastoma_clinical_radiology) - *Cysts and Tumors*
-149. [Ameloblastoma: Histopathology and Variants](#cyst_ch38_ameloblastoma_histology_variants) - *Cysts and Tumors*
-150. [Ameloblastoma: Management, Margins, Maxillary Guidelines and Recurrence](#cyst_ch38_ameloblastoma_management) - *Cysts and Tumors*
-151. [Calcifying Epithelial Odontogenic (Pindborg), Squamous and Clear Cell Odontogenic Tumors](#cyst_ch38_ceot_squamous_clear_cell) - *Cysts and Tumors*
-152. [Ameloblastic Fibroma, Fibro-odontoma, Fibrodentinoma and Adenomatoid Odontogenic Tumor](#cyst_ch38_mixed_tumors_aot) - *Cysts and Tumors*
-153. [Odontoma: Compound and Complex Composite Odontoma](#cyst_ch38_odontoma) - *Cysts and Tumors*
-154. [Odontogenic Fibroma, Odontogenic Myxoma and Benign Cementoblastoma](#cyst_ch38_odontogenic_fibroma_myxoma_cementoblastoma) - *Cysts and Tumors*
-155. [Ossifying Fibroma and Juvenile Aggressive Ossifying Fibroma](#cyst_ch38_ossifying_fibroma) - *Cysts and Tumors*
-156. [Osteoma, Gardner Syndrome, Benign Osteoblastoma and Osteochondroma](#cyst_ch38_osteoma_osteoblastoma_osteochondroma) - *Cysts and Tumors*
-157. [Fibro-osseous Lesions and Fibrous Dysplasia of the Jaws](#cyst_ch38_fibrous_dysplasia) - *Cysts and Tumors*
-158. [Cemento-osseous Dysplasias: Periapical, Focal and Florid](#cyst_ch38_cemento_osseous_dysplasias) - *Cysts and Tumors*
-159. [Giant Cell Lesions of the Jaws: Cherubism and Central Giant Cell Granuloma](#cyst_ch38_cherubism_giant_cell_granuloma) - *Cysts and Tumors*
-160. [Keratocystic Odontogenic Tumor: History, Definition, Etiology, Clinical and Radiological Features](#cyst_ch38_kcot_features) - *Cysts and Tumors*
-161. [KCOT: Histopathology, Malignant Change, Recurrence, Genetics and Aspiration](#cyst_ch38_kcot_histology_recurrence) - *Cysts and Tumors*
-162. [KCOT: Treatment Modalities, Bramley's Plan, Carnoy's Solution and Recurrence Data](#cyst_ch38_kcot_treatment) - *Cysts and Tumors*
-163. [Basal Cell Nevus (Gorlin) Syndrome and Future Trends in KCOT](#cyst_ch38_basal_cell_nevus_syndrome) - *Cysts and Tumors*
-164. [Parotid Gland: Surgical Anatomy, Stensen's Duct and Facial Nerve Relations](#saliv_ch39_parotid_anatomy) - *Salivary Gland Disorders*
-165. [Submandibular, Sublingual and Minor Salivary Glands: Surgical Anatomy](#saliv_ch39_submandibular_sublingual_minor) - *Salivary Gland Disorders*
-166. [Salivary Physiology: Secretomotor Pathways, Composition and Functions of Saliva](#saliv_ch39_physiology_saliva) - *Salivary Gland Disorders*
-167. [Classification of Salivary Gland Diseases, Sialorrhea and Xerostomia](#saliv_ch39_classification_sialorrhea_xerostomia) - *Salivary Gland Disorders*
-168. [Sialolithiasis: Etiopathogenesis, Clinical Features, Investigations and Complications](#saliv_ch39_sialolithiasis) - *Salivary Gland Disorders*
-169. [Management of Sialolithiasis: Transoral Sialolithotomy, Lithotripsy and Sialoendoscopy](#saliv_ch39_stone_management) - *Salivary Gland Disorders*
-170. [Sialadenitis: Mumps, Acute Bacterial and Chronic Bacterial Infection](#saliv_ch39_sialadenitis_mumps_bacterial) - *Salivary Gland Disorders*
-171. [Mucocele and Ranula: Salivary Gland Cysts](#saliv_ch39_mucocele_ranula) - *Salivary Gland Disorders*
-172. [Salivary Gland Tumors: Distribution, Pleomorphic Adenoma and Warthin's Tumor](#saliv_ch39_benign_tumors) - *Salivary Gland Disorders*
-173. [Malignant Salivary Tumors and Necrotizing Sialometaplasia](#saliv_ch39_malignant_sialometaplasia) - *Salivary Gland Disorders*
-174. [Sialadenosis and Sjogren's Syndrome](#saliv_ch39_sialadenosis_sjogren) - *Salivary Gland Disorders*
-175. [Sialography: Indications, Contraindications, Technique and Interpretation](#saliv_ch39_sialography) - *Salivary Gland Disorders*
-176. [Salivary Imaging: Plain Films, Scintigraphy, CT, MRI and Ultrasound](#saliv_ch39_imaging_other) - *Salivary Gland Disorders*
-177. [Clinical Examination, Differential Diagnosis and Sialochemistry of Salivary Swellings](#saliv_ch39_examination_dd_sialochemistry) - *Salivary Gland Disorders*
-178. [Parotidectomy: Indications, Incisions, Facial Nerve Identification and Steps](#saliv_ch39_parotidectomy_facial_nerve) - *Salivary Gland Disorders*
-179. [Submandibular Gland Excision and Complications of Salivary Gland Surgery](#saliv_ch39_submandibular_excision_complications) - *Salivary Gland Disorders*
-180. [Orofacial Clefts: Definition, Incidence, Risk of Recurrence and Etiology](#cleft_ch40_incidence_etiology) - *Orofacial Clefts*
-181. [Embryology of the Face and Palate and the Theories of Cleft Formation](#cleft_ch40_embryology) - *Orofacial Clefts*
-182. [Classification of Cleft Lip and Palate, and Associated Syndromes](#cleft_ch40_classification_syndromes) - *Orofacial Clefts*
-183. [Problems of the Cleft Child: Deformity, Hearing, Teeth, Feeding and Speech](#cleft_ch40_problems_feeding_speech) - *Orofacial Clefts*
-184. [Management Protocol of the Cleft Patient: Team, Timing by Age and by Dentition](#cleft_ch40_management_protocol) - *Orofacial Clefts*
-185. [Presurgical Nasoalveolar Moulding (NAM)](#cleft_ch40_nam) - *Orofacial Clefts*
-186. [Alveolar Bone Grafting and Orthodontics in Cleft Lip and Palate](#cleft_ch40_alveolar_graft_orthodontics) - *Orofacial Clefts*
-187. [Unilateral Cleft Lip Repair: Millard's Rotation Advancement](#cleft_ch40_unilateral_lip_repair) - *Orofacial Clefts*
-188. [Bilateral Cleft Lip Repair and Columellar Lengthening](#cleft_ch40_bilateral_lip_repair) - *Orofacial Clefts*
-189. [Cleft Palate Repair: Functions of the Palate, Techniques and Postoperative Care](#cleft_ch40_palate_repair) - *Orofacial Clefts*
-190. [Maxillary Sinus: Anatomy, Blood and Nerve Supply, Growth, Physiology and Functions](#sinus_ch41_anatomy_physiology) - *Maxillary Sinus*
-191. [Applied Surgical Anatomy of the Maxillary Sinus](#sinus_ch41_applied_anatomy) - *Maxillary Sinus*
-192. [Clinical Examination and Radiology of the Maxillary Sinus](#sinus_ch41_examination_radiology) - *Maxillary Sinus*
-193. [Odontogenic Sinusitis: Etiology, Spread from Apical Abscess, Features and Management](#sinus_ch41_odontogenic_sinusitis) - *Maxillary Sinus*
-194. [Acute Maxillary Sinusitis: Signs, Symptoms, Investigations and Management](#sinus_ch41_acute_sinusitis) - *Maxillary Sinus*
-195. [Chronic Maxillary Sinusitis and Surgical Drainage of the Antrum](#sinus_ch41_chronic_sinusitis) - *Maxillary Sinus*
-196. [Oroantral Communication and Fistula: Definition and Etiology](#sinus_ch41_oaf_definition_etiology) - *Maxillary Sinus*
-197. [Oroantral Communication and Fistula: Symptoms, Signs, Confirmation and Sequelae](#sinus_ch41_oaf_clinical_features) - *Maxillary Sinus*
-198. [Management of Oroantral Communication and Fistula: Timing, Supportive and Temporary Measures](#sinus_ch41_oaf_management) - *Maxillary Sinus*
-199. [Buccal Advancement Flap (Rehrmann) and Intranasal Antrostomy](#sinus_ch41_buccal_flap) - *Maxillary Sinus*
-200. [Palatal Rotation Advancement Flap (Ashley) and Combined Flaps](#sinus_ch41_palatal_flap) - *Maxillary Sinus*
-201. [Caldwell-Luc Operation: Indications, Technique and Aftercare](#sinus_ch41_caldwell_luc) - *Maxillary Sinus*
-202. [Functional Endoscopic Sinus Surgery: History, Indications, Anand and Panje Types and Technique](#sinus_ch41_fess) - *Maxillary Sinus*
-203. [Etiology, Classification and Pathways of Odontogenic Infection: Abscess versus Cellulitis, Acute and Chronic Forms](#inf_ch42_etiology_classification_pathways_abscess_cellulitis) - *Orofacial Infections*
-204. [Microbiology of Odontogenic Infections and Antibiotic Therapy: Indications, Selection and Choice of Drug](#inf_ch42_microbiology_and_antibiotic_therapy_of_odontogenic_infection) - *Orofacial Infections*
-205. [Spread of Orofacial Infection: Routes, Lymph Nodes, Factors, Barriers and Anatomical Considerations](#inf_ch42_spread_of_orofacial_infection_lymph_nodes_barriers) - *Orofacial Infections*
-206. [Evaluation of the Patient with Orofacial Infection: History, Examination, Clinical Features and Imaging](#inf_ch42_evaluation_of_patient_with_orofacial_infection_imaging) - *Orofacial Infections*
-207. [Principles of Management of Acute Extensive Orofacial Infection: Airway, Admission, Drainage, Hilton's Method and Supportive Care](#inf_ch42_principles_of_management_incision_drainage_hiltons_method) - *Orofacial Infections*
-208. [Fascial Spaces of the Head and Neck: Organization of Cervical Fascia, Grodinsky and Holyoke Spaces and Classification of Spaces](#inf_ch42_fascial_spaces_cervical_fascia_classification) - *Orofacial Infections*
-209. [Primary Maxillary Spaces: Upper Lip, Canine Fossa, Palatal, Buccal and Infratemporal Space Infections](#inf_ch42_primary_maxillary_spaces_lip_canine_palatal_buccal_infratemporal) - *Orofacial Infections*
-210. [Primary Mandibular Spaces: Submental, Submandibular and Sublingual Space Infections](#inf_ch42_primary_mandibular_spaces_submental_submandibular_sublingual) - *Orofacial Infections*
-211. [Secondary Fascial Spaces: Temporal, Parotid, Masticatory and Submasseteric Space Infections](#inf_ch42_secondary_spaces_temporal_parotid_masticatory_submasseteric) - *Orofacial Infections*
-212. [Pterygomandibular, Lateral Pharyngeal, Retropharyngeal and Peritonsillar Spaces: Anatomy, Features and Drainage](#inf_ch42_pterygomandibular_lateral_pharyngeal_retropharyngeal_peritonsillar) - *Orofacial Infections*
-213. [Pericoronitis and Pericoronal Abscess: Definition, Etiology, Clinical Features and Spread](#inf_ch42_pericoronitis_pericoronal_abscess) - *Orofacial Infections*
-214. [Ludwig's Angina: Definition, Etiology, Pathology, Microbiology, Clinical Features, Spread and Fate](#inf_ch42_ludwigs_angina_definition_etiology_microbiology_clinical_features) - *Orofacial Infections*
-215. [Ludwig's Angina: Principles of Treatment, Airway Maintenance, Surgical Decompression, Antibiotics and Protocol](#inf_ch42_ludwigs_angina_principles_of_treatment_airway_drainage_antibiotics) - *Orofacial Infections*
-216. [Life-Threatening Complications: Carotid Sheath, Brain Abscess, Meningitis, Mediastinitis and Cavernous Sinus Thrombophlebitis](#inf_ch42_complications_carotid_sheath_brain_abscess_meningitis_mediastinitis_cavernous_sinus) - *Orofacial Infections*
-217. [Osteomyelitis of the Jaws: Definition, Predisposing Factors, Etiology, Pathogenesis, Blood Supply and Microbiology](#inf_ch43_osteomyelitis_definition_predisposing_pathogenesis_microbiology) - *Orofacial Infections*
-218. [Classification and Staging of Osteomyelitis: Hudson, Vibhagool and Cierny Systems](#inf_ch43_classification_and_staging_of_osteomyelitis) - *Orofacial Infections*
-219. [Acute Pyogenic Osteomyelitis: Microbiology, Etiology and Clinical Features](#inf_ch43_acute_pyogenic_osteomyelitis_etiology_clinical_features) - *Orofacial Infections*
-220. [Chronic Osteomyelitis: Clinical Features, Radiographic Findings and Imaging (CT, Radioisotope, PET)](#inf_ch43_chronic_osteomyelitis_radiographic_findings_and_imaging) - *Orofacial Infections*
-221. [Management of Osteomyelitis: Principles, Conservative Treatment, Antibiotic Regimens and Complications](#inf_ch43_diagnosis_conservative_management_antibiotic_regimens_complications) - *Orofacial Infections*
-222. [Hyperbaric Oxygen Therapy in Osteomyelitis and Osteoradionecrosis: Principle, Protocols, Contraindications and Complications](#inf_ch43_hyperbaric_oxygen_therapy_in_osteomyelitis_and_orn) - *Orofacial Infections*
-223. [Surgical Management of Osteomyelitis: Drainage, Debridement, Decortication, Sequestrectomy, Saucerization, Resection and Reconstruction](#inf_ch43_surgical_management_decortication_sequestrectomy_saucerization_resection) - *Orofacial Infections*
-224. [Infantile Osteomyelitis, Garre's Sclerosing Osteomyelitis and Chronic Sclerosing Osteomyelitis](#inf_ch43_infantile_garres_and_chronic_sclerosing_osteomyelitis) - *Orofacial Infections*
-225. [Actinomycotic Osteomyelitis of the Jaws: Definition, Types, Pathogenesis, Clinical Features, Diagnosis and Management](#inf_ch43_actinomycotic_osteomyelitis_of_the_jaws) - *Orofacial Infections*
-226. [Tuberculous Osteomyelitis of the Jaw Bones: Etiopathogenesis, Clinical Presentation and the Ten-Point Protocol](#inf_ch43_tuberculous_osteomyelitis_of_the_jaw_bones) - *Orofacial Infections*
-227. [Osteoradionecrosis of the Facial Bones: Radiation Effects, Definition, Incidence, Etiopathology, Clinical and Radiological Features](#inf_ch43_osteoradionecrosis_radiation_effects_definition_etiopathology_clinical_features) - *Orofacial Infections*
-228. [Osteoradionecrosis: Treatment, Marx Staging Protocol (Flowchart 43.1) and Prevention (Pre- and Postirradiation Dental Care)](#inf_ch43_osteoradionecrosis_treatment_staging_algorithm_and_prevention) - *Orofacial Infections*
-229. [Trigeminal Neuralgia: Definition, History, Etiology and Pathogenesis](#neuro_ch44_etiology) - *Facial Neuropathology*
-230. [Trigeminal Neuralgia: General and Clinical Characteristics](#neuro_ch44_clinical) - *Facial Neuropathology*
-231. [Diagnosis of Trigeminal Neuralgia: Criteria, Algorithm and Diagnostic Blocks](#neuro_ch44_diagnosis) - *Facial Neuropathology*
-232. [Medical Management of Trigeminal Neuralgia](#neuro_ch44_medical) - *Facial Neuropathology*
-233. [Surgical Treatment of Trigeminal Neuralgia: Peripheral Injections, Neurectomy, Cryotherapy and Radiofrequency](#neuro_ch44_peripheral) - *Facial Neuropathology*
-234. [Gasserian Ganglion Procedures: Hartel's Points, Glycerol, Radiofrequency and Balloon Compression](#neuro_ch44_gasserian) - *Facial Neuropathology*
-235. [Intracranial Procedures: Microvascular Decompression, Root Section, Tractotomy and Gamma Knife](#neuro_ch44_intracranial) - *Facial Neuropathology*
-236. [Sensory Disturbances: Terminology, Etiology and Incidence of Trigeminal Nerve Injury](#neuro_ch45_terminology) - *Facial Neuropathology*
-237. [Classification of Nerve Injuries: Seddon and Sunderland](#neuro_ch45_classification) - *Facial Neuropathology*
-238. [Neuritis, Neuropathic Events and Traumatic Neuromas](#neuro_ch45_neuroma) - *Facial Neuropathology*
-239. [Evaluation of Trigeminal Nerve Injury and Clinical Neurosensory Testing](#neuro_ch45_evaluation) - *Facial Neuropathology*
-240. [Management of Nerve Injuries: Microneurosurgery, Grafts and Nerve Guidance](#neuro_ch45_management) - *Facial Neuropathology*
-241. [Facial Nerve: Roots, Course, Branches and Ganglia](#neuro_ch46_anatomy) - *Facial Neuropathology*
-242. [Facial Paralysis: Upper and Lower Motor Neuron Types, Signs and Associated Syndromes](#neuro_ch46_palsy_types) - *Facial Neuropathology*
-243. [Etiology of Facial Paralysis, Iatrogenic Injury and Local Anesthetic Palsy](#neuro_ch46_etiology) - *Facial Neuropathology*
-244. [Evaluation of Facial Nerve Function, House-Brackmann Grading and Prognosis](#neuro_ch46_evaluation) - *Facial Neuropathology*
-245. [Surgical Treatment of Facial Nerve Injury: Repair, Grafting, Reanimation and Masking](#neuro_ch46_surgery) - *Facial Neuropathology*
-246. [Bell's Palsy and Ramsay-Hunt Syndrome](#neuro_ch46_bells) - *Facial Neuropathology*
-247. [Premalignant Lesions and Conditions: Definitions, WHO Classification and Risk](#onc_ch47_classification) - *Premalignancy and Oral Cancer*
-248. [Leukoplakia: Definition, Etiology, Clinical Types and Histopathology](#onc_ch47_leukoplakia) - *Premalignancy and Oral Cancer*
-249. [Management of Leukoplakia: Medical Therapy and Surgical Removal](#onc_ch47_leukoplakia_mx) - *Premalignancy and Oral Cancer*
-250. [Erythroplakia](#onc_ch47_erythroplakia) - *Premalignancy and Oral Cancer*
-251. [Oral Submucous Fibrosis: Etiopathogenesis and Clinical Features](#onc_ch47_osmf) - *Premalignancy and Oral Cancer*
-252. [Oral Submucous Fibrosis: Clinical and Histological Classifications](#onc_ch47_osmf_staging) - *Premalignancy and Oral Cancer*
-253. [Management of Oral Submucous Fibrosis](#onc_ch47_osmf_management) - *Premalignancy and Oral Cancer*
-254. [Oral Lichen Planus, Grinspan's Syndrome and Lichenoid Reaction](#onc_ch47_lichen_planus) - *Premalignancy and Oral Cancer*
-255. [Oral Cancer: Incidence, Anatomical Subsites and Etiology](#onc_ch48_etiology) - *Premalignancy and Oral Cancer*
-256. [Oral Cancer: Routes of Spread, Clinical Features and Biopsy](#onc_ch48_spread) - *Premalignancy and Oral Cancer*
-257. [Imaging, FNAC and TNM Staging of Oral Cancer](#onc_ch48_staging) - *Premalignancy and Oral Cancer*
-258. [Management of Oral Cancer: Principles, Early Stage, Radiotherapy and Brachytherapy](#onc_ch48_early) - *Premalignancy and Oral Cancer*
-259. [Surgical Resection: Margins, Approaches, Mandibulectomy and Composite Resection](#onc_ch48_resection) - *Premalignancy and Oral Cancer*
-260. [Reconstruction After Oral Cancer Surgery](#onc_ch48_reconstruction) - *Premalignancy and Oral Cancer*
-261. [Neck Lymph Nodes: Examination, Levels and Management](#onc_ch48_neck) - *Premalignancy and Oral Cancer*
-262. [Neck Dissection: Classification and Skin Incisions](#onc_ch48_neck_dissection) - *Premalignancy and Oral Cancer*
-263. [Adjuvant Therapy, Survival and the Role of the Dental Practitioner](#onc_ch48_adjuvant) - *Premalignancy and Oral Cancer*
-264. [Dental Implants: History, Definitions and Osseointegration](#impl_ch49_osseointegration) - *Implants*
-265. [Implant Rationale and Classification by Placement and Bone Volume](#impl_ch49_classification) - *Implants*
-266. [Bone Density, Prosthetic Options and Loading Protocols](#impl_ch49_density) - *Implants*
-267. [Implant Materials and Titanium Surfaces](#impl_ch49_materials) - *Implants*
-268. [Advantages of Implants and Parts of an Implant System](#impl_ch49_parts) - *Implants*
-269. [Patient Selection, Contraindications and Clinical Examination](#impl_ch49_selection) - *Implants*
-270. [Radiographic Assessment and Treatment Sequence in Implant Dentistry](#impl_ch49_imaging) - *Implants*
-271. [Armamentarium, Surgical Principles, Thermal Injury and Primary Stability](#impl_ch49_principles) - *Implants*
-272. [Surgical Guides, Preoperative Care, Anesthesia, Incisions and Flap Designs](#impl_ch49_flaps) - *Implants*
-273. [Drilling, Insertion, Postoperative Care, Second Stage and Impressions](#impl_ch49_placement) - *Implants*
-274. [Surgical Complications of Implant Therapy](#impl_ch49_complications) - *Implants*
-275. [Peri-implantitis, Explantation, Prosthetic Complications and Maintenance](#impl_ch49_periimplantitis) - *Implants*
-276. [Hemorrhage: Definition, Types and Steps of Hemostasis](#emerg_ch50_types_hemostasis) - *Medical Emergencies*
-277. [Coagulation Factors and the Coagulation Cascade](#emerg_ch50_coagulation) - *Medical Emergencies*
-278. [Evaluation of the Bleeding Patient and Screening Tests (BT, Platelets, PT, PTT)](#emerg_ch50_evaluation) - *Medical Emergencies*
-279. [Local Hemostasis: Mechanical and Thermal Methods](#emerg_ch50_local_mechanical) - *Medical Emergencies*
-280. [Chemical Local Hemostatics and Systemic Agents (Blood Products)](#emerg_ch50_agents) - *Medical Emergencies*
-281. [Control of Hemorrhage from Major Arteries and Arterial Ligation](#emerg_ch50_arteries) - *Medical Emergencies*
-282. [Hemophilia A and B: Severity, Factor Replacement and Dental Management](#emerg_ch50_hemophilia) - *Medical Emergencies*
-283. [Von Willebrand Disease and Acquired Coagulation Disorders (Vitamin K, Liver)](#emerg_ch50_vwd_acquired) - *Medical Emergencies*
-284. [Management of the Patient on Oral Anticoagulants and Antiplatelet Drugs; INR](#emerg_ch50_anticoagulants) - *Medical Emergencies*
-285. [Shock: Definition, Classification, Hypovolemic Shock and Its Management](#emerg_ch50_shock) - *Medical Emergencies*
-286. [Cardiogenic, Septic and Neurogenic Shock (Vasovagal Syncope)](#emerg_ch50_shock_other) - *Medical Emergencies*
-287. [Medical Emergencies in the Dental Clinic: Definition, Patient at Risk and Preparedness](#emerg_ch51_preparedness) - *Medical Emergencies*
-288. [Emergency Drug Kit: Essential and Optional Drugs with Doses](#emerg_ch51_drug_kit) - *Medical Emergencies*
-289. [Emergency Instruments and Equipment: AED, Oxygen, Airway Devices and Monitors](#emerg_ch51_equipment) - *Medical Emergencies*
-290. [Emergency Drugs I: Adrenaline, Oxygen, Diazepam, Salbutamol, Saline, Atropine, Antihistamine, Nitroglycerin, Hydrocortisone](#emerg_ch51_drugs_first) - *Medical Emergencies*
-291. [Emergency Drugs II: Dextrose, Esmolol, Ephedrine, Glucagon, Naloxone, Flumazenil, Aspirin, Ammonia](#emerg_ch51_drugs_second) - *Medical Emergencies*
-292. [Basic Life Support and the Automatic External Defibrillator in the Dental Clinic](#emerg_ch51_bls) - *Medical Emergencies*
-293. [Vasovagal Syncope and Hyperventilation](#emerg_ch51_syncope) - *Medical Emergencies*
-294. [Asthma and Bronchospasm; Allergic Reaction and Anaphylaxis](#emerg_ch51_asthma_anaphylaxis) - *Medical Emergencies*
-295. [Hypoglycemia and Hyperglycemia in the Dental Clinic](#emerg_ch51_glycemic) - *Medical Emergencies*
-296. [Angina Pectoris and Acute Myocardial Infarction](#emerg_ch51_chest_pain) - *Medical Emergencies*
-297. [Seizures and Drug Overdose Reactions (Lidocaine, Opioid, Benzodiazepine)](#emerg_ch51_seizure_overdose) - *Medical Emergencies*
-298. [Choking, Foreign Body Aspiration and Cricothyrotomy](#emerg_ch51_foreign_body) - *Medical Emergencies*
-299. [Hypotension and Hypertension in the Dental Chair](#emerg_ch51_bp) - *Medical Emergencies*
-300. [Cerebrovascular Accident and Transient Ischemic Attack](#emerg_ch51_stroke) - *Medical Emergencies*
-301. [Cardiac Arrest and CPR: Definition, Pathophysiology, Causes and Diagnosis](#emerg_ch52_arrest) - *Medical Emergencies*
-302. [Basic Life Support: Airway Management and Foreign Body Obstruction](#emerg_ch52_airway) - *Medical Emergencies*
-303. [Basic Life Support: Breathing and Expired Air Resuscitation](#emerg_ch52_breathing) - *Medical Emergencies*
-304. [Basic Life Support: Circulation Check and External Cardiac Compression](#emerg_ch52_compression) - *Medical Emergencies*
-305. [Advanced Cardiac Life Support: Surveys and Drug Therapy](#emerg_ch52_acls) - *Medical Emergencies*
-306. [Other CPR Drugs, Post-Arrest Complications and Outcome of Resuscitation](#emerg_ch52_outcome) - *Medical Emergencies*
-307. [Advances in Imaging: Digital Radiography, CT, MRI, PET and PET/CT](#adv_ch53_imaging) - *Recent Advances*
-308. [3D Surface Imaging, Rapid Prototyping, Stereolithography, Surgical Guides and Custom Implants](#adv_ch53_models_guides) - *Recent Advances*
-309. [Intraoperative Navigation and Robotic Surgery](#adv_ch53_navigation_robotics) - *Recent Advances*
-310. [Minimally Invasive Surgery and Endoscopy in the Maxillofacial Region](#adv_ch53_endoscopy) - *Recent Advances*
-311. [Tissue Engineering and Regeneration: BMP, Stem Cells and Scaffolds](#adv_ch53_tissue_engineering) - *Recent Advances*
-312. [Advances in Local Anesthesia: Articaine, Phentolamine Reversal and Delivery Devices](#adv_ch53_local_anesthesia) - *Recent Advances*
-313. [Advances in TMJ Surgery: Arthroscopy, One Point Arthroscopy and Buccal Pad of Fat](#adv_ch53_tmj) - *Recent Advances*
-314. [Trauma Advances I: IMF Screws, Rapid IMF, Resorbable Plates and SonicWeld](#adv_ch53_fixation_resorbable) - *Recent Advances*
-315. [Trauma Advances II: Self-drilling Screws, Locking, 3D and Condylar Plates, Porous Polyethylene](#adv_ch53_fixation_plates) - *Recent Advances*
-316. [Advances in Topical Hemostatic Agents and Tissue Sealants](#adv_ch53_hemostats) - *Recent Advances*
-317. [Atraumatic Extraction: Luxators, Periotomes, Piezotome, Easy X-TRAC and Physics Forceps](#adv_ch53_atraumatic) - *Recent Advances*
-318. [Ultrasonic and Plasma Tissue Dissection; Hydrogen Peroxide Gas Plasma Sterilization](#adv_ch53_dissection_sterilization) - *Recent Advances*
-319. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+32. [Instrument Handling, Transfer Forceps, Field Preparation and Draping](#prin_ch04_handling_field) - *Principles of Oral Surgery*
+33. [Scalpel, Surgical Blades and Dissecting Scissors](#prin_ch04_scalpel_scissors) - *Principles of Oral Surgery*
+34. [Soft Tissue Retractors](#prin_ch04_retractors) - *Principles of Oral Surgery*
+35. [Instruments for Reflecting the Mucoperiosteum](#prin_ch04_elevators) - *Principles of Oral Surgery*
+36. [Hemostatic and Tissue Holding Forceps](#prin_ch04_hemostats_holding) - *Principles of Oral Surgery*
+37. [Mouth Openers, Abscess Drainage and Curettes](#prin_ch04_mouth_abscess_curettes) - *Principles of Oral Surgery*
+38. [Bone Holding and Bone Cutting Instruments](#prin_ch04_bone_instruments) - *Principles of Oral Surgery*
+39. [Rotary Instruments, Burs and Saws](#prin_ch04_rotary_saws) - *Principles of Oral Surgery*
+40. [Suturing Instruments, Tissue Forceps, Bandage Scissors and Suction](#prin_ch04_suture_suction) - *Principles of Oral Surgery*
+41. [Tracheostomy Armamentarium](#prin_ch04_tracheostomy) - *Principles of Oral Surgery*
+42. [Instruments for Maxillofacial Trauma](#prin_ch04_trauma_instruments) - *Principles of Oral Surgery*
+43. [Instruments for Orthognathic Surgery](#prin_ch04_orthognathic_instruments) - *Principles of Oral Surgery*
+44. [Surgical Drains, Nasogastric Tube and Catheters](#prin_ch04_drains) - *Principles of Oral Surgery*
+45. [Surgical Diathermy and Cryosurgery](#prin_ch04_diathermy_cryo) - *Principles of Oral Surgery*
+46. [Local Anesthesia: Definitions, Classification of Agents, Nerve Physiology & Mechanism of Action](#la_ch09_definitions_classification_mechanism) - *Local Anesthesia*
+47. [Pharmacology of Local Anesthetics: Lignocaine, Cartridge Composition, Epinephrine, Felypressin & Maximum Doses](#la_ch09_pharmacology_lignocaine_vasoconstrictors_doses) - *Local Anesthesia*
+48. [Armamentarium, Topical Anesthesia & Infiltration Techniques in Local Anesthesia](#la_ch09_armamentarium_topical_infiltration) - *Local Anesthesia*
+49. [Maxillary Nerve Blocks: PSA, Infraorbital, Palatine, Nasopalatine & Extraoral Maxillary Block](#la_ch09_maxillary_nerve_blocks) - *Local Anesthesia*
+50. [Mandibular Nerve Blocks: Inferior Alveolar (Pterygomandibular), Mental, Gow-Gates & Vazirani-Akinosi](#la_ch09_mandibular_nerve_blocks_ianb_gow_gates_akinosi) - *Local Anesthesia*
+51. [Complications of Local Anesthesia: Local & Systemic, Causes, Prevention & Management](#la_ch09_complications_management) - *Local Anesthesia*
+52. [Exodontia: Definitions, Techniques of Extraction, Indications & Contraindications](#exo_ch18_techniques_indications_contraindications) - *Exodontia and Minor Oral Surgery*
+53. [Extraction Forceps, Elevators & Mechanical Principles (Lever, Wedge, Wheel and Axle)](#exo_ch18_forceps_elevators_mechanical_principles) - *Exodontia and Minor Oral Surgery*
+54. [Intra-alveolar (Simple) Extraction: Preparation, Positions & Step-by-Step Procedure](#exo_ch18_simple_extraction_procedure) - *Exodontia and Minor Oral Surgery*
+55. [Complications of Tooth Extraction & Post-Extraction Care (with Appendix 1 Management)](#exo_ch18_complications_post_extraction_care) - *Exodontia and Minor Oral Surgery*
+56. [Minor Oral Surgery: Purpose, Principles, Surgical Diagnosis & Basic Necessities](#exo_ch19_principles_surgical_diagnosis_necessities) - *Exodontia and Minor Oral Surgery*
+57. [Transalveolar (Open) Extraction: Indications, Pre-extraction Assessment, Multiple Extractions & Postage Stamp Technique](#exo_ch19_transalveolar_extraction_assessment_postage_stamp) - *Exodontia and Minor Oral Surgery*
+58. [Incisions and Flap Design in Oral Surgery](#exo_ch19_incisions_flap_design) - *Exodontia and Minor Oral Surgery*
+59. [Tissue Handling, Hemostasis, Dead Space, Decontamination & Debridement](#exo_ch19_tissue_handling_hemostasis_dead_space_debridement) - *Exodontia and Minor Oral Surgery*
+60. [Impacted Teeth: Definitions, Terminology, Etiology & Theories of Impaction](#exo_ch20_impaction_definitions_etiology) - *Exodontia and Minor Oral Surgery*
+61. [Supernumerary Teeth & Frequency of Impacted Teeth](#exo_ch20_supernumerary_teeth_frequency) - *Exodontia and Minor Oral Surgery*
+62. [Indications for Removal of Impacted Third Molars, Pericoronitis & Risk-Benefit](#exo_ch20_indications_pericoronitis_risk_benefit) - *Exodontia and Minor Oral Surgery*
+63. [Classification of Impacted Teeth: AAOMS, Winter, Pell and Gregory, Quek, Maxillary Third Molar & Canine Classes](#exo_ch20_classification_impacted_teeth) - *Exodontia and Minor Oral Surgery*
+64. [Radiological Examination, Factors of Surgical Difficulty & Difficulty Indices](#exo_ch20_radiology_difficulty_indices) - *Exodontia and Minor Oral Surgery*
+65. [Surgical Removal of Impacted Teeth: Isolation, Anesthesia, Flaps, Bone Removal, Sectioning & Closure](#exo_ch20_surgical_removal_technique) - *Exodontia and Minor Oral Surgery*
+66. [Germectomy, Coronectomy & Complications of Impacted Tooth Surgery](#exo_ch20_germectomy_coronectomy_complications) - *Exodontia and Minor Oral Surgery*
+67. [Surgical Endodontics: Definition, Objectives, Indications & Contraindications](#exo_ch21_surgical_endodontics_indications_contraindications) - *Exodontia and Minor Oral Surgery*
+68. [Apicoectomy: Procedures, Flaps, Steps, Retropreparation, Retrograde Filling & Complications](#exo_ch21_apicoectomy_technique_retrograde_filling) - *Exodontia and Minor Oral Surgery*
+69. [Anatomy of the Temporomandibular Joint: Bony Components, Capsule, Ligaments and Articular Disk](#tmj_ch22_anatomy_capsule_ligaments_disk) - *Temporomandibular Joint*
+70. [TMJ: Blood Supply, Nerve Supply, Movements and Distinctive Features](#tmj_ch22_nerve_supply_movements_features) - *Temporomandibular Joint*
+71. [Classification of Temporomandibular Joint Disorders and Trismus](#tmj_ch22_disorders_classification_trismus) - *Temporomandibular Joint*
+72. [Dislocation of the TMJ: Classification, Acute Dislocation, Reduction and Long-standing Dislocation](#tmj_ch22_acute_and_long_standing_dislocation) - *Temporomandibular Joint*
+73. [Chronic Recurrent (Habitual) Dislocation of the TMJ: Etiology, Management and Eminectomy](#tmj_ch22_recurrent_dislocation_and_eminectomy) - *Temporomandibular Joint*
+74. [Surgical Approaches to the Temporomandibular Joint and Mandibular Condyle](#tmj_ch22_surgical_approaches) - *Temporomandibular Joint*
+75. [TMJ Ankylosis: Definition, Classification, Etiopathology and Pathogenesis](#tmj_ch23_definition_classification_etiology) - *Temporomandibular Joint*
+76. [TMJ Ankylosis: Clinical Features, Radiology, Sawhney and CT Grading, and Sequelae](#tmj_ch23_clinical_features_diagnosis_grading) - *Temporomandibular Joint*
+77. [Management of TMJ Ankylosis: Condylectomy, Gap Arthroplasty and Interpositional Arthroplasty](#tmj_ch23_condylectomy_gap_interpositional_arthroplasty) - *Temporomandibular Joint*
+78. [Kaban's Protocol, Temporalis Myofascial Flap and Costochondral Graft Reconstruction](#tmj_ch23_kaban_protocol_temporalis_costochondral) - *Temporomandibular Joint*
+79. [Complications of Ankylosis Surgery, Frey's Syndrome and Reankylosis](#tmj_ch23_complications_frey_syndrome_recurrence) - *Temporomandibular Joint*
+80. [Myofascial Pain Dysfunction Syndrome: Definition, History, Trigger Points and Etiopathogenesis](#tmj_ch24_mpds_definition_etiology) - *Temporomandibular Joint*
+81. [MPDS: Symptoms, History Taking and Physical Examination of the Masticatory System](#tmj_ch24_symptoms_history_examination) - *Temporomandibular Joint*
+82. [MPDS and TMJ Disorders: Radiographs, Advanced Imaging and Psychological Evaluation](#tmj_ch24_imaging_psychological_evaluation) - *Temporomandibular Joint*
+83. [Internal Derangement of the TMJ: Disk Displacement with and without Reduction](#tmj_ch24_internal_derangement) - *Temporomandibular Joint*
+84. [Management of MPDS: Objectives, Diagnostic Blocks, Medication, Physiotherapy and Stress Control](#tmj_ch24_management_medical_physiotherapy) - *Temporomandibular Joint*
+85. [TMJ Intra-articular Injection, Occlusal Splints and Arthrocentesis](#tmj_ch24_injections_splints_arthrocentesis) - *Temporomandibular Joint*
+86. [TMJ Arthroscopy and Surgical Treatment of Temporomandibular Joint Dysfunction](#tmj_ch24_arthroscopy_surgical_treatment) - *Temporomandibular Joint*
+87. [General Care of the Injured Patient and Basic Principles: Priorities, Bleeding Control and Circulation](#trauma_ch29_general_care_principles_abc) - *Maxillofacial Trauma*
+88. [Airway Maintenance in Maxillofacial Trauma: Causes of Obstruction, Nonsurgical Measures and Tracheostomy](#trauma_ch29_airway_maintenance_tracheostomy) - *Maxillofacial Trauma*
+89. [Soft Tissue Injuries of the Face: Wound Management, Types of Wounds, Gunshot Injuries and Supportive Therapy](#trauma_ch29_soft_tissue_injuries_wound_management) - *Maxillofacial Trauma*
+90. [Maxillofacial Skeletal Injuries: Etiology, Preliminary Examination and History Taking](#trauma_ch30_etiology_preliminary_examination_history) - *Maxillofacial Trauma*
+91. [Local Clinical Examination of Maxillofacial Injuries: Extraoral, Intraoral, CSF Leak and Radiological Examination](#trauma_ch30_clinical_examination_radiology) - *Maxillofacial Trauma*
+92. [Fractures of the Jaw Bones: Signs and Symptoms, Principles of Treatment, Reduction (Closed and Open) and Immobilization](#trauma_ch30_fracture_signs_principles_of_treatment) - *Maxillofacial Trauma*
+93. [Intermaxillary Fixation: Dental Wiring Techniques (Essig, Gilmer, Risdon, Ivy, Stout) and Erich Arch Bars](#trauma_ch30_dental_wiring_arch_bars) - *Maxillofacial Trauma*
+94. [Splints for Jaw Fractures: Lateral Compression Splint, Gunning Splint, Peralveolar and Circumferential Wiring, Cast Metal Splint](#trauma_ch30_splints_peralveolar_circumferential_wiring) - *Maxillofacial Trauma*
+95. [Methods of Fixation: External Fixation (Head Cap, Halo), Internal Suspension, Transosseous Wiring, Antral Pack and Balloon](#trauma_ch30_methods_of_fixation_external_internal_suspension) - *Maxillofacial Trauma*
+96. [Bone Plate Osteosynthesis: Compression (AO) Plates, Champy Miniplates, Ideal Osteosynthesis Lines and Complications](#trauma_ch30_bone_plate_osteosynthesis_miniplates) - *Maxillofacial Trauma*
+97. [Applied and Surgical Anatomy of the Middle Third of the Face: Boundaries, Pillars, Nerves, Vessels and Orbit](#trauma_ch31_midface_applied_surgical_anatomy) - *Maxillofacial Trauma*
+98. [Classification of Midfacial Fractures: LeFort, Erich, Rowe and Williams, Marciani Modification and Dentoalveolar Fractures](#trauma_ch31_classification_of_midface_fractures) - *Maxillofacial Trauma*
+99. [LeFort I, II and III Fractures and Midline Separation of the Maxilla: Fracture Lines and Clinical Signs](#trauma_ch31_lefort_fractures_signs) - *Maxillofacial Trauma*
+100. [Fractures of the Zygomatic Complex: Applied Anatomy, Displacement, Classifications (Rowe, Manson, Zing, Ogata) and Signs](#trauma_ch31_zygomatic_complex_fractures) - *Maxillofacial Trauma*
+101. [Diplopia in Midface and Zygomatic Fractures: Types, Causes, Ocular Level, Forced Duction Test and Hess Chart](#trauma_ch31_diplopia_forced_duction_hess) - *Maxillofacial Trauma*
+102. [Enophthalmos, Blindness and Retrobulbar Hemorrhage in Midface Fractures](#trauma_ch31_enophthalmos_blindness_retrobulbar_hemorrhage) - *Maxillofacial Trauma*
+103. [Principles of Treatment of Midfacial Fractures and Methods of Reduction: Manual, Disimpaction Forceps and Elastic Traction](#trauma_ch32_principles_methods_of_reduction_midface) - *Maxillofacial Trauma*
+104. [Conservative and Open Treatment of Midface Fractures: Fixation by LeFort Type, Incisions and Manson's Energy Table](#trauma_ch32_conservative_open_treatment_midface) - *Maxillofacial Trauma*
+105. [Fracture of the Floor of the Orbit (Blow-out Fracture): Mechanism, Diagnosis and Treatment](#trauma_ch32_blowout_orbital_floor_fracture) - *Maxillofacial Trauma*
+106. [Treatment of Zygomatic Complex Fractures: Approaches (Gillies, Keen), Fixation Sites, Orbital Floor and Rim, Coronoid and Malunion](#trauma_ch32_zygomatic_fracture_treatment_approaches) - *Maxillofacial Trauma*
+107. [Fractures of the Nasal Bones: Types, Diagnosis, Closed Reduction (Walsham's and Asche's Forceps), Packing and Splints](#trauma_ch32_nasal_bone_fractures_treatment) - *Maxillofacial Trauma*
+108. [Applied Surgical Anatomy of the Mandible: Structure, Trajectories, Areas of Weakness, Blood Supply and Nerve Supply](#trauma_ch33_applied_anatomy_mandible) - *Maxillofacial Trauma*
+109. [Muscle Action and Displacement of Mandibular Fractures: Symphysis, Canine, Body and Edentulous Mandible](#trauma_ch33_muscle_action_displacement_mandibular_fractures) - *Maxillofacial Trauma*
+110. [Mandibular Fractures: Incidence, Etiology, Kruger's General Classification and Anatomical Classifications](#trauma_ch33_incidence_etiology_kruger_anatomical_classification) - *Maxillofacial Trauma*
+111. [Favorable and Unfavorable Fractures, Kazanjian and Converse Classification, AO (FLOSA) Classification and Grades of Severity](#trauma_ch33_favorability_kazanjian_ao_classification) - *Maxillofacial Trauma*
+112. [Mandibular Fractures in Children: Incidence, Conservative Therapy, Splints and Open Reduction](#trauma_ch34_mandibular_fractures_in_children) - *Maxillofacial Trauma*
+113. [Closed Reduction of Adult Mandibular Fractures and Indications for Open Reduction](#trauma_ch34_closed_reduction_and_open_reduction_indications) - *Maxillofacial Trauma*
+114. [Surgical Approaches to the Mandible: Intraoral Symphysis and Body Approaches and Risdon's Extraoral Incision](#trauma_ch34_surgical_approaches_to_the_mandible) - *Maxillofacial Trauma*
+115. [Transosseous Wiring: Upper Border and Lower Border Techniques and Detached Bone Fragments](#trauma_ch34_transosseous_wiring_upper_and_lower_border) - *Maxillofacial Trauma*
+116. [Teeth in the Line of Fracture: Old and Present Concepts, Management and Absolute Indications for Removal](#trauma_ch34_teeth_in_the_line_of_fracture) - *Maxillofacial Trauma*
+117. [Bone Plating in Mandibular Fractures: Noncompression Miniplate Osteosynthesis, Specifications, Technique and Complications](#trauma_ch34_bone_plating_miniplate_osteosynthesis) - *Maxillofacial Trauma*
+118. [Compression Plates (DCP and Eccentric DCP) and Reconstruction Plates in Mandibular Fractures](#trauma_ch34_compression_and_reconstruction_plates) - *Maxillofacial Trauma*
+119. [Mandibular Fractures with Multiple Facial Fractures and Fractures of the Edentulous Mandible](#trauma_ch34_multiple_facial_fractures_and_edentulous_mandible) - *Maxillofacial Trauma*
+120. [Complications of Mandibular Fracture Management: Early Complications, Malunion, Delayed Union and Nonunion](#trauma_ch34_complications_of_mandibular_fracture_management) - *Maxillofacial Trauma*
+121. [Incidence and Classification of Condylar Fractures: Unilateral or Bilateral, Rowe and Killey, MacLennan and Wassmund](#trauma_ch35_incidence_and_classification_of_condylar_fractures) - *Maxillofacial Trauma*
+122. [Comprehensive and Other Classifications of Condylar Fractures: Lindhal, Thoma, and Spiessel and Schroll](#trauma_ch35_lindhal_thoma_spiessel_classifications) - *Maxillofacial Trauma*
+123. [Etiology and Mechanism of Condylar Fractures](#trauma_ch35_etiology_and_mechanism_of_condylar_fractures) - *Maxillofacial Trauma*
+124. [Diagnostic Findings and Clinical Features of Condylar Fractures](#trauma_ch35_diagnostic_findings_of_condylar_fractures) - *Maxillofacial Trauma*
+125. [Nonsurgical Management of Condylar Fractures](#trauma_ch35_nonsurgical_management_of_condylar_fractures) - *Maxillofacial Trauma*
+126. [Surgical Correction of Condylar Fractures: Indications, Approaches and Fixation by Wiring or Miniplates](#trauma_ch35_surgical_correction_of_condylar_fractures) - *Maxillofacial Trauma*
+127. [Malunion (Dysarthrosis, Meta-arthrosis) and Pseudoarthrosis of the Mandibular Condyle](#trauma_ch35_malunion_dysarthrosis_meta_arthrosis_pseudoarthrosis) - *Maxillofacial Trauma*
+128. [Preprosthetic Surgery: Definition, Objectives, Ideal Denture Base, Examination and Treatment Planning](#prepros_ch36_definition_objectives_denture_base_examination) - *Preprosthetic Surgery*
+129. [Pathophysiology of Edentulous Bone Loss: Causes, Rate and Patterns of Residual Ridge Resorption](#prepros_ch36_edentulous_bone_loss_resorption_patterns) - *Preprosthetic Surgery*
+130. [Alveolectomy and Alveoloplasty: Simple, Intraseptal (Dean), Obwegeser Modification and Secondary](#prepros_ch36_alveolectomy_and_alveoloplasty) - *Preprosthetic Surgery*
+131. [Unfavorable Undercuts and Exostoses: Genial Tubercle, Mylohyoid Ridge, Palatal and Mandibular Tori](#prepros_ch36_genial_tubercle_mylohyoid_ridge_and_tori) - *Preprosthetic Surgery*
+132. [Maxillary Tuberosity Reduction and Soft Tissue Surgery: Flabby Ridge, Denture Hyperplasia, Epulis Fissurata, Papillary Hyperplasia](#prepros_ch36_tuberosity_reduction_and_soft_tissue_surgery) - *Preprosthetic Surgery*
+133. [Frenectomy: Maxillary Labial and Lingual Frenum (Ankyloglossia), Techniques and Complications](#prepros_ch36_frenectomy_labial_and_lingual) - *Preprosthetic Surgery*
+134. [Ridge Extension: Vestibuloplasty of the Labial and Buccal Vestibule (Submucosal, Pocket Inlay, Kazanjian, Godwin, Clark, Obwegeser)](#prepros_ch36_vestibuloplasty_labial_buccal_techniques) - *Preprosthetic Surgery*
+135. [Lingual Vestibuloplasty (Floor of Mouth Lowering): Trauner, Caldwell and Obwegeser Techniques](#prepros_ch36_lingual_vestibuloplasty_floor_of_mouth_lowering) - *Preprosthetic Surgery*
+136. [Ridge Augmentation: Aims, Materials, Superior and Inferior Border, Interpositional, Onlay, Visor and Pedicled Osteotomy](#prepros_ch36_ridge_augmentation_mandibular_and_maxillary) - *Preprosthetic Surgery*
+137. [Sinus Lift, Augmentation with Orthognathic Surgery and Posterior Maxillary Segmental Osteotomy](#prepros_ch36_sinus_lift_orthognathic_augmentation_pmso) - *Preprosthetic Surgery*
+138. [Distraction Osteogenesis for Preprosthetic Purpose and Piezosurgical Ridge Splitting](#prepros_ch36_distraction_osteogenesis_and_ridge_split) - *Preprosthetic Surgery*
+139. [Mental Nerve Transposition and Repositioning of the Inferior Alveolar Nerve](#prepros_ch36_mental_nerve_and_inferior_alveolar_nerve_repositioning) - *Preprosthetic Surgery*
+140. [Cysts of the Jaws and Soft Tissues: Definition, Classification and Cells of Origin](#cyst_ch37_definition_and_classification_of_cysts) - *Cysts and Tumors*
+141. [Cyst Initiation, Enlargement Theories, Bone Resorption and Regression](#cyst_ch37_initiation_enlargement_bone_resorption_regression) - *Cysts and Tumors*
+142. [Primordial Cyst: Clinical, Radiographic and Histological Features, Recurrence and Bramley's Management](#cyst_ch37_primordial_cyst) - *Cysts and Tumors*
+143. [Dentigerous (Follicular) Cyst: Features, Radiographic Types, Treatment and Prognosis](#cyst_ch37_dentigerous_cyst) - *Cysts and Tumors*
+144. [Lateral Periodontal, Botryoid, Glandular Odontogenic and Gingival Cysts (Adult and Newborn)](#cyst_ch37_lateral_periodontal_botryoid_glandular_gingival_cysts) - *Cysts and Tumors*
+145. [Calcifying Odontogenic Cyst (Gorlin's Cyst): Classification, Ghost Cells and Treatment](#cyst_ch37_calcifying_odontogenic_gorlin_cyst) - *Cysts and Tumors*
+146. [Radicular Cyst, Residual Cyst, Paradental Cyst and Multiple Cysts](#cyst_ch37_radicular_residual_paradental_and_multiple_cysts) - *Cysts and Tumors*
+147. [Nonodontogenic Developmental Cysts: Median Mandibular, Median Palatal, Globulomaxillary, Nasopalatine, Nasolabial and Median Lingual](#cyst_ch37_fissural_nasopalatine_nasolabial_cysts) - *Cysts and Tumors*
+148. [Pseudocysts: Solitary (Traumatic) Bone Cyst and Stafne's Idiopathic Bone Cavity](#cyst_ch37_solitary_bone_cyst_and_stafne_cavity) - *Cysts and Tumors*
+149. [Aneurysmal Bone Cyst: Features, Histology and Treatment Options Including Embolization](#cyst_ch37_aneurysmal_bone_cyst) - *Cysts and Tumors*
+150. [Cysts of the Maxillary Antrum, Mucocele and Ranula](#cyst_ch37_antral_cysts_mucocele_and_ranula) - *Cysts and Tumors*
+151. [Developmental Soft Tissue Cysts: Dermoid, Epidermoid, Branchial, Thyroglossal, Cystic Hygroma, Parasitic and Heterotopic](#cyst_ch37_dermoid_branchial_thyroglossal_hygroma_parasitic) - *Cysts and Tumors*
+152. [Diagnosis of Cysts of the Jaws: Clinical Features, Vitality Tests, Radiography, Aspiration, Biopsy and Assessment](#cyst_ch37_diagnosis_aspiration_biopsy_assessment) - *Cysts and Tumors*
+153. [Marsupialization (Decompression): Principle, Indications, Partsch I, Partsch II (Waldron) and Opening into Nose or Antrum](#cyst_ch37_marsupialization_partsch_and_modifications) - *Cysts and Tumors*
+154. [Enucleation of Cysts: Packing, Primary Closure (Intraoral and Extraoral), Reconstruction, Complications and Follow Up](#cyst_ch37_enucleation_complications_follow_up) - *Cysts and Tumors*
+155. [Benign Jaw Tumors: Definitions and Classifications (Odontogenic and Nonodontogenic)](#cyst_ch38_definitions_classification) - *Cysts and Tumors*
+156. [Clinical Evaluation of a Jaw Lesion: History, Examination, Imaging and Biopsy](#cyst_ch38_evaluation_biopsy) - *Cysts and Tumors*
+157. [Principles of Surgical Management of Jaw Tumors, Resection Terminology and Enucleation](#cyst_ch38_surgical_principles_enucleation) - *Cysts and Tumors*
+158. [Marginal (En Bloc) Resection and Peripheral Osteotomy: Intraoral and Extraoral](#cyst_ch38_marginal_resection_peripheral_osteotomy) - *Cysts and Tumors*
+159. [Segmental Resection of the Mandible: Intraoral and Extraoral Approach, Disarticulation and Midline Resection](#cyst_ch38_segmental_resection_disarticulation) - *Cysts and Tumors*
+160. [Maxillectomy for Jaw Tumors: Weber-Fergusson Access, Bone Cuts, Obturator and Modifications](#cyst_ch38_maxillectomy) - *Cysts and Tumors*
+161. [Reconstruction after Jaw Resection: Need, Timing, Immediate and Delayed](#cyst_ch38_reconstruction_after_resection) - *Cysts and Tumors*
+162. [Ameloblastoma: Definition, Origin, Classification, Clinical and Radiological Features](#cyst_ch38_ameloblastoma_clinical_radiology) - *Cysts and Tumors*
+163. [Ameloblastoma: Histopathology and Variants](#cyst_ch38_ameloblastoma_histology_variants) - *Cysts and Tumors*
+164. [Ameloblastoma: Management, Margins, Maxillary Guidelines and Recurrence](#cyst_ch38_ameloblastoma_management) - *Cysts and Tumors*
+165. [Calcifying Epithelial Odontogenic (Pindborg), Squamous and Clear Cell Odontogenic Tumors](#cyst_ch38_ceot_squamous_clear_cell) - *Cysts and Tumors*
+166. [Ameloblastic Fibroma, Fibro-odontoma, Fibrodentinoma and Adenomatoid Odontogenic Tumor](#cyst_ch38_mixed_tumors_aot) - *Cysts and Tumors*
+167. [Odontoma: Compound and Complex Composite Odontoma](#cyst_ch38_odontoma) - *Cysts and Tumors*
+168. [Odontogenic Fibroma, Odontogenic Myxoma and Benign Cementoblastoma](#cyst_ch38_odontogenic_fibroma_myxoma_cementoblastoma) - *Cysts and Tumors*
+169. [Ossifying Fibroma and Juvenile Aggressive Ossifying Fibroma](#cyst_ch38_ossifying_fibroma) - *Cysts and Tumors*
+170. [Osteoma, Gardner Syndrome, Benign Osteoblastoma and Osteochondroma](#cyst_ch38_osteoma_osteoblastoma_osteochondroma) - *Cysts and Tumors*
+171. [Fibro-osseous Lesions and Fibrous Dysplasia of the Jaws](#cyst_ch38_fibrous_dysplasia) - *Cysts and Tumors*
+172. [Cemento-osseous Dysplasias: Periapical, Focal and Florid](#cyst_ch38_cemento_osseous_dysplasias) - *Cysts and Tumors*
+173. [Giant Cell Lesions of the Jaws: Cherubism and Central Giant Cell Granuloma](#cyst_ch38_cherubism_giant_cell_granuloma) - *Cysts and Tumors*
+174. [Keratocystic Odontogenic Tumor: History, Definition, Etiology, Clinical and Radiological Features](#cyst_ch38_kcot_features) - *Cysts and Tumors*
+175. [KCOT: Histopathology, Malignant Change, Recurrence, Genetics and Aspiration](#cyst_ch38_kcot_histology_recurrence) - *Cysts and Tumors*
+176. [KCOT: Treatment Modalities, Bramley's Plan, Carnoy's Solution and Recurrence Data](#cyst_ch38_kcot_treatment) - *Cysts and Tumors*
+177. [Basal Cell Nevus (Gorlin) Syndrome and Future Trends in KCOT](#cyst_ch38_basal_cell_nevus_syndrome) - *Cysts and Tumors*
+178. [Parotid Gland: Surgical Anatomy, Stensen's Duct and Facial Nerve Relations](#saliv_ch39_parotid_anatomy) - *Salivary Gland Disorders*
+179. [Submandibular, Sublingual and Minor Salivary Glands: Surgical Anatomy](#saliv_ch39_submandibular_sublingual_minor) - *Salivary Gland Disorders*
+180. [Salivary Physiology: Secretomotor Pathways, Composition and Functions of Saliva](#saliv_ch39_physiology_saliva) - *Salivary Gland Disorders*
+181. [Classification of Salivary Gland Diseases, Sialorrhea and Xerostomia](#saliv_ch39_classification_sialorrhea_xerostomia) - *Salivary Gland Disorders*
+182. [Sialolithiasis: Etiopathogenesis, Clinical Features, Investigations and Complications](#saliv_ch39_sialolithiasis) - *Salivary Gland Disorders*
+183. [Management of Sialolithiasis: Transoral Sialolithotomy, Lithotripsy and Sialoendoscopy](#saliv_ch39_stone_management) - *Salivary Gland Disorders*
+184. [Sialadenitis: Mumps, Acute Bacterial and Chronic Bacterial Infection](#saliv_ch39_sialadenitis_mumps_bacterial) - *Salivary Gland Disorders*
+185. [Mucocele and Ranula: Salivary Gland Cysts](#saliv_ch39_mucocele_ranula) - *Salivary Gland Disorders*
+186. [Salivary Gland Tumors: Distribution, Pleomorphic Adenoma and Warthin's Tumor](#saliv_ch39_benign_tumors) - *Salivary Gland Disorders*
+187. [Malignant Salivary Tumors and Necrotizing Sialometaplasia](#saliv_ch39_malignant_sialometaplasia) - *Salivary Gland Disorders*
+188. [Sialadenosis and Sjogren's Syndrome](#saliv_ch39_sialadenosis_sjogren) - *Salivary Gland Disorders*
+189. [Sialography: Indications, Contraindications, Technique and Interpretation](#saliv_ch39_sialography) - *Salivary Gland Disorders*
+190. [Salivary Imaging: Plain Films, Scintigraphy, CT, MRI and Ultrasound](#saliv_ch39_imaging_other) - *Salivary Gland Disorders*
+191. [Clinical Examination, Differential Diagnosis and Sialochemistry of Salivary Swellings](#saliv_ch39_examination_dd_sialochemistry) - *Salivary Gland Disorders*
+192. [Parotidectomy: Indications, Incisions, Facial Nerve Identification and Steps](#saliv_ch39_parotidectomy_facial_nerve) - *Salivary Gland Disorders*
+193. [Submandibular Gland Excision and Complications of Salivary Gland Surgery](#saliv_ch39_submandibular_excision_complications) - *Salivary Gland Disorders*
+194. [Orofacial Clefts: Definition, Incidence, Risk of Recurrence and Etiology](#cleft_ch40_incidence_etiology) - *Orofacial Clefts*
+195. [Embryology of the Face and Palate and the Theories of Cleft Formation](#cleft_ch40_embryology) - *Orofacial Clefts*
+196. [Classification of Cleft Lip and Palate, and Associated Syndromes](#cleft_ch40_classification_syndromes) - *Orofacial Clefts*
+197. [Problems of the Cleft Child: Deformity, Hearing, Teeth, Feeding and Speech](#cleft_ch40_problems_feeding_speech) - *Orofacial Clefts*
+198. [Management Protocol of the Cleft Patient: Team, Timing by Age and by Dentition](#cleft_ch40_management_protocol) - *Orofacial Clefts*
+199. [Presurgical Nasoalveolar Moulding (NAM)](#cleft_ch40_nam) - *Orofacial Clefts*
+200. [Alveolar Bone Grafting and Orthodontics in Cleft Lip and Palate](#cleft_ch40_alveolar_graft_orthodontics) - *Orofacial Clefts*
+201. [Unilateral Cleft Lip Repair: Millard's Rotation Advancement](#cleft_ch40_unilateral_lip_repair) - *Orofacial Clefts*
+202. [Bilateral Cleft Lip Repair and Columellar Lengthening](#cleft_ch40_bilateral_lip_repair) - *Orofacial Clefts*
+203. [Cleft Palate Repair: Functions of the Palate, Techniques and Postoperative Care](#cleft_ch40_palate_repair) - *Orofacial Clefts*
+204. [Maxillary Sinus: Anatomy, Blood and Nerve Supply, Growth, Physiology and Functions](#sinus_ch41_anatomy_physiology) - *Maxillary Sinus*
+205. [Applied Surgical Anatomy of the Maxillary Sinus](#sinus_ch41_applied_anatomy) - *Maxillary Sinus*
+206. [Clinical Examination and Radiology of the Maxillary Sinus](#sinus_ch41_examination_radiology) - *Maxillary Sinus*
+207. [Odontogenic Sinusitis: Etiology, Spread from Apical Abscess, Features and Management](#sinus_ch41_odontogenic_sinusitis) - *Maxillary Sinus*
+208. [Acute Maxillary Sinusitis: Signs, Symptoms, Investigations and Management](#sinus_ch41_acute_sinusitis) - *Maxillary Sinus*
+209. [Chronic Maxillary Sinusitis and Surgical Drainage of the Antrum](#sinus_ch41_chronic_sinusitis) - *Maxillary Sinus*
+210. [Oroantral Communication and Fistula: Definition and Etiology](#sinus_ch41_oaf_definition_etiology) - *Maxillary Sinus*
+211. [Oroantral Communication and Fistula: Symptoms, Signs, Confirmation and Sequelae](#sinus_ch41_oaf_clinical_features) - *Maxillary Sinus*
+212. [Management of Oroantral Communication and Fistula: Timing, Supportive and Temporary Measures](#sinus_ch41_oaf_management) - *Maxillary Sinus*
+213. [Buccal Advancement Flap (Rehrmann) and Intranasal Antrostomy](#sinus_ch41_buccal_flap) - *Maxillary Sinus*
+214. [Palatal Rotation Advancement Flap (Ashley) and Combined Flaps](#sinus_ch41_palatal_flap) - *Maxillary Sinus*
+215. [Caldwell-Luc Operation: Indications, Technique and Aftercare](#sinus_ch41_caldwell_luc) - *Maxillary Sinus*
+216. [Functional Endoscopic Sinus Surgery: History, Indications, Anand and Panje Types and Technique](#sinus_ch41_fess) - *Maxillary Sinus*
+217. [Etiology, Classification and Pathways of Odontogenic Infection: Abscess versus Cellulitis, Acute and Chronic Forms](#inf_ch42_etiology_classification_pathways_abscess_cellulitis) - *Orofacial Infections*
+218. [Microbiology of Odontogenic Infections and Antibiotic Therapy: Indications, Selection and Choice of Drug](#inf_ch42_microbiology_and_antibiotic_therapy_of_odontogenic_infection) - *Orofacial Infections*
+219. [Spread of Orofacial Infection: Routes, Lymph Nodes, Factors, Barriers and Anatomical Considerations](#inf_ch42_spread_of_orofacial_infection_lymph_nodes_barriers) - *Orofacial Infections*
+220. [Evaluation of the Patient with Orofacial Infection: History, Examination, Clinical Features and Imaging](#inf_ch42_evaluation_of_patient_with_orofacial_infection_imaging) - *Orofacial Infections*
+221. [Principles of Management of Acute Extensive Orofacial Infection: Airway, Admission, Drainage, Hilton's Method and Supportive Care](#inf_ch42_principles_of_management_incision_drainage_hiltons_method) - *Orofacial Infections*
+222. [Fascial Spaces of the Head and Neck: Organization of Cervical Fascia, Grodinsky and Holyoke Spaces and Classification of Spaces](#inf_ch42_fascial_spaces_cervical_fascia_classification) - *Orofacial Infections*
+223. [Primary Maxillary Spaces: Upper Lip, Canine Fossa, Palatal, Buccal and Infratemporal Space Infections](#inf_ch42_primary_maxillary_spaces_lip_canine_palatal_buccal_infratemporal) - *Orofacial Infections*
+224. [Primary Mandibular Spaces: Submental, Submandibular and Sublingual Space Infections](#inf_ch42_primary_mandibular_spaces_submental_submandibular_sublingual) - *Orofacial Infections*
+225. [Secondary Fascial Spaces: Temporal, Parotid, Masticatory and Submasseteric Space Infections](#inf_ch42_secondary_spaces_temporal_parotid_masticatory_submasseteric) - *Orofacial Infections*
+226. [Pterygomandibular, Lateral Pharyngeal, Retropharyngeal and Peritonsillar Spaces: Anatomy, Features and Drainage](#inf_ch42_pterygomandibular_lateral_pharyngeal_retropharyngeal_peritonsillar) - *Orofacial Infections*
+227. [Pericoronitis and Pericoronal Abscess: Definition, Etiology, Clinical Features and Spread](#inf_ch42_pericoronitis_pericoronal_abscess) - *Orofacial Infections*
+228. [Ludwig's Angina: Definition, Etiology, Pathology, Microbiology, Clinical Features, Spread and Fate](#inf_ch42_ludwigs_angina_definition_etiology_microbiology_clinical_features) - *Orofacial Infections*
+229. [Ludwig's Angina: Principles of Treatment, Airway Maintenance, Surgical Decompression, Antibiotics and Protocol](#inf_ch42_ludwigs_angina_principles_of_treatment_airway_drainage_antibiotics) - *Orofacial Infections*
+230. [Life-Threatening Complications: Carotid Sheath, Brain Abscess, Meningitis, Mediastinitis and Cavernous Sinus Thrombophlebitis](#inf_ch42_complications_carotid_sheath_brain_abscess_meningitis_mediastinitis_cavernous_sinus) - *Orofacial Infections*
+231. [Osteomyelitis of the Jaws: Definition, Predisposing Factors, Etiology, Pathogenesis, Blood Supply and Microbiology](#inf_ch43_osteomyelitis_definition_predisposing_pathogenesis_microbiology) - *Orofacial Infections*
+232. [Classification and Staging of Osteomyelitis: Hudson, Vibhagool and Cierny Systems](#inf_ch43_classification_and_staging_of_osteomyelitis) - *Orofacial Infections*
+233. [Acute Pyogenic Osteomyelitis: Microbiology, Etiology and Clinical Features](#inf_ch43_acute_pyogenic_osteomyelitis_etiology_clinical_features) - *Orofacial Infections*
+234. [Chronic Osteomyelitis: Clinical Features, Radiographic Findings and Imaging (CT, Radioisotope, PET)](#inf_ch43_chronic_osteomyelitis_radiographic_findings_and_imaging) - *Orofacial Infections*
+235. [Management of Osteomyelitis: Principles, Conservative Treatment, Antibiotic Regimens and Complications](#inf_ch43_diagnosis_conservative_management_antibiotic_regimens_complications) - *Orofacial Infections*
+236. [Hyperbaric Oxygen Therapy in Osteomyelitis and Osteoradionecrosis: Principle, Protocols, Contraindications and Complications](#inf_ch43_hyperbaric_oxygen_therapy_in_osteomyelitis_and_orn) - *Orofacial Infections*
+237. [Surgical Management of Osteomyelitis: Drainage, Debridement, Decortication, Sequestrectomy, Saucerization, Resection and Reconstruction](#inf_ch43_surgical_management_decortication_sequestrectomy_saucerization_resection) - *Orofacial Infections*
+238. [Infantile Osteomyelitis, Garre's Sclerosing Osteomyelitis and Chronic Sclerosing Osteomyelitis](#inf_ch43_infantile_garres_and_chronic_sclerosing_osteomyelitis) - *Orofacial Infections*
+239. [Actinomycotic Osteomyelitis of the Jaws: Definition, Types, Pathogenesis, Clinical Features, Diagnosis and Management](#inf_ch43_actinomycotic_osteomyelitis_of_the_jaws) - *Orofacial Infections*
+240. [Tuberculous Osteomyelitis of the Jaw Bones: Etiopathogenesis, Clinical Presentation and the Ten-Point Protocol](#inf_ch43_tuberculous_osteomyelitis_of_the_jaw_bones) - *Orofacial Infections*
+241. [Osteoradionecrosis of the Facial Bones: Radiation Effects, Definition, Incidence, Etiopathology, Clinical and Radiological Features](#inf_ch43_osteoradionecrosis_radiation_effects_definition_etiopathology_clinical_features) - *Orofacial Infections*
+242. [Osteoradionecrosis: Treatment, Marx Staging Protocol (Flowchart 43.1) and Prevention (Pre- and Postirradiation Dental Care)](#inf_ch43_osteoradionecrosis_treatment_staging_algorithm_and_prevention) - *Orofacial Infections*
+243. [Trigeminal Neuralgia: Definition, History, Etiology and Pathogenesis](#neuro_ch44_etiology) - *Facial Neuropathology*
+244. [Trigeminal Neuralgia: General and Clinical Characteristics](#neuro_ch44_clinical) - *Facial Neuropathology*
+245. [Diagnosis of Trigeminal Neuralgia: Criteria, Algorithm and Diagnostic Blocks](#neuro_ch44_diagnosis) - *Facial Neuropathology*
+246. [Medical Management of Trigeminal Neuralgia](#neuro_ch44_medical) - *Facial Neuropathology*
+247. [Surgical Treatment of Trigeminal Neuralgia: Peripheral Injections, Neurectomy, Cryotherapy and Radiofrequency](#neuro_ch44_peripheral) - *Facial Neuropathology*
+248. [Gasserian Ganglion Procedures: Hartel's Points, Glycerol, Radiofrequency and Balloon Compression](#neuro_ch44_gasserian) - *Facial Neuropathology*
+249. [Intracranial Procedures: Microvascular Decompression, Root Section, Tractotomy and Gamma Knife](#neuro_ch44_intracranial) - *Facial Neuropathology*
+250. [Sensory Disturbances: Terminology, Etiology and Incidence of Trigeminal Nerve Injury](#neuro_ch45_terminology) - *Facial Neuropathology*
+251. [Classification of Nerve Injuries: Seddon and Sunderland](#neuro_ch45_classification) - *Facial Neuropathology*
+252. [Neuritis, Neuropathic Events and Traumatic Neuromas](#neuro_ch45_neuroma) - *Facial Neuropathology*
+253. [Evaluation of Trigeminal Nerve Injury and Clinical Neurosensory Testing](#neuro_ch45_evaluation) - *Facial Neuropathology*
+254. [Management of Nerve Injuries: Microneurosurgery, Grafts and Nerve Guidance](#neuro_ch45_management) - *Facial Neuropathology*
+255. [Facial Nerve: Roots, Course, Branches and Ganglia](#neuro_ch46_anatomy) - *Facial Neuropathology*
+256. [Facial Paralysis: Upper and Lower Motor Neuron Types, Signs and Associated Syndromes](#neuro_ch46_palsy_types) - *Facial Neuropathology*
+257. [Etiology of Facial Paralysis, Iatrogenic Injury and Local Anesthetic Palsy](#neuro_ch46_etiology) - *Facial Neuropathology*
+258. [Evaluation of Facial Nerve Function, House-Brackmann Grading and Prognosis](#neuro_ch46_evaluation) - *Facial Neuropathology*
+259. [Surgical Treatment of Facial Nerve Injury: Repair, Grafting, Reanimation and Masking](#neuro_ch46_surgery) - *Facial Neuropathology*
+260. [Bell's Palsy and Ramsay-Hunt Syndrome](#neuro_ch46_bells) - *Facial Neuropathology*
+261. [Premalignant Lesions and Conditions: Definitions, WHO Classification and Risk](#onc_ch47_classification) - *Premalignancy and Oral Cancer*
+262. [Leukoplakia: Definition, Etiology, Clinical Types and Histopathology](#onc_ch47_leukoplakia) - *Premalignancy and Oral Cancer*
+263. [Management of Leukoplakia: Medical Therapy and Surgical Removal](#onc_ch47_leukoplakia_mx) - *Premalignancy and Oral Cancer*
+264. [Erythroplakia](#onc_ch47_erythroplakia) - *Premalignancy and Oral Cancer*
+265. [Oral Submucous Fibrosis: Etiopathogenesis and Clinical Features](#onc_ch47_osmf) - *Premalignancy and Oral Cancer*
+266. [Oral Submucous Fibrosis: Clinical and Histological Classifications](#onc_ch47_osmf_staging) - *Premalignancy and Oral Cancer*
+267. [Management of Oral Submucous Fibrosis](#onc_ch47_osmf_management) - *Premalignancy and Oral Cancer*
+268. [Oral Lichen Planus, Grinspan's Syndrome and Lichenoid Reaction](#onc_ch47_lichen_planus) - *Premalignancy and Oral Cancer*
+269. [Oral Cancer: Incidence, Anatomical Subsites and Etiology](#onc_ch48_etiology) - *Premalignancy and Oral Cancer*
+270. [Oral Cancer: Routes of Spread, Clinical Features and Biopsy](#onc_ch48_spread) - *Premalignancy and Oral Cancer*
+271. [Imaging, FNAC and TNM Staging of Oral Cancer](#onc_ch48_staging) - *Premalignancy and Oral Cancer*
+272. [Management of Oral Cancer: Principles, Early Stage, Radiotherapy and Brachytherapy](#onc_ch48_early) - *Premalignancy and Oral Cancer*
+273. [Surgical Resection: Margins, Approaches, Mandibulectomy and Composite Resection](#onc_ch48_resection) - *Premalignancy and Oral Cancer*
+274. [Reconstruction After Oral Cancer Surgery](#onc_ch48_reconstruction) - *Premalignancy and Oral Cancer*
+275. [Neck Lymph Nodes: Examination, Levels and Management](#onc_ch48_neck) - *Premalignancy and Oral Cancer*
+276. [Neck Dissection: Classification and Skin Incisions](#onc_ch48_neck_dissection) - *Premalignancy and Oral Cancer*
+277. [Adjuvant Therapy, Survival and the Role of the Dental Practitioner](#onc_ch48_adjuvant) - *Premalignancy and Oral Cancer*
+278. [Dental Implants: History, Definitions and Osseointegration](#impl_ch49_osseointegration) - *Implants*
+279. [Implant Rationale and Classification by Placement and Bone Volume](#impl_ch49_classification) - *Implants*
+280. [Bone Density, Prosthetic Options and Loading Protocols](#impl_ch49_density) - *Implants*
+281. [Implant Materials and Titanium Surfaces](#impl_ch49_materials) - *Implants*
+282. [Advantages of Implants and Parts of an Implant System](#impl_ch49_parts) - *Implants*
+283. [Patient Selection, Contraindications and Clinical Examination](#impl_ch49_selection) - *Implants*
+284. [Radiographic Assessment and Treatment Sequence in Implant Dentistry](#impl_ch49_imaging) - *Implants*
+285. [Armamentarium, Surgical Principles, Thermal Injury and Primary Stability](#impl_ch49_principles) - *Implants*
+286. [Surgical Guides, Preoperative Care, Anesthesia, Incisions and Flap Designs](#impl_ch49_flaps) - *Implants*
+287. [Drilling, Insertion, Postoperative Care, Second Stage and Impressions](#impl_ch49_placement) - *Implants*
+288. [Surgical Complications of Implant Therapy](#impl_ch49_complications) - *Implants*
+289. [Peri-implantitis, Explantation, Prosthetic Complications and Maintenance](#impl_ch49_periimplantitis) - *Implants*
+290. [Hemorrhage: Definition, Types and Steps of Hemostasis](#emerg_ch50_types_hemostasis) - *Medical Emergencies*
+291. [Coagulation Factors and the Coagulation Cascade](#emerg_ch50_coagulation) - *Medical Emergencies*
+292. [Evaluation of the Bleeding Patient and Screening Tests (BT, Platelets, PT, PTT)](#emerg_ch50_evaluation) - *Medical Emergencies*
+293. [Local Hemostasis: Mechanical and Thermal Methods](#emerg_ch50_local_mechanical) - *Medical Emergencies*
+294. [Chemical Local Hemostatics and Systemic Agents (Blood Products)](#emerg_ch50_agents) - *Medical Emergencies*
+295. [Control of Hemorrhage from Major Arteries and Arterial Ligation](#emerg_ch50_arteries) - *Medical Emergencies*
+296. [Hemophilia A and B: Severity, Factor Replacement and Dental Management](#emerg_ch50_hemophilia) - *Medical Emergencies*
+297. [Von Willebrand Disease and Acquired Coagulation Disorders (Vitamin K, Liver)](#emerg_ch50_vwd_acquired) - *Medical Emergencies*
+298. [Management of the Patient on Oral Anticoagulants and Antiplatelet Drugs; INR](#emerg_ch50_anticoagulants) - *Medical Emergencies*
+299. [Shock: Definition, Classification, Hypovolemic Shock and Its Management](#emerg_ch50_shock) - *Medical Emergencies*
+300. [Cardiogenic, Septic and Neurogenic Shock (Vasovagal Syncope)](#emerg_ch50_shock_other) - *Medical Emergencies*
+301. [Medical Emergencies in the Dental Clinic: Definition, Patient at Risk and Preparedness](#emerg_ch51_preparedness) - *Medical Emergencies*
+302. [Emergency Drug Kit: Essential and Optional Drugs with Doses](#emerg_ch51_drug_kit) - *Medical Emergencies*
+303. [Emergency Instruments and Equipment: AED, Oxygen, Airway Devices and Monitors](#emerg_ch51_equipment) - *Medical Emergencies*
+304. [Emergency Drugs I: Adrenaline, Oxygen, Diazepam, Salbutamol, Saline, Atropine, Antihistamine, Nitroglycerin, Hydrocortisone](#emerg_ch51_drugs_first) - *Medical Emergencies*
+305. [Emergency Drugs II: Dextrose, Esmolol, Ephedrine, Glucagon, Naloxone, Flumazenil, Aspirin, Ammonia](#emerg_ch51_drugs_second) - *Medical Emergencies*
+306. [Basic Life Support and the Automatic External Defibrillator in the Dental Clinic](#emerg_ch51_bls) - *Medical Emergencies*
+307. [Vasovagal Syncope and Hyperventilation](#emerg_ch51_syncope) - *Medical Emergencies*
+308. [Asthma and Bronchospasm; Allergic Reaction and Anaphylaxis](#emerg_ch51_asthma_anaphylaxis) - *Medical Emergencies*
+309. [Hypoglycemia and Hyperglycemia in the Dental Clinic](#emerg_ch51_glycemic) - *Medical Emergencies*
+310. [Angina Pectoris and Acute Myocardial Infarction](#emerg_ch51_chest_pain) - *Medical Emergencies*
+311. [Seizures and Drug Overdose Reactions (Lidocaine, Opioid, Benzodiazepine)](#emerg_ch51_seizure_overdose) - *Medical Emergencies*
+312. [Choking, Foreign Body Aspiration and Cricothyrotomy](#emerg_ch51_foreign_body) - *Medical Emergencies*
+313. [Hypotension and Hypertension in the Dental Chair](#emerg_ch51_bp) - *Medical Emergencies*
+314. [Cerebrovascular Accident and Transient Ischemic Attack](#emerg_ch51_stroke) - *Medical Emergencies*
+315. [Cardiac Arrest and CPR: Definition, Pathophysiology, Causes and Diagnosis](#emerg_ch52_arrest) - *Medical Emergencies*
+316. [Basic Life Support: Airway Management and Foreign Body Obstruction](#emerg_ch52_airway) - *Medical Emergencies*
+317. [Basic Life Support: Breathing and Expired Air Resuscitation](#emerg_ch52_breathing) - *Medical Emergencies*
+318. [Basic Life Support: Circulation Check and External Cardiac Compression](#emerg_ch52_compression) - *Medical Emergencies*
+319. [Advanced Cardiac Life Support: Surveys and Drug Therapy](#emerg_ch52_acls) - *Medical Emergencies*
+320. [Other CPR Drugs, Post-Arrest Complications and Outcome of Resuscitation](#emerg_ch52_outcome) - *Medical Emergencies*
+321. [Advances in Imaging: Digital Radiography, CT, MRI, PET and PET/CT](#adv_ch53_imaging) - *Recent Advances*
+322. [3D Surface Imaging, Rapid Prototyping, Stereolithography, Surgical Guides and Custom Implants](#adv_ch53_models_guides) - *Recent Advances*
+323. [Intraoperative Navigation and Robotic Surgery](#adv_ch53_navigation_robotics) - *Recent Advances*
+324. [Minimally Invasive Surgery and Endoscopy in the Maxillofacial Region](#adv_ch53_endoscopy) - *Recent Advances*
+325. [Tissue Engineering and Regeneration: BMP, Stem Cells and Scaffolds](#adv_ch53_tissue_engineering) - *Recent Advances*
+326. [Advances in Local Anesthesia: Articaine, Phentolamine Reversal and Delivery Devices](#adv_ch53_local_anesthesia) - *Recent Advances*
+327. [Advances in TMJ Surgery: Arthroscopy, One Point Arthroscopy and Buccal Pad of Fat](#adv_ch53_tmj) - *Recent Advances*
+328. [Trauma Advances I: IMF Screws, Rapid IMF, Resorbable Plates and SonicWeld](#adv_ch53_fixation_resorbable) - *Recent Advances*
+329. [Trauma Advances II: Self-drilling Screws, Locking, 3D and Condylar Plates, Porous Polyethylene](#adv_ch53_fixation_plates) - *Recent Advances*
+330. [Advances in Topical Hemostatic Agents and Tissue Sealants](#adv_ch53_hemostats) - *Recent Advances*
+331. [Atraumatic Extraction: Luxators, Periotomes, Piezotome, Easy X-TRAC and Physics Forceps](#adv_ch53_atraumatic) - *Recent Advances*
+332. [Ultrasonic and Plasma Tissue Dissection; Hydrogen Peroxide Gas Plasma Sterilization](#adv_ch53_dissection_sterilization) - *Recent Advances*
+333. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -5020,6 +5034,1633 @@ Draw in exam: three trimester boxes with the risk in each and the safe window ma
 - Bupivacaine fetal effect? (Answer: Fetal bradycardia)
 - Benzodiazepine effect? (Answer: Cleft lip or palate)
 - Gentamycin effect? (Answer: Fetal ototoxicity)
+
+
+---
+
+<a id='prin_ch04_handling_field'></a>
+## Instrument Handling, Transfer Forceps, Field Preparation and Draping
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Cheatle's (transfer) forceps has no lock and stands in antiseptic changed daily; its container is autoclaved weekly (OMS Reference, p80).
+- Saline, betadine, peroxide, bleach, iodine and soaps are among solutions that damage instruments (p80).
+- Rampley's sponge holder: fenestrated oblong tips; scrubs the field and prevents tongue fall (p81).
+- Towel clips: pincher or forceps type (box joint) and Backhaus type (spring joint) (p81).
+- Short instruments for superficial and long instruments for deep surgery (p80).
+
+> [!TIP]
+> **Clinical Pearl:** Never leave an instrument soaking in saline: it damages the metal.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the handling of surgical instruments and the instruments used to prepare and drape the field.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Cheatle's forceps.
+2. **[Predicted]** Sponge holding forceps.
+3. **[Predicted]** Towel clips.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which solutions damage instruments?
+2. **[Predicted]** Two types of towel clip.
+
+
+#### 2. Introduction and Handling (Table 4.1)
+
+(`OMS Reference` [p80], table read from the page image)
+
+A sound knowledge of instruments and their use is essential; quality, handling and storage are also important.
+
+- Know the name and use
+- Free hand technique
+- Handle carefully
+- Watch the sterile field for loose instruments
+- Use for the intended purpose
+- Wipe soiled instruments between steps with a moist sponge and demineralized sterile distilled water; rinse often
+- Use hand signals
+- Short instruments: superficial surgery; long instruments: deep surgery
+- Pass instruments decisively and firmly
+
+
+#### 3. Box 4.1 Solutions that Damage Instruments
+
+(`OMS Reference` [p80])
+
+- Saline, betadine, peroxide, dish soaps, bleach, iodine, hand soaps
+- Laundry detergents, long term soaking in rust or stain remover
+- Surgeon's hand scrub solution
+- Household lubricants and powder cleaners
+- Long soaking in water or saline
+
+
+#### 4. Cheatle's Forceps
+
+(`OMS Reference` [p80])
+
+- Also called **transfer forceps**: angulated, long handle, angulated serrated beaks.
+- Picks up and transfers sterile instruments from tray or linen and drapes from drum without direct touch.
+- **No locking device**; kept in a container of antiseptic or bactericidal solution (Savlon or glutaraldehyde), changed **every day**.
+- Container washed and autoclaved at least **once a week**.
+
+
+#### 5. Swab Holder (Rampley's Sponge Holder)
+
+(`OMS Reference` [p81])
+
+Long blades expanded into an oblong tip with a central fenestration and transverse serrations.
+
+**Uses**
+
+- Hold swab to scrub skin or mucosa of the field
+- Swab the throat in unconscious or anesthetized patients with profuse secretions
+- Press on the tonsillar bed to arrest hemorrhage
+- Draw the tongue forward to prevent tongue fall
+- Pick up gauze and cotton
+
+
+#### 6. Towel Clips
+
+(`OMS Reference` [p81])
+
+| Type | Examples | Joint |
+|---|---|---|
+| Pincher (forceps) | Mayo's, Moynihan's tetra, Schaedel | Box joint |
+| Backhaus | Backhaus, Doyen's cross section | Spring joint |
+
+Pointed curved tips overlap, penetrate the drapes and lock. Do not pinch the skin.
+
+**Uses:** hold and fix drapes; hold the tongue (anterior dorsum, pulled to the opposite side) for biopsy of the posterior tongue; fix suction tubes, motor, diathermy and fiber optic cables to the drapes.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the instruments from transfer to draping, with the key feature of each. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Forceps type versus Backhaus towel clip
+
+| Feature | Forceps type | Backhaus |
+| --- | --- | --- |
+| Joint | Box | Spring |
+| Tips | Pointed, curved, overlapping | Pointed, curved, overlapping |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the instruments from transfer to draping, with the key feature of each.
+
+
+### High-Yield Viva Voce Pearls
+- Other name of Cheatle's forceps? (Answer: Transfer forceps)
+- Does it have a catch? (Answer: No)
+- How often is the solution changed? (Answer: Every day)
+- How often is the container autoclaved? (Answer: At least weekly)
+- Name the sponge holder. (Answer: Rampley's)
+- Shape of its tip? (Answer: Oblong with a central fenestration)
+- Use in an unconscious patient? (Answer: Swab the throat and hold the tongue forward)
+- Joint of Backhaus clip? (Answer: Spring joint)
+- Joint of forceps type? (Answer: Box joint)
+- Caution with towel clips? (Answer: Do not pinch the skin)
+- Is saline safe for soaking? (Answer: No, it damages instruments)
+- Which instruments for deep surgery? (Answer: Long ones)
+
+
+---
+
+<a id='prin_ch04_scalpel_scissors'></a>
+## Scalpel, Surgical Blades and Dissecting Scissors
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Bard-Parker handle no. 3 (12 cm) is commonest; no. 7 is 16 cm (OMS Reference, p82).
+- Blade is loaded and removed with a straight hemostat; pen grip; single patient (p82).
+- No. 10 large skin incisions; 11 stab; 12 mucogingival posterior; 15 intraoral mucoperiosteal (p82).
+- Iris scissors 3-4 inches for fine work; Mayo for heavy tissue; Metzenbaum for delicate dissection (p82).
+
+> [!TIP]
+> **Clinical Pearl:** No. 15 opens a mouth flap, No. 11 stabs an abscess.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the instruments used for incising and dissecting soft tissues.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Bard-Parker handle and blades.
+2. **[Predicted]** Dissecting scissors.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which blade for an abscess?
+2. **[Predicted]** Length of No. 3 handle?
+
+
+#### 2. Scalpel and Handles
+
+(`OMS Reference` [p81-p82])
+
+> "The instrument used for making an incision is called a scalpel."
+
+Two parts: **blade** and **handle**.
+
+- **No. 3** handle, 12 cm, the commonest in oral surgery. **No. 7** handle is longer, 16 cm.
+- Load and remove the blade with a needle holder or hemostat (the text also says always a straight hemostat) to prevent injury; push into the slot till it clicks.
+- **Pen grip.** Blade disposable, one patient; change if blunt during layered incisions.
+
+
+#### 3. Surgical Blades
+
+(`OMS Reference` [p82])
+
+| Blade | Use |
+|---|---|
+| No. 10 | Large skin incisions |
+| No. 11 | Sharp pointed; stab incisions, such as abscess drainage |
+| No. 12 | Hooked or curved; mucogingival procedures, especially posterior |
+| No. 15 | Intraoral surgery; commonest for mucoperiosteal incisions |
+
+
+#### 4. Dissecting Scissors
+
+(`OMS Reference` [p82])
+
+- For soft tissue dissection in deeper layers; straight, curved or angulated; tips sharp or blunt in combinations.
+- Most used: **blunt nose** to undermine and side cutting edge to cut.
+
+| Scissors | Description and use |
+|---|---|
+| Iris | Small, delicate, 3-4 inches, sharp pointed, curved or straight; fine detail |
+| Mayo curved heavy | Slightly curved blades, narrow blunt tips; heavy deep tough tissue, raising skin flaps by sharp dissection |
+| Metzenbaum curved on flat | Plastic surgery; soft delicate tissue and planes |
+| Microscissors | Delicate fine work |
+
+
+#### Must-Draw Diagram
+
+Draw in exam: blades 10, 11, 12 and 15 side by side with their uses. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### No. 11 versus No. 15
+
+| Feature | No. 11 | No. 15 |
+| --- | --- | --- |
+| Shape | Pointed | Small curved belly |
+| Use | Stab incision | Mucoperiosteal incision |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** blades 10, 11, 12 and 15 side by side with their uses.
+
+
+### High-Yield Viva Voce Pearls
+- Define scalpel. (Answer: Instrument used for making an incision)
+- Commonest handle? (Answer: Bard-Parker No. 3)
+- Length of No. 3? (Answer: 12 cm)
+- Length of No. 7? (Answer: 16 cm)
+- How is the blade held? (Answer: With a hemostat or needle holder)
+- Scalpel grip? (Answer: Pen grip)
+- Blade for skin? (Answer: No. 10)
+- Blade for stab incision? (Answer: No. 11)
+- Blade for mucogingival posterior work? (Answer: No. 12)
+- Blade for intraoral flaps? (Answer: No. 15)
+- Scissors for heavy tissue? (Answer: Mayo curved)
+- Scissors for delicate planes? (Answer: Metzenbaum)
+
+
+---
+
+<a id='prin_ch04_retractors'></a>
+## Soft Tissue Retractors
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- Langenbeck: long handle, L shaped blade; the commonest retractor in oral surgery (OMS Reference, p83).
+- Obwegeser's ramus retractor has a forked V notch for the anterior border of the ramus (p83).
+- Austin and Minnesota retract cheek and flap together in third molar surgery (p83-p84).
+- Condyle retractor hooks under the ankylosed mass to protect medial tissues (p84).
+- Seldin's has a dull edge: retraction only, never to raise the flap (p84).
+- Malleable retractors are brass or copper strips (p84).
+
+> [!TIP]
+> **Clinical Pearl:** Good retraction gives vision and access; too much force tears the flap.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the retractors used in oral and maxillofacial surgery.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Langenbeck's retractor.
+2. **[Predicted]** Weider's tongue retractor.
+3. **[Predicted]** Tongue depressor.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which retractor for coronoidectomy?
+2. **[Predicted]** Material of malleable retractors.
+
+
+#### 2. Purpose, Langenbeck, Obwegeser, C-shaped
+
+(`OMS Reference` [p83])
+
+Retractors hold back tissue for atraumatic exposure, vision and access.
+
+| Retractor | Features and uses |
+|---|---|
+| Langenbeck | Long handle, L blade, several sizes, single or double ended; incision edges, cheek, tongue, flap |
+| Obwegeser ramus | Like Langenbeck with forked V notched edge; toe in and toe out types; anterior border of ramus in sagittal split or ramus osteotomy and coronoidectomy |
+| C-shaped | Long handle, C blade; mostly abdominal surgery |
+
+
+#### 3. Austin, Minnesota, Condyle, Weider
+
+(`OMS Reference` [p83-p84])
+
+- **Austin:** short right angled L, no handle, narrow end with atraumatic teeth; cheek, tongue, flap; impacted third molar, cheek and flap together.
+- **Minnesota:** S shaped, wide, slightly bent tips engaging the flap; third molar surgery; cheek or lip plus flap.
+- **Condyle retractor:** narrow, like a tongue depressor, C hook at tip slipped under the ankylosed mass to retract and protect medial soft tissue.
+- **Weider's tongue retractor:** broad, heart shaped, serrated on one side; retracts tongue medially and forward; not too posterior (gagging).
+
+
+#### 4. Volkmann, Seldin and Others
+
+(`OMS Reference` [p84])
+
+- **Volkmann's cat paw:** curved prongs; small amounts of soft tissue, skin, tough fascia; excessive force tears the flap.
+- **Seldin:** like a periosteal elevator with a dull edge; retracts only, does not raise flaps.
+- Others: army and navy, Senn (printed Zen/Senn), Zerny, Shuman.
+
+
+#### 5. Tongue Depressor
+
+(`OMS Reference` [p84])
+
+L shaped with a broad flat rounded smooth blade.
+
+**Uses**
+
+- Depress tongue to inspect lingual mandible, tonsils, pharynx
+- During intubation and extubation
+- Move tongue forward to check obstruction and prevent tongue fall; remove throat pack after GA
+- Retract tongue in surgery; retract cheek
+
+
+#### 6. Malleable Retractor and Skin Hook
+
+(`OMS Reference` [p84-p85])
+
+- **Malleable:** brass or copper strips of various sizes, bent to protect soft tissue, nerves, vessels.
+- **Skin hook:** thin long with delicate curved point; stretches incision edges during suturing to prevent **dog ear**; retracts small edges.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a chart of retractors grouped by the job each one does. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Austin versus Minnesota
+
+| Feature | Austin | Minnesota |
+| --- | --- | --- |
+| Shape | Short right angled L | Wide S |
+| Handle | No separate handle | Bent tips engage flap |
+| Use | Third molar | Third molar |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a chart of retractors grouped by the job each one does.
+
+
+### High-Yield Viva Voce Pearls
+- Commonest retractor in oral surgery? (Answer: Langenbeck)
+- Special feature of Obwegeser? (Answer: Forked V shaped notch)
+- Procedures for Obwegeser? (Answer: Sagittal split, ramus osteotomy, coronoidectomy)
+- C-shaped retractor is used mostly in? (Answer: Abdominal surgery)
+- Retractor for third molar with no handle? (Answer: Austin)
+- Shape of Minnesota? (Answer: S)
+- Retractor used in ankylosis release? (Answer: Condyle retractor)
+- Shape of Weider? (Answer: Heart shaped, serrated one side)
+- Risk if placed too far back? (Answer: Gagging)
+- Retractor like a cat's paw? (Answer: Volkmann)
+- Can Seldin raise a flap? (Answer: No, retraction only)
+- Use of skin hook? (Answer: Prevent dog ear)
+- Metal of malleable retractor? (Answer: Brass or copper)
+
+
+---
+
+<a id='prin_ch04_elevators'></a>
+## Instruments for Reflecting the Mucoperiosteum
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- Moon's probe raises attached gingiva before extraction (OMS Reference, p85).
+- Periosteal elevators: Molt's No. 9, Howarth's, Dial's (p85).
+- Pointed end releases papillae; broad end raises the flap (p85).
+- Push stroke is the most efficient; pull (scrape) stroke tends to tear periosteum (p86).
+- Cleft palate raspatory raises palatal mucoperiosteum (p86).
+
+> [!TIP]
+> **Clinical Pearl:** Push, do not pull, on periosteum.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the periosteal elevators and the methods of reflecting a mucoperiosteal flap.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Moon's probe.
+2. **[Predicted]** Molt's No. 9 elevator.
+3. **[Predicted]** Cleft palate raspatory.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Name three strokes.
+2. **[Predicted]** Meaning of raspatory.
+
+
+#### 2. Moon's Probe
+
+(`OMS Reference` [p85])
+
+Thin flat instrument with a small narrow sharp tip at right angles to the handle. **Use:** elevate attached gingiva around the tooth before extraction.
+
+
+#### 3. Periosteal Elevators
+
+(`OMS Reference` [p85])
+
+- Molt's No. 9, Howarth's, Dial's: for reflecting or retracting mucoperiosteum.
+- Broad spatulate end with a sharp edge, and a pointed, triangular or rugine end; single or double ended.
+- **Pointed end:** release interdental papillae, cleanly separate periosteum.
+- **Broad end:** raise the flap from bone, loosen tissue through the sulcus; also a retractor.
+
+
+#### 4. Methods of Reflection
+
+(`OMS Reference` [p86])
+
+| Stroke | How |
+|---|---|
+| Prying | Pointed end pries soft tissue, such as papillae |
+| Push | Broad end; the most efficient way to reflect periosteum |
+| Pull (scrape) | Tends to tear the periosteum |
+
+
+#### 5. Cleft Palate Raspatory
+
+(`OMS Reference` [p86])
+
+- Raspatory (Latin raspatorium): instrument to smooth edges of divided bone.
+- Broad flat handled curved tip elevator for palatal mucoperiosteum in cleft palate repair; also trims palatal bone to avoid lacerating nasal or palatal flap.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the steps of raising a flap: probe, pointed end, then broad end with a push stroke. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Push versus pull stroke
+
+| Feature | Push | Pull |
+| --- | --- | --- |
+| Efficiency | Most efficient | Less |
+| Tear risk | Low | Likely |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the steps of raising a flap: probe, pointed end, then broad end with a push stroke.
+
+
+### High-Yield Viva Voce Pearls
+- Use of Moon's probe? (Answer: Elevate attached gingiva before extraction)
+- Name three periosteal elevators. (Answer: Molt's No. 9, Howarth's, Dial's)
+- Use of the pointed end? (Answer: Release interdental papillae)
+- Use of the broad end? (Answer: Raise and retract the flap)
+- Most efficient stroke? (Answer: Push stroke)
+- Stroke that tears? (Answer: Pull or scrape stroke)
+- Prying motion used for? (Answer: Papillae)
+- Raspatory means? (Answer: Instrument to smooth divided bone edges)
+- Where is the cleft raspatory used? (Answer: Palatal mucoperiosteum in cleft palate repair)
+- Tip of Moon's probe? (Answer: Narrow sharp, at right angles)
+- Ends of a periosteal elevator? (Answer: Broad spatulate and pointed)
+- Extra use of raspatory? (Answer: Trim palatal bone)
+
+
+---
+
+<a id='prin_ch04_hemostats_holding'></a>
+## Hemostatic and Tissue Holding Forceps
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- 'Artery forceps' is a misnomer: hemostats catch arteries and veins (OMS Reference, p86).
+- Small: Halstead mosquito; medium: Spencer Wells; long: Bailey (p86).
+- Allis has delicate teeth; Babcock is fenestrated and atraumatic; Lane is stout with sharp teeth (p87).
+- Towel clip type tongue forceps traumatizes at only one point (p87).
+- Pulling the tongue forward compresses the lingual artery against the lower incisors (p88).
+
+> [!TIP]
+> **Clinical Pearl:** Choose the forceps by how much trauma the tissue can take.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the instruments used for achieving hemostasis and for holding soft tissue.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Hemostatic forceps.
+2. **[Predicted]** Allis and Babcock forceps.
+3. **[Predicted]** Tongue and gland holding forceps.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Why is artery forceps a misnomer?
+2. **[Predicted]** Which forceps holds a cyst lining?
+
+
+#### 2. Hemostatic Forceps
+
+(`OMS Reference` [p86])
+
+- Spencer Wells, Kelly's, Halstead's. Catch both arteries and veins, so "artery forceps" is a misnomer.
+- Long beak, locking handle, **unidirectional transverse serrations** stop slipping; crushes the vessel.
+- Small bleeders by crushing; larger cauterized or ligated; catch holds for temporary occlusion; eases ligatures.
+- Right angled hemostat isolates and ligates vessels or ducts in depth.
+- Sizes: small (mosquito or Halstead), medium (Spencer Wells), long (Bailey); straight or curved.
+
+
+#### 3. Other Uses of Hemostats
+
+(`OMS Reference` [p86-p87])
+
+- Hemostasis by catching or temporary occlusion; hold ligature ends
+- Tissue forceps for subcutaneous tissue and aponeurosis (not skin or nerves)
+- Drain abscess by Hilton's method
+- Pick up necrotic or granulation tissue, foreign bodies, tooth, root, bone fragments
+- Blunt dissection
+
+
+#### 4. Allis, Babcock, Lane
+
+(`OMS Reference` [p87])
+
+| Forceps | Design | Uses |
+|---|---|---|
+| Allis | Short, catch, delicate teeth | Peritoneum, aponeurosis, soft muscle, epulis fissuratum; hold margins while raising a flap; traction |
+| Babcock | Fenestrated, smooth, no teeth, less traumatic | Peritoneum, fascia, cyst lining, cut skin margins, lymph nodes, glands |
+| Lane | Long, stout, sharp teeth | Skin, coarse muscle, bulky tissue |
+
+
+#### 5. Tongue Forceps
+
+(`OMS Reference` [p87-p88])
+
+- **Swab holder type:** triangular fenestration, coarse serrations; may damage the tongue.
+- **Towel clip type:** one tip expanded to receive the other; traumatizes one point only, so better.
+- **Uses:** tongue surgery; arrest tongue hemorrhage (pull forward to compress lingual artery against lower anteriors); prevent tongue fall.
+
+
+#### 6. Gland Holding and Alligator Forceps
+
+(`OMS Reference` [p88])
+
+- **Kocher's variety:** like swab holder with two turned spikes per blade; submandibular and sublingual glands, enlarged nodes, tumors during excision.
+- **Swab holder variety:** no serrations on blade.
+- **Alligator or crocodile:** angulated, serrated jaws; grasps tissue or foreign bodies at depth.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a chart of holding forceps by the tissue each one grips. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Allis versus Babcock
+
+| Feature | Allis | Babcock |
+| --- | --- | --- |
+| Teeth | Delicate teeth | None, fenestrated |
+| Trauma | Some | Less |
+| Use | Margins, aponeurosis | Cyst lining, nodes |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a chart of holding forceps by the tissue each one grips.
+
+
+### High-Yield Viva Voce Pearls
+- Why is artery forceps wrong? (Answer: It catches veins too)
+- Direction of serrations on hemostat? (Answer: Transverse)
+- Small hemostat? (Answer: Halstead mosquito)
+- Long hemostat? (Answer: Bailey)
+- Use of right angled hemostat? (Answer: Isolate and ligate in depth)
+- Which tissues must a hemostat not hold? (Answer: Skin and nerves)
+- Forceps without teeth and fenestrated? (Answer: Babcock)
+- Forceps with sharp teeth for skin? (Answer: Lane)
+- Forceps for epulis fissuratum? (Answer: Allis)
+- Better tongue forceps? (Answer: Towel clip type)
+- Gland holding forceps variety with spikes? (Answer: Kocher's)
+- Forceps for deep foreign bodies? (Answer: Alligator forceps)
+
+
+---
+
+<a id='prin_ch04_mouth_abscess_curettes'></a>
+## Mouth Openers, Abscess Drainage and Curettes
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- Heister's jaw stretcher: slow gradual force, hold at least 5 minutes to break spasm (OMS Reference, p88).
+- Mouth gags (Doyen, Fergusson, Ackland) keep the mouth open under GA (p90).
+- Lister's sinus forceps: serrated only for half an inch at the tip, no lock (p90).
+- Hilton's method: incise skin and subcutaneous tissue, pierce deep fascia bluntly, open beaks (p90).
+- Curette comes from French curer, to cleanse; primarily exploratory (p90).
+
+> [!TIP]
+> **Clinical Pearl:** In Hilton's method the blade never goes through the deep fascia.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe Hilton's method of drainage of an abscess and the instruments used.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Mouth props and gags.
+2. **[Predicted]** Lister's sinus forceps.
+3. **[Predicted]** Surgical curettes.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Uses of Heister's jaw stretcher.
+2. **[Predicted]** Origin of the word curette.
+
+
+#### 2. Mouth Props (Bite Blocks)
+
+(`OMS Reference` [p88])
+
+- Rubber or metal. A vertical block with concave ends on the occlusal surfaces.
+- Three or four blocks of ascending height joined by a chain; choose for the opening needed.
+
+
+#### 3. Heister's Jaw Stretcher
+
+(`OMS Reference` [p88, p90])
+
+- Two flat blades between posterior teeth, separated by a key; slow gradual force, maintain **at least 5 minutes** to break spasm.
+- **Uses:** force opening in trismus (infection, spasm, hemarthrosis after trauma); active postoperative physiotherapy after TMJ ankylosis or submucous fibrosis surgery.
+- Care with these two instruments: avoid tooth luxation (anteriors) and TMJ dislocation.
+
+
+#### 4. Mouth Gags
+
+(`OMS Reference` [p90])
+
+Doyen's, Fergusson's, Ackland's: keep mouth open under GA in oral, tonsil and pharyngeal surgery; serrated flat blades rest on occlusal surfaces; catch on handle fixes opening.
+
+
+#### 5. Lister's Sinus Forceps and Hilton's Method
+
+(`OMS Reference` [p90])
+
+- Long slender beaks, transversely serrated for half an inch at the tip; **no catch**; tip rounded and bulbous; shank and tip almost equal in length.
+
+**Hilton's method**
+
+1. On the most dependent part, incise skin and subcutaneous tissue
+2. Do not cut the deep fascia with the blade; thrust sinus forceps through it
+3. Open the beaks to enlarge the opening for drainage and to break pus loculi
+
+**Other uses:** hold gauze to clean a cavity; dissect sinus and fistula tracts. A hemostat serves if Lister's is not available.
+
+
+#### 6. Surgical Curettes and Scoops
+
+(`OMS Reference` [p90-p91])
+
+- Lucas curette; single or double ended, straight or angled end.
+- **Uses:** remove tooth particles and debris from socket; enucleate cysts, periapical granulomas, intraosseous tumors; small sequestra; infected clot.
+- **Volkmann's scoop or Molt's curette:** deeper concavity, may be used as a spoon: collect contents of sinus, chronic abscess or fistula; curette cystic, tumor or osteomyelitic cavities; scoop cancellous bone for graft; introduce graft material or antiseptic powder.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the Hilton method step by step. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Mouth prop versus gag versus jaw stretcher
+
+| Instrument | When |
+| --- | --- |
+| Mouth prop | Any oral procedure |
+| Mouth gag | Under general anesthesia |
+| Heister's stretcher | To force open in trismus |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the Hilton method step by step.
+
+
+### High-Yield Viva Voce Pearls
+- How many prop sizes? (Answer: Three or four)
+- Time Heister's is held open? (Answer: At least 5 minutes)
+- Two uses of Heister's? (Answer: Trismus and jaw physiotherapy)
+- Complications of forced opening? (Answer: Tooth luxation, TMJ dislocation)
+- Name three mouth gags. (Answer: Doyen, Fergusson, Ackland)
+- Does sinus forceps lock? (Answer: No)
+- Length of serrations? (Answer: Half an inch at the tip)
+- What is not cut by blade in Hilton's method? (Answer: Deep fascia)
+- Meaning of curer? (Answer: To cleanse)
+- Primary nature of a curette? (Answer: Exploratory)
+- Other name of Volkmann's scoop group? (Answer: Molt's curette)
+- Graft use of the scoop? (Answer: Scoop cancellous bone)
+
+
+---
+
+<a id='prin_ch04_bone_instruments'></a>
+## Bone Holding and Bone Cutting Instruments
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Rongeur: leaf spring action; side cutting (Blumenthal), end cutting; double spring Jensen Middleton (OMS Reference, p92).
+- Miller and Colburn bone file is used with a pull stroke only (p93).
+- Chisel is unibevelled: bevel to bone planes, bevel away cuts (p93).
+- Osteotome is bibevelled and splits bone (p93).
+- Mallet: loose wrist swing; KE = 1/2 MV squared; 6 inch for minor oral surgery (p94).
+- Sequestrum holding forceps has no catch, to avoid crushing (p91).
+
+> [!TIP]
+> **Clinical Pearl:** Chisel chips, osteotome splits, file pulls.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the instruments used to hold, cut and remove bone.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Rongeur forceps.
+2. **[Predicted]** Bone file.
+3. **[Predicted]** Chisel versus osteotome.
+4. **[Predicted]** Surgical mallet.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which bone forceps lacks a catch?
+2. **[Predicted]** Use of bone gouge in Caldwell Luc.
+
+
+#### 2. Bone Holding Forceps
+
+(`OMS Reference` [p91])
+
+| Forceps | Features and uses |
+|---|---|
+| Crocodile (Fergusson's lion jaw) | Toothed beaks, catch; hold mandibular fragments in reduction, resection, osteotomy, fixation. A forceps type towel clip may substitute |
+| Kocher's toothed heavy hemostat | Holds coronoid process in coronoidectomy; stabilizes fragments |
+| Sequestrum holding | Like crocodile but **no catch** to avoid crushing; removes sequestrum |
+
+
+#### 3. Rongeur Forceps
+
+(`OMS Reference` [p92-p93])
+
+- Blumenthal, Jensen Middleton. Curved handles with leaf spring (single or double) open automatically for repeated cuts; angled tip, concave sharp beaks; side cutting, both side cutting (large amounts) or end cutting (small amounts).
+- Removes large amounts in multiple small bites.
+- **Uses:** nibble sharp margins after extraction; peel thinned bone over cysts or tumors; trim ridges in alveoloplasty; remove interradicular septum with beaks in sockets.
+
+
+#### 4. Bone File and Bone Cutter
+
+(`OMS Reference` [p93])
+
+- **Miller and Colburn bone file** (printed "Calburn"): long curved and short oval ends, horizontal serrations; used **unidirectionally with a pull stroke**; a push stroke burnishes and crushes; clean to prevent clogging.
+- **Bone cutter:** spring action like rongeur, sharp side cutting; trim sharp margins and ridge projections.
+
+
+#### 5. Chisel and Osteotome
+
+(`OMS Reference` [p93-p94])
+
+- **Chisel:** unibevelled, heavy round handle, flat tip. Plane bone with bevel facing bone; cut bone with bevel facing away. Removes chips in transalveolar extraction; splits teeth.
+- **Ochsenbein chisel:** small delicate; interproximal bone, fractured root tip.
+- **Osteotome:** **bibevelled**; splits rather than chips bone. For osteotomies, bony biopsy, removal or recontouring.
+
+
+#### 6. Gouge, Nasal Rasp, Mallet
+
+(`OMS Reference` [p94])
+
+- **Bone gouge:** round handle, concave half round tip, long working area: cancellous graft, window in anterior wall of maxillary sinus (**Caldwell Luc**), irregular bone.
+- **Nasal rasp:** flat thin blade with a slit engaging the anterior nasal spine; fractures the spine and separates septum in Le Fort I or premaxillary osteotomy.
+- **Mallet:** steel, lead or wood; loose free wrist swing for maximum head speed without weight of arm; KE = 1/2 MV squared; spring back from chisel; **6 inch** for minor surgery.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the working edges of a unibevel chisel and a bibevel osteotome. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Chisel versus osteotome
+
+| Feature | Chisel | Osteotome |
+| --- | --- | --- |
+| Bevel | One | Two |
+| Action | Cuts or chips | Splits |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the working edges of a unibevel chisel and a bibevel osteotome.
+
+
+### High-Yield Viva Voce Pearls
+- Other name of crocodile forceps? (Answer: Fergusson's lion jaw)
+- Forceps for coronoid? (Answer: Kocher's toothed heavy hemostat)
+- Why no catch on sequestrum forceps? (Answer: To avoid crushing)
+- Spring type of rongeur? (Answer: Leaf spring)
+- Side cutting rongeur? (Answer: Blumenthal)
+- Bone file stroke? (Answer: Pull)
+- Effect of push stroke? (Answer: Burnishes and crushes)
+- Bevel of chisel to plane? (Answer: Facing the bone)
+- Bevels of an osteotome? (Answer: Two)
+- Gouge in Caldwell Luc? (Answer: Makes a window in the anterior sinus wall)
+- Instrument for anterior nasal spine? (Answer: Nasal rasp)
+- Mallet size for minor surgery? (Answer: 6 inch)
+- Chisel for interproximal bone? (Answer: Ochsenbein)
+
+
+---
+
+<a id='prin_ch04_rotary_saws'></a>
+## Rotary Instruments, Burs and Saws
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- Rotary instruments remove bone faster and section teeth (OMS Reference, p94).
+- Burs are stainless steel or carbide; fissure No. 557 and 703, round No. 8 usual, with high speed handpiece (p94).
+- Gigli's saw: twisted wires, two handles, introducer and guide (p94).
+- Used mainly to cut the mandible in hemimandibulectomy; protect soft tissue (p94-p95).
+
+> [!TIP]
+> **Clinical Pearl:** A rotary instrument is quick: guard the soft tissue.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the rotary instruments and saws used in oral surgery.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Burs used in oral surgery.
+2. **[Predicted]** Gigli's saw.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Name the common burs.
+2. **[Predicted]** Components of Gigli saw set.
+
+
+#### 2. Burs
+
+(`OMS Reference` [p94])
+
+- Quicker bone removal by drilling at high speed; sectioning of teeth.
+- Stainless steel or carbide; shapes fissure, round, tapering fissure; usual **No. 557 and 703 fissure, No. 8 round**, in a high speed handpiece.
+
+**Uses**
+
+- Round sharp margins after extraction or minor surgery
+- Bone removal and tooth splitting in disimpaction
+- Round ridges in alveoloplasty
+- Osteotomy cuts
+- Release bony ankylosis
+- Bony window to cysts and tumors
+- Resection of maxilla or mandible
+
+
+#### 3. Gigli's Saw
+
+(`OMS Reference` [p94-p95])
+
+- Set: saw, two handles, introducer, guide.
+- Few wires twisted to a sharp barbed edge, moved to and fro along its long axis; rings at ends take the handle hooks.
+- Usually used to cut the mandible (hemimandibulectomy). Protect soft tissues.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a chart of the common burs, their uses and the Gigli saw set. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Bur versus Gigli saw
+
+| Feature | Bur | Gigli saw |
+| --- | --- | --- |
+| Motion | Rotary | Reciprocating by hand |
+| Use | Removal and sectioning | Cutting mandible |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a chart of the common burs, their uses and the Gigli saw set.
+
+
+### High-Yield Viva Voce Pearls
+- Materials of burs? (Answer: Stainless steel or carbide)
+- Common fissure burs? (Answer: No. 557 and 703)
+- Common round bur? (Answer: No. 8)
+- Handpiece speed? (Answer: High speed)
+- Name two uses in impaction. (Answer: Bone removal and tooth splitting)
+- Use in ankylosis? (Answer: Release of bony ankylosis)
+- Parts of Gigli set? (Answer: Saw, two handles, introducer, guide)
+- How is the saw made? (Answer: Twisted wires)
+- Motion of Gigli saw? (Answer: To and fro)
+- Classical operation? (Answer: Hemimandibulectomy)
+- Precaution? (Answer: Protect soft tissue)
+- Advantage of rotary instruments? (Answer: Speed)
+
+
+---
+
+<a id='prin_ch04_suture_suction'></a>
+## Suturing Instruments, Tissue Forceps, Bandage Scissors and Suction
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- Mayo-Hegar needle holder: cross hatched beaks with one vertical serration; usual length 6 inch or 15 cm (OMS Reference, p95).
+- Held by ring finger and thumb, index and middle fingers support (p95).
+- Adson toothed forceps hold tough tissue and are never used on skin (p96).
+- Frazier suction tip has a hole to control suction; No. 4 or 5 commonly used (p97).
+- Silicone suction tubing is better than India rubber: transparent and autoclavable (p97).
+
+> [!TIP]
+> **Clinical Pearl:** The needle holder's short strong beak with cross hatching keeps the needle from turning.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the instruments used to suture soft tissue and to keep a clean surgical field.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Needle holder.
+2. **[Predicted]** Tissue holding forceps.
+3. **[Predicted]** Frazier suction.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Difference between needle holder and hemostat.
+2. **[Predicted]** Which suction tip sizes are used?
+
+
+#### 2. Needle Holder
+
+(`OMS Reference` [p95])
+
+- Straight, short stout tip; **blade shorter and stronger than a hemostat**; cross hatched serrations with a single vertical serration; hatching stops the needle twisting.
+- Beak length equals box joint length; handle with catch; **6 inch (15 cm)** usual.
+- Held between ring finger and thumb; index and middle support it.
+
+
+#### 3. Suture Cutting and Tissue Forceps
+
+(`OMS Reference` [p95-p96])
+
+- **Dean's scissors:** straight or curved, angled or not; long delicate handles, short cutting edge; some have a hook on one blade to engage the suture.
+- **Tissue forceps** (Micro Adson, Gillie's, Adson's), plain or toothed; hold tissue in dissection or suturing.
+
+| Type | Use |
+|---|---|
+| Plain (serrated) | Delicate: peritoneum, fascia, delicate muscle, facial skin; also vessels and nerves |
+| Toothed | Tough: aponeurosis, coarse muscle, keratinized tissue; **never to hold the skin** |
+
+The book lists facial skin under the plain forceps and says toothed forceps are never used for skin.
+
+
+#### 4. Lister Bandage Scissors
+
+(`OMS Reference` [p96])
+
+One blade shorter, the long one blunt tipped so it slides under a bandage without hurting; cuts gauze, bandages and tape.
+
+
+#### 5. Suction Apparatus, Tips and Tubing
+
+(`OMS Reference` [p96-p97])
+
+- **Apparatus:** vacuum pump, electric motor, trolley mounted, one or two bottles.
+- **Tips** (Frazier, printed "Nuober"): remove blood, irrigant, debris, cyst fluid, pus, secretions. Frazier has a flange in the handle and a hole to control suction speed; stilette clears clogging; straight or angled; **No. 4 or 5**.
+- **Tubing:** India rubber or silicone; silicone is better (transparent, autoclavable).
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a chart of suturing and suction instruments with the key feature of each. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Needle holder versus hemostat
+
+| Feature | Needle holder | Hemostat |
+| --- | --- | --- |
+| Beak | Short, stout | Longer |
+| Serrations | Cross hatched | Transverse |
+| Use | Grip needle | Grip vessels |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a chart of suturing and suction instruments with the key feature of each.
+
+
+### High-Yield Viva Voce Pearls
+- Name the needle holder. (Answer: Mayo-Hegar)
+- Usual length? (Answer: 6 inch or 15 cm)
+- Serration pattern? (Answer: Cross hatched with one vertical)
+- Fingers that grip? (Answer: Thumb and ring finger)
+- Suture scissors name? (Answer: Dean's)
+- Use of the hook on some blades? (Answer: Engage the suture)
+- Toothed forceps never on? (Answer: Skin)
+- Plain forceps also hold? (Answer: Vessels and nerves)
+- Why is Lister scissors blunt tipped? (Answer: To slide under bandage safely)
+- Common suction tip sizes? (Answer: No. 4 or 5)
+- Control on Frazier tip? (Answer: A hole regulates suction)
+- Better tubing material? (Answer: Silicone)
+
+
+---
+
+<a id='prin_ch04_tracheostomy'></a>
+## Tracheostomy Armamentarium
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Set: tracheostomy tube, sharp hook, blunt hook, tracheal dilator (OMS Reference, p97).
+- Jackson's tube: outer cannula with flange, inner cannula, obturator (p98).
+- Metal tube not left more than 48 hours, as printed; Portex disposable tubes can stay indefinitely (p98).
+- Prolonged cuff inflation causes pressure necrosis of the trachea (p98).
+- Sharp hook below the cricoid steadies the trachea; blunt hook lifts the thyroid isthmus (p99).
+
+> [!TIP]
+> **Clinical Pearl:** A blocked inner cannula is removed and cleaned while the outer stays in place.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the tracheostomy set and its instruments.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Tracheostomy tube.
+2. **[Predicted]** Tracheal dilator.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Parts of a tracheostomy tube.
+2. **[Predicted]** Use of blunt hook.
+
+
+#### 2. The Set
+
+(`OMS Reference` [p97])
+
+Tracheostomy tube, sharp hook, blunt hook, tracheal dilator.
+
+
+#### 3. Tube Types
+
+(`OMS Reference` [p98])
+
+A curved tube (Jackson's) placed in the tracheostomy stoma to let air or oxygen in.
+
+- Metallic or nonmetallic (Portex, silicone, PVC)
+- Reusable or disposable
+- Cuffed or uncuffed
+
+- As printed: "A metal tracheostomy tube cannot be left in position for more than 48 hours."
+- Portex tubes are disposable and can be kept indefinitely; the cuff stabilizes the tube, especially under GA; long inflation causes **pressure necrosis**.
+- Withdraw when there is no further airway obstruction.
+
+
+#### 4. Parts
+
+(`OMS Reference` [p98-p99])
+
+| Part | Function |
+|---|---|
+| Outer cannula with flange (neck plate) | Holds the stoma open; holes for ties or velcro |
+| Inner cannula | Fits inside; locks against coughing out; removed for cleaning |
+| Obturator | Smooth guide inside the tube for insertion |
+
+The curve avoids damage to the trachea; rings at the base of the inner tube pull it out or steady it.
+
+
+#### 5. Hooks and Dilator
+
+(`OMS Reference` [p99])
+
+- **Sharp hook:** inserted just below the cricoid to steady the trachea (which moves up and down in obstruction) during the stab.
+- **Blunt hook:** retracts the thyroid isthmus upwards.
+- **Tracheal dilator:** dilates the stab incision; blades **open when the handles are brought together**.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the tracheostomy set: the two hooks, dilator and three tube parts with their jobs. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Metal versus Portex tube
+
+| Feature | Metal | Portex |
+| --- | --- | --- |
+| Use | Up to 48 h as printed | Indefinite |
+| Cuff | None | Cuffed |
+| Reuse | Reusable | Disposable |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the tracheostomy set: the two hooks, dilator and three tube parts with their jobs.
+
+
+### High-Yield Viva Voce Pearls
+- Name the four items of the set. (Answer: Tube, sharp hook, blunt hook, dilator)
+- Name of the classic tube? (Answer: Jackson's)
+- Three parts? (Answer: Outer cannula, inner cannula, obturator)
+- Function of the flange? (Answer: Neck plate for ties)
+- Use of obturator? (Answer: Guides insertion)
+- Time limit printed for metal tube? (Answer: 48 hours)
+- Complication of long cuff inflation? (Answer: Pressure necrosis)
+- Where is the sharp hook placed? (Answer: Just below the cricoid)
+- What does the blunt hook retract? (Answer: Thyroid isthmus)
+- How does the dilator open? (Answer: By squeezing the handles together)
+- When is the tube removed? (Answer: When obstruction has resolved)
+- Benefit of inner cannula? (Answer: Cleaned without removing outer tube)
+
+
+---
+
+<a id='prin_ch04_trauma_instruments'></a>
+## Instruments for Maxillofacial Trauma
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Rowe's forceps: straight blade in nostril, curved blade on palate; disimpacts Le Fort fractures (OMS Reference, p100).
+- Hayton-William's engages behind the tuberosity and is used with Rowe's (p100).
+- Walsham's manipulates nasal fragments; Asche's aligns the septum (p100).
+- 26 G wire is usual (p100).
+- Plates of 2.5 mm for mandible; 1.5 and 2 mm for maxilla (p101).
+
+> [!TIP]
+> **Clinical Pearl:** Rowe lifts the maxilla, Walsham the nose, Asche the septum.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the instruments used in the treatment of jaw and nasal fractures.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Rowe's disimpaction forceps.
+2. **[Predicted]** Erich's arch bar.
+3. **[Predicted]** Bone awl.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which forceps reduces the septum?
+2. **[Predicted]** Plate thickness for mandible.
+
+
+#### 2. Maxillary Disimpaction Forceps
+
+(`OMS Reference` [p100])
+
+- **Rowe's:** a pair with one straight and one curved padded blade; straight into the nostril, curved into the mouth gripping the palate (V curve accommodates anteriors); operator stands behind and manipulates.
+- Uses: disimpact fresh or malunited Le Fort fractures; check mobility after Le Fort osteotomy.
+- **Hayton-William's:** two widely divergent curved beaks behind the tuberosity; used with Rowe's.
+
+
+#### 3. Nasal Forceps
+
+(`OMS Reference` [p100])
+
+- **Walsham's:** padded and unpadded curved blades; unpadded up the nostril, nasal bone and frontal process of maxilla held between it and padded blade outside.
+- **Asche's septal forceps:** long narrow blades on either side of septum; irons out vomer and perpendicular plate of ethmoid; repositions septal cartilage into vomer groove; for nasal bone, one blade inside and one outside.
+
+
+#### 4. Wire Instruments and Plates
+
+(`OMS Reference` [p100-p101])
+
+- **Wire holder:** like a needle holder with heavy tip, may lack vertical serrations.
+- **Wire cutter** and **26 G** wire: stabilize dentoalveolar fractures; intermaxillary ligation; splint arch bar; transosseous and suspension wiring.
+- **Bone plates:** stainless steel or titanium, 2 to 6 or more holes, orbital, L, T shapes; thickness 1.5 to 2.5 mm: **2.5 mm mandible**, 1.5 and 2 mm maxilla.
+
+
+#### 5. Erich's Arch Bar
+
+(`OMS Reference` [p101])
+
+Thin malleable stainless steel strip with hooks, adapted to the arch and wired to teeth: stabilizes dentoalveolar fractures and jaw fractures for closed reduction; provides intermaxillary ligation.
+
+
+#### 6. Nerve Hook, Aneurysm Needle, Bone Awl
+
+(`OMS Reference` [p101-p102])
+
+| Instrument | Tip | Use |
+|---|---|---|
+| Nerve hook | Blunt broad curve with eye | Tie the nerve for identification in neurectomy |
+| Aneurysmal needle | Blunt with eye | Pass a suture around a large vessel and ligate |
+| Bone awl | Sharp triangular with eye; straight or curved | Carry wire for circumferential, peralveolar, circumzygomatic wiring |
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a chart of trauma instruments by bone and task. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Walsham versus Asche
+
+| Feature | Walsham | Asche |
+| --- | --- | --- |
+| Target | Nasal bone fragments | Septum |
+| Blades | Padded and unpadded | Long, narrow |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a chart of trauma instruments by bone and task.
+
+
+### High-Yield Viva Voce Pearls
+- Forceps to disimpact maxilla? (Answer: Rowe's)
+- Where does the straight blade go? (Answer: Into the nostril)
+- Forceps behind the tuberosity? (Answer: Hayton-William's)
+- Nasal bone forceps? (Answer: Walsham's)
+- Septal forceps? (Answer: Asche's)
+- Wire gauge? (Answer: 26 G)
+- Plate thickness for mandible? (Answer: 2.5 mm)
+- Plate metals? (Answer: Stainless steel or titanium)
+- Use of Erich's arch bar? (Answer: Stabilize fractures and allow intermaxillary ligation)
+- Instrument in neurectomy? (Answer: Nerve hook)
+- Instrument for circumzygomatic wiring? (Answer: Bone awl)
+- Use of aneurysm needle? (Answer: Ligate a large vessel)
+
+
+---
+
+<a id='prin_ch04_orthognathic_instruments'></a>
+## Instruments for Orthognathic Surgery
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 7 min read
+
+### High-Yield Key Points
+- Trauma instruments also serve orthognathic surgery, since osteotomies are fixed like fractures (OMS Reference, p102).
+- Sigmoid retractor sits in the sigmoid notch to depress the ramus in extraoral subsigmoid osteotomy (p102).
+- Channel retractor: sagittal split; nasal septum separator: Le Fort osteotomy (p103).
+- Smith's bone spreader has three blades (p103).
+
+> [!TIP]
+> **Clinical Pearl:** Name the instrument by the osteotomy.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Name the special instruments used in orthognathic surgery and their uses.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Ramus stripper.
+2. **[Predicted]** Smith's bone spreader.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Retractor for genioplasty.
+2. **[Predicted]** Instrument for Le Fort I down fracture.
+
+
+#### 2. Retractors
+
+(`OMS Reference` [p102-p103])
+
+| Instrument | Use |
+|---|---|
+| Sigmoid or J-hook retractor | In the sigmoid notch to depress and steady the ramus in extraoral subsigmoid osteotomy |
+| Ramus stripper or retractor | Strips temporalis from the anterior border in intraoral ramus osteotomy and coronoidectomy |
+| Chin retractor | C blade engages lower border of symphysis in genioplasty |
+| Mandibular channel retractors | Double ended; sagittal split |
+| Nasal septum separator or spine retractor | Separates septum, spine and lateral nasal wall base in Le Fort osteotomy |
+
+
+#### 3. Bone Spreader
+
+(`OMS Reference` [p103])
+
+**Smith's bone spreader:** three blades separated by spring action when handles are compressed; separates fragments after osteotomy, as in down fracture of maxilla after Le Fort I or sagittal split.
+
+
+#### 4. Why Trauma Instruments Apply
+
+(`OMS Reference` [p102])
+
+Osteotomies are intentional sectioning of jaw bones and are fixed like fractures, so trauma care instruments are also useful.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a chart matching each osteotomy to its instrument. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Retractor by operation
+
+| Operation | Instrument |
+| --- | --- |
+| Sagittal split | Channel retractor |
+| Genioplasty | Chin retractor |
+| Le Fort I | Nasal septum separator, bone spreader |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a chart matching each osteotomy to its instrument.
+
+
+### High-Yield Viva Voce Pearls
+- Retractor in sigmoid notch? (Answer: Sigmoid or J hook)
+- For which approach? (Answer: Extraoral subsigmoid osteotomy)
+- Instrument that strips temporalis? (Answer: Ramus stripper)
+- Retractor in genioplasty? (Answer: Chin retractor)
+- Shape of its blade? (Answer: C)
+- Retractor in sagittal split? (Answer: Mandibular channel retractor)
+- Instrument for septum in Le Fort? (Answer: Nasal septum separator)
+- Name the bone spreader. (Answer: Smith's)
+- How many blades? (Answer: Three)
+- Use of spreader? (Answer: Separate fragments after osteotomy)
+- Why are trauma instruments used? (Answer: Osteotomies are fixed like fractures)
+- Ramus stripper also used in? (Answer: Coronoidectomy)
+
+
+---
+
+<a id='prin_ch04_drains'></a>
+## Surgical Drains, Nasogastric Tube and Catheters
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Drainage: removal of unwanted harmful contents such as pus or blood by mechanical means (OMS Reference, p103).
+- Penrose drain cannot drain against gravity and output cannot be measured (p104).
+- Corrugated and infant feeding tube drains stay 3-5 days (p104).
+- Foley catheter balloon takes 5 mL distilled water; size 16 male, 14 female (p104-p105).
+- Ryle's tube 105-110 cm with marks at 40, 50, 60, 70 cm (p105).
+- Hemovac is a closed negative pressure drain, bag 800 mL (p105).
+
+> [!TIP]
+> **Clinical Pearl:** Confirm a Ryle's tube by air and stethoscope before any feed.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** What is surgical drainage? Describe the indications and types of drains used in oral and maxillofacial surgery.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Corrugated rubber drain.
+2. **[Predicted]** Ryle's tube.
+3. **[Predicted]** Foley's catheter.
+4. **[Predicted]** Hemovac drain.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Define drainage.
+2. **[Predicted]** Markings of Ryle's tube.
+
+
+#### 2. Definition, Need, Indications
+
+(`OMS Reference` [p103-p104])
+
+> "Surgical drainage is the provision of removal of unwanted harmful contents—pus, blood or other fluids of body organs, cavities or tissues by mechanical means."
+
+**Need:** obliterate dead space; remove foreign or harmful material; evacuate fluid, blood or urine.
+
+**Indications**
+
+- Abscess cavities with thick shaggy walls that must collapse and heal from the depth
+- Defects where blood or inflammatory fluid will collect
+- Urinary retention
+- Gastric lavage in poisoning or swallowed blood under GA
+- Osteomyelitic lesions
+
+**Functions:** let pus, fluid and blood escape; allow local antibiotics or antimicrobials.
+
+**Types:** Penrose (simple rubber catheter), corrugated rubber drain, infant feeding tube, Foley's catheter, Ryle's tube.
+
+
+#### 3. Penrose, Feeding Tube, Corrugated
+
+(`OMS Reference` [p104])
+
+- **Penrose:** simple rubber tube open both ends; abscess, hematoma; sutured; no drainage against gravity, output not measurable.
+- **Infant feeding tube:** nontoxic radiopaque PVC, blunt tip with multiple openings, stopper at the other end; brought out through the incision or preferably a separate one; negative pressure with a 20 cc syringe, emptied regularly; sutured; removed in 3-5 days; can instil antibiotics.
+- **Corrugated:** rubber sheet with corrugations and holes to prevent blockage; after abscess drainage; sutured, 3-5 days.
+
+
+#### 4. Foley's Catheter
+
+(`OMS Reference` [p104-p105])
+
+- Self retaining by a balloon; wide tube drains urine, narrow one inflates with **5 mL distilled water**; aspirate before removal; position confirmed by urine flow. Male **16**, female **14**.
+
+**Oral and maxillofacial indications**
+
+- Long cases under GA; unconscious patient; postoperative retention
+- Nonambulatory patient with multiple fractures
+- Retention stent in comminuted zygomatic complex fracture: balloon in maxillary sinus, **5-7 days**
+
+
+#### 5. Nasogastric (Ryle's) Tube
+
+(`OMS Reference` [p105])
+
+- Long PVC tube, blunt end with side holes; **105-110 cm**; sizes 10, 12, 14, 16.
+
+| Mark | Position |
+|---|---|
+| 40 cm | Gastroesophageal junction |
+| 50 cm | Body of stomach |
+| 60 cm | Pyloric region |
+| 70 cm | First part of duodenum |
+
+Passed through the nostril; confirm by pushing air and listening with a stethoscope before feeding; fixed to nose with plaster.
+
+**Uses:** feeding; postoperative lavage of swallowed blood and fluid; aspiration and lavage in poisoning.
+
+
+#### 6. Closed Wound Suction (Hemovac, Romovac, Readyvac)
+
+(`OMS Reference` [p105-p106])
+
+- Negative pressure self suction: **800 mL** bag, tubing, clamp, perforated catheter.
+- Placed where postoperative blood or inflammatory fluid is expected; patient may go home with it.
+- Empty: remove stopper, container expands, pour into measuring cup, turn 2-3 times, compress flat, replace stopper.
+- Newer device; faster granulation; large surgical, trauma and nonhealing wounds.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a chart of drain types, including the Ryle's tube marks. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Open versus closed drain
+
+| Feature | Penrose or corrugated | Hemovac |
+| --- | --- | --- |
+| Suction | None | Negative pressure |
+| Output measured | No | Yes |
+| Gravity | Dependent | Independent |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a chart of drain types, including the Ryle's tube marks.
+
+
+### High-Yield Viva Voce Pearls
+- Define surgical drainage. (Answer: Removal of unwanted harmful contents by mechanical means)
+- Drain that cannot work against gravity? (Answer: Penrose)
+- Material of infant feeding tube? (Answer: Radiopaque PVC)
+- Days a corrugated drain stays? (Answer: 3-5)
+- Why holes in corrugated drain? (Answer: Prevent blockage)
+- Foley balloon volume? (Answer: 5 mL distilled water)
+- Common male size? (Answer: 16)
+- Foley in zygoma fracture? (Answer: Balloon support in maxillary sinus for 5-7 days)
+- Ryle's tube length? (Answer: 105-110 cm)
+- Mark at the stomach body? (Answer: 50 cm)
+- How is its position confirmed? (Answer: Air push with stethoscope)
+- Hemovac bag capacity? (Answer: 800 mL)
+
+
+---
+
+<a id='prin_ch04_diathermy_cryo'></a>
+## Surgical Diathermy and Cryosurgery
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Monopolar: generator above 20,000 Hz, regulator, foot control, indifferent and active electrodes (OMS Reference, p106).
+- Small active tip gives high current density and heat (p107).
+- Coagulation for capillaries and arterioles; large arteries and thin veins must be ligated (p107).
+- Bipolar: forceps tips are the electrodes; coagulation only; less risk to pacemakers (p107).
+- Cryosurgery: liquid nitrogen -196 degrees C; CO2 or nitrous oxide -20 to -90 degrees C (p108).
+
+> [!TIP]
+> **Clinical Pearl:** Cautery is never used to make a skin incision.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the principles, types and precautions of surgical diathermy.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Monopolar versus bipolar diathermy.
+2. **[Predicted]** Cryosurgery.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What is fulguration?
+2. **[Predicted]** Temperature of liquid nitrogen.
+
+
+#### 2. Monopolar Diathermy
+
+(`OMS Reference` [p106])
+
+Two types of cautery: monopolar and bipolar. Monopolar consists of a high frequency AC generator (**over 20,000 Hz**), regulator, foot control, indifferent electrode, active electrode.
+
+- **Indifferent electrode:** flat steel plate against back, thigh or buttock; shave or use conductive jelly; wrap in wet cloth.
+- **Active electrode:** touches the hemostat holding the bleeder; current flows on pressing the foot control.
+
+
+#### 3. Principles and Functions
+
+(`OMS Reference` [p107])
+
+The large plate acts as earth; the fine active tip concentrates current and heats.
+
+| Function | Use |
+|---|---|
+| Coagulation | Capillaries, arterioles, incision oozing: clamp with hemostat then cauterize. Thin walled veins and large arteries must be ligated and divided |
+| Cutting | Higher current and cutting tip; diffusely capillary tissue; **never for skin incisions** |
+| Fulguration | Burns margins; small growths such as papilloma, leukoplakia, to prevent recurrence |
+
+
+#### 4. Precautions
+
+(`OMS Reference` [p107])
+
+- Intimate contact with indifferent electrode, no point contact
+- Not near a bony ridge
+- High sparking risk with ether or cyclopropane
+- Operator wears rubber footwear
+- Tip not to touch retractors or metal instruments
+- Not near isolated vascular pedicles or nerves
+
+
+#### 5. Bipolar Diathermy
+
+(`OMS Reference` [p107])
+
+AC generator with foot switch; **no indifferent electrode**; low power; forceps tips are both electrodes, giving a localized current. **Coagulation only.** Less risk of burns, less interference with ECG and pacemakers, less spark ignition of gases.
+
+
+#### 6. Cryosurgery
+
+(`OMS Reference` [p107-p108])
+
+> "It is the technique of using extreme rapid cooling to freeze and thereby destroy tissues."
+
+As printed: rapid cooling "produces less localized destructive effect than slow freezing which causes generalized tissue necrosis" (the comparison is muddled; learn the effects below).
+
+**Effects of rapid freezing:** less intracellular water, cell shrinkage, higher solute concentration, membrane damage, intracellular and extracellular ice crystals.
+
+**Apparatus:** pressurized gas bottles (liquid nitrogen **-196 degrees C**; liquid CO2 or nitrous oxide **-20 to -90 degrees C**), pressure and temperature gauge, probe.
+
+- Freeze, thaw, refreeze; alternation destroys tissue; time and temperature by tumor depth and extent.
+- Applied to malignancies, vascular tumors and aggressive tumors such as ameloblastoma.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the monopolar circuit through the patient and the bipolar current between forceps tips. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Monopolar versus bipolar
+
+| Feature | Monopolar | Bipolar |
+| --- | --- | --- |
+| Indifferent electrode | Yes | No |
+| Cuts | Yes | No |
+| Pacemaker interference | More | Less |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the monopolar circuit through the patient and the bipolar current between forceps tips.
+
+
+### High-Yield Viva Voce Pearls
+- Frequency of the generator? (Answer: Over 20,000 Hz)
+- Role of indifferent electrode? (Answer: Acts as earth)
+- Why heating at the tip? (Answer: High current density)
+- Three functions? (Answer: Coagulation, cutting, fulguration)
+- Vessels that must be ligated? (Answer: Large arteries and thin walled veins)
+- Is cautery used on skin incisions? (Answer: No)
+- Gas risk? (Answer: Sparking with ether or cyclopropane)
+- Bipolar can cut? (Answer: No)
+- Safer with pacemaker? (Answer: Bipolar)
+- Temperature of liquid nitrogen? (Answer: -196 degrees C)
+- Temperature with CO2 or N2O? (Answer: -20 to -90 degrees C)
+- Why thaw and refreeze? (Answer: Alternate cycles destroy tissue)
+- Tumor treated with cryotherapy here? (Answer: Ameloblastoma, vascular tumors, malignancy)
 
 
 ---
@@ -50919,6 +52560,7 @@ Draw in exam: the plasma sterilizer cycle and a comparison of ultrasonic and pla
 - Introduction (Ch 1): one of 9 dental specialties in India; MDS 3 years after BDS; a graduate who is not qualified to treat must refer (OMS Reference, p21-p23).
 - Diagnosis (Ch 2): platelets 150,000-400,000; PT 12-14 s; biopsy after 15 days; 10% formalin at 10 volumes (OMS Reference, p47-p55).
 - Compromised patient (Ch 3): INR above 3.5 delays surgery; no routine care 6 months after MI; PEP within 2 hours; second trimester safest (OMS Reference, p59-p77).
+- Instruments (Ch 4): blade 15 for flaps, 11 for stab; push stroke for periosteum; bone file pulls; drains 3-5 days (OMS Reference, p82-p104).
 
 > [!TIP]
 > **Clinical Pearl:** Keep three number sets sharp: the nerve resting potential (-70 to -90 mV), the dose limits (4.4 or 7.0 mg/kg lignocaine; 0.2 or 0.04 mg epinephrine) and the injection depths (PSA 16 mm, Gow-Gates 25 mm, Vazirani-Akinosi 25-30 mm).
@@ -51635,6 +53277,21 @@ Draw in exam: the plasma sterilizer cycle and a comparison of ultrasonic and pla
 | Factor VIII | **50-70%** before surgery `[p69]` |
 | PEP | Within **2 h**, not after **72 h** `[p73]` |
 | Radiation threshold | **6,000 cGy** `[p76]` |
+
+
+#### Armamentarium (Ch 4): Names and Numbers
+
+| Item | Exact Value / Fact (`OMS Reference`) |
+|---|---|
+| Blades | **10** skin, **11** stab, **12** mucogingival, **15** flap `[p82]` |
+| Handle No. 3; No. 7 | **12 cm**; **16 cm** `[p82]` |
+| Burs | Fissure **557, 703**; round **No. 8** `[p94]` |
+| Needle holder | Mayo-Hegar, **15 cm** `[p95]` |
+| Suction tip | Frazier, **No. 4 or 5** `[p97]` |
+| Wire | **26 G** `[p100]` |
+| Plates | Mandible **2.5 mm** `[p101]` |
+| Ryle's tube | **105-110 cm**; 40, 50, 60, 70 cm marks `[p105]` |
+| Liquid nitrogen | **-196 C** `[p108]` |
 
 
 ### High-Yield Viva Voce Pearls
