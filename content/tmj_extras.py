@@ -310,4 +310,163 @@ TMJ_CHEAT_SECTIONS["ch22"] = {
 | Fascial incision limit | **0.8 cm** in front of the canal `[p374]` |""",
 }
 
+# ================================================================ Chapter 23
+def _svg_pathogenesis():
+    return _flow("How ankylosis forms (OMS Reference p376-p378)", [
+        ("Trauma or infection", "condylar fracture, forceps delivery, otitis media"),
+        ("Hemarthrosis", "blood in the joint space"),
+        ("Prolonged immobility", "limit 3 weeks adult, 2 weeks child"),
+        ("Fibrous bands", "clot organises, meniscus destroyed"),
+        ("Calcification", "joint space obliterated"),
+        ("Bony ankylosis", "may reach skull base and coronoid")])
+
+
+def _sawhney(x, label, note, extra):
+    out = _p(f"M{x},40 L{x+140},40 L{x+140},66 C{x+110},96 {x+44},96 {x},66 Z", _BONE)
+    out += _p(f"M{x+50},112 C{x+50},84 {x+100},84 {x+100},112 L{x+96},182 L{x+58},182 Z", _BONE)
+    out += extra
+    out += _lab(x + 70, 204, label, "middle", bold=True)
+    out += _lab(x + 70, 218, note, "middle", size=8.5)
+    return out
+
+
+def _svg_sawhney():
+    body = _title("Sawhney grading of TMJ ankylosis, 1986 (OMS Reference p382)")
+    bands = "".join(_line(x, 88, x + 6, 96, False, _CUT) for x in (64, 76, 88, 100))
+    body += _sawhney(12, "Type I", "fibrous adhesions", bands)
+    body += _sawhney(170, "Type II", "bony fusion, notch free",
+                     _p("M220,84 L270,84 L272,104 L218,104 Z", "#d6b98c"))
+    body += _sawhney(328, "Type III", "ramus to arch block, medial fragment",
+                     _p("M352,76 L458,76 L444,128 L366,128 Z", "#d6b98c") + _c(454, 140, 8, _BONE, _CUT))
+    body += _sawhney(486, "Type IV", "ramus to skull base block",
+                     _p("M486,56 L626,56 L590,176 L538,176 Z", "#d6b98c"))
+    body += _lab(320, 244, "Darker fill marks the bony mass", "middle")
+    return _svg(640, 256, body, 640)
+
+
+def _ramus(x, title, note):
+    out = _p(f"M{x+20},36 L{x+180},36 L{x+180},62 C{x+140},86 {x+60},86 {x+20},62 Z", _BONE)
+    out += _p(f"M{x+66},128 L{x+134},128 L{x+140},206 L{x+60},206 Z", _BONE)
+    out += _lab(x + 100, 228, title, "middle", bold=True)
+    out += _lab(x + 100, 242, note, "middle", size=8.5)
+    return out
+
+
+def _svg_arthroplasty():
+    body = _title("Operations for ankylosis (OMS Reference p383-p384)")
+    body += _ramus(10, "Condylectomy", "cut at the condylar neck")
+    body += _p("M76,128 C76,72 144,72 144,128 Z", _BONE)
+    body += _line(60, 118, 162, 118, False, _CUT, True)
+    body += _ramus(220, "Gap arthroplasty", "two cuts, wedge out, nothing inside")
+    body += _line(264, 92, 376, 92, False, _CUT, True) + _line(264, 124, 376, 124, False, _CUT, True)
+    body += _lab(320, 112, "gap 1 cm or more", "middle", _CUT, bold=True)
+    body += _ramus(430, "Interpositional", "gap plus autogenous or alloplast barrier")
+    body += _p("M480,96 C510,116 550,116 580,96 L580,112 C550,130 510,130 480,112 Z", "#bbf7d0", "#15803d")
+    return _svg(640, 254, body, 640)
+
+
+def _svg_kaban():
+    return _flow("Kaban, Perrott and Fisher protocol, 1990 (OMS Reference p384-p388)", [
+        ("1 Early surgery", "do not wait"),
+        ("2 Aggressive resection", "gap 1 to 1.5 cm, clear medially"),
+        ("3 Same side", "coronoidectomy and temporalis myotomy"),
+        ("4 Opposite side", "if opening is under 35 mm"),
+        ("5 Line the fossa", "temporalis fascia"),
+        ("6 Rebuild ramus", "costochondral graft, 1.5 cm cartilage junction"),
+        ("7 Physiotherapy", "early, aggressive, 6 months or more"),
+        ("8 Follow-up", "regular and long term"),
+        ("9 Cosmetic surgery", "after growth is complete")])
+
+
+def _svg_frey():
+    body = _title("Complications and recurrence (OMS Reference p391-p393)")
+    body += _b(14, 30, 196, 62, ["Anesthesia", "awake blind intubation,", "aspiration, tongue fall"], _BLU, 9)
+    body += _b(222, 30, 196, 62, ["Operative", "maxillary vessels, facial nerve,", "middle cranial fossa, parotid"], _RED, 9)
+    body += _b(430, 30, 196, 62, ["Postoperative", "infection, open bite,", "reankylosis"], _AMB, 9)
+    body += _b(14, 110, 196, 76, ["Frey's syndrome", "gustatory sweating, flushing", "Minor starch iodine test", "lemon wedge 5 minutes"], _GRN, 9)
+    body += _b(222, 110, 196, 76, ["Its treatment", "antiperspirant, glycopyrrolate,", "50 Gy, skin excision,", "tympanic neurectomy"], _GRN, 9)
+    body += _b(430, 110, 196, 76, ["Why it recurs", "small gap, medial stump left,", "graft fracture or loose,", "poor lining or physiotherapy"], _SLT, 9)
+    return _svg(640, 198, body, 640)
+
+
+_add("tmj_ch23_definition_classification_etiology", _svg_pathogenesis(),
+     [("Meaning of ankylosis?", "Stiff joint (OMS Reference [p376])."),
+      ("Two chief causes?", "Trauma and infection (OMS Reference [p376])."),
+      ("Immobilisation limits?", "3 weeks adults, 2 weeks children (OMS Reference [p378])."),
+      ("First pathological event?", "Hemarthrosis (OMS Reference [p378]).")],
+     "Ankylosis Classification Explorer",
+     [("Intra-articular", "True", "Fibrous or bony", "Union between articular surfaces (p376)."),
+      ("Extra-articular", "False", "Outside the joint", "Lesions of extra-articular structures (p376)."),
+      ("Congenital", "Birth", "Forceps or intrauterine trauma", "Present from birth (p378)."),
+      ("Infective", "44-68%", "Direct or blood spread", "Otitis media, osteomyelitis (p376-p378).")])
+
+_add("tmj_ch23_clinical_features_diagnosis_grading", _svg_sawhney(),
+     [("Chin in unilateral ankylosis?", "Deviates to the affected side (OMS Reference [p378])."),
+      ("Bilateral deformity?", "Bird face (OMS Reference [p379])."),
+      ("Sawhney Type IV?", "Complete block, ramus to skull base (OMS Reference [p382])."),
+      ("CT Class 3?", "Maxillary artery near or within the mass (OMS Reference [p382]).")],
+     "Sawhney Grading Explorer",
+     [("Type I", "Fibrous", "Head little distorted", "Adhesions block movement (p382)."),
+      ("Type II", "Bony fusion", "Notch and coronoid free", "Misshaped head fused (p382)."),
+      ("Type III", "Bridge", "Ramus to zygomatic arch", "Medial atrophic fragment (p382)."),
+      ("Type IV", "Total", "Ramus to skull base", "Anatomy destroyed (p382).")])
+
+_add("tmj_ch23_condylectomy_gap_interpositional_arthroplasty", _svg_arthroplasty(),
+     [("Condylectomy indication?", "Fibrous ankylosis with little deformity (OMS Reference [p383])."),
+      ("Minimum gap?", "1 cm (OMS Reference [p384])."),
+      ("Recurrence after gap arthroplasty?", "53% (OMS Reference [p384])."),
+      ("Bilateral condylectomy causes?", "Anterior open bite (OMS Reference [p383]).")],
+     "Ankylosis Operation Explorer",
+     [("Condylectomy", "Fibrous", "Neck osteotomy", "Deviation or open bite may follow (p383)."),
+      ("Gap", "Bony", "Two cuts, 1 cm or more", "Nothing interposed (p384)."),
+      ("Interpositional", "Barrier", "Autogenous or alloplastic", "Less recurrence, keeps height (p384)."),
+      ("Joint replacement", "Prosthesis", "Condyle with fossa liner", "Stock or custom (p384).")])
+
+_add("tmj_ch23_kaban_protocol_temporalis_costochondral", _svg_kaban(),
+     [("Protocol authors?", "Kaban, Perrott and Fisher 1990 (OMS Reference [p384])."),
+      ("Opening threshold?", "35 mm (OMS Reference [p387])."),
+      ("Ribs harvested?", "5th, 6th or 7th (OMS Reference [p388])."),
+      ("Physiotherapy duration?", "At least 6 months (OMS Reference [p387]).")],
+     "Reconstruction Explorer",
+     [("Coronoidectomy", "Release", "Ipsilateral first", "Opposite side if under 35 mm (p387)."),
+      ("Temporalis flap", "Lining", "Middle and deep temporal vessels", "Interposed in the fossa (p387)."),
+      ("Costochondral graft", "Ramus", "1.5 cm junction", "Allows adaptive growth (p388)."),
+      ("Physiotherapy", "Aftercare", "6 months or more", "Prevents reankylosis (p387).")])
+
+_add("tmj_ch23_complications_frey_syndrome_recurrence", _svg_frey(),
+     [("Frey's syndrome sign?", "Gustatory sweating (OMS Reference [p393])."),
+      ("Test?", "Minor starch iodine (OMS Reference [p393])."),
+      ("Radiation dose?", "50 Gy (OMS Reference [p393])."),
+      ("Intubation method?", "Awake blind (OMS Reference [p391]).")],
+     "Complication Explorer",
+     [("Anesthetic", "Airway", "Blind intubation", "Aspiration and tongue fall (p391)."),
+      ("Operative", "Bleeding and nerve", "Maxillary vessels, facial nerve", "Cranial fossa entry (p391)."),
+      ("Frey's", "Late", "Auriculotemporal nerve", "Gustatory sweating (p392-p393)."),
+      ("Reankylosis", "Late", "Technique and physiotherapy", "Commoner in children (p393).")])
+
+TMJ_COMPARISONS.extend([
+    {"id": "comp_unilateral_vs_bilateral_ankylosis", "title": "Unilateral versus Bilateral TMJ Ankylosis",
+     "table": [["Chin", "Deviates to affected side", "Receded, bird face"], ["Opening", "Some may be possible", "Under 5 mm or nil"], ["Antegonial notch", "One side", "Both sides"]]},
+    {"id": "comp_gap_vs_interpositional", "title": "Gap versus Interpositional Arthroplasty",
+     "table": [["Interposed material", "None", "Autogenous or alloplastic"], ["Recurrence", "53% (Topazian)", "Less likely"]]},
+])
+
+TMJ_CHEAT_KEY_POINTS.append(
+    "TMJ ankylosis (Ch 23): trauma 26-75%, infection 44-68%; bird face when bilateral; Sawhney I-IV; gap at least 1 cm; Kaban resection 1-1.5 cm and coronoidectomy to 35 mm; costochondral 5th-7th rib (OMS Reference, p376-p393).")
+
+TMJ_CHEAT_SECTIONS["ch23"] = {
+    "title": "TMJ Ankylosis (Ch 23): Numbers and Names",
+    "content": """| Item | Exact Value / Fact (`OMS Reference`) |
+|---|---|
+| Causes (Topazian 1968) | Trauma **26-75%**, infection **44-68%** `[p376]` |
+| Condylar fracture immobilisation | **3 weeks** adults, **2 weeks** children `[p378]` |
+| Deformity | Severe if onset under **15 years** `[p378]` |
+| Bilateral opening | Under **5 mm** or nil `[p379]` |
+| Grading | **Sawhney 1986** I-IV; **Hakim and Metwalli 2002** CT 1-4 `[p382]` |
+| Gap arthroplasty | Gap **1 cm** or more; recurrence **53%** `[p384]` |
+| Kaban 1990 | Resect **1-1.5 cm**; opening target **35 mm** `[p387]` |
+| Costochondral graft | Ribs **5-7**; junction **1.5 cm**; gap **0.5-1 cm** `[p388]` |
+| Frey's syndrome | Starch iodine test; radiation **50 Gy** `[p393]` |""",
+}
+
 # == end of chapter entries ==
