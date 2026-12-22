@@ -3971,18 +3971,132 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
-    "title": "Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 34,
-    "readingTime": "34 min read",
+    "id": "facial-nerve-roots-course-branches-and-ganglia",
+    "title": "Facial Nerve: Roots, Course, Branches and Ganglia",
+    "category": "Facial Neuropathology",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
     "portal": "omfs",
     "portalName": "Oral and Maxillofacial Surgery Pro",
     "paper": "Year IV \u00b7 OMFS",
     "chapter": 210,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/facial-nerve-roots-course-branches-and-ganglia",
+    "order": 210,
+    "tags": [
+      "Facial Neuropathology",
+      "omfs",
+      "facial-nerve-roots-course-branches-and-ganglia"
+    ]
+  },
+  {
+    "id": "facial-paralysis-upper-and-lower-motor-neuron-types-signs-and-associated-syndromes",
+    "title": "Facial Paralysis: Upper and Lower Motor Neuron Types, Signs and Associated Syndromes",
+    "category": "Facial Neuropathology",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 211,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/facial-paralysis-upper-and-lower-motor-neuron-types-signs-and-associated-syndromes",
+    "order": 211,
+    "tags": [
+      "Facial Neuropathology",
+      "omfs",
+      "facial-paralysis-upper-and-lower-motor-neuron-types-signs-and-associated-syndromes"
+    ]
+  },
+  {
+    "id": "etiology-of-facial-paralysis-iatrogenic-injury-and-local-anesthetic-palsy",
+    "title": "Etiology of Facial Paralysis, Iatrogenic Injury and Local Anesthetic Palsy",
+    "category": "Facial Neuropathology",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 212,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/etiology-of-facial-paralysis-iatrogenic-injury-and-local-anesthetic-palsy",
+    "order": 212,
+    "tags": [
+      "Facial Neuropathology",
+      "omfs",
+      "etiology-of-facial-paralysis-iatrogenic-injury-and-local-anesthetic-palsy"
+    ]
+  },
+  {
+    "id": "evaluation-of-facial-nerve-function-house-brackmann-grading-and-prognosis",
+    "title": "Evaluation of Facial Nerve Function, House-Brackmann Grading and Prognosis",
+    "category": "Facial Neuropathology",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 213,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/evaluation-of-facial-nerve-function-house-brackmann-grading-and-prognosis",
+    "order": 213,
+    "tags": [
+      "Facial Neuropathology",
+      "omfs",
+      "evaluation-of-facial-nerve-function-house-brackmann-grading-and-prognosis"
+    ]
+  },
+  {
+    "id": "surgical-treatment-of-facial-nerve-injury-repair-grafting-reanimation-and-masking",
+    "title": "Surgical Treatment of Facial Nerve Injury: Repair, Grafting, Reanimation and Masking",
+    "category": "Facial Neuropathology",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 214,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/surgical-treatment-of-facial-nerve-injury-repair-grafting-reanimation-and-masking",
+    "order": 214,
+    "tags": [
+      "Facial Neuropathology",
+      "omfs",
+      "surgical-treatment-of-facial-nerve-injury-repair-grafting-reanimation-and-masking"
+    ]
+  },
+  {
+    "id": "bell-s-palsy-and-ramsay-hunt-syndrome",
+    "title": "Bell's Palsy and Ramsay-Hunt Syndrome",
+    "category": "Facial Neuropathology",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 215,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/bell-s-palsy-and-ramsay-hunt-syndrome",
+    "order": 215,
+    "tags": [
+      "Facial Neuropathology",
+      "omfs",
+      "bell-s-palsy-and-ramsay-hunt-syndrome"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
+    "title": "Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 35,
+    "readingTime": "35 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 216,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/oral-surgery/#/topic/rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
-    "order": 210,
+    "order": 216,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "omfs",

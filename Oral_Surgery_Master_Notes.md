@@ -212,7 +212,13 @@
 207. [Neuritis, Neuropathic Events and Traumatic Neuromas](#neuro_ch45_neuroma) - *Facial Neuropathology*
 208. [Evaluation of Trigeminal Nerve Injury and Clinical Neurosensory Testing](#neuro_ch45_evaluation) - *Facial Neuropathology*
 209. [Management of Nerve Injuries: Microneurosurgery, Grafts and Nerve Guidance](#neuro_ch45_management) - *Facial Neuropathology*
-210. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+210. [Facial Nerve: Roots, Course, Branches and Ganglia](#neuro_ch46_anatomy) - *Facial Neuropathology*
+211. [Facial Paralysis: Upper and Lower Motor Neuron Types, Signs and Associated Syndromes](#neuro_ch46_palsy_types) - *Facial Neuropathology*
+212. [Etiology of Facial Paralysis, Iatrogenic Injury and Local Anesthetic Palsy](#neuro_ch46_etiology) - *Facial Neuropathology*
+213. [Evaluation of Facial Nerve Function, House-Brackmann Grading and Prognosis](#neuro_ch46_evaluation) - *Facial Neuropathology*
+214. [Surgical Treatment of Facial Nerve Injury: Repair, Grafting, Reanimation and Masking](#neuro_ch46_surgery) - *Facial Neuropathology*
+215. [Bell's Palsy and Ramsay-Hunt Syndrome](#neuro_ch46_bells) - *Facial Neuropathology*
+216. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -35436,6 +35442,923 @@ Draw in exam: the steps of nerve repair: neuroma excision, mobilization, epineur
 
 ---
 
+<a id='neuro_ch46_anatomy'></a>
+## Facial Nerve: Roots, Course, Branches and Ganglia
+**Category:** Facial Neuropathology | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- Seventh cranial nerve, nerve of the second branchial arch, with a motor and a sensory root (nervus intermedius) (OMS Reference, p971).
+- Intrapetrous course has three parts and two bends; the first bend (genu) carries the geniculate ganglion (p972).
+- Exits the stylomastoid foramen, about 2 cm deep to the middle of the anterior border of the mastoid process (p972).
+- Terminal branches: temporal, zygomatic, buccal, mandibular, cervical (p973).
+- Three ganglia: geniculate (sensory), submandibular and pterygopalatine (parasympathetic) (p973).
+
+> [!TIP]
+> **Clinical Pearl:** In surgery near the parotid, the nerve enters the gland posteromedially and crosses superficial to the retromandibular vein and external carotid artery: the vein is your guide to depth.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the course, branches and applied anatomy of the facial nerve.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Geniculate ganglion.
+2. **[Predicted]** Extracranial course of the facial nerve.
+3. **[Predicted]** Pterygopalatine ganglion.
+4. **[Predicted]** Submandibular ganglion.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What is the nervus intermedius?
+2. **[Predicted]** Where does the facial nerve leave the skull?
+3. **[Predicted]** Name the terminal branches.
+
+
+#### 2. Components
+
+(`OMS Reference` [p971-p972])
+
+- **Seventh cranial nerve**; the nerve of the **second branchial arch**.
+- Has a **motor** and a **sensory** root; the sensory root is the **nervus intermedius**.
+- **Special visceral (branchial) efferent:** muscles of facial expression and elevation of the hyoid.
+- **Motor root supplies:** muscles of face, scalp and auricle, buccinator, platysma, stapedius, stylohyoid, posterior belly of digastric.
+- **General visceral efferent (parasympathetic):** preganglionic secretomotor fibres to the submandibular and sublingual glands, lacrimal gland and glands of nose, palate and pharynx.
+- **Sensory root:** taste from the anterior two-thirds of the tongue via the chorda tympani, and from the soft palate via the palatine and greater petrosal nerves.
+
+
+#### 3. Intracranial and Intrapetrous Course
+
+(`OMS Reference` [p972])
+
+- Both roots appear at the lateral part of the lower border of the pons, just medial to the eighth nerve; motor more medial, sensory lateral next to the auditory nerve.
+- They pass laterally and forward with the eighth nerve to the internal auditory meatus.
+- In the meatus the motor root lies in a groove on the upper anterior surface of the auditory nerve, with the sensory root between them; the labyrinthine vessels accompany.
+- At the bottom of the meatus the two roots fuse into one trunk and enter the **facial canal** in the petrous temporal bone.
+
+**Three parts and two bends in the canal**
+
+1. First part runs laterally above the vestibule.
+2. Second part runs backwards on the medial wall of the middle ear above the promontory. The sharp first bend between them is the **genu**, with the reddish **geniculate ganglion**.
+3. Third part runs vertically down behind the promontory. The gradual second bend lies between the promontory and the aditus to the mastoid antrum.
+
+It leaves the skull through the **stylomastoid foramen**.
+
+
+#### 4. Extracranial Course
+
+(`OMS Reference` [p972-p973])
+
+- At its exit it lies about **2 cm deep** to the middle of the anterior border of the mastoid process.
+- Crosses the lateral side of the base of the styloid process.
+- Enters the **posteromedial surface of the parotid**, runs forward crossing the retromandibular vein and external carotid artery.
+- Behind the neck of the mandible divides into **five terminal branches**, which emerge along the anterior border of the parotid.
+
+The figure legend (Fig. 46.4) gives the temporofacial (TF) and cervicofacial (CF) divisions, and distances from the posterior aspect of the tragus (PAT) to marked points A of **22.5 mm** and B of **23 mm**.
+
+
+#### 5. Branches
+
+(`OMS Reference` [p972-p973])
+
+| Site | Branches |
+|---|---|
+| **A. Within the facial canal** | Greater petrosal nerve; nerve to stapedius; chorda tympani |
+| **B. At exit from the stylomastoid foramen** | Posterior auricular; digastric (posterior belly); stylohyoid |
+| **C. Terminal (within parotid, on face)** | Temporal, zygomatic, buccal (upper and lower), mandibular, cervical |
+| **D. Communicating** | With adjacent cranial and spinal nerves (motor nerves of first, second and third arches) and with sensory nerves over its motor territory |
+
+
+#### 6. Ganglia
+
+(`OMS Reference` [p973-p974])
+
+**1. Geniculate ganglion:** sensory; on the first bend, related to the medial wall of the middle ear. Taste fibres are peripheral processes of its pseudounipolar neurons.
+
+**2. Submandibular ganglion:** parasympathetic; relays secretomotor fibres to submandibular and sublingual glands. Functionally connected to the facial nerve (chorda tympani), topographically related to the lingual nerve. Fusiform, lies on hyoglossus just above the deep part of the submandibular gland, suspended from the lingual nerve by **two roots**.
+
+**3. Pterygopalatine (sphenopalatine) ganglion:** the **largest parasympathetic peripheral ganglion**; relay for secretomotor fibres to the lacrimal gland and mucous glands of nose, paranasal sinuses, palate and pharynx. Topographically related to the maxillary nerve, functionally to the facial nerve via the greater petrosal. Flattened, just below the maxillary nerve in the pterygopalatine fossa, close to the sphenopalatine foramen and in front of the pterygoid canal.
+
+Branches appearing to arise from it: orbital; palatine (greater and lesser); nasal (long and short sphenopalatine); pharyngeal.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the facial nerve from pons to face: the three parts and genu in the canal, stylomastoid foramen and the five branches in the parotid. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Ganglia of the facial nerve
+
+| Ganglion | Type | Supplies |
+| --- | --- | --- |
+| Geniculate | Sensory | Taste cell bodies |
+| Submandibular | Parasympathetic | Submandibular and sublingual glands |
+| Pterygopalatine | Parasympathetic | Lacrimal, nasal, palatal glands |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the facial nerve from pons to face: the three parts and genu in the canal, stylomastoid foramen and the five branches in the parotid.
+
+
+### High-Yield Viva Voce Pearls
+- Which branchial arch does the facial nerve belong to? (Answer: Second)
+- What is the sensory root called? (Answer: Nervus intermedius)
+- Where do the roots appear? (Answer: Lateral lower border of the pons, medial to the eighth nerve)
+- What is the genu? (Answer: First sharp bend, carrying the geniculate ganglion)
+- Where does the nerve leave the skull? (Answer: Stylomastoid foramen)
+- How deep is it at exit? (Answer: About 2 cm deep to the middle of the anterior mastoid border)
+- Branches in the facial canal? (Answer: Greater petrosal, nerve to stapedius, chorda tympani)
+- Branches at the foramen? (Answer: Posterior auricular, digastric, stylohyoid)
+- Terminal branches? (Answer: Temporal, zygomatic, buccal, mandibular, cervical)
+- Which vessels does it cross in the parotid? (Answer: Retromandibular vein and external carotid artery)
+- Largest parasympathetic peripheral ganglion? (Answer: Pterygopalatine)
+- Where does the submandibular ganglion lie? (Answer: On hyoglossus, suspended from the lingual nerve)
+- Which nerve carries taste from the anterior two-thirds? (Answer: Chorda tympani)
+
+
+---
+
+<a id='neuro_ch46_palsy_types'></a>
+## Facial Paralysis: Upper and Lower Motor Neuron Types, Signs and Associated Syndromes
+**Category:** Facial Neuropathology | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Lower motor neuron lesion paralyses all facial muscles on the same side; upper motor neuron lesion paralyses only the lower face (OMS Reference, p974).
+- In supranuclear palsy the frontalis and orbicularis oculi escape (p974).
+- Signs: asymmetry at rest, no forehead creases, eyeball rolls up on attempted closure, mouth triangular on smiling (p974-p975).
+- Crocodile tear syndrome: injury proximal to the geniculate ganglion misdirects fibres to the lacrimal gland; treated by dividing the greater petrosal nerve (p975-p976).
+- Melkersson-Rosenthal syndrome: persistent lip swelling, facial paralysis and fissured tongue (p975).
+
+> [!TIP]
+> **Clinical Pearl:** Ask the patient to raise the eyebrows first: a wrinkling forehead with a drooping mouth points to the brain, not the nerve.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Differentiate upper and lower motor neuron facial palsy and describe the clinical features.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Supranuclear facial palsy.
+2. **[Predicted]** Crocodile tear syndrome.
+3. **[Predicted]** Melkersson-Rosenthal syndrome.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which muscles escape in supranuclear palsy?
+2. **[Predicted]** What is paresis?
+3. **[Predicted]** Why is food retained in the cheek?
+
+
+#### 2. Definitions
+
+(`OMS Reference` [p976])
+
+- **Paresis:** weakness (partial dysfunction) of the facial muscles to perform motor functions.
+- **Facial paralysis:** total flaccidity of the facial muscles to perform motor functions.
+- Either is a dreaded functional and esthetic complication.
+
+**Problems caused**
+
+- Difficult or clumsy drinking and mastication from loss of lip and cheek control.
+- Drooling of saliva.
+- Loss of corneal protection: pain, infection, reduced acuity (corneal ulceration).
+- Asymmetric expression, socially embarrassing.
+
+
+#### 3. Levels of Lesion
+
+(`OMS Reference` [p974])
+
+Facial palsy is commonly unilateral. It may be:
+
+1. **Peripheral:** lesion of the facial nerve.
+2. **Nuclear:** destruction of the facial nucleus.
+3. **Central, cerebral or supranuclear:** injury to fibres from the cortex through the internal capsule to the nucleus, or to the face area of the motor cortex.
+
+**Motor control:** facial motor centres are in the lowest part of the motor area (foot centres are high). Cortical tracts to extraocular, masticatory, lingual, palatal, pharyngeal and facial muscles are **upper motor neurons**, travelling crossed and uncrossed to the brainstem; **lower motor neurons** then run as cranial nerves. Lower motor neurons of all cranial nerves except the trochlear do not cross the midline.
+
+
+#### 4. Upper versus Lower Motor Neuron
+
+(`OMS Reference` [p974])
+
+| Feature | Lower motor neuron | Upper motor neuron (supranuclear) |
+|---|---|---|
+| Muscles | All facial muscles on the same side | Lower facial muscles chiefly |
+| Forehead and eye closure | Lost | Spared (frontalis and orbicularis oculi escape) |
+| Usual association | Nerve injury | Part of hemiplegia |
+
+
+#### 5. Nuclear Paralysis
+
+(`OMS Reference` [p974])
+
+Lesions vary by the point of injury:
+
+- A lesion in the **pons** may involve the facial motor nucleus with the **abducens** nerve, because facial fibres loop around its nucleus.
+- Paralysis in the **petrous temporal** bone adds loss of taste in the anterior tongue, and hearing is affected from paralysis of stapedius.
+- With **fracture of the skull base** the auditory and petrosal nerves are usually involved.
+
+The source states that the most common cause of facial palsy is injury at or after the nerve's exit from the stylomastoid foramen (Bell's palsy).
+
+
+#### 6. Clinical Features
+
+(`OMS Reference` [p974-p975])
+
+- Face asymmetrical even at rest, more in the old than the young.
+- Affected side of face and forehead stays motionless on voluntary or emotional movement.
+- Forehead creases smoothened.
+- Eyes can be shut only by hand; effort rolls the eyeball up until the cornea lies under the upper lid.
+- Tip of the nose drawn towards the unaffected side.
+- Nasolabial fold partly obliterated.
+- Ala nasi does not move properly on respiration.
+- Lips stay in contact on the paralysed side but cannot be pursed to whistle.
+- On smiling, the mouth angle rises on the normal side and the mouth takes a **triangular** form.
+- On mastication food collects in the cheek (buccinator paralysis) and dribbles from the lips.
+- On protrusion the tongue is thrust towards the paralysed side (as printed; tongue movement is supplied by the hypoglossal nerve, so check this with your teacher, extra note).
+
+
+#### 7. Histrionic Spasm and Syndromes
+
+(`OMS Reference` [p975-p976])
+
+**Histrionic spasm:** facial nerve dysfunction with almost constant uncontrollable twitching of some or all facial muscles, sometimes severe enough to embarrass the patient and disturb sleep. Tonic contraction of orbicularis oculi alone may give constant blinking.
+
+**Melkersson-Rosenthal syndrome (orofacial granulomatosis):** non-tender persistent swelling of one or both lips, sometimes amber vesicles resembling lymphangiomas, facial paralysis and fissured tongue.
+
+**Crocodile tear syndrome:** after injury to the facial nerve proximal to the geniculate ganglion, fibres meant for the submandibular gland are misdirected through the greater petrosal nerve to the lacrimal gland, so the patient **lacrimates while eating**. Treated by **dividing the greater petrosal nerve**.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the upper motor neuron supply of upper and lower face, showing why the forehead escapes in supranuclear palsy. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Nuclear and supranuclear palsy
+
+| Level | Added sign |
+| --- | --- |
+| Supranuclear | Upper face spared |
+| Pons | Abducens involvement |
+| Petrous temporal | Taste loss and hearing change |
+| Skull base fracture | Auditory and petrosal nerves |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the upper motor neuron supply of upper and lower face, showing why the forehead escapes in supranuclear palsy.
+
+
+### High-Yield Viva Voce Pearls
+- Define paresis. (Answer: Partial weakness of facial muscles)
+- Define facial paralysis. (Answer: Total flaccidity of the facial muscles)
+- Which muscles escape in supranuclear palsy? (Answer: Frontalis and orbicularis oculi)
+- What does a lower motor neuron lesion paralyse? (Answer: All facial muscles on the same side)
+- Which cranial nerve is involved with pontine lesions? (Answer: Abducens)
+- Which muscle paralysis alters hearing? (Answer: Stapedius)
+- What happens to the eyeball on attempted closure? (Answer: It rolls upward)
+- Why does food collect in the cheek? (Answer: Buccinator paralysis)
+- What shape does the mouth take on smiling? (Answer: Triangular)
+- What is crocodile tear syndrome? (Answer: Lacrimation while eating from misdirected fibres)
+- How is it treated? (Answer: Division of the greater petrosal nerve)
+- Components of Melkersson-Rosenthal syndrome? (Answer: Lip swelling, facial palsy, fissured tongue)
+
+
+---
+
+<a id='neuro_ch46_etiology'></a>
+## Etiology of Facial Paralysis, Iatrogenic Injury and Local Anesthetic Palsy
+**Category:** Facial Neuropathology | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- Three etiological groups: intracranial, intratemporal and extracranial (OMS Reference, p976).
+- Injuries in TMJ surgery are reported from 1% to 55%, mostly temporary and resolving within 6 months (p976).
+- Permanent motor deficit from surgery is much less than 1%, excluding intentional sacrifice (p976).
+- Pterygomandibular block too far backwards deposits solution in the parotid and paralyses the facial nerve for the duration of anesthesia (p976).
+- Protect the cornea with an eye patch and ointment, and tell the patient not to wear contact lenses (p976).
+
+> [!TIP]
+> **Clinical Pearl:** If a patient's face droops minutes after an inferior alveolar block, the needle went too far back: cover the eye, reassure, document.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Classify the causes of facial nerve palsy.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Facial palsy following inferior alveolar nerve block.
+2. **[Predicted]** Iatrogenic facial nerve injury.
+3. **[Predicted]** Causes of facial nerve palsy (Schmelzeisen).
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Why does palsy follow a block?
+2. **[Predicted]** Which syndrome is congenital nuclear aplasia?
+3. **[Predicted]** Which viral causes are listed?
+
+
+#### 2. Etiological Classification
+
+(`OMS Reference` [p976-p977])
+
+| Intracranial (central) | Intratemporal | Extracranial |
+|---|---|---|
+| Vascular abnormalities | Bacterial and viral infection | Malignant parotid tumours |
+| Degenerative disease of the CNS | Cholesteatoma | Trauma: lacerations, gunshot wounds |
+| Intracranial tumours | Trauma: blunt temporal bone trauma, longitudinal and horizontal temporal fractures, gunshot wounds | Iatrogenic causes |
+| Brain trauma | Tumours invading middle ear, mastoid and facial nerve | Primary facial nerve tumours |
+| Congenital abnormalities and agenesis | Iatrogenic causes | Malignant tumours of the ramus, pterygoid region and skin |
+
+
+#### 3. Causes (Rainer Schmelzeisen et al., 1999)
+
+(`OMS Reference` [p977])
+
+| Group | Causes |
+|---|---|
+| **Congenital** | Rare congenital nuclear aplasia (Moebius syndrome); myotonic dystrophy; Melkersson-Rosenthal syndrome plus lingua plicata; congenital cholesteatoma or congenital facial palsy |
+| **Neurologic** | Myasthenia gravis, multiple sclerosis, Guillain-Barre syndrome |
+| **Neoplastic** | Schwannoma, neurofibroma, neurogenic sarcoma; glomus tumours; meningioma, acoustic neuroma; parotid tumours; temporal bone or external auditory canal carcinoma |
+| **Infectious** | Otitis media, mastoiditis; diphtheria, tuberculosis; herpes zoster oticus, Lyme disease, cat scratch disease, mumps, infectious mononucleosis |
+| **Other** | Toxic; metabolic; idiopathic (Bell's palsy, brainstem infarction) |
+| **Iatrogenic** | Parotidectomy, rhytidectomy, lateral skull base surgery |
+| **Traumatic** | Temporal bone fractures, penetrating gunshot trauma, facial lacerations, high altitude palsy |
+
+
+#### 4. Iatrogenic Injury in Oral and Maxillofacial Surgery
+
+(`OMS Reference` [p976])
+
+The nerve is at risk in:
+
+- Facial trauma (lacerations, fractures).
+- Orthognathic surgery.
+- TMJ arthrotomy and arthroscopy.
+- Parotid gland surgery.
+- Facial esthetic surgery.
+
+Reported injury in TMJ surgery ranges from **1% to 55%**; most are temporary and resolve within **6 months**. The overall risk of permanent motor deficit is **much less than 1%**, excluding cases where the nerve is sacrificed for malignancy.
+
+
+#### 5. Palsy After Local Anesthetic Injection
+
+(`OMS Reference` [p976])
+
+Occasionally seen after the **pterygomandibular block**.
+
+| Mechanism | Duration |
+|---|---|
+| Needle too far backwards deposits solution in the parotid gland, disturbing peripheral branches | Equals the duration of anesthesia |
+| Vascular reflex from the vasoconstrictor causing ischemic paralysis near the stylomastoid foramen | May be much longer, depending on nerve damage |
+
+**Management**
+
+1. Reassure the patient: it resolves without residual effect.
+2. Eye patch to prevent corneal ulceration: topical ointment and closure with a cotton pad.
+3. Avoid contact lenses until the effect wears off.
+4. Record the incident in the chart.
+5. Take further care in future.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a horizontal section of the pterygomandibular space showing a needle passing behind the ramus into the parotid with the facial nerve. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Two mechanisms of block palsy
+
+| Point | Parotid deposit | Vasoconstrictor reflex |
+| --- | --- | --- |
+| Cause | Needle too posterior | Ischemia near stylomastoid foramen |
+| Duration | Same as anesthesia | May be much longer |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a horizontal section of the pterygomandibular space showing a needle passing behind the ramus into the parotid with the facial nerve.
+
+
+### High-Yield Viva Voce Pearls
+- Name the three etiological groups. (Answer: Intracranial, intratemporal, extracranial)
+- Which tumour of the middle ear area is listed as infective or destructive? (Answer: Cholesteatoma (intratemporal))
+- What is Moebius syndrome? (Answer: Congenital facial nuclear aplasia)
+- Name neurologic causes. (Answer: Myasthenia gravis, multiple sclerosis, Guillain-Barre syndrome)
+- Name viral causes. (Answer: Herpes zoster oticus, mumps, infectious mononucleosis)
+- What are the iatrogenic causes in the list? (Answer: Parotidectomy, rhytidectomy, lateral skull base surgery)
+- Range of injury in TMJ surgery? (Answer: 1% to 55%)
+- Risk of permanent deficit? (Answer: Much less than 1%)
+- Which block causes facial palsy? (Answer: Pterygomandibular block)
+- How long does parotid deposition palsy last? (Answer: As long as the anesthesia)
+- First step in management? (Answer: Reassure the patient)
+- How is the cornea protected? (Answer: Eye patch, topical ointment, avoid contact lenses)
+
+
+---
+
+<a id='neuro_ch46_evaluation'></a>
+## Evaluation of Facial Nerve Function, House-Brackmann Grading and Prognosis
+**Category:** Facial Neuropathology | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- Acute onset on waking is typical of Bell's palsy; slow progressive paresis suggests neoplasm (OMS Reference, p977).
+- Test forehead wrinkling, eyelid closure, forced smile and blowing, nasolabial fold and platysma (p977).
+- Investigations: CT, MRI, EMG, evoked EMG, electroneurography, nerve excitability, transcranial magnetic stimulation (p978).
+- House-Brackmann (1985): grade I normal to grade VI total paralysis (p978).
+- Goals: normal appearance at rest, symmetry, sphincter control, no new functional deficit (p977).
+
+> [!TIP]
+> **Clinical Pearl:** Grade III keeps some forehead movement; grade IV loses it and cannot close the eye: that is where eye protection becomes urgent.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** How will you evaluate a patient with facial palsy?
+
+### Short Notes (5 Marks)
+1. **[Predicted]** House-Brackmann classification.
+2. **[Predicted]** Goals of treatment of facial palsy.
+3. **[Predicted]** Electrodiagnostic tests.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What grade is total paralysis?
+2. **[Predicted]** What does delayed onset palsy indicate?
+3. **[Predicted]** Which substances test taste?
+
+
+#### 2. Goals in Treatment
+
+(`OMS Reference` [p977])
+
+- Normal appearance at rest.
+- Symmetry with voluntary motion.
+- Control of the ocular, oral and nasal sphincters.
+- Symmetry with involuntary emotion and controlled balance when expressing emotion.
+- No significant functional deficit from reconstructive surgery.
+
+A totally paralysed face can never be made normal. Rehabilitation needs a neurosurgeon, neurologist, ophthalmologist, otolaryngologist, plastic surgeon, oral and maxillofacial surgeon and physiotherapist.
+
+
+#### 3. History
+
+(`OMS Reference` [p977])
+
+| Onset | Suggests |
+|---|---|
+| Acute, on awakening | Bell's palsy |
+| Sudden | Infective or inflammatory (herpes zoster oticus, multiple sclerosis) |
+| Progressive paresis over a long period, mild at first | Neoplasm |
+| Definite history | Trauma |
+
+- Delayed onset of palsy has a better prognosis.
+- Temporal bone neoplasms may involve the 9th, 10th and 11th nerves.
+- Ask about trauma, surgery, infection, rashes, and take a full otologic history.
+
+
+#### 4. Examination
+
+(`OMS Reference` [p977])
+
+Examine at rest and in motion, noting tone and symmetry; distinguish paresis from flaccid paralysis.
+
+1. Forehead wrinkling: ask the patient to raise the brows.
+2. Orbicularis oculi: complete eyelid closure without upward rotation and scleral exposure.
+3. Forced smile and blowing: buccal and marginal mandibular branches.
+4. Compare the depth of the nasolabial folds and the contraction of platysma.
+
+
+#### 5. Investigations
+
+(`OMS Reference` [p978])
+
+- Pure taste testing on the anterior tongue with sweet (printed "sweat"), bitter, acid and salty samples.
+- CT for skull base fracture if there is a history.
+- MRI for suspected intracranial lesions.
+- Electromyography (EMG), evoked EMG and electroneurography.
+- Nerve excitability tests in acute injury.
+- Magnetic transcranial and electrical stylomastoid stimulation: differentiate lesions and central from peripheral palsy.
+
+
+#### 6. Prognosis by Seddon Type
+
+(`OMS Reference` [p978])
+
+| Injury | Course |
+|---|---|
+| Neuropraxia | Resolves promptly, mobility returns in weeks |
+| Axonotmesis | Prolonged weakness, gradual return over months |
+| Untreated neurotmesis | Total prolonged paralysis with little or no return |
+
+
+#### 7. House-Brackmann Classification (1985)
+
+(`OMS Reference` [p978])
+
+| Grade | Description |
+|---|---|
+| **I** | Normal function without weakness |
+| **II** | Mild dysfunction, slight facial asymmetry, minor synkinesis |
+| **III** | Moderate: obvious but not disfiguring asymmetry with contracture and/or hemifacial spasm, residual forehead movement |
+| **IV** | Moderately severe: obvious disfiguring asymmetry, no forehead motion, incomplete eye closure |
+| **V** | Severe: asymmetry at rest and only slight facial movement |
+| **VI** | Total paralysis: no tone or motion |
+
+Prognosis depends on the grade.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the six House-Brackmann grades as a ladder with the key feature of each. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### House-Brackmann III versus IV
+
+| Point | Grade III | Grade IV |
+| --- | --- | --- |
+| Asymmetry | Obvious, not disfiguring | Obvious and disfiguring |
+| Forehead | Residual movement | No motion |
+| Eye closure | Not stated as incomplete | Incomplete |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the six House-Brackmann grades as a ladder with the key feature of each.
+
+
+### High-Yield Viva Voce Pearls
+- What does acute onset on waking suggest? (Answer: Bell's palsy)
+- What does slow progression suggest? (Answer: Neoplasm)
+- Which onset has a better prognosis? (Answer: Delayed onset)
+- How is frontal branch function tested? (Answer: Raise the eyebrows)
+- Which branches does a forced smile test? (Answer: Buccal and marginal mandibular)
+- Name electrodiagnostic tests. (Answer: EMG, evoked EMG, electroneurography, nerve excitability)
+- What differentiates central from peripheral palsy? (Answer: Magnetic transcranial and stylomastoid stimulation)
+- What is grade I? (Answer: Normal function)
+- What is grade II? (Answer: Mild dysfunction with minor synkinesis)
+- What is grade IV? (Answer: No forehead motion and incomplete eye closure)
+- What is grade VI? (Answer: Total paralysis)
+- Who classified facial function in 1985? (Answer: House and Brackmann)
+
+
+---
+
+<a id='neuro_ch46_surgery'></a>
+## Surgical Treatment of Facial Nerve Injury: Repair, Grafting, Reanimation and Masking
+**Category:** Facial Neuropathology | **Standard:** 15-Mark Essay Model | **Reading Time:** 16 min read
+
+### High-Yield Key Points
+- Immediate primary repair of an open transection gives the best result; 12 months is often the limit for facial nerve repair (OMS Reference, p978).
+- Donors: hypoglossal, sural (30-40 cm), cervical plexus (9-12 cm, 4-5 branches), great auricular (p978-p979).
+- Use a graft about 20% longer than the defect; no tension on the repair (p979).
+- Two, four or six 10.0 nylon epineural sutures; end to end only immediately after sharp injury (p979).
+- Long-standing palsy: temporalis, masseter or platysma transposition, fascia lata slings, gold weight eyelid implant (p979-p980).
+
+> [!TIP]
+> **Clinical Pearl:** Past a year the muscles have atrophied: stop thinking about nerve repair and plan a muscle transfer or sling.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss the surgical management of facial nerve paralysis.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Facial nerve grafting.
+2. **[Predicted]** Reanimation procedures.
+3. **[Predicted]** Temporalis transposition.
+4. **[Predicted]** Blair's fascia lata procedure.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What is the time limit for repair?
+2. **[Predicted]** Why use a longer graft?
+3. **[Predicted]** How is the eye protected surgically?
+
+
+#### 2. Timing of Repair
+
+(`OMS Reference` [p978])
+
+- Repair open injuries as soon as possible; **immediate primary repair** at the time of transection gives the best result.
+- **Delayed primary or early secondary repair** is acceptable with a contaminated wound, compromised medical status or extensive tissue destruction.
+- Distal degeneration and muscle atrophy make **12 months** often the limit.
+
+
+#### 3. Neurorrhaphy and Grafting
+
+(`OMS Reference` [p978-p979])
+
+- **Direct end-to-end** approximation and suture for lacerations, iatrogenic injuries and benign conditions; either epineural suture (outer sheath only) or individual perineural suture.
+- With a gap and nerve loss: **autogenous nerve grafting**, including variations from the main trunk to three peripheral branches, or a single graft to the dominant division.
+
+| Donor | Note |
+|---|---|
+| Hypoglossal | Very effective graft for facial reconstruction |
+| Sural | Alternative; 30-40 cm can be obtained for cross-face grafting |
+| Cervical plexus | Ipsilateral or contralateral, most frequently used; 9-12 cm with a main trunk and 4-5 branches, good physical match |
+| Great auricular | Can be used |
+
+
+#### 4. Factors Influencing Results
+
+(`OMS Reference` [p979])
+
+- Level of injury; biologic condition of the wound; repair technique.
+- Tissue damage or loss, scar, vascular supply, patient age and general health.
+- The graft must lie in a healthy, vascular, scar-free bed.
+- No tension on the neurorrhaphies.
+- Because grafts shrink, use about **20% longer** than the defect.
+- In long-standing paralysis resect fibrotic tissue and any proximal stump neuroma.
+- Use the minimum number of small diameter sutures.
+
+
+#### 5. Technique of Nerve Grafting
+
+(`OMS Reference` [p979])
+
+1. In primary or early secondary reconstruction the stump can be directly identified and prepared.
+2. In secondary microsurgical repair explore the lesion and stumps; identification at the **stylomastoid foramen** is best.
+3. Identify at least a **2 mm** thick stump with a nerve stimulator.
+4. Repair main trunk and small distal branches with **epineural sutures** (easier, less trauma to inner structures), **two, four or six 10.0 nylon** sutures by diameter.
+5. End-to-end anastomosis only immediately after a sharp injury.
+
+
+#### 6. Reanimation
+
+(`OMS Reference` [p979-p980])
+
+- Hypoglossal and/or contralateral facial nerve anastomosis, or redirection of the accessory nerve into the degenerate seventh nerve, restores some muscle function.
+- **Cross-face grafting (Fisch technique):** an intact buccal branch of the normal side is joined to the paralysed stem with a **sural** graft passed over the upper lip.
+
+
+#### 7. Masking Procedures
+
+(`OMS Reference` [p979-p980])
+
+For long-standing palsy, where muscle atrophy makes micronerve reconstruction unfavourable.
+
+- **Regional muscle transposition:** temporalis, masseter or platysma, passed through incisions in the lip and cheek groove and sutured to the dermis. Temporalis slings go to upper and lower eyelids, lips, nasolabial fold and commissure through tunnels (extended preauricular incision).
+- **Fascia lata strips:** looped through the cheek, anchored to temporal and parotid fascia and to the angle of mouth and lips.
+- **Blair's four strips:** upper lip, lower lip, just external to the angle of the mouth, and the nasolabial fold.
+- **Prosthesis:** rim on a denture distends the lateral vestibule in front of the zygomatic process to support the cheek and improve appearance.
+
+
+#### 8. Eyelid Correction
+
+(`OMS Reference` [p980-p981])
+
+- Medical protection of the cornea (ointment, taping) often fails.
+- **Tarsorrhaphy** (including McLaughlin's), magnetic implants and springs may be associated with infection.
+- **Gold weight implant** in the upper eyelid has been tried.
+
+
+#### 9. Postoperative and Supportive Care
+
+(`OMS Reference` [p982])
+
+- Protect the repair during recovery from anesthesia and the first days.
+- No talking or solid food for **48 hours**, then minimal facial movement for **5 days**.
+- Tarsorrhaphy or eye patch and **methylcellulose** drops when closure is inadequate.
+- Heat, massage and facial exercises keep tone and prevent atrophy.
+- Serial electrodiagnostic studies until reinnervation, then intensive physiotherapy.
+- Follow up for at least **3 years**.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: cross-face sural nerve grafting from the normal buccal branch over the upper lip, and temporalis slings to eyelids and mouth. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Repair options by timing
+
+| Situation | Option |
+| --- | --- |
+| Fresh sharp cut | Immediate end-to-end |
+| Gap | Autogenous graft |
+| Long-standing | Muscle transfer, slings |
+| Eye exposed | Tarsorrhaphy or gold weight |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** cross-face sural nerve grafting from the normal buccal branch over the upper lip, and temporalis slings to eyelids and mouth.
+
+
+### High-Yield Viva Voce Pearls
+- Best time for repair? (Answer: Immediately at the time of transection)
+- Time limit often quoted? (Answer: 12 months)
+- Name facial nerve graft donors. (Answer: Hypoglossal, sural, cervical plexus, great auricular)
+- Sural graft length? (Answer: 30-40 cm)
+- Cervical plexus graft length? (Answer: 9-12 cm with 4-5 branches)
+- How much longer should a graft be? (Answer: About 20%)
+- Which sutures? (Answer: 10.0 nylon, epineural, two to six)
+- Where is the stump best identified? (Answer: At the stylomastoid foramen)
+- What is the Fisch technique? (Answer: Cross-face grafting with sural nerve)
+- Which muscles are transposed? (Answer: Temporalis, masseter, platysma)
+- What is Blair's procedure? (Answer: Four fascia lata strips)
+- Name eyelid procedures. (Answer: Tarsorrhaphy, gold weight implant, springs, magnets)
+- Minimum follow up? (Answer: 3 years)
+
+
+---
+
+<a id='neuro_ch46_bells'></a>
+## Bell's Palsy and Ramsay-Hunt Syndrome
+**Category:** Facial Neuropathology | **Standard:** 15-Mark Essay Model | **Reading Time:** 16 min read
+
+### High-Yield Key Points
+- Definition: idiopathic paresis or paralysis of the facial nerve of sudden onset (OMS Reference, p982).
+- Incidence 15-40 per lakh; 3.3 times commoner in pregnancy, especially third trimester and first week postpartum (p982).
+- Bell's sign: on attempted closure the eyeball rolls up and only sclera shows (p983).
+- 85% begin to recover within 3 weeks; the rest may take up to 6 months (p983).
+- Prednisolone 1 mg/kg/day for 10-14 days with tapering, if seen within 2-3 weeks; useless after 3-4 weeks (p983).
+
+> [!TIP]
+> **Clinical Pearl:** Steroids are a race against time: start within the first two to three weeks, and tape or lubricate the eye the same day.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Define Bell's palsy. Discuss its etiology, clinical features and management.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Ramsay-Hunt syndrome.
+2. **[Predicted]** Bell's sign.
+3. **[Predicted]** Hypotheses of Bell's palsy.
+4. **[Predicted]** Botulinum toxin in facial palsy.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Who gave the name?
+2. **[Predicted]** What is the dose of prednisolone?
+3. **[Predicted]** When is decompression recommended?
+
+
+#### 2. Definition and Epidemiology
+
+(`OMS Reference` [p982])
+
+> "It is defined as an idiopathic paresis or paralysis of the facial nerve of sudden onset (unilateral lower motor neuron paralysis of sudden onset, not related to any other disease elsewhere in the body)."
+
+- Named after **Sir Charles Bell**, who in **1821** demonstrated the separation of motor and sensory innervation of the face.
+
+| Feature | Value |
+|---|---|
+| Incidence | 15-40 per lakh |
+| Sex | Women more than men; **3.3 times** commoner in pregnancy, especially third trimester or first postpartum week |
+| Age | Any, more in middle age; 31% of patients with recurrent palsy are diabetic |
+| Side | Right and left equally; bilateral in 1% |
+| Family history | About 8% |
+
+
+#### 3. Etiology: Five Hypotheses
+
+(`OMS Reference` [p982])
+
+Idiopathic by definition, with many theories from abnormal immune response to reactivated herpes simplex in the geniculate ganglion. A combination may act.
+
+1. **Rheumatic** (Berard 1936): rheumatic swelling presses the nerve against the fallopian canal walls (obsolete).
+2. **Cold** (Charles Bell): exposure to extreme cold or a cold draught.
+3. **Ischemic:** ischemia from disturbed circulation in the vasoneurosis. Vasospasm factors: cold, anoxia, CO2 excess, vasomotor instability, injury, toxic, allergic and hormonal influences.
+4. **Immunological:** gained acceptance; similarity with Guillain-Barre syndrome, with in vivo lymphocyte sensitization to peripheral nerve myelin giving a cell mediated autoimmune response.
+5. **Viral:** subclinical herpes zoster or herpes simplex, supported by high viral antibody titres and interferon levels.
+
+
+#### 4. Ramsay-Hunt Syndrome
+
+(`OMS Reference` [p982])
+
+- The combination of facial paralysis and herpes. Herpetic eruptions may occur on skin, ear, tympanic membrane, palate, fauces, soft palate and tongue.
+- Eighth nerve involvement gives vertigo, deafness, vomiting and tinnitus.
+- Figure legend: **Ramsay-Hunt (1907)** described herpes zoster oticus with lower motor facial paralysis, with or without deafness, tinnitus and vertigo, due to **geniculate ganglionitis**; vesicles over the concha and external auditory meatus.
+
+
+#### 5. Histology
+
+(`OMS Reference` [p983])
+
+Thickened oedematous perineurium with normal blood vessels, diffuse small round inflammatory cells between nerve bundles and myelin degeneration, throughout the bony course.
+
+
+#### 6. Clinical Features
+
+(`OMS Reference` [p983])
+
+- Sudden onset, often noticed on waking.
+- Unilateral involvement of the whole side of the face; abrupt loss of muscular control.
+- Cannot smile, close the eye, wink or raise the eyebrow.
+- Whistling impossible.
+- Drooping mouth corner with drooling.
+- **Bell's sign:** attempted closure rolls the eyeball up, covering the pupil and showing only white sclera.
+- Cannot wrinkle the forehead or elevate the upper or lower lip.
+- Watering eye, wide palpebral fissure, loss of blink reflex.
+- Obliterated nasolabial fold; distorted mask-like face.
+- Slurred speech; occasional loss or alteration of taste.
+
+
+#### 7. Course and Prognosis
+
+(`OMS Reference` [p983])
+
+- Weakness worsens over **2-3 days**, maximum in about **2 weeks**.
+- Remission begins within **3 weeks** in **85%**; the rest may take **6 months**.
+- Spontaneous recovery is known. Differentiate from palsy of other causes.
+
+
+#### 8. Management
+
+(`OMS Reference` [p983])
+
+**Physiotherapy** as early as possible against atrophy: galvanic electrical stimulation, gentle massage, facial exercises.
+
+**Medication**
+
+- Seen within **2-3 weeks**: **prednisolone 1 mg/kg/day for 10-14 days** with gradual tapering.
+- Example for 60 kg, using 10 mg tablets: 3 tablets twice daily for 4 days, 2 twice daily for 4 days, 1 twice daily for 4 days, 1 daily for 4 days, then stop.
+- Vitamins **B1, B6, B12** may be given.
+- After **3-4 weeks** steroid therapy is of no use.
+
+**Workup and eye care:** audiogram; consider CT or MRI and EMG. For incomplete closure use lubrication, taping, a spring, gold weight or tarsorrhaphy against exposure keratitis; baseline ophthalmic examination helps.
+
+
+#### 9. Chronic Sequelae, Decompression and Anastomosis
+
+(`OMS Reference` [p983-p984])
+
+**Hyperkinesia:** denervate the offending muscles or use botulinum toxin. Clostridium botulinum toxin (Botox) temporarily interferes with acetylcholine release at motor end plates; effect lasts **4-6 months**. It weakens the normal side to centre the mouth, improve smile symmetry and treat hypertrophic platysmal bands.
+
+**Hypokinesia:** nerve transfer, muscle transfer or static slings.
+
+**Facial nerve decompression:** recommended if electroneurography shows **more than 90% loss** of compound action potential within the first **2 weeks**; later surgery is not beneficial.
+
+- **Internal decompression:** expose the nerve in the fallopian canal, relieve pressure, open the epineural sheath to see fibres and release adhesions or re-establish continuity.
+- **External decompression:** release the sheath from scar, bone or foreign body.
+- **Anastomosis (reanimation):** central end of hypoglossal or spinal accessory to the distal facial nerve.
+- **Nerve grafting** when there is neuroma or loss of a segment.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a face with right lower motor neuron palsy: smooth forehead, open eye with upturned globe, flat nasolabial fold and drooping mouth. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Bell's palsy versus Ramsay-Hunt syndrome
+
+| Point | Bell's palsy | Ramsay-Hunt |
+| --- | --- | --- |
+| Cause | Idiopathic | Herpes zoster, geniculate ganglionitis |
+| Vesicles | Absent | Concha, meatus, palate |
+| Eighth nerve | Not described | Vertigo, deafness, tinnitus |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a face with right lower motor neuron palsy: smooth forehead, open eye with upturned globe, flat nasolabial fold and drooping mouth.
+
+
+### High-Yield Viva Voce Pearls
+- Define Bell's palsy. (Answer: Idiopathic sudden unilateral lower motor neuron paralysis of the facial nerve)
+- Who was it named after? (Answer: Sir Charles Bell, 1821)
+- Incidence? (Answer: 15-40 per lakh)
+- Which group has 3.3 times risk? (Answer: Pregnant women)
+- How often bilateral? (Answer: 1%)
+- Name the five hypotheses. (Answer: Rheumatic, cold, ischemic, immunological, viral)
+- What is Bell's sign? (Answer: Upward rolling of the eyeball on attempted closure)
+- When does maximum weakness occur? (Answer: About 2 weeks)
+- What proportion start to recover within 3 weeks? (Answer: 85%)
+- Prednisolone dose? (Answer: 1 mg/kg/day for 10-14 days, tapered)
+- When is steroid useless? (Answer: After 3-4 weeks)
+- Criterion for decompression? (Answer: Over 90% loss of compound action potential within 2 weeks)
+- How long does botulinum toxin last? (Answer: 4-6 months)
+- What is Ramsay-Hunt syndrome? (Answer: Herpes zoster oticus with lower motor facial palsy)
+
+
+---
+
 <a id='chap_rapid_revision_cheat_sheet'></a>
 ## Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications
 **Category:** Rapid Revision & Cheat Sheet | **Standard:** Rapid Revision Master Cheat Sheet | **Reading Time:** 15 min read
@@ -35473,6 +36396,7 @@ Draw in exam: the steps of nerve repair: neuroma excision, mobilization, epineur
 - Salivary glands (Ch 39): 1-1.5 L a day; stones 80-94% submandibular; 75% of tumours parotid, 80% of those benign; pleomorphic adenoma 90% of benign tumours, radioresistant; nerve trunk 1-1.5 cm deep and inferior to the tragal pointer (OMS Reference, p755-p796).
 - Cleft lip and palate (Ch 40): 1:700; left:right:bilateral 6:3:1; rule of 10 (10 weeks, 10 g, 10 lb); palate before 6-12 months; NAM in the first 2-3 months; alveolar graft 9-12 years from iliac crest (OMS Reference, p799-p821).
 - Maxillary sinus (Ch 41): 15-30 mL, ostium 3-6 mm in middle meatus; OAF 5 Es fresh and 5 Ps established; chronic fistula after 14 days; close within 24 hours or defer about 3 weeks; Rehrmann buccal flap, Ashley palatal flap, Caldwell-Luc through canine fossa (OMS Reference, p825-p847).
+- Facial palsy (Ch 46): lower motor neuron lesion takes the whole side, supranuclear spares the forehead; Bell's palsy gets prednisolone 1 mg/kg/day within 2-3 weeks plus eye care (OMS Reference, p974-p983).
 - Nerve injury (Ch 45): Seddon neuropraxia, axonotmesis, neurotmesis map to Sunderland 1, 2-4, 5; operate for anesthesia beyond 3 months or dysesthesia beyond 4 months (OMS Reference, p959-p969).
 - Trigeminal neuralgia (Ch 44): paroxysmal lancinating pain, trigger zones, normal sensation, V3 commonest; Sweet criteria; carbamazepine 100 mg TDS first; then neurectomy, gasserian procedures or microvascular decompression (OMS Reference, p943-p958).
 
@@ -36034,6 +36958,21 @@ Draw in exam: the steps of nerve repair: neuroma excision, mobilization, epineur
 | Lingual mobilization gap | **1-1.5 cm** `[p967]` |
 | Guided regeneration | **1-3 cm** `[p967]` |
 | Recovery after repair | **75-80%** by 4 months `[p968]` |
+
+
+#### Facial Nerve (Ch 46): Numbers and Names
+
+| Item | Exact Value / Fact (`OMS Reference`) |
+|---|---|
+| Exit depth | About **2 cm** at the anterior mastoid border `[p972]` |
+| Grading | House-Brackmann **1985**, I to VI `[p978]` |
+| Repair limit | Often **12 months** `[p978]` |
+| Graft length | About **20%** longer than defect `[p979]` |
+| Bell's incidence | **15-40 per lakh** `[p982]` |
+| Recovery | **85%** begin within 3 weeks `[p983]` |
+| Prednisolone | **1 mg/kg/day**, 10-14 days, within 2-3 weeks `[p983]` |
+| Botulinum toxin | Lasts **4-6 months** `[p983]` |
+| Decompression | More than **90%** loss within 2 weeks `[p983]` |
 
 
 ### High-Yield Viva Voce Pearls

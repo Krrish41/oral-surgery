@@ -295,8 +295,128 @@ def _setup45():
           ("Conduit", "guided", "PTFE, PGA, collagen, vein", "1-3 cm gaps.")])
 
 
+# ================================================================ Chapter 46
+def _svg_course():
+    body = _title("Course of the facial nerve (OMS Reference p972-p973)")
+    body += _p("M14 55 Q95 50 95 130 Q95 205 20 215 Z", "#e2e8f0") + _lab(46, 135, "pons", "middle", "#0f172a", 10, True)
+    body += _p("M94 125 L190 105 L255 140 L262 215", stroke=_NRV, width=9)
+    body += _dot(190, 105, 11, "#f59e0b")
+    body += _p("M262 215 L340 190", stroke=_NRV, width=9)
+    for x2, y2, name in ((470, 60, "temporal"), (500, 105, "zygomatic"), (515, 155, "buccal"), (500, 205, "mandibular"), (455, 248, "cervical")):
+        body += _p(f"M340 190 Q{(340 + x2) / 2} {(190 + y2) / 2 - 8} {x2} {y2}", stroke=_NRV, width=4)
+        body += _lab(x2 + 8, y2 + 3, name, bold=True)
+    body += _lead(120, 122, 90, 236) + _lab(90, 248, "internal auditory meatus", "middle")
+    body += _lead(190, 94, 215, 45) + _lab(220, 42, "genu and geniculate ganglion", bold=True)
+    body += _p("M190 105 L150 75", stroke=_NRV, width=3) + _lab(146, 72, "greater petrosal", "end")
+    body += _p("M257 160 L215 180", stroke=_NRV, width=3) + _lab(211, 184, "n. to stapedius", "end")
+    body += _p("M260 190 L215 210", stroke=_NRV, width=3) + _lab(211, 214, "chorda tympani", "end")
+    body += _lead(264, 217, 275, 250) + _lab(278, 262, "stylomastoid foramen", "middle", bold=True)
+    body += _lab(340, 178, "in parotid", "middle")
+    body += _lab(14, 285, "At exit also: posterior auricular, posterior belly of digastric, stylohyoid.")
+    return _svg(640, 296, body)
+
+
+def _svg_umn():
+    body = _title("Why the forehead escapes in supranuclear palsy (OMS Reference p974)")
+    body += _b(60, 32, 150, 30, ["Right motor cortex"], _BLU, 10)
+    body += _b(430, 32, 150, 30, ["Left motor cortex"], _GRN, 10)
+    body += _lab(135, 112, "Right facial nucleus", "middle", "#0f172a", 10, True)
+    body += _lab(505, 112, "Left facial nucleus", "middle", "#0f172a", 10, True)
+    body += _b(70, 120, 130, 28, ["upper face part"], _AMB, 9) + _b(70, 152, 130, 28, ["lower face part"], _SLT, 9)
+    body += _b(440, 120, 130, 28, ["upper face part"], _AMB, 9) + _b(440, 152, 130, 28, ["lower face part"], _SLT, 9)
+    body += _line(110, 62, 82, 118, color="#0369a1") + _line(190, 62, 438, 130, color="#0369a1") + _line(170, 62, 438, 164, color="#0369a1")
+    body += _line(530, 62, 558, 118, color="#15803d") + _line(450, 62, 202, 130, color="#15803d") + _line(470, 62, 202, 164, color="#15803d")
+    body += _line(135, 180, 135, 213) + _line(505, 180, 505, 213)
+    body += _b(40, 215, 190, 34, ["Right side of face", "lower motor neuron"], _GRN, 9)
+    body += _b(410, 215, 190, 34, ["Left side of face", "lower motor neuron"], _GRN, 9)
+    body += _lab(14, 272, "Upper face part is fed by both sides, lower part by the opposite side (schematic, extra).", bold=True)
+    body += _lab(14, 287, "Lower motor neuron lesion: whole side. Upper motor neuron lesion: lower face only.")
+    return _svg(640, 296, body)
+
+
+def _svg_bells():
+    body = _title("Right lower motor neuron palsy, patient's right on your left (OMS Reference p983)")
+    body += _face(230, 32)
+    body += _p("M262 114 Q285 98 308 114 Q285 130 262 114 Z", "#ffffff")
+    body += _dot(285, 104, 5, "#334155")
+    body += _p("M292 190 Q310 210 300 215", stroke="#f8d0b8", width=6)
+    body += _p("M292 197 Q322 184 348 197", stroke=_CUT, width=2)
+    body += _lead(270, 78, 180, 62) + _lab(176, 62, "smooth forehead", "end", bold=True)
+    body += _lead(262, 112, 180, 110) + _lab(176, 108, "eye will not close;", "end", bold=True) + _lab(176, 120, "globe rolls up (Bell's sign)", "end")
+    body += _lead(300, 160, 180, 160) + _lab(176, 162, "nasolabial fold lost", "end", bold=True)
+    body += _lead(292, 197, 180, 208) + _lab(176, 208, "mouth droops, drools", "end", bold=True)
+    body += _lab(450, 90, "Sudden onset, on waking") + _lab(450, 108, "Worst at about 2 weeks") + _lab(450, 126, "85% improve by 3 weeks")
+    body += _lab(450, 144, "Prednisolone within 2-3 weeks") + _lab(450, 162, "Protect the cornea")
+    return _svg(640, 265, body)
+
+
+def _setup46():
+    _add("neuro_ch46_anatomy", _svg_course(),
+         [("Exit foramen?", "Stylomastoid"), ("Sensory root name?", "Nervus intermedius"), ("Terminal branches?", "Temporal, zygomatic, buccal, mandibular, cervical"), ("Ganglion at genu?", "Geniculate")],
+         "Branches by site",
+         [("In canal", "3", "Greater petrosal, stapedius, chorda tympani", "Before the foramen."),
+          ("At exit", "3", "Posterior auricular, digastric, stylohyoid", "Just outside."),
+          ("Terminal", "5", "Temporal to cervical", "Within parotid.")])
+    _add("neuro_ch46_palsy_types", _svg_umn(),
+         [("Muscles spared in supranuclear?", "Frontalis, orbicularis oculi"), ("Crocodile tears nerve divided?", "Greater petrosal"), ("Fissured tongue syndrome?", "Melkersson-Rosenthal"), ("Partial weakness term?", "Paresis")],
+         "Level of lesion",
+         [("Supranuclear", "UMN", "Lower face", "With hemiplegia."),
+          ("Nuclear", "pons", "With abducens", "Whole side."),
+          ("Peripheral", "LMN", "All muscles same side", "Commonest.")])
+    _add("neuro_ch46_etiology",
+         _flow("Palsy after pterygomandibular block (OMS Reference p976)", [("Cause A", "needle too far back: solution in parotid"), ("Duration A", "as long as the anesthesia"), ("Cause B", "vasoconstrictor reflex near stylomastoid foramen"), ("Duration B", "may be much longer"), ("Care", "reassure, eye patch and ointment, no contact lenses"), ("Record", "note in chart, take care in future")]),
+         [("TMJ surgery injury range?", "1-55%"), ("Permanent deficit risk?", "Much less than 1%"), ("Moebius?", "Congenital nuclear aplasia"), ("Block that causes palsy?", "Pterygomandibular")],
+         "Cause groups",
+         [("Intracranial", "central", "Vascular, degenerative, tumour, trauma", "Central causes."),
+          ("Intratemporal", "middle", "Infection, cholesteatoma, fracture", "Within temporal bone."),
+          ("Extracranial", "peripheral", "Parotid tumour, lacerations, surgery", "Outside the skull.")])
+    _add("neuro_ch46_evaluation",
+         _flow("House-Brackmann grades (OMS Reference p978)", [("Grade I", "normal"), ("Grade II", "mild asymmetry, minor synkinesis"), ("Grade III", "obvious, not disfiguring; forehead moves"), ("Grade IV", "disfiguring; no forehead motion, eye incomplete"), ("Grade V", "asymmetry at rest, slight movement"), ("Grade VI", "total paralysis, no tone")]),
+         [("Total paralysis grade?", "VI"), ("Forehead lost from grade?", "IV"), ("Sudden on waking?", "Bell's palsy"), ("Slow progression?", "Neoplasm")],
+         "Grades",
+         [("I-II", "good", "Normal or mild", "Minor synkinesis in II."),
+          ("III-IV", "moderate", "Obvious asymmetry", "IV cannot close the eye fully."),
+          ("V-VI", "severe", "Little or no movement", "VI is total.")])
+    _add("neuro_ch46_surgery",
+         _flow("Choosing the operation (OMS Reference p978-p980)", [("Fresh cut", "immediate epineural repair"), ("Dirty or unfit", "delayed primary or early secondary"), ("Gap", "graft 20% longer: sural, cervical plexus, great auricular"), ("Stump unavailable", "hypoglossal, accessory or cross-face anastomosis"), ("Long-standing", "temporalis, masseter, platysma, fascia lata"), ("Eye", "tarsorrhaphy, gold weight, prosthesis for cheek")]),
+         [("Time limit?", "12 months"), ("Sural graft length?", "30-40 cm"), ("Cross-face technique?", "Fisch"), ("Four fascia strips?", "Blair")],
+         "Reconstruction options",
+         [("Neurorrhaphy", "direct", "End to end", "Immediate sharp injury."),
+          ("Graft", "gap", "Autogenous nerve", "20% longer."),
+          ("Reanimation", "nerve transfer", "Hypoglossal, accessory, cross-face", "Restores some function."),
+          ("Masking", "muscle and slings", "Temporalis, fascia lata", "Long-standing palsy.")])
+    _add("neuro_ch46_bells", _svg_bells(),
+         [("Bell's sign?", "Globe rolls up"), ("Prednisolone?", "1 mg/kg/day"), ("Incidence?", "15-40 per lakh"), ("Ramsay-Hunt virus?", "Herpes zoster")],
+         "Hypotheses",
+         [("Rheumatic", "obsolete", "Berard 1936", "Swelling presses nerve."),
+          ("Cold", "Bell", "Cold draught", "Exposure."),
+          ("Ischemic", "vascular", "Vasospasm", "Disturbed circulation."),
+          ("Immunological", "autoimmune", "Like Guillain-Barre", "Gained acceptance."),
+          ("Viral", "herpes", "HSV or zoster", "Raised antibody titres.")])
+
+
 _setup()
 _setup45()
+_setup46()
+
+NEURO_CHEAT_SECTIONS["ch46"] = {
+    "title": "Facial Nerve (Ch 46): Numbers and Names",
+    "content": """| Item | Exact Value / Fact (`OMS Reference`) |
+|---|---|
+| Exit depth | About **2 cm** at the anterior mastoid border `[p972]` |
+| Grading | House-Brackmann **1985**, I to VI `[p978]` |
+| Repair limit | Often **12 months** `[p978]` |
+| Graft length | About **20%** longer than defect `[p979]` |
+| Bell's incidence | **15-40 per lakh** `[p982]` |
+| Recovery | **85%** begin within 3 weeks `[p983]` |
+| Prednisolone | **1 mg/kg/day**, 10-14 days, within 2-3 weeks `[p983]` |
+| Botulinum toxin | Lasts **4-6 months** `[p983]` |
+| Decompression | More than **90%** loss within 2 weeks `[p983]` |""",
+}
+
+NEURO_CHEAT_KEY_POINTS.append(
+    "Facial palsy (Ch 46): lower motor neuron lesion takes the whole side, supranuclear spares the forehead; Bell's "
+    "palsy gets prednisolone 1 mg/kg/day within 2-3 weeks plus eye care (OMS Reference, p974-p983).")
 
 NEURO_CHEAT_SECTIONS["ch45"] = {
     "title": "Sensory Disturbances (Ch 45): Numbers and Names",
