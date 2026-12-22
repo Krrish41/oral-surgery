@@ -154,288 +154,297 @@
 149. [Endotracheal Anesthesia, Recovery, Analgesia and Instructions](#ga_ch16_endotracheal_recovery) - *General Anesthesia and Sedation*
 150. [Airway Complications: Hypoxia, Laryngospasm, Mouth Breathing, Soiling and Apnea](#ga_ch16_airway_complications) - *General Anesthesia and Sedation*
 151. [Fainting, Hypotension, Dysrhythmias, Vomiting and Pollution](#ga_ch16_circulation_complications) - *General Anesthesia and Sedation*
-152. [Exodontia: Definitions, Techniques of Extraction, Indications & Contraindications](#exo_ch18_techniques_indications_contraindications) - *Exodontia and Minor Oral Surgery*
-153. [Extraction Forceps, Elevators & Mechanical Principles (Lever, Wedge, Wheel and Axle)](#exo_ch18_forceps_elevators_mechanical_principles) - *Exodontia and Minor Oral Surgery*
-154. [Intra-alveolar (Simple) Extraction: Preparation, Positions & Step-by-Step Procedure](#exo_ch18_simple_extraction_procedure) - *Exodontia and Minor Oral Surgery*
-155. [Complications of Tooth Extraction & Post-Extraction Care (with Appendix 1 Management)](#exo_ch18_complications_post_extraction_care) - *Exodontia and Minor Oral Surgery*
-156. [Minor Oral Surgery: Purpose, Principles, Surgical Diagnosis & Basic Necessities](#exo_ch19_principles_surgical_diagnosis_necessities) - *Exodontia and Minor Oral Surgery*
-157. [Transalveolar (Open) Extraction: Indications, Pre-extraction Assessment, Multiple Extractions & Postage Stamp Technique](#exo_ch19_transalveolar_extraction_assessment_postage_stamp) - *Exodontia and Minor Oral Surgery*
-158. [Incisions and Flap Design in Oral Surgery](#exo_ch19_incisions_flap_design) - *Exodontia and Minor Oral Surgery*
-159. [Tissue Handling, Hemostasis, Dead Space, Decontamination & Debridement](#exo_ch19_tissue_handling_hemostasis_dead_space_debridement) - *Exodontia and Minor Oral Surgery*
-160. [Impacted Teeth: Definitions, Terminology, Etiology & Theories of Impaction](#exo_ch20_impaction_definitions_etiology) - *Exodontia and Minor Oral Surgery*
-161. [Supernumerary Teeth & Frequency of Impacted Teeth](#exo_ch20_supernumerary_teeth_frequency) - *Exodontia and Minor Oral Surgery*
-162. [Indications for Removal of Impacted Third Molars, Pericoronitis & Risk-Benefit](#exo_ch20_indications_pericoronitis_risk_benefit) - *Exodontia and Minor Oral Surgery*
-163. [Classification of Impacted Teeth: AAOMS, Winter, Pell and Gregory, Quek, Maxillary Third Molar & Canine Classes](#exo_ch20_classification_impacted_teeth) - *Exodontia and Minor Oral Surgery*
-164. [Radiological Examination, Factors of Surgical Difficulty & Difficulty Indices](#exo_ch20_radiology_difficulty_indices) - *Exodontia and Minor Oral Surgery*
-165. [Surgical Removal of Impacted Teeth: Isolation, Anesthesia, Flaps, Bone Removal, Sectioning & Closure](#exo_ch20_surgical_removal_technique) - *Exodontia and Minor Oral Surgery*
-166. [Germectomy, Coronectomy & Complications of Impacted Tooth Surgery](#exo_ch20_germectomy_coronectomy_complications) - *Exodontia and Minor Oral Surgery*
-167. [Surgical Endodontics: Definition, Objectives, Indications & Contraindications](#exo_ch21_surgical_endodontics_indications_contraindications) - *Exodontia and Minor Oral Surgery*
-168. [Apicoectomy: Procedures, Flaps, Steps, Retropreparation, Retrograde Filling & Complications](#exo_ch21_apicoectomy_technique_retrograde_filling) - *Exodontia and Minor Oral Surgery*
-169. [Anatomy of the Temporomandibular Joint: Bony Components, Capsule, Ligaments and Articular Disk](#tmj_ch22_anatomy_capsule_ligaments_disk) - *Temporomandibular Joint*
-170. [TMJ: Blood Supply, Nerve Supply, Movements and Distinctive Features](#tmj_ch22_nerve_supply_movements_features) - *Temporomandibular Joint*
-171. [Classification of Temporomandibular Joint Disorders and Trismus](#tmj_ch22_disorders_classification_trismus) - *Temporomandibular Joint*
-172. [Dislocation of the TMJ: Classification, Acute Dislocation, Reduction and Long-standing Dislocation](#tmj_ch22_acute_and_long_standing_dislocation) - *Temporomandibular Joint*
-173. [Chronic Recurrent (Habitual) Dislocation of the TMJ: Etiology, Management and Eminectomy](#tmj_ch22_recurrent_dislocation_and_eminectomy) - *Temporomandibular Joint*
-174. [Surgical Approaches to the Temporomandibular Joint and Mandibular Condyle](#tmj_ch22_surgical_approaches) - *Temporomandibular Joint*
-175. [TMJ Ankylosis: Definition, Classification, Etiopathology and Pathogenesis](#tmj_ch23_definition_classification_etiology) - *Temporomandibular Joint*
-176. [TMJ Ankylosis: Clinical Features, Radiology, Sawhney and CT Grading, and Sequelae](#tmj_ch23_clinical_features_diagnosis_grading) - *Temporomandibular Joint*
-177. [Management of TMJ Ankylosis: Condylectomy, Gap Arthroplasty and Interpositional Arthroplasty](#tmj_ch23_condylectomy_gap_interpositional_arthroplasty) - *Temporomandibular Joint*
-178. [Kaban's Protocol, Temporalis Myofascial Flap and Costochondral Graft Reconstruction](#tmj_ch23_kaban_protocol_temporalis_costochondral) - *Temporomandibular Joint*
-179. [Complications of Ankylosis Surgery, Frey's Syndrome and Reankylosis](#tmj_ch23_complications_frey_syndrome_recurrence) - *Temporomandibular Joint*
-180. [Myofascial Pain Dysfunction Syndrome: Definition, History, Trigger Points and Etiopathogenesis](#tmj_ch24_mpds_definition_etiology) - *Temporomandibular Joint*
-181. [MPDS: Symptoms, History Taking and Physical Examination of the Masticatory System](#tmj_ch24_symptoms_history_examination) - *Temporomandibular Joint*
-182. [MPDS and TMJ Disorders: Radiographs, Advanced Imaging and Psychological Evaluation](#tmj_ch24_imaging_psychological_evaluation) - *Temporomandibular Joint*
-183. [Internal Derangement of the TMJ: Disk Displacement with and without Reduction](#tmj_ch24_internal_derangement) - *Temporomandibular Joint*
-184. [Management of MPDS: Objectives, Diagnostic Blocks, Medication, Physiotherapy and Stress Control](#tmj_ch24_management_medical_physiotherapy) - *Temporomandibular Joint*
-185. [TMJ Intra-articular Injection, Occlusal Splints and Arthrocentesis](#tmj_ch24_injections_splints_arthrocentesis) - *Temporomandibular Joint*
-186. [TMJ Arthroscopy and Surgical Treatment of Temporomandibular Joint Dysfunction](#tmj_ch24_arthroscopy_surgical_treatment) - *Temporomandibular Joint*
-187. [General Care of the Injured Patient and Basic Principles: Priorities, Bleeding Control and Circulation](#trauma_ch29_general_care_principles_abc) - *Maxillofacial Trauma*
-188. [Airway Maintenance in Maxillofacial Trauma: Causes of Obstruction, Nonsurgical Measures and Tracheostomy](#trauma_ch29_airway_maintenance_tracheostomy) - *Maxillofacial Trauma*
-189. [Soft Tissue Injuries of the Face: Wound Management, Types of Wounds, Gunshot Injuries and Supportive Therapy](#trauma_ch29_soft_tissue_injuries_wound_management) - *Maxillofacial Trauma*
-190. [Maxillofacial Skeletal Injuries: Etiology, Preliminary Examination and History Taking](#trauma_ch30_etiology_preliminary_examination_history) - *Maxillofacial Trauma*
-191. [Local Clinical Examination of Maxillofacial Injuries: Extraoral, Intraoral, CSF Leak and Radiological Examination](#trauma_ch30_clinical_examination_radiology) - *Maxillofacial Trauma*
-192. [Fractures of the Jaw Bones: Signs and Symptoms, Principles of Treatment, Reduction (Closed and Open) and Immobilization](#trauma_ch30_fracture_signs_principles_of_treatment) - *Maxillofacial Trauma*
-193. [Intermaxillary Fixation: Dental Wiring Techniques (Essig, Gilmer, Risdon, Ivy, Stout) and Erich Arch Bars](#trauma_ch30_dental_wiring_arch_bars) - *Maxillofacial Trauma*
-194. [Splints for Jaw Fractures: Lateral Compression Splint, Gunning Splint, Peralveolar and Circumferential Wiring, Cast Metal Splint](#trauma_ch30_splints_peralveolar_circumferential_wiring) - *Maxillofacial Trauma*
-195. [Methods of Fixation: External Fixation (Head Cap, Halo), Internal Suspension, Transosseous Wiring, Antral Pack and Balloon](#trauma_ch30_methods_of_fixation_external_internal_suspension) - *Maxillofacial Trauma*
-196. [Bone Plate Osteosynthesis: Compression (AO) Plates, Champy Miniplates, Ideal Osteosynthesis Lines and Complications](#trauma_ch30_bone_plate_osteosynthesis_miniplates) - *Maxillofacial Trauma*
-197. [Applied and Surgical Anatomy of the Middle Third of the Face: Boundaries, Pillars, Nerves, Vessels and Orbit](#trauma_ch31_midface_applied_surgical_anatomy) - *Maxillofacial Trauma*
-198. [Classification of Midfacial Fractures: LeFort, Erich, Rowe and Williams, Marciani Modification and Dentoalveolar Fractures](#trauma_ch31_classification_of_midface_fractures) - *Maxillofacial Trauma*
-199. [LeFort I, II and III Fractures and Midline Separation of the Maxilla: Fracture Lines and Clinical Signs](#trauma_ch31_lefort_fractures_signs) - *Maxillofacial Trauma*
-200. [Fractures of the Zygomatic Complex: Applied Anatomy, Displacement, Classifications (Rowe, Manson, Zing, Ogata) and Signs](#trauma_ch31_zygomatic_complex_fractures) - *Maxillofacial Trauma*
-201. [Diplopia in Midface and Zygomatic Fractures: Types, Causes, Ocular Level, Forced Duction Test and Hess Chart](#trauma_ch31_diplopia_forced_duction_hess) - *Maxillofacial Trauma*
-202. [Enophthalmos, Blindness and Retrobulbar Hemorrhage in Midface Fractures](#trauma_ch31_enophthalmos_blindness_retrobulbar_hemorrhage) - *Maxillofacial Trauma*
-203. [Principles of Treatment of Midfacial Fractures and Methods of Reduction: Manual, Disimpaction Forceps and Elastic Traction](#trauma_ch32_principles_methods_of_reduction_midface) - *Maxillofacial Trauma*
-204. [Conservative and Open Treatment of Midface Fractures: Fixation by LeFort Type, Incisions and Manson's Energy Table](#trauma_ch32_conservative_open_treatment_midface) - *Maxillofacial Trauma*
-205. [Fracture of the Floor of the Orbit (Blow-out Fracture): Mechanism, Diagnosis and Treatment](#trauma_ch32_blowout_orbital_floor_fracture) - *Maxillofacial Trauma*
-206. [Treatment of Zygomatic Complex Fractures: Approaches (Gillies, Keen), Fixation Sites, Orbital Floor and Rim, Coronoid and Malunion](#trauma_ch32_zygomatic_fracture_treatment_approaches) - *Maxillofacial Trauma*
-207. [Fractures of the Nasal Bones: Types, Diagnosis, Closed Reduction (Walsham's and Asche's Forceps), Packing and Splints](#trauma_ch32_nasal_bone_fractures_treatment) - *Maxillofacial Trauma*
-208. [Applied Surgical Anatomy of the Mandible: Structure, Trajectories, Areas of Weakness, Blood Supply and Nerve Supply](#trauma_ch33_applied_anatomy_mandible) - *Maxillofacial Trauma*
-209. [Muscle Action and Displacement of Mandibular Fractures: Symphysis, Canine, Body and Edentulous Mandible](#trauma_ch33_muscle_action_displacement_mandibular_fractures) - *Maxillofacial Trauma*
-210. [Mandibular Fractures: Incidence, Etiology, Kruger's General Classification and Anatomical Classifications](#trauma_ch33_incidence_etiology_kruger_anatomical_classification) - *Maxillofacial Trauma*
-211. [Favorable and Unfavorable Fractures, Kazanjian and Converse Classification, AO (FLOSA) Classification and Grades of Severity](#trauma_ch33_favorability_kazanjian_ao_classification) - *Maxillofacial Trauma*
-212. [Mandibular Fractures in Children: Incidence, Conservative Therapy, Splints and Open Reduction](#trauma_ch34_mandibular_fractures_in_children) - *Maxillofacial Trauma*
-213. [Closed Reduction of Adult Mandibular Fractures and Indications for Open Reduction](#trauma_ch34_closed_reduction_and_open_reduction_indications) - *Maxillofacial Trauma*
-214. [Surgical Approaches to the Mandible: Intraoral Symphysis and Body Approaches and Risdon's Extraoral Incision](#trauma_ch34_surgical_approaches_to_the_mandible) - *Maxillofacial Trauma*
-215. [Transosseous Wiring: Upper Border and Lower Border Techniques and Detached Bone Fragments](#trauma_ch34_transosseous_wiring_upper_and_lower_border) - *Maxillofacial Trauma*
-216. [Teeth in the Line of Fracture: Old and Present Concepts, Management and Absolute Indications for Removal](#trauma_ch34_teeth_in_the_line_of_fracture) - *Maxillofacial Trauma*
-217. [Bone Plating in Mandibular Fractures: Noncompression Miniplate Osteosynthesis, Specifications, Technique and Complications](#trauma_ch34_bone_plating_miniplate_osteosynthesis) - *Maxillofacial Trauma*
-218. [Compression Plates (DCP and Eccentric DCP) and Reconstruction Plates in Mandibular Fractures](#trauma_ch34_compression_and_reconstruction_plates) - *Maxillofacial Trauma*
-219. [Mandibular Fractures with Multiple Facial Fractures and Fractures of the Edentulous Mandible](#trauma_ch34_multiple_facial_fractures_and_edentulous_mandible) - *Maxillofacial Trauma*
-220. [Complications of Mandibular Fracture Management: Early Complications, Malunion, Delayed Union and Nonunion](#trauma_ch34_complications_of_mandibular_fracture_management) - *Maxillofacial Trauma*
-221. [Incidence and Classification of Condylar Fractures: Unilateral or Bilateral, Rowe and Killey, MacLennan and Wassmund](#trauma_ch35_incidence_and_classification_of_condylar_fractures) - *Maxillofacial Trauma*
-222. [Comprehensive and Other Classifications of Condylar Fractures: Lindhal, Thoma, and Spiessel and Schroll](#trauma_ch35_lindhal_thoma_spiessel_classifications) - *Maxillofacial Trauma*
-223. [Etiology and Mechanism of Condylar Fractures](#trauma_ch35_etiology_and_mechanism_of_condylar_fractures) - *Maxillofacial Trauma*
-224. [Diagnostic Findings and Clinical Features of Condylar Fractures](#trauma_ch35_diagnostic_findings_of_condylar_fractures) - *Maxillofacial Trauma*
-225. [Nonsurgical Management of Condylar Fractures](#trauma_ch35_nonsurgical_management_of_condylar_fractures) - *Maxillofacial Trauma*
-226. [Surgical Correction of Condylar Fractures: Indications, Approaches and Fixation by Wiring or Miniplates](#trauma_ch35_surgical_correction_of_condylar_fractures) - *Maxillofacial Trauma*
-227. [Malunion (Dysarthrosis, Meta-arthrosis) and Pseudoarthrosis of the Mandibular Condyle](#trauma_ch35_malunion_dysarthrosis_meta_arthrosis_pseudoarthrosis) - *Maxillofacial Trauma*
-228. [Preprosthetic Surgery: Definition, Objectives, Ideal Denture Base, Examination and Treatment Planning](#prepros_ch36_definition_objectives_denture_base_examination) - *Preprosthetic Surgery*
-229. [Pathophysiology of Edentulous Bone Loss: Causes, Rate and Patterns of Residual Ridge Resorption](#prepros_ch36_edentulous_bone_loss_resorption_patterns) - *Preprosthetic Surgery*
-230. [Alveolectomy and Alveoloplasty: Simple, Intraseptal (Dean), Obwegeser Modification and Secondary](#prepros_ch36_alveolectomy_and_alveoloplasty) - *Preprosthetic Surgery*
-231. [Unfavorable Undercuts and Exostoses: Genial Tubercle, Mylohyoid Ridge, Palatal and Mandibular Tori](#prepros_ch36_genial_tubercle_mylohyoid_ridge_and_tori) - *Preprosthetic Surgery*
-232. [Maxillary Tuberosity Reduction and Soft Tissue Surgery: Flabby Ridge, Denture Hyperplasia, Epulis Fissurata, Papillary Hyperplasia](#prepros_ch36_tuberosity_reduction_and_soft_tissue_surgery) - *Preprosthetic Surgery*
-233. [Frenectomy: Maxillary Labial and Lingual Frenum (Ankyloglossia), Techniques and Complications](#prepros_ch36_frenectomy_labial_and_lingual) - *Preprosthetic Surgery*
-234. [Ridge Extension: Vestibuloplasty of the Labial and Buccal Vestibule (Submucosal, Pocket Inlay, Kazanjian, Godwin, Clark, Obwegeser)](#prepros_ch36_vestibuloplasty_labial_buccal_techniques) - *Preprosthetic Surgery*
-235. [Lingual Vestibuloplasty (Floor of Mouth Lowering): Trauner, Caldwell and Obwegeser Techniques](#prepros_ch36_lingual_vestibuloplasty_floor_of_mouth_lowering) - *Preprosthetic Surgery*
-236. [Ridge Augmentation: Aims, Materials, Superior and Inferior Border, Interpositional, Onlay, Visor and Pedicled Osteotomy](#prepros_ch36_ridge_augmentation_mandibular_and_maxillary) - *Preprosthetic Surgery*
-237. [Sinus Lift, Augmentation with Orthognathic Surgery and Posterior Maxillary Segmental Osteotomy](#prepros_ch36_sinus_lift_orthognathic_augmentation_pmso) - *Preprosthetic Surgery*
-238. [Distraction Osteogenesis for Preprosthetic Purpose and Piezosurgical Ridge Splitting](#prepros_ch36_distraction_osteogenesis_and_ridge_split) - *Preprosthetic Surgery*
-239. [Mental Nerve Transposition and Repositioning of the Inferior Alveolar Nerve](#prepros_ch36_mental_nerve_and_inferior_alveolar_nerve_repositioning) - *Preprosthetic Surgery*
-240. [Cysts of the Jaws and Soft Tissues: Definition, Classification and Cells of Origin](#cyst_ch37_definition_and_classification_of_cysts) - *Cysts and Tumors*
-241. [Cyst Initiation, Enlargement Theories, Bone Resorption and Regression](#cyst_ch37_initiation_enlargement_bone_resorption_regression) - *Cysts and Tumors*
-242. [Primordial Cyst: Clinical, Radiographic and Histological Features, Recurrence and Bramley's Management](#cyst_ch37_primordial_cyst) - *Cysts and Tumors*
-243. [Dentigerous (Follicular) Cyst: Features, Radiographic Types, Treatment and Prognosis](#cyst_ch37_dentigerous_cyst) - *Cysts and Tumors*
-244. [Lateral Periodontal, Botryoid, Glandular Odontogenic and Gingival Cysts (Adult and Newborn)](#cyst_ch37_lateral_periodontal_botryoid_glandular_gingival_cysts) - *Cysts and Tumors*
-245. [Calcifying Odontogenic Cyst (Gorlin's Cyst): Classification, Ghost Cells and Treatment](#cyst_ch37_calcifying_odontogenic_gorlin_cyst) - *Cysts and Tumors*
-246. [Radicular Cyst, Residual Cyst, Paradental Cyst and Multiple Cysts](#cyst_ch37_radicular_residual_paradental_and_multiple_cysts) - *Cysts and Tumors*
-247. [Nonodontogenic Developmental Cysts: Median Mandibular, Median Palatal, Globulomaxillary, Nasopalatine, Nasolabial and Median Lingual](#cyst_ch37_fissural_nasopalatine_nasolabial_cysts) - *Cysts and Tumors*
-248. [Pseudocysts: Solitary (Traumatic) Bone Cyst and Stafne's Idiopathic Bone Cavity](#cyst_ch37_solitary_bone_cyst_and_stafne_cavity) - *Cysts and Tumors*
-249. [Aneurysmal Bone Cyst: Features, Histology and Treatment Options Including Embolization](#cyst_ch37_aneurysmal_bone_cyst) - *Cysts and Tumors*
-250. [Cysts of the Maxillary Antrum, Mucocele and Ranula](#cyst_ch37_antral_cysts_mucocele_and_ranula) - *Cysts and Tumors*
-251. [Developmental Soft Tissue Cysts: Dermoid, Epidermoid, Branchial, Thyroglossal, Cystic Hygroma, Parasitic and Heterotopic](#cyst_ch37_dermoid_branchial_thyroglossal_hygroma_parasitic) - *Cysts and Tumors*
-252. [Diagnosis of Cysts of the Jaws: Clinical Features, Vitality Tests, Radiography, Aspiration, Biopsy and Assessment](#cyst_ch37_diagnosis_aspiration_biopsy_assessment) - *Cysts and Tumors*
-253. [Marsupialization (Decompression): Principle, Indications, Partsch I, Partsch II (Waldron) and Opening into Nose or Antrum](#cyst_ch37_marsupialization_partsch_and_modifications) - *Cysts and Tumors*
-254. [Enucleation of Cysts: Packing, Primary Closure (Intraoral and Extraoral), Reconstruction, Complications and Follow Up](#cyst_ch37_enucleation_complications_follow_up) - *Cysts and Tumors*
-255. [Benign Jaw Tumors: Definitions and Classifications (Odontogenic and Nonodontogenic)](#cyst_ch38_definitions_classification) - *Cysts and Tumors*
-256. [Clinical Evaluation of a Jaw Lesion: History, Examination, Imaging and Biopsy](#cyst_ch38_evaluation_biopsy) - *Cysts and Tumors*
-257. [Principles of Surgical Management of Jaw Tumors, Resection Terminology and Enucleation](#cyst_ch38_surgical_principles_enucleation) - *Cysts and Tumors*
-258. [Marginal (En Bloc) Resection and Peripheral Osteotomy: Intraoral and Extraoral](#cyst_ch38_marginal_resection_peripheral_osteotomy) - *Cysts and Tumors*
-259. [Segmental Resection of the Mandible: Intraoral and Extraoral Approach, Disarticulation and Midline Resection](#cyst_ch38_segmental_resection_disarticulation) - *Cysts and Tumors*
-260. [Maxillectomy for Jaw Tumors: Weber-Fergusson Access, Bone Cuts, Obturator and Modifications](#cyst_ch38_maxillectomy) - *Cysts and Tumors*
-261. [Reconstruction after Jaw Resection: Need, Timing, Immediate and Delayed](#cyst_ch38_reconstruction_after_resection) - *Cysts and Tumors*
-262. [Ameloblastoma: Definition, Origin, Classification, Clinical and Radiological Features](#cyst_ch38_ameloblastoma_clinical_radiology) - *Cysts and Tumors*
-263. [Ameloblastoma: Histopathology and Variants](#cyst_ch38_ameloblastoma_histology_variants) - *Cysts and Tumors*
-264. [Ameloblastoma: Management, Margins, Maxillary Guidelines and Recurrence](#cyst_ch38_ameloblastoma_management) - *Cysts and Tumors*
-265. [Calcifying Epithelial Odontogenic (Pindborg), Squamous and Clear Cell Odontogenic Tumors](#cyst_ch38_ceot_squamous_clear_cell) - *Cysts and Tumors*
-266. [Ameloblastic Fibroma, Fibro-odontoma, Fibrodentinoma and Adenomatoid Odontogenic Tumor](#cyst_ch38_mixed_tumors_aot) - *Cysts and Tumors*
-267. [Odontoma: Compound and Complex Composite Odontoma](#cyst_ch38_odontoma) - *Cysts and Tumors*
-268. [Odontogenic Fibroma, Odontogenic Myxoma and Benign Cementoblastoma](#cyst_ch38_odontogenic_fibroma_myxoma_cementoblastoma) - *Cysts and Tumors*
-269. [Ossifying Fibroma and Juvenile Aggressive Ossifying Fibroma](#cyst_ch38_ossifying_fibroma) - *Cysts and Tumors*
-270. [Osteoma, Gardner Syndrome, Benign Osteoblastoma and Osteochondroma](#cyst_ch38_osteoma_osteoblastoma_osteochondroma) - *Cysts and Tumors*
-271. [Fibro-osseous Lesions and Fibrous Dysplasia of the Jaws](#cyst_ch38_fibrous_dysplasia) - *Cysts and Tumors*
-272. [Cemento-osseous Dysplasias: Periapical, Focal and Florid](#cyst_ch38_cemento_osseous_dysplasias) - *Cysts and Tumors*
-273. [Giant Cell Lesions of the Jaws: Cherubism and Central Giant Cell Granuloma](#cyst_ch38_cherubism_giant_cell_granuloma) - *Cysts and Tumors*
-274. [Keratocystic Odontogenic Tumor: History, Definition, Etiology, Clinical and Radiological Features](#cyst_ch38_kcot_features) - *Cysts and Tumors*
-275. [KCOT: Histopathology, Malignant Change, Recurrence, Genetics and Aspiration](#cyst_ch38_kcot_histology_recurrence) - *Cysts and Tumors*
-276. [KCOT: Treatment Modalities, Bramley's Plan, Carnoy's Solution and Recurrence Data](#cyst_ch38_kcot_treatment) - *Cysts and Tumors*
-277. [Basal Cell Nevus (Gorlin) Syndrome and Future Trends in KCOT](#cyst_ch38_basal_cell_nevus_syndrome) - *Cysts and Tumors*
-278. [Parotid Gland: Surgical Anatomy, Stensen's Duct and Facial Nerve Relations](#saliv_ch39_parotid_anatomy) - *Salivary Gland Disorders*
-279. [Submandibular, Sublingual and Minor Salivary Glands: Surgical Anatomy](#saliv_ch39_submandibular_sublingual_minor) - *Salivary Gland Disorders*
-280. [Salivary Physiology: Secretomotor Pathways, Composition and Functions of Saliva](#saliv_ch39_physiology_saliva) - *Salivary Gland Disorders*
-281. [Classification of Salivary Gland Diseases, Sialorrhea and Xerostomia](#saliv_ch39_classification_sialorrhea_xerostomia) - *Salivary Gland Disorders*
-282. [Sialolithiasis: Etiopathogenesis, Clinical Features, Investigations and Complications](#saliv_ch39_sialolithiasis) - *Salivary Gland Disorders*
-283. [Management of Sialolithiasis: Transoral Sialolithotomy, Lithotripsy and Sialoendoscopy](#saliv_ch39_stone_management) - *Salivary Gland Disorders*
-284. [Sialadenitis: Mumps, Acute Bacterial and Chronic Bacterial Infection](#saliv_ch39_sialadenitis_mumps_bacterial) - *Salivary Gland Disorders*
-285. [Mucocele and Ranula: Salivary Gland Cysts](#saliv_ch39_mucocele_ranula) - *Salivary Gland Disorders*
-286. [Salivary Gland Tumors: Distribution, Pleomorphic Adenoma and Warthin's Tumor](#saliv_ch39_benign_tumors) - *Salivary Gland Disorders*
-287. [Malignant Salivary Tumors and Necrotizing Sialometaplasia](#saliv_ch39_malignant_sialometaplasia) - *Salivary Gland Disorders*
-288. [Sialadenosis and Sjogren's Syndrome](#saliv_ch39_sialadenosis_sjogren) - *Salivary Gland Disorders*
-289. [Sialography: Indications, Contraindications, Technique and Interpretation](#saliv_ch39_sialography) - *Salivary Gland Disorders*
-290. [Salivary Imaging: Plain Films, Scintigraphy, CT, MRI and Ultrasound](#saliv_ch39_imaging_other) - *Salivary Gland Disorders*
-291. [Clinical Examination, Differential Diagnosis and Sialochemistry of Salivary Swellings](#saliv_ch39_examination_dd_sialochemistry) - *Salivary Gland Disorders*
-292. [Parotidectomy: Indications, Incisions, Facial Nerve Identification and Steps](#saliv_ch39_parotidectomy_facial_nerve) - *Salivary Gland Disorders*
-293. [Submandibular Gland Excision and Complications of Salivary Gland Surgery](#saliv_ch39_submandibular_excision_complications) - *Salivary Gland Disorders*
-294. [Orofacial Clefts: Definition, Incidence, Risk of Recurrence and Etiology](#cleft_ch40_incidence_etiology) - *Orofacial Clefts*
-295. [Embryology of the Face and Palate and the Theories of Cleft Formation](#cleft_ch40_embryology) - *Orofacial Clefts*
-296. [Classification of Cleft Lip and Palate, and Associated Syndromes](#cleft_ch40_classification_syndromes) - *Orofacial Clefts*
-297. [Problems of the Cleft Child: Deformity, Hearing, Teeth, Feeding and Speech](#cleft_ch40_problems_feeding_speech) - *Orofacial Clefts*
-298. [Management Protocol of the Cleft Patient: Team, Timing by Age and by Dentition](#cleft_ch40_management_protocol) - *Orofacial Clefts*
-299. [Presurgical Nasoalveolar Moulding (NAM)](#cleft_ch40_nam) - *Orofacial Clefts*
-300. [Alveolar Bone Grafting and Orthodontics in Cleft Lip and Palate](#cleft_ch40_alveolar_graft_orthodontics) - *Orofacial Clefts*
-301. [Unilateral Cleft Lip Repair: Millard's Rotation Advancement](#cleft_ch40_unilateral_lip_repair) - *Orofacial Clefts*
-302. [Bilateral Cleft Lip Repair and Columellar Lengthening](#cleft_ch40_bilateral_lip_repair) - *Orofacial Clefts*
-303. [Cleft Palate Repair: Functions of the Palate, Techniques and Postoperative Care](#cleft_ch40_palate_repair) - *Orofacial Clefts*
-304. [Maxillary Sinus: Anatomy, Blood and Nerve Supply, Growth, Physiology and Functions](#sinus_ch41_anatomy_physiology) - *Maxillary Sinus*
-305. [Applied Surgical Anatomy of the Maxillary Sinus](#sinus_ch41_applied_anatomy) - *Maxillary Sinus*
-306. [Clinical Examination and Radiology of the Maxillary Sinus](#sinus_ch41_examination_radiology) - *Maxillary Sinus*
-307. [Odontogenic Sinusitis: Etiology, Spread from Apical Abscess, Features and Management](#sinus_ch41_odontogenic_sinusitis) - *Maxillary Sinus*
-308. [Acute Maxillary Sinusitis: Signs, Symptoms, Investigations and Management](#sinus_ch41_acute_sinusitis) - *Maxillary Sinus*
-309. [Chronic Maxillary Sinusitis and Surgical Drainage of the Antrum](#sinus_ch41_chronic_sinusitis) - *Maxillary Sinus*
-310. [Oroantral Communication and Fistula: Definition and Etiology](#sinus_ch41_oaf_definition_etiology) - *Maxillary Sinus*
-311. [Oroantral Communication and Fistula: Symptoms, Signs, Confirmation and Sequelae](#sinus_ch41_oaf_clinical_features) - *Maxillary Sinus*
-312. [Management of Oroantral Communication and Fistula: Timing, Supportive and Temporary Measures](#sinus_ch41_oaf_management) - *Maxillary Sinus*
-313. [Buccal Advancement Flap (Rehrmann) and Intranasal Antrostomy](#sinus_ch41_buccal_flap) - *Maxillary Sinus*
-314. [Palatal Rotation Advancement Flap (Ashley) and Combined Flaps](#sinus_ch41_palatal_flap) - *Maxillary Sinus*
-315. [Caldwell-Luc Operation: Indications, Technique and Aftercare](#sinus_ch41_caldwell_luc) - *Maxillary Sinus*
-316. [Functional Endoscopic Sinus Surgery: History, Indications, Anand and Panje Types and Technique](#sinus_ch41_fess) - *Maxillary Sinus*
-317. [Etiology, Classification and Pathways of Odontogenic Infection: Abscess versus Cellulitis, Acute and Chronic Forms](#inf_ch42_etiology_classification_pathways_abscess_cellulitis) - *Orofacial Infections*
-318. [Microbiology of Odontogenic Infections and Antibiotic Therapy: Indications, Selection and Choice of Drug](#inf_ch42_microbiology_and_antibiotic_therapy_of_odontogenic_infection) - *Orofacial Infections*
-319. [Spread of Orofacial Infection: Routes, Lymph Nodes, Factors, Barriers and Anatomical Considerations](#inf_ch42_spread_of_orofacial_infection_lymph_nodes_barriers) - *Orofacial Infections*
-320. [Evaluation of the Patient with Orofacial Infection: History, Examination, Clinical Features and Imaging](#inf_ch42_evaluation_of_patient_with_orofacial_infection_imaging) - *Orofacial Infections*
-321. [Principles of Management of Acute Extensive Orofacial Infection: Airway, Admission, Drainage, Hilton's Method and Supportive Care](#inf_ch42_principles_of_management_incision_drainage_hiltons_method) - *Orofacial Infections*
-322. [Fascial Spaces of the Head and Neck: Organization of Cervical Fascia, Grodinsky and Holyoke Spaces and Classification of Spaces](#inf_ch42_fascial_spaces_cervical_fascia_classification) - *Orofacial Infections*
-323. [Primary Maxillary Spaces: Upper Lip, Canine Fossa, Palatal, Buccal and Infratemporal Space Infections](#inf_ch42_primary_maxillary_spaces_lip_canine_palatal_buccal_infratemporal) - *Orofacial Infections*
-324. [Primary Mandibular Spaces: Submental, Submandibular and Sublingual Space Infections](#inf_ch42_primary_mandibular_spaces_submental_submandibular_sublingual) - *Orofacial Infections*
-325. [Secondary Fascial Spaces: Temporal, Parotid, Masticatory and Submasseteric Space Infections](#inf_ch42_secondary_spaces_temporal_parotid_masticatory_submasseteric) - *Orofacial Infections*
-326. [Pterygomandibular, Lateral Pharyngeal, Retropharyngeal and Peritonsillar Spaces: Anatomy, Features and Drainage](#inf_ch42_pterygomandibular_lateral_pharyngeal_retropharyngeal_peritonsillar) - *Orofacial Infections*
-327. [Pericoronitis and Pericoronal Abscess: Definition, Etiology, Clinical Features and Spread](#inf_ch42_pericoronitis_pericoronal_abscess) - *Orofacial Infections*
-328. [Ludwig's Angina: Definition, Etiology, Pathology, Microbiology, Clinical Features, Spread and Fate](#inf_ch42_ludwigs_angina_definition_etiology_microbiology_clinical_features) - *Orofacial Infections*
-329. [Ludwig's Angina: Principles of Treatment, Airway Maintenance, Surgical Decompression, Antibiotics and Protocol](#inf_ch42_ludwigs_angina_principles_of_treatment_airway_drainage_antibiotics) - *Orofacial Infections*
-330. [Life-Threatening Complications: Carotid Sheath, Brain Abscess, Meningitis, Mediastinitis and Cavernous Sinus Thrombophlebitis](#inf_ch42_complications_carotid_sheath_brain_abscess_meningitis_mediastinitis_cavernous_sinus) - *Orofacial Infections*
-331. [Osteomyelitis of the Jaws: Definition, Predisposing Factors, Etiology, Pathogenesis, Blood Supply and Microbiology](#inf_ch43_osteomyelitis_definition_predisposing_pathogenesis_microbiology) - *Orofacial Infections*
-332. [Classification and Staging of Osteomyelitis: Hudson, Vibhagool and Cierny Systems](#inf_ch43_classification_and_staging_of_osteomyelitis) - *Orofacial Infections*
-333. [Acute Pyogenic Osteomyelitis: Microbiology, Etiology and Clinical Features](#inf_ch43_acute_pyogenic_osteomyelitis_etiology_clinical_features) - *Orofacial Infections*
-334. [Chronic Osteomyelitis: Clinical Features, Radiographic Findings and Imaging (CT, Radioisotope, PET)](#inf_ch43_chronic_osteomyelitis_radiographic_findings_and_imaging) - *Orofacial Infections*
-335. [Management of Osteomyelitis: Principles, Conservative Treatment, Antibiotic Regimens and Complications](#inf_ch43_diagnosis_conservative_management_antibiotic_regimens_complications) - *Orofacial Infections*
-336. [Hyperbaric Oxygen Therapy in Osteomyelitis and Osteoradionecrosis: Principle, Protocols, Contraindications and Complications](#inf_ch43_hyperbaric_oxygen_therapy_in_osteomyelitis_and_orn) - *Orofacial Infections*
-337. [Surgical Management of Osteomyelitis: Drainage, Debridement, Decortication, Sequestrectomy, Saucerization, Resection and Reconstruction](#inf_ch43_surgical_management_decortication_sequestrectomy_saucerization_resection) - *Orofacial Infections*
-338. [Infantile Osteomyelitis, Garre's Sclerosing Osteomyelitis and Chronic Sclerosing Osteomyelitis](#inf_ch43_infantile_garres_and_chronic_sclerosing_osteomyelitis) - *Orofacial Infections*
-339. [Actinomycotic Osteomyelitis of the Jaws: Definition, Types, Pathogenesis, Clinical Features, Diagnosis and Management](#inf_ch43_actinomycotic_osteomyelitis_of_the_jaws) - *Orofacial Infections*
-340. [Tuberculous Osteomyelitis of the Jaw Bones: Etiopathogenesis, Clinical Presentation and the Ten-Point Protocol](#inf_ch43_tuberculous_osteomyelitis_of_the_jaw_bones) - *Orofacial Infections*
-341. [Osteoradionecrosis of the Facial Bones: Radiation Effects, Definition, Incidence, Etiopathology, Clinical and Radiological Features](#inf_ch43_osteoradionecrosis_radiation_effects_definition_etiopathology_clinical_features) - *Orofacial Infections*
-342. [Osteoradionecrosis: Treatment, Marx Staging Protocol (Flowchart 43.1) and Prevention (Pre- and Postirradiation Dental Care)](#inf_ch43_osteoradionecrosis_treatment_staging_algorithm_and_prevention) - *Orofacial Infections*
-343. [Trigeminal Neuralgia: Definition, History, Etiology and Pathogenesis](#neuro_ch44_etiology) - *Facial Neuropathology*
-344. [Trigeminal Neuralgia: General and Clinical Characteristics](#neuro_ch44_clinical) - *Facial Neuropathology*
-345. [Diagnosis of Trigeminal Neuralgia: Criteria, Algorithm and Diagnostic Blocks](#neuro_ch44_diagnosis) - *Facial Neuropathology*
-346. [Medical Management of Trigeminal Neuralgia](#neuro_ch44_medical) - *Facial Neuropathology*
-347. [Surgical Treatment of Trigeminal Neuralgia: Peripheral Injections, Neurectomy, Cryotherapy and Radiofrequency](#neuro_ch44_peripheral) - *Facial Neuropathology*
-348. [Gasserian Ganglion Procedures: Hartel's Points, Glycerol, Radiofrequency and Balloon Compression](#neuro_ch44_gasserian) - *Facial Neuropathology*
-349. [Intracranial Procedures: Microvascular Decompression, Root Section, Tractotomy and Gamma Knife](#neuro_ch44_intracranial) - *Facial Neuropathology*
-350. [Sensory Disturbances: Terminology, Etiology and Incidence of Trigeminal Nerve Injury](#neuro_ch45_terminology) - *Facial Neuropathology*
-351. [Classification of Nerve Injuries: Seddon and Sunderland](#neuro_ch45_classification) - *Facial Neuropathology*
-352. [Neuritis, Neuropathic Events and Traumatic Neuromas](#neuro_ch45_neuroma) - *Facial Neuropathology*
-353. [Evaluation of Trigeminal Nerve Injury and Clinical Neurosensory Testing](#neuro_ch45_evaluation) - *Facial Neuropathology*
-354. [Management of Nerve Injuries: Microneurosurgery, Grafts and Nerve Guidance](#neuro_ch45_management) - *Facial Neuropathology*
-355. [Facial Nerve: Roots, Course, Branches and Ganglia](#neuro_ch46_anatomy) - *Facial Neuropathology*
-356. [Facial Paralysis: Upper and Lower Motor Neuron Types, Signs and Associated Syndromes](#neuro_ch46_palsy_types) - *Facial Neuropathology*
-357. [Etiology of Facial Paralysis, Iatrogenic Injury and Local Anesthetic Palsy](#neuro_ch46_etiology) - *Facial Neuropathology*
-358. [Evaluation of Facial Nerve Function, House-Brackmann Grading and Prognosis](#neuro_ch46_evaluation) - *Facial Neuropathology*
-359. [Surgical Treatment of Facial Nerve Injury: Repair, Grafting, Reanimation and Masking](#neuro_ch46_surgery) - *Facial Neuropathology*
-360. [Bell's Palsy and Ramsay-Hunt Syndrome](#neuro_ch46_bells) - *Facial Neuropathology*
-361. [Premalignant Lesions and Conditions: Definitions, WHO Classification and Risk](#onc_ch47_classification) - *Premalignancy and Oral Cancer*
-362. [Leukoplakia: Definition, Etiology, Clinical Types and Histopathology](#onc_ch47_leukoplakia) - *Premalignancy and Oral Cancer*
-363. [Management of Leukoplakia: Medical Therapy and Surgical Removal](#onc_ch47_leukoplakia_mx) - *Premalignancy and Oral Cancer*
-364. [Erythroplakia](#onc_ch47_erythroplakia) - *Premalignancy and Oral Cancer*
-365. [Oral Submucous Fibrosis: Etiopathogenesis and Clinical Features](#onc_ch47_osmf) - *Premalignancy and Oral Cancer*
-366. [Oral Submucous Fibrosis: Clinical and Histological Classifications](#onc_ch47_osmf_staging) - *Premalignancy and Oral Cancer*
-367. [Management of Oral Submucous Fibrosis](#onc_ch47_osmf_management) - *Premalignancy and Oral Cancer*
-368. [Oral Lichen Planus, Grinspan's Syndrome and Lichenoid Reaction](#onc_ch47_lichen_planus) - *Premalignancy and Oral Cancer*
-369. [Oral Cancer: Incidence, Anatomical Subsites and Etiology](#onc_ch48_etiology) - *Premalignancy and Oral Cancer*
-370. [Oral Cancer: Routes of Spread, Clinical Features and Biopsy](#onc_ch48_spread) - *Premalignancy and Oral Cancer*
-371. [Imaging, FNAC and TNM Staging of Oral Cancer](#onc_ch48_staging) - *Premalignancy and Oral Cancer*
-372. [Management of Oral Cancer: Principles, Early Stage, Radiotherapy and Brachytherapy](#onc_ch48_early) - *Premalignancy and Oral Cancer*
-373. [Surgical Resection: Margins, Approaches, Mandibulectomy and Composite Resection](#onc_ch48_resection) - *Premalignancy and Oral Cancer*
-374. [Reconstruction After Oral Cancer Surgery](#onc_ch48_reconstruction) - *Premalignancy and Oral Cancer*
-375. [Neck Lymph Nodes: Examination, Levels and Management](#onc_ch48_neck) - *Premalignancy and Oral Cancer*
-376. [Neck Dissection: Classification and Skin Incisions](#onc_ch48_neck_dissection) - *Premalignancy and Oral Cancer*
-377. [Adjuvant Therapy, Survival and the Role of the Dental Practitioner](#onc_ch48_adjuvant) - *Premalignancy and Oral Cancer*
-378. [Dental Implants: History, Definitions and Osseointegration](#impl_ch49_osseointegration) - *Implants*
-379. [Implant Rationale and Classification by Placement and Bone Volume](#impl_ch49_classification) - *Implants*
-380. [Bone Density, Prosthetic Options and Loading Protocols](#impl_ch49_density) - *Implants*
-381. [Implant Materials and Titanium Surfaces](#impl_ch49_materials) - *Implants*
-382. [Advantages of Implants and Parts of an Implant System](#impl_ch49_parts) - *Implants*
-383. [Patient Selection, Contraindications and Clinical Examination](#impl_ch49_selection) - *Implants*
-384. [Radiographic Assessment and Treatment Sequence in Implant Dentistry](#impl_ch49_imaging) - *Implants*
-385. [Armamentarium, Surgical Principles, Thermal Injury and Primary Stability](#impl_ch49_principles) - *Implants*
-386. [Surgical Guides, Preoperative Care, Anesthesia, Incisions and Flap Designs](#impl_ch49_flaps) - *Implants*
-387. [Drilling, Insertion, Postoperative Care, Second Stage and Impressions](#impl_ch49_placement) - *Implants*
-388. [Surgical Complications of Implant Therapy](#impl_ch49_complications) - *Implants*
-389. [Peri-implantitis, Explantation, Prosthetic Complications and Maintenance](#impl_ch49_periimplantitis) - *Implants*
-390. [Hemorrhage: Definition, Types and Steps of Hemostasis](#emerg_ch50_types_hemostasis) - *Medical Emergencies*
-391. [Coagulation Factors and the Coagulation Cascade](#emerg_ch50_coagulation) - *Medical Emergencies*
-392. [Evaluation of the Bleeding Patient and Screening Tests (BT, Platelets, PT, PTT)](#emerg_ch50_evaluation) - *Medical Emergencies*
-393. [Local Hemostasis: Mechanical and Thermal Methods](#emerg_ch50_local_mechanical) - *Medical Emergencies*
-394. [Chemical Local Hemostatics and Systemic Agents (Blood Products)](#emerg_ch50_agents) - *Medical Emergencies*
-395. [Control of Hemorrhage from Major Arteries and Arterial Ligation](#emerg_ch50_arteries) - *Medical Emergencies*
-396. [Hemophilia A and B: Severity, Factor Replacement and Dental Management](#emerg_ch50_hemophilia) - *Medical Emergencies*
-397. [Von Willebrand Disease and Acquired Coagulation Disorders (Vitamin K, Liver)](#emerg_ch50_vwd_acquired) - *Medical Emergencies*
-398. [Management of the Patient on Oral Anticoagulants and Antiplatelet Drugs; INR](#emerg_ch50_anticoagulants) - *Medical Emergencies*
-399. [Shock: Definition, Classification, Hypovolemic Shock and Its Management](#emerg_ch50_shock) - *Medical Emergencies*
-400. [Cardiogenic, Septic and Neurogenic Shock (Vasovagal Syncope)](#emerg_ch50_shock_other) - *Medical Emergencies*
-401. [Medical Emergencies in the Dental Clinic: Definition, Patient at Risk and Preparedness](#emerg_ch51_preparedness) - *Medical Emergencies*
-402. [Emergency Drug Kit: Essential and Optional Drugs with Doses](#emerg_ch51_drug_kit) - *Medical Emergencies*
-403. [Emergency Instruments and Equipment: AED, Oxygen, Airway Devices and Monitors](#emerg_ch51_equipment) - *Medical Emergencies*
-404. [Emergency Drugs I: Adrenaline, Oxygen, Diazepam, Salbutamol, Saline, Atropine, Antihistamine, Nitroglycerin, Hydrocortisone](#emerg_ch51_drugs_first) - *Medical Emergencies*
-405. [Emergency Drugs II: Dextrose, Esmolol, Ephedrine, Glucagon, Naloxone, Flumazenil, Aspirin, Ammonia](#emerg_ch51_drugs_second) - *Medical Emergencies*
-406. [Basic Life Support and the Automatic External Defibrillator in the Dental Clinic](#emerg_ch51_bls) - *Medical Emergencies*
-407. [Vasovagal Syncope and Hyperventilation](#emerg_ch51_syncope) - *Medical Emergencies*
-408. [Asthma and Bronchospasm; Allergic Reaction and Anaphylaxis](#emerg_ch51_asthma_anaphylaxis) - *Medical Emergencies*
-409. [Hypoglycemia and Hyperglycemia in the Dental Clinic](#emerg_ch51_glycemic) - *Medical Emergencies*
-410. [Angina Pectoris and Acute Myocardial Infarction](#emerg_ch51_chest_pain) - *Medical Emergencies*
-411. [Seizures and Drug Overdose Reactions (Lidocaine, Opioid, Benzodiazepine)](#emerg_ch51_seizure_overdose) - *Medical Emergencies*
-412. [Choking, Foreign Body Aspiration and Cricothyrotomy](#emerg_ch51_foreign_body) - *Medical Emergencies*
-413. [Hypotension and Hypertension in the Dental Chair](#emerg_ch51_bp) - *Medical Emergencies*
-414. [Cerebrovascular Accident and Transient Ischemic Attack](#emerg_ch51_stroke) - *Medical Emergencies*
-415. [Cardiac Arrest and CPR: Definition, Pathophysiology, Causes and Diagnosis](#emerg_ch52_arrest) - *Medical Emergencies*
-416. [Basic Life Support: Airway Management and Foreign Body Obstruction](#emerg_ch52_airway) - *Medical Emergencies*
-417. [Basic Life Support: Breathing and Expired Air Resuscitation](#emerg_ch52_breathing) - *Medical Emergencies*
-418. [Basic Life Support: Circulation Check and External Cardiac Compression](#emerg_ch52_compression) - *Medical Emergencies*
-419. [Advanced Cardiac Life Support: Surveys and Drug Therapy](#emerg_ch52_acls) - *Medical Emergencies*
-420. [Other CPR Drugs, Post-Arrest Complications and Outcome of Resuscitation](#emerg_ch52_outcome) - *Medical Emergencies*
-421. [Advances in Imaging: Digital Radiography, CT, MRI, PET and PET/CT](#adv_ch53_imaging) - *Recent Advances*
-422. [3D Surface Imaging, Rapid Prototyping, Stereolithography, Surgical Guides and Custom Implants](#adv_ch53_models_guides) - *Recent Advances*
-423. [Intraoperative Navigation and Robotic Surgery](#adv_ch53_navigation_robotics) - *Recent Advances*
-424. [Minimally Invasive Surgery and Endoscopy in the Maxillofacial Region](#adv_ch53_endoscopy) - *Recent Advances*
-425. [Tissue Engineering and Regeneration: BMP, Stem Cells and Scaffolds](#adv_ch53_tissue_engineering) - *Recent Advances*
-426. [Advances in Local Anesthesia: Articaine, Phentolamine Reversal and Delivery Devices](#adv_ch53_local_anesthesia) - *Recent Advances*
-427. [Advances in TMJ Surgery: Arthroscopy, One Point Arthroscopy and Buccal Pad of Fat](#adv_ch53_tmj) - *Recent Advances*
-428. [Trauma Advances I: IMF Screws, Rapid IMF, Resorbable Plates and SonicWeld](#adv_ch53_fixation_resorbable) - *Recent Advances*
-429. [Trauma Advances II: Self-drilling Screws, Locking, 3D and Condylar Plates, Porous Polyethylene](#adv_ch53_fixation_plates) - *Recent Advances*
-430. [Advances in Topical Hemostatic Agents and Tissue Sealants](#adv_ch53_hemostats) - *Recent Advances*
-431. [Atraumatic Extraction: Luxators, Periotomes, Piezotome, Easy X-TRAC and Physics Forceps](#adv_ch53_atraumatic) - *Recent Advances*
-432. [Ultrasonic and Plasma Tissue Dissection; Hydrogen Peroxide Gas Plasma Sterilization](#adv_ch53_dissection_sterilization) - *Recent Advances*
-433. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+152. [Tracheal Intubation: Definition, Purpose and Indications](#ga_ch17_overview) - *General Anesthesia and Sedation*
+153. [Airway Assessment and Armamentarium for Intubation](#ga_ch17_armamentarium) - *General Anesthesia and Sedation*
+154. [Induction, Position and Orotracheal or Nasotracheal Intubation](#ga_ch17_procedure) - *General Anesthesia and Sedation*
+155. [Submental Oroendotracheal Intubation](#ga_ch17_submental) - *General Anesthesia and Sedation*
+156. [Retromolar Intubation](#ga_ch17_retromolar) - *General Anesthesia and Sedation*
+157. [Awake Intubation, Sedation and Airway Preparation](#ga_ch17_awake) - *General Anesthesia and Sedation*
+158. [Blind Nasal, Retrograde and Fiberoptic Intubation](#ga_ch17_blind_fiberoptic) - *General Anesthesia and Sedation*
+159. [Trauma and Graded Complications of Laryngoscopy and Intubation](#ga_ch17_injuries) - *General Anesthesia and Sedation*
+160. [Complications by Phase: Tube Position, Extubation and Recovery](#ga_ch17_timing) - *General Anesthesia and Sedation*
+161. [Exodontia: Definitions, Techniques of Extraction, Indications & Contraindications](#exo_ch18_techniques_indications_contraindications) - *Exodontia and Minor Oral Surgery*
+162. [Extraction Forceps, Elevators & Mechanical Principles (Lever, Wedge, Wheel and Axle)](#exo_ch18_forceps_elevators_mechanical_principles) - *Exodontia and Minor Oral Surgery*
+163. [Intra-alveolar (Simple) Extraction: Preparation, Positions & Step-by-Step Procedure](#exo_ch18_simple_extraction_procedure) - *Exodontia and Minor Oral Surgery*
+164. [Complications of Tooth Extraction & Post-Extraction Care (with Appendix 1 Management)](#exo_ch18_complications_post_extraction_care) - *Exodontia and Minor Oral Surgery*
+165. [Minor Oral Surgery: Purpose, Principles, Surgical Diagnosis & Basic Necessities](#exo_ch19_principles_surgical_diagnosis_necessities) - *Exodontia and Minor Oral Surgery*
+166. [Transalveolar (Open) Extraction: Indications, Pre-extraction Assessment, Multiple Extractions & Postage Stamp Technique](#exo_ch19_transalveolar_extraction_assessment_postage_stamp) - *Exodontia and Minor Oral Surgery*
+167. [Incisions and Flap Design in Oral Surgery](#exo_ch19_incisions_flap_design) - *Exodontia and Minor Oral Surgery*
+168. [Tissue Handling, Hemostasis, Dead Space, Decontamination & Debridement](#exo_ch19_tissue_handling_hemostasis_dead_space_debridement) - *Exodontia and Minor Oral Surgery*
+169. [Impacted Teeth: Definitions, Terminology, Etiology & Theories of Impaction](#exo_ch20_impaction_definitions_etiology) - *Exodontia and Minor Oral Surgery*
+170. [Supernumerary Teeth & Frequency of Impacted Teeth](#exo_ch20_supernumerary_teeth_frequency) - *Exodontia and Minor Oral Surgery*
+171. [Indications for Removal of Impacted Third Molars, Pericoronitis & Risk-Benefit](#exo_ch20_indications_pericoronitis_risk_benefit) - *Exodontia and Minor Oral Surgery*
+172. [Classification of Impacted Teeth: AAOMS, Winter, Pell and Gregory, Quek, Maxillary Third Molar & Canine Classes](#exo_ch20_classification_impacted_teeth) - *Exodontia and Minor Oral Surgery*
+173. [Radiological Examination, Factors of Surgical Difficulty & Difficulty Indices](#exo_ch20_radiology_difficulty_indices) - *Exodontia and Minor Oral Surgery*
+174. [Surgical Removal of Impacted Teeth: Isolation, Anesthesia, Flaps, Bone Removal, Sectioning & Closure](#exo_ch20_surgical_removal_technique) - *Exodontia and Minor Oral Surgery*
+175. [Germectomy, Coronectomy & Complications of Impacted Tooth Surgery](#exo_ch20_germectomy_coronectomy_complications) - *Exodontia and Minor Oral Surgery*
+176. [Surgical Endodontics: Definition, Objectives, Indications & Contraindications](#exo_ch21_surgical_endodontics_indications_contraindications) - *Exodontia and Minor Oral Surgery*
+177. [Apicoectomy: Procedures, Flaps, Steps, Retropreparation, Retrograde Filling & Complications](#exo_ch21_apicoectomy_technique_retrograde_filling) - *Exodontia and Minor Oral Surgery*
+178. [Anatomy of the Temporomandibular Joint: Bony Components, Capsule, Ligaments and Articular Disk](#tmj_ch22_anatomy_capsule_ligaments_disk) - *Temporomandibular Joint*
+179. [TMJ: Blood Supply, Nerve Supply, Movements and Distinctive Features](#tmj_ch22_nerve_supply_movements_features) - *Temporomandibular Joint*
+180. [Classification of Temporomandibular Joint Disorders and Trismus](#tmj_ch22_disorders_classification_trismus) - *Temporomandibular Joint*
+181. [Dislocation of the TMJ: Classification, Acute Dislocation, Reduction and Long-standing Dislocation](#tmj_ch22_acute_and_long_standing_dislocation) - *Temporomandibular Joint*
+182. [Chronic Recurrent (Habitual) Dislocation of the TMJ: Etiology, Management and Eminectomy](#tmj_ch22_recurrent_dislocation_and_eminectomy) - *Temporomandibular Joint*
+183. [Surgical Approaches to the Temporomandibular Joint and Mandibular Condyle](#tmj_ch22_surgical_approaches) - *Temporomandibular Joint*
+184. [TMJ Ankylosis: Definition, Classification, Etiopathology and Pathogenesis](#tmj_ch23_definition_classification_etiology) - *Temporomandibular Joint*
+185. [TMJ Ankylosis: Clinical Features, Radiology, Sawhney and CT Grading, and Sequelae](#tmj_ch23_clinical_features_diagnosis_grading) - *Temporomandibular Joint*
+186. [Management of TMJ Ankylosis: Condylectomy, Gap Arthroplasty and Interpositional Arthroplasty](#tmj_ch23_condylectomy_gap_interpositional_arthroplasty) - *Temporomandibular Joint*
+187. [Kaban's Protocol, Temporalis Myofascial Flap and Costochondral Graft Reconstruction](#tmj_ch23_kaban_protocol_temporalis_costochondral) - *Temporomandibular Joint*
+188. [Complications of Ankylosis Surgery, Frey's Syndrome and Reankylosis](#tmj_ch23_complications_frey_syndrome_recurrence) - *Temporomandibular Joint*
+189. [Myofascial Pain Dysfunction Syndrome: Definition, History, Trigger Points and Etiopathogenesis](#tmj_ch24_mpds_definition_etiology) - *Temporomandibular Joint*
+190. [MPDS: Symptoms, History Taking and Physical Examination of the Masticatory System](#tmj_ch24_symptoms_history_examination) - *Temporomandibular Joint*
+191. [MPDS and TMJ Disorders: Radiographs, Advanced Imaging and Psychological Evaluation](#tmj_ch24_imaging_psychological_evaluation) - *Temporomandibular Joint*
+192. [Internal Derangement of the TMJ: Disk Displacement with and without Reduction](#tmj_ch24_internal_derangement) - *Temporomandibular Joint*
+193. [Management of MPDS: Objectives, Diagnostic Blocks, Medication, Physiotherapy and Stress Control](#tmj_ch24_management_medical_physiotherapy) - *Temporomandibular Joint*
+194. [TMJ Intra-articular Injection, Occlusal Splints and Arthrocentesis](#tmj_ch24_injections_splints_arthrocentesis) - *Temporomandibular Joint*
+195. [TMJ Arthroscopy and Surgical Treatment of Temporomandibular Joint Dysfunction](#tmj_ch24_arthroscopy_surgical_treatment) - *Temporomandibular Joint*
+196. [General Care of the Injured Patient and Basic Principles: Priorities, Bleeding Control and Circulation](#trauma_ch29_general_care_principles_abc) - *Maxillofacial Trauma*
+197. [Airway Maintenance in Maxillofacial Trauma: Causes of Obstruction, Nonsurgical Measures and Tracheostomy](#trauma_ch29_airway_maintenance_tracheostomy) - *Maxillofacial Trauma*
+198. [Soft Tissue Injuries of the Face: Wound Management, Types of Wounds, Gunshot Injuries and Supportive Therapy](#trauma_ch29_soft_tissue_injuries_wound_management) - *Maxillofacial Trauma*
+199. [Maxillofacial Skeletal Injuries: Etiology, Preliminary Examination and History Taking](#trauma_ch30_etiology_preliminary_examination_history) - *Maxillofacial Trauma*
+200. [Local Clinical Examination of Maxillofacial Injuries: Extraoral, Intraoral, CSF Leak and Radiological Examination](#trauma_ch30_clinical_examination_radiology) - *Maxillofacial Trauma*
+201. [Fractures of the Jaw Bones: Signs and Symptoms, Principles of Treatment, Reduction (Closed and Open) and Immobilization](#trauma_ch30_fracture_signs_principles_of_treatment) - *Maxillofacial Trauma*
+202. [Intermaxillary Fixation: Dental Wiring Techniques (Essig, Gilmer, Risdon, Ivy, Stout) and Erich Arch Bars](#trauma_ch30_dental_wiring_arch_bars) - *Maxillofacial Trauma*
+203. [Splints for Jaw Fractures: Lateral Compression Splint, Gunning Splint, Peralveolar and Circumferential Wiring, Cast Metal Splint](#trauma_ch30_splints_peralveolar_circumferential_wiring) - *Maxillofacial Trauma*
+204. [Methods of Fixation: External Fixation (Head Cap, Halo), Internal Suspension, Transosseous Wiring, Antral Pack and Balloon](#trauma_ch30_methods_of_fixation_external_internal_suspension) - *Maxillofacial Trauma*
+205. [Bone Plate Osteosynthesis: Compression (AO) Plates, Champy Miniplates, Ideal Osteosynthesis Lines and Complications](#trauma_ch30_bone_plate_osteosynthesis_miniplates) - *Maxillofacial Trauma*
+206. [Applied and Surgical Anatomy of the Middle Third of the Face: Boundaries, Pillars, Nerves, Vessels and Orbit](#trauma_ch31_midface_applied_surgical_anatomy) - *Maxillofacial Trauma*
+207. [Classification of Midfacial Fractures: LeFort, Erich, Rowe and Williams, Marciani Modification and Dentoalveolar Fractures](#trauma_ch31_classification_of_midface_fractures) - *Maxillofacial Trauma*
+208. [LeFort I, II and III Fractures and Midline Separation of the Maxilla: Fracture Lines and Clinical Signs](#trauma_ch31_lefort_fractures_signs) - *Maxillofacial Trauma*
+209. [Fractures of the Zygomatic Complex: Applied Anatomy, Displacement, Classifications (Rowe, Manson, Zing, Ogata) and Signs](#trauma_ch31_zygomatic_complex_fractures) - *Maxillofacial Trauma*
+210. [Diplopia in Midface and Zygomatic Fractures: Types, Causes, Ocular Level, Forced Duction Test and Hess Chart](#trauma_ch31_diplopia_forced_duction_hess) - *Maxillofacial Trauma*
+211. [Enophthalmos, Blindness and Retrobulbar Hemorrhage in Midface Fractures](#trauma_ch31_enophthalmos_blindness_retrobulbar_hemorrhage) - *Maxillofacial Trauma*
+212. [Principles of Treatment of Midfacial Fractures and Methods of Reduction: Manual, Disimpaction Forceps and Elastic Traction](#trauma_ch32_principles_methods_of_reduction_midface) - *Maxillofacial Trauma*
+213. [Conservative and Open Treatment of Midface Fractures: Fixation by LeFort Type, Incisions and Manson's Energy Table](#trauma_ch32_conservative_open_treatment_midface) - *Maxillofacial Trauma*
+214. [Fracture of the Floor of the Orbit (Blow-out Fracture): Mechanism, Diagnosis and Treatment](#trauma_ch32_blowout_orbital_floor_fracture) - *Maxillofacial Trauma*
+215. [Treatment of Zygomatic Complex Fractures: Approaches (Gillies, Keen), Fixation Sites, Orbital Floor and Rim, Coronoid and Malunion](#trauma_ch32_zygomatic_fracture_treatment_approaches) - *Maxillofacial Trauma*
+216. [Fractures of the Nasal Bones: Types, Diagnosis, Closed Reduction (Walsham's and Asche's Forceps), Packing and Splints](#trauma_ch32_nasal_bone_fractures_treatment) - *Maxillofacial Trauma*
+217. [Applied Surgical Anatomy of the Mandible: Structure, Trajectories, Areas of Weakness, Blood Supply and Nerve Supply](#trauma_ch33_applied_anatomy_mandible) - *Maxillofacial Trauma*
+218. [Muscle Action and Displacement of Mandibular Fractures: Symphysis, Canine, Body and Edentulous Mandible](#trauma_ch33_muscle_action_displacement_mandibular_fractures) - *Maxillofacial Trauma*
+219. [Mandibular Fractures: Incidence, Etiology, Kruger's General Classification and Anatomical Classifications](#trauma_ch33_incidence_etiology_kruger_anatomical_classification) - *Maxillofacial Trauma*
+220. [Favorable and Unfavorable Fractures, Kazanjian and Converse Classification, AO (FLOSA) Classification and Grades of Severity](#trauma_ch33_favorability_kazanjian_ao_classification) - *Maxillofacial Trauma*
+221. [Mandibular Fractures in Children: Incidence, Conservative Therapy, Splints and Open Reduction](#trauma_ch34_mandibular_fractures_in_children) - *Maxillofacial Trauma*
+222. [Closed Reduction of Adult Mandibular Fractures and Indications for Open Reduction](#trauma_ch34_closed_reduction_and_open_reduction_indications) - *Maxillofacial Trauma*
+223. [Surgical Approaches to the Mandible: Intraoral Symphysis and Body Approaches and Risdon's Extraoral Incision](#trauma_ch34_surgical_approaches_to_the_mandible) - *Maxillofacial Trauma*
+224. [Transosseous Wiring: Upper Border and Lower Border Techniques and Detached Bone Fragments](#trauma_ch34_transosseous_wiring_upper_and_lower_border) - *Maxillofacial Trauma*
+225. [Teeth in the Line of Fracture: Old and Present Concepts, Management and Absolute Indications for Removal](#trauma_ch34_teeth_in_the_line_of_fracture) - *Maxillofacial Trauma*
+226. [Bone Plating in Mandibular Fractures: Noncompression Miniplate Osteosynthesis, Specifications, Technique and Complications](#trauma_ch34_bone_plating_miniplate_osteosynthesis) - *Maxillofacial Trauma*
+227. [Compression Plates (DCP and Eccentric DCP) and Reconstruction Plates in Mandibular Fractures](#trauma_ch34_compression_and_reconstruction_plates) - *Maxillofacial Trauma*
+228. [Mandibular Fractures with Multiple Facial Fractures and Fractures of the Edentulous Mandible](#trauma_ch34_multiple_facial_fractures_and_edentulous_mandible) - *Maxillofacial Trauma*
+229. [Complications of Mandibular Fracture Management: Early Complications, Malunion, Delayed Union and Nonunion](#trauma_ch34_complications_of_mandibular_fracture_management) - *Maxillofacial Trauma*
+230. [Incidence and Classification of Condylar Fractures: Unilateral or Bilateral, Rowe and Killey, MacLennan and Wassmund](#trauma_ch35_incidence_and_classification_of_condylar_fractures) - *Maxillofacial Trauma*
+231. [Comprehensive and Other Classifications of Condylar Fractures: Lindhal, Thoma, and Spiessel and Schroll](#trauma_ch35_lindhal_thoma_spiessel_classifications) - *Maxillofacial Trauma*
+232. [Etiology and Mechanism of Condylar Fractures](#trauma_ch35_etiology_and_mechanism_of_condylar_fractures) - *Maxillofacial Trauma*
+233. [Diagnostic Findings and Clinical Features of Condylar Fractures](#trauma_ch35_diagnostic_findings_of_condylar_fractures) - *Maxillofacial Trauma*
+234. [Nonsurgical Management of Condylar Fractures](#trauma_ch35_nonsurgical_management_of_condylar_fractures) - *Maxillofacial Trauma*
+235. [Surgical Correction of Condylar Fractures: Indications, Approaches and Fixation by Wiring or Miniplates](#trauma_ch35_surgical_correction_of_condylar_fractures) - *Maxillofacial Trauma*
+236. [Malunion (Dysarthrosis, Meta-arthrosis) and Pseudoarthrosis of the Mandibular Condyle](#trauma_ch35_malunion_dysarthrosis_meta_arthrosis_pseudoarthrosis) - *Maxillofacial Trauma*
+237. [Preprosthetic Surgery: Definition, Objectives, Ideal Denture Base, Examination and Treatment Planning](#prepros_ch36_definition_objectives_denture_base_examination) - *Preprosthetic Surgery*
+238. [Pathophysiology of Edentulous Bone Loss: Causes, Rate and Patterns of Residual Ridge Resorption](#prepros_ch36_edentulous_bone_loss_resorption_patterns) - *Preprosthetic Surgery*
+239. [Alveolectomy and Alveoloplasty: Simple, Intraseptal (Dean), Obwegeser Modification and Secondary](#prepros_ch36_alveolectomy_and_alveoloplasty) - *Preprosthetic Surgery*
+240. [Unfavorable Undercuts and Exostoses: Genial Tubercle, Mylohyoid Ridge, Palatal and Mandibular Tori](#prepros_ch36_genial_tubercle_mylohyoid_ridge_and_tori) - *Preprosthetic Surgery*
+241. [Maxillary Tuberosity Reduction and Soft Tissue Surgery: Flabby Ridge, Denture Hyperplasia, Epulis Fissurata, Papillary Hyperplasia](#prepros_ch36_tuberosity_reduction_and_soft_tissue_surgery) - *Preprosthetic Surgery*
+242. [Frenectomy: Maxillary Labial and Lingual Frenum (Ankyloglossia), Techniques and Complications](#prepros_ch36_frenectomy_labial_and_lingual) - *Preprosthetic Surgery*
+243. [Ridge Extension: Vestibuloplasty of the Labial and Buccal Vestibule (Submucosal, Pocket Inlay, Kazanjian, Godwin, Clark, Obwegeser)](#prepros_ch36_vestibuloplasty_labial_buccal_techniques) - *Preprosthetic Surgery*
+244. [Lingual Vestibuloplasty (Floor of Mouth Lowering): Trauner, Caldwell and Obwegeser Techniques](#prepros_ch36_lingual_vestibuloplasty_floor_of_mouth_lowering) - *Preprosthetic Surgery*
+245. [Ridge Augmentation: Aims, Materials, Superior and Inferior Border, Interpositional, Onlay, Visor and Pedicled Osteotomy](#prepros_ch36_ridge_augmentation_mandibular_and_maxillary) - *Preprosthetic Surgery*
+246. [Sinus Lift, Augmentation with Orthognathic Surgery and Posterior Maxillary Segmental Osteotomy](#prepros_ch36_sinus_lift_orthognathic_augmentation_pmso) - *Preprosthetic Surgery*
+247. [Distraction Osteogenesis for Preprosthetic Purpose and Piezosurgical Ridge Splitting](#prepros_ch36_distraction_osteogenesis_and_ridge_split) - *Preprosthetic Surgery*
+248. [Mental Nerve Transposition and Repositioning of the Inferior Alveolar Nerve](#prepros_ch36_mental_nerve_and_inferior_alveolar_nerve_repositioning) - *Preprosthetic Surgery*
+249. [Cysts of the Jaws and Soft Tissues: Definition, Classification and Cells of Origin](#cyst_ch37_definition_and_classification_of_cysts) - *Cysts and Tumors*
+250. [Cyst Initiation, Enlargement Theories, Bone Resorption and Regression](#cyst_ch37_initiation_enlargement_bone_resorption_regression) - *Cysts and Tumors*
+251. [Primordial Cyst: Clinical, Radiographic and Histological Features, Recurrence and Bramley's Management](#cyst_ch37_primordial_cyst) - *Cysts and Tumors*
+252. [Dentigerous (Follicular) Cyst: Features, Radiographic Types, Treatment and Prognosis](#cyst_ch37_dentigerous_cyst) - *Cysts and Tumors*
+253. [Lateral Periodontal, Botryoid, Glandular Odontogenic and Gingival Cysts (Adult and Newborn)](#cyst_ch37_lateral_periodontal_botryoid_glandular_gingival_cysts) - *Cysts and Tumors*
+254. [Calcifying Odontogenic Cyst (Gorlin's Cyst): Classification, Ghost Cells and Treatment](#cyst_ch37_calcifying_odontogenic_gorlin_cyst) - *Cysts and Tumors*
+255. [Radicular Cyst, Residual Cyst, Paradental Cyst and Multiple Cysts](#cyst_ch37_radicular_residual_paradental_and_multiple_cysts) - *Cysts and Tumors*
+256. [Nonodontogenic Developmental Cysts: Median Mandibular, Median Palatal, Globulomaxillary, Nasopalatine, Nasolabial and Median Lingual](#cyst_ch37_fissural_nasopalatine_nasolabial_cysts) - *Cysts and Tumors*
+257. [Pseudocysts: Solitary (Traumatic) Bone Cyst and Stafne's Idiopathic Bone Cavity](#cyst_ch37_solitary_bone_cyst_and_stafne_cavity) - *Cysts and Tumors*
+258. [Aneurysmal Bone Cyst: Features, Histology and Treatment Options Including Embolization](#cyst_ch37_aneurysmal_bone_cyst) - *Cysts and Tumors*
+259. [Cysts of the Maxillary Antrum, Mucocele and Ranula](#cyst_ch37_antral_cysts_mucocele_and_ranula) - *Cysts and Tumors*
+260. [Developmental Soft Tissue Cysts: Dermoid, Epidermoid, Branchial, Thyroglossal, Cystic Hygroma, Parasitic and Heterotopic](#cyst_ch37_dermoid_branchial_thyroglossal_hygroma_parasitic) - *Cysts and Tumors*
+261. [Diagnosis of Cysts of the Jaws: Clinical Features, Vitality Tests, Radiography, Aspiration, Biopsy and Assessment](#cyst_ch37_diagnosis_aspiration_biopsy_assessment) - *Cysts and Tumors*
+262. [Marsupialization (Decompression): Principle, Indications, Partsch I, Partsch II (Waldron) and Opening into Nose or Antrum](#cyst_ch37_marsupialization_partsch_and_modifications) - *Cysts and Tumors*
+263. [Enucleation of Cysts: Packing, Primary Closure (Intraoral and Extraoral), Reconstruction, Complications and Follow Up](#cyst_ch37_enucleation_complications_follow_up) - *Cysts and Tumors*
+264. [Benign Jaw Tumors: Definitions and Classifications (Odontogenic and Nonodontogenic)](#cyst_ch38_definitions_classification) - *Cysts and Tumors*
+265. [Clinical Evaluation of a Jaw Lesion: History, Examination, Imaging and Biopsy](#cyst_ch38_evaluation_biopsy) - *Cysts and Tumors*
+266. [Principles of Surgical Management of Jaw Tumors, Resection Terminology and Enucleation](#cyst_ch38_surgical_principles_enucleation) - *Cysts and Tumors*
+267. [Marginal (En Bloc) Resection and Peripheral Osteotomy: Intraoral and Extraoral](#cyst_ch38_marginal_resection_peripheral_osteotomy) - *Cysts and Tumors*
+268. [Segmental Resection of the Mandible: Intraoral and Extraoral Approach, Disarticulation and Midline Resection](#cyst_ch38_segmental_resection_disarticulation) - *Cysts and Tumors*
+269. [Maxillectomy for Jaw Tumors: Weber-Fergusson Access, Bone Cuts, Obturator and Modifications](#cyst_ch38_maxillectomy) - *Cysts and Tumors*
+270. [Reconstruction after Jaw Resection: Need, Timing, Immediate and Delayed](#cyst_ch38_reconstruction_after_resection) - *Cysts and Tumors*
+271. [Ameloblastoma: Definition, Origin, Classification, Clinical and Radiological Features](#cyst_ch38_ameloblastoma_clinical_radiology) - *Cysts and Tumors*
+272. [Ameloblastoma: Histopathology and Variants](#cyst_ch38_ameloblastoma_histology_variants) - *Cysts and Tumors*
+273. [Ameloblastoma: Management, Margins, Maxillary Guidelines and Recurrence](#cyst_ch38_ameloblastoma_management) - *Cysts and Tumors*
+274. [Calcifying Epithelial Odontogenic (Pindborg), Squamous and Clear Cell Odontogenic Tumors](#cyst_ch38_ceot_squamous_clear_cell) - *Cysts and Tumors*
+275. [Ameloblastic Fibroma, Fibro-odontoma, Fibrodentinoma and Adenomatoid Odontogenic Tumor](#cyst_ch38_mixed_tumors_aot) - *Cysts and Tumors*
+276. [Odontoma: Compound and Complex Composite Odontoma](#cyst_ch38_odontoma) - *Cysts and Tumors*
+277. [Odontogenic Fibroma, Odontogenic Myxoma and Benign Cementoblastoma](#cyst_ch38_odontogenic_fibroma_myxoma_cementoblastoma) - *Cysts and Tumors*
+278. [Ossifying Fibroma and Juvenile Aggressive Ossifying Fibroma](#cyst_ch38_ossifying_fibroma) - *Cysts and Tumors*
+279. [Osteoma, Gardner Syndrome, Benign Osteoblastoma and Osteochondroma](#cyst_ch38_osteoma_osteoblastoma_osteochondroma) - *Cysts and Tumors*
+280. [Fibro-osseous Lesions and Fibrous Dysplasia of the Jaws](#cyst_ch38_fibrous_dysplasia) - *Cysts and Tumors*
+281. [Cemento-osseous Dysplasias: Periapical, Focal and Florid](#cyst_ch38_cemento_osseous_dysplasias) - *Cysts and Tumors*
+282. [Giant Cell Lesions of the Jaws: Cherubism and Central Giant Cell Granuloma](#cyst_ch38_cherubism_giant_cell_granuloma) - *Cysts and Tumors*
+283. [Keratocystic Odontogenic Tumor: History, Definition, Etiology, Clinical and Radiological Features](#cyst_ch38_kcot_features) - *Cysts and Tumors*
+284. [KCOT: Histopathology, Malignant Change, Recurrence, Genetics and Aspiration](#cyst_ch38_kcot_histology_recurrence) - *Cysts and Tumors*
+285. [KCOT: Treatment Modalities, Bramley's Plan, Carnoy's Solution and Recurrence Data](#cyst_ch38_kcot_treatment) - *Cysts and Tumors*
+286. [Basal Cell Nevus (Gorlin) Syndrome and Future Trends in KCOT](#cyst_ch38_basal_cell_nevus_syndrome) - *Cysts and Tumors*
+287. [Parotid Gland: Surgical Anatomy, Stensen's Duct and Facial Nerve Relations](#saliv_ch39_parotid_anatomy) - *Salivary Gland Disorders*
+288. [Submandibular, Sublingual and Minor Salivary Glands: Surgical Anatomy](#saliv_ch39_submandibular_sublingual_minor) - *Salivary Gland Disorders*
+289. [Salivary Physiology: Secretomotor Pathways, Composition and Functions of Saliva](#saliv_ch39_physiology_saliva) - *Salivary Gland Disorders*
+290. [Classification of Salivary Gland Diseases, Sialorrhea and Xerostomia](#saliv_ch39_classification_sialorrhea_xerostomia) - *Salivary Gland Disorders*
+291. [Sialolithiasis: Etiopathogenesis, Clinical Features, Investigations and Complications](#saliv_ch39_sialolithiasis) - *Salivary Gland Disorders*
+292. [Management of Sialolithiasis: Transoral Sialolithotomy, Lithotripsy and Sialoendoscopy](#saliv_ch39_stone_management) - *Salivary Gland Disorders*
+293. [Sialadenitis: Mumps, Acute Bacterial and Chronic Bacterial Infection](#saliv_ch39_sialadenitis_mumps_bacterial) - *Salivary Gland Disorders*
+294. [Mucocele and Ranula: Salivary Gland Cysts](#saliv_ch39_mucocele_ranula) - *Salivary Gland Disorders*
+295. [Salivary Gland Tumors: Distribution, Pleomorphic Adenoma and Warthin's Tumor](#saliv_ch39_benign_tumors) - *Salivary Gland Disorders*
+296. [Malignant Salivary Tumors and Necrotizing Sialometaplasia](#saliv_ch39_malignant_sialometaplasia) - *Salivary Gland Disorders*
+297. [Sialadenosis and Sjogren's Syndrome](#saliv_ch39_sialadenosis_sjogren) - *Salivary Gland Disorders*
+298. [Sialography: Indications, Contraindications, Technique and Interpretation](#saliv_ch39_sialography) - *Salivary Gland Disorders*
+299. [Salivary Imaging: Plain Films, Scintigraphy, CT, MRI and Ultrasound](#saliv_ch39_imaging_other) - *Salivary Gland Disorders*
+300. [Clinical Examination, Differential Diagnosis and Sialochemistry of Salivary Swellings](#saliv_ch39_examination_dd_sialochemistry) - *Salivary Gland Disorders*
+301. [Parotidectomy: Indications, Incisions, Facial Nerve Identification and Steps](#saliv_ch39_parotidectomy_facial_nerve) - *Salivary Gland Disorders*
+302. [Submandibular Gland Excision and Complications of Salivary Gland Surgery](#saliv_ch39_submandibular_excision_complications) - *Salivary Gland Disorders*
+303. [Orofacial Clefts: Definition, Incidence, Risk of Recurrence and Etiology](#cleft_ch40_incidence_etiology) - *Orofacial Clefts*
+304. [Embryology of the Face and Palate and the Theories of Cleft Formation](#cleft_ch40_embryology) - *Orofacial Clefts*
+305. [Classification of Cleft Lip and Palate, and Associated Syndromes](#cleft_ch40_classification_syndromes) - *Orofacial Clefts*
+306. [Problems of the Cleft Child: Deformity, Hearing, Teeth, Feeding and Speech](#cleft_ch40_problems_feeding_speech) - *Orofacial Clefts*
+307. [Management Protocol of the Cleft Patient: Team, Timing by Age and by Dentition](#cleft_ch40_management_protocol) - *Orofacial Clefts*
+308. [Presurgical Nasoalveolar Moulding (NAM)](#cleft_ch40_nam) - *Orofacial Clefts*
+309. [Alveolar Bone Grafting and Orthodontics in Cleft Lip and Palate](#cleft_ch40_alveolar_graft_orthodontics) - *Orofacial Clefts*
+310. [Unilateral Cleft Lip Repair: Millard's Rotation Advancement](#cleft_ch40_unilateral_lip_repair) - *Orofacial Clefts*
+311. [Bilateral Cleft Lip Repair and Columellar Lengthening](#cleft_ch40_bilateral_lip_repair) - *Orofacial Clefts*
+312. [Cleft Palate Repair: Functions of the Palate, Techniques and Postoperative Care](#cleft_ch40_palate_repair) - *Orofacial Clefts*
+313. [Maxillary Sinus: Anatomy, Blood and Nerve Supply, Growth, Physiology and Functions](#sinus_ch41_anatomy_physiology) - *Maxillary Sinus*
+314. [Applied Surgical Anatomy of the Maxillary Sinus](#sinus_ch41_applied_anatomy) - *Maxillary Sinus*
+315. [Clinical Examination and Radiology of the Maxillary Sinus](#sinus_ch41_examination_radiology) - *Maxillary Sinus*
+316. [Odontogenic Sinusitis: Etiology, Spread from Apical Abscess, Features and Management](#sinus_ch41_odontogenic_sinusitis) - *Maxillary Sinus*
+317. [Acute Maxillary Sinusitis: Signs, Symptoms, Investigations and Management](#sinus_ch41_acute_sinusitis) - *Maxillary Sinus*
+318. [Chronic Maxillary Sinusitis and Surgical Drainage of the Antrum](#sinus_ch41_chronic_sinusitis) - *Maxillary Sinus*
+319. [Oroantral Communication and Fistula: Definition and Etiology](#sinus_ch41_oaf_definition_etiology) - *Maxillary Sinus*
+320. [Oroantral Communication and Fistula: Symptoms, Signs, Confirmation and Sequelae](#sinus_ch41_oaf_clinical_features) - *Maxillary Sinus*
+321. [Management of Oroantral Communication and Fistula: Timing, Supportive and Temporary Measures](#sinus_ch41_oaf_management) - *Maxillary Sinus*
+322. [Buccal Advancement Flap (Rehrmann) and Intranasal Antrostomy](#sinus_ch41_buccal_flap) - *Maxillary Sinus*
+323. [Palatal Rotation Advancement Flap (Ashley) and Combined Flaps](#sinus_ch41_palatal_flap) - *Maxillary Sinus*
+324. [Caldwell-Luc Operation: Indications, Technique and Aftercare](#sinus_ch41_caldwell_luc) - *Maxillary Sinus*
+325. [Functional Endoscopic Sinus Surgery: History, Indications, Anand and Panje Types and Technique](#sinus_ch41_fess) - *Maxillary Sinus*
+326. [Etiology, Classification and Pathways of Odontogenic Infection: Abscess versus Cellulitis, Acute and Chronic Forms](#inf_ch42_etiology_classification_pathways_abscess_cellulitis) - *Orofacial Infections*
+327. [Microbiology of Odontogenic Infections and Antibiotic Therapy: Indications, Selection and Choice of Drug](#inf_ch42_microbiology_and_antibiotic_therapy_of_odontogenic_infection) - *Orofacial Infections*
+328. [Spread of Orofacial Infection: Routes, Lymph Nodes, Factors, Barriers and Anatomical Considerations](#inf_ch42_spread_of_orofacial_infection_lymph_nodes_barriers) - *Orofacial Infections*
+329. [Evaluation of the Patient with Orofacial Infection: History, Examination, Clinical Features and Imaging](#inf_ch42_evaluation_of_patient_with_orofacial_infection_imaging) - *Orofacial Infections*
+330. [Principles of Management of Acute Extensive Orofacial Infection: Airway, Admission, Drainage, Hilton's Method and Supportive Care](#inf_ch42_principles_of_management_incision_drainage_hiltons_method) - *Orofacial Infections*
+331. [Fascial Spaces of the Head and Neck: Organization of Cervical Fascia, Grodinsky and Holyoke Spaces and Classification of Spaces](#inf_ch42_fascial_spaces_cervical_fascia_classification) - *Orofacial Infections*
+332. [Primary Maxillary Spaces: Upper Lip, Canine Fossa, Palatal, Buccal and Infratemporal Space Infections](#inf_ch42_primary_maxillary_spaces_lip_canine_palatal_buccal_infratemporal) - *Orofacial Infections*
+333. [Primary Mandibular Spaces: Submental, Submandibular and Sublingual Space Infections](#inf_ch42_primary_mandibular_spaces_submental_submandibular_sublingual) - *Orofacial Infections*
+334. [Secondary Fascial Spaces: Temporal, Parotid, Masticatory and Submasseteric Space Infections](#inf_ch42_secondary_spaces_temporal_parotid_masticatory_submasseteric) - *Orofacial Infections*
+335. [Pterygomandibular, Lateral Pharyngeal, Retropharyngeal and Peritonsillar Spaces: Anatomy, Features and Drainage](#inf_ch42_pterygomandibular_lateral_pharyngeal_retropharyngeal_peritonsillar) - *Orofacial Infections*
+336. [Pericoronitis and Pericoronal Abscess: Definition, Etiology, Clinical Features and Spread](#inf_ch42_pericoronitis_pericoronal_abscess) - *Orofacial Infections*
+337. [Ludwig's Angina: Definition, Etiology, Pathology, Microbiology, Clinical Features, Spread and Fate](#inf_ch42_ludwigs_angina_definition_etiology_microbiology_clinical_features) - *Orofacial Infections*
+338. [Ludwig's Angina: Principles of Treatment, Airway Maintenance, Surgical Decompression, Antibiotics and Protocol](#inf_ch42_ludwigs_angina_principles_of_treatment_airway_drainage_antibiotics) - *Orofacial Infections*
+339. [Life-Threatening Complications: Carotid Sheath, Brain Abscess, Meningitis, Mediastinitis and Cavernous Sinus Thrombophlebitis](#inf_ch42_complications_carotid_sheath_brain_abscess_meningitis_mediastinitis_cavernous_sinus) - *Orofacial Infections*
+340. [Osteomyelitis of the Jaws: Definition, Predisposing Factors, Etiology, Pathogenesis, Blood Supply and Microbiology](#inf_ch43_osteomyelitis_definition_predisposing_pathogenesis_microbiology) - *Orofacial Infections*
+341. [Classification and Staging of Osteomyelitis: Hudson, Vibhagool and Cierny Systems](#inf_ch43_classification_and_staging_of_osteomyelitis) - *Orofacial Infections*
+342. [Acute Pyogenic Osteomyelitis: Microbiology, Etiology and Clinical Features](#inf_ch43_acute_pyogenic_osteomyelitis_etiology_clinical_features) - *Orofacial Infections*
+343. [Chronic Osteomyelitis: Clinical Features, Radiographic Findings and Imaging (CT, Radioisotope, PET)](#inf_ch43_chronic_osteomyelitis_radiographic_findings_and_imaging) - *Orofacial Infections*
+344. [Management of Osteomyelitis: Principles, Conservative Treatment, Antibiotic Regimens and Complications](#inf_ch43_diagnosis_conservative_management_antibiotic_regimens_complications) - *Orofacial Infections*
+345. [Hyperbaric Oxygen Therapy in Osteomyelitis and Osteoradionecrosis: Principle, Protocols, Contraindications and Complications](#inf_ch43_hyperbaric_oxygen_therapy_in_osteomyelitis_and_orn) - *Orofacial Infections*
+346. [Surgical Management of Osteomyelitis: Drainage, Debridement, Decortication, Sequestrectomy, Saucerization, Resection and Reconstruction](#inf_ch43_surgical_management_decortication_sequestrectomy_saucerization_resection) - *Orofacial Infections*
+347. [Infantile Osteomyelitis, Garre's Sclerosing Osteomyelitis and Chronic Sclerosing Osteomyelitis](#inf_ch43_infantile_garres_and_chronic_sclerosing_osteomyelitis) - *Orofacial Infections*
+348. [Actinomycotic Osteomyelitis of the Jaws: Definition, Types, Pathogenesis, Clinical Features, Diagnosis and Management](#inf_ch43_actinomycotic_osteomyelitis_of_the_jaws) - *Orofacial Infections*
+349. [Tuberculous Osteomyelitis of the Jaw Bones: Etiopathogenesis, Clinical Presentation and the Ten-Point Protocol](#inf_ch43_tuberculous_osteomyelitis_of_the_jaw_bones) - *Orofacial Infections*
+350. [Osteoradionecrosis of the Facial Bones: Radiation Effects, Definition, Incidence, Etiopathology, Clinical and Radiological Features](#inf_ch43_osteoradionecrosis_radiation_effects_definition_etiopathology_clinical_features) - *Orofacial Infections*
+351. [Osteoradionecrosis: Treatment, Marx Staging Protocol (Flowchart 43.1) and Prevention (Pre- and Postirradiation Dental Care)](#inf_ch43_osteoradionecrosis_treatment_staging_algorithm_and_prevention) - *Orofacial Infections*
+352. [Trigeminal Neuralgia: Definition, History, Etiology and Pathogenesis](#neuro_ch44_etiology) - *Facial Neuropathology*
+353. [Trigeminal Neuralgia: General and Clinical Characteristics](#neuro_ch44_clinical) - *Facial Neuropathology*
+354. [Diagnosis of Trigeminal Neuralgia: Criteria, Algorithm and Diagnostic Blocks](#neuro_ch44_diagnosis) - *Facial Neuropathology*
+355. [Medical Management of Trigeminal Neuralgia](#neuro_ch44_medical) - *Facial Neuropathology*
+356. [Surgical Treatment of Trigeminal Neuralgia: Peripheral Injections, Neurectomy, Cryotherapy and Radiofrequency](#neuro_ch44_peripheral) - *Facial Neuropathology*
+357. [Gasserian Ganglion Procedures: Hartel's Points, Glycerol, Radiofrequency and Balloon Compression](#neuro_ch44_gasserian) - *Facial Neuropathology*
+358. [Intracranial Procedures: Microvascular Decompression, Root Section, Tractotomy and Gamma Knife](#neuro_ch44_intracranial) - *Facial Neuropathology*
+359. [Sensory Disturbances: Terminology, Etiology and Incidence of Trigeminal Nerve Injury](#neuro_ch45_terminology) - *Facial Neuropathology*
+360. [Classification of Nerve Injuries: Seddon and Sunderland](#neuro_ch45_classification) - *Facial Neuropathology*
+361. [Neuritis, Neuropathic Events and Traumatic Neuromas](#neuro_ch45_neuroma) - *Facial Neuropathology*
+362. [Evaluation of Trigeminal Nerve Injury and Clinical Neurosensory Testing](#neuro_ch45_evaluation) - *Facial Neuropathology*
+363. [Management of Nerve Injuries: Microneurosurgery, Grafts and Nerve Guidance](#neuro_ch45_management) - *Facial Neuropathology*
+364. [Facial Nerve: Roots, Course, Branches and Ganglia](#neuro_ch46_anatomy) - *Facial Neuropathology*
+365. [Facial Paralysis: Upper and Lower Motor Neuron Types, Signs and Associated Syndromes](#neuro_ch46_palsy_types) - *Facial Neuropathology*
+366. [Etiology of Facial Paralysis, Iatrogenic Injury and Local Anesthetic Palsy](#neuro_ch46_etiology) - *Facial Neuropathology*
+367. [Evaluation of Facial Nerve Function, House-Brackmann Grading and Prognosis](#neuro_ch46_evaluation) - *Facial Neuropathology*
+368. [Surgical Treatment of Facial Nerve Injury: Repair, Grafting, Reanimation and Masking](#neuro_ch46_surgery) - *Facial Neuropathology*
+369. [Bell's Palsy and Ramsay-Hunt Syndrome](#neuro_ch46_bells) - *Facial Neuropathology*
+370. [Premalignant Lesions and Conditions: Definitions, WHO Classification and Risk](#onc_ch47_classification) - *Premalignancy and Oral Cancer*
+371. [Leukoplakia: Definition, Etiology, Clinical Types and Histopathology](#onc_ch47_leukoplakia) - *Premalignancy and Oral Cancer*
+372. [Management of Leukoplakia: Medical Therapy and Surgical Removal](#onc_ch47_leukoplakia_mx) - *Premalignancy and Oral Cancer*
+373. [Erythroplakia](#onc_ch47_erythroplakia) - *Premalignancy and Oral Cancer*
+374. [Oral Submucous Fibrosis: Etiopathogenesis and Clinical Features](#onc_ch47_osmf) - *Premalignancy and Oral Cancer*
+375. [Oral Submucous Fibrosis: Clinical and Histological Classifications](#onc_ch47_osmf_staging) - *Premalignancy and Oral Cancer*
+376. [Management of Oral Submucous Fibrosis](#onc_ch47_osmf_management) - *Premalignancy and Oral Cancer*
+377. [Oral Lichen Planus, Grinspan's Syndrome and Lichenoid Reaction](#onc_ch47_lichen_planus) - *Premalignancy and Oral Cancer*
+378. [Oral Cancer: Incidence, Anatomical Subsites and Etiology](#onc_ch48_etiology) - *Premalignancy and Oral Cancer*
+379. [Oral Cancer: Routes of Spread, Clinical Features and Biopsy](#onc_ch48_spread) - *Premalignancy and Oral Cancer*
+380. [Imaging, FNAC and TNM Staging of Oral Cancer](#onc_ch48_staging) - *Premalignancy and Oral Cancer*
+381. [Management of Oral Cancer: Principles, Early Stage, Radiotherapy and Brachytherapy](#onc_ch48_early) - *Premalignancy and Oral Cancer*
+382. [Surgical Resection: Margins, Approaches, Mandibulectomy and Composite Resection](#onc_ch48_resection) - *Premalignancy and Oral Cancer*
+383. [Reconstruction After Oral Cancer Surgery](#onc_ch48_reconstruction) - *Premalignancy and Oral Cancer*
+384. [Neck Lymph Nodes: Examination, Levels and Management](#onc_ch48_neck) - *Premalignancy and Oral Cancer*
+385. [Neck Dissection: Classification and Skin Incisions](#onc_ch48_neck_dissection) - *Premalignancy and Oral Cancer*
+386. [Adjuvant Therapy, Survival and the Role of the Dental Practitioner](#onc_ch48_adjuvant) - *Premalignancy and Oral Cancer*
+387. [Dental Implants: History, Definitions and Osseointegration](#impl_ch49_osseointegration) - *Implants*
+388. [Implant Rationale and Classification by Placement and Bone Volume](#impl_ch49_classification) - *Implants*
+389. [Bone Density, Prosthetic Options and Loading Protocols](#impl_ch49_density) - *Implants*
+390. [Implant Materials and Titanium Surfaces](#impl_ch49_materials) - *Implants*
+391. [Advantages of Implants and Parts of an Implant System](#impl_ch49_parts) - *Implants*
+392. [Patient Selection, Contraindications and Clinical Examination](#impl_ch49_selection) - *Implants*
+393. [Radiographic Assessment and Treatment Sequence in Implant Dentistry](#impl_ch49_imaging) - *Implants*
+394. [Armamentarium, Surgical Principles, Thermal Injury and Primary Stability](#impl_ch49_principles) - *Implants*
+395. [Surgical Guides, Preoperative Care, Anesthesia, Incisions and Flap Designs](#impl_ch49_flaps) - *Implants*
+396. [Drilling, Insertion, Postoperative Care, Second Stage and Impressions](#impl_ch49_placement) - *Implants*
+397. [Surgical Complications of Implant Therapy](#impl_ch49_complications) - *Implants*
+398. [Peri-implantitis, Explantation, Prosthetic Complications and Maintenance](#impl_ch49_periimplantitis) - *Implants*
+399. [Hemorrhage: Definition, Types and Steps of Hemostasis](#emerg_ch50_types_hemostasis) - *Medical Emergencies*
+400. [Coagulation Factors and the Coagulation Cascade](#emerg_ch50_coagulation) - *Medical Emergencies*
+401. [Evaluation of the Bleeding Patient and Screening Tests (BT, Platelets, PT, PTT)](#emerg_ch50_evaluation) - *Medical Emergencies*
+402. [Local Hemostasis: Mechanical and Thermal Methods](#emerg_ch50_local_mechanical) - *Medical Emergencies*
+403. [Chemical Local Hemostatics and Systemic Agents (Blood Products)](#emerg_ch50_agents) - *Medical Emergencies*
+404. [Control of Hemorrhage from Major Arteries and Arterial Ligation](#emerg_ch50_arteries) - *Medical Emergencies*
+405. [Hemophilia A and B: Severity, Factor Replacement and Dental Management](#emerg_ch50_hemophilia) - *Medical Emergencies*
+406. [Von Willebrand Disease and Acquired Coagulation Disorders (Vitamin K, Liver)](#emerg_ch50_vwd_acquired) - *Medical Emergencies*
+407. [Management of the Patient on Oral Anticoagulants and Antiplatelet Drugs; INR](#emerg_ch50_anticoagulants) - *Medical Emergencies*
+408. [Shock: Definition, Classification, Hypovolemic Shock and Its Management](#emerg_ch50_shock) - *Medical Emergencies*
+409. [Cardiogenic, Septic and Neurogenic Shock (Vasovagal Syncope)](#emerg_ch50_shock_other) - *Medical Emergencies*
+410. [Medical Emergencies in the Dental Clinic: Definition, Patient at Risk and Preparedness](#emerg_ch51_preparedness) - *Medical Emergencies*
+411. [Emergency Drug Kit: Essential and Optional Drugs with Doses](#emerg_ch51_drug_kit) - *Medical Emergencies*
+412. [Emergency Instruments and Equipment: AED, Oxygen, Airway Devices and Monitors](#emerg_ch51_equipment) - *Medical Emergencies*
+413. [Emergency Drugs I: Adrenaline, Oxygen, Diazepam, Salbutamol, Saline, Atropine, Antihistamine, Nitroglycerin, Hydrocortisone](#emerg_ch51_drugs_first) - *Medical Emergencies*
+414. [Emergency Drugs II: Dextrose, Esmolol, Ephedrine, Glucagon, Naloxone, Flumazenil, Aspirin, Ammonia](#emerg_ch51_drugs_second) - *Medical Emergencies*
+415. [Basic Life Support and the Automatic External Defibrillator in the Dental Clinic](#emerg_ch51_bls) - *Medical Emergencies*
+416. [Vasovagal Syncope and Hyperventilation](#emerg_ch51_syncope) - *Medical Emergencies*
+417. [Asthma and Bronchospasm; Allergic Reaction and Anaphylaxis](#emerg_ch51_asthma_anaphylaxis) - *Medical Emergencies*
+418. [Hypoglycemia and Hyperglycemia in the Dental Clinic](#emerg_ch51_glycemic) - *Medical Emergencies*
+419. [Angina Pectoris and Acute Myocardial Infarction](#emerg_ch51_chest_pain) - *Medical Emergencies*
+420. [Seizures and Drug Overdose Reactions (Lidocaine, Opioid, Benzodiazepine)](#emerg_ch51_seizure_overdose) - *Medical Emergencies*
+421. [Choking, Foreign Body Aspiration and Cricothyrotomy](#emerg_ch51_foreign_body) - *Medical Emergencies*
+422. [Hypotension and Hypertension in the Dental Chair](#emerg_ch51_bp) - *Medical Emergencies*
+423. [Cerebrovascular Accident and Transient Ischemic Attack](#emerg_ch51_stroke) - *Medical Emergencies*
+424. [Cardiac Arrest and CPR: Definition, Pathophysiology, Causes and Diagnosis](#emerg_ch52_arrest) - *Medical Emergencies*
+425. [Basic Life Support: Airway Management and Foreign Body Obstruction](#emerg_ch52_airway) - *Medical Emergencies*
+426. [Basic Life Support: Breathing and Expired Air Resuscitation](#emerg_ch52_breathing) - *Medical Emergencies*
+427. [Basic Life Support: Circulation Check and External Cardiac Compression](#emerg_ch52_compression) - *Medical Emergencies*
+428. [Advanced Cardiac Life Support: Surveys and Drug Therapy](#emerg_ch52_acls) - *Medical Emergencies*
+429. [Other CPR Drugs, Post-Arrest Complications and Outcome of Resuscitation](#emerg_ch52_outcome) - *Medical Emergencies*
+430. [Advances in Imaging: Digital Radiography, CT, MRI, PET and PET/CT](#adv_ch53_imaging) - *Recent Advances*
+431. [3D Surface Imaging, Rapid Prototyping, Stereolithography, Surgical Guides and Custom Implants](#adv_ch53_models_guides) - *Recent Advances*
+432. [Intraoperative Navigation and Robotic Surgery](#adv_ch53_navigation_robotics) - *Recent Advances*
+433. [Minimally Invasive Surgery and Endoscopy in the Maxillofacial Region](#adv_ch53_endoscopy) - *Recent Advances*
+434. [Tissue Engineering and Regeneration: BMP, Stem Cells and Scaffolds](#adv_ch53_tissue_engineering) - *Recent Advances*
+435. [Advances in Local Anesthesia: Articaine, Phentolamine Reversal and Delivery Devices](#adv_ch53_local_anesthesia) - *Recent Advances*
+436. [Advances in TMJ Surgery: Arthroscopy, One Point Arthroscopy and Buccal Pad of Fat](#adv_ch53_tmj) - *Recent Advances*
+437. [Trauma Advances I: IMF Screws, Rapid IMF, Resorbable Plates and SonicWeld](#adv_ch53_fixation_resorbable) - *Recent Advances*
+438. [Trauma Advances II: Self-drilling Screws, Locking, 3D and Condylar Plates, Porous Polyethylene](#adv_ch53_fixation_plates) - *Recent Advances*
+439. [Advances in Topical Hemostatic Agents and Tissue Sealants](#adv_ch53_hemostats) - *Recent Advances*
+440. [Atraumatic Extraction: Luxators, Periotomes, Piezotome, Easy X-TRAC and Physics Forceps](#adv_ch53_atraumatic) - *Recent Advances*
+441. [Ultrasonic and Plasma Tissue Dissection; Hydrogen Peroxide Gas Plasma Sterilization](#adv_ch53_dissection_sterilization) - *Recent Advances*
+442. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -20736,6 +20745,1006 @@ Draw in exam: a flow from fear to vagal bradycardia, vasodilatation, fall in out
 - Infiltration to prevent dysrhythmia? (Answer: LA without adrenaline)
 - Two antiemetics? (Answer: Metoclopramide and ondansetron)
 - Air changes per hour? (Answer: 12 to 15)
+
+
+---
+
+<a id='ga_ch17_overview'></a>
+## Tracheal Intubation: Definition, Purpose and Indications
+**Category:** General Anesthesia and Sedation | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Tracheal intubation is placement of a specially fabricated tube into the trachea (OMS Reference, p273).
+- It gives the most reliable oxygenation and ventilation and the greatest protection against regurgitation and aspiration (p273).
+- Indications: multiple extractions or minor procedures, mentally challenged or very uncooperative, all extensive maxillofacial surgery, children (p273).
+- Reasons it is mandatory: shared airway, blood and foreign bodies, gastric aspiration, long surgery (p273).
+- Removal of the tube once ventilatory help is not needed is extubation (p273).
+
+> [!TIP]
+> **Clinical Pearl:** In oral surgery the airway is shared, so the cuffed tube is the barrier against blood, teeth and fillings.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Define tracheal intubation. Give its indications and reasons in oral and maxillofacial surgery.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Indications for tracheal intubation.
+2. **[Predicted]** Purpose of the endotracheal tube cuff.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Define extubation.
+2. **[Predicted]** Materials of endotracheal tubes?
+3. **[Predicted]** Three instruments used to see the cords?
+
+
+#### 2. Definition and Purpose
+
+(`OMS Reference` [p273])
+
+- "Tracheal intubation, usually referred as intubation, is the placement of a specially fabricated tube into the trachea."
+- **Materials:** originally latex rubber; now **polyvinyl chloride** or **silicone rubber**, also **wire-reinforced silicone rubber** or **stainless steel**. These are **endotracheal tubes**.
+- **Purpose:** a conduit through which a patent airway is maintained, anesthetic drugs, agents or gases are given and ventilation is facilitated; it also prevents asphyxiation or airway obstruction.
+- **Best method** of airway management under a wide variety of circumstances: most reliable oxygenation and ventilation, greatest protection against regurgitation and pulmonary aspiration.
+- But it needs a great deal of clinical experience, and serious complications may follow even when properly performed.
+
+
+#### 3. Instruments, Cuff and Extubation
+
+(`OMS Reference` [p273])
+
+- The vocal cords are identified with a **conventional laryngoscope**, **flexible fiberoptic bronchoscope** or **video laryngoscope** and the tube is passed between them into the trachea.
+- A **balloon cuff** just above the far end is then inflated: it secures the tube, prevents leakage of respiratory gases and protects the tracheobronchial tree from stomach acid, blood, secretions and other fluids (**pulmonary aspiration**).
+- "Once there is no longer a need for ventilator assistance, the tracheal tube is removed. This is referred as extubation."
+
+
+#### 4. Indications and Reasons
+
+(`OMS Reference` [p273])
+
+**Indications**
+
+1. Multiple extractions in one sitting.
+2. Multiple minor surgical procedures.
+3. Mentally challenged and extremely uncooperative patients.
+4. All extensive maxillofacial surgeries.
+5. Pediatric age group patients.
+
+**Why intubation is mandatory under GA for these** (airway management and giving gases):
+
+1. The airway is **shared** by the anesthetist and the surgeon.
+2. The airway must be protected from aspiration of blood from the operative area and of foreign bodies such as broken teeth and fillings.
+3. Chance of regurgitation and aspiration of gastric contents.
+4. Surgery lasting long hours.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a sagittal head and neck with a cuffed tube passing through the vocal cords, cuff inflated in the trachea. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Intubation and extubation
+
+| Feature | Intubation | Extubation |
+| --- | --- | --- |
+| Action | Tube placed into the trachea | Tube removed |
+| When | To secure the airway | Ventilatory help no longer needed |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a sagittal head and neck with a cuffed tube passing through the vocal cords, cuff inflated in the trachea.
+
+
+### High-Yield Viva Voce Pearls
+- Define tracheal intubation. (Answer: Placement of a specially fabricated tube into the trachea)
+- Original tube material? (Answer: Latex rubber)
+- Present materials? (Answer: PVC, silicone rubber, wire-reinforced silicone, stainless steel)
+- Name three instruments used to see the cords. (Answer: Conventional laryngoscope, fiberoptic bronchoscope, video laryngoscope)
+- Where is the cuff? (Answer: Just above the far end of the tube)
+- Three jobs of the cuff? (Answer: Secures tube, prevents gas leak, prevents aspiration)
+- Define extubation. (Answer: Removal of the tube once ventilator assistance is not needed)
+- Why is the airway shared? (Answer: Anesthetist and surgeon work in the same space)
+- Foreign bodies that may be aspirated? (Answer: Broken teeth and fillings)
+- Age group that is an indication? (Answer: Pediatric)
+- Greatest protection given against? (Answer: Regurgitation and pulmonary aspiration)
+- What does intubation demand of the operator? (Answer: Great clinical experience)
+
+
+---
+
+<a id='ga_ch17_armamentarium'></a>
+## Airway Assessment and Armamentarium for Intubation
+**Category:** General Anesthesia and Sedation | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Assess cardiac and respiratory status, past difficult intubation and aspiration risk (OMS Reference, p273).
+- Laryngoscope blades for a right-handed person are straight or curved, in four sizes (p273-p274).
+- Endotracheal tubes are numbered 0 to 11, neonate to adult; plain or cuffed (p274).
+- Working suction is a must before laryngoscopy (p274).
+- Check machine and circuits for leaks; give 100% oxygen by tight mask and reservoir bag first (p274).
+
+> [!TIP]
+> **Clinical Pearl:** Nothing is attempted until suction works, the circuit is leak free and the patient is preoxygenated.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the armamentarium required for intubation.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Types of endotracheal tubes.
+2. **[Predicted]** Preparation before laryngoscopy.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Size range of tubes?
+2. **[Predicted]** How many blade sizes?
+3. **[Predicted]** Oxygen concentration before laryngoscopy?
+
+
+#### 2. History and Airway Assessment
+
+(`OMS Reference` [p273])
+
+- Apart from the airway, assess the patient's **cardiac and respiratory status**.
+- Ask about **prior difficulty in intubation**.
+- Assess the **potential for aspiration** of gastric contents into the lung.
+
+
+#### 3. Laryngoscope and Tubes
+
+(`OMS Reference` [p273-p274])
+
+**Laryngoscope:** needed to visualise the vocal cords. Blades in common use for the right-handed person are **straight** or **curved**, in **four sizes**, chosen by size and age (Figs 13.3 and 13.4, Chapter 13).
+
+**Endotracheal tubes:** different materials; size depends on age; **no. 0 to no. 11**, neonate to adult; **plain or cuffed**. Commonly used: rubber or **Portex** cuffed tubes. Special tubes exist for nasal intubation.
+
+**Cuff:** inflated after insertion to protect against aspiration of gastric contents or blood from the operation site; also prevents air leak.
+
+**Tubes shown (Figs 17.1A-F):** flexometallic (armored) tube; nasal cuffed **north pole** tube; oral plain **south pole** tube; cuffed oral red rubber tube; cuffed oral or nasal PVC disposable tube; Oxford red rubber cuffed tube.
+
+
+#### 4. Suction and Oxygen
+
+(`OMS Reference` [p274])
+
+- A **functioning suction** is a must before laryngoscopy; catheters of various diameters available.
+- Check the **anesthesia machine and breathing circuits for leaks**.
+- Confirm an adequate **oxygen source**.
+- Give **100% oxygen** by a tight fitting mask and reservoir bag before any attempt at laryngoscopy or intubation.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the six tube types of Fig. 17.1 labelled, with a straight and a curved blade beside them. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Laryngoscope blades and tubes
+
+| Item | Types | Sizes |
+| --- | --- | --- |
+| Blades | Straight, curved | Four |
+| Tubes | Plain, cuffed; oral, nasal | No. 0 to 11 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the six tube types of Fig. 17.1 labelled, with a straight and a curved blade beside them.
+
+
+### High-Yield Viva Voce Pearls
+- Two systems assessed besides airway? (Answer: Cardiac and respiratory)
+- Key past history? (Answer: Difficult intubation)
+- Laryngoscope is used to see? (Answer: Vocal cords)
+- Two blade shapes? (Answer: Straight and curved)
+- Number of blade sizes? (Answer: Four)
+- Tube number range? (Answer: 0 to 11)
+- Named cuffed tube? (Answer: Portex)
+- North pole tube is? (Answer: Nasal cuffed tube)
+- South pole tube is? (Answer: Oral plain tube)
+- Armored tube is also called? (Answer: Flexo-metallic)
+- Equipment that must function before laryngoscopy? (Answer: Suction)
+- Oxygen given before attempt? (Answer: 100% by tight mask and reservoir bag)
+
+
+---
+
+<a id='ga_ch17_procedure'></a>
+## Induction, Position and Orotracheal or Nasotracheal Intubation
+**Category:** General Anesthesia and Sedation | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Two routes of access: after induction of GA (oral or nasal) or awake (blind oral, blind nasal, retrograde, fiberoptic) (OMS Reference, p274).
+- Preoxygenate about 3 minutes; sedative hypnotic, opioid, induction agent, then muscle relaxant (p274).
+- Position: cervical spine flexion 35 degrees, atlanto-occipital extension 15 degrees (p274).
+- Depth at incisors: about 23 cm in males, 21 cm in females, tip 4 cm above carina; whole attempt within 30 seconds (p275).
+- Confirm by auscultating both sides of the chest, then tape the tube (p275).
+
+> [!TIP]
+> **Clinical Pearl:** Too deep goes into a bronchus; too shallow slips out. Listen to both lungs every time.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the procedure of endotracheal intubation after induction of general anesthesia.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Position of the head for intubation.
+2. **[Predicted]** How is correct tube position confirmed?
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Tube size for adult men and women?
+2. **[Predicted]** Maximum time for an attempt?
+3. **[Predicted]** Where does the curved blade tip lie?
+
+
+#### 2. Ways of Intubating
+
+(`OMS Reference` [p274])
+
+1. **After induction of GA** (intravenous or inhalation): (A) oral, orotracheal; (B) nasal, nasotracheal.
+2. **Awake intubation:** (A) blind oral; (B) blind nasal; (C) retrograde, rail-road technique; (D) fiberoptic scope.
+
+
+#### 3. Induction of General Anesthesia
+
+(`OMS Reference` [p274])
+
+1. Fasted patient (per guidelines) on the table; check vital parameters; start an **IV line**.
+2. **Preoxygenate about 3 minutes:** fills the alveoli with 100% oxygen and buys time while paralysed and apneic.
+3. **Sedative hypnotic** plus **analgesic (mostly opioid)** to reduce the stress response to laryngoscopy and intubation.
+4. **IV induction agent** until consciousness is lost.
+5. **IV muscle relaxant** to facilitate laryngoscopy and intubation.
+6. **Preoxygenate again** by face mask and bag before inserting the laryngoscope.
+
+
+#### 4. Position
+
+(`OMS Reference` [p274])
+
+- Head on a pillow, then extended by gentle traction on the upper teeth.
+- Gives **flexion at the cervical spine (35 degrees)** and **extension at the atlanto-occipital joint (15 degrees)**.
+- Figs 17.2A-E: normal supine; head extended; head extended with neck flexion; axis of vision; laryngoscopic view. The figure caption words it as extension at the **atlantoaxial** level with flexion of the lower cervical spine.
+
+
+#### 5. Laryngoscopy and Tube Placement
+
+(`OMS Reference` [p275])
+
+1. Handle held in the **right hand** (as printed). *Extra, not from the source: the Macintosh laryngoscope is conventionally held in the left hand.*
+2. Curved blade tip into the **right corner of the mouth**, along the side of the tongue toward the right tonsillar fossa, so the tongue lies in the recess on the left of the blade.
+3. Blade behind the base of the tongue; with the tip in the **vallecula**, tongue and mandible are lifted.
+4. Tube **7.0 mm ID** suits most women, **8.0 mm ID** most men.
+5. Poor view of glottis: direct the tube anteriorly with a **malleable stylet**, its end at least **1 cm** proximal to the tube end to avoid airway injury.
+6. Proximal end of the cuff **just below the vocal cords**; note markings at the incisors: about **23 cm** males, **21 cm** females, tip about **4 cm above the carina**.
+7. Too far: **endobronchial intubation**. Not far enough: risk of **accidental extubation**.
+8. Inflate the cuff until there is a seal with no audible or palpable leak.
+9. The entire attempt should take **no longer than 30 seconds**.
+
+
+#### 6. Confirmation and Fixation
+
+(`OMS Reference` [p275])
+
+- Connect to the breathing circuit.
+- Confirm tracheal position by **auscultating both lungs** while ventilating (equal air entry).
+- Fix with adhesive tape: **oral** tube to the corner of the mouth; **nasal** tube round the nostril and over the bridge of the nose.
+- Route depends on the site of surgery. The tip passes beyond the cords under direct vision until the cuff lies just beyond them (Figs 17.3 and 17.4A).
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the laryngoscope with curved blade tip in the vallecula lifting tongue and mandible, cords in view. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Orotracheal and nasotracheal intubation
+
+| Feature | Orotracheal | Nasotracheal |
+| --- | --- | --- |
+| Route | Mouth | Nose |
+| Fixation | Corner of mouth | Nostril and bridge of nose |
+| Choice | By site of surgery | Most oral surgery procedures |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the laryngoscope with curved blade tip in the vallecula lifting tongue and mandible, cords in view.
+
+
+### High-Yield Viva Voce Pearls
+- Preoxygenation time? (Answer: About 3 minutes)
+- Why preoxygenate? (Answer: Buys time during paralysis and apnea)
+- Why give an opioid? (Answer: Reduces stress response to laryngoscopy)
+- Drug given after consciousness is lost? (Answer: Muscle relaxant)
+- Cervical flexion angle? (Answer: 35 degrees)
+- Atlanto-occipital extension? (Answer: 15 degrees)
+- Curved blade tip lies in? (Answer: Vallecula)
+- Usual tube ID, women and men? (Answer: 7.0 mm and 8.0 mm)
+- Depth at incisors, male and female? (Answer: 23 cm and 21 cm)
+- Tip distance from carina? (Answer: 4 cm)
+- Time limit for an attempt? (Answer: 30 seconds)
+- How is position confirmed? (Answer: Auscultation of both lungs)
+
+
+---
+
+<a id='ga_ch17_submental'></a>
+## Submental Oroendotracheal Intubation
+**Category:** General Anesthesia and Sedation | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- A tube is passed through a surgically created opening in the submental region (OMS Reference, p275).
+- Used in craniomaxillofacial trauma: frees the occlusion and nasal pyramid for simultaneous fracture treatment (p275).
+- 1.5 to 2 cm incision parallel and medial to the inferior border, lateral to anterior digastric; right side preferred (p276).
+- Pilot balloon is pulled through first, then the tube (p276).
+- Takes 5 to 10 minutes with minimal blood loss (p276).
+
+> [!TIP]
+> **Clinical Pearl:** It avoids switching the tube between nose and mouth when both must be accessible.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the technique of submental intubation.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Indications and advantages of submental intubation.
+2. **[Predicted]** Complications of submental intubation.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Incision length?
+2. **[Predicted]** Which side is preferred?
+3. **[Predicted]** Muscle pierced in the tunnel?
+
+
+#### 2. Why It Is Needed
+
+(`OMS Reference` [p275])
+
+- "Submento-oroendotracheal intubation is an alternate technique of airway management in patients with craniofacial maxillary trauma" (Fig. 17.4B).
+- Surgeon and anesthesiologist share the same limited space.
+- Intraoperative assessment of **occlusion** and **maxillomandibular fixation** is often needed for exact reduction of facial fractures; conventional oral intubation does not allow it.
+- Most oral surgery is done with a nasotracheal tube; where both nose and mouth are needed, the tube would have to be shifted from nose to mouth or back during surgery.
+- **Definition:** "Submental intubation is a procedure in which endotracheal tube is passed through a surgically created opening in submental region."
+- **Advantage:** free access to the dental occlusion and nasal pyramid, so all facial fractures are treated together without tube interference or switching.
+
+
+#### 3. Technique
+
+(`OMS Reference` [p276])
+
+1. Orotracheal intubation with a **reinforced (flexometallic)** tube under standard GA.
+2. Give **100% oxygen** to buy time for submental tunnelling.
+3. Extraoral incision of **1.5 to 2 cm**, submental, parallel and medial to the inferior border of the mandible, **lateral to the anterior belly of digastric** (Fig. 17.4B-I). **Right side** preferred: better view of the tube by direct laryngoscopy.
+4. Blunt dissection with artery forceps through subcutaneous layers, **mylohyoid**, submucosa and mucosa. The intraoral opening is **lateral to the submandibular and sublingual ducts**: the **submental tunnel**.
+5. Briefly disconnect the circuit and remove the tube connector.
+6. Gently pull the **pilot balloon, then the tube**, out through the tunnel, stabilising the tube intraorally by hand or **Magill forceps**.
+7. Reattach connector and circuit; check **bilateral air entry**.
+8. Note the tube marking at the **submental skin exit** (to check position during surgery) and fix with a suture.
+9. Intraorally the tube lies in the **sublingual sulcus**, between tongue and mandible, away from the field; allows intraoperative maxillomandibular fixation.
+
+Usually takes **5 to 10 minutes** with minimal blood loss. No additional problems are usual in passing the tube through the floor of the mouth.
+
+
+#### 4. Closure and Complications
+
+(`OMS Reference` [p276-p277])
+
+**At the end:** convert back to orotracheal intubation, or pull the reinforced tube out through the tunnel. Close the submental skin not too tightly with interrupted sutures. The intraoral wound heals secondarily, but closing it with **3-0 or 4-0 interrupted coated vicryl** is advisable.
+
+**Complications** (relatively rare, avoidable with meticulous technique): damage to the cuff or balloon; submental wound infection; abscess of the floor of the mouth; salivary fistula; mucocele; hypertrophic scarring.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a submental view showing the incision, the tunnel through mylohyoid and the tube in the sublingual sulcus. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Nasotracheal and submental intubation
+
+| Feature | Nasotracheal | Submental |
+| --- | --- | --- |
+| Exit | Nose | Submental opening |
+| Occlusion | Free | Free |
+| Nasal pyramid | Occupied by tube | Free |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a submental view showing the incision, the tunnel through mylohyoid and the tube in the sublingual sulcus.
+
+
+### High-Yield Viva Voce Pearls
+- Define submental intubation. (Answer: Tube passed through a surgically created submental opening)
+- Main indication? (Answer: Craniomaxillofacial trauma)
+- Tube type used? (Answer: Reinforced flexometallic)
+- Incision length? (Answer: 1.5 to 2 cm)
+- Relation to digastric? (Answer: Lateral to the anterior belly)
+- Preferred side? (Answer: Right)
+- Muscle traversed? (Answer: Mylohyoid)
+- What is pulled out first? (Answer: Pilot balloon)
+- Where does the tube lie intraorally? (Answer: Sublingual sulcus)
+- Time taken? (Answer: 5 to 10 minutes)
+- Suture for intraoral wound? (Answer: 3-0 or 4-0 coated vicryl)
+- Two complications involving salivary tissue? (Answer: Salivary fistula and mucocele)
+
+
+---
+
+<a id='ga_ch17_retromolar'></a>
+## Retromolar Intubation
+**Category:** General Anesthesia and Sedation | **Standard:** 15-Mark Essay Model | **Reading Time:** 6 min read
+
+### High-Yield Key Points
+- Avoids the invasiveness and complications of submental intubation in selected cases (OMS Reference, p277).
+- For when nasotracheal intubation is contraindicated and teeth must be occluded for temporary intermaxillary fixation (p277).
+- Flexometallic tube lies behind the last erupted teeth (p277).
+- Fixed to first or second molar in figure of eight fashion (p277).
+- Space can be created in some adults by removing nonfunctional third molars (p277).
+
+> [!TIP]
+> **Clinical Pearl:** A non-surgical way to keep an oral tube and still close the teeth together.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Write a note on retromolar intubation.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Retromolar space and its use in airway management.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Define retromolar space.
+2. **[Predicted]** How is the tube stabilised?
+3. **[Predicted]** Which procedures can it replace?
+
+
+#### 2. Indication and Space
+
+(`OMS Reference` [p277])
+
+- Used in selected cases to avoid the invasive nature and complications of submental intubation.
+- A modified way of stabilising the **orotracheal** tube when **nasoendotracheal intubation is contraindicated** and the teeth must be brought into occlusion for **temporary intermaxillary fixation with wires** perioperatively.
+- "The retromolar space is the space behind the last erupted upper and lower molar teeth" (source wording in parentheses).
+- It was first demonstrated that there is sufficient space in the retromolar region for the tube in **children and certain adults**.
+
+
+#### 3. Technique and Value
+
+(`OMS Reference` [p277])
+
+- The **flexometallic** tube is placed in the retromolar space behind the last erupted teeth (Fig. 17.4C).
+- Stabilised by fixation to the **first or second molar** in **figure of eight** fashion.
+- In some adults the space can be created by extracting **nonfunctional third molars**.
+- Intermaxillary fixation is possible with the tube exiting through the retromolar space; occlusion is achieved without hindrance.
+- May replace more invasive techniques such as **tracheostomy** and **submental intubation** in some cases.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: an occlusal view with the tube curving behind the last molar and a figure of eight tie to the molar. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Submental and retromolar intubation
+
+| Feature | Submental | Retromolar |
+| --- | --- | --- |
+| Invasive | Yes, incision and tunnel | No incision |
+| Tube | Flexometallic | Flexometallic |
+| Fixation | Skin suture | First or second molar |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** an occlusal view with the tube curving behind the last molar and a figure of eight tie to the molar.
+
+
+### High-Yield Viva Voce Pearls
+- Define retromolar space. (Answer: Space behind the last erupted upper and lower molars)
+- Why choose retromolar over submental? (Answer: Less invasive)
+- Tube route replaced when contraindicated? (Answer: Nasal)
+- Purpose of occlusion? (Answer: Temporary intermaxillary fixation)
+- Tube type? (Answer: Flexometallic)
+- Teeth used for fixation? (Answer: First or second molar)
+- Pattern of fixation? (Answer: Figure of eight)
+- Who has sufficient space? (Answer: Children and certain adults)
+- How to create space? (Answer: Extract nonfunctional third molars)
+- Two invasive procedures it may replace? (Answer: Tracheostomy and submental intubation)
+- Is intermaxillary fixation possible? (Answer: Yes)
+- Parent technique it modifies? (Answer: Orotracheal intubation)
+
+
+---
+
+<a id='ga_ch17_awake'></a>
+## Awake Intubation, Sedation and Airway Preparation
+**Category:** General Anesthesia and Sedation | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Indicated when mouth opening is restricted or the larynx cannot be visualised (OMS Reference, p277).
+- Examples: TMJ ankylosis, large oral cysts or tumors, marked mandibular hypoplasia, post burn or trauma deformity (p277).
+- Sedation: benzodiazepines, fentanyl or propofol infusion, never deep; keep spontaneous breathing (p277).
+- Antisialagogue: atropine or glycopyrrolate (p277).
+- Topical lignocaine 4 to 10%, cricothyroid puncture and nerve blocks (p277).
+
+> [!TIP]
+> **Clinical Pearl:** If a difficult airway is expected, the patient must keep breathing until the tube is confirmed.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe awake intubation: indications, sedation and airway preparation.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Airway anesthesia for awake intubation.
+2. **[Predicted]** Indications of awake intubation.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Antisialagogues used?
+2. **[Predicted]** Three nerve blocks?
+3. **[Predicted]** Why avoid deep sedation?
+
+
+#### 2. Indications and Explanation
+
+(`OMS Reference` [p277])
+
+Indicated where mouth opening is restricted or anatomical deformity prevents seeing the larynx:
+
+- Temporomandibular joint (**TMJ**) **ankylosis**.
+- Large **oral cysts or tumors**.
+- Marked **hypoplasia of the mandible**.
+- **Facial deformity** after burns or trauma.
+
+Explain the process and its necessity beforehand to gain maximum cooperation.
+
+
+#### 3. Sedation
+
+(`OMS Reference` [p277])
+
+- **Benzodiazepines** (diazepam, midazolam), short acting narcotic **fentanyl**, or **propofol infusion**.
+- **Avoid deep sedation:** cooperation is mandatory.
+- With anticipated airway difficulty, keep **spontaneous breathing** until the airway is secured and the tube position confirmed.
+
+
+#### 4. Airway Preparation
+
+(`OMS Reference` [p277-p278])
+
+Optimum preparation is the key to success; control of secretions is of utmost importance (clear field and patient cooperation). The same preparation applies to **all** types of awake intubation.
+
+**Antisialagogue:** **atropine** or **glycopyrrolate**; less secretion makes the topical anesthetic more effective.
+
+**Topical anesthesia (necessary):**
+
+- **Lignocaine 4 to 10%**, spray or viscous gel.
+- **Nasal mucosa:** ribbon gauze soaked in LA solution, or lignocaine lubricant jelly, packed in.
+- **Oropharynx and larynx:** gargles, spray, lozenges, ultrasonic nebulizer.
+- **Tracheal mucosa:** cricothyroid puncture.
+
+**Regional nerve blocks:** **maxillary**, **glossopharyngeal** and **superior laryngeal**.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the airway with each anesthetised zone labelled: nose, pharynx and larynx, trachea by cricothyroid puncture. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Intubation asleep and awake
+
+| Feature | After induction | Awake |
+| --- | --- | --- |
+| Consciousness | Lost | Kept, light sedation |
+| Breathing | Apneic with relaxant | Spontaneous |
+| Chosen for | Routine airway | Difficult airway |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the airway with each anesthetised zone labelled: nose, pharynx and larynx, trachea by cricothyroid puncture.
+
+
+### High-Yield Viva Voce Pearls
+- Indication of awake intubation? (Answer: Restricted mouth opening or unviewable larynx)
+- Joint disorder that indicates it? (Answer: TMJ ankylosis)
+- Jaw anomaly that indicates it? (Answer: Mandibular hypoplasia)
+- Two benzodiazepines used? (Answer: Diazepam and midazolam)
+- Narcotic used? (Answer: Fentanyl)
+- Infusion used? (Answer: Propofol)
+- Why avoid deep sedation? (Answer: Cooperation and spontaneous breathing needed)
+- Two antisialagogues? (Answer: Atropine and glycopyrrolate)
+- Lignocaine strength for airway? (Answer: 4 to 10%)
+- How is tracheal mucosa anesthetised? (Answer: Cricothyroid puncture)
+- Three nerve blocks? (Answer: Maxillary, glossopharyngeal, superior laryngeal)
+- Key to successful awake intubation? (Answer: Optimum airway preparation)
+
+
+---
+
+<a id='ga_ch17_blind_fiberoptic'></a>
+## Blind Nasal, Retrograde and Fiberoptic Intubation
+**Category:** General Anesthesia and Sedation | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Blind nasal intubation is guided by breath sounds, ideally with spontaneous breathing (OMS Reference, p278).
+- Its problems: nasal bleeding and a false passage in the posterior pharyngeal wall (p278).
+- Retrograde (rail-road) intubation needs access to the cricothyroid membrane (p278).
+- Fiberoptic intubation is the new gold standard awake technique; only one with the tube inserted under vision (p278).
+- Fiberoptic landmarks: epiglottis, tracheal rings, carina (p278).
+
+> [!TIP]
+> **Clinical Pearl:** Blind intubation is easier to describe than to perform.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the techniques of awake intubation.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Blind nasotracheal intubation.
+2. **[Predicted]** Retrograde intubation.
+3. **[Predicted]** Fiberoptic intubation.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Gold standard for awake intubation?
+2. **[Predicted]** Third landmark in fiberoptic intubation?
+3. **[Predicted]** Key guide in blind intubation?
+
+
+#### 2. Blind Nasotracheal Intubation
+
+(`OMS Reference` [p278])
+
+- Gently, preferably with the patient **breathing spontaneously**; explain the whole procedure. May be done awake or asleep, without seeing the larynx.
+- "Blind intubation is easier to describe than to perform."
+- Once the tube is in the nasopharynx, **monitoring breath sounds** is the key.
+- Advance at **each inspiratory effort** while listening.
+- If sounds are lost or reduced, **withdraw** to the point of maximum sound, **turn slightly** and readvance with inspiration.
+- **Success:** continuous distant breath sounds, some resistance through the vocal cords, patient coughing.
+- **Problems:** nasal bleeding; false route in the posterior pharyngeal wall.
+
+
+#### 3. Retrograde Method (Rail-road)
+
+(`OMS Reference` [p278])
+
+Where the **cricothyroid membrane** is accessible, the retrograde method in the conscious or sedated patient, using **catheters or wires**, may give a simple solution whenever intubation is difficult (Figs 17.5, 17.6).
+
+
+#### 4. Retrograde Nasal Intubation: Steps in Figures
+
+(`OMS Reference` [p279-p280], Figs 17.6A-R)
+
+1. Inspect patency of the nostril (A).
+2. Pack the nostril with roller gauze soaked in **LA with adrenaline** (B).
+3. LA viscous solution to the pharynx (C).
+4. **Transtracheal LA** through cricothyroid puncture (D).
+5. Infant feeding tube through the nostril (E); brought out of the mouth by the patient pushing it with the tongue (F).
+6. Small incision over the cricothyroid membrane (G).
+7. **16 gauge Tuohy needle** with stylet into the trachea (H, I; printed "Touchy's").
+8. **Epidural catheter** through the needle, securing the needle at entry (J).
+9. Catheter emerges from the mouth through the membrane, trachea and laryngeal aperture (K; caption says cricoid membrane).
+10. Thread it through the eye into the lumen of the infant tube (L) and bring it out through the nostril (M).
+11. **Rail-road** the endotracheal tube over the catheter (N, O): hold the catheter **taut** until the tube reaches the cricothyroid membrane level, then **loosely**.
+12. Confirm tube placement and monitor (P); recovery room (Q).
+13. Extubate but **keep the epidural catheter in situ** for any emergency in immediate recovery (R).
+
+
+#### 5. Fiberoptic Intubation
+
+(`OMS Reference` [p278])
+
+"This is the new gold standard technique of awake intubation." Either conventional rail-roading over the fiberoptic scope, or a guidewire through the suction channel to rail-road the tube. **Greatest advantage:** the only awake method in which the tube is inserted **directly under vision** (Fig. 17.7A, B).
+
+**Basic steps**
+
+1. Keep the insertion cord straight and taut; no loop.
+2. Oxygenate by any possible route.
+3. Push the scope very slowly and gently into the oropharynx, oral or nasal.
+4. First landmark: **epiglottis**.
+5. Advance to the laryngeal opening.
+6. Second landmark: **trachea**, by its cartilage rings.
+7. Advance to the third landmark: **tracheal bifurcation (carina)**.
+8. Advance the endotracheal tube with a **gentle rotation**.
+9. Remove the scope; verify position, fix the tube, connect the circuit.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a retrograde sketch: needle in cricothyroid membrane, catheter upward out of the mouth, tube railroaded over it. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Three awake techniques
+
+| Feature | Blind nasal | Retrograde | Fiberoptic |
+| --- | --- | --- | --- |
+| Guide | Breath sounds | Catheter or wire from below | Direct vision |
+| Needs | Spontaneous breathing preferred | Cricothyroid access | Fiberoptic scope |
+| Risk or merit | Bleeding, false passage | Invasive puncture | Gold standard |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a retrograde sketch: needle in cricothyroid membrane, catheter upward out of the mouth, tube railroaded over it.
+
+
+### High-Yield Viva Voce Pearls
+- Key monitor in blind nasal intubation? (Answer: Breath sounds)
+- When is the tube advanced? (Answer: At each inspiratory effort)
+- Sounds lost: what next? (Answer: Withdraw to maximum sound, rotate, readvance)
+- Sign of passing the cords? (Answer: Resistance and coughing)
+- Two problems of blind nasal? (Answer: Nasal bleeding and false passage)
+- Retrograde needs access to? (Answer: Cricothyroid membrane)
+- Needle used in the figures? (Answer: 16 gauge Tuohy)
+- Catheter used to rail-road? (Answer: Epidural catheter)
+- Gold standard of awake intubation? (Answer: Fiberoptic intubation)
+- Its greatest advantage? (Answer: Tube passed under direct vision)
+- Three landmarks? (Answer: Epiglottis, tracheal rings, carina)
+- How is the tube advanced over the scope? (Answer: With gentle rotation)
+
+
+---
+
+<a id='ga_ch17_injuries'></a>
+## Trauma and Graded Complications of Laryngoscopy and Intubation
+**Category:** General Anesthesia and Sedation | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- Direct trauma: lips, tongue, teeth, pharynx, submucosal bleeding and vocal cords; turbinates and epistaxis with nasal tubes (OMS Reference, p280).
+- Dental complications are quoted as 1 in 1000 (p281).
+- Unrecognised esophageal intubation causes death from cerebral and cardiac anoxia (p281).
+- Table 17.1 grades complications from minor to life threatening and permanent (p281).
+- Pyriform fossa tear can give surgical emphysema and tension pneumothorax on mask ventilation (p281).
+
+> [!TIP]
+> **Clinical Pearl:** Most injuries are minor, but an unseen tube in the esophagus kills.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Enumerate the complications of laryngoscopy and tracheal intubation.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Dental and soft tissue injuries during intubation.
+2. **[Predicted]** Esophageal intubation.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Incidence of dental complications?
+2. **[Predicted]** Cause of death in esophageal intubation?
+3. **[Predicted]** Source of severe nasal bleeding?
+
+
+#### 2. Direct Trauma
+
+(`OMS Reference` [p280-p281])
+
+- Bruised or lacerated **lips and tongue**; **chipped teeth**, inadvertent **extraction** or **luxation**; lacerations of the pharynx; submucosal hemorrhage; tears of the **vocal cords**.
+- **Nasal intubation:** trauma to the turbinates then **epistaxis**; careful suction and packing of the nostrils if needed.
+- Dental complications of tracheal intubation: quoted as **1 in 1000**.
+- **Careless head movement:** cervical spine fracture or luxation with cord compression or section.
+- Nasal route hemorrhage: extensive bleeding **needing transfusion** may follow damage to the **middle turbinate**; gentle, patient manipulation prevents it.
+- **Eye:** cornea rubbed by the operator's hand or laryngoscope handle (ointment and cover with tape).
+- **Pyriform fossa** mucosal tear: surgical emphysema of neck and mediastinum, and **tension pneumothorax** when ventilated by mask.
+
+
+#### 3. Table 17.1: Laryngoscopy and Intubation
+
+(`OMS Reference` [p281], Table 17.1)
+
+| Grade as headed in the table | Complications |
+|---|---|
+| Minor, short duration | Sore throat; lacerations of lips, gums, tongue, oral mucosa; laceration of other upper airway structures; chipped, fractured or dislodged teeth; eye trauma from laryngoscope; nasal injury |
+| Other potentially more serious | Accelerated or irregular heartbeat; high blood pressure, tachycardia; hypoxia, hypercarbia; raised intracranial and intraocular pressure; bronchospasm |
+| More serious | Laryngospasm; perforation of trachea or esophagus; pharyngeal damage |
+| More serious (second block) | Retropharyngeal dissection; pulmonary aspiration of gastric contents or foreign bodies; fracture or dislocation of cervical spine, TMJ or arytenoid cartilages; decreased oxygen, raised arterial carbon dioxide; vocal cord weakness; surgical emphysema of neck and mediastinum |
+| Nasotracheal | Dislodgement of adenoids; potentially severe nasal bleeding |
+
+
+#### 4. Table 17.1 Continued: Life Threatening and Permanent
+
+(`OMS Reference` [p281])
+
+**Unintentional, unrecognised esophageal intubation:** "Death will ensue from cerebral and cardiac anoxia".
+
+**Immediately life threatening:**
+
+- Laryngospasm and negative pressure pulmonary edema (fluid in the lungs).
+- Aspiration; unrecognised esophageal intubation.
+- Accidental disconnection or dislodgement of the tracheal tube.
+
+**Severe, long lasting or permanent:** vocal cord damage; nerve injury; esophageal perforation; retropharyngeal abscess.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a severity ladder: minor, potentially serious, more serious, life threatening, permanent. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Oral and nasal intubation injuries
+
+| Feature | Oral route | Nasal route |
+| --- | --- | --- |
+| Typical injury | Lips, tongue, teeth | Turbinates, adenoids |
+| Bleeding | Submucosal | Epistaxis, may need transfusion |
+| Late infection | Along tube route | Sinusitis, retropharyngeal abscess |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a severity ladder: minor, potentially serious, more serious, life threatening, permanent.
+
+
+### High-Yield Viva Voce Pearls
+- Incidence of dental complications? (Answer: 1 in 1000)
+- Injury to teeth? (Answer: Chipping, luxation, inadvertent extraction)
+- Turbinate at risk of severe bleeding? (Answer: Middle turbinate)
+- Management of epistaxis? (Answer: Suction and nasal packing)
+- Eye protection? (Answer: Ointment and tape)
+- Tear causing surgical emphysema? (Answer: Pyriform fossa mucosa)
+- Spine injury from careless movement? (Answer: Cervical spine fracture or luxation)
+- Esophageal intubation unrecognised leads to? (Answer: Death from cerebral and cardiac anoxia)
+- Pressures raised by laryngoscopy? (Answer: Intracranial, intraocular, blood pressure)
+- Lymphoid tissue dislodged by nasal tube? (Answer: Adenoids)
+- Cartilage that may be dislocated? (Answer: Arytenoid)
+- A permanent complication of the throat space? (Answer: Retropharyngeal abscess)
+
+
+---
+
+<a id='ga_ch17_timing'></a>
+## Complications by Phase: Tube Position, Extubation and Recovery
+**Category:** General Anesthesia and Sedation | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- Malposition: esophageal, endobronchial, cuff displaced or in larynx, unintended extubation (OMS Reference, p278).
+- During intubation: obstruction by biting, kinking or blockage; tracheal or bronchial rupture; tube fire in laser surgery (p282).
+- Early recovery (0 to 24 hours): laryngospasm, negative pressure edema, sore throat, edema, hoarseness, cord paralysis (p279).
+- Intermediate (24 to 72 hours): infection (p279).
+- Late (beyond 72 hours): ulcer, granuloma, polyp, synechia, webs, fibrosis, tracheal stenosis (p280).
+
+> [!TIP]
+> **Clinical Pearl:** Order the answer by time: at intubation, at extubation, early, intermediate, late.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Classify the complications of endotracheal intubation and describe them.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Complications following extubation.
+2. **[Predicted]** Causes of obstruction of an endotracheal tube.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Late complications of intubation?
+2. **[Predicted]** Commonest benign sequel?
+3. **[Predicted]** In whom is glottic edema commoner?
+
+
+#### 2. Malposition and Malfunction
+
+(`OMS Reference` [p278, p282])
+
+**Malposition:** accidental esophageal intubation; endobronchial intubation; displacement of the tracheal cuff; misplacement of the tube; bronchial intubation; laryngeal cuff position; unintentional extubation or displacement.
+
+**Malfunction:** cuff perforation while in situ; obstruction of the tube (outside the tube by the tube itself, or within the tube); fire or explosion; aspiration of stomach contents.
+
+- Esophageal intubation is potentially hazardous if **undetected**; a tube in one main bronchus prevents air exchange on the other side.
+- Aspiration risk is particularly high with a **full stomach**, poorly functioning **cardiac sphincter** or **loss of protective reflexes**.
+
+
+#### 3. During Intubation
+
+(`OMS Reference` [p282])
+
+- **Obstruction of the tube:** biting in light planes or just before extubation; **kinking** (very common with recycled tubes); lumen blocked by blood clot, tissue, dried secretions, dried lubricant, foreign bodies.
+- **Rupture of trachea or bronchus:** sharply bevelled tubes or sharp stylets, cuff overinflation, excessive force, repeated attempts.
+- **Ignition of the tube** in laser surgery.
+
+
+#### 4. At Extubation and During Recovery
+
+(`OMS Reference` [p279-p280])
+
+| Phase | Complications |
+|---|---|
+| At extubation | Difficult or impossible extubation; tracheal collapse; airway obstruction; aspiration of stomach contents |
+| Early, 0 to 24 h | Laryngospasm; negative pressure pulmonary edema; sore throat; nerve damage; glottic, supraglottic, subglottic or tracheal edema or stenosis; retroarytenoid edema; hoarseness and voice change (cord granuloma or paralysis); vocal cord paralysis |
+| Intermediate, 24 to 72 h | Infection |
+| Late, 72 h and beyond | Laryngeal ulcer, granuloma, polyp; synechia of vocal cords, laryngotracheal membranes and webs; laryngeal fibrosis; tracheal stenosis; stricture of nostrils; mouth and pharyngeal damage; associated non-airway damage |
+
+
+#### 5. Following Intubation
+
+(`OMS Reference` [p281-p282])
+
+- **Nasal intubation** trauma to the nasopharynx may lead to **retropharyngeal abscess** or **mediastinitis**.
+
+1. **Sore throat:** common and benign. **Hypoglossal nerve** may be damaged by laryngoscope blade pressure.
+2. **Glottic edema:** supraglottic, retroarytenoid and subglottic; commoner in **children**.
+3. **Hoarseness:** quite common; vocal cord paralysis is not.
+4. **Infection:** anywhere along the tube route; nasotracheal intubation can be followed by **sinusitis**; treat from local mouthwashes to parenteral antibiotics by severity.
+5. **Laryngeal polyp:** from granulation tissue; low incidence; **not** related to tube type, route or duration.
+6. Synechia of cords, laryngotracheal membranes and webs, laryngeal fibrosis, tracheal stenosis, stricture of nostril.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a timeline with four bands: extubation, 0 to 24 h, 24 to 72 h, beyond 72 h. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Recovery phases
+
+| Phase | Time | Typical problem |
+| --- | --- | --- |
+| Early | 0 to 24 h | Laryngospasm, sore throat, edema |
+| Intermediate | 24 to 72 h | Infection |
+| Late | Beyond 72 h | Granuloma, webs, stenosis |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a timeline with four bands: extubation, 0 to 24 h, 24 to 72 h, beyond 72 h.
+
+
+### High-Yield Viva Voce Pearls
+- Early recovery window? (Answer: 0 to 24 hours)
+- Intermediate phase complication? (Answer: Infection)
+- Late phase begins after? (Answer: 72 hours)
+- Name a late tracheal complication. (Answer: Tracheal stenosis)
+- Commonest benign sequel? (Answer: Sore throat)
+- Nerve damaged by blade pressure? (Answer: Hypoglossal)
+- Glottic edema is commoner in? (Answer: Children)
+- Sinus infection follows which route? (Answer: Nasotracheal)
+- Does polyp depend on duration? (Answer: No)
+- Why does the tube block in light planes? (Answer: Patient bites it)
+- Fire hazard occurs in? (Answer: Laser surgery)
+- Cause of tracheal rupture? (Answer: Sharp tube or stylet, overinflated cuff, force)
 
 
 ---
@@ -65255,6 +66264,7 @@ Draw in exam: the plasma sterilizer cycle and a comparison of ultrasonic and pla
 - Anesthetic drugs: MAC halothane 0.75, sevoflurane 1.8, N2O 105%; propofol 1-2.5 mg/kg; neostigmine 0.05-0.07 mg/kg (p251-p260).
 - Sedation: midazolam 0.03-0.05 mg/kg to slurred speech; N2O 35-40% or less; Aldrete and PADSS 9 or more to discharge (p262-p266).
 - Dental chair GA: semisupine, mouth pack with tail; laryngospasm: 100% O2, propofol, suxamethonium 0.5 mg/kg (p269-p271).
+- Intubation: tube ID 7.0 (women) and 8.0 (men) mm; depth 21 and 23 cm at incisors; attempt within 30 seconds; confirm by auscultating both lungs.
 
 > [!TIP]
 > **Clinical Pearl:** Keep three number sets sharp: the nerve resting potential (-70 to -90 mV), the dose limits (4.4 or 7.0 mg/kg lignocaine; 0.2 or 0.04 mg epinephrine) and the injection depths (PSA 16 mm, Gow-Gates 25 mm, Vazirani-Akinosi 25-30 mm).
@@ -66122,6 +67132,22 @@ Draw in exam: the plasma sterilizer cycle and a comparison of ultrasonic and pla
 | Midazolam oral premedication | 0.5-0.75 mg/kg |
 | Recovery stay | at least 2 hours |
 | Dysrhythmia: halothane | 30% |
+
+
+#### Ch 17: Tracheal Intubation
+
+| Item | Value |
+|---|---|
+| Position | Neck flexion 35 degrees, atlanto-occipital extension 15 degrees |
+| Preoxygenation | About 3 minutes |
+| Tube numbers | 0 to 11 |
+| Tip | 4 cm above carina |
+| Submental incision | 1.5 to 2 cm, right side preferred |
+| Retromolar tie | Figure of eight to first or second molar |
+| Topical lignocaine | 4 to 10% |
+| Fiberoptic landmarks | Epiglottis, tracheal rings, carina |
+| Recovery phases | 0-24 h, 24-72 h, after 72 h |
+| Dental injury | 1 in 1000 |
 
 
 ### High-Yield Viva Voce Pearls
