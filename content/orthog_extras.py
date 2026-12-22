@@ -299,3 +299,7 @@ ORTHOG_CHEAT_SECTIONS["ch25"] = {"title": "Ch 25: Orthognathic Diagnosis and Pla
 | Interincisal | 122 (Indian), 131 (Caucasian) |
 | PA cephalogram | Asymmetry |
 | Active condylar growth | Scintigraphy |"""}
+
+
+# Chapter files are loaded below, in textbook order.
+import content.orthog_ch26_extras  # noqa: E402,F401
