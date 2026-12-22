@@ -5,294 +5,309 @@
 ## Curriculum Table of Contents
 1. [Oral and Maxillofacial Surgery: Definition, History and Scope](#prin_ch01_definition_scope) - *Principles of Oral Surgery*
 2. [Goals of Undergraduate Training, Team Approach and Newer Advances](#prin_ch01_training_team) - *Principles of Oral Surgery*
-3. [Local Anesthesia: Definitions, Classification of Agents, Nerve Physiology & Mechanism of Action](#la_ch09_definitions_classification_mechanism) - *Local Anesthesia*
-4. [Pharmacology of Local Anesthetics: Lignocaine, Cartridge Composition, Epinephrine, Felypressin & Maximum Doses](#la_ch09_pharmacology_lignocaine_vasoconstrictors_doses) - *Local Anesthesia*
-5. [Armamentarium, Topical Anesthesia & Infiltration Techniques in Local Anesthesia](#la_ch09_armamentarium_topical_infiltration) - *Local Anesthesia*
-6. [Maxillary Nerve Blocks: PSA, Infraorbital, Palatine, Nasopalatine & Extraoral Maxillary Block](#la_ch09_maxillary_nerve_blocks) - *Local Anesthesia*
-7. [Mandibular Nerve Blocks: Inferior Alveolar (Pterygomandibular), Mental, Gow-Gates & Vazirani-Akinosi](#la_ch09_mandibular_nerve_blocks_ianb_gow_gates_akinosi) - *Local Anesthesia*
-8. [Complications of Local Anesthesia: Local & Systemic, Causes, Prevention & Management](#la_ch09_complications_management) - *Local Anesthesia*
-9. [Exodontia: Definitions, Techniques of Extraction, Indications & Contraindications](#exo_ch18_techniques_indications_contraindications) - *Exodontia and Minor Oral Surgery*
-10. [Extraction Forceps, Elevators & Mechanical Principles (Lever, Wedge, Wheel and Axle)](#exo_ch18_forceps_elevators_mechanical_principles) - *Exodontia and Minor Oral Surgery*
-11. [Intra-alveolar (Simple) Extraction: Preparation, Positions & Step-by-Step Procedure](#exo_ch18_simple_extraction_procedure) - *Exodontia and Minor Oral Surgery*
-12. [Complications of Tooth Extraction & Post-Extraction Care (with Appendix 1 Management)](#exo_ch18_complications_post_extraction_care) - *Exodontia and Minor Oral Surgery*
-13. [Minor Oral Surgery: Purpose, Principles, Surgical Diagnosis & Basic Necessities](#exo_ch19_principles_surgical_diagnosis_necessities) - *Exodontia and Minor Oral Surgery*
-14. [Transalveolar (Open) Extraction: Indications, Pre-extraction Assessment, Multiple Extractions & Postage Stamp Technique](#exo_ch19_transalveolar_extraction_assessment_postage_stamp) - *Exodontia and Minor Oral Surgery*
-15. [Incisions and Flap Design in Oral Surgery](#exo_ch19_incisions_flap_design) - *Exodontia and Minor Oral Surgery*
-16. [Tissue Handling, Hemostasis, Dead Space, Decontamination & Debridement](#exo_ch19_tissue_handling_hemostasis_dead_space_debridement) - *Exodontia and Minor Oral Surgery*
-17. [Impacted Teeth: Definitions, Terminology, Etiology & Theories of Impaction](#exo_ch20_impaction_definitions_etiology) - *Exodontia and Minor Oral Surgery*
-18. [Supernumerary Teeth & Frequency of Impacted Teeth](#exo_ch20_supernumerary_teeth_frequency) - *Exodontia and Minor Oral Surgery*
-19. [Indications for Removal of Impacted Third Molars, Pericoronitis & Risk-Benefit](#exo_ch20_indications_pericoronitis_risk_benefit) - *Exodontia and Minor Oral Surgery*
-20. [Classification of Impacted Teeth: AAOMS, Winter, Pell and Gregory, Quek, Maxillary Third Molar & Canine Classes](#exo_ch20_classification_impacted_teeth) - *Exodontia and Minor Oral Surgery*
-21. [Radiological Examination, Factors of Surgical Difficulty & Difficulty Indices](#exo_ch20_radiology_difficulty_indices) - *Exodontia and Minor Oral Surgery*
-22. [Surgical Removal of Impacted Teeth: Isolation, Anesthesia, Flaps, Bone Removal, Sectioning & Closure](#exo_ch20_surgical_removal_technique) - *Exodontia and Minor Oral Surgery*
-23. [Germectomy, Coronectomy & Complications of Impacted Tooth Surgery](#exo_ch20_germectomy_coronectomy_complications) - *Exodontia and Minor Oral Surgery*
-24. [Surgical Endodontics: Definition, Objectives, Indications & Contraindications](#exo_ch21_surgical_endodontics_indications_contraindications) - *Exodontia and Minor Oral Surgery*
-25. [Apicoectomy: Procedures, Flaps, Steps, Retropreparation, Retrograde Filling & Complications](#exo_ch21_apicoectomy_technique_retrograde_filling) - *Exodontia and Minor Oral Surgery*
-26. [Anatomy of the Temporomandibular Joint: Bony Components, Capsule, Ligaments and Articular Disk](#tmj_ch22_anatomy_capsule_ligaments_disk) - *Temporomandibular Joint*
-27. [TMJ: Blood Supply, Nerve Supply, Movements and Distinctive Features](#tmj_ch22_nerve_supply_movements_features) - *Temporomandibular Joint*
-28. [Classification of Temporomandibular Joint Disorders and Trismus](#tmj_ch22_disorders_classification_trismus) - *Temporomandibular Joint*
-29. [Dislocation of the TMJ: Classification, Acute Dislocation, Reduction and Long-standing Dislocation](#tmj_ch22_acute_and_long_standing_dislocation) - *Temporomandibular Joint*
-30. [Chronic Recurrent (Habitual) Dislocation of the TMJ: Etiology, Management and Eminectomy](#tmj_ch22_recurrent_dislocation_and_eminectomy) - *Temporomandibular Joint*
-31. [Surgical Approaches to the Temporomandibular Joint and Mandibular Condyle](#tmj_ch22_surgical_approaches) - *Temporomandibular Joint*
-32. [TMJ Ankylosis: Definition, Classification, Etiopathology and Pathogenesis](#tmj_ch23_definition_classification_etiology) - *Temporomandibular Joint*
-33. [TMJ Ankylosis: Clinical Features, Radiology, Sawhney and CT Grading, and Sequelae](#tmj_ch23_clinical_features_diagnosis_grading) - *Temporomandibular Joint*
-34. [Management of TMJ Ankylosis: Condylectomy, Gap Arthroplasty and Interpositional Arthroplasty](#tmj_ch23_condylectomy_gap_interpositional_arthroplasty) - *Temporomandibular Joint*
-35. [Kaban's Protocol, Temporalis Myofascial Flap and Costochondral Graft Reconstruction](#tmj_ch23_kaban_protocol_temporalis_costochondral) - *Temporomandibular Joint*
-36. [Complications of Ankylosis Surgery, Frey's Syndrome and Reankylosis](#tmj_ch23_complications_frey_syndrome_recurrence) - *Temporomandibular Joint*
-37. [Myofascial Pain Dysfunction Syndrome: Definition, History, Trigger Points and Etiopathogenesis](#tmj_ch24_mpds_definition_etiology) - *Temporomandibular Joint*
-38. [MPDS: Symptoms, History Taking and Physical Examination of the Masticatory System](#tmj_ch24_symptoms_history_examination) - *Temporomandibular Joint*
-39. [MPDS and TMJ Disorders: Radiographs, Advanced Imaging and Psychological Evaluation](#tmj_ch24_imaging_psychological_evaluation) - *Temporomandibular Joint*
-40. [Internal Derangement of the TMJ: Disk Displacement with and without Reduction](#tmj_ch24_internal_derangement) - *Temporomandibular Joint*
-41. [Management of MPDS: Objectives, Diagnostic Blocks, Medication, Physiotherapy and Stress Control](#tmj_ch24_management_medical_physiotherapy) - *Temporomandibular Joint*
-42. [TMJ Intra-articular Injection, Occlusal Splints and Arthrocentesis](#tmj_ch24_injections_splints_arthrocentesis) - *Temporomandibular Joint*
-43. [TMJ Arthroscopy and Surgical Treatment of Temporomandibular Joint Dysfunction](#tmj_ch24_arthroscopy_surgical_treatment) - *Temporomandibular Joint*
-44. [General Care of the Injured Patient and Basic Principles: Priorities, Bleeding Control and Circulation](#trauma_ch29_general_care_principles_abc) - *Maxillofacial Trauma*
-45. [Airway Maintenance in Maxillofacial Trauma: Causes of Obstruction, Nonsurgical Measures and Tracheostomy](#trauma_ch29_airway_maintenance_tracheostomy) - *Maxillofacial Trauma*
-46. [Soft Tissue Injuries of the Face: Wound Management, Types of Wounds, Gunshot Injuries and Supportive Therapy](#trauma_ch29_soft_tissue_injuries_wound_management) - *Maxillofacial Trauma*
-47. [Maxillofacial Skeletal Injuries: Etiology, Preliminary Examination and History Taking](#trauma_ch30_etiology_preliminary_examination_history) - *Maxillofacial Trauma*
-48. [Local Clinical Examination of Maxillofacial Injuries: Extraoral, Intraoral, CSF Leak and Radiological Examination](#trauma_ch30_clinical_examination_radiology) - *Maxillofacial Trauma*
-49. [Fractures of the Jaw Bones: Signs and Symptoms, Principles of Treatment, Reduction (Closed and Open) and Immobilization](#trauma_ch30_fracture_signs_principles_of_treatment) - *Maxillofacial Trauma*
-50. [Intermaxillary Fixation: Dental Wiring Techniques (Essig, Gilmer, Risdon, Ivy, Stout) and Erich Arch Bars](#trauma_ch30_dental_wiring_arch_bars) - *Maxillofacial Trauma*
-51. [Splints for Jaw Fractures: Lateral Compression Splint, Gunning Splint, Peralveolar and Circumferential Wiring, Cast Metal Splint](#trauma_ch30_splints_peralveolar_circumferential_wiring) - *Maxillofacial Trauma*
-52. [Methods of Fixation: External Fixation (Head Cap, Halo), Internal Suspension, Transosseous Wiring, Antral Pack and Balloon](#trauma_ch30_methods_of_fixation_external_internal_suspension) - *Maxillofacial Trauma*
-53. [Bone Plate Osteosynthesis: Compression (AO) Plates, Champy Miniplates, Ideal Osteosynthesis Lines and Complications](#trauma_ch30_bone_plate_osteosynthesis_miniplates) - *Maxillofacial Trauma*
-54. [Applied and Surgical Anatomy of the Middle Third of the Face: Boundaries, Pillars, Nerves, Vessels and Orbit](#trauma_ch31_midface_applied_surgical_anatomy) - *Maxillofacial Trauma*
-55. [Classification of Midfacial Fractures: LeFort, Erich, Rowe and Williams, Marciani Modification and Dentoalveolar Fractures](#trauma_ch31_classification_of_midface_fractures) - *Maxillofacial Trauma*
-56. [LeFort I, II and III Fractures and Midline Separation of the Maxilla: Fracture Lines and Clinical Signs](#trauma_ch31_lefort_fractures_signs) - *Maxillofacial Trauma*
-57. [Fractures of the Zygomatic Complex: Applied Anatomy, Displacement, Classifications (Rowe, Manson, Zing, Ogata) and Signs](#trauma_ch31_zygomatic_complex_fractures) - *Maxillofacial Trauma*
-58. [Diplopia in Midface and Zygomatic Fractures: Types, Causes, Ocular Level, Forced Duction Test and Hess Chart](#trauma_ch31_diplopia_forced_duction_hess) - *Maxillofacial Trauma*
-59. [Enophthalmos, Blindness and Retrobulbar Hemorrhage in Midface Fractures](#trauma_ch31_enophthalmos_blindness_retrobulbar_hemorrhage) - *Maxillofacial Trauma*
-60. [Principles of Treatment of Midfacial Fractures and Methods of Reduction: Manual, Disimpaction Forceps and Elastic Traction](#trauma_ch32_principles_methods_of_reduction_midface) - *Maxillofacial Trauma*
-61. [Conservative and Open Treatment of Midface Fractures: Fixation by LeFort Type, Incisions and Manson's Energy Table](#trauma_ch32_conservative_open_treatment_midface) - *Maxillofacial Trauma*
-62. [Fracture of the Floor of the Orbit (Blow-out Fracture): Mechanism, Diagnosis and Treatment](#trauma_ch32_blowout_orbital_floor_fracture) - *Maxillofacial Trauma*
-63. [Treatment of Zygomatic Complex Fractures: Approaches (Gillies, Keen), Fixation Sites, Orbital Floor and Rim, Coronoid and Malunion](#trauma_ch32_zygomatic_fracture_treatment_approaches) - *Maxillofacial Trauma*
-64. [Fractures of the Nasal Bones: Types, Diagnosis, Closed Reduction (Walsham's and Asche's Forceps), Packing and Splints](#trauma_ch32_nasal_bone_fractures_treatment) - *Maxillofacial Trauma*
-65. [Applied Surgical Anatomy of the Mandible: Structure, Trajectories, Areas of Weakness, Blood Supply and Nerve Supply](#trauma_ch33_applied_anatomy_mandible) - *Maxillofacial Trauma*
-66. [Muscle Action and Displacement of Mandibular Fractures: Symphysis, Canine, Body and Edentulous Mandible](#trauma_ch33_muscle_action_displacement_mandibular_fractures) - *Maxillofacial Trauma*
-67. [Mandibular Fractures: Incidence, Etiology, Kruger's General Classification and Anatomical Classifications](#trauma_ch33_incidence_etiology_kruger_anatomical_classification) - *Maxillofacial Trauma*
-68. [Favorable and Unfavorable Fractures, Kazanjian and Converse Classification, AO (FLOSA) Classification and Grades of Severity](#trauma_ch33_favorability_kazanjian_ao_classification) - *Maxillofacial Trauma*
-69. [Mandibular Fractures in Children: Incidence, Conservative Therapy, Splints and Open Reduction](#trauma_ch34_mandibular_fractures_in_children) - *Maxillofacial Trauma*
-70. [Closed Reduction of Adult Mandibular Fractures and Indications for Open Reduction](#trauma_ch34_closed_reduction_and_open_reduction_indications) - *Maxillofacial Trauma*
-71. [Surgical Approaches to the Mandible: Intraoral Symphysis and Body Approaches and Risdon's Extraoral Incision](#trauma_ch34_surgical_approaches_to_the_mandible) - *Maxillofacial Trauma*
-72. [Transosseous Wiring: Upper Border and Lower Border Techniques and Detached Bone Fragments](#trauma_ch34_transosseous_wiring_upper_and_lower_border) - *Maxillofacial Trauma*
-73. [Teeth in the Line of Fracture: Old and Present Concepts, Management and Absolute Indications for Removal](#trauma_ch34_teeth_in_the_line_of_fracture) - *Maxillofacial Trauma*
-74. [Bone Plating in Mandibular Fractures: Noncompression Miniplate Osteosynthesis, Specifications, Technique and Complications](#trauma_ch34_bone_plating_miniplate_osteosynthesis) - *Maxillofacial Trauma*
-75. [Compression Plates (DCP and Eccentric DCP) and Reconstruction Plates in Mandibular Fractures](#trauma_ch34_compression_and_reconstruction_plates) - *Maxillofacial Trauma*
-76. [Mandibular Fractures with Multiple Facial Fractures and Fractures of the Edentulous Mandible](#trauma_ch34_multiple_facial_fractures_and_edentulous_mandible) - *Maxillofacial Trauma*
-77. [Complications of Mandibular Fracture Management: Early Complications, Malunion, Delayed Union and Nonunion](#trauma_ch34_complications_of_mandibular_fracture_management) - *Maxillofacial Trauma*
-78. [Incidence and Classification of Condylar Fractures: Unilateral or Bilateral, Rowe and Killey, MacLennan and Wassmund](#trauma_ch35_incidence_and_classification_of_condylar_fractures) - *Maxillofacial Trauma*
-79. [Comprehensive and Other Classifications of Condylar Fractures: Lindhal, Thoma, and Spiessel and Schroll](#trauma_ch35_lindhal_thoma_spiessel_classifications) - *Maxillofacial Trauma*
-80. [Etiology and Mechanism of Condylar Fractures](#trauma_ch35_etiology_and_mechanism_of_condylar_fractures) - *Maxillofacial Trauma*
-81. [Diagnostic Findings and Clinical Features of Condylar Fractures](#trauma_ch35_diagnostic_findings_of_condylar_fractures) - *Maxillofacial Trauma*
-82. [Nonsurgical Management of Condylar Fractures](#trauma_ch35_nonsurgical_management_of_condylar_fractures) - *Maxillofacial Trauma*
-83. [Surgical Correction of Condylar Fractures: Indications, Approaches and Fixation by Wiring or Miniplates](#trauma_ch35_surgical_correction_of_condylar_fractures) - *Maxillofacial Trauma*
-84. [Malunion (Dysarthrosis, Meta-arthrosis) and Pseudoarthrosis of the Mandibular Condyle](#trauma_ch35_malunion_dysarthrosis_meta_arthrosis_pseudoarthrosis) - *Maxillofacial Trauma*
-85. [Preprosthetic Surgery: Definition, Objectives, Ideal Denture Base, Examination and Treatment Planning](#prepros_ch36_definition_objectives_denture_base_examination) - *Preprosthetic Surgery*
-86. [Pathophysiology of Edentulous Bone Loss: Causes, Rate and Patterns of Residual Ridge Resorption](#prepros_ch36_edentulous_bone_loss_resorption_patterns) - *Preprosthetic Surgery*
-87. [Alveolectomy and Alveoloplasty: Simple, Intraseptal (Dean), Obwegeser Modification and Secondary](#prepros_ch36_alveolectomy_and_alveoloplasty) - *Preprosthetic Surgery*
-88. [Unfavorable Undercuts and Exostoses: Genial Tubercle, Mylohyoid Ridge, Palatal and Mandibular Tori](#prepros_ch36_genial_tubercle_mylohyoid_ridge_and_tori) - *Preprosthetic Surgery*
-89. [Maxillary Tuberosity Reduction and Soft Tissue Surgery: Flabby Ridge, Denture Hyperplasia, Epulis Fissurata, Papillary Hyperplasia](#prepros_ch36_tuberosity_reduction_and_soft_tissue_surgery) - *Preprosthetic Surgery*
-90. [Frenectomy: Maxillary Labial and Lingual Frenum (Ankyloglossia), Techniques and Complications](#prepros_ch36_frenectomy_labial_and_lingual) - *Preprosthetic Surgery*
-91. [Ridge Extension: Vestibuloplasty of the Labial and Buccal Vestibule (Submucosal, Pocket Inlay, Kazanjian, Godwin, Clark, Obwegeser)](#prepros_ch36_vestibuloplasty_labial_buccal_techniques) - *Preprosthetic Surgery*
-92. [Lingual Vestibuloplasty (Floor of Mouth Lowering): Trauner, Caldwell and Obwegeser Techniques](#prepros_ch36_lingual_vestibuloplasty_floor_of_mouth_lowering) - *Preprosthetic Surgery*
-93. [Ridge Augmentation: Aims, Materials, Superior and Inferior Border, Interpositional, Onlay, Visor and Pedicled Osteotomy](#prepros_ch36_ridge_augmentation_mandibular_and_maxillary) - *Preprosthetic Surgery*
-94. [Sinus Lift, Augmentation with Orthognathic Surgery and Posterior Maxillary Segmental Osteotomy](#prepros_ch36_sinus_lift_orthognathic_augmentation_pmso) - *Preprosthetic Surgery*
-95. [Distraction Osteogenesis for Preprosthetic Purpose and Piezosurgical Ridge Splitting](#prepros_ch36_distraction_osteogenesis_and_ridge_split) - *Preprosthetic Surgery*
-96. [Mental Nerve Transposition and Repositioning of the Inferior Alveolar Nerve](#prepros_ch36_mental_nerve_and_inferior_alveolar_nerve_repositioning) - *Preprosthetic Surgery*
-97. [Cysts of the Jaws and Soft Tissues: Definition, Classification and Cells of Origin](#cyst_ch37_definition_and_classification_of_cysts) - *Cysts and Tumors*
-98. [Cyst Initiation, Enlargement Theories, Bone Resorption and Regression](#cyst_ch37_initiation_enlargement_bone_resorption_regression) - *Cysts and Tumors*
-99. [Primordial Cyst: Clinical, Radiographic and Histological Features, Recurrence and Bramley's Management](#cyst_ch37_primordial_cyst) - *Cysts and Tumors*
-100. [Dentigerous (Follicular) Cyst: Features, Radiographic Types, Treatment and Prognosis](#cyst_ch37_dentigerous_cyst) - *Cysts and Tumors*
-101. [Lateral Periodontal, Botryoid, Glandular Odontogenic and Gingival Cysts (Adult and Newborn)](#cyst_ch37_lateral_periodontal_botryoid_glandular_gingival_cysts) - *Cysts and Tumors*
-102. [Calcifying Odontogenic Cyst (Gorlin's Cyst): Classification, Ghost Cells and Treatment](#cyst_ch37_calcifying_odontogenic_gorlin_cyst) - *Cysts and Tumors*
-103. [Radicular Cyst, Residual Cyst, Paradental Cyst and Multiple Cysts](#cyst_ch37_radicular_residual_paradental_and_multiple_cysts) - *Cysts and Tumors*
-104. [Nonodontogenic Developmental Cysts: Median Mandibular, Median Palatal, Globulomaxillary, Nasopalatine, Nasolabial and Median Lingual](#cyst_ch37_fissural_nasopalatine_nasolabial_cysts) - *Cysts and Tumors*
-105. [Pseudocysts: Solitary (Traumatic) Bone Cyst and Stafne's Idiopathic Bone Cavity](#cyst_ch37_solitary_bone_cyst_and_stafne_cavity) - *Cysts and Tumors*
-106. [Aneurysmal Bone Cyst: Features, Histology and Treatment Options Including Embolization](#cyst_ch37_aneurysmal_bone_cyst) - *Cysts and Tumors*
-107. [Cysts of the Maxillary Antrum, Mucocele and Ranula](#cyst_ch37_antral_cysts_mucocele_and_ranula) - *Cysts and Tumors*
-108. [Developmental Soft Tissue Cysts: Dermoid, Epidermoid, Branchial, Thyroglossal, Cystic Hygroma, Parasitic and Heterotopic](#cyst_ch37_dermoid_branchial_thyroglossal_hygroma_parasitic) - *Cysts and Tumors*
-109. [Diagnosis of Cysts of the Jaws: Clinical Features, Vitality Tests, Radiography, Aspiration, Biopsy and Assessment](#cyst_ch37_diagnosis_aspiration_biopsy_assessment) - *Cysts and Tumors*
-110. [Marsupialization (Decompression): Principle, Indications, Partsch I, Partsch II (Waldron) and Opening into Nose or Antrum](#cyst_ch37_marsupialization_partsch_and_modifications) - *Cysts and Tumors*
-111. [Enucleation of Cysts: Packing, Primary Closure (Intraoral and Extraoral), Reconstruction, Complications and Follow Up](#cyst_ch37_enucleation_complications_follow_up) - *Cysts and Tumors*
-112. [Benign Jaw Tumors: Definitions and Classifications (Odontogenic and Nonodontogenic)](#cyst_ch38_definitions_classification) - *Cysts and Tumors*
-113. [Clinical Evaluation of a Jaw Lesion: History, Examination, Imaging and Biopsy](#cyst_ch38_evaluation_biopsy) - *Cysts and Tumors*
-114. [Principles of Surgical Management of Jaw Tumors, Resection Terminology and Enucleation](#cyst_ch38_surgical_principles_enucleation) - *Cysts and Tumors*
-115. [Marginal (En Bloc) Resection and Peripheral Osteotomy: Intraoral and Extraoral](#cyst_ch38_marginal_resection_peripheral_osteotomy) - *Cysts and Tumors*
-116. [Segmental Resection of the Mandible: Intraoral and Extraoral Approach, Disarticulation and Midline Resection](#cyst_ch38_segmental_resection_disarticulation) - *Cysts and Tumors*
-117. [Maxillectomy for Jaw Tumors: Weber-Fergusson Access, Bone Cuts, Obturator and Modifications](#cyst_ch38_maxillectomy) - *Cysts and Tumors*
-118. [Reconstruction after Jaw Resection: Need, Timing, Immediate and Delayed](#cyst_ch38_reconstruction_after_resection) - *Cysts and Tumors*
-119. [Ameloblastoma: Definition, Origin, Classification, Clinical and Radiological Features](#cyst_ch38_ameloblastoma_clinical_radiology) - *Cysts and Tumors*
-120. [Ameloblastoma: Histopathology and Variants](#cyst_ch38_ameloblastoma_histology_variants) - *Cysts and Tumors*
-121. [Ameloblastoma: Management, Margins, Maxillary Guidelines and Recurrence](#cyst_ch38_ameloblastoma_management) - *Cysts and Tumors*
-122. [Calcifying Epithelial Odontogenic (Pindborg), Squamous and Clear Cell Odontogenic Tumors](#cyst_ch38_ceot_squamous_clear_cell) - *Cysts and Tumors*
-123. [Ameloblastic Fibroma, Fibro-odontoma, Fibrodentinoma and Adenomatoid Odontogenic Tumor](#cyst_ch38_mixed_tumors_aot) - *Cysts and Tumors*
-124. [Odontoma: Compound and Complex Composite Odontoma](#cyst_ch38_odontoma) - *Cysts and Tumors*
-125. [Odontogenic Fibroma, Odontogenic Myxoma and Benign Cementoblastoma](#cyst_ch38_odontogenic_fibroma_myxoma_cementoblastoma) - *Cysts and Tumors*
-126. [Ossifying Fibroma and Juvenile Aggressive Ossifying Fibroma](#cyst_ch38_ossifying_fibroma) - *Cysts and Tumors*
-127. [Osteoma, Gardner Syndrome, Benign Osteoblastoma and Osteochondroma](#cyst_ch38_osteoma_osteoblastoma_osteochondroma) - *Cysts and Tumors*
-128. [Fibro-osseous Lesions and Fibrous Dysplasia of the Jaws](#cyst_ch38_fibrous_dysplasia) - *Cysts and Tumors*
-129. [Cemento-osseous Dysplasias: Periapical, Focal and Florid](#cyst_ch38_cemento_osseous_dysplasias) - *Cysts and Tumors*
-130. [Giant Cell Lesions of the Jaws: Cherubism and Central Giant Cell Granuloma](#cyst_ch38_cherubism_giant_cell_granuloma) - *Cysts and Tumors*
-131. [Keratocystic Odontogenic Tumor: History, Definition, Etiology, Clinical and Radiological Features](#cyst_ch38_kcot_features) - *Cysts and Tumors*
-132. [KCOT: Histopathology, Malignant Change, Recurrence, Genetics and Aspiration](#cyst_ch38_kcot_histology_recurrence) - *Cysts and Tumors*
-133. [KCOT: Treatment Modalities, Bramley's Plan, Carnoy's Solution and Recurrence Data](#cyst_ch38_kcot_treatment) - *Cysts and Tumors*
-134. [Basal Cell Nevus (Gorlin) Syndrome and Future Trends in KCOT](#cyst_ch38_basal_cell_nevus_syndrome) - *Cysts and Tumors*
-135. [Parotid Gland: Surgical Anatomy, Stensen's Duct and Facial Nerve Relations](#saliv_ch39_parotid_anatomy) - *Salivary Gland Disorders*
-136. [Submandibular, Sublingual and Minor Salivary Glands: Surgical Anatomy](#saliv_ch39_submandibular_sublingual_minor) - *Salivary Gland Disorders*
-137. [Salivary Physiology: Secretomotor Pathways, Composition and Functions of Saliva](#saliv_ch39_physiology_saliva) - *Salivary Gland Disorders*
-138. [Classification of Salivary Gland Diseases, Sialorrhea and Xerostomia](#saliv_ch39_classification_sialorrhea_xerostomia) - *Salivary Gland Disorders*
-139. [Sialolithiasis: Etiopathogenesis, Clinical Features, Investigations and Complications](#saliv_ch39_sialolithiasis) - *Salivary Gland Disorders*
-140. [Management of Sialolithiasis: Transoral Sialolithotomy, Lithotripsy and Sialoendoscopy](#saliv_ch39_stone_management) - *Salivary Gland Disorders*
-141. [Sialadenitis: Mumps, Acute Bacterial and Chronic Bacterial Infection](#saliv_ch39_sialadenitis_mumps_bacterial) - *Salivary Gland Disorders*
-142. [Mucocele and Ranula: Salivary Gland Cysts](#saliv_ch39_mucocele_ranula) - *Salivary Gland Disorders*
-143. [Salivary Gland Tumors: Distribution, Pleomorphic Adenoma and Warthin's Tumor](#saliv_ch39_benign_tumors) - *Salivary Gland Disorders*
-144. [Malignant Salivary Tumors and Necrotizing Sialometaplasia](#saliv_ch39_malignant_sialometaplasia) - *Salivary Gland Disorders*
-145. [Sialadenosis and Sjogren's Syndrome](#saliv_ch39_sialadenosis_sjogren) - *Salivary Gland Disorders*
-146. [Sialography: Indications, Contraindications, Technique and Interpretation](#saliv_ch39_sialography) - *Salivary Gland Disorders*
-147. [Salivary Imaging: Plain Films, Scintigraphy, CT, MRI and Ultrasound](#saliv_ch39_imaging_other) - *Salivary Gland Disorders*
-148. [Clinical Examination, Differential Diagnosis and Sialochemistry of Salivary Swellings](#saliv_ch39_examination_dd_sialochemistry) - *Salivary Gland Disorders*
-149. [Parotidectomy: Indications, Incisions, Facial Nerve Identification and Steps](#saliv_ch39_parotidectomy_facial_nerve) - *Salivary Gland Disorders*
-150. [Submandibular Gland Excision and Complications of Salivary Gland Surgery](#saliv_ch39_submandibular_excision_complications) - *Salivary Gland Disorders*
-151. [Orofacial Clefts: Definition, Incidence, Risk of Recurrence and Etiology](#cleft_ch40_incidence_etiology) - *Orofacial Clefts*
-152. [Embryology of the Face and Palate and the Theories of Cleft Formation](#cleft_ch40_embryology) - *Orofacial Clefts*
-153. [Classification of Cleft Lip and Palate, and Associated Syndromes](#cleft_ch40_classification_syndromes) - *Orofacial Clefts*
-154. [Problems of the Cleft Child: Deformity, Hearing, Teeth, Feeding and Speech](#cleft_ch40_problems_feeding_speech) - *Orofacial Clefts*
-155. [Management Protocol of the Cleft Patient: Team, Timing by Age and by Dentition](#cleft_ch40_management_protocol) - *Orofacial Clefts*
-156. [Presurgical Nasoalveolar Moulding (NAM)](#cleft_ch40_nam) - *Orofacial Clefts*
-157. [Alveolar Bone Grafting and Orthodontics in Cleft Lip and Palate](#cleft_ch40_alveolar_graft_orthodontics) - *Orofacial Clefts*
-158. [Unilateral Cleft Lip Repair: Millard's Rotation Advancement](#cleft_ch40_unilateral_lip_repair) - *Orofacial Clefts*
-159. [Bilateral Cleft Lip Repair and Columellar Lengthening](#cleft_ch40_bilateral_lip_repair) - *Orofacial Clefts*
-160. [Cleft Palate Repair: Functions of the Palate, Techniques and Postoperative Care](#cleft_ch40_palate_repair) - *Orofacial Clefts*
-161. [Maxillary Sinus: Anatomy, Blood and Nerve Supply, Growth, Physiology and Functions](#sinus_ch41_anatomy_physiology) - *Maxillary Sinus*
-162. [Applied Surgical Anatomy of the Maxillary Sinus](#sinus_ch41_applied_anatomy) - *Maxillary Sinus*
-163. [Clinical Examination and Radiology of the Maxillary Sinus](#sinus_ch41_examination_radiology) - *Maxillary Sinus*
-164. [Odontogenic Sinusitis: Etiology, Spread from Apical Abscess, Features and Management](#sinus_ch41_odontogenic_sinusitis) - *Maxillary Sinus*
-165. [Acute Maxillary Sinusitis: Signs, Symptoms, Investigations and Management](#sinus_ch41_acute_sinusitis) - *Maxillary Sinus*
-166. [Chronic Maxillary Sinusitis and Surgical Drainage of the Antrum](#sinus_ch41_chronic_sinusitis) - *Maxillary Sinus*
-167. [Oroantral Communication and Fistula: Definition and Etiology](#sinus_ch41_oaf_definition_etiology) - *Maxillary Sinus*
-168. [Oroantral Communication and Fistula: Symptoms, Signs, Confirmation and Sequelae](#sinus_ch41_oaf_clinical_features) - *Maxillary Sinus*
-169. [Management of Oroantral Communication and Fistula: Timing, Supportive and Temporary Measures](#sinus_ch41_oaf_management) - *Maxillary Sinus*
-170. [Buccal Advancement Flap (Rehrmann) and Intranasal Antrostomy](#sinus_ch41_buccal_flap) - *Maxillary Sinus*
-171. [Palatal Rotation Advancement Flap (Ashley) and Combined Flaps](#sinus_ch41_palatal_flap) - *Maxillary Sinus*
-172. [Caldwell-Luc Operation: Indications, Technique and Aftercare](#sinus_ch41_caldwell_luc) - *Maxillary Sinus*
-173. [Functional Endoscopic Sinus Surgery: History, Indications, Anand and Panje Types and Technique](#sinus_ch41_fess) - *Maxillary Sinus*
-174. [Etiology, Classification and Pathways of Odontogenic Infection: Abscess versus Cellulitis, Acute and Chronic Forms](#inf_ch42_etiology_classification_pathways_abscess_cellulitis) - *Orofacial Infections*
-175. [Microbiology of Odontogenic Infections and Antibiotic Therapy: Indications, Selection and Choice of Drug](#inf_ch42_microbiology_and_antibiotic_therapy_of_odontogenic_infection) - *Orofacial Infections*
-176. [Spread of Orofacial Infection: Routes, Lymph Nodes, Factors, Barriers and Anatomical Considerations](#inf_ch42_spread_of_orofacial_infection_lymph_nodes_barriers) - *Orofacial Infections*
-177. [Evaluation of the Patient with Orofacial Infection: History, Examination, Clinical Features and Imaging](#inf_ch42_evaluation_of_patient_with_orofacial_infection_imaging) - *Orofacial Infections*
-178. [Principles of Management of Acute Extensive Orofacial Infection: Airway, Admission, Drainage, Hilton's Method and Supportive Care](#inf_ch42_principles_of_management_incision_drainage_hiltons_method) - *Orofacial Infections*
-179. [Fascial Spaces of the Head and Neck: Organization of Cervical Fascia, Grodinsky and Holyoke Spaces and Classification of Spaces](#inf_ch42_fascial_spaces_cervical_fascia_classification) - *Orofacial Infections*
-180. [Primary Maxillary Spaces: Upper Lip, Canine Fossa, Palatal, Buccal and Infratemporal Space Infections](#inf_ch42_primary_maxillary_spaces_lip_canine_palatal_buccal_infratemporal) - *Orofacial Infections*
-181. [Primary Mandibular Spaces: Submental, Submandibular and Sublingual Space Infections](#inf_ch42_primary_mandibular_spaces_submental_submandibular_sublingual) - *Orofacial Infections*
-182. [Secondary Fascial Spaces: Temporal, Parotid, Masticatory and Submasseteric Space Infections](#inf_ch42_secondary_spaces_temporal_parotid_masticatory_submasseteric) - *Orofacial Infections*
-183. [Pterygomandibular, Lateral Pharyngeal, Retropharyngeal and Peritonsillar Spaces: Anatomy, Features and Drainage](#inf_ch42_pterygomandibular_lateral_pharyngeal_retropharyngeal_peritonsillar) - *Orofacial Infections*
-184. [Pericoronitis and Pericoronal Abscess: Definition, Etiology, Clinical Features and Spread](#inf_ch42_pericoronitis_pericoronal_abscess) - *Orofacial Infections*
-185. [Ludwig's Angina: Definition, Etiology, Pathology, Microbiology, Clinical Features, Spread and Fate](#inf_ch42_ludwigs_angina_definition_etiology_microbiology_clinical_features) - *Orofacial Infections*
-186. [Ludwig's Angina: Principles of Treatment, Airway Maintenance, Surgical Decompression, Antibiotics and Protocol](#inf_ch42_ludwigs_angina_principles_of_treatment_airway_drainage_antibiotics) - *Orofacial Infections*
-187. [Life-Threatening Complications: Carotid Sheath, Brain Abscess, Meningitis, Mediastinitis and Cavernous Sinus Thrombophlebitis](#inf_ch42_complications_carotid_sheath_brain_abscess_meningitis_mediastinitis_cavernous_sinus) - *Orofacial Infections*
-188. [Osteomyelitis of the Jaws: Definition, Predisposing Factors, Etiology, Pathogenesis, Blood Supply and Microbiology](#inf_ch43_osteomyelitis_definition_predisposing_pathogenesis_microbiology) - *Orofacial Infections*
-189. [Classification and Staging of Osteomyelitis: Hudson, Vibhagool and Cierny Systems](#inf_ch43_classification_and_staging_of_osteomyelitis) - *Orofacial Infections*
-190. [Acute Pyogenic Osteomyelitis: Microbiology, Etiology and Clinical Features](#inf_ch43_acute_pyogenic_osteomyelitis_etiology_clinical_features) - *Orofacial Infections*
-191. [Chronic Osteomyelitis: Clinical Features, Radiographic Findings and Imaging (CT, Radioisotope, PET)](#inf_ch43_chronic_osteomyelitis_radiographic_findings_and_imaging) - *Orofacial Infections*
-192. [Management of Osteomyelitis: Principles, Conservative Treatment, Antibiotic Regimens and Complications](#inf_ch43_diagnosis_conservative_management_antibiotic_regimens_complications) - *Orofacial Infections*
-193. [Hyperbaric Oxygen Therapy in Osteomyelitis and Osteoradionecrosis: Principle, Protocols, Contraindications and Complications](#inf_ch43_hyperbaric_oxygen_therapy_in_osteomyelitis_and_orn) - *Orofacial Infections*
-194. [Surgical Management of Osteomyelitis: Drainage, Debridement, Decortication, Sequestrectomy, Saucerization, Resection and Reconstruction](#inf_ch43_surgical_management_decortication_sequestrectomy_saucerization_resection) - *Orofacial Infections*
-195. [Infantile Osteomyelitis, Garre's Sclerosing Osteomyelitis and Chronic Sclerosing Osteomyelitis](#inf_ch43_infantile_garres_and_chronic_sclerosing_osteomyelitis) - *Orofacial Infections*
-196. [Actinomycotic Osteomyelitis of the Jaws: Definition, Types, Pathogenesis, Clinical Features, Diagnosis and Management](#inf_ch43_actinomycotic_osteomyelitis_of_the_jaws) - *Orofacial Infections*
-197. [Tuberculous Osteomyelitis of the Jaw Bones: Etiopathogenesis, Clinical Presentation and the Ten-Point Protocol](#inf_ch43_tuberculous_osteomyelitis_of_the_jaw_bones) - *Orofacial Infections*
-198. [Osteoradionecrosis of the Facial Bones: Radiation Effects, Definition, Incidence, Etiopathology, Clinical and Radiological Features](#inf_ch43_osteoradionecrosis_radiation_effects_definition_etiopathology_clinical_features) - *Orofacial Infections*
-199. [Osteoradionecrosis: Treatment, Marx Staging Protocol (Flowchart 43.1) and Prevention (Pre- and Postirradiation Dental Care)](#inf_ch43_osteoradionecrosis_treatment_staging_algorithm_and_prevention) - *Orofacial Infections*
-200. [Trigeminal Neuralgia: Definition, History, Etiology and Pathogenesis](#neuro_ch44_etiology) - *Facial Neuropathology*
-201. [Trigeminal Neuralgia: General and Clinical Characteristics](#neuro_ch44_clinical) - *Facial Neuropathology*
-202. [Diagnosis of Trigeminal Neuralgia: Criteria, Algorithm and Diagnostic Blocks](#neuro_ch44_diagnosis) - *Facial Neuropathology*
-203. [Medical Management of Trigeminal Neuralgia](#neuro_ch44_medical) - *Facial Neuropathology*
-204. [Surgical Treatment of Trigeminal Neuralgia: Peripheral Injections, Neurectomy, Cryotherapy and Radiofrequency](#neuro_ch44_peripheral) - *Facial Neuropathology*
-205. [Gasserian Ganglion Procedures: Hartel's Points, Glycerol, Radiofrequency and Balloon Compression](#neuro_ch44_gasserian) - *Facial Neuropathology*
-206. [Intracranial Procedures: Microvascular Decompression, Root Section, Tractotomy and Gamma Knife](#neuro_ch44_intracranial) - *Facial Neuropathology*
-207. [Sensory Disturbances: Terminology, Etiology and Incidence of Trigeminal Nerve Injury](#neuro_ch45_terminology) - *Facial Neuropathology*
-208. [Classification of Nerve Injuries: Seddon and Sunderland](#neuro_ch45_classification) - *Facial Neuropathology*
-209. [Neuritis, Neuropathic Events and Traumatic Neuromas](#neuro_ch45_neuroma) - *Facial Neuropathology*
-210. [Evaluation of Trigeminal Nerve Injury and Clinical Neurosensory Testing](#neuro_ch45_evaluation) - *Facial Neuropathology*
-211. [Management of Nerve Injuries: Microneurosurgery, Grafts and Nerve Guidance](#neuro_ch45_management) - *Facial Neuropathology*
-212. [Facial Nerve: Roots, Course, Branches and Ganglia](#neuro_ch46_anatomy) - *Facial Neuropathology*
-213. [Facial Paralysis: Upper and Lower Motor Neuron Types, Signs and Associated Syndromes](#neuro_ch46_palsy_types) - *Facial Neuropathology*
-214. [Etiology of Facial Paralysis, Iatrogenic Injury and Local Anesthetic Palsy](#neuro_ch46_etiology) - *Facial Neuropathology*
-215. [Evaluation of Facial Nerve Function, House-Brackmann Grading and Prognosis](#neuro_ch46_evaluation) - *Facial Neuropathology*
-216. [Surgical Treatment of Facial Nerve Injury: Repair, Grafting, Reanimation and Masking](#neuro_ch46_surgery) - *Facial Neuropathology*
-217. [Bell's Palsy and Ramsay-Hunt Syndrome](#neuro_ch46_bells) - *Facial Neuropathology*
-218. [Premalignant Lesions and Conditions: Definitions, WHO Classification and Risk](#onc_ch47_classification) - *Premalignancy and Oral Cancer*
-219. [Leukoplakia: Definition, Etiology, Clinical Types and Histopathology](#onc_ch47_leukoplakia) - *Premalignancy and Oral Cancer*
-220. [Management of Leukoplakia: Medical Therapy and Surgical Removal](#onc_ch47_leukoplakia_mx) - *Premalignancy and Oral Cancer*
-221. [Erythroplakia](#onc_ch47_erythroplakia) - *Premalignancy and Oral Cancer*
-222. [Oral Submucous Fibrosis: Etiopathogenesis and Clinical Features](#onc_ch47_osmf) - *Premalignancy and Oral Cancer*
-223. [Oral Submucous Fibrosis: Clinical and Histological Classifications](#onc_ch47_osmf_staging) - *Premalignancy and Oral Cancer*
-224. [Management of Oral Submucous Fibrosis](#onc_ch47_osmf_management) - *Premalignancy and Oral Cancer*
-225. [Oral Lichen Planus, Grinspan's Syndrome and Lichenoid Reaction](#onc_ch47_lichen_planus) - *Premalignancy and Oral Cancer*
-226. [Oral Cancer: Incidence, Anatomical Subsites and Etiology](#onc_ch48_etiology) - *Premalignancy and Oral Cancer*
-227. [Oral Cancer: Routes of Spread, Clinical Features and Biopsy](#onc_ch48_spread) - *Premalignancy and Oral Cancer*
-228. [Imaging, FNAC and TNM Staging of Oral Cancer](#onc_ch48_staging) - *Premalignancy and Oral Cancer*
-229. [Management of Oral Cancer: Principles, Early Stage, Radiotherapy and Brachytherapy](#onc_ch48_early) - *Premalignancy and Oral Cancer*
-230. [Surgical Resection: Margins, Approaches, Mandibulectomy and Composite Resection](#onc_ch48_resection) - *Premalignancy and Oral Cancer*
-231. [Reconstruction After Oral Cancer Surgery](#onc_ch48_reconstruction) - *Premalignancy and Oral Cancer*
-232. [Neck Lymph Nodes: Examination, Levels and Management](#onc_ch48_neck) - *Premalignancy and Oral Cancer*
-233. [Neck Dissection: Classification and Skin Incisions](#onc_ch48_neck_dissection) - *Premalignancy and Oral Cancer*
-234. [Adjuvant Therapy, Survival and the Role of the Dental Practitioner](#onc_ch48_adjuvant) - *Premalignancy and Oral Cancer*
-235. [Dental Implants: History, Definitions and Osseointegration](#impl_ch49_osseointegration) - *Implants*
-236. [Implant Rationale and Classification by Placement and Bone Volume](#impl_ch49_classification) - *Implants*
-237. [Bone Density, Prosthetic Options and Loading Protocols](#impl_ch49_density) - *Implants*
-238. [Implant Materials and Titanium Surfaces](#impl_ch49_materials) - *Implants*
-239. [Advantages of Implants and Parts of an Implant System](#impl_ch49_parts) - *Implants*
-240. [Patient Selection, Contraindications and Clinical Examination](#impl_ch49_selection) - *Implants*
-241. [Radiographic Assessment and Treatment Sequence in Implant Dentistry](#impl_ch49_imaging) - *Implants*
-242. [Armamentarium, Surgical Principles, Thermal Injury and Primary Stability](#impl_ch49_principles) - *Implants*
-243. [Surgical Guides, Preoperative Care, Anesthesia, Incisions and Flap Designs](#impl_ch49_flaps) - *Implants*
-244. [Drilling, Insertion, Postoperative Care, Second Stage and Impressions](#impl_ch49_placement) - *Implants*
-245. [Surgical Complications of Implant Therapy](#impl_ch49_complications) - *Implants*
-246. [Peri-implantitis, Explantation, Prosthetic Complications and Maintenance](#impl_ch49_periimplantitis) - *Implants*
-247. [Hemorrhage: Definition, Types and Steps of Hemostasis](#emerg_ch50_types_hemostasis) - *Medical Emergencies*
-248. [Coagulation Factors and the Coagulation Cascade](#emerg_ch50_coagulation) - *Medical Emergencies*
-249. [Evaluation of the Bleeding Patient and Screening Tests (BT, Platelets, PT, PTT)](#emerg_ch50_evaluation) - *Medical Emergencies*
-250. [Local Hemostasis: Mechanical and Thermal Methods](#emerg_ch50_local_mechanical) - *Medical Emergencies*
-251. [Chemical Local Hemostatics and Systemic Agents (Blood Products)](#emerg_ch50_agents) - *Medical Emergencies*
-252. [Control of Hemorrhage from Major Arteries and Arterial Ligation](#emerg_ch50_arteries) - *Medical Emergencies*
-253. [Hemophilia A and B: Severity, Factor Replacement and Dental Management](#emerg_ch50_hemophilia) - *Medical Emergencies*
-254. [Von Willebrand Disease and Acquired Coagulation Disorders (Vitamin K, Liver)](#emerg_ch50_vwd_acquired) - *Medical Emergencies*
-255. [Management of the Patient on Oral Anticoagulants and Antiplatelet Drugs; INR](#emerg_ch50_anticoagulants) - *Medical Emergencies*
-256. [Shock: Definition, Classification, Hypovolemic Shock and Its Management](#emerg_ch50_shock) - *Medical Emergencies*
-257. [Cardiogenic, Septic and Neurogenic Shock (Vasovagal Syncope)](#emerg_ch50_shock_other) - *Medical Emergencies*
-258. [Medical Emergencies in the Dental Clinic: Definition, Patient at Risk and Preparedness](#emerg_ch51_preparedness) - *Medical Emergencies*
-259. [Emergency Drug Kit: Essential and Optional Drugs with Doses](#emerg_ch51_drug_kit) - *Medical Emergencies*
-260. [Emergency Instruments and Equipment: AED, Oxygen, Airway Devices and Monitors](#emerg_ch51_equipment) - *Medical Emergencies*
-261. [Emergency Drugs I: Adrenaline, Oxygen, Diazepam, Salbutamol, Saline, Atropine, Antihistamine, Nitroglycerin, Hydrocortisone](#emerg_ch51_drugs_first) - *Medical Emergencies*
-262. [Emergency Drugs II: Dextrose, Esmolol, Ephedrine, Glucagon, Naloxone, Flumazenil, Aspirin, Ammonia](#emerg_ch51_drugs_second) - *Medical Emergencies*
-263. [Basic Life Support and the Automatic External Defibrillator in the Dental Clinic](#emerg_ch51_bls) - *Medical Emergencies*
-264. [Vasovagal Syncope and Hyperventilation](#emerg_ch51_syncope) - *Medical Emergencies*
-265. [Asthma and Bronchospasm; Allergic Reaction and Anaphylaxis](#emerg_ch51_asthma_anaphylaxis) - *Medical Emergencies*
-266. [Hypoglycemia and Hyperglycemia in the Dental Clinic](#emerg_ch51_glycemic) - *Medical Emergencies*
-267. [Angina Pectoris and Acute Myocardial Infarction](#emerg_ch51_chest_pain) - *Medical Emergencies*
-268. [Seizures and Drug Overdose Reactions (Lidocaine, Opioid, Benzodiazepine)](#emerg_ch51_seizure_overdose) - *Medical Emergencies*
-269. [Choking, Foreign Body Aspiration and Cricothyrotomy](#emerg_ch51_foreign_body) - *Medical Emergencies*
-270. [Hypotension and Hypertension in the Dental Chair](#emerg_ch51_bp) - *Medical Emergencies*
-271. [Cerebrovascular Accident and Transient Ischemic Attack](#emerg_ch51_stroke) - *Medical Emergencies*
-272. [Cardiac Arrest and CPR: Definition, Pathophysiology, Causes and Diagnosis](#emerg_ch52_arrest) - *Medical Emergencies*
-273. [Basic Life Support: Airway Management and Foreign Body Obstruction](#emerg_ch52_airway) - *Medical Emergencies*
-274. [Basic Life Support: Breathing and Expired Air Resuscitation](#emerg_ch52_breathing) - *Medical Emergencies*
-275. [Basic Life Support: Circulation Check and External Cardiac Compression](#emerg_ch52_compression) - *Medical Emergencies*
-276. [Advanced Cardiac Life Support: Surveys and Drug Therapy](#emerg_ch52_acls) - *Medical Emergencies*
-277. [Other CPR Drugs, Post-Arrest Complications and Outcome of Resuscitation](#emerg_ch52_outcome) - *Medical Emergencies*
-278. [Advances in Imaging: Digital Radiography, CT, MRI, PET and PET/CT](#adv_ch53_imaging) - *Recent Advances*
-279. [3D Surface Imaging, Rapid Prototyping, Stereolithography, Surgical Guides and Custom Implants](#adv_ch53_models_guides) - *Recent Advances*
-280. [Intraoperative Navigation and Robotic Surgery](#adv_ch53_navigation_robotics) - *Recent Advances*
-281. [Minimally Invasive Surgery and Endoscopy in the Maxillofacial Region](#adv_ch53_endoscopy) - *Recent Advances*
-282. [Tissue Engineering and Regeneration: BMP, Stem Cells and Scaffolds](#adv_ch53_tissue_engineering) - *Recent Advances*
-283. [Advances in Local Anesthesia: Articaine, Phentolamine Reversal and Delivery Devices](#adv_ch53_local_anesthesia) - *Recent Advances*
-284. [Advances in TMJ Surgery: Arthroscopy, One Point Arthroscopy and Buccal Pad of Fat](#adv_ch53_tmj) - *Recent Advances*
-285. [Trauma Advances I: IMF Screws, Rapid IMF, Resorbable Plates and SonicWeld](#adv_ch53_fixation_resorbable) - *Recent Advances*
-286. [Trauma Advances II: Self-drilling Screws, Locking, 3D and Condylar Plates, Porous Polyethylene](#adv_ch53_fixation_plates) - *Recent Advances*
-287. [Advances in Topical Hemostatic Agents and Tissue Sealants](#adv_ch53_hemostats) - *Recent Advances*
-288. [Atraumatic Extraction: Luxators, Periotomes, Piezotome, Easy X-TRAC and Physics Forceps](#adv_ch53_atraumatic) - *Recent Advances*
-289. [Ultrasonic and Plasma Tissue Dissection; Hydrogen Peroxide Gas Plasma Sterilization](#adv_ch53_dissection_sterilization) - *Recent Advances*
-290. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+3. [Diagnostic Sequence and History Taking](#prin_ch02_history) - *Principles of Oral Surgery*
+4. [Extraoral Examination: Inspection, Palpation, Lymph Nodes and Auscultation](#prin_ch02_extraoral) - *Principles of Oral Surgery*
+5. [Intraoral Examination and Provisional Diagnosis](#prin_ch02_intraoral) - *Principles of Oral Surgery*
+6. [Principles of Diagnostic Imaging and Intraoral Radiographs](#prin_ch02_imaging_intraoral) - *Principles of Oral Surgery*
+7. [Extraoral Radiographic Views and Shortfalls of Plain Films](#prin_ch02_extraoral_views) - *Principles of Oral Surgery*
+8. [Tomography, CT, 3D CT and DentaScan](#prin_ch02_ct) - *Principles of Oral Surgery*
+9. [Magnetic Resonance Imaging and Ultrasonography](#prin_ch02_mri_usg) - *Principles of Oral Surgery*
+10. [Scintigraphy (Radionuclide Bone Scan)](#prin_ch02_scintigraphy) - *Principles of Oral Surgery*
+11. [Sialography, Arthrography, Angiography and Electrocardiography](#prin_ch02_contrast_ecg) - *Principles of Oral Surgery*
+12. [Hematological Investigations and Coagulation Tests](#prin_ch02_hematology) - *Principles of Oral Surgery*
+13. [Biochemical, Specific and Urine Investigations, Culture and Sensitivity](#prin_ch02_biochemistry) - *Principles of Oral Surgery*
+14. [Biopsy: Definition, Aims, Indications and Suspicion of Malignancy](#prin_ch02_biopsy) - *Principles of Oral Surgery*
+15. [Screening Adjuncts: Cytology, Toluidine Blue, Brush Biopsy and Light Based Tests](#prin_ch02_screening) - *Principles of Oral Surgery*
+16. [Methods of Biopsy: FNAC, Core, Punch, Incisional and Excisional](#prin_ch02_biopsy_methods) - *Principles of Oral Surgery*
+17. [Biopsy Principles, Specimen Care, Intraosseous Biopsy and Intraoperative Tests](#prin_ch02_biopsy_principles) - *Principles of Oral Surgery*
+18. [Local Anesthesia: Definitions, Classification of Agents, Nerve Physiology & Mechanism of Action](#la_ch09_definitions_classification_mechanism) - *Local Anesthesia*
+19. [Pharmacology of Local Anesthetics: Lignocaine, Cartridge Composition, Epinephrine, Felypressin & Maximum Doses](#la_ch09_pharmacology_lignocaine_vasoconstrictors_doses) - *Local Anesthesia*
+20. [Armamentarium, Topical Anesthesia & Infiltration Techniques in Local Anesthesia](#la_ch09_armamentarium_topical_infiltration) - *Local Anesthesia*
+21. [Maxillary Nerve Blocks: PSA, Infraorbital, Palatine, Nasopalatine & Extraoral Maxillary Block](#la_ch09_maxillary_nerve_blocks) - *Local Anesthesia*
+22. [Mandibular Nerve Blocks: Inferior Alveolar (Pterygomandibular), Mental, Gow-Gates & Vazirani-Akinosi](#la_ch09_mandibular_nerve_blocks_ianb_gow_gates_akinosi) - *Local Anesthesia*
+23. [Complications of Local Anesthesia: Local & Systemic, Causes, Prevention & Management](#la_ch09_complications_management) - *Local Anesthesia*
+24. [Exodontia: Definitions, Techniques of Extraction, Indications & Contraindications](#exo_ch18_techniques_indications_contraindications) - *Exodontia and Minor Oral Surgery*
+25. [Extraction Forceps, Elevators & Mechanical Principles (Lever, Wedge, Wheel and Axle)](#exo_ch18_forceps_elevators_mechanical_principles) - *Exodontia and Minor Oral Surgery*
+26. [Intra-alveolar (Simple) Extraction: Preparation, Positions & Step-by-Step Procedure](#exo_ch18_simple_extraction_procedure) - *Exodontia and Minor Oral Surgery*
+27. [Complications of Tooth Extraction & Post-Extraction Care (with Appendix 1 Management)](#exo_ch18_complications_post_extraction_care) - *Exodontia and Minor Oral Surgery*
+28. [Minor Oral Surgery: Purpose, Principles, Surgical Diagnosis & Basic Necessities](#exo_ch19_principles_surgical_diagnosis_necessities) - *Exodontia and Minor Oral Surgery*
+29. [Transalveolar (Open) Extraction: Indications, Pre-extraction Assessment, Multiple Extractions & Postage Stamp Technique](#exo_ch19_transalveolar_extraction_assessment_postage_stamp) - *Exodontia and Minor Oral Surgery*
+30. [Incisions and Flap Design in Oral Surgery](#exo_ch19_incisions_flap_design) - *Exodontia and Minor Oral Surgery*
+31. [Tissue Handling, Hemostasis, Dead Space, Decontamination & Debridement](#exo_ch19_tissue_handling_hemostasis_dead_space_debridement) - *Exodontia and Minor Oral Surgery*
+32. [Impacted Teeth: Definitions, Terminology, Etiology & Theories of Impaction](#exo_ch20_impaction_definitions_etiology) - *Exodontia and Minor Oral Surgery*
+33. [Supernumerary Teeth & Frequency of Impacted Teeth](#exo_ch20_supernumerary_teeth_frequency) - *Exodontia and Minor Oral Surgery*
+34. [Indications for Removal of Impacted Third Molars, Pericoronitis & Risk-Benefit](#exo_ch20_indications_pericoronitis_risk_benefit) - *Exodontia and Minor Oral Surgery*
+35. [Classification of Impacted Teeth: AAOMS, Winter, Pell and Gregory, Quek, Maxillary Third Molar & Canine Classes](#exo_ch20_classification_impacted_teeth) - *Exodontia and Minor Oral Surgery*
+36. [Radiological Examination, Factors of Surgical Difficulty & Difficulty Indices](#exo_ch20_radiology_difficulty_indices) - *Exodontia and Minor Oral Surgery*
+37. [Surgical Removal of Impacted Teeth: Isolation, Anesthesia, Flaps, Bone Removal, Sectioning & Closure](#exo_ch20_surgical_removal_technique) - *Exodontia and Minor Oral Surgery*
+38. [Germectomy, Coronectomy & Complications of Impacted Tooth Surgery](#exo_ch20_germectomy_coronectomy_complications) - *Exodontia and Minor Oral Surgery*
+39. [Surgical Endodontics: Definition, Objectives, Indications & Contraindications](#exo_ch21_surgical_endodontics_indications_contraindications) - *Exodontia and Minor Oral Surgery*
+40. [Apicoectomy: Procedures, Flaps, Steps, Retropreparation, Retrograde Filling & Complications](#exo_ch21_apicoectomy_technique_retrograde_filling) - *Exodontia and Minor Oral Surgery*
+41. [Anatomy of the Temporomandibular Joint: Bony Components, Capsule, Ligaments and Articular Disk](#tmj_ch22_anatomy_capsule_ligaments_disk) - *Temporomandibular Joint*
+42. [TMJ: Blood Supply, Nerve Supply, Movements and Distinctive Features](#tmj_ch22_nerve_supply_movements_features) - *Temporomandibular Joint*
+43. [Classification of Temporomandibular Joint Disorders and Trismus](#tmj_ch22_disorders_classification_trismus) - *Temporomandibular Joint*
+44. [Dislocation of the TMJ: Classification, Acute Dislocation, Reduction and Long-standing Dislocation](#tmj_ch22_acute_and_long_standing_dislocation) - *Temporomandibular Joint*
+45. [Chronic Recurrent (Habitual) Dislocation of the TMJ: Etiology, Management and Eminectomy](#tmj_ch22_recurrent_dislocation_and_eminectomy) - *Temporomandibular Joint*
+46. [Surgical Approaches to the Temporomandibular Joint and Mandibular Condyle](#tmj_ch22_surgical_approaches) - *Temporomandibular Joint*
+47. [TMJ Ankylosis: Definition, Classification, Etiopathology and Pathogenesis](#tmj_ch23_definition_classification_etiology) - *Temporomandibular Joint*
+48. [TMJ Ankylosis: Clinical Features, Radiology, Sawhney and CT Grading, and Sequelae](#tmj_ch23_clinical_features_diagnosis_grading) - *Temporomandibular Joint*
+49. [Management of TMJ Ankylosis: Condylectomy, Gap Arthroplasty and Interpositional Arthroplasty](#tmj_ch23_condylectomy_gap_interpositional_arthroplasty) - *Temporomandibular Joint*
+50. [Kaban's Protocol, Temporalis Myofascial Flap and Costochondral Graft Reconstruction](#tmj_ch23_kaban_protocol_temporalis_costochondral) - *Temporomandibular Joint*
+51. [Complications of Ankylosis Surgery, Frey's Syndrome and Reankylosis](#tmj_ch23_complications_frey_syndrome_recurrence) - *Temporomandibular Joint*
+52. [Myofascial Pain Dysfunction Syndrome: Definition, History, Trigger Points and Etiopathogenesis](#tmj_ch24_mpds_definition_etiology) - *Temporomandibular Joint*
+53. [MPDS: Symptoms, History Taking and Physical Examination of the Masticatory System](#tmj_ch24_symptoms_history_examination) - *Temporomandibular Joint*
+54. [MPDS and TMJ Disorders: Radiographs, Advanced Imaging and Psychological Evaluation](#tmj_ch24_imaging_psychological_evaluation) - *Temporomandibular Joint*
+55. [Internal Derangement of the TMJ: Disk Displacement with and without Reduction](#tmj_ch24_internal_derangement) - *Temporomandibular Joint*
+56. [Management of MPDS: Objectives, Diagnostic Blocks, Medication, Physiotherapy and Stress Control](#tmj_ch24_management_medical_physiotherapy) - *Temporomandibular Joint*
+57. [TMJ Intra-articular Injection, Occlusal Splints and Arthrocentesis](#tmj_ch24_injections_splints_arthrocentesis) - *Temporomandibular Joint*
+58. [TMJ Arthroscopy and Surgical Treatment of Temporomandibular Joint Dysfunction](#tmj_ch24_arthroscopy_surgical_treatment) - *Temporomandibular Joint*
+59. [General Care of the Injured Patient and Basic Principles: Priorities, Bleeding Control and Circulation](#trauma_ch29_general_care_principles_abc) - *Maxillofacial Trauma*
+60. [Airway Maintenance in Maxillofacial Trauma: Causes of Obstruction, Nonsurgical Measures and Tracheostomy](#trauma_ch29_airway_maintenance_tracheostomy) - *Maxillofacial Trauma*
+61. [Soft Tissue Injuries of the Face: Wound Management, Types of Wounds, Gunshot Injuries and Supportive Therapy](#trauma_ch29_soft_tissue_injuries_wound_management) - *Maxillofacial Trauma*
+62. [Maxillofacial Skeletal Injuries: Etiology, Preliminary Examination and History Taking](#trauma_ch30_etiology_preliminary_examination_history) - *Maxillofacial Trauma*
+63. [Local Clinical Examination of Maxillofacial Injuries: Extraoral, Intraoral, CSF Leak and Radiological Examination](#trauma_ch30_clinical_examination_radiology) - *Maxillofacial Trauma*
+64. [Fractures of the Jaw Bones: Signs and Symptoms, Principles of Treatment, Reduction (Closed and Open) and Immobilization](#trauma_ch30_fracture_signs_principles_of_treatment) - *Maxillofacial Trauma*
+65. [Intermaxillary Fixation: Dental Wiring Techniques (Essig, Gilmer, Risdon, Ivy, Stout) and Erich Arch Bars](#trauma_ch30_dental_wiring_arch_bars) - *Maxillofacial Trauma*
+66. [Splints for Jaw Fractures: Lateral Compression Splint, Gunning Splint, Peralveolar and Circumferential Wiring, Cast Metal Splint](#trauma_ch30_splints_peralveolar_circumferential_wiring) - *Maxillofacial Trauma*
+67. [Methods of Fixation: External Fixation (Head Cap, Halo), Internal Suspension, Transosseous Wiring, Antral Pack and Balloon](#trauma_ch30_methods_of_fixation_external_internal_suspension) - *Maxillofacial Trauma*
+68. [Bone Plate Osteosynthesis: Compression (AO) Plates, Champy Miniplates, Ideal Osteosynthesis Lines and Complications](#trauma_ch30_bone_plate_osteosynthesis_miniplates) - *Maxillofacial Trauma*
+69. [Applied and Surgical Anatomy of the Middle Third of the Face: Boundaries, Pillars, Nerves, Vessels and Orbit](#trauma_ch31_midface_applied_surgical_anatomy) - *Maxillofacial Trauma*
+70. [Classification of Midfacial Fractures: LeFort, Erich, Rowe and Williams, Marciani Modification and Dentoalveolar Fractures](#trauma_ch31_classification_of_midface_fractures) - *Maxillofacial Trauma*
+71. [LeFort I, II and III Fractures and Midline Separation of the Maxilla: Fracture Lines and Clinical Signs](#trauma_ch31_lefort_fractures_signs) - *Maxillofacial Trauma*
+72. [Fractures of the Zygomatic Complex: Applied Anatomy, Displacement, Classifications (Rowe, Manson, Zing, Ogata) and Signs](#trauma_ch31_zygomatic_complex_fractures) - *Maxillofacial Trauma*
+73. [Diplopia in Midface and Zygomatic Fractures: Types, Causes, Ocular Level, Forced Duction Test and Hess Chart](#trauma_ch31_diplopia_forced_duction_hess) - *Maxillofacial Trauma*
+74. [Enophthalmos, Blindness and Retrobulbar Hemorrhage in Midface Fractures](#trauma_ch31_enophthalmos_blindness_retrobulbar_hemorrhage) - *Maxillofacial Trauma*
+75. [Principles of Treatment of Midfacial Fractures and Methods of Reduction: Manual, Disimpaction Forceps and Elastic Traction](#trauma_ch32_principles_methods_of_reduction_midface) - *Maxillofacial Trauma*
+76. [Conservative and Open Treatment of Midface Fractures: Fixation by LeFort Type, Incisions and Manson's Energy Table](#trauma_ch32_conservative_open_treatment_midface) - *Maxillofacial Trauma*
+77. [Fracture of the Floor of the Orbit (Blow-out Fracture): Mechanism, Diagnosis and Treatment](#trauma_ch32_blowout_orbital_floor_fracture) - *Maxillofacial Trauma*
+78. [Treatment of Zygomatic Complex Fractures: Approaches (Gillies, Keen), Fixation Sites, Orbital Floor and Rim, Coronoid and Malunion](#trauma_ch32_zygomatic_fracture_treatment_approaches) - *Maxillofacial Trauma*
+79. [Fractures of the Nasal Bones: Types, Diagnosis, Closed Reduction (Walsham's and Asche's Forceps), Packing and Splints](#trauma_ch32_nasal_bone_fractures_treatment) - *Maxillofacial Trauma*
+80. [Applied Surgical Anatomy of the Mandible: Structure, Trajectories, Areas of Weakness, Blood Supply and Nerve Supply](#trauma_ch33_applied_anatomy_mandible) - *Maxillofacial Trauma*
+81. [Muscle Action and Displacement of Mandibular Fractures: Symphysis, Canine, Body and Edentulous Mandible](#trauma_ch33_muscle_action_displacement_mandibular_fractures) - *Maxillofacial Trauma*
+82. [Mandibular Fractures: Incidence, Etiology, Kruger's General Classification and Anatomical Classifications](#trauma_ch33_incidence_etiology_kruger_anatomical_classification) - *Maxillofacial Trauma*
+83. [Favorable and Unfavorable Fractures, Kazanjian and Converse Classification, AO (FLOSA) Classification and Grades of Severity](#trauma_ch33_favorability_kazanjian_ao_classification) - *Maxillofacial Trauma*
+84. [Mandibular Fractures in Children: Incidence, Conservative Therapy, Splints and Open Reduction](#trauma_ch34_mandibular_fractures_in_children) - *Maxillofacial Trauma*
+85. [Closed Reduction of Adult Mandibular Fractures and Indications for Open Reduction](#trauma_ch34_closed_reduction_and_open_reduction_indications) - *Maxillofacial Trauma*
+86. [Surgical Approaches to the Mandible: Intraoral Symphysis and Body Approaches and Risdon's Extraoral Incision](#trauma_ch34_surgical_approaches_to_the_mandible) - *Maxillofacial Trauma*
+87. [Transosseous Wiring: Upper Border and Lower Border Techniques and Detached Bone Fragments](#trauma_ch34_transosseous_wiring_upper_and_lower_border) - *Maxillofacial Trauma*
+88. [Teeth in the Line of Fracture: Old and Present Concepts, Management and Absolute Indications for Removal](#trauma_ch34_teeth_in_the_line_of_fracture) - *Maxillofacial Trauma*
+89. [Bone Plating in Mandibular Fractures: Noncompression Miniplate Osteosynthesis, Specifications, Technique and Complications](#trauma_ch34_bone_plating_miniplate_osteosynthesis) - *Maxillofacial Trauma*
+90. [Compression Plates (DCP and Eccentric DCP) and Reconstruction Plates in Mandibular Fractures](#trauma_ch34_compression_and_reconstruction_plates) - *Maxillofacial Trauma*
+91. [Mandibular Fractures with Multiple Facial Fractures and Fractures of the Edentulous Mandible](#trauma_ch34_multiple_facial_fractures_and_edentulous_mandible) - *Maxillofacial Trauma*
+92. [Complications of Mandibular Fracture Management: Early Complications, Malunion, Delayed Union and Nonunion](#trauma_ch34_complications_of_mandibular_fracture_management) - *Maxillofacial Trauma*
+93. [Incidence and Classification of Condylar Fractures: Unilateral or Bilateral, Rowe and Killey, MacLennan and Wassmund](#trauma_ch35_incidence_and_classification_of_condylar_fractures) - *Maxillofacial Trauma*
+94. [Comprehensive and Other Classifications of Condylar Fractures: Lindhal, Thoma, and Spiessel and Schroll](#trauma_ch35_lindhal_thoma_spiessel_classifications) - *Maxillofacial Trauma*
+95. [Etiology and Mechanism of Condylar Fractures](#trauma_ch35_etiology_and_mechanism_of_condylar_fractures) - *Maxillofacial Trauma*
+96. [Diagnostic Findings and Clinical Features of Condylar Fractures](#trauma_ch35_diagnostic_findings_of_condylar_fractures) - *Maxillofacial Trauma*
+97. [Nonsurgical Management of Condylar Fractures](#trauma_ch35_nonsurgical_management_of_condylar_fractures) - *Maxillofacial Trauma*
+98. [Surgical Correction of Condylar Fractures: Indications, Approaches and Fixation by Wiring or Miniplates](#trauma_ch35_surgical_correction_of_condylar_fractures) - *Maxillofacial Trauma*
+99. [Malunion (Dysarthrosis, Meta-arthrosis) and Pseudoarthrosis of the Mandibular Condyle](#trauma_ch35_malunion_dysarthrosis_meta_arthrosis_pseudoarthrosis) - *Maxillofacial Trauma*
+100. [Preprosthetic Surgery: Definition, Objectives, Ideal Denture Base, Examination and Treatment Planning](#prepros_ch36_definition_objectives_denture_base_examination) - *Preprosthetic Surgery*
+101. [Pathophysiology of Edentulous Bone Loss: Causes, Rate and Patterns of Residual Ridge Resorption](#prepros_ch36_edentulous_bone_loss_resorption_patterns) - *Preprosthetic Surgery*
+102. [Alveolectomy and Alveoloplasty: Simple, Intraseptal (Dean), Obwegeser Modification and Secondary](#prepros_ch36_alveolectomy_and_alveoloplasty) - *Preprosthetic Surgery*
+103. [Unfavorable Undercuts and Exostoses: Genial Tubercle, Mylohyoid Ridge, Palatal and Mandibular Tori](#prepros_ch36_genial_tubercle_mylohyoid_ridge_and_tori) - *Preprosthetic Surgery*
+104. [Maxillary Tuberosity Reduction and Soft Tissue Surgery: Flabby Ridge, Denture Hyperplasia, Epulis Fissurata, Papillary Hyperplasia](#prepros_ch36_tuberosity_reduction_and_soft_tissue_surgery) - *Preprosthetic Surgery*
+105. [Frenectomy: Maxillary Labial and Lingual Frenum (Ankyloglossia), Techniques and Complications](#prepros_ch36_frenectomy_labial_and_lingual) - *Preprosthetic Surgery*
+106. [Ridge Extension: Vestibuloplasty of the Labial and Buccal Vestibule (Submucosal, Pocket Inlay, Kazanjian, Godwin, Clark, Obwegeser)](#prepros_ch36_vestibuloplasty_labial_buccal_techniques) - *Preprosthetic Surgery*
+107. [Lingual Vestibuloplasty (Floor of Mouth Lowering): Trauner, Caldwell and Obwegeser Techniques](#prepros_ch36_lingual_vestibuloplasty_floor_of_mouth_lowering) - *Preprosthetic Surgery*
+108. [Ridge Augmentation: Aims, Materials, Superior and Inferior Border, Interpositional, Onlay, Visor and Pedicled Osteotomy](#prepros_ch36_ridge_augmentation_mandibular_and_maxillary) - *Preprosthetic Surgery*
+109. [Sinus Lift, Augmentation with Orthognathic Surgery and Posterior Maxillary Segmental Osteotomy](#prepros_ch36_sinus_lift_orthognathic_augmentation_pmso) - *Preprosthetic Surgery*
+110. [Distraction Osteogenesis for Preprosthetic Purpose and Piezosurgical Ridge Splitting](#prepros_ch36_distraction_osteogenesis_and_ridge_split) - *Preprosthetic Surgery*
+111. [Mental Nerve Transposition and Repositioning of the Inferior Alveolar Nerve](#prepros_ch36_mental_nerve_and_inferior_alveolar_nerve_repositioning) - *Preprosthetic Surgery*
+112. [Cysts of the Jaws and Soft Tissues: Definition, Classification and Cells of Origin](#cyst_ch37_definition_and_classification_of_cysts) - *Cysts and Tumors*
+113. [Cyst Initiation, Enlargement Theories, Bone Resorption and Regression](#cyst_ch37_initiation_enlargement_bone_resorption_regression) - *Cysts and Tumors*
+114. [Primordial Cyst: Clinical, Radiographic and Histological Features, Recurrence and Bramley's Management](#cyst_ch37_primordial_cyst) - *Cysts and Tumors*
+115. [Dentigerous (Follicular) Cyst: Features, Radiographic Types, Treatment and Prognosis](#cyst_ch37_dentigerous_cyst) - *Cysts and Tumors*
+116. [Lateral Periodontal, Botryoid, Glandular Odontogenic and Gingival Cysts (Adult and Newborn)](#cyst_ch37_lateral_periodontal_botryoid_glandular_gingival_cysts) - *Cysts and Tumors*
+117. [Calcifying Odontogenic Cyst (Gorlin's Cyst): Classification, Ghost Cells and Treatment](#cyst_ch37_calcifying_odontogenic_gorlin_cyst) - *Cysts and Tumors*
+118. [Radicular Cyst, Residual Cyst, Paradental Cyst and Multiple Cysts](#cyst_ch37_radicular_residual_paradental_and_multiple_cysts) - *Cysts and Tumors*
+119. [Nonodontogenic Developmental Cysts: Median Mandibular, Median Palatal, Globulomaxillary, Nasopalatine, Nasolabial and Median Lingual](#cyst_ch37_fissural_nasopalatine_nasolabial_cysts) - *Cysts and Tumors*
+120. [Pseudocysts: Solitary (Traumatic) Bone Cyst and Stafne's Idiopathic Bone Cavity](#cyst_ch37_solitary_bone_cyst_and_stafne_cavity) - *Cysts and Tumors*
+121. [Aneurysmal Bone Cyst: Features, Histology and Treatment Options Including Embolization](#cyst_ch37_aneurysmal_bone_cyst) - *Cysts and Tumors*
+122. [Cysts of the Maxillary Antrum, Mucocele and Ranula](#cyst_ch37_antral_cysts_mucocele_and_ranula) - *Cysts and Tumors*
+123. [Developmental Soft Tissue Cysts: Dermoid, Epidermoid, Branchial, Thyroglossal, Cystic Hygroma, Parasitic and Heterotopic](#cyst_ch37_dermoid_branchial_thyroglossal_hygroma_parasitic) - *Cysts and Tumors*
+124. [Diagnosis of Cysts of the Jaws: Clinical Features, Vitality Tests, Radiography, Aspiration, Biopsy and Assessment](#cyst_ch37_diagnosis_aspiration_biopsy_assessment) - *Cysts and Tumors*
+125. [Marsupialization (Decompression): Principle, Indications, Partsch I, Partsch II (Waldron) and Opening into Nose or Antrum](#cyst_ch37_marsupialization_partsch_and_modifications) - *Cysts and Tumors*
+126. [Enucleation of Cysts: Packing, Primary Closure (Intraoral and Extraoral), Reconstruction, Complications and Follow Up](#cyst_ch37_enucleation_complications_follow_up) - *Cysts and Tumors*
+127. [Benign Jaw Tumors: Definitions and Classifications (Odontogenic and Nonodontogenic)](#cyst_ch38_definitions_classification) - *Cysts and Tumors*
+128. [Clinical Evaluation of a Jaw Lesion: History, Examination, Imaging and Biopsy](#cyst_ch38_evaluation_biopsy) - *Cysts and Tumors*
+129. [Principles of Surgical Management of Jaw Tumors, Resection Terminology and Enucleation](#cyst_ch38_surgical_principles_enucleation) - *Cysts and Tumors*
+130. [Marginal (En Bloc) Resection and Peripheral Osteotomy: Intraoral and Extraoral](#cyst_ch38_marginal_resection_peripheral_osteotomy) - *Cysts and Tumors*
+131. [Segmental Resection of the Mandible: Intraoral and Extraoral Approach, Disarticulation and Midline Resection](#cyst_ch38_segmental_resection_disarticulation) - *Cysts and Tumors*
+132. [Maxillectomy for Jaw Tumors: Weber-Fergusson Access, Bone Cuts, Obturator and Modifications](#cyst_ch38_maxillectomy) - *Cysts and Tumors*
+133. [Reconstruction after Jaw Resection: Need, Timing, Immediate and Delayed](#cyst_ch38_reconstruction_after_resection) - *Cysts and Tumors*
+134. [Ameloblastoma: Definition, Origin, Classification, Clinical and Radiological Features](#cyst_ch38_ameloblastoma_clinical_radiology) - *Cysts and Tumors*
+135. [Ameloblastoma: Histopathology and Variants](#cyst_ch38_ameloblastoma_histology_variants) - *Cysts and Tumors*
+136. [Ameloblastoma: Management, Margins, Maxillary Guidelines and Recurrence](#cyst_ch38_ameloblastoma_management) - *Cysts and Tumors*
+137. [Calcifying Epithelial Odontogenic (Pindborg), Squamous and Clear Cell Odontogenic Tumors](#cyst_ch38_ceot_squamous_clear_cell) - *Cysts and Tumors*
+138. [Ameloblastic Fibroma, Fibro-odontoma, Fibrodentinoma and Adenomatoid Odontogenic Tumor](#cyst_ch38_mixed_tumors_aot) - *Cysts and Tumors*
+139. [Odontoma: Compound and Complex Composite Odontoma](#cyst_ch38_odontoma) - *Cysts and Tumors*
+140. [Odontogenic Fibroma, Odontogenic Myxoma and Benign Cementoblastoma](#cyst_ch38_odontogenic_fibroma_myxoma_cementoblastoma) - *Cysts and Tumors*
+141. [Ossifying Fibroma and Juvenile Aggressive Ossifying Fibroma](#cyst_ch38_ossifying_fibroma) - *Cysts and Tumors*
+142. [Osteoma, Gardner Syndrome, Benign Osteoblastoma and Osteochondroma](#cyst_ch38_osteoma_osteoblastoma_osteochondroma) - *Cysts and Tumors*
+143. [Fibro-osseous Lesions and Fibrous Dysplasia of the Jaws](#cyst_ch38_fibrous_dysplasia) - *Cysts and Tumors*
+144. [Cemento-osseous Dysplasias: Periapical, Focal and Florid](#cyst_ch38_cemento_osseous_dysplasias) - *Cysts and Tumors*
+145. [Giant Cell Lesions of the Jaws: Cherubism and Central Giant Cell Granuloma](#cyst_ch38_cherubism_giant_cell_granuloma) - *Cysts and Tumors*
+146. [Keratocystic Odontogenic Tumor: History, Definition, Etiology, Clinical and Radiological Features](#cyst_ch38_kcot_features) - *Cysts and Tumors*
+147. [KCOT: Histopathology, Malignant Change, Recurrence, Genetics and Aspiration](#cyst_ch38_kcot_histology_recurrence) - *Cysts and Tumors*
+148. [KCOT: Treatment Modalities, Bramley's Plan, Carnoy's Solution and Recurrence Data](#cyst_ch38_kcot_treatment) - *Cysts and Tumors*
+149. [Basal Cell Nevus (Gorlin) Syndrome and Future Trends in KCOT](#cyst_ch38_basal_cell_nevus_syndrome) - *Cysts and Tumors*
+150. [Parotid Gland: Surgical Anatomy, Stensen's Duct and Facial Nerve Relations](#saliv_ch39_parotid_anatomy) - *Salivary Gland Disorders*
+151. [Submandibular, Sublingual and Minor Salivary Glands: Surgical Anatomy](#saliv_ch39_submandibular_sublingual_minor) - *Salivary Gland Disorders*
+152. [Salivary Physiology: Secretomotor Pathways, Composition and Functions of Saliva](#saliv_ch39_physiology_saliva) - *Salivary Gland Disorders*
+153. [Classification of Salivary Gland Diseases, Sialorrhea and Xerostomia](#saliv_ch39_classification_sialorrhea_xerostomia) - *Salivary Gland Disorders*
+154. [Sialolithiasis: Etiopathogenesis, Clinical Features, Investigations and Complications](#saliv_ch39_sialolithiasis) - *Salivary Gland Disorders*
+155. [Management of Sialolithiasis: Transoral Sialolithotomy, Lithotripsy and Sialoendoscopy](#saliv_ch39_stone_management) - *Salivary Gland Disorders*
+156. [Sialadenitis: Mumps, Acute Bacterial and Chronic Bacterial Infection](#saliv_ch39_sialadenitis_mumps_bacterial) - *Salivary Gland Disorders*
+157. [Mucocele and Ranula: Salivary Gland Cysts](#saliv_ch39_mucocele_ranula) - *Salivary Gland Disorders*
+158. [Salivary Gland Tumors: Distribution, Pleomorphic Adenoma and Warthin's Tumor](#saliv_ch39_benign_tumors) - *Salivary Gland Disorders*
+159. [Malignant Salivary Tumors and Necrotizing Sialometaplasia](#saliv_ch39_malignant_sialometaplasia) - *Salivary Gland Disorders*
+160. [Sialadenosis and Sjogren's Syndrome](#saliv_ch39_sialadenosis_sjogren) - *Salivary Gland Disorders*
+161. [Sialography: Indications, Contraindications, Technique and Interpretation](#saliv_ch39_sialography) - *Salivary Gland Disorders*
+162. [Salivary Imaging: Plain Films, Scintigraphy, CT, MRI and Ultrasound](#saliv_ch39_imaging_other) - *Salivary Gland Disorders*
+163. [Clinical Examination, Differential Diagnosis and Sialochemistry of Salivary Swellings](#saliv_ch39_examination_dd_sialochemistry) - *Salivary Gland Disorders*
+164. [Parotidectomy: Indications, Incisions, Facial Nerve Identification and Steps](#saliv_ch39_parotidectomy_facial_nerve) - *Salivary Gland Disorders*
+165. [Submandibular Gland Excision and Complications of Salivary Gland Surgery](#saliv_ch39_submandibular_excision_complications) - *Salivary Gland Disorders*
+166. [Orofacial Clefts: Definition, Incidence, Risk of Recurrence and Etiology](#cleft_ch40_incidence_etiology) - *Orofacial Clefts*
+167. [Embryology of the Face and Palate and the Theories of Cleft Formation](#cleft_ch40_embryology) - *Orofacial Clefts*
+168. [Classification of Cleft Lip and Palate, and Associated Syndromes](#cleft_ch40_classification_syndromes) - *Orofacial Clefts*
+169. [Problems of the Cleft Child: Deformity, Hearing, Teeth, Feeding and Speech](#cleft_ch40_problems_feeding_speech) - *Orofacial Clefts*
+170. [Management Protocol of the Cleft Patient: Team, Timing by Age and by Dentition](#cleft_ch40_management_protocol) - *Orofacial Clefts*
+171. [Presurgical Nasoalveolar Moulding (NAM)](#cleft_ch40_nam) - *Orofacial Clefts*
+172. [Alveolar Bone Grafting and Orthodontics in Cleft Lip and Palate](#cleft_ch40_alveolar_graft_orthodontics) - *Orofacial Clefts*
+173. [Unilateral Cleft Lip Repair: Millard's Rotation Advancement](#cleft_ch40_unilateral_lip_repair) - *Orofacial Clefts*
+174. [Bilateral Cleft Lip Repair and Columellar Lengthening](#cleft_ch40_bilateral_lip_repair) - *Orofacial Clefts*
+175. [Cleft Palate Repair: Functions of the Palate, Techniques and Postoperative Care](#cleft_ch40_palate_repair) - *Orofacial Clefts*
+176. [Maxillary Sinus: Anatomy, Blood and Nerve Supply, Growth, Physiology and Functions](#sinus_ch41_anatomy_physiology) - *Maxillary Sinus*
+177. [Applied Surgical Anatomy of the Maxillary Sinus](#sinus_ch41_applied_anatomy) - *Maxillary Sinus*
+178. [Clinical Examination and Radiology of the Maxillary Sinus](#sinus_ch41_examination_radiology) - *Maxillary Sinus*
+179. [Odontogenic Sinusitis: Etiology, Spread from Apical Abscess, Features and Management](#sinus_ch41_odontogenic_sinusitis) - *Maxillary Sinus*
+180. [Acute Maxillary Sinusitis: Signs, Symptoms, Investigations and Management](#sinus_ch41_acute_sinusitis) - *Maxillary Sinus*
+181. [Chronic Maxillary Sinusitis and Surgical Drainage of the Antrum](#sinus_ch41_chronic_sinusitis) - *Maxillary Sinus*
+182. [Oroantral Communication and Fistula: Definition and Etiology](#sinus_ch41_oaf_definition_etiology) - *Maxillary Sinus*
+183. [Oroantral Communication and Fistula: Symptoms, Signs, Confirmation and Sequelae](#sinus_ch41_oaf_clinical_features) - *Maxillary Sinus*
+184. [Management of Oroantral Communication and Fistula: Timing, Supportive and Temporary Measures](#sinus_ch41_oaf_management) - *Maxillary Sinus*
+185. [Buccal Advancement Flap (Rehrmann) and Intranasal Antrostomy](#sinus_ch41_buccal_flap) - *Maxillary Sinus*
+186. [Palatal Rotation Advancement Flap (Ashley) and Combined Flaps](#sinus_ch41_palatal_flap) - *Maxillary Sinus*
+187. [Caldwell-Luc Operation: Indications, Technique and Aftercare](#sinus_ch41_caldwell_luc) - *Maxillary Sinus*
+188. [Functional Endoscopic Sinus Surgery: History, Indications, Anand and Panje Types and Technique](#sinus_ch41_fess) - *Maxillary Sinus*
+189. [Etiology, Classification and Pathways of Odontogenic Infection: Abscess versus Cellulitis, Acute and Chronic Forms](#inf_ch42_etiology_classification_pathways_abscess_cellulitis) - *Orofacial Infections*
+190. [Microbiology of Odontogenic Infections and Antibiotic Therapy: Indications, Selection and Choice of Drug](#inf_ch42_microbiology_and_antibiotic_therapy_of_odontogenic_infection) - *Orofacial Infections*
+191. [Spread of Orofacial Infection: Routes, Lymph Nodes, Factors, Barriers and Anatomical Considerations](#inf_ch42_spread_of_orofacial_infection_lymph_nodes_barriers) - *Orofacial Infections*
+192. [Evaluation of the Patient with Orofacial Infection: History, Examination, Clinical Features and Imaging](#inf_ch42_evaluation_of_patient_with_orofacial_infection_imaging) - *Orofacial Infections*
+193. [Principles of Management of Acute Extensive Orofacial Infection: Airway, Admission, Drainage, Hilton's Method and Supportive Care](#inf_ch42_principles_of_management_incision_drainage_hiltons_method) - *Orofacial Infections*
+194. [Fascial Spaces of the Head and Neck: Organization of Cervical Fascia, Grodinsky and Holyoke Spaces and Classification of Spaces](#inf_ch42_fascial_spaces_cervical_fascia_classification) - *Orofacial Infections*
+195. [Primary Maxillary Spaces: Upper Lip, Canine Fossa, Palatal, Buccal and Infratemporal Space Infections](#inf_ch42_primary_maxillary_spaces_lip_canine_palatal_buccal_infratemporal) - *Orofacial Infections*
+196. [Primary Mandibular Spaces: Submental, Submandibular and Sublingual Space Infections](#inf_ch42_primary_mandibular_spaces_submental_submandibular_sublingual) - *Orofacial Infections*
+197. [Secondary Fascial Spaces: Temporal, Parotid, Masticatory and Submasseteric Space Infections](#inf_ch42_secondary_spaces_temporal_parotid_masticatory_submasseteric) - *Orofacial Infections*
+198. [Pterygomandibular, Lateral Pharyngeal, Retropharyngeal and Peritonsillar Spaces: Anatomy, Features and Drainage](#inf_ch42_pterygomandibular_lateral_pharyngeal_retropharyngeal_peritonsillar) - *Orofacial Infections*
+199. [Pericoronitis and Pericoronal Abscess: Definition, Etiology, Clinical Features and Spread](#inf_ch42_pericoronitis_pericoronal_abscess) - *Orofacial Infections*
+200. [Ludwig's Angina: Definition, Etiology, Pathology, Microbiology, Clinical Features, Spread and Fate](#inf_ch42_ludwigs_angina_definition_etiology_microbiology_clinical_features) - *Orofacial Infections*
+201. [Ludwig's Angina: Principles of Treatment, Airway Maintenance, Surgical Decompression, Antibiotics and Protocol](#inf_ch42_ludwigs_angina_principles_of_treatment_airway_drainage_antibiotics) - *Orofacial Infections*
+202. [Life-Threatening Complications: Carotid Sheath, Brain Abscess, Meningitis, Mediastinitis and Cavernous Sinus Thrombophlebitis](#inf_ch42_complications_carotid_sheath_brain_abscess_meningitis_mediastinitis_cavernous_sinus) - *Orofacial Infections*
+203. [Osteomyelitis of the Jaws: Definition, Predisposing Factors, Etiology, Pathogenesis, Blood Supply and Microbiology](#inf_ch43_osteomyelitis_definition_predisposing_pathogenesis_microbiology) - *Orofacial Infections*
+204. [Classification and Staging of Osteomyelitis: Hudson, Vibhagool and Cierny Systems](#inf_ch43_classification_and_staging_of_osteomyelitis) - *Orofacial Infections*
+205. [Acute Pyogenic Osteomyelitis: Microbiology, Etiology and Clinical Features](#inf_ch43_acute_pyogenic_osteomyelitis_etiology_clinical_features) - *Orofacial Infections*
+206. [Chronic Osteomyelitis: Clinical Features, Radiographic Findings and Imaging (CT, Radioisotope, PET)](#inf_ch43_chronic_osteomyelitis_radiographic_findings_and_imaging) - *Orofacial Infections*
+207. [Management of Osteomyelitis: Principles, Conservative Treatment, Antibiotic Regimens and Complications](#inf_ch43_diagnosis_conservative_management_antibiotic_regimens_complications) - *Orofacial Infections*
+208. [Hyperbaric Oxygen Therapy in Osteomyelitis and Osteoradionecrosis: Principle, Protocols, Contraindications and Complications](#inf_ch43_hyperbaric_oxygen_therapy_in_osteomyelitis_and_orn) - *Orofacial Infections*
+209. [Surgical Management of Osteomyelitis: Drainage, Debridement, Decortication, Sequestrectomy, Saucerization, Resection and Reconstruction](#inf_ch43_surgical_management_decortication_sequestrectomy_saucerization_resection) - *Orofacial Infections*
+210. [Infantile Osteomyelitis, Garre's Sclerosing Osteomyelitis and Chronic Sclerosing Osteomyelitis](#inf_ch43_infantile_garres_and_chronic_sclerosing_osteomyelitis) - *Orofacial Infections*
+211. [Actinomycotic Osteomyelitis of the Jaws: Definition, Types, Pathogenesis, Clinical Features, Diagnosis and Management](#inf_ch43_actinomycotic_osteomyelitis_of_the_jaws) - *Orofacial Infections*
+212. [Tuberculous Osteomyelitis of the Jaw Bones: Etiopathogenesis, Clinical Presentation and the Ten-Point Protocol](#inf_ch43_tuberculous_osteomyelitis_of_the_jaw_bones) - *Orofacial Infections*
+213. [Osteoradionecrosis of the Facial Bones: Radiation Effects, Definition, Incidence, Etiopathology, Clinical and Radiological Features](#inf_ch43_osteoradionecrosis_radiation_effects_definition_etiopathology_clinical_features) - *Orofacial Infections*
+214. [Osteoradionecrosis: Treatment, Marx Staging Protocol (Flowchart 43.1) and Prevention (Pre- and Postirradiation Dental Care)](#inf_ch43_osteoradionecrosis_treatment_staging_algorithm_and_prevention) - *Orofacial Infections*
+215. [Trigeminal Neuralgia: Definition, History, Etiology and Pathogenesis](#neuro_ch44_etiology) - *Facial Neuropathology*
+216. [Trigeminal Neuralgia: General and Clinical Characteristics](#neuro_ch44_clinical) - *Facial Neuropathology*
+217. [Diagnosis of Trigeminal Neuralgia: Criteria, Algorithm and Diagnostic Blocks](#neuro_ch44_diagnosis) - *Facial Neuropathology*
+218. [Medical Management of Trigeminal Neuralgia](#neuro_ch44_medical) - *Facial Neuropathology*
+219. [Surgical Treatment of Trigeminal Neuralgia: Peripheral Injections, Neurectomy, Cryotherapy and Radiofrequency](#neuro_ch44_peripheral) - *Facial Neuropathology*
+220. [Gasserian Ganglion Procedures: Hartel's Points, Glycerol, Radiofrequency and Balloon Compression](#neuro_ch44_gasserian) - *Facial Neuropathology*
+221. [Intracranial Procedures: Microvascular Decompression, Root Section, Tractotomy and Gamma Knife](#neuro_ch44_intracranial) - *Facial Neuropathology*
+222. [Sensory Disturbances: Terminology, Etiology and Incidence of Trigeminal Nerve Injury](#neuro_ch45_terminology) - *Facial Neuropathology*
+223. [Classification of Nerve Injuries: Seddon and Sunderland](#neuro_ch45_classification) - *Facial Neuropathology*
+224. [Neuritis, Neuropathic Events and Traumatic Neuromas](#neuro_ch45_neuroma) - *Facial Neuropathology*
+225. [Evaluation of Trigeminal Nerve Injury and Clinical Neurosensory Testing](#neuro_ch45_evaluation) - *Facial Neuropathology*
+226. [Management of Nerve Injuries: Microneurosurgery, Grafts and Nerve Guidance](#neuro_ch45_management) - *Facial Neuropathology*
+227. [Facial Nerve: Roots, Course, Branches and Ganglia](#neuro_ch46_anatomy) - *Facial Neuropathology*
+228. [Facial Paralysis: Upper and Lower Motor Neuron Types, Signs and Associated Syndromes](#neuro_ch46_palsy_types) - *Facial Neuropathology*
+229. [Etiology of Facial Paralysis, Iatrogenic Injury and Local Anesthetic Palsy](#neuro_ch46_etiology) - *Facial Neuropathology*
+230. [Evaluation of Facial Nerve Function, House-Brackmann Grading and Prognosis](#neuro_ch46_evaluation) - *Facial Neuropathology*
+231. [Surgical Treatment of Facial Nerve Injury: Repair, Grafting, Reanimation and Masking](#neuro_ch46_surgery) - *Facial Neuropathology*
+232. [Bell's Palsy and Ramsay-Hunt Syndrome](#neuro_ch46_bells) - *Facial Neuropathology*
+233. [Premalignant Lesions and Conditions: Definitions, WHO Classification and Risk](#onc_ch47_classification) - *Premalignancy and Oral Cancer*
+234. [Leukoplakia: Definition, Etiology, Clinical Types and Histopathology](#onc_ch47_leukoplakia) - *Premalignancy and Oral Cancer*
+235. [Management of Leukoplakia: Medical Therapy and Surgical Removal](#onc_ch47_leukoplakia_mx) - *Premalignancy and Oral Cancer*
+236. [Erythroplakia](#onc_ch47_erythroplakia) - *Premalignancy and Oral Cancer*
+237. [Oral Submucous Fibrosis: Etiopathogenesis and Clinical Features](#onc_ch47_osmf) - *Premalignancy and Oral Cancer*
+238. [Oral Submucous Fibrosis: Clinical and Histological Classifications](#onc_ch47_osmf_staging) - *Premalignancy and Oral Cancer*
+239. [Management of Oral Submucous Fibrosis](#onc_ch47_osmf_management) - *Premalignancy and Oral Cancer*
+240. [Oral Lichen Planus, Grinspan's Syndrome and Lichenoid Reaction](#onc_ch47_lichen_planus) - *Premalignancy and Oral Cancer*
+241. [Oral Cancer: Incidence, Anatomical Subsites and Etiology](#onc_ch48_etiology) - *Premalignancy and Oral Cancer*
+242. [Oral Cancer: Routes of Spread, Clinical Features and Biopsy](#onc_ch48_spread) - *Premalignancy and Oral Cancer*
+243. [Imaging, FNAC and TNM Staging of Oral Cancer](#onc_ch48_staging) - *Premalignancy and Oral Cancer*
+244. [Management of Oral Cancer: Principles, Early Stage, Radiotherapy and Brachytherapy](#onc_ch48_early) - *Premalignancy and Oral Cancer*
+245. [Surgical Resection: Margins, Approaches, Mandibulectomy and Composite Resection](#onc_ch48_resection) - *Premalignancy and Oral Cancer*
+246. [Reconstruction After Oral Cancer Surgery](#onc_ch48_reconstruction) - *Premalignancy and Oral Cancer*
+247. [Neck Lymph Nodes: Examination, Levels and Management](#onc_ch48_neck) - *Premalignancy and Oral Cancer*
+248. [Neck Dissection: Classification and Skin Incisions](#onc_ch48_neck_dissection) - *Premalignancy and Oral Cancer*
+249. [Adjuvant Therapy, Survival and the Role of the Dental Practitioner](#onc_ch48_adjuvant) - *Premalignancy and Oral Cancer*
+250. [Dental Implants: History, Definitions and Osseointegration](#impl_ch49_osseointegration) - *Implants*
+251. [Implant Rationale and Classification by Placement and Bone Volume](#impl_ch49_classification) - *Implants*
+252. [Bone Density, Prosthetic Options and Loading Protocols](#impl_ch49_density) - *Implants*
+253. [Implant Materials and Titanium Surfaces](#impl_ch49_materials) - *Implants*
+254. [Advantages of Implants and Parts of an Implant System](#impl_ch49_parts) - *Implants*
+255. [Patient Selection, Contraindications and Clinical Examination](#impl_ch49_selection) - *Implants*
+256. [Radiographic Assessment and Treatment Sequence in Implant Dentistry](#impl_ch49_imaging) - *Implants*
+257. [Armamentarium, Surgical Principles, Thermal Injury and Primary Stability](#impl_ch49_principles) - *Implants*
+258. [Surgical Guides, Preoperative Care, Anesthesia, Incisions and Flap Designs](#impl_ch49_flaps) - *Implants*
+259. [Drilling, Insertion, Postoperative Care, Second Stage and Impressions](#impl_ch49_placement) - *Implants*
+260. [Surgical Complications of Implant Therapy](#impl_ch49_complications) - *Implants*
+261. [Peri-implantitis, Explantation, Prosthetic Complications and Maintenance](#impl_ch49_periimplantitis) - *Implants*
+262. [Hemorrhage: Definition, Types and Steps of Hemostasis](#emerg_ch50_types_hemostasis) - *Medical Emergencies*
+263. [Coagulation Factors and the Coagulation Cascade](#emerg_ch50_coagulation) - *Medical Emergencies*
+264. [Evaluation of the Bleeding Patient and Screening Tests (BT, Platelets, PT, PTT)](#emerg_ch50_evaluation) - *Medical Emergencies*
+265. [Local Hemostasis: Mechanical and Thermal Methods](#emerg_ch50_local_mechanical) - *Medical Emergencies*
+266. [Chemical Local Hemostatics and Systemic Agents (Blood Products)](#emerg_ch50_agents) - *Medical Emergencies*
+267. [Control of Hemorrhage from Major Arteries and Arterial Ligation](#emerg_ch50_arteries) - *Medical Emergencies*
+268. [Hemophilia A and B: Severity, Factor Replacement and Dental Management](#emerg_ch50_hemophilia) - *Medical Emergencies*
+269. [Von Willebrand Disease and Acquired Coagulation Disorders (Vitamin K, Liver)](#emerg_ch50_vwd_acquired) - *Medical Emergencies*
+270. [Management of the Patient on Oral Anticoagulants and Antiplatelet Drugs; INR](#emerg_ch50_anticoagulants) - *Medical Emergencies*
+271. [Shock: Definition, Classification, Hypovolemic Shock and Its Management](#emerg_ch50_shock) - *Medical Emergencies*
+272. [Cardiogenic, Septic and Neurogenic Shock (Vasovagal Syncope)](#emerg_ch50_shock_other) - *Medical Emergencies*
+273. [Medical Emergencies in the Dental Clinic: Definition, Patient at Risk and Preparedness](#emerg_ch51_preparedness) - *Medical Emergencies*
+274. [Emergency Drug Kit: Essential and Optional Drugs with Doses](#emerg_ch51_drug_kit) - *Medical Emergencies*
+275. [Emergency Instruments and Equipment: AED, Oxygen, Airway Devices and Monitors](#emerg_ch51_equipment) - *Medical Emergencies*
+276. [Emergency Drugs I: Adrenaline, Oxygen, Diazepam, Salbutamol, Saline, Atropine, Antihistamine, Nitroglycerin, Hydrocortisone](#emerg_ch51_drugs_first) - *Medical Emergencies*
+277. [Emergency Drugs II: Dextrose, Esmolol, Ephedrine, Glucagon, Naloxone, Flumazenil, Aspirin, Ammonia](#emerg_ch51_drugs_second) - *Medical Emergencies*
+278. [Basic Life Support and the Automatic External Defibrillator in the Dental Clinic](#emerg_ch51_bls) - *Medical Emergencies*
+279. [Vasovagal Syncope and Hyperventilation](#emerg_ch51_syncope) - *Medical Emergencies*
+280. [Asthma and Bronchospasm; Allergic Reaction and Anaphylaxis](#emerg_ch51_asthma_anaphylaxis) - *Medical Emergencies*
+281. [Hypoglycemia and Hyperglycemia in the Dental Clinic](#emerg_ch51_glycemic) - *Medical Emergencies*
+282. [Angina Pectoris and Acute Myocardial Infarction](#emerg_ch51_chest_pain) - *Medical Emergencies*
+283. [Seizures and Drug Overdose Reactions (Lidocaine, Opioid, Benzodiazepine)](#emerg_ch51_seizure_overdose) - *Medical Emergencies*
+284. [Choking, Foreign Body Aspiration and Cricothyrotomy](#emerg_ch51_foreign_body) - *Medical Emergencies*
+285. [Hypotension and Hypertension in the Dental Chair](#emerg_ch51_bp) - *Medical Emergencies*
+286. [Cerebrovascular Accident and Transient Ischemic Attack](#emerg_ch51_stroke) - *Medical Emergencies*
+287. [Cardiac Arrest and CPR: Definition, Pathophysiology, Causes and Diagnosis](#emerg_ch52_arrest) - *Medical Emergencies*
+288. [Basic Life Support: Airway Management and Foreign Body Obstruction](#emerg_ch52_airway) - *Medical Emergencies*
+289. [Basic Life Support: Breathing and Expired Air Resuscitation](#emerg_ch52_breathing) - *Medical Emergencies*
+290. [Basic Life Support: Circulation Check and External Cardiac Compression](#emerg_ch52_compression) - *Medical Emergencies*
+291. [Advanced Cardiac Life Support: Surveys and Drug Therapy](#emerg_ch52_acls) - *Medical Emergencies*
+292. [Other CPR Drugs, Post-Arrest Complications and Outcome of Resuscitation](#emerg_ch52_outcome) - *Medical Emergencies*
+293. [Advances in Imaging: Digital Radiography, CT, MRI, PET and PET/CT](#adv_ch53_imaging) - *Recent Advances*
+294. [3D Surface Imaging, Rapid Prototyping, Stereolithography, Surgical Guides and Custom Implants](#adv_ch53_models_guides) - *Recent Advances*
+295. [Intraoperative Navigation and Robotic Surgery](#adv_ch53_navigation_robotics) - *Recent Advances*
+296. [Minimally Invasive Surgery and Endoscopy in the Maxillofacial Region](#adv_ch53_endoscopy) - *Recent Advances*
+297. [Tissue Engineering and Regeneration: BMP, Stem Cells and Scaffolds](#adv_ch53_tissue_engineering) - *Recent Advances*
+298. [Advances in Local Anesthesia: Articaine, Phentolamine Reversal and Delivery Devices](#adv_ch53_local_anesthesia) - *Recent Advances*
+299. [Advances in TMJ Surgery: Arthroscopy, One Point Arthroscopy and Buccal Pad of Fat](#adv_ch53_tmj) - *Recent Advances*
+300. [Trauma Advances I: IMF Screws, Rapid IMF, Resorbable Plates and SonicWeld](#adv_ch53_fixation_resorbable) - *Recent Advances*
+301. [Trauma Advances II: Self-drilling Screws, Locking, 3D and Condylar Plates, Porous Polyethylene](#adv_ch53_fixation_plates) - *Recent Advances*
+302. [Advances in Topical Hemostatic Agents and Tissue Sealants](#adv_ch53_hemostats) - *Recent Advances*
+303. [Atraumatic Extraction: Luxators, Periotomes, Piezotome, Easy X-TRAC and Physics Forceps](#adv_ch53_atraumatic) - *Recent Advances*
+304. [Ultrasonic and Plasma Tissue Dissection; Hydrogen Peroxide Gas Plasma Sterilization](#adv_ch53_dissection_sterilization) - *Recent Advances*
+305. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -594,6 +609,2383 @@ Draw in exam: a flowchart from history and examination to diagnosis, then a deci
 - Name the cleft team. (Answer: Oral, plastic and pediatric surgeons, orthodontist, pedodontist, speech therapist)
 - Two syndromes treated by the craniofacial group? (Answer: Crouzon's and Goldenhar)
 - What is distraction osteogenesis? (Answer: Elongation of bone by gradual callus distraction)
+
+
+---
+
+<a id='prin_ch02_history'></a>
+## Diagnostic Sequence and History Taking
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Five levels of diagnosis: history, clinical examination, radiological analysis, laboratory investigations, interpretation and final diagnosis (OMS Reference, p25).
+- The first four give the clinical database; the fifth interprets it (p25).
+- Preoperative assessment decides anesthesia, fitness for GA and surgery, health problems to correct, premedication and treatment plan (p25).
+- History: general information, chief complaint, medical history, personal and family history (p25-p26).
+- Trauma history adds unconsciousness, vomiting, bleeding from mouth, ear, nose or throat and amnesia (p25-p26).
+
+> [!TIP]
+> **Clinical Pearl:** Let the patient narrate in his or her own words and in order, then fill the gaps with gentle questions.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the diagnostic sequence and the method of history taking in an oral surgical patient.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Aims of preoperative assessment.
+2. **[Predicted]** Chief complaint.
+3. **[Predicted]** Medical history in oral surgery.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Name the five levels of diagnosis.
+2. **[Predicted]** Which antibiotic interaction concerns a woman on oral contraceptives?
+3. **[Predicted]** What is recorded in an epileptic?
+
+
+#### 2. Diagnostic Sequence and Aims
+
+(`OMS Reference` [p25])
+
+The first step in treating any patient is a correct diagnosis. The diagnostic sequence has **five levels**:
+
+1. History taking
+2. Clinical examination
+3. Radiological analysis
+4. Laboratory investigations
+5. Interpretation and final diagnosis
+
+The first four steps give a clinical database, which the clinician interprets to reach the final diagnosis.
+
+**Aims of preoperative assessment: to decide**
+
+1. The choice of anesthesia
+2. Whether the patient can withstand general anesthesia
+3. Whether the patient can withstand the trauma of surgery
+4. Any abnormalities in general health to be taken care of before surgery
+5. Choice of premedication
+6. The treatment plan that will suit and benefit the patient most
+
+
+#### 3. Art of History Taking
+
+(`OMS Reference` [p25])
+
+- **Aim:** a correct account of the problems, considering symptoms, general condition, lifestyle and socioeconomic background.
+- Establish **rapport** by eye contact and positive body language.
+- Let the patient narrate in his or her own words, if possible in chronological order.
+- Help with a few gentle questions, for example "Is there a change in the swelling during the course of the day?" or "Does the pain spread to any adjoining area?"
+
+**General information:** name, age, sex, marital status, address, race and occupation.
+
+
+#### 4. Chief Complaints
+
+(`OMS Reference` [p25-p26])
+
+The chief complaint is the principal reason why the patient seeks medical attention. Record:
+
+- All symptoms, chronologically, in the patient's own words
+- Onset, duration and progress of each
+- Treatment taken earlier and the response to it
+- Previous similar symptoms, the treatment taken and the outcome
+- **In trauma:** unconsciousness, vomiting, bleeding from mouth, ear, nose or throat, retrograde or anterograde amnesia
+
+
+#### 5. Medical History
+
+(`OMS Reference` [p26])
+
+Obtain a detailed picture of general medical status, whether or not it bears on the chief complaint.
+
+| System | What to record |
+|---|---|
+| Cardiovascular | Myocardial infarction, ischemic heart disease, rheumatic heart disease, angina, valvular septal defect, hypertension, congestive cardiac failure; all medicines including anticoagulants and antihypertensives |
+| Respiratory | COPD, bronchial asthma, pneumonia, pleuritis, bronchitis, upper respiratory infection; bronchodilators, antihistaminics, steroids. These significantly affect anesthetic management |
+| Sleep apnea | History from relatives; common with severe mandibular retrusion secondary to bilateral TMJ ankylosis |
+| Neurologic | Epilepsy, hemiplegia or paraplegia, past head injury, medicines. In epilepsy record the last seizure and frequency |
+| Endocrine | Thyroid disorders, diabetes, adrenal pheochromocytoma, multiple endocrine neoplasia and medicines. In diabetes record latest blood sugar and whether oral drugs or insulin |
+| Hematological | Anemia, leukemia, hemophilia, platelet abnormalities; last available blood reports |
+| Infectious | Tuberculosis, syphilis, viral hepatitis, herpes, other sexually transmitted diseases |
+| Reproductive | Pregnancy, lactation, last menstrual cycle, number of children, abortions, oral contraceptives |
+| Gastric | Peptic ulcer, acidity, vomiting, diarrhea |
+| Renal | Glomerulonephritis, nephrotic syndrome, renal failure, dialysis |
+| Liver | Cirrhosis, alcoholic liver disease, hepatitis |
+| Autoimmune | Systemic lupus erythematosus, scleroderma needing long term corticosteroids |
+| Psychiatric | Ailments and treatment |
+| Digestive | Loss of appetite, loss of weight, polydipsia, polyuria |
+
+Also record:
+
+- Allergy to any drug
+- Childhood illness or birth trauma
+- Previous hospitalization, blood transfusions and surgeries
+- Past or present radiation therapy
+- Current or past medicines: NSAIDs for chronic inflammatory lesions, aspirin, anticoagulants, anti-Koch's therapy, steroids for autoimmune disorders
+
+Many common antibiotics interact with **oral contraceptives**, making them ineffective: advise another method of birth control for that period. Any of these conditions can alter the response to surgery, anesthetic and surgical management, recovery and wound healing.
+
+
+#### 6. Personal and Family History
+
+(`OMS Reference` [p26])
+
+- **Habits:** chewing tobacco, quicklime, areca nut, pan masala, gutkha, chronic alcoholism, chronic smoking, drug abuse, frequent exposure to commercial sex workers.
+- **Family:** age, health, ailments of immediate family; cause and age at death of any deceased member.
+- Of particular importance: **epilepsy, cardiac disorders, diabetes, bleeding disorders, tuberculosis**.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a five step ladder: history, examination, radiology, laboratory, final diagnosis, with a bracket over the first four marked clinical database. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Parts of the history
+
+| Part | Content |
+| --- | --- |
+| General information | Name, age, sex, marital status, address, race, occupation |
+| Chief complaint | Onset, duration, progress, prior treatment |
+| Medical | System by system, drugs, allergy |
+| Personal and family | Habits and hereditary disease |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a five step ladder: history, examination, radiology, laboratory, final diagnosis, with a bracket over the first four marked clinical database.
+
+
+### High-Yield Viva Voce Pearls
+- Name the five levels of diagnosis. (Answer: History, clinical examination, radiology, laboratory, interpretation and final diagnosis)
+- Which steps form the clinical database? (Answer: The first four)
+- First aim of preoperative assessment? (Answer: To choose the anesthesia)
+- What is the chief complaint? (Answer: The principal reason the patient seeks care)
+- What extra history in trauma? (Answer: Unconsciousness, vomiting, bleeding, amnesia)
+- Why ask about sleep apnea? (Answer: Common with mandibular retrusion from bilateral TMJ ankylosis)
+- What is recorded in an epileptic? (Answer: Last seizure and frequency)
+- What is recorded in a diabetic? (Answer: Latest sugar values and oral drug or insulin)
+- Antibiotics and oral contraceptives? (Answer: May make the contraceptive ineffective)
+- Name three habits to record. (Answer: Tobacco, areca nut, alcohol)
+- Family diseases of importance? (Answer: Epilepsy, cardiac, diabetes, bleeding, tuberculosis)
+- Why record medicines? (Answer: They alter anesthesia, surgery and healing)
+
+
+---
+
+<a id='prin_ch02_extraoral'></a>
+## Extraoral Examination: Inspection, Palpation, Lymph Nodes and Auscultation
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Vital signs first: blood pressure, pulse, temperature, respiratory rate (OMS Reference, p27).
+- Four aspects: inspection, palpation, percussion, auscultation; percussion is least important in the face (p27).
+- Infective swelling: soft, fluctuant, warm, tender; cystic or neoplastic: firm to bony hard with cortical expansion (p28).
+- Lingual expansion suggests ameloblastoma; equal expansion in all directions suggests ossifying or cementifying fibroma (p28).
+- Submandibular nodes are best felt from behind with the head flexed forward (p29).
+- Oral opening is the distance between the incisal edges of the upper and lower central incisors (p29).
+
+> [!TIP]
+> **Clinical Pearl:** Inspect an asymmetric face from below and from above and behind, not only from the front.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the extraoral examination of a patient with a maxillofacial swelling or injury.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Interpretation of skin colour.
+2. **[Predicted]** Palpation of the facial skeleton.
+3. **[Predicted]** Lymph node examination.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** How is an abscess felt?
+2. **[Predicted]** Significance of eggshell crackling.
+3. **[Predicted]** Where are the TMJs palpated?
+
+
+#### 2. General Plan
+
+(`OMS Reference` [p27])
+
+- Examination begins as the patient enters: **gait, composure, speech** reflect general and psychological status.
+- After history, record **vital signs**: blood pressure, pulse, temperature, respiratory rate.
+- **Four aspects:** inspection, palpation, percussion, auscultation. Percussion has least importance in the maxillofacial region.
+- Extraoral examination is **frontal and profile**, covering: face, skin and soft tissue, skull, bony skeleton, TMJs, lymphatic system, salivary glands, eyes.
+
+
+#### 3. Inspection: Face, Skull, Eyes
+
+(`OMS Reference` [p27])
+
+- **Face:** asymmetry and swelling; proportion of upper, middle and lower thirds; facial morphology: dolichocephalic, mesencephalic or brachycephalic.
+- **Skull:** begin at cranium and frontal bone and proceed downwards. Abnormal size or shape suggests a congenital abnormality. In trauma, edema, laceration, swelling or depression of the vault or frontal bone indicate head injury.
+- **Eyes:** soft tissue injury of cornea or conjunctiva. **Pallor:** anemia. **Icterus:** jaundice. **Exophthalmos without trauma:** thyroid disorder.
+- **Orbital injury** shows any one or a combination of: subconjunctival hemorrhage, circumorbital ecchymosis or edema, enophthalmos, exophthalmos, change in the level of orbital contents, increased intercanthal distance.
+
+
+#### 4. Table 2.1 Skin Colour and Texture
+
+(`OMS Reference` [p27])
+
+| Colour or texture | Interpreted etiology |
+|---|---|
+| Pallor | Temporary: shock, hemorrhage, intense emotion. Also persistent anemia |
+| Abnormal redness | Overheating, extreme exertion, sunburn, febrile exanthematous and inflammatory skin diseases |
+| Local redness | Telangiectasia, especially on the face |
+| Cyanosis | Defective oxygenation of the blood, excessive decrease in hemoglobin level |
+| Subicteric, lemon yellow, daffodil tints | Pernicious anemia, acholuric jaundice |
+| Yellow, orange or dark olive green | Obstructive jaundice |
+| Palms orange yellow | Carotenemia: excess lipid soluble yellow pigments in plasma; unlike jaundice it does not stain the conjunctiva |
+| Absence of pigmentation | Generalized: albinism. Localized: piebaldism |
+| Patches of white and darkly pigmented skin | Vitiligo |
+| Pale skin with diminished pigmentation | Hypopituitarism or hypogonadism |
+| Brown to dark brown pigmentation of affected parts | Addison's disease |
+| Dry, scaly skin | Protein deficiency |
+
+
+#### 5. Nose, Malar Region, Ears, Lips
+
+(`OMS Reference` [p28])
+
+**Nose**
+
+- Depressed nasal bridge and deviated septum: nasal bone fractures.
+- Obliteration of the lateral wall and deviated septum: tumors of maxilla, maxillary sinus, nose.
+- In cleft lip: alar base width, columella, deviation of the nose.
+- Record discharge, epistaxis, partial or complete loss of smell.
+
+**Malar and paranasal regions**
+
+- Swelling from a cystic or tumorous maxillary lesion.
+- Hypoplasia: true, or **pseudohypoplasia** secondary to mandibular prognathism.
+- Trauma: "dimpling" along the zygomatic arch or depression of the zygomaticomaxillary complex, best seen from a **bird's eye view** (above and behind).
+
+**Whole face:** asymmetry, swelling, draining sinuses, scars, skin colour and texture, ecchymosis, hemorrhage, lacerations, abrasions. Inspect asymmetry from below or above and behind.
+
+**Profile** best shows paranasal area, frontal bone, nasal projection, chin, mandibular plane; very important before orthognathic surgery.
+
+**Ears**
+
+- Close to the TMJs. Frank bleeding from one or both ears indicates condylar fracture.
+- Goldenhar syndrome: external ear may be missing with ear tags only.
+- Look for infection or pus; record tinnitus or hearing impairment.
+
+**Lips:** clefts, ulcerative and nonulcerative growths, angular cheilitis, herpes infections.
+
+
+#### 6. Palpation of the Skeleton and TMJ
+
+(`OMS Reference` [p28])
+
+Palpate gently. Begin at the frontal bone and go downwards, **bilaterally and simultaneously**, in this order:
+
+1. Supraorbital ridges
+2. Lateral orbital rim
+3. Medial orbital rim
+4. Infraorbital rim
+5. Bridge of nose and lateral nasal walls
+6. Paranasal regions
+7. Zygomatic bone and arch contour
+8. TMJs
+9. Posterior border of ramus
+10. Angle and continuity of the inferior border of mandible
+
+- **TMJ:** index fingers just anteroinferior to the tragus, also intrameatally; tenderness, clicking, crepitus on opening and closing; range of opening and lateral excursions.
+- Palpate muscles of mastication for tenderness.
+- **Trauma:** step deformity, abnormal mobility, tenderness, reduced TMJ movement indicate fracture.
+
+
+#### 7. Palpation of Swellings and Salivary Glands
+
+(`OMS Reference` [p28])
+
+| Swelling | Feel |
+|---|---|
+| Infective | Soft, fluctuant, warm, tender |
+| Neoplastic or cystic | Firm to bony hard, expansion of buccal and/or lingual cortex, may or may not be tender; soft where cortex is perforated |
+| Bony origin | Always bony hard |
+| Vascular | Bruit or thrill |
+
+- Thinning of buccal cortex often gives **eggshell crackling**. Examine the inferior border for expansion.
+- **Lingual cortical expansion** is very characteristic of ameloblastoma.
+- **Equal expansion in all directions** indicates ossifying or cementifying fibroma.
+- **Parotid:** palpate preauricular, inferior auricular and postauricular regions.
+- **Submandibular:** bimanual, one finger in the submandibular region and one intraorally in the floor of the mouth.
+- **Eyes:** separate lids gently for injury and hemorrhage; if conscious, test vision on each side in all directions.
+
+
+#### 8. Lymph Nodes and Auscultation
+
+(`OMS Reference` [p29-p30])
+
+Palpate preauricular, submandibular, submental and cervical nodes for enlargement, tenderness, mobility and consistency. Submandibular nodes are best palpated **from behind**, head flexed forward and neck muscles relaxed. The figure legend also lists postauricular, jugulodigastric, jugulo-omohyoid and supraclavicular nodes.
+
+**Table 2.2**
+
+| Lymph nodes | Probable condition |
+|---|---|
+| Tender, mobile, enlarged | Acute infection |
+| Nontender, mobile, enlarged | Chronic infection |
+| Matted, nontender | Tuberculosis |
+| Fixed, enlarged | Squamous cell carcinoma |
+| Rubbery, enlarged | Lymphomas |
+
+**Auscultation** is mainly for:
+
+1. Vascular lesions, to hear bruits
+2. TMJ pathology or joint movements
+
+Then measure **oral opening (maximal incisal opening)** before intraoral examination: distance between the incisal edges of maxillary and mandibular central incisors.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a face showing the bilateral palpation order from supraorbital ridge to lower border of mandible, and the head and neck node groups. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Lymph node feel and meaning
+
+| Feel | Condition |
+| --- | --- |
+| Tender, mobile | Acute infection |
+| Nontender, mobile | Chronic infection |
+| Matted, nontender | Tuberculosis |
+| Fixed | Squamous cell carcinoma |
+| Rubbery | Lymphoma |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a face showing the bilateral palpation order from supraorbital ridge to lower border of mandible, and the head and neck node groups.
+
+
+### High-Yield Viva Voce Pearls
+- Name the vital signs recorded first. (Answer: Blood pressure, pulse, temperature, respiratory rate)
+- Least important method of examination in the face? (Answer: Percussion)
+- Three facial morphologies? (Answer: Dolichocephalic, mesencephalic, brachycephalic)
+- Exophthalmos without trauma suggests? (Answer: Thyroid disorder)
+- How does carotenemia differ from jaundice? (Answer: It does not stain the conjunctiva)
+- Skin of Addison's disease? (Answer: Brown to dark brown pigmentation)
+- Bleeding from the ear after trauma? (Answer: Condylar fracture)
+- Best view for zygomatic depression? (Answer: Bird's eye view from above and behind)
+- Where are the TMJs palpated? (Answer: Just anteroinferior to the tragus and intrameatally)
+- Lingual cortex expansion is characteristic of? (Answer: Ameloblastoma)
+- Matted nontender nodes? (Answer: Tuberculosis)
+- Rubbery nodes? (Answer: Lymphoma)
+- Two uses of auscultation? (Answer: Bruits of vascular lesions and TMJ sounds)
+- Define maximal incisal opening. (Answer: Distance between incisal edges of upper and lower central incisors)
+
+
+---
+
+<a id='prin_ch02_intraoral'></a>
+## Intraoral Examination and Provisional Diagnosis
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- Examine mucosa, palate, floor of mouth and tongue, retromolar region, pharynx, salivary glands and orifices, dentition and occlusion (OMS Reference, p29).
+- Fetid odour indicates poor hygiene or infection (p29-p30).
+- Raised floor of the mouth with abscess suggests Ludwig's angina; a hematoma there usually means fracture (p30).
+- Vascular lesions may give a bruit or thrill on palpation (p30).
+- After examination the tentative diagnosis is written as the provisional diagnosis, then supported by imaging and tests (p31).
+
+> [!TIP]
+> **Clinical Pearl:** Palpation also tells you whether a swelling is sessile or pedunculated and whether a cortical plate is breached.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the intraoral examination of an oral surgical patient.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Palpation in a patient with maxillofacial trauma.
+2. **[Predicted]** Provisional diagnosis.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What does a raised floor of the mouth indicate?
+2. **[Predicted]** Which teeth and relations are recorded?
+
+
+#### 2. Structures and Inspection
+
+(`OMS Reference` [p29-p30])
+
+**Structures to examine**
+
+- Buccal, labial and alveolar mucosa
+- Hard and soft palate
+- Floor of mouth and tongue
+- Retromolar region
+- Posterior pharyngeal wall and faucial pillars
+- Salivary glands and orifices
+- Dentition and occlusion
+
+**Inspection**
+
+- Oral hygiene is seen first; fetid odour indicates poor hygiene or infection.
+- Mucosa: colour, texture, ulceration, growth, draining sinuses.
+- Tongue: size, mobility, surface. Depress it to see uvula, soft palate, lateral and posterior pharyngeal walls: uvular deviation, abnormal palate movement, mass at tongue base or posterior wall, lateral or retropharyngeal space swelling.
+- Floor of mouth: inflammation, mass, **hematoma (usually a fracture)**. Raised floor with an abscess suggests **Ludwig's angina**.
+- Salivary orifices: inflammation or pus.
+
+
+#### 3. Dentition, Gingiva, Ridges
+
+(`OMS Reference` [p30])
+
+- **Teeth:** missing, carious, mobile, restored, malposed.
+- **Occlusion:** deviation from normal canine and molar relation, posterior gagging, anterior open bite, deep bite, reverse overjet, overjet; also arch form and curve of Spee.
+- **Periodontium:** gingival colour and texture; recession, hyperplasia, infection.
+- **Edentulous ridges:** form, soft tissue abnormality, tori and bony protuberances, remnant root pieces.
+
+
+#### 4. Intraoral Palpation
+
+(`OMS Reference` [p30-p31])
+
+- Similar to extraoral palpation. For an extra or intraosseous swelling record consistency and extent, **sessile or pedunculated**, breach of buccal or lingual cortex.
+- Vascular lesions: bruit or thrill.
+- **Trauma sequence:**
+
+ 1. Anterior maxillary region
+ 2. Behind the zygomatic buttress to the tuberosity
+ 3. Anterior border of ramus, down to the vestibule
+ 4. Anterior mandibular region
+
+- Record tenderness or step. **Alveolar mobility:** hold fragments between fingers of both hands and press.
+- **Maxillary mobility:** fingers of one hand at alar base, middle third of nose and nasal bridge, gentle pressure with the other on the maxillary anterior dentoalveolar segment.
+- Check tooth mobility. **Milk the salivary glands** for flow and quantity.
+
+
+#### 5. Provisional Diagnosis
+
+(`OMS Reference` [p31])
+
+> "A tentative diagnosis is established in the clinician's mind. This is put down as the provisional diagnosis."
+
+Clinical examination gives the location, extent and clinical nature of the lesion. Radiology and biochemical investigations then support the provisional diagnosis.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: an open mouth map with the areas to examine numbered in order. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Provisional versus final diagnosis
+
+| Feature | Provisional | Final |
+| --- | --- | --- |
+| Basis | History and clinical examination | All investigations interpreted |
+| Status | Tentative | Guides treatment |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** an open mouth map with the areas to examine numbered in order.
+
+
+### High-Yield Viva Voce Pearls
+- What is seen first on opening the mouth? (Answer: Oral hygiene)
+- What does fetid odour indicate? (Answer: Poor hygiene or infection)
+- Floor of mouth hematoma? (Answer: Usually a fracture)
+- Raised floor with abscess? (Answer: Ludwig's angina)
+- Which curve is recorded? (Answer: Curve of Spee)
+- Swelling attachment types? (Answer: Sessile or pedunculated)
+- Where does trauma palpation begin intraorally? (Answer: Anterior maxillary region)
+- How is maxillary mobility tested? (Answer: Fingers on alar base and nasal bridge while pressing the anterior segment)
+- How is salivary flow checked? (Answer: By milking the gland)
+- Name three occlusal deviations. (Answer: Open bite, deep bite, reverse overjet)
+- What is a provisional diagnosis? (Answer: The tentative diagnosis from clinical findings)
+- Bony abnormalities of an edentulous ridge? (Answer: Tori and protuberances)
+
+
+---
+
+<a id='prin_ch02_imaging_intraoral'></a>
+## Principles of Diagnostic Imaging and Intraoral Radiographs
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- Imaging identifies an abnormality (presence, site, size, nature) and gives information for treatment planning (OMS Reference, p31).
+- Exposure is kept as low as reasonably achievable (ALARA) (p31).
+- Noninvasive modalities: plain radiography, CT, MRI, scintigraphy, ultrasonography (p31).
+- Plain X-ray needs at least 30-50% change in mineral content; bone scan detects a 5-10% metabolic change within 48 hours (p32).
+- IOPA: excellent detail with minimal distortion, unusable with trismus or large lesions (p32).
+- Occlusal view: the only view giving excellent visualization of hard palate and floor of mouth (p33).
+
+> [!TIP]
+> **Clinical Pearl:** Choose the modality for the information you need, not because it is cheapest, lowest dose or nearest.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss the role of radiographs in oral surgical diagnosis.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** ALARA principle.
+2. **[Predicted]** IOPA radiograph.
+3. **[Predicted]** Occlusal radiograph.
+4. **[Predicted]** X-ray versus nuclear medicine imaging.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Two roles of imaging.
+2. **[Predicted]** When can IOPA not be used?
+3. **[Predicted]** Name invasive imaging examples.
+
+
+#### 2. Roles, Objectives and Tenets
+
+(`OMS Reference` [p31])
+
+**Two roles**
+
+1. Identification of an abnormality: presence, site, size and nature if possible
+2. Information for decision and planning of surgical or other treatment
+
+**Objectives depend on** the amount and type of information required and the time period of treatment. **Decisions** (when to image, which modality, a patient specific procedure) integrate both, to define precise extent and make a specific diagnosis.
+
+**Fundamental tenets**
+
+- Maximum accurate diagnostic information
+- Maximum benefit to risk ratio
+- The modality is not chosen just because it costs least, gives least exposure or is available nearby
+- **ALARA:** as low as reasonably achievable X-ray exposure
+
+**Selection improves:** technical image quality, lower radiation risk, better differentiation of nonosseous tissue.
+
+
+#### 3. The Goal and Classification
+
+(`OMS Reference` [p31])
+
+The "gold standard" of imaging aims to:
+
+- Develop a virtual operative environment
+- Preview anatomy in 2D and 3D
+- Analyze and measure deviation from normal
+- Simulate an optimized operative solution before surgery
+- Give more accurate intraoperative navigation and measurement
+- Transfer information efficiently and accurately
+- Document and quantify the lesion
+
+The facial skeleton is the most complex region, in number of parts and their geometric relations.
+
+| Group | Use or examples |
+|---|---|
+| Invasive or interventional | Diagnostic, therapeutic, curative: embolization, delivery of cytotoxic drugs, calculus destruction, angiography, angioplasty |
+| Noninvasive | Plain radiography, CT, MRI, radionuclide (bone scan), ultrasonography |
+
+
+#### 4. Table 2.3 X-ray versus Nuclear Medicine
+
+(`OMS Reference` [p32], read from the page image)
+
+| X-ray imaging | Nuclear medicine imaging |
+|---|---|
+| Differential absorption of X-rays by tissue | Maps distribution of an injected radionuclide in the body |
+| Depicts anatomic architecture of bone | Reflects physiologic status: viability, vascularity, metabolic activity |
+| Often insensitive until pathology is well established | Detects early physiological change; 5-10% metabolic alteration within 48 hours |
+| At least 30-50% change in mineral content required | |
+| Detectable after 10 days to 3 weeks | |
+
+
+#### 5. Radiological Examination
+
+(`OMS Reference` [p32])
+
+Radiology shows site, extent and to some extent nature, since each lesion has its presentation; it also finds silent lesions (incidental findings).
+
+| Appearance | Suggests |
+|---|---|
+| Multilocular | Ameloblastoma, giant cell lesion, odontogenic myxoma |
+| Mixed radiopaque and radiolucent | Fibro-osseous lesions |
+| Moth eaten | Chronic osteomyelitis |
+
+Two parts: **conventional radiography** (intraoral and extraoral views) and **specialized imaging**.
+
+
+#### 6. IOPA View
+
+(`OMS Reference` [p32])
+
+**Areas best seen:** teeth, periapical region, lamina dura and periodontal ligament space, supporting alveolar bone.
+
+**Indications in oral surgery**
+
+- Impacted third molars
+- Periapical lesion, and its exact extent, especially in the maxilla
+- Relation of maxillary sinus to teeth
+- Fractured or remnant root pieces
+- Foreign bodies in interdental or periodontal regions
+- Differentiating cystic from tumorous lesions
+- Trauma: dentoalveolar fractures and ruling out tooth fractures
+
+**Advantages:** excellent view of teeth and periapical region with minimal distortion.
+
+**Disadvantages:** cannot be used with reduced oral opening or for extensive lesions.
+
+
+#### 7. Occlusal View
+
+(`OMS Reference` [p32-p33])
+
+| Jaw | Areas best seen |
+|---|---|
+| Mandible | Floor of mouth, lingual aspect of mandible, lower arch contour and continuity |
+| Maxilla | Hard palate, contour and continuity of upper arch |
+
+**Indications**
+
+- Impacted wisdom teeth
+- Ectopic or supernumerary teeth
+- Buccal or palatal cortical expansion
+- Calculus in the submandibular duct
+- Hard palate and its lesions (palatine tori, palatal tumors)
+- Foreign bodies in soft tissues
+- Tumors on the lingual aspect of the mandible, such as osteomas
+
+**Advantages:** the only view giving excellent visualization of hard palate and floor of mouth; with periapical views it gives buccopalatal or lingual position.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a table of views with what each shows, and two sketches: film beside the tooth for IOPA and film in the occlusal plane for the occlusal view. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### IOPA versus occlusal view
+
+| Feature | IOPA | Occlusal |
+| --- | --- | --- |
+| Shows | Teeth and periapex in detail | Palate, floor of mouth, arch |
+| Special use | Root pieces, sinus relation | Duct calculus, cortical expansion |
+| Limit | Trismus, large lesions | Used with periapical for position |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a table of views with what each shows, and two sketches: film beside the tooth for IOPA and film in the occlusal plane for the occlusal view.
+
+
+### High-Yield Viva Voce Pearls
+- What are the two roles of imaging? (Answer: Identify an abnormality and plan treatment)
+- Expand ALARA. (Answer: As low as reasonably achievable)
+- Give two invasive imaging examples. (Answer: Embolization and angiography)
+- Name the noninvasive modalities. (Answer: Plain film, CT, MRI, scintigraphy, ultrasonography)
+- Mineral change needed for X-ray? (Answer: At least 30-50%)
+- Change detected by nuclear imaging? (Answer: 5-10% metabolic alteration within 48 hours)
+- Moth eaten appearance? (Answer: Chronic osteomyelitis)
+- Multilocular lesions include? (Answer: Ameloblastoma, giant cell lesion, odontogenic myxoma)
+- Disadvantage of IOPA? (Answer: Not possible with reduced opening or extensive lesions)
+- View for submandibular duct calculus? (Answer: Mandibular occlusal)
+- Only view showing hard palate well? (Answer: Occlusal)
+- How is position of an object found? (Answer: Occlusal correlated with periapical views)
+
+
+---
+
+<a id='prin_ch02_extraoral_views'></a>
+## Extraoral Radiographic Views and Shortfalls of Plain Films
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- OPG shows TMJ, ramus, angle, body, inferior border, pterygomaxillary fissures, tuberosity, sinuses and teeth (OMS Reference, p33).
+- Water's (occipitomental) view shows maxillary, frontal and ethmoid sinuses, frontozygomatic suture and orbital rims (p33).
+- PA mandible cannot show the symphysis because of the vertebral shadow (p33).
+- Transorbital view: condylar neck and subcondylar fractures; transcranial: glenoid fossa, eminence, condyle (p33).
+- Submentovertex (jug handle) view: skull base and zygomatic arches (p33).
+- Plain films give a 2D record of a 3D object with superimposition (p34).
+
+> [!TIP]
+> **Clinical Pearl:** Name the view by the structure the examiner asks about: condylar neck, transorbital; zygomatic arch, jug handle.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Enumerate the extraoral radiographs used in oral and maxillofacial surgery and the structures each shows.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Orthopantomogram.
+2. **[Predicted]** Water's view.
+3. **[Predicted]** Submentovertex view.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** View for subcondylar fracture?
+2. **[Predicted]** Why is the symphysis missed in PA mandible?
+
+
+#### 2. OPG and Lateral Oblique
+
+(`OMS Reference` [p33])
+
+**1. Orthopantomogram:** TMJ, posterior and anterior border of ramus, ramus, angle and body of mandible, continuity of inferior border, pterygomaxillary fissures, maxillary tuberosity, maxillary sinuses, teeth.
+
+**2. Lateral oblique view of mandible:** two projections are required, each showing a different area best (body and ramus).
+
+- Body projection: premolar and molar region and inferior border.
+- Ramus projection: ramus from angle to condyle.
+- Third molar regions of both jaws are well seen.
+
+
+#### 3. PA Views
+
+(`OMS Reference` [p33])
+
+**3. Posteroanterior view or Water's position (occipitomental):**
+
+- Maxillary sinuses
+- Frontal and ethmoid sinuses
+- Frontozygomatic suture
+- Supraorbital and infraorbital rims
+- Nasal cavity
+- Position of coronoid process between maxilla and zygomatic arch
+
+**4. PA view of mandible:** body, inferior border, anterior border of ramus, condylar neck, nasal cavity. The shadow of the vertebrae hides the **symphysis**.
+
+
+#### 4. Condyle and Cephalometric Views
+
+(`OMS Reference` [p33])
+
+**5. Transorbital:** mandibular condylar neck; useful for subcondylar fractures.
+
+**6. Transcranial:** glenoid fossa, articular eminence, condylar heads and their relation. Taken in mouth open and closed positions for TMJ internal derangement, dislocation and subluxation.
+
+**7. Lateral cephalogram:** skull, facial bones, paranasal sinuses, hard palate, nasopharyngeal tissues, soft tissue outline of face. Cephalometric points establish the relation of maxilla, mandible, skull and dental components.
+
+
+#### 5. Skull, Base and Chest Views
+
+(`OMS Reference` [p33])
+
+**8. PA view of skull:** skull, frontal and ethmoid sinuses, nasal fossa and orbits.
+
+**9. Lateral skull:** skull and bones of the middle third of the face.
+
+**10. Submentovertex (jug handle):** base of skull, position and orientation of condyles, sphenoid sinuses, curvature of inferior border of mandible, lateral wall of maxillary sinus, zygomatic arch, medial and lateral pterygoid plates, foramina at skull base.
+
+**11. Chest X-ray (PA):** ribs, sternum, vertebral column; trachea; size, shape and position of heart and aorta; diaphragm; lung fields.
+
+
+#### 6. Shortfalls of Plain Radiography
+
+(`OMS Reference` [p34])
+
+- Two dimensional record of a three dimensional object
+- Superimposition of structures in the X-ray path
+- Requires multiple projections
+- Difficult to detect subtle pathology or trauma
+- Limited value; poor understanding of the relation of normal to abnormal
+
+So conventional radiography is being replaced by newer modalities.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a skull with beam directions marked for Water's, PA mandible, submentovertex and transcranial views. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Views for the condyle
+
+| View | Shows |
+| --- | --- |
+| Transorbital | Condylar neck, subcondylar fracture |
+| Transcranial | Fossa, eminence, condylar head, open and closed |
+| Submentovertex | Position and orientation of condyles |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a skull with beam directions marked for Water's, PA mandible, submentovertex and transcranial views.
+
+
+### High-Yield Viva Voce Pearls
+- Another name for Water's view? (Answer: Occipitomental projection)
+- Best view for maxillary sinus? (Answer: Water's view)
+- How many lateral oblique projections? (Answer: Two, body and ramus)
+- Symphysis hidden in which view? (Answer: PA mandible, by the vertebral shadow)
+- View for subcondylar fracture? (Answer: Transorbital)
+- Transcranial positions? (Answer: Mouth open and closed)
+- Jug handle view is? (Answer: Submentovertex)
+- View for cephalometrics? (Answer: Lateral cephalogram)
+- Single film showing both jaws and TMJs? (Answer: Orthopantomogram)
+- Name two shortfalls of plain films. (Answer: Two dimensional image and superimposition)
+- What does chest film show near the airway? (Answer: Position of the trachea)
+- Views of middle third bones? (Answer: Lateral skull and Water's)
+
+
+---
+
+<a id='prin_ch02_ct'></a>
+## Tomography, CT, 3D CT and DentaScan
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Conventional tomography: tube and film move in opposite directions about a fixed fulcrum; the fulcrum layer is sharp (OMS Reference, p34).
+- Hounsfield's first practical scanner was used clinically in 1971 (p34).
+- CT is considered the gold standard today: no superimposition and high soft tissue discrimination (p35).
+- Axial acquisition: 5 mm slices with 4 mm feed from mandibular angle to squamous temporal bone, gantry at zero degrees (p35).
+- Coronal sections match the clinical angle of view but cost extra time and dose (p35).
+- DentaScan (Schwarz et al, 1987): curved multiplanar reconstruction, 1:1 size, standard before implants (p36, p38).
+
+> [!TIP]
+> **Clinical Pearl:** In a Dental CT the metal artifacts stay in the occlusal plane, so the jaw bone is not distorted.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe computed tomography and its uses in maxillofacial surgery.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Conventional tomography.
+2. **[Predicted]** 3D CT.
+3. **[Predicted]** DentaScan.
+4. **[Predicted]** Advantages and disadvantages of CT.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What does tomography mean?
+2. **[Predicted]** Which CT plane is standard?
+
+
+#### 2. Tomography
+
+(`OMS Reference` [p34])
+
+> "Tomography is the term used to refer to all types of body sectional radiographic techniques."
+
+Two categories: **conventional** and **computed**.
+
+- **Conventional:** the tube moves in one direction, the film in the opposite, the fulcrum is stationary. The fulcrum level is the layer of interest in sharp focus; points above and below blur.
+- Used mostly for TMJs, occasionally orbit and other facial structures.
+- Tube motions employed: circular, spiral, hypocycloidal.
+
+
+#### 3. Computed Tomography: Basics
+
+(`OMS Reference` [p34])
+
+- Introduced in the mid 1970s. Produces digital data on X-ray transmission, converted to a density scale and reconstructed into an image.
+- Theory began 70 to 80 years earlier. **1971:** Hounsfield's first practical scanner in clinical use. **1973:** first USA scanner gave brain scans. From **1975** rapid improvement allowed second, third and newer generations.
+- X-rays come from a tube inside a square machine, the **gantry**; the part scanned goes into the hole.
+- Standard format is the **axial** plane.
+- Tomo = slice, graphy = picture. A landmark technique giving cross sections of soft tissue and bone.
+
+**Techniques:** plain studies without contrast; simple or high resolution; contrast enhanced; coronal and sagittal reconstructions.
+
+**Newer software:** 3D CT with or without disarticulation of bones and rotation at any angle; multiplanar real time reconstruction; spiral CT (ultrafast electron gun CT); CT angiography; Dental CT (DentaScan, CBCT).
+
+
+#### 4. Advantages and Disadvantages
+
+(`OMS Reference` [p34])
+
+**Advantages over plain films**
+
+- No special patient preparation
+- Very fast, less motion artifact; scan under 1 minute, transfer in seconds, display in 5 minutes
+- Exact contiguity of images
+- Very helpful in emergencies, trauma, children, oncology
+- Better visualization in minute levels and planes; greater geometric precision; 3D view
+- Discriminates small density differences, such as blood and fat or blood and CSF
+- Better paranasal and orbital detail; exact localization and extent
+
+**Disadvantages**
+
+- Needs a cooperative patient
+- Respiratory or body motion degrades the image
+- Medical radiation burden
+- Allergy to contrast medium
+
+
+#### 5. Acquisition and Planes
+
+(`OMS Reference` [p35])
+
+- Very young patients are lightly sedated; body strapped.
+- High resolution axial scans: **5 mm slices with 4 mm feed**, angle of mandible to squamous temporal bone, gantry untilted (**zero degrees**). Covers the whole maxillofacial area.
+- Records kept on 14 x 17 sheets of film by multiformat camera, 20 images on one; mark name, age, date.
+
+**Why axial is not optimal**
+
+- Sections lie parallel to much of the surface of interest and can miss areas
+- Surfaces exposed at surgery are never oriented axially
+- Images have no direct resemblance to clinical or operative findings and need a radiologist
+
+**Coronal** sections are better, matching the clinical angle of vision, but need more scan time and dose. **Sagittal** sections are taken when indicated.
+
+**Fig. 2.5 legend (masticator or MIF region), read from the page image [p35]**
+
+- Structures: hyoid, mylohyoid, mandible, medial pterygoid, masseter, lateral pterygoid, temporalis, parotid gland.
+- Regions and spaces: masseteric, medial pterygoid, superficial temporal, deep temporal, parotid space, parapharyngeal, sublingual, submandibular, adipose tissue lateral to masseter.
+
+
+#### 6. 3D Imaging
+
+(`OMS Reference` [p35-p36])
+
+2D slices stacked **layer upon layer** form a 3D matrix; images can be rotated, split, anatomic structures separated and tissue types displayed. Data come from high resolution axial CT; reconstruction takes about 20 minutes; four contours (frontal, rear, both laterals). Rotating the data 0 to 90 degrees gives oblique views of otherwise inaccessible regions.
+
+**Features**
+
+- Surgeons read complex relations easily: images look like dissections
+- Delineates abnormal bony morphology
+- True size, position, relations, unilateral or bilateral involvement
+- Easy interpretation and storage; preselected views generated automatically
+- Facilitates planning and reduces operating time
+- Lesion documented and quantified (true life size)
+- Quantitative postoperative evaluation and follow up
+- Good communication and teaching tool
+- Radiation not more than conventional radiography (pencil beam, minimum secondary radiation)
+
+
+#### 7. DentaScan
+
+(`OMS Reference` [p36, p38])
+
+- "Dental CT" or **DentaScan**, developed by **Schwarz et al in 1987**, using curved multiplanar reconstructions of the jaw.
+- It is not a separate modality but an **investigation protocol**: highest resolution axial scans with curved and orthoradial multiplanar reconstructions.
+- Established for jaw imaging **before implant placement**.
+- Metal artifacts stay in the occlusal plane, so jaw bone is undistorted (unlike medical CT).
+- Shows vertical and **buccolingual** dimensions at **1:1 life size**, ridge anatomy, bone quality and quantity, vertical height and horizontal width, choice of implant length and diameter, life sized cross sectional and panoramic images.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the tomography fulcrum diagram, and the three CT planes on a head. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Conventional tomography versus CT
+
+| Feature | Conventional | Computed |
+| --- | --- | --- |
+| Principle | Tube and film move about a fulcrum | Digital density reconstruction |
+| Main use | TMJ, orbit | Trauma, pathology, implants |
+| Image | One sharp layer | Contiguous slices, 3D |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the tomography fulcrum diagram, and the three CT planes on a head.
+
+
+### High-Yield Viva Voce Pearls
+- What does tomo mean? (Answer: Slice)
+- What stays stationary in tomography? (Answer: The fulcrum)
+- Main use of conventional tomography? (Answer: TMJ imaging)
+- Who built the first practical CT scanner? (Answer: Hounsfield, used clinically in 1971)
+- Standard CT plane? (Answer: Axial)
+- Axial slice and feed? (Answer: 5 mm slices, 4 mm feed)
+- Gantry angle for maxillofacial axial scan? (Answer: Zero degrees)
+- Why are coronal sections better? (Answer: They match the clinical angle of view)
+- Scan time of CT? (Answer: Less than 1 minute)
+- Who developed DentaScan and when? (Answer: Schwarz et al, 1987)
+- Main use of Dental CT? (Answer: Assessment before implant placement)
+- Scale of DentaScan images? (Answer: 1:1 life size)
+- Name a disadvantage of CT. (Answer: Radiation burden)
+
+
+---
+
+<a id='prin_ch02_mri_usg'></a>
+## Magnetic Resonance Imaging and Ultrasonography
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- MRI uses radiofrequency radiation in controlled magnetic fields; no ionizing radiation (OMS Reference, p39).
+- MRI has superseded CT for TMJ and tumors of nasopharynx, parapharyngeal area, salivary glands, tongue and oropharynx (p39).
+- TMJ disk deformities are its best application; usual plane sagittal (p39).
+- MRI cannot image cortical bone (p39).
+- Ultrasonography uses the echo principle; good for fluid, solid versus cystic masses and guided aspiration (p41-p42).
+- Ultrasound is operator dependent and bone does not transmit sound (p42).
+
+> [!TIP]
+> **Clinical Pearl:** Bone and emergencies: think CT. Soft tissue and disk: think MRI. Fluid and neck swelling at the bedside: think ultrasound.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe magnetic resonance imaging and its applications in the maxillofacial region. Compare it with CT.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Ultrasonography.
+2. **[Predicted]** MRI versus CT.
+3. **[Predicted]** Limitations of MRI.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Who first used MRI for medical imaging?
+2. **[Predicted]** Modality of choice for TMJ disk?
+3. **[Predicted]** Why is ultrasound useless for bone?
+
+
+#### 2. MRI: History and Principle
+
+(`OMS Reference` [p38])
+
+- Introduced into clinical practice in the **1980s**. Unquestionably the best modality for lesions of the central nervous, musculoskeletal and cardiovascular systems.
+- A computer based tomographic technique developed to image tissues "using positron emission from isotopes, or signals derived from the nuclear magnetic resonance properties of protons in the tissue water" (as printed).
+- **1946:** Block and Purcell described magnetic resonance; Nobel Prize 1952.
+- **1972:** Lauterbur first used it for medical imaging.
+- Innovative, noninvasive; a cornerstone of medical imaging.
+
+**Extra (not from the source):** MRI itself does not use positron emission (that is PET); answer with "protons in tissue water". The physicist is usually spelled Bloch.
+
+
+#### 3. Features of MRI
+
+(`OMS Reference` [p39])
+
+- Radiofrequency radiation in carefully controlled magnetic fields
+- High quality cross sections in any plane
+- Newer scanners: motion and fat suppression give faster sequences
+- **Surface coils** improve resolution and shorten scan time
+- Superior soft tissue contrast; easier multiplanar imaging
+- Stated sensitivity and accuracy of 100% in detecting small tumors; IV contrast increases sensitivity
+- Modality of choice for **nasopharynx, tongue, skull base** pathology
+- Less artifact scatter than CT from fillings and metal crowns
+
+
+#### 4. Applications and Limitations
+
+(`OMS Reference` [p39])
+
+**Applications:** excellent for soft tissue; has superseded CT for the TMJ and tumors of nasopharynx, parapharyngeal area, salivary glands, tongue, oropharynx. Also evaluates head and neck spaces.
+
+- In India MRI is not very popular in maxillofacial surgery (availability and cost), but its best application is **TMJ disk deformity**; standard plane usually **sagittal**.
+
+**Limitations**
+
+- Cannot image bone (no signal from cortical bone)
+- Needs knowledge of normal MR anatomy
+- Motion artifacts from long procedures
+
+
+#### 5. Tables 2.4 and 2.5 MRI and CT
+
+(`OMS Reference` [p40])
+
+**Advantages of MRI over CT**
+
+| MRI | CT |
+|---|---|
+| Noninvasive, no ionizing radiation | Large radiation dose |
+| Vessels shown without IV contrast | IV contrast needed for soft tissue and vessel enhancement |
+| Direct, easy multiplanar imaging | Reformatting axial images needs large radiation |
+| High soft tissue contrast | |
+| Safe procedure | |
+| Can be repeated after previous studies | |
+
+**Advantages of CT over MRI**
+
+| CT | MRI |
+|---|---|
+| Widely available | Scarce in many countries |
+| No claustrophobia | Long time; claustrophobia and discomfort in closed machine |
+| Less expensive | Expensive machine |
+| Few restrictions | Restrictions: metal implants, pacemakers, intraocular foreign bodies, ferromagnetic clips, neurostimulator units |
+| | Motion spoils the image |
+
+
+#### 6. Ultrasonography: Principle
+
+(`OMS Reference` [p39, p41-p42])
+
+- A refinement of the wartime naval **sonar**. Used in CNS, cardiovascular and internal organ studies (kidney, spleen); 3D sonography and **colour Doppler** assess flow in large vessels.
+- Uses high frequencies and a large transducer. The **transducer converts electrical energy into high frequency sound**; waves reflect from tissues of different densities back to the transducer and become an image on a monitor (echo principle).
+- Sensitive for **fluid collection**.
+
+
+#### 7. Ultrasonography: Uses and Limits
+
+(`OMS Reference` [p41-p42])
+
+**Advantages:** noninvasive, economical, painless, quick, no adverse reaction, mobile (bedside), easy to repeat, low storage cost.
+
+**Limitations:** needs detailed knowledge of sonostructure; operator dependent; bone does not transmit sound.
+
+**Applications**
+
+- Cervical lymph node metastasis
+- Neck masses including abscesses and salivary gland disease
+- Differentiating solid from cystic masses
+- Guided aspiration and biopsy
+
+**Figure legends [p41-p42]:** a parotid intraglandular cyst appears as a **sharply bordered echo free area**; MRI may show a soft tissue growth that CT reports as negative (a retromolar squamous cell carcinoma, confirmed by biopsy).
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the echo principle: transducer, sound entering tissue, reflection and monitor. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### MRI versus CT versus ultrasound
+
+| Feature | MRI | CT | Ultrasound |
+| --- | --- | --- | --- |
+| Energy | Radiofrequency and magnet | X-ray | Sound |
+| Best for | Soft tissue, disk | Bone, trauma | Fluid, neck masses |
+| Weakness | Cortical bone, cost | Dose | Operator dependent |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the echo principle: transducer, sound entering tissue, reflection and monitor.
+
+
+### High-Yield Viva Voce Pearls
+- Energy used in MRI? (Answer: Radiofrequency in a magnetic field)
+- Nobel Prize for magnetic resonance? (Answer: Block and Purcell, 1952)
+- First medical MRI? (Answer: Lauterbur, 1972)
+- What improves MRI resolution? (Answer: Surface coils)
+- Modality of choice for tongue and skull base? (Answer: MRI)
+- Standard plane for TMJ disk? (Answer: Sagittal)
+- Main limitation of MRI? (Answer: Cortical bone gives no signal)
+- Name two MRI restrictions. (Answer: Pacemaker and ferromagnetic clips)
+- Ultrasound principle? (Answer: Echo of high frequency sound)
+- What does the transducer do? (Answer: Converts electrical energy into sound)
+- Why is ultrasound limited for bone? (Answer: Bone does not transmit sound)
+- Test for flow in large vessels? (Answer: Colour Doppler)
+- One advantage of CT over MRI? (Answer: Cheaper and no claustrophobia)
+
+
+---
+
+<a id='prin_ch02_scintigraphy'></a>
+## Scintigraphy (Radionuclide Bone Scan)
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- Common radiopharmaceuticals: 99mTc methylene diphosphonate and 67Gallium (OMS Reference, p42).
+- Hot area: increased uptake and vascular activity; cold area: reduced vascularity, such as cyst or necrosis (p44).
+- High sensitivity, low specificity; one scan covers the whole skeleton (p44).
+- Half of the dose is deposited in bone in one hour; hydrate and image at two to four hours (p44).
+- A free graft takes up tracer from the ends to the centre; a cold area means rejection (p45).
+
+> [!TIP]
+> **Clinical Pearl:** A bone scan tells you early that something is active, not what it is.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe radionuclide imaging and its applications in the maxillofacial region.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Bone scan.
+2. **[Predicted]** Hot and cold areas.
+3. **[Predicted]** Indications of scintigraphy.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which isotope is used most?
+2. **[Predicted]** Route of excretion?
+3. **[Predicted]** What is SPECT?
+
+
+#### 2. Principle
+
+(`OMS Reference` [p42, p44])
+
+Nuclear medicine uses radioactive compounds with affinity for particular tissues. Injected, they concentrate in the target, which is studied under dynamic and static conditions. The scans are called **scintigraphy or radionuclide scans**.
+
+- Commonest agents: **99mTechnetium (99mTc) methylene diphosphonate** and **67Gallium (67Ga)**.
+- Structures best examined: bones, salivary glands, thyroid, parathyroids.
+
+
+#### 3. Hot and Cold Areas
+
+(`OMS Reference` [p44])
+
+| Area | Meaning | Examples |
+|---|---|---|
+| Hot (increased uptake) | Increased vascular activity | Normal bone growth, bone stress, repair, osteoblastic activity, increased vascularity, new bone formation, acute osteomyelitis, vascular uptake of a graft |
+| Cold (decreased uptake) | Reduced vascularity | Cyst or necrotic area; also decreased metabolic activity, metastases, infection, radiation therapy, vascular compromise |
+
+High sensitivity and **low specificity**. Detects silent lesions not seen on radiographs; a single scan evaluates the whole skeleton.
+
+
+#### 4. Procedure
+
+(`OMS Reference` [p44])
+
+- First introduced by **Subramanian and Macfee, 1971**.
+- Small safe IV dose of 99mTc-P or 67Gallium; highly sensitive to blood flow and metabolic activity of bone.
+- **50% deposits in the skeleton in one hour**; the rest disperses in soft tissues and is **excreted by the urinary tract**.
+- Patient drinks several glasses of water and voids often: less radiation, faster soft tissue clearance, better image at **two to four hours**.
+- Uptake recorded with a gamma, **SPECT** (single photon emission computed tomography) or scintillation camera. SPECT detectors rotate 360 degrees, up to 128 images; 3D displays possible.
+- Accuracy now compared with MRI, at very low cost.
+
+
+#### 5. Indications
+
+(`OMS Reference` [p44-p45])
+
+- Growth assessment of the facial skeleton (dynamic; compare paired structures)
+- Early skeletal metastases; survey for occult lesions; extent of multiple osseous lesions
+- Diagnosis of benign or malignant neoplasm
+- Abnormal metabolism or growth in the jaws
+- Cessation of growth, to time corrective surgery
+- Fate of bone grafts: rejection, vascularity, viability, uptake
+
+**Clinical applications**
+
+- Salivary gland disorders
+- Early silent bone lesions
+- Early metastasis from a primary malignancy
+- Spread of infections such as tuberculosis
+- Postoperative graft uptake: a **free graft** takes up first at the ends then the centre; a cold area means rejection; a **vascularized graft** shows good uptake throughout immediately
+- Response to treatment, for example tuberculous jaw lesions before and after
+- Inflammation or infection: osteomyelitis, avascular necrosis
+- Neoplasms: primary bone tumors, osteosarcoma, Ewing's sarcoma, metastasis, recurrence in the stump
+- Metabolic disorders
+- TMJ: condylar hyperplasia, ankylosis
+
+
+#### 6. Advantages
+
+(`OMS Reference` [p45])
+
+- 99mTc easily available
+- Inexpensive, noninvasive
+- Low radiation dose
+- No adverse effects
+- Painless and safe
+- High proton yield
+- Short time, ideal for children
+- No special preparation
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a skeleton or jaw with one hot and one cold area labelled with their meanings. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Free versus vascularized graft on bone scan
+
+| Feature | Free graft | Vascularized graft |
+| --- | --- | --- |
+| Early uptake | Ends first, then centre | Throughout, immediately |
+| Failure | Cold area | Loss of uptake |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a skeleton or jaw with one hot and one cold area labelled with their meanings.
+
+
+### High-Yield Viva Voce Pearls
+- Commonest isotope? (Answer: 99mTechnetium methylene diphosphonate)
+- Another radiopharmaceutical? (Answer: 67Gallium)
+- What is a hot area? (Answer: Increased tracer uptake and vascular activity)
+- What gives a cold area? (Answer: Cyst or necrosis)
+- Sensitivity and specificity? (Answer: High sensitivity, low specificity)
+- Who introduced radionuclide imaging? (Answer: Subramanian and Macfee, 1971)
+- Skeletal deposition in one hour? (Answer: 50%)
+- Route of excretion? (Answer: Urinary tract)
+- When is the skeletal image best? (Answer: Two to four hours after injection)
+- Expand SPECT. (Answer: Single photon emission computed tomography)
+- Sign of graft rejection? (Answer: Cold area)
+- Why is it ideal for children? (Answer: Short time needed)
+
+
+---
+
+<a id='prin_ch02_contrast_ecg'></a>
+## Sialography, Arthrography, Angiography and Electrocardiography
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- Sialography images ducts and acini of major salivary glands, especially parotid and submandibular (OMS Reference, p45).
+- Arthrography outlines upper and lower TMJ compartments and the disk; contraindicated in acute infection and contrast sensitivity (p45).
+- Angiography: contrast into the carotid or vertebral artery; used for AV malformations and embolization (p45).
+- ECG is advised above 40 years and in known heart, renal or thyroid disorders (p45).
+
+> [!TIP]
+> **Clinical Pearl:** Before arthrography ask two things: any acute infection, any contrast sensitivity.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the contrast radiographic techniques used in maxillofacial surgery.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Sialography.
+2. **[Predicted]** Arthrography.
+3. **[Predicted]** Angiography.
+4. **[Predicted]** Indications for ECG before oral surgery.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Name two autoimmune disorders diagnosed by sialography.
+2. **[Predicted]** Above what age is ECG advised?
+
+
+#### 2. Sialography
+
+(`OMS Reference` [p45])
+
+> "Sialography is a radiographic technique to detect and monitor salivary gland disease"
+
+Examines all ducts and acini of the major glands; shows integrity and location. Used for:
+
+- Sialoliths or foreign bodies
+- Extent of ductal damage after infection
+- Suspected neoplasm: location, extent, size
+- Fistulae, diverticulae, strictures
+- Autoimmune disorders such as Sjogren's syndrome and Mikulicz's disease
+
+
+#### 3. Arthrography
+
+(`OMS Reference` [p45])
+
+> "Arthrography is the introduction of an opaque contrast material in the joint space, so as to permit evaluation of structures that would otherwise be radiographically invisible."
+
+- Very important in TMJ imaging: upper and lower joint compartments and the articular disk (meniscus).
+- **Contraindicated:** acute infection; sensitivity to contrast medium.
+
+
+#### 4. Angiography
+
+(`OMS Reference` [p45])
+
+- Studies intracranial and extracranial vessels.
+- Radiopaque contrast injected percutaneously into the carotid artery in the neck or a vertebral artery, by catheterization of the femoral, axillary, brachial or subclavian artery.
+- Films in various planes within seconds: arterial, capillary and venous circulation; distribution, size, position and lumen.
+- Maxillofacial use: distribution of the **external carotid artery**; aneurysms, **AV malformations** and feeder vessels, vascular tumors.
+- Coupled with **embolization** of the feeder vessel before surgery.
+
+
+#### 5. Electrocardiography
+
+(`OMS Reference` [p45])
+
+ECG records changes in electrical potential with contraction of the heart. It determines:
+
+- Changes in rate and rhythm
+- Changes in impulse generation and conduction
+- Areas of infarction
+- Valvular dysfunction (stenosis and regurgitation)
+- Changes in heart size
+
+**Advised in**
+
+- Patients above 40 years
+- Known heart ailments
+- Known renal disorders
+- Known thyroid disorders
+
+
+#### Must-Draw Diagram
+
+Draw in exam: three columns: duct, joint space, artery, each with what the contrast outlines. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Contrast studies
+
+| Study | Contrast goes into | Shows |
+| --- | --- | --- |
+| Sialography | Salivary duct | Ducts and acini |
+| Arthrography | Joint space | Compartments and disk |
+| Angiography | Artery | Vessels and feeders |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** three columns: duct, joint space, artery, each with what the contrast outlines.
+
+
+### High-Yield Viva Voce Pearls
+- Which glands are most often studied by sialography? (Answer: Parotid and submandibular)
+- Name two autoimmune diseases seen on sialography. (Answer: Sjogren's syndrome and Mikulicz's disease)
+- What is arthrography? (Answer: Opaque contrast in the joint space)
+- What structure of TMJ does it delineate? (Answer: Disk and both compartments)
+- Contraindications of arthrography? (Answer: Acute infection and contrast sensitivity)
+- Where is contrast injected in angiography? (Answer: Carotid or vertebral artery)
+- Therapeutic use with angiography? (Answer: Embolization of feeder vessels)
+- Vascular lesion studied? (Answer: Arteriovenous malformation)
+- What does ECG record? (Answer: Electrical potential changes with cardiac contraction)
+- Age for routine ECG? (Answer: Above 40 years)
+- Other conditions needing ECG? (Answer: Heart, renal and thyroid disorders)
+- Can ECG show heart size change? (Answer: Yes, as listed in the source)
+
+
+---
+
+<a id='prin_ch02_hematology'></a>
+## Hematological Investigations and Coagulation Tests
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Hemoglobin: females 12-16 g%, males 14-18 g%; below 12 g% in adults is anemia (OMS Reference, p46).
+- WBC 5,000-10,000/mm3; children under 7 years 6,000-15,000 (p46).
+- Differential: neutrophils 50-70%, lymphocytes 25-40%, monocytes 3-8%, eosinophils 1-8%, basophils 0-1% (p46).
+- Platelets 150,000-400,000/mm3; ESR females 0-20, males 0-10 mm/hour (Wintrobe) (p47).
+- Bleeding time 3-5 min (Duke); clotting time 4-10 min (Lee-White); PT 12-14 s; PTT 25-45 s (p47).
+- PT tests the extrinsic and common pathways (p47).
+
+> [!TIP]
+> **Clinical Pearl:** A low hemoglobin is a reason to refer and find the cause before surgery, not just a number to note.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the hematological investigations done before oral surgery.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Differential white cell count.
+2. **[Predicted]** Coagulation tests.
+3. **[Predicted]** Complete blood count.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Normal platelet count.
+2. **[Predicted]** Which pathway does PT measure?
+3. **[Predicted]** Causes of eosinophilia.
+
+
+#### 2. Hemoglobin and CBC
+
+(`OMS Reference` [p46])
+
+> "Hemoglobin (Hb) indicates the oxygen-carrying capacity of blood."
+
+- **Normal:** females 12-16 g%; males 14-18 g%.
+- Below 12 g% in adults: anemia. Commonest cause is **iron deficiency** from decreased intake of essential compounds (vitamins B1, B6, B12, iron, vitamin C). Also decreased absorption of iron and B6 (sprue, pernicious anemia), marrow depression, blood loss (bleeding piles, gastric or duodenal ulcer, heavy menstrual flow, hemoptysis, postpartum bleeding).
+- Refer a low hemoglobin patient for cause and treatment before surgery.
+
+**CBC** includes RBC count, WBC count, differential count, platelet estimate and blood smear. It helps determine nutritional status, detect infection, detect or rule out bleeding disorders and judge whether immune response is adequate for recovery.
+
+
+#### 3. RBC and WBC
+
+(`OMS Reference` [p46])
+
+| Test | Normal | Raised | Lowered |
+|---|---|---|---|
+| RBC | F 4.5-5.5, M 4.5-6.2 million/mm3 | Polycythemia, extreme dehydration | Anemia, pellagra, hemorrhage, liver disease |
+| WBC | 5,000-10,000 cells/mm3; children under 7: 6,000-15,000 | Acute infection, uremia, leukemia, steroid therapy | Aplastic anemia, radiation therapy, infectious mononucleosis, malaria, AIDS, enteric fever, drug poisoning |
+
+Physiological WBC rise: pregnancy, heat and cold, muscular exercise, emotional stress.
+
+
+#### 4. Differential Count
+
+(`OMS Reference` [p46])
+
+| Cell | Normal | Increased in | Decreased in |
+|---|---|---|---|
+| Neutrophils | 50-70% | Infections, granulocytic leukemia, after surgery, severe exercise, severe hemorrhage, burns | Aplastic anemia, viral infections, radiation, dialysis |
+| Lymphocytes | 25-40% | Viral infections, tuberculosis, mononucleosis, syphilis, whooping cough, lymphocytic leukemia | Stress, uremia, steroid therapy |
+| Monocytes | 3-8% | Monocytic leukemia, tuberculosis, chronic inflammation, collagen diseases (rheumatoid arthritis, SLE), subacute bacterial endocarditis, malaria, typhoid, kala-azar, protozoan infection | |
+| Eosinophils | 1-8% | Allergy, parasites, collagen vascular disease, Addison's disease, malignancy | Stress, steroid therapy, ACTH excess, Cushing's syndrome |
+| Basophils | 0-1% | Polycythemia, chronic myeloid leukemia | Stress, steroid therapy, acute rheumatic fever, thyrotoxicosis |
+
+**Eosinophilia types:** parasitic (helminthiasis, filariasis); allergic (asthma, urticaria, dermatitis); skin related (scabies, eczema, pemphigus).
+
+
+#### 5. Platelets and ESR
+
+(`OMS Reference` [p47])
+
+**Platelets:** 150,000-400,000 cells/mm3.
+
+- **Raised:** malignancy, after surgery or splenectomy, rheumatoid arthritis, iron deficiency anemia, trauma, acute hemorrhage.
+- **Lowered:** idiopathic thrombocytic purpura, marrow invasion or aplasia, hypersplenism, DIC, cirrhosis, massive transfusion, viral infections, infectious mononucleosis.
+
+**ESR:** females 0-20 mm/hour, males 0-10 mm/hour (Wintrobe). Nonspecific; raised in chronic infection, infarction, trauma, inflammation. Correlate with symptoms.
+
+
+#### 6. Coagulation Tests
+
+(`OMS Reference` [p47])
+
+| Test | Normal and method | Meaning and causes of prolongation |
+|---|---|---|
+| Bleeding time | About 3-5 min, Duke (filter paper) | Lag from start of bleeding to beginning of clot; raised in thrombocytopenia, capillary wall abnormality (vitamin C lack), platelet defects, drugs (aspirin, warfarin) |
+| Clotting time | About 4-10 min, Lee-White (capillary tube) | As printed: the interval from formation of platelet plug to completion of vasoconstriction and clot formation; raised in thrombocytopenia, hypersplenism, factor deficiency, anticoagulants |
+| Prothrombin time | Usually 12-14 s, with control; within 2 s of control normal | **Extrinsic and common** pathways; raised in deficiency of I, II, V, VII, X, anticoagulants, cirrhosis, hepatitis, obstructive jaundice, colitis, celiac disease, sprue, salicylates |
+| Partial thromboplastin time | Usually 25-45 s, with control; within 4 s normal | Raised in deficiency of I, II, V, VII, IX, X, XI, XII and heparin therapy |
+| Thromboplastin generation time | 12 s or less | Differentiates specific deficiencies: V, VIII, IX, X, XI, XII |
+
+**Note:** Chapter 50 of the same book prints platelets 150,000-450,000 and PTT under 45 s (p1052).
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a differential count chart with the five cells and their normal percentages. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### PT versus PTT
+
+| Feature | PT | PTT |
+| --- | --- | --- |
+| Normal | 12-14 s | 25-45 s |
+| Allowed from control | 2 s | 4 s |
+| Monitors (source) | Anticoagulant therapy | Heparin therapy |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a differential count chart with the five cells and their normal percentages.
+
+
+### High-Yield Viva Voce Pearls
+- Normal male hemoglobin? (Answer: 14-18 g%)
+- Anemia cut off in adults? (Answer: Below 12 g%)
+- Commonest cause of anemia? (Answer: Iron deficiency)
+- Normal WBC count? (Answer: 5,000-10,000 per mm3)
+- Neutrophil percentage? (Answer: 50-70%)
+- Lymphocytes are raised in? (Answer: Viral infections and tuberculosis)
+- Basophil percentage? (Answer: 0-1%)
+- Normal platelet count? (Answer: 150,000-400,000 per mm3)
+- ESR method quoted? (Answer: Wintrobe)
+- Bleeding time and method? (Answer: 3-5 minutes, Duke)
+- Clotting time and method? (Answer: 4-10 minutes, Lee-White)
+- PT measures which pathway? (Answer: Extrinsic and common)
+- PTT is prolonged by which drug? (Answer: Heparin)
+- Normal thromboplastin generation time? (Answer: 12 seconds or less)
+
+
+---
+
+<a id='prin_ch02_biochemistry'></a>
+## Biochemical, Specific and Urine Investigations, Culture and Sensitivity
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- BUN 10-20 mg/100 mL; creatinine 0.7-1.4 mg/100 mL, the more sensitive index of filtration (OMS Reference, p47).
+- Sodium 135-145, potassium 3.2-5.5, chloride 95-105 mEq/L (p47).
+- Calcium 8.5-10.5 and phosphorus 2.5-4.5 mg/100 mL (p48).
+- Fasting glucose 65-110, postprandial 120-160 mg/100 mL (p48).
+- ELISA screens for HIV; two positive tests by different methods confirm (p48).
+- Urine specific gravity 1.001-1.035, pH 4.6-8.0 (p49).
+
+> [!TIP]
+> **Clinical Pearl:** Bence Jones protein in urine points to multiple myeloma.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the biochemical investigations relevant to a patient for oral surgery.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Renal function tests.
+2. **[Predicted]** Liver function tests.
+3. **[Predicted]** Serum calcium and phosphorus.
+4. **[Predicted]** Urine analysis.
+5. **[Predicted]** Culture and antibiotic sensitivity.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Normal serum potassium.
+2. **[Predicted]** Australia antigen test.
+3. **[Predicted]** Arterial pH.
+
+
+#### 2. Renal Function and Electrolytes
+
+(`OMS Reference` [p47])
+
+| Test | Normal | Abnormal values |
+|---|---|---|
+| Blood urea nitrogen | 10-20 mg/100 mL | Low: advanced liver disease, low protein diet. High: renal disorders with reduced glomerular filtration |
+| Serum creatinine | 0.7-1.4 mg/100 mL | High: impaired renal function and muscle disease; **more sensitive** than BUN for filtration rate |
+| Sodium | 135-145 mEq/L | Low: cirrhosis, congestive cardiac failure, adrenal insufficiency, nephritis, excess diuretics, water intoxication. High: water loss (diarrhea, vomiting, sweating), diabetes mellitus |
+| Potassium | 3.2-5.5 mEq/L | High: release after surgery, crush injury, hemolysis, renal failure, acidosis. Low: fluid loss from GI or urinary tract |
+| Chloride | 95-105 mEq/L | Fluctuates with sodium |
+
+
+#### 3. Liver Function, Calcium, Phosphorus
+
+(`OMS Reference` [p48])
+
+| Test | Normal | Abnormal values |
+|---|---|---|
+| Alkaline phosphatase | 1.5-4.5 Bodansky units | High: hepatic obstruction; increased osteoblastic activity (Paget's disease, cherubism) |
+| Serum albumin | 3.5-5.0 g/100 mL | High: dehydration. Low: nephritis, chronic glomerulonephritis, ulcerative colitis, protein losing enteropathy, Laennec's cirrhosis, hepatitis |
+| Bilirubin | Total below 0.8, direct below 0.5, indirect below 0.3 mg/100 mL | Measured as direct (conjugated) and total; the difference is unconjugated |
+| SGOT | 10-50 mU/mL | High: myocardial infarction, hepatitis, cirrhosis, liver neoplasm, necrosis. Low: beriberi, uncontrolled diabetes with acidosis |
+| SGPT | 6-36 mU/mL | High: myocardial infarction and liver damage, more in liver damage |
+| Calcium | 8.5-10.5 mg/100 mL | High: osteolysis (hyperparathyroidism, bone metastasis). Low: hypoparathyroidism, pseudohypoparathyroidism, tetany, hypoalbuminemia, acute pancreatitis, renal failure, starvation |
+| Phosphorus | 2.5-4.5 mg/100 mL | High: hypoparathyroidism, pseudohypoparathyroidism, secondary hyperparathyroidism from chronic renal failure, metabolic acidosis. Low: primary hyperparathyroidism, vitamin D deficiency, malabsorption, chronic antacid use |
+
+
+#### 4. Glucose and Blood Gases
+
+(`OMS Reference` [p48])
+
+- **Fasting glucose:** 65-110 mg/100 mL. **Postprandial:** 120-160 mg/100 mL.
+- **High:** diabetes mellitus, Cushing's syndrome, pancreatitis, pheochromocytoma. **Low:** hypoglycemia.
+
+**Blood gases** are measured with altered ventilation, hypoxemia, hypocapnia, hypercapnia or pH disturbance.
+
+| Parameter | Normal |
+|---|---|
+| PO2 | 80-95 mm Hg |
+| SaO2 | 93-98% |
+| PCO2 | 36-43 mm Hg |
+| Bicarbonate | 20-30 mEq/L |
+| Arterial pH | 7.35-7.45 |
+
+
+#### 5. Specific Tests
+
+(`OMS Reference` [p48])
+
+- **ELISA for HIV 1 and 2 antibodies:** screening test; **two positive tests by different methods** confirm infection.
+- **Australia antigen test:** presence or absence of hepatitis B virus; positive indicates a carrier.
+
+
+#### 6. Urine Analysis
+
+(`OMS Reference` [p48-p49])
+
+Usually 100 mL of the first morning sample in a sterile container. **Normal:** straw yellow and clear (turbidity indicates cells and casts); specific gravity 1.001-1.035; pH 4.6-8.0.
+
+| Item | Normal | Presence indicates |
+|---|---|---|
+| RBC | Male 0-3, female 0-5 per HPF | |
+| WBC | 0-4 per HPF | |
+| Epithelial cells, hyaline casts | Occasional | |
+| Bacteria | None | Urinary tract infection |
+| Blood | Negative | Trauma, infection, menses, renal stones, transfusion reaction |
+| Bilirubin, bile pigments | Negative | Hepatitis, obstructive jaundice |
+| Glucose | Negative | Diabetes, pancreatitis, shock, coronary thrombosis |
+| Ketones | Negative | Pregnancy, diabetic ketoacidosis, hyperthyroidism, fever, starvation |
+
+- **Protein:** usually 35 mg in 24 hours; albumin may normally be present. Others: globulin, Bence Jones protein, mucin, hemoglobin.
+- **Bence Jones protein** (made by plasma cells): multiple myelomatosis. **Hemoglobin:** hemolysis with urinary tract bleeding.
+- **Proteinuria:** prerenal (postural, severe infection and fever, cerebral injury); renal (glomerulonephritis, diabetic glomerulosclerosis); postrenal (inflammation of ureter and bladder).
+
+
+#### 7. Culture and Sensitivity
+
+(`OMS Reference` [p49])
+
+- Cultures from throat, sputum, pus, urine or stool. Oral specimens: exudate, needle aspiration or swab.
+- Throat or pus sample on an **autoclaved swab stick**; use **transport medium** if it cannot be inoculated at once. Suspected tuberculosis: send in **normal saline**.
+- Media: blood agar, chocolate agar.
+- Sensitivity testing: **agar disk diffusion** (paper discs with standard antibiotic concentrations) or **serial dilution** in tubes.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a box chart of normal values grouped as renal, electrolytes, liver, mineral, glucose and gases. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### BUN versus creatinine
+
+| Feature | BUN | Creatinine |
+| --- | --- | --- |
+| Normal (mg/100 mL) | 10-20 | 0.7-1.4 |
+| Sensitivity | Less | More sensitive for filtration |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a box chart of normal values grouped as renal, electrolytes, liver, mineral, glucose and gases.
+
+
+### High-Yield Viva Voce Pearls
+- Normal serum creatinine? (Answer: 0.7-1.4 mg/100 mL)
+- Normal sodium? (Answer: 135-145 mEq/L)
+- Normal potassium? (Answer: 3.2-5.5 mEq/L)
+- Normal calcium? (Answer: 8.5-10.5 mg/100 mL)
+- Normal fasting glucose? (Answer: 65-110 mg/100 mL)
+- Alkaline phosphatase rises in which jaw related bone conditions? (Answer: Paget's disease and cherubism)
+- Normal arterial pH? (Answer: 7.35-7.45)
+- Normal PO2? (Answer: 80-95 mm Hg)
+- Screening test for HIV? (Answer: ELISA)
+- Test for hepatitis B carrier? (Answer: Australia antigen)
+- Bence Jones protein indicates? (Answer: Multiple myelomatosis)
+- Transport of suspected TB sample? (Answer: Normal saline)
+- Two sensitivity methods? (Answer: Disk diffusion and serial dilution)
+
+
+---
+
+<a id='prin_ch02_biopsy'></a>
+## Biopsy: Definition, Aims, Indications and Suspicion of Malignancy
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- Biopsy: removal of representative tissue from a living subject for histological microscopic evaluation and diagnosis (OMS Reference, p49).
+- Biopsy a lesion persisting more than 15 days without cause, or an inflammatory lesion not responding in 10-14 days (p50).
+- Red flags: erythroplasia, ulceration, duration over 15 days, rapid growth, bleeding, induration, fixation (p50).
+- Tobacco is responsible for 80-90% of oral cancers; heavy alcohol with heavy tobacco raises risk up to 100 fold (p50).
+- Yearly oral check above 40 years, once in 3 years from 20 to 39 (p50).
+
+> [!TIP]
+> **Clinical Pearl:** A screening test never replaces a scalpel biopsy.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Define biopsy. Describe its indications, types and principles.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Lesions suspicious of malignancy.
+2. **[Predicted]** Indications for biopsy.
+3. **[Predicted]** Guidelines for evaluating oral lesions.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What does the word biopsy mean?
+2. **[Predicted]** Who introduced the concept of biopsy?
+
+
+#### 2. Definition and History
+
+(`OMS Reference` [p49])
+
+> "The term biopsy most often indicates the removal of suitably representative tissue from a living subject for histological microscopic evaluation and analysis to obtain diagnosis."
+
+- Greek: **bios** = life, **opsy** = to look.
+- As printed: "Ruge and Johamvert in 1870, in Berlin, first introduced a concept of biopsy. In 1889, Emarch emphasized on the confirmation of the diagnosis via biopsy." (**Extra:** Emarch is usually spelled Esmarch.)
+- In evidence based medicine the use of biopsy cannot be overemphasized.
+
+
+#### 3. Aims and Steps
+
+(`OMS Reference` [p49])
+
+**Aims**
+
+- Establish diagnosis; grade the tumor; detect receptors
+- Mass screening in community detection programs
+- Detect enzymes and antigens
+- Monitor treatment, recurrence and prognosis; research
+- Microbiological studies; medicolegal purpose
+
+**Steps**
+
+1. Detailed health history
+2. History of the lesion
+3. Thorough clinical examination
+4. Radiological examination
+5. Laboratory investigations
+6. Choosing the method to obtain the specimen
+
+
+#### 4. Indications
+
+(`OMS Reference` [p50])
+
+- Lesion persisting **more than 15 days** with no apparent cause
+- Inflammatory lesion not responding to local treatment after **10-14 days**
+- Persistent hyperkeratotic surface change
+- Persistent visible or palpable swelling beneath relatively normal tissue
+- Persistent inflammatory change of unknown cause
+- Lesions interfering with local function
+- Bone lesions not identified clinically or radiographically
+- Any lesion with characteristics of malignancy
+
+
+#### 5. Suspicion of Malignancy
+
+(`OMS Reference` [p50])
+
+| Sign | Description |
+|---|---|
+| Erythroplasia | Totally red or speckled red |
+| Ulceration | Ulcerated or presents as an ulcer |
+| Duration | More than 15 days |
+| Growth rate | Rapid growth |
+| Bleeding | Bleeds on gentle manipulation or without it |
+| Induration | Lesion and surrounding tissue firm |
+| Fixation | Attached to adjacent structures or base |
+
+
+#### 6. Oral Cancer Facts and Screening
+
+(`OMS Reference` [p50])
+
+- Oral cancer is the **6th** most common cancer. As printed, with early detection "the survival rate is around 5 years in 76%".
+- Tobacco: **80-90%** of oral cancers. A pack of cigarettes a day: **4.5 times** risk. Six drinks a day: **3.3 times**; 7 to 9 drinks: 15 times. Heavy alcohol plus heavy tobacco: up to **100 fold**.
+- Take the history of risk factors and motivate the patient to reduce them.
+- **Yearly** check above 40 years; **once in 3 years** at 20-39.
+- Late cancers are easily detected, early ones are not. More than half have metastasis at diagnosis, and only 50% of these have 5 year survival.
+
+
+#### 7. Guidelines for Evaluating Oral Lesions
+
+(`OMS Reference` [p50])
+
+| Lesion | Action |
+|---|---|
+| Suspicious of malignancy | Refer for immediate biopsy |
+| Due to infection (herpes, candidiasis) | Treat promptly |
+| Obvious cause (trauma, aphthous ulcer) | Palliative treatment and observe until resolved |
+| Looks harmless, cause unexplained | Brush biopsy or other screening |
+| Positive screening | Scalpel biopsy |
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a decision tree: suspicious, infective, obvious cause, or unexplained harmless lesion, each with its action. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Screening test versus biopsy
+
+| Feature | Screening adjunct | Scalpel biopsy |
+| --- | --- | --- |
+| Role | Flags suspicious lesions | Confirms diagnosis |
+| Use | Harmless looking lesions | Positive screen or suspicious lesion |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a decision tree: suspicious, infective, obvious cause, or unexplained harmless lesion, each with its action.
+
+
+### High-Yield Viva Voce Pearls
+- Define biopsy. (Answer: Removal of representative tissue from a living subject for histological diagnosis)
+- Meaning of the word? (Answer: Bios life, opsy to look)
+- Duration that mandates biopsy? (Answer: More than 15 days)
+- Trial period for an inflammatory lesion? (Answer: 10-14 days)
+- Colour sign of malignancy? (Answer: Erythroplasia)
+- Name four other red flags. (Answer: Ulceration, induration, bleeding, fixation)
+- Rank of oral cancer? (Answer: 6th most common cancer)
+- Tobacco share in oral cancer? (Answer: 80-90%)
+- Alcohol and tobacco together? (Answer: Risk up to 100 fold)
+- Screening interval above 40? (Answer: Yearly)
+- Screening interval 20 to 39? (Answer: Once in 3 years)
+- Harmless unexplained lesion? (Answer: Brush biopsy or other screening)
+
+
+---
+
+<a id='prin_ch02_screening'></a>
+## Screening Adjuncts: Cytology, Toluidine Blue, Brush Biopsy and Light Based Tests
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Exfoliative cytology (Pap smear) was introduced by Papanicolaou and Traunt for uterine cancer; five classes (OMS Reference, p50-p51).
+- Toluidine blue: 1% for 20 s between 1% acetic acid rinses; dark blue positive, light blue doubtful (p51).
+- TBO sensitivity and specificity 78-100% (p51).
+- A TBO positive but unsuspicious lesion is rechecked after 10-14 days (p51).
+- Oral CDx brush biopsy (2000) samples all three epithelial layers (p51).
+- VELscope: blue light 400-460 nm; abnormal tissue looks darker. ViziLite: abnormal tissue looks white (p52).
+
+> [!TIP]
+> **Clinical Pearl:** VELscope abnormal is dark; ViziLite abnormal is white.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss the adjunctive screening methods for oral cancer.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Exfoliative cytology.
+2. **[Predicted]** Toluidine blue test.
+3. **[Predicted]** Brush biopsy.
+4. **[Predicted]** Light based detection systems.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Composition of toluidine blue solution.
+2. **[Predicted]** Classes of cytology report.
+
+
+#### 2. Mass Screening Methods
+
+(`OMS Reference` [p50])
+
+Adjuncts, **not a substitute for surgical biopsy**:
+
+- Exfoliative cytology
+- Toluidine blue detection test
+- Oral CDx brush biopsy
+- Light based detection: VELscope, ViziLite Plus, Microlux DL
+
+
+#### 3. Exfoliative Cytology
+
+(`OMS Reference` [p50-p51])
+
+> "Cytology is a branch of pathology dealing with diagnosis at cellular level."
+
+- Examination of cells removed physically and their architecture. Introduced by **Papanicolaou and Traunt** (special stain; "Pap smear") to monitor large areas for dysplasia.
+- Most used to screen oral malignancy; helpful in monitoring postradiation change, herpes and pemphigus. For epithelial surface lesions.
+- **Method:** scrape repeatedly with a moistened tongue depressor or spatula, smear on a slide, fix at once, stain (such as Gram stain).
+- Blood, urine, CSF and aspirates can also be studied.
+
+| Class | Report |
+|---|---|
+| 1 | Normal |
+| 2 | Atypical: minimal atypia, no evidence of malignancy |
+| 3 | Intermediate: wider atypia, may suggest cancer, not clear cut |
+| 4 | Suggestive of cancer: few malignant, many borderline cells |
+| 5 | Positive: obviously malignant cells |
+
+**Disadvantages:** not very reliable (false positives); trained cytologists not available everywhere; only superficial cells obtained.
+
+
+#### 4. Toluidine Blue: Dye and Uses
+
+(`OMS Reference` [p51])
+
+- **Tolonium chloride (TBO):** blue, cationic (basic), thiazine, metachromatic vital dye with high affinity for acidic tissue components; stains DNA and RNA rich tissue. Nucleic acids royal blue, polysaccharides purple.
+- Also used in histology (mast cell granules, mucin, cartilage), chromosome staining, forensic work, neuropathy; binds negatively charged mitochondrial membranes.
+- Highlights mucosal dysplasia: chooses biopsy site, judges margins at excision, finds satellite tumors.
+
+**Solution: 100 mL of 1% TBO**
+
+| Constituent | Amount |
+|---|---|
+| TBO powder | 1 g |
+| 1% acetic acid | 10 mL |
+| Absolute alcohol | 4.19 mL |
+| Distilled water | 86 mL (pH 4.5) |
+
+
+#### 5. Toluidine Blue: Method and Reading
+
+(`OMS Reference` [p51])
+
+Apply by cotton swab for obvious lesions, or as a rinse when none is detected.
+
+1. Rinse twice with water for 20 s (debris)
+2. 1% acetic acid for 20 s (ropey saliva)
+3. 1% TBO for 20 s
+4. Two rinses with 1% acetic acid (mechanically retained stain)
+5. Rinse with water
+
+| Colour | Reading |
+|---|---|
+| Dark blue (royal or navy) | Positive |
+| Light blue | Doubtful |
+| No colour | Negative |
+
+Sensitivity and specificity **78-100%**.
+
+**Uses:** mass camp screening; adjunct to examination; delineate margins and biopsy site; detect multicentric or second tumor; follow up after treatment. A clinically unsuspicious but TBO positive lesion (irritation or inflammation) is re-examined after **10-14 days**; if still positive, biopsy. **Lugol's iodine** was used earlier (brown or black from iodine with glycogen).
+
+
+#### 6. Oral CDx Brush Biopsy
+
+(`OMS Reference` [p51-p52])
+
+- A hybrid of FNAB and exfoliative cytology; a screening test with **computer assisted** microscopic analysis; introduced in **2000**.
+- A nylon brush collects **all three layers** including basal (complete transepithelial sample), unlike older cytology.
+- Reliable, noninvasive, simple, chairside, painless.
+- **Method:** kit brush has two cutting surfaces (flat end and circular border); press firmly and rotate **5 to 10 or more times** clockwise according to thickness; transfer to slide; alcohol fix; send to the laboratory.
+- Results: **atypical, positive, negative** with colour printout. Positive: plan scalpel biopsy.
+
+
+#### 7. Light Based Detection
+
+(`OMS Reference` [p52])
+
+| System | How it works | Abnormal tissue |
+|---|---|---|
+| VELscope (narrow emission tissue fluorescence) | Portable; blue excitation light 400-460 nm; normal mucosa gives pale green autofluorescence seen through a narrow band filter | **Darker** (less autofluorescence) |
+| ViziLite Plus and Microlux DL | Rinse with 1% acetic acid, inspect with blue white light; baseline screening | **White**; normal is light blue |
+
+The section heading also names chemiluminescence.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a toluidine blue sequence: water, acetic acid, dye, acetic acid, water, with the three readings. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Cytology versus brush biopsy
+
+| Feature | Exfoliative cytology | Oral CDx brush |
+| --- | --- | --- |
+| Cells | Superficial only | All three epithelial layers |
+| Reading | Five classes | Atypical, positive, negative |
+| Analysis | Manual | Computer assisted |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a toluidine blue sequence: water, acetic acid, dye, acetic acid, water, with the three readings.
+
+
+### High-Yield Viva Voce Pearls
+- Who introduced exfoliative cytology? (Answer: Papanicolaou and Traunt)
+- Class 5 cytology? (Answer: Positive for cancer)
+- Class 3 cytology? (Answer: Intermediate)
+- Main drawback of cytology? (Answer: False positives and only superficial cells)
+- Chemical name of toluidine blue? (Answer: Tolonium chloride)
+- pH of the TBO solution? (Answer: 4.5)
+- Acid used in the technique? (Answer: 1% acetic acid)
+- Positive TBO colour? (Answer: Dark royal or navy blue)
+- Recheck interval for doubtful irritation? (Answer: 10-14 days)
+- Layers sampled by brush biopsy? (Answer: All three including basal)
+- VELscope wavelength? (Answer: 400-460 nm)
+- Abnormal tissue under ViziLite? (Answer: Appears white)
+
+
+---
+
+<a id='prin_ch02_biopsy_methods'></a>
+## Methods of Biopsy: FNAC, Core, Punch, Incisional and Excisional
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Three groups: closed indirect, closed image guided, open direct (OMS Reference, p52).
+- FNAC uses a 23-26 G needle; rules out a vascular lesion before surgery (p52).
+- Punch diameter 4 to 10 mm (p53).
+- Incisional wedge: length about three times width; narrow deep is better than broad shallow (p53).
+- Excisional biopsy suits lesions under 1 cm, removed with 2-3 mm of normal tissue if benign (p54).
+- Never incise a vascular lesion for biopsy (p53).
+
+> [!TIP]
+> **Clinical Pearl:** Aspirate every radiolucency before you open it.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Classify biopsy techniques and describe incisional and excisional biopsy.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** FNAC.
+2. **[Predicted]** Punch biopsy.
+3. **[Predicted]** Core needle biopsy.
+4. **[Predicted]** Incisional biopsy.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Needle gauge for FNAC.
+2. **[Predicted]** Which area is chosen in leukoplakia?
+
+
+#### 2. Classification
+
+(`OMS Reference` [p52])
+
+| Group | Methods |
+|---|---|
+| A. Closed indirect | Fine needle aspiration cytology (FNAC); core needle; punch; loop; endoscopic (curative or diagnostic) |
+| B. Closed image guided | Stereotactic (image intensifier); ultrasound, CT or MRI guided |
+| C. Open direct | Incisional; excisional (marginal, wide, local, radical) |
+
+
+#### 3. FNAC
+
+(`OMS Reference` [p52])
+
+A fine needle (**23-26 G**) punctures the lesion; cells, fluid and fragments are aspirated; the needle is rotated and withdrawn; smear is stained and studied. May not always be significant. Painless, speedy, inexpensive, bedside.
+
+**Indications**
+
+- Presence and type of fluid in a lesion
+- Exploring an intraosseous lesion
+- Ruling out a vascular lesion before open surgery
+- Community screening of head and neck masses
+- Difficult areas with ultrasound, CT or MRI guidance
+
+
+#### 4. Core Needle and Punch Biopsy
+
+(`OMS Reference` [p52-p53])
+
+**Core needle (fine needle cutting) biopsy**
+
+- Tru-cut, Abram's, Silverman's, Menghini's wide bore needles: outer needle with trocar point 8 SWG with Luer lock mount, inner square cut needle 11 SWG, stilette.
+- A core of deep tissue is taken at **45 degrees**, air dried or fixed in **95% ethanol**, stained.
+- Grades malignant tumors and invasiveness; image guidance shows location and depth; vacuum assisted suction gets large samples; mechanical guns.
+
+**Punch biopsy**
+
+- Simple, inexpensive, under local anesthesia; alternative to incisional biopsy.
+- Cylindrical circular blade, **4 to 10 mm**, pushed through full thickness and rotated; base cut with curved scissors.
+- For inaccessible mucosal sites and flat or mucocutaneous lesions: erythroplakia, pemphigus vulgaris, lupus erythematosus, vesicles, ulcers.
+- Some crush or distortion; small punches need no suture; difficult on mobile tissue (soft palate, floor of mouth).
+
+
+#### 5. Incisional Biopsy
+
+(`OMS Reference` [p53-p54])
+
+> "An incisional biopsy is a biopsy that samples only a particular portion or representative part of a lesion."
+
+Sample more than one area if a large lesion differs in places; include normal tissue.
+
+**Indications:** large lesions needing planning; hazardous location; great suspicion of malignancy.
+
+**Technique**
+
+- Wedge; **length about three times width**; narrow deep better than broad shallow
+- Margins into normal tissue on the deep surface
+- Avoid the necrotic centre of large tumors
+- **Avoid electrocautery:** fulguration artifact (carbonized layer, thermal necrosis and damage zones) hampers interpretation
+- **Never** in vascular lesions or hemangiomas (use laser or cryosurgery for ablation)
+
+**Choice of site**
+
+| Lesion | Site |
+|---|---|
+| Lichen planus, lichenoid, mucocutaneous | Nonerosive area |
+| Vesiculobullous | Adjacent to the bulla, intact epithelium |
+| Leukoplakia, erythroplakia | Nonhomogeneous speckled area (more dysplasia); more than one if extensive or multiple |
+
+
+#### 6. Excisional Biopsy
+
+(`OMS Reference` [p54])
+
+- The entire lesion is excised in toto at one sitting: diagnostic and curative.
+- **Indications:** small lesions under **1 cm** that look benign; complete excision with normal margin possible without mutilation.
+- **Technique:** whole lesion with **2-3 mm** of normal looking tissue if benign.
+
+With all investigations, the final diagnosis is reached and medical or surgical treatment decided.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: an incisional wedge with length three times width reaching into normal tissue, beside an excisional ellipse with 2 to 3 mm margin. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Incisional versus excisional biopsy
+
+| Feature | Incisional | Excisional |
+| --- | --- | --- |
+| Tissue | Representative part | Whole lesion |
+| Lesion | Large or suspicious | Under 1 cm, benign looking |
+| Purpose | Diagnosis | Diagnosis and cure |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** an incisional wedge with length three times width reaching into normal tissue, beside an excisional ellipse with 2 to 3 mm margin.
+
+
+### High-Yield Viva Voce Pearls
+- Gauge of FNAC needle? (Answer: 23-26 G)
+- Why aspirate before surgery? (Answer: To rule out a vascular lesion)
+- Name core biopsy needles. (Answer: Tru-cut, Abram's, Silverman's, Menghini's)
+- Angle of core biopsy approach? (Answer: 45 degrees)
+- Punch diameters? (Answer: 4 to 10 mm)
+- Where is punch biopsy difficult? (Answer: Soft palate and floor of mouth)
+- Incisional wedge ratio? (Answer: Length three times width)
+- Which tumor tissue is avoided? (Answer: Necrotic centre)
+- Why avoid cautery? (Answer: Fulguration artifact)
+- Site in vesiculobullous disease? (Answer: Adjacent to the bulla with intact epithelium)
+- Site in leukoplakia? (Answer: Speckled nonhomogeneous area)
+- Size limit for excisional biopsy? (Answer: Less than 1 cm)
+- Margin for a benign lesion? (Answer: 2-3 mm)
+
+
+---
+
+<a id='prin_ch02_biopsy_principles'></a>
+## Biopsy Principles, Specimen Care, Intraosseous Biopsy and Intraoperative Tests
+**Category:** Principles of Oral Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Informed written consent; block anesthesia preferred; never inject into the lesion (OMS Reference, p54-p55).
+- Margins: 2-3 mm if benign, 5 mm or more if malignant, vascular, pigmented or diffuse (p55).
+- Fix at once in 10% neutral buffered formalin, at least ten times the specimen volume (p55).
+- Orient the specimen with a silk suture at a known margin (p56).
+- Aspirate any radiolucent lesion before surgical exploration (p56).
+- Sentinel node is the first node draining a malignant tumor; frozen section gives rapid margin assessment (p56).
+
+> [!TIP]
+> **Clinical Pearl:** If the report does not match your clinical impression, repeat the biopsy.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the principles to be followed during a biopsy procedure and the handling of the specimen.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Specimen fixation.
+2. **[Predicted]** Intraosseous biopsy.
+3. **[Predicted]** Sentinel node biopsy.
+4. **[Predicted]** Frozen section.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which fixative for electron microscopy?
+2. **[Predicted]** When should a dentist refer for biopsy?
+
+
+#### 2. Consent, Anesthesia, Stabilization
+
+(`OMS Reference` [p54-p55])
+
+- **Informed written consent** with indications and possible risks.
+- **Block** anesthesia preferred; distant infiltration if block impossible; **never inject into the lesion** (edema or distortion artifact).
+- **Stabilize** by digital pressure, special retractors or forceps, retraction sutures, towel clips.
+
+
+#### 3. Hemostasis, Incision, Handling
+
+(`OMS Reference` [p55])
+
+- **Hemostasis:** avoid suction; gauze compresses usually enough; gauze wrapped low volume suction if needed.
+- **Incisions:** with a scalpel; converging; beyond the suspected depth; parallel to important structures.
+- **Margins:** 2-3 mm of normal tissue if benign; **5 mm or more** if malignant, vascular, pigmented or diffuse.
+- **Handling:** direct handling causes **crush artifact** altering cell architecture.
+
+
+#### 4. Fixation
+
+(`OMS Reference` [p55])
+
+- Fix to stop autolysis before reaching the laboratory: immediately into **10% neutral buffered formalin** (4% formaldehyde), completely immersed.
+- Volume at least **ten times** the specimen.
+- Formalin forms intermolecular bridges between proteins and crosslinks end groups.
+- **Electron microscopy:** glutaraldehyde. **Cytogenetics:** universal transport medium stored at 4 degrees C.
+- Send soft and bone or tooth tissue separately, or inform the pathologist. Mineralized tissue may need **decalcification**.
+
+
+#### 5. Margins, Closure, Data Sheet
+
+(`OMS Reference` [p56])
+
+- **Orientation:** silk suture at one known margin; illustrations help.
+- **Closure:** punch wounds may be left unsutured; incisional wounds usually close primarily (undermine if needed); elliptical wounds on hard palate or attached gingiva may heal by secondary intention.
+- **Data sheet and label at once:** demographics, unit and consultant, nature and appearance of lesion, site, type of procedure, provisional diagnosis, date of collection, previous reports, clinical features, intraoperative notes, radiological and laboratory findings.
+
+
+#### 6. Intraosseous Biopsy
+
+(`OMS Reference` [p56])
+
+**Indications:** intraosseous lesion not responding to routine dental treatment, or unrelated to the dentition.
+
+- Palpate and compare sides. **Aspirate any radiolucent lesion before exploration:** solid, fluid filled, vascular or without contents.
+
+**Principles**
+
+- Mucoperiosteal flaps with adequate access; incisions over sound bone
+- Consider cortical perforation in flap design; full thickness flaps
+- Avoid major neurovascular structures and roots
+- Submit osseous windows with the specimen; enlarge existing perforations for access
+- Consistency and nature decide ease of removal; incisional biopsy removes only a section
+- Irrigate thoroughly and reapproximate soft tissue
+
+
+#### 7. Results and Referral
+
+(`OMS Reference` [p56])
+
+- Result not matching clinical impression: **repeat**.
+- Check that an expert oral pathologist saw it.
+- Malignancy reported in a doubtful case: also plan a repeat biopsy.
+
+**Refer** when the patient's health needs special management you cannot give, when size and difficulty exceed your skill, or when you are concerned about malignancy.
+
+
+#### 8. Sentinel Node, Frozen Section, Histopathology
+
+(`OMS Reference` [p56-p57])
+
+**Intraoperative lymphatic mapping (sentinel node biopsy)**
+
+> "Sentinel node is the first lymph node to receive lymphatic drainage from a malignant tumor."
+
+A dye and a radioactive agent are injected; the nodes "light up", detected by the dye and a gamma camera. A negative sentinel node usually removes the need to take more distant nodes.
+
+**Frozen section:** rapid histology to confirm clear margins. Unfixed tissue is frozen with CO2 in a cryostat "to -20 to -300 degrees C" (as printed) and cut at 1 micrometre, stained, read for a quick decision.
+
+**Extra (not from the source):** cryostats usually work near -20 to -30 degrees C; the printed -300 is below absolute zero and is a misprint.
+
+**Histopathological evaluation** is the final, confirmatory test; it needs expertise, and the clinician must plan before biopsy.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a specimen bottle with ten volumes of formalin and a suture tagged margin on the specimen. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Fixatives and media
+
+| Purpose | Fixative or medium |
+| --- | --- |
+| Routine histology | 10% neutral buffered formalin |
+| Electron microscopy | Glutaraldehyde |
+| Cytogenetics | Universal transport medium at 4 degrees C |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a specimen bottle with ten volumes of formalin and a suture tagged margin on the specimen.
+
+
+### High-Yield Viva Voce Pearls
+- Preferred anesthesia for biopsy? (Answer: Block anesthesia)
+- Why not inject into the lesion? (Answer: Edema and distortion artifact)
+- Why avoid suction? (Answer: The source advises gauze for hemostasis and no direct suction)
+- Margin for suspicious lesion? (Answer: 5 mm or more)
+- Routine fixative? (Answer: 10% neutral buffered formalin)
+- Volume of fixative? (Answer: At least ten times the specimen)
+- Fixative for electron microscopy? (Answer: Glutaraldehyde)
+- How is the specimen oriented? (Answer: Silk suture at a known margin)
+- Before opening a radiolucency? (Answer: Aspirate it)
+- Report disagrees with clinical impression? (Answer: Repeat the biopsy)
+- Define sentinel node. (Answer: First lymph node draining a malignant tumor)
+- Use of frozen section? (Answer: Rapid assessment of clear margins)
 
 
 ---
@@ -46491,6 +48883,7 @@ Draw in exam: the plasma sterilizer cycle and a comparison of ultrasonic and pla
 - CPR (Ch 52): brain damage at 4 minutes, irreversible at 7; adult depth 2 to 2.4 inches; current rate 100-120 and ratio 30:2 (the chapter prints older figures) (OMS Reference, p1080-p1086).
 - Recent advances (Ch 53): articaine 4% maximum 7 mg/kg; PLLA strongest resorbable polymer; one point scope 1.2 mm; plasma sterilizer 37-44 degrees C (OMS Reference, p1089-p1109).
 - Introduction (Ch 1): one of 9 dental specialties in India; MDS 3 years after BDS; a graduate who is not qualified to treat must refer (OMS Reference, p21-p23).
+- Diagnosis (Ch 2): platelets 150,000-400,000; PT 12-14 s; biopsy after 15 days; 10% formalin at 10 volumes (OMS Reference, p47-p55).
 
 > [!TIP]
 > **Clinical Pearl:** Keep three number sets sharp: the nerve resting potential (-70 to -90 mV), the dose limits (4.4 or 7.0 mg/kg lignocaine; 0.2 or 0.04 mg epinephrine) and the injection depths (PSA 16 mm, Gow-Gates 25 mm, Vazirani-Akinosi 25-30 mm).
@@ -47176,6 +49569,21 @@ Draw in exam: the plasma sterilizer cycle and a comparison of ultrasonic and pla
 | Father of Dental Surgery | **Andre Fouchard** as printed `[p21]` |
 | Asepsis; anesthesia; orthognathic; fractures | Lister; Wells; Bell; Gillie and Champy `[p21]` |
 | Newer advance | Distraction osteogenesis `[p24]` |
+
+
+#### Diagnosis and Imaging (Ch 2): Numbers
+
+| Item | Exact Value / Fact (`OMS Reference`) |
+|---|---|
+| Hemoglobin | F **12-16**, M **14-18 g%** `[p46]` |
+| WBC; platelets | **5,000-10,000**; **150,000-400,000** per mm3 `[p46-p47]` |
+| Bleeding; clotting time | **3-5 min** (Duke); **4-10 min** (Lee-White) `[p47]` |
+| PT; PTT; TGT | **12-14 s**; **25-45 s**; **12 s or less** `[p47]` |
+| Fasting; postprandial sugar | **65-110**; **120-160 mg/100 mL** `[p48]` |
+| Biopsy indication | Lesion over **15 days** `[p50]` |
+| FNAC; punch | **23-26 G**; **4-10 mm** `[p52-p53]` |
+| Fixative | **10%** neutral buffered formalin, **10 volumes** `[p55]` |
+| CT axial | **5 mm** slice, **4 mm** feed `[p35]` |
 
 
 ### High-Yield Viva Voce Pearls
