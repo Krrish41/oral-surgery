@@ -33,3 +33,4 @@ def _title(s):
 
 # Chapter files are loaded below, in textbook order.
 import content.ga_ch10_extras  # noqa: E402,F401
+import content.ga_ch11_extras  # noqa: E402,F401
