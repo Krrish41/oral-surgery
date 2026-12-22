@@ -826,3 +826,6 @@ PRIN_CHEAT_SECTIONS["ch05"] = {
 | Interrupted bite | **3 mm** `[p118]` |
 | Removal | Skin **7-10**, mucosa **5-7 days** `[p119]` |""",
 }
+
+# ================================================================ Chapters 6 to 8 (own files)
+import content.prin_ch06_extras  # noqa: E402,F401
