@@ -63,7 +63,7 @@ def _svg_parotid():
     body += _p("M300,108 C260,102 210,108 172,116 C150,120 146,140 138,156", stroke=_DUCT, width=3)
     # facial nerve trunk and branches
     body += _p("M420,126 L372,134", stroke=_NERVE, width=3.2)
-    for end in ("300,48", "230,76", "190,128", "190,160", "250,240"):
+    for end in ("300,48", "230,76", "190,128", "222,220", "250,240"):
         ex, ey = end.split(",")
         body += _p(f"M372,134 C345,130 320,120 {ex},{ey}", stroke=_NERVE, width=1.8, dash=True)
     # ear
@@ -74,7 +74,7 @@ def _svg_parotid():
     body += _lab(296, 40, "temporal branch", color=_NERVE)
     body += _lab(232, 68, "zygomatic", "end", _NERVE)
     body += _lab(186, 128, "buccal", "end", _NERVE)
-    body += _lab(186, 222, "marginal mandibular", "end", _NERVE)
+    body += _lab(218, 232, "marginal mandibular", "end", _NERVE)
     body += _lab(250, 254, "cervical branch (at apex)", "middle", _NERVE)
     body += _lab(20, 80, "Stensen duct: 4-6 cm, 1-5 mm", color=_DUCT, bold=True) + _line(150, 84, 216, 108, False)
     body += _lab(20, 94, "1.5 cm below zygomatic arch")
