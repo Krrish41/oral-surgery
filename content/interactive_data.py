@@ -404,3 +404,10 @@ _sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)
 from content.impl_extras import IMPL_PRESETS, IMPL_COMPARISONS
 CLASSIFICATION_PRESETS.update(IMPL_PRESETS)
 COMPARISON_PAIRS.extend(IMPL_COMPARISONS)
+
+# --- Section 17: Medical Emergencies (content/emerg_extras.py) ---
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from content.emerg_extras import EMERG_PRESETS, EMERG_COMPARISONS
+CLASSIFICATION_PRESETS.update(EMERG_PRESETS)
+COMPARISON_PAIRS.extend(EMERG_COMPARISONS)

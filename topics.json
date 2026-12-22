@@ -4636,18 +4636,227 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
-    "title": "Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 36,
-    "readingTime": "36 min read",
+    "id": "hemorrhage-definition-types-and-steps-of-hemostasis",
+    "title": "Hemorrhage: Definition, Types and Steps of Hemostasis",
+    "category": "Medical Emergencies",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
     "portal": "omfs",
     "portalName": "Oral and Maxillofacial Surgery Pro",
     "paper": "Year IV \u00b7 OMFS",
     "chapter": 245,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/hemorrhage-definition-types-and-steps-of-hemostasis",
+    "order": 245,
+    "tags": [
+      "Medical Emergencies",
+      "omfs",
+      "hemorrhage-definition-types-and-steps-of-hemostasis"
+    ]
+  },
+  {
+    "id": "coagulation-factors-and-the-coagulation-cascade",
+    "title": "Coagulation Factors and the Coagulation Cascade",
+    "category": "Medical Emergencies",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 246,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/coagulation-factors-and-the-coagulation-cascade",
+    "order": 246,
+    "tags": [
+      "Medical Emergencies",
+      "omfs",
+      "coagulation-factors-and-the-coagulation-cascade"
+    ]
+  },
+  {
+    "id": "evaluation-of-the-bleeding-patient-and-screening-tests-bt-platelets-pt-ptt",
+    "title": "Evaluation of the Bleeding Patient and Screening Tests (BT, Platelets, PT, PTT)",
+    "category": "Medical Emergencies",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 247,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/evaluation-of-the-bleeding-patient-and-screening-tests-bt-platelets-pt-ptt",
+    "order": 247,
+    "tags": [
+      "Medical Emergencies",
+      "omfs",
+      "evaluation-of-the-bleeding-patient-and-screening-tests-bt-platelets-pt-ptt"
+    ]
+  },
+  {
+    "id": "local-hemostasis-mechanical-and-thermal-methods",
+    "title": "Local Hemostasis: Mechanical and Thermal Methods",
+    "category": "Medical Emergencies",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 248,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/local-hemostasis-mechanical-and-thermal-methods",
+    "order": 248,
+    "tags": [
+      "Medical Emergencies",
+      "omfs",
+      "local-hemostasis-mechanical-and-thermal-methods"
+    ]
+  },
+  {
+    "id": "chemical-local-hemostatics-and-systemic-agents-blood-products",
+    "title": "Chemical Local Hemostatics and Systemic Agents (Blood Products)",
+    "category": "Medical Emergencies",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 249,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/chemical-local-hemostatics-and-systemic-agents-blood-products",
+    "order": 249,
+    "tags": [
+      "Medical Emergencies",
+      "omfs",
+      "chemical-local-hemostatics-and-systemic-agents-blood-products"
+    ]
+  },
+  {
+    "id": "control-of-hemorrhage-from-major-arteries-and-arterial-ligation",
+    "title": "Control of Hemorrhage from Major Arteries and Arterial Ligation",
+    "category": "Medical Emergencies",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 250,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/control-of-hemorrhage-from-major-arteries-and-arterial-ligation",
+    "order": 250,
+    "tags": [
+      "Medical Emergencies",
+      "omfs",
+      "control-of-hemorrhage-from-major-arteries-and-arterial-ligation"
+    ]
+  },
+  {
+    "id": "hemophilia-a-and-b-severity-factor-replacement-and-dental-management",
+    "title": "Hemophilia A and B: Severity, Factor Replacement and Dental Management",
+    "category": "Medical Emergencies",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 251,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/hemophilia-a-and-b-severity-factor-replacement-and-dental-management",
+    "order": 251,
+    "tags": [
+      "Medical Emergencies",
+      "omfs",
+      "hemophilia-a-and-b-severity-factor-replacement-and-dental-management"
+    ]
+  },
+  {
+    "id": "von-willebrand-disease-and-acquired-coagulation-disorders-vitamin-k-liver",
+    "title": "Von Willebrand Disease and Acquired Coagulation Disorders (Vitamin K, Liver)",
+    "category": "Medical Emergencies",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 252,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/von-willebrand-disease-and-acquired-coagulation-disorders-vitamin-k-liver",
+    "order": 252,
+    "tags": [
+      "Medical Emergencies",
+      "omfs",
+      "von-willebrand-disease-and-acquired-coagulation-disorders-vitamin-k-liver"
+    ]
+  },
+  {
+    "id": "management-of-the-patient-on-oral-anticoagulants-and-antiplatelet-drugs-inr",
+    "title": "Management of the Patient on Oral Anticoagulants and Antiplatelet Drugs; INR",
+    "category": "Medical Emergencies",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 253,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/management-of-the-patient-on-oral-anticoagulants-and-antiplatelet-drugs-inr",
+    "order": 253,
+    "tags": [
+      "Medical Emergencies",
+      "omfs",
+      "management-of-the-patient-on-oral-anticoagulants-and-antiplatelet-drugs-inr"
+    ]
+  },
+  {
+    "id": "shock-definition-classification-hypovolemic-shock-and-its-management",
+    "title": "Shock: Definition, Classification, Hypovolemic Shock and Its Management",
+    "category": "Medical Emergencies",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 254,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/shock-definition-classification-hypovolemic-shock-and-its-management",
+    "order": 254,
+    "tags": [
+      "Medical Emergencies",
+      "omfs",
+      "shock-definition-classification-hypovolemic-shock-and-its-management"
+    ]
+  },
+  {
+    "id": "cardiogenic-septic-and-neurogenic-shock-vasovagal-syncope",
+    "title": "Cardiogenic, Septic and Neurogenic Shock (Vasovagal Syncope)",
+    "category": "Medical Emergencies",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 255,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/cardiogenic-septic-and-neurogenic-shock-vasovagal-syncope",
+    "order": 255,
+    "tags": [
+      "Medical Emergencies",
+      "omfs",
+      "cardiogenic-septic-and-neurogenic-shock-vasovagal-syncope"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
+    "title": "Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 37,
+    "readingTime": "37 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 256,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/oral-surgery/#/topic/rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
-    "order": 245,
+    "order": 256,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "omfs",

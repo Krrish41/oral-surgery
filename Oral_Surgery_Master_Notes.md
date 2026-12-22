@@ -247,7 +247,18 @@
 242. [Drilling, Insertion, Postoperative Care, Second Stage and Impressions](#impl_ch49_placement) - *Implants*
 243. [Surgical Complications of Implant Therapy](#impl_ch49_complications) - *Implants*
 244. [Peri-implantitis, Explantation, Prosthetic Complications and Maintenance](#impl_ch49_periimplantitis) - *Implants*
-245. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+245. [Hemorrhage: Definition, Types and Steps of Hemostasis](#emerg_ch50_types_hemostasis) - *Medical Emergencies*
+246. [Coagulation Factors and the Coagulation Cascade](#emerg_ch50_coagulation) - *Medical Emergencies*
+247. [Evaluation of the Bleeding Patient and Screening Tests (BT, Platelets, PT, PTT)](#emerg_ch50_evaluation) - *Medical Emergencies*
+248. [Local Hemostasis: Mechanical and Thermal Methods](#emerg_ch50_local_mechanical) - *Medical Emergencies*
+249. [Chemical Local Hemostatics and Systemic Agents (Blood Products)](#emerg_ch50_agents) - *Medical Emergencies*
+250. [Control of Hemorrhage from Major Arteries and Arterial Ligation](#emerg_ch50_arteries) - *Medical Emergencies*
+251. [Hemophilia A and B: Severity, Factor Replacement and Dental Management](#emerg_ch50_hemophilia) - *Medical Emergencies*
+252. [Von Willebrand Disease and Acquired Coagulation Disorders (Vitamin K, Liver)](#emerg_ch50_vwd_acquired) - *Medical Emergencies*
+253. [Management of the Patient on Oral Anticoagulants and Antiplatelet Drugs; INR](#emerg_ch50_anticoagulants) - *Medical Emergencies*
+254. [Shock: Definition, Classification, Hypovolemic Shock and Its Management](#emerg_ch50_shock) - *Medical Emergencies*
+255. [Cardiogenic, Septic and Neurogenic Shock (Vasovagal Syncope)](#emerg_ch50_shock_other) - *Medical Emergencies*
+256. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -40228,6 +40239,1834 @@ Draw in exam: the three Spiekermann bone defects around an implant. View the int
 
 ---
 
+<a id='emerg_ch50_types_hemostasis'></a>
+## Hemorrhage: Definition, Types and Steps of Hemostasis
+**Category:** Medical Emergencies | **Standard:** 15-Mark Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Hemorrhage denotes the escape of blood from a blood vessel; the word is synonymous with bleeding (OMS Reference, p1049).
+- By vessel: arterial (pulsatile, bright red), venous (dark, even stream), capillary (oozing, no bleeding point) (p1049).
+- By time: primary at injury, intermediate within 8 hours of stoppage, secondary after 24 hours to several days (p1049).
+- Four steps of hemostasis: vasoconstriction, platelet plug, clot formation, organization or retraction of clot (p1050).
+- Primary hemostasis takes seconds; secondary hemostasis is completed in several minutes (p1050).
+
+> [!TIP]
+> **Clinical Pearl:** A socket that stops bleeding and starts again two days later is secondary bleeding until proved otherwise: look for infection before reaching for another suture, because ligatures cut through softened infected tissue.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Define hemorrhage. Classify it and describe the mechanism of hemostasis.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Secondary hemorrhage.
+2. **[Predicted]** Primary and secondary hemostasis.
+3. **[Predicted]** Spontaneous bleeding.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** How does venous bleeding differ from arterial bleeding?
+2. **[Predicted]** What is intermediate bleeding?
+3. **[Predicted]** Why is venous flow relatively greater in the face?
+
+
+#### 2. Definition
+
+(`OMS Reference` [p1049])
+
+> "Hemorrhage (Hemo + rrhage) denotes the escape of blood from a blood vessel. The word hemorrhage is synonymous with bleeding."
+
+- Any damage to the vasculature leads to outflow of blood.
+- Blood carries oxygen and nutrients to the tissues and is vital for body functions.
+- Loss of blood for any reason beyond a certain point is potentially life-threatening and may lead to **exsanguination**.
+
+
+#### 3. Classification by Type of Vessel
+
+(`OMS Reference` [p1049])
+
+| Type | Source | Flow | Colour | Control |
+|---|---|---|---|---|
+| **Arterial** | Ruptured artery | Pulsatile, brisk | Bright red | As for major arteries |
+| **Venous** | Vein | Even stream | Dark | Pressure or ligation |
+| **Capillary** | Capillaries | Oozing; no bleeding point can be made out | Bluish bright red | Simple pressure with gauze pads |
+
+- Veins of the facial region lack valves and communicate extensively, so there is relatively more flow from them than elsewhere in the body.
+- Capillary bleeding is not severe, but **in coagulation disorders there can be extensive blood loss from capillaries**.
+
+
+#### 4. Classification by Time
+
+(`OMS Reference` [p1049])
+
+- **Primary bleeding:** occurs at the time of injury. Hemostatic mechanisms attempt to stop it by forming a clot.
+- **Secondary bleeding:** the primary bleeding has stopped once, and the wound starts to bleed again after **24 hours to several days**.
+- **Intermediate bleeding:** according to some authors, bleeding occurring **within 8 hours** after stoppage of primary bleeding.
+
+**Causes of secondary bleeding**
+
+1. Dislodgment of clot.
+2. Secondary trauma to the wound.
+3. **Infection, also the most common reason:** it softens the clot or even erodes the vessel wall. Ligating the vessel may fail because the ligature easily cuts through softened infected tissue.
+4. Elevation of the patient's blood pressure enough to overcome the pressure external to the vessel (another common reason).
+
+**Most common causes of intermediate bleeding**
+
+- Loose foreign body in the wound, such as calculus or a broken bone piece.
+- Preexisting extensive granulation tissue in the extraction socket.
+
+The chapter heading also names **reactionary bleeding**, but the text does not define it.
+
+
+#### 5. Internal, External and Spontaneous Bleeding
+
+(`OMS Reference` [p1049-p1050])
+
+1. **Internal or concealed bleeding:** confined within a body cavity and not apparent on the surface.
+2. **External bleeding:** blood escaping through a wound in the skin or mucosa.
+
+**Spontaneous bleeding:** bleeding without any provocation, for example in acquired (patients on oral anticoagulant agents, decreased platelet count) and hereditary coagulopathies.
+
+
+#### 6. Steps of Hemostasis
+
+(`OMS Reference` [p1050])
+
+1. The injured vessel **constricts** because of spasm in its wall, to reduce blood flow.
+2. **Platelets are activated and form a platelet plug**: primary hemostasis.
+3. The **clotting mechanism** is activated and a clot forms: completion of secondary hemostasis.
+4. **Fibrous organization** of the clot, or retraction of the clot.
+
+**Primary hemostasis**
+
+> "Primary hemostasis is the process of platelet plug formation at the site of injury."
+
+- Occurs within **seconds**.
+- Important in stopping blood from small arterioles, venules and capillaries.
+- Platelet **adhesion**, **release** of granules and **aggregation** form the primary hemostatic plug.
+
+**Secondary hemostasis**
+
+> "Secondary hemostasis is the activation of clotting process in plasma that ultimately results in the formation of fibrin, which strengthens the primary hemostatic plug."
+
+- Completed in **several minutes**; important in bleeding from larger vessels.
+- About **40 substances** affect clotting: **procoagulants** promote it and **anticoagulants** prevent it. They are normally balanced, so blood does not clot inside the body; injury tilts the balance towards coagulation.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a flowchart of the four steps of hemostasis: vasoconstriction, platelet plug, coagulation and clot, organization or retraction. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Primary versus secondary hemostasis
+
+| Feature | Primary | Secondary |
+| --- | --- | --- |
+| Product | Platelet plug | Fibrin |
+| Time | Seconds | Several minutes |
+| Vessels | Small arterioles, venules, capillaries | Larger vessels |
+
+
+##### Primary, intermediate and secondary bleeding
+
+| Feature | Primary | Intermediate | Secondary |
+| --- | --- | --- | --- |
+| When | At injury | Within 8 hours of stoppage | After 24 hours to several days |
+| Main cause | The injury | Foreign body, granulation tissue | Infection; also clot loss, trauma, raised pressure |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a flowchart of the four steps of hemostasis: vasoconstriction, platelet plug, coagulation and clot, organization or retraction.
+
+
+### High-Yield Viva Voce Pearls
+- Define hemorrhage. (Answer: Escape of blood from a blood vessel; synonymous with bleeding)
+- Colour of arterial blood? (Answer: Bright red, pulsatile and brisk)
+- Colour of capillary blood? (Answer: Bluish bright red)
+- Why is facial venous flow greater? (Answer: No valves and extensive communication)
+- When does secondary bleeding occur? (Answer: After 24 hours to several days)
+- Most common reason for secondary bleeding? (Answer: Infection)
+- Why may ligation fail in infection? (Answer: The ligature cuts through softened tissue)
+- What is intermediate bleeding? (Answer: Bleeding within 8 hours after primary bleeding stops)
+- What is concealed bleeding? (Answer: Internal bleeding not apparent on the surface)
+- What is spontaneous bleeding? (Answer: Bleeding without any provocation)
+- First step of hemostasis? (Answer: Vasoconstriction from vessel wall spasm)
+- Last step of hemostasis? (Answer: Fibrous organization or retraction of the clot)
+- How fast is primary hemostasis? (Answer: Within seconds)
+- How many substances affect clotting? (Answer: About 40)
+
+
+---
+
+<a id='emerg_ch50_coagulation'></a>
+## Coagulation Factors and the Coagulation Cascade
+**Category:** Medical Emergencies | **Standard:** 15-Mark Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Coagulation can be broken into four reactions: intrinsic (contact) phase, extrinsic pathway, activation of factor X, and prothrombin to thrombin (OMS Reference, p1050-p1051).
+- PTT screens the intrinsic limb; PT screens the extrinsic limb (p1050-p1051).
+- Extrinsic complex: factor VII, calcium and tissue thromboplastin, which activates factor X (p1051).
+- Thrombin converts fibrinogen to fibrin, further activates factors V, VIII and XIII, and helps platelet aggregation and secretion (p1051).
+- Vitamin K is the cofactor for factors II, VII, IX and X (p1059); the printed Table 50.1 does not agree with this and is flagged.
+
+> [!TIP]
+> **Clinical Pearl:** Factor X is the meeting point: everything before it is intrinsic or extrinsic, everything after it is common. Draw the two arms first and join them at factor X.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the mechanism of coagulation with a diagram of the coagulation cascade.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Intrinsic pathway.
+2. **[Predicted]** Extrinsic pathway.
+3. **[Predicted]** Functions of thrombin.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which test screens the intrinsic pathway?
+2. **[Predicted]** Which factors depend on vitamin K?
+3. **[Predicted]** What stabilizes fibrin?
+
+
+#### 2. The Four Reactions
+
+(`OMS Reference` [p1050-p1051])
+
+| Reaction | Name | Events | Screening test |
+|---|---|---|---|
+| **1** | Intrinsic or contact phase | Mainly factors VIII, IX, XI, XII with calcium and plasma proteins | Partial thromboplastin time (PTT) |
+| **2** | Extrinsic pathway (initiation) | Tissue thromboplastin released from injured tissue; a protease complex of factor VII, calcium and tissue thromboplastin activates factor X | Prothrombin time (PT) |
+| **3** | Start of the common pathway | Factor X is activated by proteases from reactions 1 and 2 | PT and PTT together |
+| **4** | Common pathway | Prothrombin becomes thrombin with factor V, calcium and phospholipids | PT and PTT together |
+
+**Functions of thrombin**
+
+1. Converts fibrinogen into fibrin (main role).
+2. Further activates factors V, VIII and XIII.
+3. Helps in platelet aggregation and secretion.
+
+
+#### 3. Coagulation Cascade (Flowchart 50.1)
+
+(`OMS Reference` [p1051])
+
+**Intrinsic system**
+
+1. Factor XII on a negatively charged surface becomes factor XIIa.
+2. Factor XIIa with pre-kallikrein, kininogen and kallikrein converts factor XI to XIa.
+3. Factor XIa converts factor IX to IXa.
+4. Factor VIII is converted to VIIIa by calcium and thrombin.
+5. Factor IXa with VIIIa, calcium and phospholipid acts on factor X.
+
+**Extrinsic system**
+
+1. Tissue factor with factor VII: factor VII becomes VIIa, which acts on factor X.
+
+**Final common pathway**
+
+1. Factor X becomes factor Xa.
+2. Factor V becomes Va.
+3. Xa with Va, calcium and phospholipid converts **prothrombin to thrombin**.
+4. Thrombin converts **fibrinogen to fibrin**.
+5. Factor XIII becomes XIIIa (with calcium), giving **stabilized fibrin**.
+
+
+#### 4. Table 50.1 as Printed
+
+(`OMS Reference` [p1050])
+
+| No. | Factor name | Half-life | Biosynthesis | Vitamin K dependent |
+|---|---|---|---|---|
+| I | Fibrinogen | 1.5-6.3 days | Liver | No |
+| II | Prothrombin | 2-4 days | Liver, brain | Yes |
+| III | Tissue factor | Unknown | Not stated | No |
+| IV | Calcium | Not stated | Not stated | No |
+| V | Proaccelerin, labile | 12-24 hours | Liver, megakaryocytes | No |
+| VI | Proconvertin | 1-5 hours | Liver | Yes |
+| VII | Antihemophilic factor | 8-12 hours | Liver, spleen, endothelium, reticuloendothelial cells | No |
+| VIII | Christmas factor | 15-24 hours | Liver | Yes |
+| IX | Stuart-Prower factor | 2-9 hours | Liver | Yes |
+| X | Plasma thromboplastin antecedent | 40-84 hours | Liver | No |
+| XI | Hageman factor | 48-52 hours | Liver | No |
+| XII | Fibrin-stabilizing factor | 4.5-12 days | Liver, megakaryocytes | No |
+
+**[WARNING] Source error (extra, not from the source):** the names from VI onwards are shifted by one row. Standard nomenclature is: VII proconvertin (stable factor), VIII antihemophilic factor, IX Christmas factor, X Stuart-Prower factor, XI plasma thromboplastin antecedent, XII Hageman factor, XIII fibrin-stabilizing factor; there is no factor VI. The chapter's own text agrees: it names factor VIII deficiency as hemophilia A and factor IX deficiency as Christmas disease (p1057), and gives factors II, VII, IX and X as vitamin K dependent (p1059). In the exam and viva, use the standard names.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the coagulation cascade: intrinsic and extrinsic arms meeting at factor X, then thrombin, fibrin and factor XIII. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Intrinsic versus extrinsic pathway
+
+| Feature | Intrinsic | Extrinsic |
+| --- | --- | --- |
+| Trigger | Contact with negatively charged surface | Tissue thromboplastin from injured tissue |
+| Main factors | VIII, IX, XI, XII | VII |
+| Test | PTT | PT |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the coagulation cascade: intrinsic and extrinsic arms meeting at factor X, then thrombin, fibrin and factor XIII.
+
+
+### High-Yield Viva Voce Pearls
+- How many reactions does the source use? (Answer: Four)
+- What is reaction 1? (Answer: Intrinsic or contact phase)
+- What is reaction 2? (Answer: Extrinsic pathway)
+- Test for the intrinsic limb? (Answer: Partial thromboplastin time)
+- Test for the extrinsic limb? (Answer: Prothrombin time)
+- Components of the extrinsic complex? (Answer: Factor VII, calcium and tissue thromboplastin)
+- What converts prothrombin to thrombin? (Answer: Factor Xa with factor V, calcium and phospholipid)
+- Main role of thrombin? (Answer: Fibrinogen to fibrin)
+- Which factor stabilizes fibrin? (Answer: Factor XIII)
+- Factor I? (Answer: Fibrinogen)
+- Factor IV? (Answer: Calcium)
+- Vitamin K dependent factors? (Answer: II, VII, IX and X)
+- Deficiency of factor VIII? (Answer: Hemophilia A)
+
+
+---
+
+<a id='emerg_ch50_evaluation'></a>
+## Evaluation of the Bleeding Patient and Screening Tests (BT, Platelets, PT, PTT)
+**Category:** Medical Emergencies | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Evaluation asks whether the fault lies in the vessel wall, the platelets or coagulation; laboratory tests supplement, never supersede, history and examination (OMS Reference, p1051).
+- Bleeding time over 10 minutes means increased risk (p1052).
+- Normal platelet count 150,000-450,000 per cu mm; minor oral surgery is safe above 80,000-100,000 (p1052).
+- Normal PT 12-14 seconds; normal PTT under 45 seconds (p1052).
+- Petechiae and ecchymoses suggest vessel or platelet faults; joint hemorrhage is virtually diagnostic of severe hereditary coagulation disorder (p1052).
+
+> [!TIP]
+> **Clinical Pearl:** Ask about previous extractions: an uneventful extraction is a passed hemostatic test, and prolonged bleeding after one is the history that should send you to the laboratory.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** How will you evaluate a patient with a bleeding tendency before oral surgery?
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Screening tests for hemostasis.
+2. **[Predicted]** Platelet count and its significance.
+3. **[Predicted]** Prothrombin time and partial thromboplastin time.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Normal platelet count?
+2. **[Predicted]** What prolongs bleeding time?
+3. **[Predicted]** What prolongs PT?
+
+
+#### 2. History
+
+(`OMS Reference` [p1051-p1052])
+
+The evaluation seeks to place the abnormality in: (1) the vessel walls, (2) the platelets or (3) the process of coagulation.
+
+**Questions to ask**
+
+1. Is there a personal or family history of a bleeding tendency?
+2. Has the patient had surgery or dental extractions previously?
+3. Is there a history of hematuria, gastrointestinal hemorrhage, easy bruising, hemarthrosis, menorrhagia or epistaxis?
+4. Is there a history of cancer or collagen vascular disease?
+5. What medications is the patient taking or has taken recently?
+6. Is the patient on a special diet?
+
+
+#### 3. Physical Examination
+
+(`OMS Reference` [p1052])
+
+- Note any adenopathy, splenomegaly or hepatomegaly.
+- Assess hepatic insufficiency: jaundice, telangiectasias, gynecomastia, testicular atrophy or any other stigma of liver disease.
+- Assessment of the **skin and mucosal surface is mandatory**.
+
+| Sign | Suggests |
+|---|---|
+| Small capillary hemorrhages from pinhead size (**petechiae**) to large areas (**ecchymoses**) in skin and soft tissues | Abnormality of vessels or platelets |
+| Hemorrhage into **synovial joints** | Virtually diagnostic of a severe hereditary coagulation disorder |
+
+
+#### 4. Bleeding Time and Platelet Count
+
+(`OMS Reference` [p1052])
+
+**Bleeding time (BT)**
+
+- A sensitive measure of platelet function, with a usually linear relationship to platelet count.
+- BT **more than 10 minutes**: increased risk of bleeding.
+- Methods: **Ivy, Duke and template**.
+- Needs an expert technician; small differences in technique have a big effect on the result.
+- Prolonged in **thrombocytopenia, von Willebrand disease and platelet dysfunction**.
+
+**Platelet count**
+
+| Count per cu mm | Effect |
+|---|---|
+| 150,000-450,000 | Normal |
+| 50,000-100,000 | Mild prolongation of BT; bleeding after severe trauma or surgery |
+| Below 50,000 | Easy bruising, petechiae and ecchymoses during trauma or surgery |
+| Below 20,000 | Appreciable incidence of spontaneous bleeding, which may be intracranial or other internal bleeding |
+
+**Dental threshold:** minor oral surgery can be safely done if the count is above **80,000-100,000 per cu mm**; otherwise the patient needs transfusion of platelet-rich plasma.
+
+
+#### 5. Prothrombin Time and Partial Thromboplastin Time
+
+(`OMS Reference` [p1052])
+
+| Feature | Prothrombin time (PT) | Partial thromboplastin time (PTT) |
+|---|---|---|
+| Screens | Extrinsic limb (factors V, VII, X) and factors I, II, V of the common pathway | Intrinsic limb (factors VIII, IX, X, XI, XII) and factors I, II, V of the common pathway |
+| Normal | **12-14 seconds**, read against a control | **Less than 45 seconds** |
+| Prolonged in | Warfarin therapy, vitamin K deficiency, deficiency of factor V, VII, X, prothrombin or fibrinogen | Hemophiliacs |
+
+- General guideline for dental procedures: PT should be **less than 1 to 1.5 of the control value**.
+- **Both PT and PTT prolonged:** suspect deficiency of factor II, V, X or vitamin K, or liver disease.
+- PTT is relatively insensitive: a **70% decrease** in factor levels may still give a normal result, so small changes may be very significant.
+- Abnormal screening tests are followed by specific tests (bioassays of coagulation factors) with a hematologist.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a table-chart of the four screening tests with normal values: BT, platelet count, PT and PTT. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### PT versus PTT
+
+| Feature | PT | PTT |
+| --- | --- | --- |
+| Pathway | Extrinsic | Intrinsic |
+| Normal | 12-14 seconds | Under 45 seconds |
+| Classic cause | Warfarin, vitamin K deficiency | Hemophilia |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a table-chart of the four screening tests with normal values: BT, platelet count, PT and PTT.
+
+
+### High-Yield Viva Voce Pearls
+- Bleeding time measures what? (Answer: Platelet function)
+- Risk level for bleeding time? (Answer: More than 10 minutes)
+- Name methods of bleeding time. (Answer: Ivy, Duke, template)
+- Normal platelet count? (Answer: 150,000-450,000 per cu mm)
+- Count for spontaneous bleeding? (Answer: Below 20,000 per cu mm)
+- Safe count for minor oral surgery? (Answer: Above 80,000-100,000 per cu mm)
+- Normal PT? (Answer: 12-14 seconds)
+- Normal PTT? (Answer: Less than 45 seconds)
+- PT limit for dental procedures? (Answer: Less than 1 to 1.5 of control)
+- PTT is prolonged in? (Answer: Hemophilia)
+- Both PT and PTT prolonged? (Answer: Factor II, V, X or vitamin K deficiency, or liver disease)
+- What does a joint bleed suggest? (Answer: Severe hereditary coagulation disorder)
+- Can tests replace history? (Answer: No, they supplement it)
+
+
+---
+
+<a id='emerg_ch50_local_mechanical'></a>
+## Local Hemostasis: Mechanical and Thermal Methods
+**Category:** Medical Emergencies | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- Most surgical bleeding is caused by ineffective local hemostasis; direct control at the site is the best method (OMS Reference, p1052).
+- Pressure is held firmly over a gauze pack for at least five minutes (p1053).
+- Posterior nasopharyngeal bleeding: no. 20 Foley catheter with the balloon inflated with about 30 mL saline (p1053).
+- Large pulsatile arteries: 3-0 black silk; the external carotid needs double transfixion sutures (p1053).
+- Vessel sealing systems seal vessels up to 7 mm; the argon beam coagulator controls vessels under 3 mm (p1054).
+
+> [!TIP]
+> **Clinical Pearl:** Press and wait five full minutes by the clock. Lifting the pack every minute to look pulls off the forming clot.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the local methods of controlling hemorrhage in oral surgery.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Pressure as a hemostatic method.
+2. **[Predicted]** Embolization.
+3. **[Predicted]** Electrocautery.
+4. **[Predicted]** Vessel sealing system.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** How long should pressure be applied?
+2. **[Predicted]** What size Foley catheter is used for nasopharyngeal packing?
+3. **[Predicted]** What is the major risk of embolization?
+
+
+#### 2. Principles
+
+(`OMS Reference` [p1052-p1053])
+
+- With normal coagulation, control depends on vessel contraction, retraction and clot formation.
+- **Complete hemostasis must be achieved before closure** of the wound.
+- Direct control at the site of injury is the best method.
+- Surgical bleeding is mostly caused by ineffective local hemostasis.
+
+**Hemostatic agents:** (1) local and (2) systemic.
+
+**Local techniques:** (1) mechanical, (2) thermal, (3) chemical.
+
+
+#### 3. Pressure and Packing
+
+(`OMS Reference` [p1053])
+
+- Pressure counteracts the hydrostatic pressure in the vessel until a clot can occlude the opening.
+- Apply firmly, directly over the bleeding site, over a gauze pack for **at least five minutes**; do not keep lifting the pack.
+- Post-traumatic nasopharyngeal or pharyngeal bleeding from maxillofacial trauma: **nasal packing**.
+
+**Posterior nasopharyngeal pack**
+
+1. Insert a **no. 20 Foley catheter** through one nostril into the nasopharynx.
+2. Inflate the balloon with about **30 mL of saline**.
+3. Apply traction: the balloon lodges in the nasopharynx and tamponades the bleeding.
+4. Add anterior nasal packing if the bleeding point is anterior to the pressure area.
+
+**Fractures**
+
+- Bleeding from the inferior dental artery in mandibular fractures usually stops spontaneously or with pressure packs.
+- Severe maxillofacial bleeding from facial fractures may be tamponaded by temporary or definitive reduction and fixation.
+
+
+#### 4. Hemostats, Sutures and Ligation
+
+(`OMS Reference` [p1053])
+
+**Hemostat (mosquito artery) forceps**
+
+- Designed to catch bleeding points; straight or curved.
+- Curved ones are used more: versatile and easy to tie a ligature around the tip.
+- Small vessels: electrosurgical thermocoagulation after catching. Large vessels: ligation.
+
+**Ligature materials**
+
+| Vessel | Material |
+|---|---|
+| Large pulsatile artery | Non-absorbable, for example **3-0 black silk** |
+| Smaller vessel | **3-0 catgut** or polyglactin |
+| Large pulsatile artery such as the external carotid | **Double transfixion suture** through the vessel wall, to prevent slipping |
+
+Non-absorbable material in an infected wound can lead to extrusion or sinus tract formation.
+
+
+#### 5. Embolization
+
+(`OMS Reference` [p1053])
+
+**Agents:** steel coils, polyvinyl alcohol foam, gel foam, silicon spheres, methyl methacrylate.
+
+**Technique**
+
+1. Angiography localizes the exact bleeding point.
+2. The **femoral artery** is percutaneously punctured.
+3. A guidewire is inserted, followed by a **100 cm** long catheter.
+4. The catheter is manoeuvred into branches of the external carotid under constant fluoroscopic control.
+5. Contrast is injected and films are obtained.
+6. The mapped lesion is embolized superselectively.
+
+- Vessels usually catheterized for oral and perioral lesions: **facial, lingual, transverse facial and internal maxillary** arteries.
+- **Major risk:** stray particles reaching normal territories through transcranial collaterals, including the internal carotid and vertebral systems. Careful mapping and superselective technique reduce it.
+
+
+#### 6. Thermal Methods
+
+(`OMS Reference` [p1053-p1054])
+
+| Method | Key facts |
+|---|---|
+| **Cautery** | Heat denatures proteins and coagulates tissue; heat passes by conduction. Electrocautery has replaced direct heat; without an electrosurgery unit a dental burnisher-like instrument can be heated over a flame and applied |
+| **Electrosurgery** | Heating by induction from an alternating current; applied directly or touched to a hemostat holding the point; causes tissue destruction, burning smell and smoke; **cannot control large vessels** |
+| **Cryosurgery** | **-20 to -180 degrees C**; cryogenic necrosis of tissues, capillaries, arterioles and venules from dehydration and denaturation of lipid molecules; specially used for superficial hemangiomas |
+| **Argon beam coagulator** | Monopolar current through argon gas; controls vessels **under 3 mm** without hemostats or ligatures; tip held about **1 cm** from tissue; less carbonization; **1-2 mm eschar** that resists rebleeding; risk of **gas embolism** if the tip touches tissue |
+| **Lasers** | Usually bloodless surgery: coagulate small vessels while cutting |
+
+
+#### 7. Clips, Vessel Sealing and Plasma Systems
+
+(`OMS Reference` [p1054])
+
+- **Vessel ligating clips (Ligaclips):** titanium clips that permanently seal the vessel mechanically; applied with a clip applicator that compresses the clip like a staple without damaging the wall; efficient compared with tying.
+- **Vessel sealing system (LigaSure, EnSeal):** electrical energy whose current is adjusted to tissue impedance; high flow current and low voltage, with computer feedback **200 times or more per second**; seals and divides vessels **up to 7 mm** without ligation.
+- **Plasma coagulation and tissue management system:** radiofrequency energy makes a plasma field of ionized particles of normal saline that disrupt molecular bonds; bipolar, so current does not pass through the body; tissue temperature **40-70 degrees C**, enough for cutting and coagulation; no return current, so no burns or pacemaker problems.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a ladder of local mechanical and thermal methods: pressure, packing, hemostat, ligature, embolization, cautery, electrosurgery, cryosurgery, argon, laser, clips and sealers. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Electrosurgery versus argon beam
+
+| Feature | Electrosurgery | Argon beam |
+| --- | --- | --- |
+| Contact | Direct or through hemostat | About 1 cm away |
+| Vessel limit | Not large vessels | Under 3 mm |
+| Special risk | Tissue destruction, smoke | Gas embolism |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a ladder of local mechanical and thermal methods: pressure, packing, hemostat, ligature, embolization, cautery, electrosurgery, cryosurgery, argon, laser, clips and sealers.
+
+
+### High-Yield Viva Voce Pearls
+- Best method of hemostasis? (Answer: Direct control at the site of injury)
+- Minimum time for pressure? (Answer: Five minutes)
+- Foley size for nasopharyngeal packing? (Answer: No. 20)
+- Saline volume in the balloon? (Answer: About 30 mL)
+- Ligature for a large pulsatile artery? (Answer: 3-0 black silk)
+- Ligature for smaller vessels? (Answer: 3-0 catgut or polyglactin)
+- How is the external carotid tied securely? (Answer: Double transfixion suture)
+- Access artery for embolization? (Answer: Femoral)
+- Major risk of embolization? (Answer: Stray particles through transcranial collaterals)
+- Temperature range of cryosurgery? (Answer: -20 to -180 degrees C)
+- Vessel size for argon beam? (Answer: Under 3 mm)
+- Vessel size for sealing systems? (Answer: Up to 7 mm)
+- Material of ligating clips? (Answer: Titanium)
+
+
+---
+
+<a id='emerg_ch50_agents'></a>
+## Chemical Local Hemostatics and Systemic Agents (Blood Products)
+**Category:** Medical Emergencies | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- Monsel's solution is ferric subsulfate; Mann hemostatic is tannic acid, alum and chlorobutanol (OMS Reference, p1054).
+- Gelfoam has no intrinsic hemostatic action; Oxycel is applied dry and inhibits epithelialization; Surgicel does not (p1054-p1055).
+- Topical adrenaline 1:1,000 on gauze; injected 1:80,000-1:200,000 with local anesthetic (p1055).
+- One unit of platelet-rich plasma raises the count by about 7,000-10,000 per cu mm (p1055).
+- FFP unit 150 mL contains all coagulation factors; cryoprecipitate 15 mL contains factor VIII, fibrinogen, factor XIII and VWF (p1055).
+
+> [!TIP]
+> **Clinical Pearl:** Pick the dressing by the surface: over an epithelial surface use Surgicel, not Oxycel, and keep Oxycel dry, because the acid formed on wetting inactivates thrombin.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Classify hemostatic agents and describe the chemical and systemic agents used in oral surgery.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Surgicel and Oxycel.
+2. **[Predicted]** Gelfoam.
+3. **[Predicted]** Bone wax.
+4. **[Predicted]** Fibrin glue.
+5. **[Predicted]** Fresh frozen plasma and cryoprecipitate.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What is Monsel's solution?
+2. **[Predicted]** What does fibrin glue contain?
+3. **[Predicted]** How much does one unit of platelet-rich plasma raise the count?
+
+
+#### 2. Astringents and Styptics
+
+(`OMS Reference` [p1054])
+
+| Agent | Action and use |
+|---|---|
+| **Monsel's solution** | Ferric subsulfate; precipitates proteins; good for capillary bleeding and post-extraction bleeding in medullary bone |
+| **Tannic acid** | Precipitates proteins and causes clot formation; a home remedy or telephone advice until the patient reaches the clinician: bite on a folded **tea bag** |
+| **Mann hemostatic** | Mixture of tannic acid, alum and chlorobutanol |
+| **Silver nitrate, ferric chloride** | Minimal capillary bleeding |
+
+
+#### 3. Bone Wax, Thrombin and Gelfoam
+
+(`OMS Reference` [p1054])
+
+**Bone wax**
+
+- For troublesome bleeding from a bony canal where the vessel cannot be occluded.
+- A small quantity acts by **mechanical occlusion** of the canal.
+- Large quantities can cause **foreign body granuloma and infection**: use judiciously.
+
+**Thrombin**
+
+- Topical; converts fibrinogen into a fibrin clot.
+- Very kind to tissues and quite effective.
+- Applied by a pack, gelatin sponge or Surgicel.
+
+**Gelfoam**
+
+- Sponge made from **gelatin**; **no intrinsic hemostatic action**.
+- Works by its large surface area in contact with blood; swells, exerts pressure and acts as a scaffold for the fibrin network.
+- Absorbed by phagocytosis.
+- Moisten in saline or thrombin before application and remove all air from the interstices.
+
+
+#### 4. Oxycel, Surgicel and Fibrin Glue
+
+(`OMS Reference` [p1054-p1055])
+
+| Feature | Oxycel | Surgicel |
+|---|---|---|
+| Nature | Oxidized cellulose | Sterile knitted fabric from controlled oxidation of regenerated cellulose (glucose polymer based) |
+| Action | Releases cellulosic acid with marked affinity for hemoglobin, forming an artificial clot | Binds hemoglobin to oxycellulose, expands into a gelatinous mass that scaffolds and stabilizes the clot |
+| Application | Dry; acid formed on wetting inactivates thrombin and other agents | Dry or soaked in thrombin |
+| Epithelialization | **Inhibits it**: not for epithelial surfaces | **Does not inhibit it** |
+| Removal | Not stated | Liquefaction and phagocytosis over 1 week to 1 month |
+
+**Fibrin glue**
+
+- Biological adhesive with **thrombin, fibrinogen, factor XIII and aprotinin**.
+- Thrombin makes an unstable fibrin clot; factor XIII stabilizes it; aprotinin prevents its degradation.
+- Fibroblasts move through the fibrin meshwork and form a permanent collagen framework.
+- Virtually no risk of viral transmission (plasma components are pasteurized) and little or no antigenicity.
+
+
+#### 5. Adrenaline
+
+(`OMS Reference` [p1055])
+
+- Topical adrenaline (epinephrine) causes **vasoconstriction**.
+- Gauze pack with **1:1,000** over oozing sites.
+- Injected with local anesthetic at **1:80,000 to 1:200,000**.
+- Extensive or undiluted application can cause systemic effects.
+- **Should not be used in patients with hypertension or preexisting cardiac disease** (as stated in the source).
+- The vasoconstriction is reversible: watch for recurrent bleeding when it wears off.
+
+
+#### 6. Systemic Agents: Blood and Blood Products
+
+(`OMS Reference` [p1055])
+
+**Whole blood**
+
+- For excessive loss with symptoms of hypovolemic shock; also when specific components are not available. Fresh whole blood contains all coagulation factors.
+- Type and cross-match; test for **hepatitis B, C and HIV**.
+- Banked blood is a **poor source of platelets**. The source states factors II, VII, IX and XI are stable in banked blood.
+- **Fresh whole blood:** given within **24 hours** of donation; rarely indicated now.
+- One unit of platelet concentrate has more viable platelets than one unit of fresh whole blood, but is an inadequate source of factor VIII.
+
+**Platelet-rich plasma**
+
+- Raise platelets to **50,000-100,000 per cu mm** for continued protection.
+- From donated whole blood or by plasmapheresis.
+- Concentrates are viable **3 days** at room temperature; refrigeration reduces viability.
+- Infuse quickly through a short IV transfusion set with no filter.
+- One unit raises the count by about **7,000-10,000 per cu mm**.
+
+**Fresh frozen plasma (FFP)**
+
+- A unit (**150 mL**), usually from one donor: all coagulation factors, including 200 u factor VIII, 200 u factor IX and 400 mg fibrinogen.
+- Stored at **-30 degrees C**; infuse within **2 hours** of thawing.
+
+**Cryoprecipitate**
+
+- **15 mL** vial: about 100 u factor VIII, 250 mg fibrinogen, factor XIII and von Willebrand factor.
+- Stored at **-30 degrees C**.
+- Each bag from a single donor, **not virally inactivated**: substantial risk of viral transmission.
+
+
+#### 7. Systemic Agents: Drugs
+
+(`OMS Reference` [p1055])
+
+Both are of **doubtful efficacy**.
+
+- **Adrenochrome monosemicarbazone** (1 mg/mL injection): 2 mL 6 hourly before the surgical procedure.
+- **Ethamsylate:** reduces capillary bleeding when platelet numbers are normal; probably corrects abnormal platelet adhesion.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a tree of hemostatic agents: local (mechanical, thermal, chemical) and systemic (whole blood, platelets, FFP, cryoprecipitate, drugs). View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Gelfoam, Oxycel and Surgicel
+
+| Feature | Gelfoam | Oxycel | Surgicel |
+| --- | --- | --- | --- |
+| Base | Gelatin | Oxidized cellulose | Oxidized regenerated cellulose |
+| Apply | Moist | Dry | Dry or with thrombin |
+| Epithelium | Not stated | Inhibits | Does not inhibit |
+
+
+##### FFP versus cryoprecipitate
+
+| Feature | FFP | Cryoprecipitate |
+| --- | --- | --- |
+| Volume | 150 mL | 15 mL |
+| Contents | All coagulation factors | Factor VIII, fibrinogen, XIII, VWF |
+| Storage | -30 degrees C | -30 degrees C |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a tree of hemostatic agents: local (mechanical, thermal, chemical) and systemic (whole blood, platelets, FFP, cryoprecipitate, drugs).
+
+
+### High-Yield Viva Voce Pearls
+- What is Monsel's solution? (Answer: Ferric subsulfate)
+- Components of Mann hemostatic? (Answer: Tannic acid, alum, chlorobutanol)
+- Home measure for socket bleeding? (Answer: Bite on a folded tea bag)
+- How does bone wax act? (Answer: Mechanical occlusion of the bony canal)
+- Risk of excess bone wax? (Answer: Foreign body granuloma and infection)
+- Does Gelfoam have intrinsic hemostatic action? (Answer: No)
+- Why is Oxycel applied dry? (Answer: Acid formed on wetting inactivates thrombin)
+- Which can be used on epithelium, Oxycel or Surgicel? (Answer: Surgicel)
+- Contents of fibrin glue? (Answer: Thrombin, fibrinogen, factor XIII, aprotinin)
+- Topical adrenaline concentration? (Answer: 1:1,000)
+- Platelet rise per unit? (Answer: 7,000-10,000 per cu mm)
+- Platelet viability at room temperature? (Answer: 3 days)
+- Volume of a unit of FFP? (Answer: 150 mL)
+- When is FFP used after thawing? (Answer: Within 2 hours)
+- Which systemic drugs are of doubtful efficacy? (Answer: Adrenochrome monosemicarbazone and ethamsylate)
+
+
+---
+
+<a id='emerg_ch50_arteries'></a>
+## Control of Hemorrhage from Major Arteries and Arterial Ligation
+**Category:** Medical Emergencies | **Standard:** 15-Mark Essay Model | **Reading Time:** 15 min read
+
+### High-Yield Key Points
+- Greater palatine artery: make palatal incisions parallel to it; control with a tie-over pressure pack for 24-48 hours (OMS Reference, p1056).
+- Lingual artery is ligated in Lesser's triangle: digastric tendon, posterior border of mylohyoid and hypoglossal nerve (p1056).
+- Facial artery is ligated where it crosses the lower border just anterior to masseter; incision 1-2 cm below the border protects the marginal mandibular nerve (p1056).
+- External carotid can be ligated in the carotid triangle above the superior thyroid artery, or higher in the retromandibular fossa (p1057).
+- Unilateral ligation does not stop bleeding completely because of anastomoses across the midline (p1057).
+
+> [!TIP]
+> **Clinical Pearl:** In the carotid triangle the internal carotid has no branches and the external carotid does: see a branch before you tie.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the surgical ligation of the external carotid artery and its indications in maxillofacial hemorrhage.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Ligation of the lingual artery.
+2. **[Predicted]** Ligation of the facial artery.
+3. **[Predicted]** Lesser's triangle.
+4. **[Predicted]** Greater palatine artery bleeding.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Where is the facial artery palpated?
+2. **[Predicted]** What are the boundaries of Lesser's triangle?
+3. **[Predicted]** Name the branches of the external carotid artery.
+
+
+#### 2. General Principles
+
+(`OMS Reference` [p1055-p1056])
+
+- Best control is directly at the injured site; local measures suffice in most cases.
+- Always be prepared to tie off a major vessel in a planned surgical manner.
+- **Vascular tumor, hemangioma or arteriovenous malformation:** expose the major feeding vessels and pass a ligature around them **before** operating, so they can be tied without delay.
+- The bleeding point must be seen: good light, adequate suction, adequate anesthesia and sound knowledge of the anatomy.
+- Approach bleeding with confidence. Problems mostly arise from inadequate preparation, poor visibility, poor patient cooperation and incomplete armamentarium.
+
+
+#### 3. Greater Palatine and Sublingual Arteries
+
+(`OMS Reference` [p1056])
+
+**Greater palatine artery**
+
+- Runs forward from the greater palatine foramen in the submucosa of the hard palate, in a groove between the horizontal palatine process of the maxilla and the inner plate of the alveolar process.
+- Make palatal incisions **parallel**, not perpendicular, to it.
+- Injury bleeds copiously and clamping is difficult.
+- Control: **pressure pack**, a round bolus of gauze small enough not to cause gagging, held by **tie-over sutures for 24-48 hours**; safely removed after 48 hours.
+
+**Sublingual artery**
+
+- Injured by a rotating disk or a slipping sharp instrument on mandibular teeth; also reported during mandibular implant placement.
+- A large sublingual hematoma can **compromise the airway** and be life-threatening.
+- A small artery: local clamping and electrocautery usually work.
+- Variation: usually a branch of the **lingual** artery, but often a branch of the **submental** artery (from the facial). Lingual ligation may then fail and the **facial artery** must be ligated.
+
+
+#### 4. Ligation of the Lingual Artery
+
+(`OMS Reference` [p1056])
+
+- Second anterior branch of the external carotid; arises just below the facial artery, or as a common **linguofacial trunk**.
+- Exposed in the **submandibular triangle**.
+
+**Steps**
+
+1. Submandibular curvilinear incision from the gonial angle to the mental region, extending inferolaterally over the hyoid.
+2. Incise skin, platysma and deep fascia; expose the lower pole of the submandibular gland.
+3. Lift the gland and expose the tendon of digastric.
+4. Identify mylohyoid and hyoglossus, forming the floor of the digastric triangle.
+5. Identify the hypoglossal nerve at the posterior border of mylohyoid.
+6. In **Lesser's (lingual) triangle** (digastric tendon, posterior mylohyoid border, hypoglossal nerve), bluntly separate the vertical fibres of hyoglossus.
+7. Identify the lingual artery in the gap and ligate it.
+
+- It can also be ligated at its origin from the external carotid.
+- Even external carotid ligation may not stop bleeding, because of rich venous supply and anastomoses from the opposite side.
+- An expanding hematoma can compromise the airway; tracheostomy is sometimes needed.
+
+
+#### 5. Ligation of Facial, Maxillary and Superficial Temporal Arteries
+
+(`OMS Reference` [p1056-p1057])
+
+**Facial artery**
+
+- Third anterior branch of the external carotid.
+- Ligated where it crosses the **lower border of the mandible just anterior to masseter**; pulsation is felt when the patient clenches.
+- The facial vein lies posterior to it in most cases.
+- The **marginal mandibular branch** of the facial nerve crosses superficial to both: incise **1-2 cm below** the lower border.
+- Cut skin, subcutaneous tissue, platysma and deep fascia; retract upwards; isolate, tie and cut the artery.
+
+**Maxillary artery**
+
+- Terminal branch, deep; direct ligation is difficult.
+- A **transantral** approach has been described.
+- At risk in TMJ surgery because it lies **medial to the condylar neck**.
+- Direct pressure with packing controls most bleeding; if not, ligate the external carotid.
+
+**Superficial temporal artery**
+
+- Terminal branch; scalp bleeding is managed by identifying the point and electrocoagulation.
+- Pulsation is felt just anterior to the ear.
+- Usually met in TMJ surgery through the preauricular incision; exposed through the same incision.
+
+
+#### 6. External Carotid Artery: Anatomy
+
+(`OMS Reference` [p1057])
+
+- The common carotid divides at the **superior border of the thyroid cartilage**, sometimes at the hyoid or slightly higher.
+- The **internal carotid is branchless** in the carotid triangle; this differentiates it from the external.
+
+| Group | Branches |
+|---|---|
+| Anterior (3) | Superior thyroid, lingual, facial |
+| Posterior (2) | Occipital, posterior auricular |
+| Medial (1) | Ascending pharyngeal |
+| Terminal (2) | Maxillary, superficial temporal |
+
+Extensive anastomosis between branches and across the midline means **unilateral ligation will not stop hemorrhage completely** or give a bloodless field.
+
+
+#### 7. Ligation of the External Carotid Artery
+
+(`OMS Reference` [p1057])
+
+**Two sites:** just above the origin of the superior thyroid artery (eliminates bleeding from all branches except that one), or higher in the retromandibular fossa (bleeding only from the maxillary artery or its branches).
+
+**In the carotid triangle**
+
+1. Patient supine; neck extended and rotated to the opposite side with a pillow under the shoulders.
+2. Incision through skin and superficial fascia at the level of the hyoid.
+3. Cut platysma and the superficial layer of deep investing fascia to enter the carotid triangle.
+4. Retract sternocleidomastoid back; blunt dissection to the carotid sheath; pulsations guide the direction.
+5. The blue internal jugular vein covers the common carotid superficially; the yellow vagus nerve lies between and deep to them.
+6. Identify the external carotid by its branching.
+7. Pass umbilical tape superior to the superior thyroid artery and check the effect of occlusion.
+8. If needed, pass ligatures and transfixion sutures.
+
+**In the retromandibular fossa**
+
+1. Retromandibular incision behind the ramus and angle, from the tip of the mastoid process to just below the angle.
+2. Incise skin and platysma.
+3. Section the retromandibular vein, external jugular vein and great auricular nerve branches encountered.
+4. Separate the parotid from the anterior border of sternocleidomastoid and retract it.
+5. Identify the posterior belly of digastric and, above it, stylohyoid.
+6. Pull the mandible forward to widen the fossa; feel the pulsation.
+7. Expose by blunt dissection and ligate.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the external carotid with its eight branches, the two ligation sites, and Lesser's triangle for the lingual artery. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Two sites of external carotid ligation
+
+| Feature | Carotid triangle | Retromandibular fossa |
+| --- | --- | --- |
+| Incision | At hyoid level | Behind ramus, mastoid tip to below angle |
+| Indication | Branches above superior thyroid | Maxillary artery or its branches |
+| Landmarks | SCM, internal jugular, vagus | Parotid, posterior belly of digastric |
+
+
+##### External versus internal carotid
+
+| Feature | External | Internal |
+| --- | --- | --- |
+| Branches in neck | Present | None |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the external carotid with its eight branches, the two ligation sites, and Lesser's triangle for the lingual artery.
+
+
+### High-Yield Viva Voce Pearls
+- Direction of palatal incisions? (Answer: Parallel to the greater palatine artery)
+- How long is a palatal pressure pack kept? (Answer: 24-48 hours)
+- Danger of sublingual artery injury? (Answer: Sublingual hematoma and airway compromise)
+- Alternative origin of the sublingual artery? (Answer: Submental branch of the facial artery)
+- Boundaries of Lesser's triangle? (Answer: Digastric tendon, posterior mylohyoid border, hypoglossal nerve)
+- Which muscle is split to reach the lingual artery? (Answer: Hyoglossus)
+- Where is the facial artery ligated? (Answer: Lower border of mandible anterior to masseter)
+- Nerve at risk there? (Answer: Marginal mandibular branch of the facial nerve)
+- Incision distance below the mandible? (Answer: 1-2 cm)
+- Relation of maxillary artery to condyle? (Answer: Medial to the condylar neck)
+- Where does the common carotid divide? (Answer: Superior border of the thyroid cartilage)
+- Anterior branches of the external carotid? (Answer: Superior thyroid, lingual, facial)
+- Terminal branches? (Answer: Maxillary and superficial temporal)
+- How to tell internal from external carotid? (Answer: The internal has no branches in the neck)
+
+
+---
+
+<a id='emerg_ch50_hemophilia'></a>
+## Hemophilia A and B: Severity, Factor Replacement and Dental Management
+**Category:** Medical Emergencies | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- Hemophilia A is factor VIII deficiency (70-80% of hereditary coagulopathies); hemophilia B (Christmas disease) is factor IX deficiency (6%) (OMS Reference, p1057).
+- Severity: under 1% severe, 1-5% moderate, above 5% mild (p1057-p1058).
+- Factor VIII units = (desired % minus initial %) x weight in kg / 2; half-life 8-12 hours (p1058).
+- For extensive surgery raise factor VIII to 50-75% (p1058).
+- Aspirin and NSAIDs are contraindicated; inferior alveolar and posterior superior alveolar blocks only after replacement (p1058).
+
+> [!TIP]
+> **Clinical Pearl:** Never give a block to a hemophiliac before factor replacement: a dissecting hematoma in the pterygomandibular space can close the airway.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the oral surgical management of a patient with hemophilia.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Hemophilia A.
+2. **[Predicted]** Christmas disease.
+3. **[Predicted]** Tranexamic acid.
+4. **[Predicted]** Factor VIII inhibitors.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What is the half-life of factor VIII?
+2. **[Predicted]** Which analgesics are contraindicated?
+3. **[Predicted]** Which nerve blocks need factor cover?
+
+
+#### 2. Definition and Types
+
+(`OMS Reference` [p1057])
+
+> "Hemophilias are inherited disorders caused by a decreased activity or absence of coagulation factor VIII or IX."
+
+- **90%** of inherited hemostatic disorders are hemophilia A, hemophilia B and von Willebrand disease.
+- **Hemophilia A:** factor VIII deficiency; most common; **70-80%** of persons with hereditary coagulopathies.
+- **Hemophilia B (Christmas disease):** factor IX deficiency; **6%**.
+
+
+#### 3. Severity of Hemophilia A
+
+(`OMS Reference` [p1057-p1058])
+
+- Normal plasma has **1.0 unit** of a factor per mL, defined as 100%; a deficiency is expressed as a percentage (0.25 unit/mL = 25%).
+- Severity correlates closely with the plasma factor VIII level.
+
+| Factor VIII activity | Grade | Bleeding |
+|---|---|---|
+| Less than 1% | Severe | Frequent, into soft tissues, muscles and weight-bearing joints, even without discernible trauma |
+| 1-5% | Moderate | Less severe episodes |
+| Above 5% | Mild | Infrequent, usually after trauma or surgery |
+
+Most patients with hemophilia A have factor VIII below 5%.
+
+
+#### 4. Factor VIII Replacement
+
+(`OMS Reference` [p1058])
+
+- Recommended replacement level **30-75%**; for extensive surgery **50-75%**.
+- Half-life **8-12 hours**; an uncomplicated procedure may not need further therapy.
+- Each unit per kilogram raises factor VIII by about **2%**.
+
+**Dose of factor VIII in units = (desired % activity - initial % activity) x weight in kg / 2**
+
+- Surgical extraction or major oral surgery may need further infusion at **12-24 hour** intervals, with levels maintained until healing is complete.
+
+**Sources of factor VIII (Table 50.2)**
+
+| Source | Factor VIII concentration |
+|---|---|
+| Fresh frozen plasma (blood bank) | 1 unit/mL |
+| Cryoprecipitate (blood bank) | 5-10 units/mL, or 80-100 units per bag of 10-15 mL |
+| Plasma derived lyophilized factor VIII concentrate (commercial) | 250-500 units/vial |
+| Genetically engineered factor VIII (commercial) | 250-500 units/vial |
+
+
+#### 5. Local Measures and Dental Care
+
+(`OMS Reference` [p1058])
+
+- Topical thrombin, Surgicel or Gelfoam.
+- Clot stabilization with antifibrinolytics: **epsilon-aminocaproic acid (EACA)** and **tranexamic acid 5% mouthwash** four to six times daily.
+- **Aspirin and NSAIDs are contraindicated**: they alter platelet function.
+- Routine comprehensive dental care can be given as an outpatient if the dentist knows the type and severity of the deficiency and plans accordingly.
+- **Surgical procedures: admit the patient** and maintain at least **50%** of normal levels with daily monitoring.
+- **Supragingival scaling:** single infusion of cryoprecipitate or factor VIII concentrate, plus **4-6 g EACA four to six times daily for 72-96 hours** afterwards.
+- **Inferior alveolar and posterior superior alveolar blocks only after factor VIII replacement**, because of the risk of a dissecting hematoma.
+
+
+#### 6. Antifibrinolytics
+
+(`OMS Reference` [p1058])
+
+**EACA:** potent antifibrinolytic that inhibits plasminogen activators in oral secretions and stabilizes the clot.
+
+**Tranexamic acid**
+
+- More potent and longer acting.
+- Oral and parenteral forms.
+- IV **10 mg/kg**, repeated **4-6 hourly**.
+- **5% mouthwash** (500 mg tablet dissolved in 10 mL of water), and the solution can be swallowed.
+
+
+#### 7. Inhibitors
+
+(`OMS Reference` [p1058])
+
+- Antibodies to factor VIII develop in **5-20%** of deficient patients; usually **IgG**; they rapidly neutralize factor VIII.
+
+**Options**
+
+1. **Porcine factor VIII**, which may not cross-react.
+2. **Prothrombin complex concentrates**, with traces of activated factors that bypass the inhibitor; given over **30-60 minutes**; short action.
+3. Local hemostatic measures. **Systemic EACA or tranexamic acid is contraindicated** here.
+4. **Plasmapheresis** to reduce antibody titre.
+5. **Desmopressin**, a synthetic vasopressin analog that raises VWF and factor VIII activity: **0.3 microgram/kg** in 100 mL normal saline IV over 30 minutes.
+
+
+#### 8. Hemophilia B
+
+(`OMS Reference` [p1058-p1059])
+
+- Clinically indistinguishable from factor VIII deficiency, so accurate laboratory diagnosis is critical.
+- Treated with **FFP or factor IX concentrates**.
+- Factor IX passes into the extravascular space and is released slowly: biologic half-life **32 hours**.
+- Raise factor IX to **30-50%** of normal with FFP or prothrombin complex concentrates.
+- Plasma infusion can begin **24-36 hours before** the procedure, so several units can be given without circulatory overload.
+- Cryoprecipitate has no advantage over plasma (factor IX is not concentrated in it).
+- Lyophilized factor IX concentrates contain significant factors II and X and variable VII: risk of inappropriate thrombosis and of transmitting hepatitis.
+- Local measures are indicated. Systemic EACA or tranexamic acid may be used with plasma replacement, but **not with prothrombin complex concentrates**.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a management flowchart: diagnose type and level, replace factor, admit for surgery, local hemostasis, tranexamic acid, avoid NSAIDs. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Hemophilia A versus B
+
+| Feature | Hemophilia A | Hemophilia B |
+| --- | --- | --- |
+| Factor | VIII | IX |
+| Share | 70-80% | 6% |
+| Half-life | 8-12 hours | 32 hours |
+| Replacement | FVIII concentrate, cryoprecipitate | FFP, factor IX concentrate |
+| Target | 30-75% | 30-50% |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a management flowchart: diagnose type and level, replace factor, admit for surgery, local hemostasis, tranexamic acid, avoid NSAIDs.
+
+
+### High-Yield Viva Voce Pearls
+- Deficient factor in hemophilia A? (Answer: Factor VIII)
+- Other name for hemophilia B? (Answer: Christmas disease)
+- Level in severe hemophilia? (Answer: Less than 1%)
+- Level in moderate hemophilia? (Answer: 1 to 5%)
+- Half-life of factor VIII? (Answer: 8-12 hours)
+- Half-life of factor IX? (Answer: 32 hours)
+- Factor VIII dose formula? (Answer: (desired minus initial %) x weight in kg / 2)
+- Level for extensive surgery? (Answer: 50-75%)
+- Tranexamic acid mouthwash strength? (Answer: 5%)
+- IV dose of tranexamic acid? (Answer: 10 mg/kg 4-6 hourly)
+- Drugs contraindicated? (Answer: Aspirin and NSAIDs)
+- Blocks needing factor cover? (Answer: Inferior alveolar and posterior superior alveolar)
+- How often do inhibitors develop? (Answer: 5-20%)
+- Desmopressin dose? (Answer: 0.3 microgram/kg in 100 mL saline over 30 minutes)
+
+
+---
+
+<a id='emerg_ch50_vwd_acquired'></a>
+## Von Willebrand Disease and Acquired Coagulation Disorders (Vitamin K, Liver)
+**Category:** Medical Emergencies | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- VWD is an autosomal dominant disorder from a quantitative or qualitative abnormality of von Willebrand factor (OMS Reference, p1059).
+- Type I about 70% (mild quantitative); type II qualitative (IIA, IIB, IIM, IIN); type III severe quantitative (p1059).
+- Desmopressin 0.3 microgram/kg gives a mean 3-fold rise; types IIB and III do not respond (p1059).
+- Vitamin K is needed to carboxylate factors II, VII, IX and X; give 10 mg for 1-3 days (p1059).
+- In liver disease most patients do not respond to vitamin K; FFP is indicated (p1060).
+
+> [!TIP]
+> **Clinical Pearl:** Gum bleeding, epistaxis and menorrhagia in one history point to von Willebrand disease; joint bleeds point to hemophilia, although severe VWD can mimic it.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Classify von Willebrand disease and describe its management in an oral surgery patient.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Von Willebrand disease.
+2. **[Predicted]** Vitamin K deficiency.
+3. **[Predicted]** Coagulopathy of liver disease.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What are the three roles of VWF?
+2. **[Predicted]** Which types do not respond to desmopressin?
+3. **[Predicted]** How is vitamin K deficiency corrected?
+
+
+#### 2. Von Willebrand Disease: Definition and Factor
+
+(`OMS Reference` [p1059])
+
+> "Von Willebrand disease is an autosomal dominant inherited disorder of coagulation, that results from a quantitative or qualitative abnormality of the plasma protein, i.e. VWF."
+
+VWF is a glycosylated protein synthesized in **endothelial cells** and **megakaryocytes**.
+
+**Three main roles of VWF**
+
+1. Enables binding of platelets to subendothelial collagen at sites of vascular injury.
+2. Mediates subsequent platelet aggregation to form the plug.
+3. Carries factor VIII, protecting it from proteolytic degradation.
+
+
+#### 3. Clinical Features, Diagnosis and Types
+
+(`OMS Reference` [p1059])
+
+- Easy bruising, epistaxis, gingival bleeding, menorrhagia, excessive bleeding after surgery or extraction.
+- Severe disease may bleed like hemophilia, spontaneously into joints and muscles.
+- VWF activity is measured by a specific **ELISA**.
+
+| Type | Defect |
+|---|---|
+| **I** | About 70% of VWD; typically mild decrease in quantity of VWF |
+| **II** | Qualitative abnormality; four subtypes IIA, IIB, IIM, IIN |
+| **III** | Severe quantitative deficiency |
+
+
+#### 4. Management of Von Willebrand Disease
+
+(`OMS Reference` [p1059])
+
+**Desmopressin for mild disease**
+
+- **0.3 microgram/kg** in 100 mL normal saline over 30 minutes.
+- Rapid response; maximum within **one hour**.
+- **2 to 10 fold** rise in VWF and factor VIII, mean **3 fold**.
+- Baseline above **10 IU/dL** should respond.
+- Levels usually return to baseline in **12-24 hours**; daily doses can be repeated.
+
+**Cover for procedures**
+
+- Minor surgery and extraction: a **single infusion** of desmopressin.
+- Major soft and hard tissue surgery: check VWF and factor VIII after infusion, before surgery; then daily desmopressin for **at least 5 days** with daily monitoring.
+
+**Non-responders (types IIB and III)**
+
+- Blood product replacement: virally inactivated factor VIII concentrates (good VWF content).
+- If not available: FFP and cryoprecipitate.
+
+**Adjuncts**
+
+- Local hemostatic measures and tranexamic acid.
+- An appropriate antibiotic, to reduce infection that may cause secondary hemorrhage.
+- **No aspirin or other NSAIDs**.
+
+
+#### 5. Vitamin K Deficiency
+
+(`OMS Reference` [p1059-p1060])
+
+- Vitamin K is a necessary cofactor for carboxylation of factors **II, VII, IX, X**.
+
+**Causes:** biliary obstruction, malabsorption syndrome, prolonged antibiotic therapy, nutritional deficiency, warfarin ingestion. Hospitalized patients who cannot eat and receive antibiotics that suppress intestinal flora may become deficient in **1-2 weeks**.
+
+- **PT is usually prolonged.**
+
+**Treatment**
+
+- Vitamin K injection **10 mg for 1-3 days**.
+- IV vitamin K has rarely caused **anaphylaxis**: give under close monitoring.
+- Severe hemorrhage: transfuse **FFP**.
+
+
+#### 6. Coagulopathy of Liver Disease
+
+(`OMS Reference` [p1060])
+
+- Severe liver disease reduces synthesis of **fibrinogen, prothrombin and factors V, VII, IX, X, XI**.
+- Thrombocytopenia from hypersplenism may add to the defect.
+- Empirical vitamin K may be tried, although most patients do not respond.
+- Replace with **FFP**; consider platelet transfusion if thrombocytopenic.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the three types of VWD with their treatment: desmopressin for responders, concentrate or FFP for type IIB and III. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Von Willebrand disease versus hemophilia A
+
+| Feature | VWD | Hemophilia A |
+| --- | --- | --- |
+| Inheritance or defect | Autosomal dominant; VWF | Inherited; factor VIII |
+| Typical bleeds | Bruising, epistaxis, gingival, menorrhagia | Joints, muscles, soft tissue |
+| First drug | Desmopressin | Factor VIII replacement |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the three types of VWD with their treatment: desmopressin for responders, concentrate or FFP for type IIB and III.
+
+
+### High-Yield Viva Voce Pearls
+- Inheritance of VWD? (Answer: Autosomal dominant)
+- Where is VWF made? (Answer: Endothelial cells and megakaryocytes)
+- Carrier role of VWF? (Answer: Carries and protects factor VIII)
+- Commonest type? (Answer: Type I, about 70%)
+- Which type is qualitative? (Answer: Type II)
+- Name the type II subtypes. (Answer: IIA, IIB, IIM, IIN)
+- How is VWF activity measured? (Answer: ELISA)
+- Peak of desmopressin response? (Answer: Within one hour)
+- Types not responding to desmopressin? (Answer: IIB and III)
+- Vitamin K dependent factors? (Answer: II, VII, IX, X)
+- Dose of vitamin K? (Answer: 10 mg for 1-3 days)
+- Risk of IV vitamin K? (Answer: Anaphylaxis)
+- Replacement in liver disease? (Answer: Fresh frozen plasma)
+
+
+---
+
+<a id='emerg_ch50_anticoagulants'></a>
+## Management of the Patient on Oral Anticoagulants and Antiplatelet Drugs; INR
+**Category:** Medical Emergencies | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- No need to stop aspirin or clopidogrel for single or multiple extractions (OMS Reference, p1060).
+- For major surgery under general anesthesia antiplatelets may be stopped 5-7 days before, after consulting the physician (p1060).
+- INR = (patient PT / control PT) to the power ISI; normal 1.0 (p1060).
+- Therapeutic INR 2.0-3.0 for most indications; 3.0-4.5 for mechanical heart valves (p1060).
+- With INR below 3.5 simple extractions can be done without altering anticoagulation, with local measures and 5% tranexamic acid mouthwash (p1061).
+
+> [!TIP]
+> **Clinical Pearl:** A bleeding socket can be packed; a stroke cannot. Do not stop antiplatelets for an extraction.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** How will you manage a patient on oral anticoagulant therapy who needs extraction?
+
+### Short Notes (5 Marks)
+1. **[Predicted]** International normalized ratio.
+2. **[Predicted]** Antiplatelet drugs and dental extraction.
+3. **[Predicted]** Prothrombin ratio.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What is the normal INR?
+2. **[Predicted]** Up to what INR can simple extraction be done?
+3. **[Predicted]** Name the newer oral anticoagulants.
+
+
+#### 2. The Drugs and Their Indications
+
+(`OMS Reference` [p1060])
+
+**Antiplatelets:** aspirin, clopidogrel, ticlopidine, dipyridamole; newer prasugrel and ticagrelor. Used for heart attack and stroke; some patients take two.
+
+**Anticoagulants:** warfarin (coumarins) and derivatives are commonest. Newer oral anticoagulants **dabigatran, rivaroxaban, apixaban, edoxaban** do not need regular INR monitoring.
+
+**Indications for anticoagulation:** thromboembolism prevention with prosthetic heart valves and arrhythmias, stroke prevention, deep venous thrombosis prevention.
+
+
+#### 3. Antiplatelet Drugs and Surgery
+
+(`OMS Reference` [p1060])
+
+- They may prolong bleeding time.
+- Systematic reviews and meta-analyses (especially aspirin and clopidogrel) consistently show **no need to stop them for single or multiple dental extractions**.
+- The risk of stopping far outweighs the bleeding risk: a thromboembolic event such as myocardial infarction or stroke is potentially life-threatening, while oral bleeding is easily controlled locally.
+- **Major surgery under general anesthesia:** antiplatelets may need to stop **5-7 days** before.
+- On dual therapy, one drug can be discontinued when bleeding risk is significant.
+- **Consult the physician before altering or stopping** any antiplatelet or anticoagulant; restart as the wound starts to heal and bleeding risk falls.
+
+
+#### 4. PT, Prothrombin Ratio and INR
+
+(`OMS Reference` [p1060])
+
+- **Prothrombin ratio (PTR)** = patient's PT / control PT; therapeutic range **2 to 2.5**.
+- PT is not precise and varies between laboratories, because thromboplastins come from different sources and instruments differ; the WHO therefore recommends **INR**.
+
+> "INR is the PTR that would have been obtained if a standard thromboplastin reagent had been used."
+
+**INR = (patient's PT / control PT)^ISI**
+
+- ISI (the source expands it as internal sensitivity index) relates each thromboplastin to the human brain standard, whose ISI is **1.0**.
+- Normal adult INR **1.0**.
+
+| Indication | Recommended INR |
+|---|---|
+| Deep vein thrombosis, valvular heart disease, pulmonary embolism, myocardial infarction | 2.0-3.0 |
+| Artificial mechanical heart valve | 3.0-4.5 |
+
+Overall intensity ranges from 2.0 to 4.5.
+
+
+#### 5. Extraction in the Warfarinized Patient
+
+(`OMS Reference` [p1060-p1061])
+
+- Extraction is a good test of hemostasis: hard and soft tissues are torn, usually without primary closure.
+- Balance the thrombosis risk of reducing therapy against bleeding from the sockets.
+- Bleeding into **sublingual or retropharyngeal** tissues can compromise the upper airway.
+- There is **no consensus**: assess each patient individually with the cardiologist or physician.
+- If stopping carries significant thromboembolic risk, **switch to heparin** after stopping the oral agent, then operate.
+- **INR below 3.5:** simple extractions can be done safely without altering therapy.
+- Achieve hemostasis with local measures and **5% tranexamic acid mouthwash**.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a decision flowchart for extraction on warfarin: check INR, below 3.5 proceed with local measures, otherwise consult and bridge. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Antiplatelets versus anticoagulants before extraction
+
+| Feature | Antiplatelets | Oral anticoagulants |
+| --- | --- | --- |
+| Examples | Aspirin, clopidogrel | Warfarin, dabigatran, rivaroxaban |
+| Simple extraction | Do not stop | Do not alter if INR below 3.5 |
+| High bleeding risk | Stop 5-7 days before, with physician | Bridge with heparin, with physician |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a decision flowchart for extraction on warfarin: check INR, below 3.5 proceed with local measures, otherwise consult and bridge.
+
+
+### High-Yield Viva Voce Pearls
+- Name four antiplatelets. (Answer: Aspirin, clopidogrel, ticlopidine, dipyridamole)
+- Newer antiplatelets? (Answer: Prasugrel and ticagrelor)
+- Newer oral anticoagulants? (Answer: Dabigatran, rivaroxaban, apixaban, edoxaban)
+- Stop aspirin for extraction? (Answer: No)
+- Days to stop antiplatelets before major surgery? (Answer: 5-7)
+- Formula for INR? (Answer: (patient PT / control PT) raised to ISI)
+- Normal INR? (Answer: 1.0)
+- INR for deep vein thrombosis? (Answer: 2.0-3.0)
+- INR for mechanical heart valve? (Answer: 3.0-4.5)
+- Safe INR for simple extraction? (Answer: Below 3.5)
+- Therapeutic prothrombin ratio? (Answer: 2 to 2.5)
+- Why was INR introduced? (Answer: PT varies with thromboplastin and instrument)
+- Topical agent used? (Answer: 5% tranexamic acid mouthwash)
+
+
+---
+
+<a id='emerg_ch50_shock'></a>
+## Shock: Definition, Classification, Hypovolemic Shock and Its Management
+**Category:** Medical Emergencies | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Shock is a pathophysiologic condition recognized clinically as inadequate perfusion (OMS Reference, p1061).
+- Four types: hypovolemic, cardiogenic, septic, neurogenic (p1061).
+- Hypovolemic shock is the commonest in maxillofacial trauma; rapid loss of 30-40% of blood volume causes shock (p1061).
+- Keep urine output above 40 mL per hour (p1062).
+- Treat with fluids, not vasopressors; crystalloids first, then colloids; legs raised, body supine, kept warm (p1062).
+
+> [!TIP]
+> **Clinical Pearl:** Do not trust an early hemoglobin or hematocrit: after acute loss they can look normal while the patient is bleeding out. Watch pulse, pulse pressure and urine.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Define shock. Classify it and describe the pathophysiology, clinical features and management of hypovolemic shock.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Hemorrhagic shock.
+2. **[Predicted]** Monitoring of a patient in shock.
+3. **[Predicted]** Fluid replacement in shock.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Name the four types of shock.
+2. **[Predicted]** What urine output is aimed for?
+3. **[Predicted]** Which position is preferred?
+
+
+#### 2. Definition
+
+(`OMS Reference` [p1061])
+
+> "Shock is a pathophysiologic condition, clinically recognized as a state of inadequate perfusion."
+
+- Inadequate blood flow means inadequate delivery of nutrients and inadequate removal of cellular waste, disrupting vital organ function.
+- In late stages the cardiovascular system itself deteriorates and shock becomes progressively worse.
+- Early identification and removal of the cause usually reverses the chain; delay causes permanent damage, **irreversible shock** and death.
+
+
+#### 3. Classification
+
+(`OMS Reference` [p1061])
+
+Based on pathophysiology and hemodynamic changes:
+
+1. **Hypovolemic shock**
+2. **Cardiogenic shock**
+3. **Septic shock**
+4. **Neurogenic shock**
+
+> "Hypovolemic shock results from a decrease in the circulating or effective intravascular volume."
+
+It is the **most common type in maxillofacial trauma** and is hemorrhagic or nonhemorrhagic.
+
+| Type | Cause |
+|---|---|
+| **Hemorrhagic** | Blood lost from the body after injury |
+| **Nonhemorrhagic** | Massive fluid shift from intravascular to extravascular compartment: burns, crush injuries, pancreatitis, peritonitis, pleural effusion, ascites. Also water loss from severe diarrhea, vomiting, diabetes insipidus, hyperglycemia, nephritis, excessive diuretic use |
+
+
+#### 4. Effect of Volume Lost
+
+(`OMS Reference` [p1061])
+
+Hemorrhage lowers mean systemic filling pressure, venous return and therefore cardiac output.
+
+| Blood volume lost | Effect |
+|---|---|
+| 10-15% | No significant effect on arterial pressure or cardiac output |
+| 15-25% | May cause no hemodynamic change if not rapid, but metabolic changes of shock may start |
+| 30-40% rapidly | Shock; if untreated it progresses and may cause death |
+
+
+#### 5. Pathophysiology
+
+(`OMS Reference` [p1061])
+
+1. Fall in arterial pressure triggers powerful **sympathetic reflexes**: arterioles, veins and venous reservoirs constrict and heart activity increases.
+2. **Angiotensin and vasopressin** constrict peripheral arteries and make the kidneys conserve water and salt.
+3. If reflexes and fluid replacement fail, the **myocardium and vasomotor center are depressed**.
+4. Flow becomes sluggish and acids accumulate from tissue metabolism.
+5. Acids and breakdown products cause **blood agglutination in capillaries**.
+6. Prolonged hypoxia increases capillary permeability; fluid transudes into tissues, lowering volume further.
+7. Generalized cellular deterioration, acidosis and necrosis in vital organs: a **vicious cycle**.
+8. Eventually **irreversible shock**: transfusion or any therapy cannot save life.
+
+
+#### 6. Clinical Features
+
+(`OMS Reference` [p1062])
+
+- The oral surgeon should be able to recognize early features.
+- Response ranges from tachycardia, poor capillary perfusion and narrowed pulse pressure to hypotension, tachypnea and delirium.
+- **Serum hematocrit and hemoglobin are not accurate indicators of acute blood loss.**
+- The degree of hypotension on arrival correlates strongly with mortality.
+
+**Table 50.3: Manifestations by blood loss**
+
+| Blood loss | Manifestations |
+|---|---|
+| **Mild**, less than 20% | Postural hypotension; feeling cold; tachycardia; cool, pale, moist skin; collapsed neck veins; concentrated urine |
+| **Moderate**, more than 20-40% | Thirst; supine hypotension and tachycardia; oliguria or anuria |
+| **Severe**, more than 40% | Agitation, confusion; supine hypotension and tachycardia invariably present; rapid deep respiration |
+
+
+#### 7. Monitoring
+
+(`OMS Reference` [p1062])
+
+- Intensive care whenever possible; periodic vital signs.
+- Continuous **ECG** and **pulse oximetry**.
+- Blood pressure and heart rate should stay stable; tachypnea, worsening hypotension and tachycardia mean inadequately treated shock.
+- **Urine output above 40 mL/hour**.
+- Arterial blood gases, pH and electrolytes.
+- **Central venous pressure**.
+- Moderate and severe shock: right heart catheterization with a balloon-tipped, flow-directed **Swan-Ganz catheter** (pulmonary capillary wedge pressure, cardiac output, response to therapy).
+
+
+#### 8. Treatment
+
+(`OMS Reference` [p1062])
+
+**Mainstay:** fluid replacement and restoration of tissue perfusion, promptly.
+
+- **Position:** legs raised, body supine (increases venous return and cardiac index).
+- Keep the patient warm.
+
+**Fluids**
+
+1. Massive hemorrhage: type-specified matched blood is preferred.
+2. Uncrossed **O-negative** blood only for life-threatening loss that other fluids cannot replace.
+3. Initial resuscitation with **crystalloids** (normal saline, Ringer's lactate); several liters may be needed.
+4. Then **colloids** (albumin, starch solution), which restore intravascular volume more effectively.
+5. **Warm all fluids**: hypothermia worsens acid-base disorders and myocardial function.
+
+- Titrate to blood pressure, pulse pressure and heart rate, with central venous pressure and urine output.
+- **Treat hypotension with fluids, not vasopressors.** Exceptions: cardiogenic shock, severe hypotension unresponsive to fluids, and cardiac arrest.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the vicious cycle of hypovolemic shock and the three grades by percentage blood loss. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Grades of hemorrhagic shock
+
+| Feature | Mild | Moderate | Severe |
+| --- | --- | --- | --- |
+| Loss | Under 20% | 20-40% | Over 40% |
+| Blood pressure | Postural hypotension | Supine hypotension | Supine hypotension, always |
+| Mind | Feels cold | Thirst | Agitation, confusion |
+| Urine | Concentrated | Oliguria or anuria | Not stated |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the vicious cycle of hypovolemic shock and the three grades by percentage blood loss.
+
+
+### High-Yield Viva Voce Pearls
+- Define shock. (Answer: A pathophysiologic condition recognized as inadequate perfusion)
+- Four types? (Answer: Hypovolemic, cardiogenic, septic, neurogenic)
+- Commonest type in maxillofacial trauma? (Answer: Hypovolemic)
+- Loss causing no significant effect? (Answer: 10-15%)
+- Rapid loss causing shock? (Answer: 30-40%)
+- Are hemoglobin values reliable in acute loss? (Answer: No)
+- Loss in mild shock? (Answer: Less than 20%)
+- Loss in severe shock? (Answer: More than 40%)
+- Target urine output? (Answer: More than 40 mL per hour)
+- Catheter for wedge pressure? (Answer: Swan-Ganz)
+- Preferred position? (Answer: Supine with legs raised)
+- Initial fluids? (Answer: Crystalloids: normal saline or Ringer's lactate)
+- Emergency uncrossed blood? (Answer: Group O negative)
+- First treatment of hypovolemic hypotension? (Answer: Fluids, not vasopressors)
+
+
+---
+
+<a id='emerg_ch50_shock_other'></a>
+## Cardiogenic, Septic and Neurogenic Shock (Vasovagal Syncope)
+**Category:** Medical Emergencies | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- Cardiogenic shock: wedge pressure above 18 mm Hg, cardiac index below 2.0, mean arterial pressure below 60 mm Hg (OMS Reference, p1062).
+- Dopamine 5-10 microgram/kg/min is the vasopressor of first choice in cardiogenic shock (p1062).
+- Septic shock: systolic below 90 or mean below 60 mm Hg, altered mental status, organ failure, lactate above 2 mEq/L (p1063).
+- Neurogenic shock is loss of vasomotor tone without blood loss; vasovagal syncope is the dental clinic example (p1063).
+- In syncope, placing the patient supine is the first and most important step (p1063).
+
+> [!TIP]
+> **Clinical Pearl:** In the dental chair, the fainting patient needs gravity before drugs: lay them flat first.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the features and management of septic shock.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Cardiogenic shock.
+2. **[Predicted]** Neurogenic shock.
+3. **[Predicted]** Vasovagal syncope.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which vasopressor is first choice?
+2. **[Predicted]** What is the lactate cut-off in septic shock?
+3. **[Predicted]** What is the first step in syncope?
+
+
+#### 2. Cardiogenic Shock
+
+(`OMS Reference` [p1062])
+
+> "Cardiogenic shock occurs as a result of inadequate cardiac output, impaired oxygen delivery, and reduced tissue perfusion, caused by loss of effective contractile function of myocardium (acute myocardial infarction, hemodynamically significant brady- or tachyarrhythmias, cardiomyopathy) or from mechanical processes, reducing adequate forward output (acute valvular regurgitation, acute ventricular septal defect, critical aortic stenosis)."
+
+**Causes**
+
+- Loss of effective myocardial contraction: acute myocardial infarction, significant brady or tachyarrhythmias, cardiomyopathy.
+- Mechanical: acute valvular regurgitation, acute ventricular septal defect, critical aortic stenosis.
+
+| Parameter | Value |
+|---|---|
+| Pulmonary artery wedge pressure | Raised, more than 18 mm Hg |
+| Cardiac index | Less than 2.0 L/min/m2 |
+| Peripheral vascular resistance | Increased |
+| Mean arterial pressure | Less than 60 mm Hg |
+
+**Treatment**
+
+1. Identify the cause.
+2. Maintain blood pressure, cardiac output and perfusion with **volume expansion and inotropes**.
+3. **Dopamine** is the vasopressor of first choice: in normal saline or 5% dextrose at **5-10 microgram/kg/min**.
+4. Norepinephrine and dobutamine can also be used.
+
+
+#### 3. Septic Shock: Definition and Pathophysiology
+
+(`OMS Reference` [p1062-p1063])
+
+> "Septic shock describes the clinical syndrome corresponding to acute circulatory failure resulting from serious infection."
+
+- Mostly provoked by **Gram-negative bacteria**; also fungi, viruses, parasites.
+- Arterial hypotension (**systolic below 90 mm Hg or mean below 60 mm Hg**) with altered mental status, changes in organ perfusion, signs of organ failure, reduced urine output and **raised blood lactate (above 2 mEq/L)**.
+- Higher hospital mortality than other types.
+- Complex interplay of endotoxins and pro and anti-inflammatory mediators (tumor necrosis factor alpha, interleukins, prostaglandins), tissue hypoxia and immune response.
+- Commonest cause of death: **sepsis-induced multiorgan failure** (acute respiratory distress syndrome, renal failure, disseminated intravascular coagulopathy).
+- Oxygen demand rises (cellular activation, hormonal stress, hyperthermia) while oxygen extraction and transport are altered.
+
+
+#### 4. Septic Shock: Management
+
+(`OMS Reference` [p1063])
+
+**Four principles**
+
+1. Early and effective volume replacement.
+2. Restoration of tissue perfusion.
+3. Adequate oxygen supply to cells.
+4. Control of infection with antibiotics and control of the source.
+
+**Targets**
+
+- Systolic **90-100 mm Hg** or mean **70-75 mm Hg**.
+- Arterial oxygen saturation above **95%**, so PaO2 above **60 mm Hg**.
+- Hematocrit above **30%**.
+
+**Drugs**
+
+- Minor cases: fluids alone may suffice; most need a vasopressor.
+- **Dopamine** (usually first choice: preserves renal and mesenteric flow) or noradrenaline.
+- If hypotension persists on dopamine **20-25 microgram/kg/min**, add noradrenaline.
+- **Dobutamine** for myocardial depression: raises cardiac output without changing arterial pressure, so vascular resistance falls and oxygen delivery is restored.
+
+**Extra (not from the source):** current Surviving Sepsis guidance recommends noradrenaline, not dopamine, as the first-line vasopressor in septic shock.
+
+
+#### 5. Neurogenic Shock and Vasovagal Syncope
+
+(`OMS Reference` [p1063])
+
+> "Occasionally shock results without any loss of blood volume whatsoever. Instead, the vascular capacity increases so much that even the normal amount of blood becomes incapable of adequately filling the circulatory system."
+
+- A major cause is loss of vasomotor tone with massive venous dilatation.
+
+**Vasovagal syncope (emotional fainting)**
+
+- Commonest in dental clinics.
+- Parasympathetic excitation of nerves to the heart and vasodilator nerves to skeletal muscle: heart slows, arterial pressure falls.
+- Cerebral blood flow falls below a critical level and the patient falls; consciousness returns almost immediately.
+
+| Stage | Signs and symptoms |
+|---|---|
+| Early | Pale or ashen gray skin, heavy perspiration, nausea, tachycardia, warmth in neck or face |
+| Late | Cold hands and feet, hypotension, bradycardia, dizziness, visual disturbance, pupillary dilation, hyperpnea, loss of consciousness |
+
+**Management:** placing the patient **supine** is the first and most important step; it increases blood flow from the periphery to the brain. The episode is then very brief.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a comparison chart of the four types of shock with the fault and first treatment of each. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Types of shock
+
+| Type | Primary fault | Key treatment |
+| --- | --- | --- |
+| Hypovolemic | Low intravascular volume | Fluids and blood |
+| Cardiogenic | Pump failure | Volume and inotropes, dopamine |
+| Septic | Infection with vasodilatation and organ failure | Fluids, vasopressor, antibiotics, source control |
+| Neurogenic | Loss of vasomotor tone | Supine position |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a comparison chart of the four types of shock with the fault and first treatment of each.
+
+
+### High-Yield Viva Voce Pearls
+- Wedge pressure in cardiogenic shock? (Answer: More than 18 mm Hg)
+- Cardiac index in cardiogenic shock? (Answer: Less than 2.0 L/min/m2)
+- Dose of dopamine in cardiogenic shock? (Answer: 5-10 microgram/kg/min)
+- Commonest organisms in septic shock? (Answer: Gram-negative bacteria)
+- Blood pressure defining septic shock? (Answer: Systolic below 90 or mean below 60 mm Hg)
+- Lactate cut-off? (Answer: Above 2 mEq/L)
+- Commonest cause of death in septic shock? (Answer: Multiorgan failure)
+- Target mean arterial pressure? (Answer: 70-75 mm Hg)
+- Target hematocrit? (Answer: Above 30%)
+- When is noradrenaline added? (Answer: Hypotension despite dopamine 20-25 microgram/kg/min)
+- What is neurogenic shock? (Answer: Shock from increased vascular capacity without volume loss)
+- Nervous mechanism of fainting? (Answer: Parasympathetic excitation and vasodilatation)
+- First step in syncope? (Answer: Place the patient supine)
+
+
+---
+
 <a id='chap_rapid_revision_cheat_sheet'></a>
 ## Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications
 **Category:** Rapid Revision & Cheat Sheet | **Standard:** Rapid Revision Master Cheat Sheet | **Reading Time:** 15 min read
@@ -40271,6 +42110,7 @@ Draw in exam: the three Spiekermann bone defects around an implant. View the int
 - Oral cancer (Ch 48): 92% squamous cell; margin 1 cm; levels I-III at risk; fibula for mandible; high risk gets cisplatin chemoradiotherapy (OMS Reference, p1001-p1016).
 - Premalignancy (Ch 47): erythroplakia up to 50%, speckled leukoplakia 20%, OSMF 7-13%, leukoplakia 3-6%, lichen planus 0.4%; high risk floor of mouth, tongue, lip (OMS Reference, p987-p999).
 - Implants (Ch 49): 47 degrees for 1 minute kills bone; torque 45 Ncm; second stage 3 months mandible, 6 months maxilla (OMS Reference, p1019-p1045).
+- Hemorrhage and shock (Ch 50): press 5 minutes; platelets above 80,000-100,000 for minor surgery; simple extraction with INR below 3.5; urine output above 40 mL/h in shock (OMS Reference, p1049-p1063).
 
 > [!TIP]
 > **Clinical Pearl:** Keep three number sets sharp: the nerve resting potential (-70 to -90 mV), the dose limits (4.4 or 7.0 mg/kg lignocaine; 0.2 or 0.04 mg epinephrine) and the injection depths (PSA 16 mm, Gow-Gates 25 mm, Vazirani-Akinosi 25-30 mm).
@@ -40886,6 +42726,21 @@ Draw in exam: the three Spiekermann bone defects around an implant. View the int
 | Second stage | **3 months** mandible, **6 months** maxilla `[p1038]` |
 | Spiekermann | I horizontal, II bowl, III funnel `[p1044]` |
 | Recall | Every **4 months**; films **12-18 months** `[p1045]` |
+
+
+#### Hemorrhage and Shock (Ch 50): Numbers and Names
+
+| Item | Exact Value / Fact (`OMS Reference`) |
+|---|---|
+| Intermediate and secondary bleeding | Within **8 hours**; after **24 hours** to several days `[p1049]` |
+| Platelet count | **150,000-450,000**; spontaneous bleeding below **20,000** `[p1052]` |
+| PT and PTT | **12-14 s**; under **45 s** `[p1052]` |
+| Factor VIII dose | (desired - initial %) x kg / 2 `[p1058]` |
+| Tranexamic acid | **5%** mouthwash; **10 mg/kg** IV `[p1058]` |
+| Desmopressin | **0.3 microgram/kg** over 30 minutes `[p1059]` |
+| INR | Normal **1.0**; 2.0-3.0; mechanical valve 3.0-4.5 `[p1060]` |
+| Shock grades | Under 20%, 20-40%, over 40% `[p1062]` |
+| Dopamine | **5-10 microgram/kg/min** in cardiogenic shock `[p1062]` |
 
 
 ### High-Yield Viva Voce Pearls

@@ -691,3 +691,10 @@ _sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)
 from content.impl_extras import IMPL_SCHEMATICS, IMPL_FLASHCARDS
 _SCHEMATICS.update(IMPL_SCHEMATICS)
 FLASHCARDS.update(IMPL_FLASHCARDS)
+
+# --- Section 17: Medical Emergencies (content/emerg_extras.py) ---
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from content.emerg_extras import EMERG_SCHEMATICS, EMERG_FLASHCARDS
+_SCHEMATICS.update(EMERG_SCHEMATICS)
+FLASHCARDS.update(EMERG_FLASHCARDS)
