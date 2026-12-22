@@ -469,4 +469,224 @@ TMJ_CHEAT_SECTIONS["ch23"] = {
 | Frey's syndrome | Starch iodine test; radiation **50 Gy** `[p393]` |""",
 }
 
+# ================================================================ Chapter 24
+def _svg_cycle():
+    body = _title("Vicious cycle of MPDS (OMS Reference p395)")
+    body += _b(222, 28, 196, 46, ["Stress, habits, occlusal", "fault or trauma"], _SLT, 9.5)
+    body += _b(428, 88, 196, 46, ["Muscle hyperactivity", "and spasm"], _AMB, 9.5)
+    body += _b(428, 164, 196, 46, ["Fatigue: lactic acid,", "PGs, bradykinin, histamine"], _RED, 9.5)
+    body += _b(222, 220, 196, 46, ["Lowered pain threshold", "constant dull pain"], _RED, 9.5)
+    body += _b(16, 164, 196, 46, ["Referred pain from", "trigger points"], _BLU, 9.5)
+    body += _b(16, 88, 196, 46, ["Guarding, restricted", "opening, more spasm"], _GRN, 9.5)
+    body += _line(418, 60, 500, 88) + _line(526, 134, 526, 164) + _line(470, 210, 418, 234)
+    body += _line(222, 234, 160, 210) + _line(114, 164, 114, 134) + _line(212, 110, 426, 110)
+    return _svg(640, 278, body, 640)
+
+
+def _rom(y, label, value, width, color):
+    out = _lab(20, y + 12, label, bold=True)
+    out += _p(f"M200,{y} L{200+width},{y} L{200+width},{y+16} L200,{y+16} Z", color)
+    out += _lab(208 + width, y + 12, value)
+    return out
+
+
+def _svg_range():
+    body = _title("Mandibular range of motion and opening path (OMS Reference p397)")
+    body += _rom(32, "Vertical opening", "40-50 mm", 250, "#fde68a")
+    body += _rom(58, "Protrusion", "10 mm", 55, "#bfdbfe")
+    body += _rom(84, "Lateral excursion", "about 10 mm each side", 55, "#bbf7d0")
+    for x, title, path, note in (
+        (30, "Straight", "M105,132 L105,224", "normal"),
+        (240, "Early deviation", "M315,132 C360,140 364,190 366,224", "lateral pterygoid spasm"),
+        (450, "Gradual deviation", "M525,132 C526,170 548,205 566,224", "muscle imbalance"),
+    ):
+        body += _line(x + 75, 130, x + 75, 228, False, "#94a3b8", True)
+        body += _p(path, stroke=_CUT, width=2.4)
+        body += _lab(x + 75, 246, title, "middle", bold=True)
+        body += _lab(x + 75, 259, note, "middle", size=8.5)
+    return _svg(640, 270, body, 640)
+
+
+def _svg_imaging():
+    return _flow("What each investigation shows (OMS Reference p399-p401)", [
+        ("Panoramic", "screens both joints, surfaces and spaces"),
+        ("Tomogram", "no superimposition, clear detail"),
+        ("Transcranial", "open and closed, condylar movement"),
+        ("Arthrography", "disk shape and position, invasive"),
+        ("CT", "best for bone"),
+        ("MRI", "soft tissue disk, no ionizing radiation"),
+        ("Bone scintigram", "99Tc, image at 3 hours"),
+        ("SPECT", "hot spots, very sensitive"),
+        ("Psychiatric review", "stress, depression, habits")])
+
+
+def _disc(x, y, label, note, dx, dy):
+    out = _p(f"M{x},{y} C{x+30},{y+4} {x+36},{y+46} {x+56},{y+46} C{x+78},{y+46} {x+92},{y} {x+122},{y} C{x+146},{y+2} {x+152},{y+18} {x+156},{y+28} L{x+156},{y-16} L{x},{y-16} Z", _BONE)
+    out += _c(x + 108, y + 40, 17, _BONE)
+    out += _p(f"M{x+108+dx-20},{y+22+dy} C{x+108+dx-12},{y+4+dy} {x+108+dx+12},{y+4+dy} {x+108+dx+20},{y+22+dy} C{x+108+dx+8},{y+12+dy} {x+108+dx-8},{y+12+dy} {x+108+dx-20},{y+22+dy} Z", _DISK)
+    out += _lab(x + 78, y + 90, label, "middle", bold=True)
+    out += _lab(x + 78, y + 103, note, "middle", size=8.5)
+    return out
+
+
+def _svg_derangement():
+    body = _title("Disk and condyle in internal derangement (OMS Reference p401-p403)")
+    body += _disc(20, 56, "Normal", "disk stays over condyle", 0, 6)
+    body += _disc(240, 56, "With reduction", "disk forward; click on and click off", -30, 14)
+    body += _disc(460, 56, "Without reduction", "closed lock, opening limited", -42, 24)
+    body += _lab(320, 184, "Closed lock: deviation to the painful side; contralateral excursion under 8 mm", "middle")
+    return _svg(640, 196, body, 640)
+
+
+def _svg_ladder():
+    return _flow("Treatment ladder for MPDS (OMS Reference p403-p413)", [
+        ("1 Counselling", "reassure, soft diet, habit control"),
+        ("2 Drugs", "NSAIDs 14-21 days, short relaxant"),
+        ("3 Physiotherapy", "heat, cold, ultrasound, TENS, exercise"),
+        ("4 Stress control", "biofeedback, relaxation"),
+        ("5 Splint", "stabilization 12-18 h a day"),
+        ("6 Injections", "trigger point, ATN block, intra-articular"),
+        ("7 Arthrocentesis", "Ringer lactate, up to 200 mL"),
+        ("8 Arthroscopy", "lysis, lavage, surgery"),
+        ("9 Open surgery", "only after all else fails")])
+
+
+def _svg_arthrocentesis():
+    body = _title("Arthrocentesis of the upper joint space (OMS Reference p407)")
+    body += _p("M160,50 C220,56 230,150 280,150 C330,150 350,62 420,62 C462,64 474,86 480,102 L480,34 L160,34 Z", _BONE)
+    body += _c(398, 140, 34, _BONE)
+    body += _p("M356,118 C372,80 424,80 440,118 C420,100 376,100 356,118 Z", _DISK)
+    body += _line(500, 122, 460, 105, True, "#0369a1")
+    body += _line(300, 120, 230, 153, True, "#b45309")
+    body += _p("M560,148 L424,90", stroke="#0369a1", width=3)
+    body += _p("M376,84 L180,176", stroke="#b45309", width=3)
+    body += _lab(566, 160, "needle 1, fossa mark", "middle", "#0369a1", bold=True)
+    body += _lab(566, 173, "Ringer lactate in", "middle", "#0369a1")
+    body += _lab(150, 192, "needle 2, eminence mark", "middle", "#b45309", bold=True)
+    body += _lab(150, 205, "free outflow", "middle", "#b45309")
+    body += _lab(320, 230, "19 or 18 G needles; up to 200 mL; then 1 mL hydrocortisone", "middle")
+    return _svg(640, 242, body, 640)
+
+
+def _svg_puncture():
+    body = _title("Arthroscopy puncture points (OMS Reference p410)")
+    body += _p("M120,50 C60,56 56,176 100,208 C120,224 146,212 144,192 C142,170 166,160 170,130 C178,76 158,46 120,50 Z", "#fde8e8")
+    body += _p("M156,118 C140,112 134,132 148,142 C162,146 170,132 156,118 Z", "#e2e8f0")
+    body += _line(150, 128, 560, 106, False, _INK, True)
+    body += _c(560, 106, 6, "#1e293b")
+    body += _c(250, 138, 7, "#fca5a5", _CUT) + _c(350, 168, 7, "#fca5a5", _CUT)
+    body += _lab(150, 108, "mid-tragus", "middle")
+    body += _lab(560, 90, "lateral canthus", "middle")
+    body += _line(264, 150, 326, 196, False, _CUT)
+    body += _lab(330, 202, "Point 1: 10 mm anterior, 2 mm below the line (fossa)")
+    body += _line(358, 162, 392, 148, False, _CUT)
+    body += _lab(396, 146, "Point 2: 20 mm anterior, 10 mm below (eminence)")
+    body += _lab(320, 236, "Check the superficial temporal pulse; trocar 10 degrees anterosuperiorly", "middle")
+    return _svg(640, 248, body, 640)
+
+
+_add("tmj_ch24_mpds_definition_etiology", _svg_cycle(),
+     [("Define MPDS.", "Unilateral pain referred from trigger points to head and neck muscles (OMS Reference [p394])."),
+      ("Laskin's theory?", "Psychophysiologic, 1969 (OMS Reference [p394])."),
+      ("Sex ratio?", "Female to male 3 to 1 (OMS Reference [p394])."),
+      ("Jump sign?", "Seen on palpating a trigger point (OMS Reference [p395]).")],
+     "Etiology Explorer",
+     [("Psychologic", "Central", "Stress and habits", "Hyperfunction and fatigue (p395)."),
+      ("Occlusal", "Peripheral", "Inherent, acquired, iatrogenic", "Microtrauma and spasm (p395)."),
+      ("Intrinsic joint", "Recent group", "Disk and capsule", "Disorder within the joint (p395)."),
+      ("Trigger point", "Feature", "Zone of reference", "Positive jump sign (p395).")])
+
+_add("tmj_ch24_symptoms_history_examination", _svg_range(),
+     [("Normal opening?", "40 to 50 mm (OMS Reference [p397])."),
+      ("Early deviation means?", "Lateral pterygoid spasm (OMS Reference [p397])."),
+      ("Palpation duration?", "1 to 2 minutes (OMS Reference [p398])."),
+      ("Three history components?", "Physical, psychologic, dental (OMS Reference [p396]).")],
+     "Examination Explorer",
+     [("Articular", "Joint", "Range, palpation, click", "Index finger laterally and via meatus (p396-p397)."),
+      ("Muscular", "Palpation", "Trigger points", "Resistance and biting tests (p398)."),
+      ("Dental", "Occlusion", "Open bite, wear, missing teeth", "Gross discrepancies (p398)."),
+      ("Cervical", "Posture", "Neck and hyoid", "Related to TMJ function (p399).")])
+
+_add("tmj_ch24_imaging_psychological_evaluation", _svg_imaging(),
+     [("Best for the disk?", "MRI or arthrography (OMS Reference [p400])."),
+      ("Best for bone?", "CT (OMS Reference [p400])."),
+      ("Scan isotope?", "99Tc (OMS Reference [p400])."),
+      ("Arthrography contrast volume?", "0.3 to 0.6 mL (OMS Reference [p400]).")],
+     "Imaging Explorer",
+     [("Panoramic", "Screening", "Both joints", "Surfaces and spaces (p399-p400)."),
+      ("Transcranial", "Function", "Open and closed", "Internal pathology (p400)."),
+      ("Arthrography", "Invasive", "Disk", "Contrast then air (p400)."),
+      ("CT and MRI", "Noninvasive", "Bone and disk", "Detailed images (p400)."),
+      ("Scintigraphy", "Nuclear", "Active bone", "Early detection (p400-p401).")])
+
+_add("tmj_ch24_internal_derangement", _svg_derangement(),
+     [("Define internal derangement.", "Abnormal disk relation to condyle, fossa and eminence (OMS Reference [p401])."),
+      ("Commonest direction?", "Anteromedial (OMS Reference [p402])."),
+      ("Closed lock deviation?", "To the painful side (OMS Reference [p402])."),
+      ("Contralateral excursion in closed lock?", "Under 8 mm (OMS Reference [p402]).")],
+     "Disk Displacement Explorer",
+     [("With reduction", "Click", "Reciprocal", "Disk slips on and off the condyle (p402)."),
+      ("Without reduction", "Closed lock", "No click", "Limited opening, perforation risk (p402)."),
+      ("Adhesions", "Structural", "Surfaces", "Structural incompatibility (p402)."),
+      ("Systemic", "Disease", "Osteo, rheumatoid, infective", "Cause derangement (p403).")])
+
+_add("tmj_ch24_management_medical_physiotherapy", _svg_ladder(),
+     [("First step?", "Counselling and reassurance (OMS Reference [p403])."),
+      ("NSAID duration?", "14 to 21 days (OMS Reference [p404])."),
+      ("Block depth and volume?", "1 cm, 1.5 mL (OMS Reference [p403])."),
+      ("Ultrasound dose?", "0.7 to 1.0 W per sq cm for 10 minutes (OMS Reference [p404]).")],
+     "Treatment Explorer",
+     [("Drugs", "Medical", "NSAID, relaxant, antidepressant", "Short courses (p404)."),
+      ("Heat", "Physical", "15-20 min x 4", "Relaxes muscle (p404)."),
+      ("Cold", "Physical", "20 min x 4", "Counter-irritation (p404)."),
+      ("Biofeedback", "Stress", "Audio and visual", "Teaches relaxation (p404).")])
+
+_add("tmj_ch24_injections_splints_arthrocentesis", _svg_arthrocentesis(),
+     [("Intra-articular frequency?", "Once a month, selectively (OMS Reference [p404])."),
+      ("Stabilization splint wear?", "12 to 18 hours (OMS Reference [p405])."),
+      ("Lavage fluid?", "Ringer lactate (OMS Reference [p407])."),
+      ("Success of arthrocentesis?", "80% improve (OMS Reference [p408]).")],
+     "Procedure Explorer",
+     [("Intra-articular injection", "Steroid", "25 G, 2-3 cm", "Upper then lower cavity (p404-p405)."),
+      ("Stabilization splint", "Long term", "4-6 months", "Unloads retrodiscal area (p405-p406)."),
+      ("Relaxation splint", "Short term", "Up to 4 weeks", "Anterior platform (p406)."),
+      ("Arthrocentesis", "Lavage", "Two needles", "Washes out mediators (p407-p408).")])
+
+_add("tmj_ch24_arthroscopy_surgical_treatment", _svg_puncture(),
+     [("Who popularised arthroscopy?", "Ohnishi 1975 (OMS Reference [p408])."),
+      ("First puncture?", "10 mm anterior, 2 mm below (OMS Reference [p410])."),
+      ("Second puncture?", "20 mm anterior, 10 mm below (OMS Reference [p410])."),
+      ("Surgery first introduced by?", "Humphrey 1956 (OMS Reference [p412]).")],
+     "Arthroscopy and Surgery Explorer",
+     [("Single puncture", "Diagnostic", "One cannula", "Examination and lavage (p410-p411)."),
+      ("Double puncture", "Therapeutic", "Two entries", "Lysis, shaving, suturing (p411)."),
+      ("Condylar shave", "Open", "Few millimetres", "Recontour surface (p413)."),
+      ("Disk surgery", "Open", "Graft or alloplast", "Alloplasts may fragment (p413).")])
+
+TMJ_COMPARISONS.extend([
+    {"id": "comp_mpds_vs_internal_derangement", "title": "MPDS versus Internal Derangement",
+     "table": [["Source", "Muscles, trigger points", "Disk and condyle relation"], ["Sign", "Muscle tenderness, referred pain", "Click or closed lock"]]},
+    {"id": "comp_disk_with_vs_without_reduction", "title": "Disk Displacement With versus Without Reduction",
+     "table": [["Click", "Reciprocal", "Lost"], ["Opening", "Possible", "Limited"]]},
+])
+
+TMJ_CHEAT_KEY_POINTS.append(
+    "MPDS (Ch 24): 3:1 female, 15-40 years; trigger points and jump sign; opening 40-50 mm, protrusion and lateral 10 mm; no adrenaline in muscle injections; NSAIDs 14-21 days; stabilization splint 12-18 h; arthrocentesis with Ringer lactate to 200 mL; arthroscopy points 10/2 and 20/10 mm (OMS Reference, p394-p413).")
+
+TMJ_CHEAT_SECTIONS["ch24"] = {
+    "title": "MPDS and Internal Derangement (Ch 24): Numbers and Names",
+    "content": """| Item | Exact Value / Fact (`OMS Reference`) |
+|---|---|
+| History | Costen **1934**, Schwartz **1956**, Laskin **1969** `[p394]` |
+| Epidemiology | **30%**, female:male **3:1**, **15-40** years `[p394]` |
+| Range of motion | Opening **40-50 mm**; protrusion and lateral **10 mm** `[p397]` |
+| Auriculotemporal block | **27/26 G**, **1 cm**, **1.5 mL** `[p403]` |
+| NSAIDs | **14-21 days** `[p404]` |
+| Ultrasound | **0.7-1.0 W/cm2**, **10 min**, alternate days `[p404]` |
+| Splints | Stabilization **12-18 h**, **4-6 months**; relaxation up to **4 weeks** `[p405-p406]` |
+| Arthrocentesis | Up to **200 mL**; **80%** improve `[p407-p408]` |
+| Arthroscopy | Ohnishi **1975**, **1.7 mm**; points **10/2 mm** and **20/10 mm** `[p408, p410]` |
+| Open surgery | Humphrey **1956**; success **70-80%** `[p412-p413]` |""",
+}
+
 # == end of chapter entries ==

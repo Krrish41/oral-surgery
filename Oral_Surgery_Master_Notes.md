@@ -37,124 +37,131 @@
 32. [Management of TMJ Ankylosis: Condylectomy, Gap Arthroplasty and Interpositional Arthroplasty](#tmj_ch23_condylectomy_gap_interpositional_arthroplasty) - *Temporomandibular Joint*
 33. [Kaban's Protocol, Temporalis Myofascial Flap and Costochondral Graft Reconstruction](#tmj_ch23_kaban_protocol_temporalis_costochondral) - *Temporomandibular Joint*
 34. [Complications of Ankylosis Surgery, Frey's Syndrome and Reankylosis](#tmj_ch23_complications_frey_syndrome_recurrence) - *Temporomandibular Joint*
-35. [General Care of the Injured Patient and Basic Principles: Priorities, Bleeding Control and Circulation](#trauma_ch29_general_care_principles_abc) - *Maxillofacial Trauma*
-36. [Airway Maintenance in Maxillofacial Trauma: Causes of Obstruction, Nonsurgical Measures and Tracheostomy](#trauma_ch29_airway_maintenance_tracheostomy) - *Maxillofacial Trauma*
-37. [Soft Tissue Injuries of the Face: Wound Management, Types of Wounds, Gunshot Injuries and Supportive Therapy](#trauma_ch29_soft_tissue_injuries_wound_management) - *Maxillofacial Trauma*
-38. [Maxillofacial Skeletal Injuries: Etiology, Preliminary Examination and History Taking](#trauma_ch30_etiology_preliminary_examination_history) - *Maxillofacial Trauma*
-39. [Local Clinical Examination of Maxillofacial Injuries: Extraoral, Intraoral, CSF Leak and Radiological Examination](#trauma_ch30_clinical_examination_radiology) - *Maxillofacial Trauma*
-40. [Fractures of the Jaw Bones: Signs and Symptoms, Principles of Treatment, Reduction (Closed and Open) and Immobilization](#trauma_ch30_fracture_signs_principles_of_treatment) - *Maxillofacial Trauma*
-41. [Intermaxillary Fixation: Dental Wiring Techniques (Essig, Gilmer, Risdon, Ivy, Stout) and Erich Arch Bars](#trauma_ch30_dental_wiring_arch_bars) - *Maxillofacial Trauma*
-42. [Splints for Jaw Fractures: Lateral Compression Splint, Gunning Splint, Peralveolar and Circumferential Wiring, Cast Metal Splint](#trauma_ch30_splints_peralveolar_circumferential_wiring) - *Maxillofacial Trauma*
-43. [Methods of Fixation: External Fixation (Head Cap, Halo), Internal Suspension, Transosseous Wiring, Antral Pack and Balloon](#trauma_ch30_methods_of_fixation_external_internal_suspension) - *Maxillofacial Trauma*
-44. [Bone Plate Osteosynthesis: Compression (AO) Plates, Champy Miniplates, Ideal Osteosynthesis Lines and Complications](#trauma_ch30_bone_plate_osteosynthesis_miniplates) - *Maxillofacial Trauma*
-45. [Applied and Surgical Anatomy of the Middle Third of the Face: Boundaries, Pillars, Nerves, Vessels and Orbit](#trauma_ch31_midface_applied_surgical_anatomy) - *Maxillofacial Trauma*
-46. [Classification of Midfacial Fractures: LeFort, Erich, Rowe and Williams, Marciani Modification and Dentoalveolar Fractures](#trauma_ch31_classification_of_midface_fractures) - *Maxillofacial Trauma*
-47. [LeFort I, II and III Fractures and Midline Separation of the Maxilla: Fracture Lines and Clinical Signs](#trauma_ch31_lefort_fractures_signs) - *Maxillofacial Trauma*
-48. [Fractures of the Zygomatic Complex: Applied Anatomy, Displacement, Classifications (Rowe, Manson, Zing, Ogata) and Signs](#trauma_ch31_zygomatic_complex_fractures) - *Maxillofacial Trauma*
-49. [Diplopia in Midface and Zygomatic Fractures: Types, Causes, Ocular Level, Forced Duction Test and Hess Chart](#trauma_ch31_diplopia_forced_duction_hess) - *Maxillofacial Trauma*
-50. [Enophthalmos, Blindness and Retrobulbar Hemorrhage in Midface Fractures](#trauma_ch31_enophthalmos_blindness_retrobulbar_hemorrhage) - *Maxillofacial Trauma*
-51. [Principles of Treatment of Midfacial Fractures and Methods of Reduction: Manual, Disimpaction Forceps and Elastic Traction](#trauma_ch32_principles_methods_of_reduction_midface) - *Maxillofacial Trauma*
-52. [Conservative and Open Treatment of Midface Fractures: Fixation by LeFort Type, Incisions and Manson's Energy Table](#trauma_ch32_conservative_open_treatment_midface) - *Maxillofacial Trauma*
-53. [Fracture of the Floor of the Orbit (Blow-out Fracture): Mechanism, Diagnosis and Treatment](#trauma_ch32_blowout_orbital_floor_fracture) - *Maxillofacial Trauma*
-54. [Treatment of Zygomatic Complex Fractures: Approaches (Gillies, Keen), Fixation Sites, Orbital Floor and Rim, Coronoid and Malunion](#trauma_ch32_zygomatic_fracture_treatment_approaches) - *Maxillofacial Trauma*
-55. [Fractures of the Nasal Bones: Types, Diagnosis, Closed Reduction (Walsham's and Asche's Forceps), Packing and Splints](#trauma_ch32_nasal_bone_fractures_treatment) - *Maxillofacial Trauma*
-56. [Applied Surgical Anatomy of the Mandible: Structure, Trajectories, Areas of Weakness, Blood Supply and Nerve Supply](#trauma_ch33_applied_anatomy_mandible) - *Maxillofacial Trauma*
-57. [Muscle Action and Displacement of Mandibular Fractures: Symphysis, Canine, Body and Edentulous Mandible](#trauma_ch33_muscle_action_displacement_mandibular_fractures) - *Maxillofacial Trauma*
-58. [Mandibular Fractures: Incidence, Etiology, Kruger's General Classification and Anatomical Classifications](#trauma_ch33_incidence_etiology_kruger_anatomical_classification) - *Maxillofacial Trauma*
-59. [Favorable and Unfavorable Fractures, Kazanjian and Converse Classification, AO (FLOSA) Classification and Grades of Severity](#trauma_ch33_favorability_kazanjian_ao_classification) - *Maxillofacial Trauma*
-60. [Mandibular Fractures in Children: Incidence, Conservative Therapy, Splints and Open Reduction](#trauma_ch34_mandibular_fractures_in_children) - *Maxillofacial Trauma*
-61. [Closed Reduction of Adult Mandibular Fractures and Indications for Open Reduction](#trauma_ch34_closed_reduction_and_open_reduction_indications) - *Maxillofacial Trauma*
-62. [Surgical Approaches to the Mandible: Intraoral Symphysis and Body Approaches and Risdon's Extraoral Incision](#trauma_ch34_surgical_approaches_to_the_mandible) - *Maxillofacial Trauma*
-63. [Transosseous Wiring: Upper Border and Lower Border Techniques and Detached Bone Fragments](#trauma_ch34_transosseous_wiring_upper_and_lower_border) - *Maxillofacial Trauma*
-64. [Teeth in the Line of Fracture: Old and Present Concepts, Management and Absolute Indications for Removal](#trauma_ch34_teeth_in_the_line_of_fracture) - *Maxillofacial Trauma*
-65. [Bone Plating in Mandibular Fractures: Noncompression Miniplate Osteosynthesis, Specifications, Technique and Complications](#trauma_ch34_bone_plating_miniplate_osteosynthesis) - *Maxillofacial Trauma*
-66. [Compression Plates (DCP and Eccentric DCP) and Reconstruction Plates in Mandibular Fractures](#trauma_ch34_compression_and_reconstruction_plates) - *Maxillofacial Trauma*
-67. [Mandibular Fractures with Multiple Facial Fractures and Fractures of the Edentulous Mandible](#trauma_ch34_multiple_facial_fractures_and_edentulous_mandible) - *Maxillofacial Trauma*
-68. [Complications of Mandibular Fracture Management: Early Complications, Malunion, Delayed Union and Nonunion](#trauma_ch34_complications_of_mandibular_fracture_management) - *Maxillofacial Trauma*
-69. [Incidence and Classification of Condylar Fractures: Unilateral or Bilateral, Rowe and Killey, MacLennan and Wassmund](#trauma_ch35_incidence_and_classification_of_condylar_fractures) - *Maxillofacial Trauma*
-70. [Comprehensive and Other Classifications of Condylar Fractures: Lindhal, Thoma, and Spiessel and Schroll](#trauma_ch35_lindhal_thoma_spiessel_classifications) - *Maxillofacial Trauma*
-71. [Etiology and Mechanism of Condylar Fractures](#trauma_ch35_etiology_and_mechanism_of_condylar_fractures) - *Maxillofacial Trauma*
-72. [Diagnostic Findings and Clinical Features of Condylar Fractures](#trauma_ch35_diagnostic_findings_of_condylar_fractures) - *Maxillofacial Trauma*
-73. [Nonsurgical Management of Condylar Fractures](#trauma_ch35_nonsurgical_management_of_condylar_fractures) - *Maxillofacial Trauma*
-74. [Surgical Correction of Condylar Fractures: Indications, Approaches and Fixation by Wiring or Miniplates](#trauma_ch35_surgical_correction_of_condylar_fractures) - *Maxillofacial Trauma*
-75. [Malunion (Dysarthrosis, Meta-arthrosis) and Pseudoarthrosis of the Mandibular Condyle](#trauma_ch35_malunion_dysarthrosis_meta_arthrosis_pseudoarthrosis) - *Maxillofacial Trauma*
-76. [Preprosthetic Surgery: Definition, Objectives, Ideal Denture Base, Examination and Treatment Planning](#prepros_ch36_definition_objectives_denture_base_examination) - *Preprosthetic Surgery*
-77. [Pathophysiology of Edentulous Bone Loss: Causes, Rate and Patterns of Residual Ridge Resorption](#prepros_ch36_edentulous_bone_loss_resorption_patterns) - *Preprosthetic Surgery*
-78. [Alveolectomy and Alveoloplasty: Simple, Intraseptal (Dean), Obwegeser Modification and Secondary](#prepros_ch36_alveolectomy_and_alveoloplasty) - *Preprosthetic Surgery*
-79. [Unfavorable Undercuts and Exostoses: Genial Tubercle, Mylohyoid Ridge, Palatal and Mandibular Tori](#prepros_ch36_genial_tubercle_mylohyoid_ridge_and_tori) - *Preprosthetic Surgery*
-80. [Maxillary Tuberosity Reduction and Soft Tissue Surgery: Flabby Ridge, Denture Hyperplasia, Epulis Fissurata, Papillary Hyperplasia](#prepros_ch36_tuberosity_reduction_and_soft_tissue_surgery) - *Preprosthetic Surgery*
-81. [Frenectomy: Maxillary Labial and Lingual Frenum (Ankyloglossia), Techniques and Complications](#prepros_ch36_frenectomy_labial_and_lingual) - *Preprosthetic Surgery*
-82. [Ridge Extension: Vestibuloplasty of the Labial and Buccal Vestibule (Submucosal, Pocket Inlay, Kazanjian, Godwin, Clark, Obwegeser)](#prepros_ch36_vestibuloplasty_labial_buccal_techniques) - *Preprosthetic Surgery*
-83. [Lingual Vestibuloplasty (Floor of Mouth Lowering): Trauner, Caldwell and Obwegeser Techniques](#prepros_ch36_lingual_vestibuloplasty_floor_of_mouth_lowering) - *Preprosthetic Surgery*
-84. [Ridge Augmentation: Aims, Materials, Superior and Inferior Border, Interpositional, Onlay, Visor and Pedicled Osteotomy](#prepros_ch36_ridge_augmentation_mandibular_and_maxillary) - *Preprosthetic Surgery*
-85. [Sinus Lift, Augmentation with Orthognathic Surgery and Posterior Maxillary Segmental Osteotomy](#prepros_ch36_sinus_lift_orthognathic_augmentation_pmso) - *Preprosthetic Surgery*
-86. [Distraction Osteogenesis for Preprosthetic Purpose and Piezosurgical Ridge Splitting](#prepros_ch36_distraction_osteogenesis_and_ridge_split) - *Preprosthetic Surgery*
-87. [Mental Nerve Transposition and Repositioning of the Inferior Alveolar Nerve](#prepros_ch36_mental_nerve_and_inferior_alveolar_nerve_repositioning) - *Preprosthetic Surgery*
-88. [Cysts of the Jaws and Soft Tissues: Definition, Classification and Cells of Origin](#cyst_ch37_definition_and_classification_of_cysts) - *Cysts and Tumors*
-89. [Cyst Initiation, Enlargement Theories, Bone Resorption and Regression](#cyst_ch37_initiation_enlargement_bone_resorption_regression) - *Cysts and Tumors*
-90. [Primordial Cyst: Clinical, Radiographic and Histological Features, Recurrence and Bramley's Management](#cyst_ch37_primordial_cyst) - *Cysts and Tumors*
-91. [Dentigerous (Follicular) Cyst: Features, Radiographic Types, Treatment and Prognosis](#cyst_ch37_dentigerous_cyst) - *Cysts and Tumors*
-92. [Lateral Periodontal, Botryoid, Glandular Odontogenic and Gingival Cysts (Adult and Newborn)](#cyst_ch37_lateral_periodontal_botryoid_glandular_gingival_cysts) - *Cysts and Tumors*
-93. [Calcifying Odontogenic Cyst (Gorlin's Cyst): Classification, Ghost Cells and Treatment](#cyst_ch37_calcifying_odontogenic_gorlin_cyst) - *Cysts and Tumors*
-94. [Radicular Cyst, Residual Cyst, Paradental Cyst and Multiple Cysts](#cyst_ch37_radicular_residual_paradental_and_multiple_cysts) - *Cysts and Tumors*
-95. [Nonodontogenic Developmental Cysts: Median Mandibular, Median Palatal, Globulomaxillary, Nasopalatine, Nasolabial and Median Lingual](#cyst_ch37_fissural_nasopalatine_nasolabial_cysts) - *Cysts and Tumors*
-96. [Pseudocysts: Solitary (Traumatic) Bone Cyst and Stafne's Idiopathic Bone Cavity](#cyst_ch37_solitary_bone_cyst_and_stafne_cavity) - *Cysts and Tumors*
-97. [Aneurysmal Bone Cyst: Features, Histology and Treatment Options Including Embolization](#cyst_ch37_aneurysmal_bone_cyst) - *Cysts and Tumors*
-98. [Cysts of the Maxillary Antrum, Mucocele and Ranula](#cyst_ch37_antral_cysts_mucocele_and_ranula) - *Cysts and Tumors*
-99. [Developmental Soft Tissue Cysts: Dermoid, Epidermoid, Branchial, Thyroglossal, Cystic Hygroma, Parasitic and Heterotopic](#cyst_ch37_dermoid_branchial_thyroglossal_hygroma_parasitic) - *Cysts and Tumors*
-100. [Diagnosis of Cysts of the Jaws: Clinical Features, Vitality Tests, Radiography, Aspiration, Biopsy and Assessment](#cyst_ch37_diagnosis_aspiration_biopsy_assessment) - *Cysts and Tumors*
-101. [Marsupialization (Decompression): Principle, Indications, Partsch I, Partsch II (Waldron) and Opening into Nose or Antrum](#cyst_ch37_marsupialization_partsch_and_modifications) - *Cysts and Tumors*
-102. [Enucleation of Cysts: Packing, Primary Closure (Intraoral and Extraoral), Reconstruction, Complications and Follow Up](#cyst_ch37_enucleation_complications_follow_up) - *Cysts and Tumors*
-103. [Benign Jaw Tumors: Definitions and Classifications (Odontogenic and Nonodontogenic)](#cyst_ch38_definitions_classification) - *Cysts and Tumors*
-104. [Clinical Evaluation of a Jaw Lesion: History, Examination, Imaging and Biopsy](#cyst_ch38_evaluation_biopsy) - *Cysts and Tumors*
-105. [Principles of Surgical Management of Jaw Tumors, Resection Terminology and Enucleation](#cyst_ch38_surgical_principles_enucleation) - *Cysts and Tumors*
-106. [Marginal (En Bloc) Resection and Peripheral Osteotomy: Intraoral and Extraoral](#cyst_ch38_marginal_resection_peripheral_osteotomy) - *Cysts and Tumors*
-107. [Segmental Resection of the Mandible: Intraoral and Extraoral Approach, Disarticulation and Midline Resection](#cyst_ch38_segmental_resection_disarticulation) - *Cysts and Tumors*
-108. [Maxillectomy for Jaw Tumors: Weber-Fergusson Access, Bone Cuts, Obturator and Modifications](#cyst_ch38_maxillectomy) - *Cysts and Tumors*
-109. [Reconstruction after Jaw Resection: Need, Timing, Immediate and Delayed](#cyst_ch38_reconstruction_after_resection) - *Cysts and Tumors*
-110. [Ameloblastoma: Definition, Origin, Classification, Clinical and Radiological Features](#cyst_ch38_ameloblastoma_clinical_radiology) - *Cysts and Tumors*
-111. [Ameloblastoma: Histopathology and Variants](#cyst_ch38_ameloblastoma_histology_variants) - *Cysts and Tumors*
-112. [Ameloblastoma: Management, Margins, Maxillary Guidelines and Recurrence](#cyst_ch38_ameloblastoma_management) - *Cysts and Tumors*
-113. [Calcifying Epithelial Odontogenic (Pindborg), Squamous and Clear Cell Odontogenic Tumors](#cyst_ch38_ceot_squamous_clear_cell) - *Cysts and Tumors*
-114. [Ameloblastic Fibroma, Fibro-odontoma, Fibrodentinoma and Adenomatoid Odontogenic Tumor](#cyst_ch38_mixed_tumors_aot) - *Cysts and Tumors*
-115. [Odontoma: Compound and Complex Composite Odontoma](#cyst_ch38_odontoma) - *Cysts and Tumors*
-116. [Odontogenic Fibroma, Odontogenic Myxoma and Benign Cementoblastoma](#cyst_ch38_odontogenic_fibroma_myxoma_cementoblastoma) - *Cysts and Tumors*
-117. [Ossifying Fibroma and Juvenile Aggressive Ossifying Fibroma](#cyst_ch38_ossifying_fibroma) - *Cysts and Tumors*
-118. [Osteoma, Gardner Syndrome, Benign Osteoblastoma and Osteochondroma](#cyst_ch38_osteoma_osteoblastoma_osteochondroma) - *Cysts and Tumors*
-119. [Fibro-osseous Lesions and Fibrous Dysplasia of the Jaws](#cyst_ch38_fibrous_dysplasia) - *Cysts and Tumors*
-120. [Cemento-osseous Dysplasias: Periapical, Focal and Florid](#cyst_ch38_cemento_osseous_dysplasias) - *Cysts and Tumors*
-121. [Giant Cell Lesions of the Jaws: Cherubism and Central Giant Cell Granuloma](#cyst_ch38_cherubism_giant_cell_granuloma) - *Cysts and Tumors*
-122. [Keratocystic Odontogenic Tumor: History, Definition, Etiology, Clinical and Radiological Features](#cyst_ch38_kcot_features) - *Cysts and Tumors*
-123. [KCOT: Histopathology, Malignant Change, Recurrence, Genetics and Aspiration](#cyst_ch38_kcot_histology_recurrence) - *Cysts and Tumors*
-124. [KCOT: Treatment Modalities, Bramley's Plan, Carnoy's Solution and Recurrence Data](#cyst_ch38_kcot_treatment) - *Cysts and Tumors*
-125. [Basal Cell Nevus (Gorlin) Syndrome and Future Trends in KCOT](#cyst_ch38_basal_cell_nevus_syndrome) - *Cysts and Tumors*
-126. [Etiology, Classification and Pathways of Odontogenic Infection: Abscess versus Cellulitis, Acute and Chronic Forms](#inf_ch42_etiology_classification_pathways_abscess_cellulitis) - *Orofacial Infections*
-127. [Microbiology of Odontogenic Infections and Antibiotic Therapy: Indications, Selection and Choice of Drug](#inf_ch42_microbiology_and_antibiotic_therapy_of_odontogenic_infection) - *Orofacial Infections*
-128. [Spread of Orofacial Infection: Routes, Lymph Nodes, Factors, Barriers and Anatomical Considerations](#inf_ch42_spread_of_orofacial_infection_lymph_nodes_barriers) - *Orofacial Infections*
-129. [Evaluation of the Patient with Orofacial Infection: History, Examination, Clinical Features and Imaging](#inf_ch42_evaluation_of_patient_with_orofacial_infection_imaging) - *Orofacial Infections*
-130. [Principles of Management of Acute Extensive Orofacial Infection: Airway, Admission, Drainage, Hilton's Method and Supportive Care](#inf_ch42_principles_of_management_incision_drainage_hiltons_method) - *Orofacial Infections*
-131. [Fascial Spaces of the Head and Neck: Organization of Cervical Fascia, Grodinsky and Holyoke Spaces and Classification of Spaces](#inf_ch42_fascial_spaces_cervical_fascia_classification) - *Orofacial Infections*
-132. [Primary Maxillary Spaces: Upper Lip, Canine Fossa, Palatal, Buccal and Infratemporal Space Infections](#inf_ch42_primary_maxillary_spaces_lip_canine_palatal_buccal_infratemporal) - *Orofacial Infections*
-133. [Primary Mandibular Spaces: Submental, Submandibular and Sublingual Space Infections](#inf_ch42_primary_mandibular_spaces_submental_submandibular_sublingual) - *Orofacial Infections*
-134. [Secondary Fascial Spaces: Temporal, Parotid, Masticatory and Submasseteric Space Infections](#inf_ch42_secondary_spaces_temporal_parotid_masticatory_submasseteric) - *Orofacial Infections*
-135. [Pterygomandibular, Lateral Pharyngeal, Retropharyngeal and Peritonsillar Spaces: Anatomy, Features and Drainage](#inf_ch42_pterygomandibular_lateral_pharyngeal_retropharyngeal_peritonsillar) - *Orofacial Infections*
-136. [Pericoronitis and Pericoronal Abscess: Definition, Etiology, Clinical Features and Spread](#inf_ch42_pericoronitis_pericoronal_abscess) - *Orofacial Infections*
-137. [Ludwig's Angina: Definition, Etiology, Pathology, Microbiology, Clinical Features, Spread and Fate](#inf_ch42_ludwigs_angina_definition_etiology_microbiology_clinical_features) - *Orofacial Infections*
-138. [Ludwig's Angina: Principles of Treatment, Airway Maintenance, Surgical Decompression, Antibiotics and Protocol](#inf_ch42_ludwigs_angina_principles_of_treatment_airway_drainage_antibiotics) - *Orofacial Infections*
-139. [Life-Threatening Complications: Carotid Sheath, Brain Abscess, Meningitis, Mediastinitis and Cavernous Sinus Thrombophlebitis](#inf_ch42_complications_carotid_sheath_brain_abscess_meningitis_mediastinitis_cavernous_sinus) - *Orofacial Infections*
-140. [Osteomyelitis of the Jaws: Definition, Predisposing Factors, Etiology, Pathogenesis, Blood Supply and Microbiology](#inf_ch43_osteomyelitis_definition_predisposing_pathogenesis_microbiology) - *Orofacial Infections*
-141. [Classification and Staging of Osteomyelitis: Hudson, Vibhagool and Cierny Systems](#inf_ch43_classification_and_staging_of_osteomyelitis) - *Orofacial Infections*
-142. [Acute Pyogenic Osteomyelitis: Microbiology, Etiology and Clinical Features](#inf_ch43_acute_pyogenic_osteomyelitis_etiology_clinical_features) - *Orofacial Infections*
-143. [Chronic Osteomyelitis: Clinical Features, Radiographic Findings and Imaging (CT, Radioisotope, PET)](#inf_ch43_chronic_osteomyelitis_radiographic_findings_and_imaging) - *Orofacial Infections*
-144. [Management of Osteomyelitis: Principles, Conservative Treatment, Antibiotic Regimens and Complications](#inf_ch43_diagnosis_conservative_management_antibiotic_regimens_complications) - *Orofacial Infections*
-145. [Hyperbaric Oxygen Therapy in Osteomyelitis and Osteoradionecrosis: Principle, Protocols, Contraindications and Complications](#inf_ch43_hyperbaric_oxygen_therapy_in_osteomyelitis_and_orn) - *Orofacial Infections*
-146. [Surgical Management of Osteomyelitis: Drainage, Debridement, Decortication, Sequestrectomy, Saucerization, Resection and Reconstruction](#inf_ch43_surgical_management_decortication_sequestrectomy_saucerization_resection) - *Orofacial Infections*
-147. [Infantile Osteomyelitis, Garre's Sclerosing Osteomyelitis and Chronic Sclerosing Osteomyelitis](#inf_ch43_infantile_garres_and_chronic_sclerosing_osteomyelitis) - *Orofacial Infections*
-148. [Actinomycotic Osteomyelitis of the Jaws: Definition, Types, Pathogenesis, Clinical Features, Diagnosis and Management](#inf_ch43_actinomycotic_osteomyelitis_of_the_jaws) - *Orofacial Infections*
-149. [Tuberculous Osteomyelitis of the Jaw Bones: Etiopathogenesis, Clinical Presentation and the Ten-Point Protocol](#inf_ch43_tuberculous_osteomyelitis_of_the_jaw_bones) - *Orofacial Infections*
-150. [Osteoradionecrosis of the Facial Bones: Radiation Effects, Definition, Incidence, Etiopathology, Clinical and Radiological Features](#inf_ch43_osteoradionecrosis_radiation_effects_definition_etiopathology_clinical_features) - *Orofacial Infections*
-151. [Osteoradionecrosis: Treatment, Marx Staging Protocol (Flowchart 43.1) and Prevention (Pre- and Postirradiation Dental Care)](#inf_ch43_osteoradionecrosis_treatment_staging_algorithm_and_prevention) - *Orofacial Infections*
-152. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+35. [Myofascial Pain Dysfunction Syndrome: Definition, History, Trigger Points and Etiopathogenesis](#tmj_ch24_mpds_definition_etiology) - *Temporomandibular Joint*
+36. [MPDS: Symptoms, History Taking and Physical Examination of the Masticatory System](#tmj_ch24_symptoms_history_examination) - *Temporomandibular Joint*
+37. [MPDS and TMJ Disorders: Radiographs, Advanced Imaging and Psychological Evaluation](#tmj_ch24_imaging_psychological_evaluation) - *Temporomandibular Joint*
+38. [Internal Derangement of the TMJ: Disk Displacement with and without Reduction](#tmj_ch24_internal_derangement) - *Temporomandibular Joint*
+39. [Management of MPDS: Objectives, Diagnostic Blocks, Medication, Physiotherapy and Stress Control](#tmj_ch24_management_medical_physiotherapy) - *Temporomandibular Joint*
+40. [TMJ Intra-articular Injection, Occlusal Splints and Arthrocentesis](#tmj_ch24_injections_splints_arthrocentesis) - *Temporomandibular Joint*
+41. [TMJ Arthroscopy and Surgical Treatment of Temporomandibular Joint Dysfunction](#tmj_ch24_arthroscopy_surgical_treatment) - *Temporomandibular Joint*
+42. [General Care of the Injured Patient and Basic Principles: Priorities, Bleeding Control and Circulation](#trauma_ch29_general_care_principles_abc) - *Maxillofacial Trauma*
+43. [Airway Maintenance in Maxillofacial Trauma: Causes of Obstruction, Nonsurgical Measures and Tracheostomy](#trauma_ch29_airway_maintenance_tracheostomy) - *Maxillofacial Trauma*
+44. [Soft Tissue Injuries of the Face: Wound Management, Types of Wounds, Gunshot Injuries and Supportive Therapy](#trauma_ch29_soft_tissue_injuries_wound_management) - *Maxillofacial Trauma*
+45. [Maxillofacial Skeletal Injuries: Etiology, Preliminary Examination and History Taking](#trauma_ch30_etiology_preliminary_examination_history) - *Maxillofacial Trauma*
+46. [Local Clinical Examination of Maxillofacial Injuries: Extraoral, Intraoral, CSF Leak and Radiological Examination](#trauma_ch30_clinical_examination_radiology) - *Maxillofacial Trauma*
+47. [Fractures of the Jaw Bones: Signs and Symptoms, Principles of Treatment, Reduction (Closed and Open) and Immobilization](#trauma_ch30_fracture_signs_principles_of_treatment) - *Maxillofacial Trauma*
+48. [Intermaxillary Fixation: Dental Wiring Techniques (Essig, Gilmer, Risdon, Ivy, Stout) and Erich Arch Bars](#trauma_ch30_dental_wiring_arch_bars) - *Maxillofacial Trauma*
+49. [Splints for Jaw Fractures: Lateral Compression Splint, Gunning Splint, Peralveolar and Circumferential Wiring, Cast Metal Splint](#trauma_ch30_splints_peralveolar_circumferential_wiring) - *Maxillofacial Trauma*
+50. [Methods of Fixation: External Fixation (Head Cap, Halo), Internal Suspension, Transosseous Wiring, Antral Pack and Balloon](#trauma_ch30_methods_of_fixation_external_internal_suspension) - *Maxillofacial Trauma*
+51. [Bone Plate Osteosynthesis: Compression (AO) Plates, Champy Miniplates, Ideal Osteosynthesis Lines and Complications](#trauma_ch30_bone_plate_osteosynthesis_miniplates) - *Maxillofacial Trauma*
+52. [Applied and Surgical Anatomy of the Middle Third of the Face: Boundaries, Pillars, Nerves, Vessels and Orbit](#trauma_ch31_midface_applied_surgical_anatomy) - *Maxillofacial Trauma*
+53. [Classification of Midfacial Fractures: LeFort, Erich, Rowe and Williams, Marciani Modification and Dentoalveolar Fractures](#trauma_ch31_classification_of_midface_fractures) - *Maxillofacial Trauma*
+54. [LeFort I, II and III Fractures and Midline Separation of the Maxilla: Fracture Lines and Clinical Signs](#trauma_ch31_lefort_fractures_signs) - *Maxillofacial Trauma*
+55. [Fractures of the Zygomatic Complex: Applied Anatomy, Displacement, Classifications (Rowe, Manson, Zing, Ogata) and Signs](#trauma_ch31_zygomatic_complex_fractures) - *Maxillofacial Trauma*
+56. [Diplopia in Midface and Zygomatic Fractures: Types, Causes, Ocular Level, Forced Duction Test and Hess Chart](#trauma_ch31_diplopia_forced_duction_hess) - *Maxillofacial Trauma*
+57. [Enophthalmos, Blindness and Retrobulbar Hemorrhage in Midface Fractures](#trauma_ch31_enophthalmos_blindness_retrobulbar_hemorrhage) - *Maxillofacial Trauma*
+58. [Principles of Treatment of Midfacial Fractures and Methods of Reduction: Manual, Disimpaction Forceps and Elastic Traction](#trauma_ch32_principles_methods_of_reduction_midface) - *Maxillofacial Trauma*
+59. [Conservative and Open Treatment of Midface Fractures: Fixation by LeFort Type, Incisions and Manson's Energy Table](#trauma_ch32_conservative_open_treatment_midface) - *Maxillofacial Trauma*
+60. [Fracture of the Floor of the Orbit (Blow-out Fracture): Mechanism, Diagnosis and Treatment](#trauma_ch32_blowout_orbital_floor_fracture) - *Maxillofacial Trauma*
+61. [Treatment of Zygomatic Complex Fractures: Approaches (Gillies, Keen), Fixation Sites, Orbital Floor and Rim, Coronoid and Malunion](#trauma_ch32_zygomatic_fracture_treatment_approaches) - *Maxillofacial Trauma*
+62. [Fractures of the Nasal Bones: Types, Diagnosis, Closed Reduction (Walsham's and Asche's Forceps), Packing and Splints](#trauma_ch32_nasal_bone_fractures_treatment) - *Maxillofacial Trauma*
+63. [Applied Surgical Anatomy of the Mandible: Structure, Trajectories, Areas of Weakness, Blood Supply and Nerve Supply](#trauma_ch33_applied_anatomy_mandible) - *Maxillofacial Trauma*
+64. [Muscle Action and Displacement of Mandibular Fractures: Symphysis, Canine, Body and Edentulous Mandible](#trauma_ch33_muscle_action_displacement_mandibular_fractures) - *Maxillofacial Trauma*
+65. [Mandibular Fractures: Incidence, Etiology, Kruger's General Classification and Anatomical Classifications](#trauma_ch33_incidence_etiology_kruger_anatomical_classification) - *Maxillofacial Trauma*
+66. [Favorable and Unfavorable Fractures, Kazanjian and Converse Classification, AO (FLOSA) Classification and Grades of Severity](#trauma_ch33_favorability_kazanjian_ao_classification) - *Maxillofacial Trauma*
+67. [Mandibular Fractures in Children: Incidence, Conservative Therapy, Splints and Open Reduction](#trauma_ch34_mandibular_fractures_in_children) - *Maxillofacial Trauma*
+68. [Closed Reduction of Adult Mandibular Fractures and Indications for Open Reduction](#trauma_ch34_closed_reduction_and_open_reduction_indications) - *Maxillofacial Trauma*
+69. [Surgical Approaches to the Mandible: Intraoral Symphysis and Body Approaches and Risdon's Extraoral Incision](#trauma_ch34_surgical_approaches_to_the_mandible) - *Maxillofacial Trauma*
+70. [Transosseous Wiring: Upper Border and Lower Border Techniques and Detached Bone Fragments](#trauma_ch34_transosseous_wiring_upper_and_lower_border) - *Maxillofacial Trauma*
+71. [Teeth in the Line of Fracture: Old and Present Concepts, Management and Absolute Indications for Removal](#trauma_ch34_teeth_in_the_line_of_fracture) - *Maxillofacial Trauma*
+72. [Bone Plating in Mandibular Fractures: Noncompression Miniplate Osteosynthesis, Specifications, Technique and Complications](#trauma_ch34_bone_plating_miniplate_osteosynthesis) - *Maxillofacial Trauma*
+73. [Compression Plates (DCP and Eccentric DCP) and Reconstruction Plates in Mandibular Fractures](#trauma_ch34_compression_and_reconstruction_plates) - *Maxillofacial Trauma*
+74. [Mandibular Fractures with Multiple Facial Fractures and Fractures of the Edentulous Mandible](#trauma_ch34_multiple_facial_fractures_and_edentulous_mandible) - *Maxillofacial Trauma*
+75. [Complications of Mandibular Fracture Management: Early Complications, Malunion, Delayed Union and Nonunion](#trauma_ch34_complications_of_mandibular_fracture_management) - *Maxillofacial Trauma*
+76. [Incidence and Classification of Condylar Fractures: Unilateral or Bilateral, Rowe and Killey, MacLennan and Wassmund](#trauma_ch35_incidence_and_classification_of_condylar_fractures) - *Maxillofacial Trauma*
+77. [Comprehensive and Other Classifications of Condylar Fractures: Lindhal, Thoma, and Spiessel and Schroll](#trauma_ch35_lindhal_thoma_spiessel_classifications) - *Maxillofacial Trauma*
+78. [Etiology and Mechanism of Condylar Fractures](#trauma_ch35_etiology_and_mechanism_of_condylar_fractures) - *Maxillofacial Trauma*
+79. [Diagnostic Findings and Clinical Features of Condylar Fractures](#trauma_ch35_diagnostic_findings_of_condylar_fractures) - *Maxillofacial Trauma*
+80. [Nonsurgical Management of Condylar Fractures](#trauma_ch35_nonsurgical_management_of_condylar_fractures) - *Maxillofacial Trauma*
+81. [Surgical Correction of Condylar Fractures: Indications, Approaches and Fixation by Wiring or Miniplates](#trauma_ch35_surgical_correction_of_condylar_fractures) - *Maxillofacial Trauma*
+82. [Malunion (Dysarthrosis, Meta-arthrosis) and Pseudoarthrosis of the Mandibular Condyle](#trauma_ch35_malunion_dysarthrosis_meta_arthrosis_pseudoarthrosis) - *Maxillofacial Trauma*
+83. [Preprosthetic Surgery: Definition, Objectives, Ideal Denture Base, Examination and Treatment Planning](#prepros_ch36_definition_objectives_denture_base_examination) - *Preprosthetic Surgery*
+84. [Pathophysiology of Edentulous Bone Loss: Causes, Rate and Patterns of Residual Ridge Resorption](#prepros_ch36_edentulous_bone_loss_resorption_patterns) - *Preprosthetic Surgery*
+85. [Alveolectomy and Alveoloplasty: Simple, Intraseptal (Dean), Obwegeser Modification and Secondary](#prepros_ch36_alveolectomy_and_alveoloplasty) - *Preprosthetic Surgery*
+86. [Unfavorable Undercuts and Exostoses: Genial Tubercle, Mylohyoid Ridge, Palatal and Mandibular Tori](#prepros_ch36_genial_tubercle_mylohyoid_ridge_and_tori) - *Preprosthetic Surgery*
+87. [Maxillary Tuberosity Reduction and Soft Tissue Surgery: Flabby Ridge, Denture Hyperplasia, Epulis Fissurata, Papillary Hyperplasia](#prepros_ch36_tuberosity_reduction_and_soft_tissue_surgery) - *Preprosthetic Surgery*
+88. [Frenectomy: Maxillary Labial and Lingual Frenum (Ankyloglossia), Techniques and Complications](#prepros_ch36_frenectomy_labial_and_lingual) - *Preprosthetic Surgery*
+89. [Ridge Extension: Vestibuloplasty of the Labial and Buccal Vestibule (Submucosal, Pocket Inlay, Kazanjian, Godwin, Clark, Obwegeser)](#prepros_ch36_vestibuloplasty_labial_buccal_techniques) - *Preprosthetic Surgery*
+90. [Lingual Vestibuloplasty (Floor of Mouth Lowering): Trauner, Caldwell and Obwegeser Techniques](#prepros_ch36_lingual_vestibuloplasty_floor_of_mouth_lowering) - *Preprosthetic Surgery*
+91. [Ridge Augmentation: Aims, Materials, Superior and Inferior Border, Interpositional, Onlay, Visor and Pedicled Osteotomy](#prepros_ch36_ridge_augmentation_mandibular_and_maxillary) - *Preprosthetic Surgery*
+92. [Sinus Lift, Augmentation with Orthognathic Surgery and Posterior Maxillary Segmental Osteotomy](#prepros_ch36_sinus_lift_orthognathic_augmentation_pmso) - *Preprosthetic Surgery*
+93. [Distraction Osteogenesis for Preprosthetic Purpose and Piezosurgical Ridge Splitting](#prepros_ch36_distraction_osteogenesis_and_ridge_split) - *Preprosthetic Surgery*
+94. [Mental Nerve Transposition and Repositioning of the Inferior Alveolar Nerve](#prepros_ch36_mental_nerve_and_inferior_alveolar_nerve_repositioning) - *Preprosthetic Surgery*
+95. [Cysts of the Jaws and Soft Tissues: Definition, Classification and Cells of Origin](#cyst_ch37_definition_and_classification_of_cysts) - *Cysts and Tumors*
+96. [Cyst Initiation, Enlargement Theories, Bone Resorption and Regression](#cyst_ch37_initiation_enlargement_bone_resorption_regression) - *Cysts and Tumors*
+97. [Primordial Cyst: Clinical, Radiographic and Histological Features, Recurrence and Bramley's Management](#cyst_ch37_primordial_cyst) - *Cysts and Tumors*
+98. [Dentigerous (Follicular) Cyst: Features, Radiographic Types, Treatment and Prognosis](#cyst_ch37_dentigerous_cyst) - *Cysts and Tumors*
+99. [Lateral Periodontal, Botryoid, Glandular Odontogenic and Gingival Cysts (Adult and Newborn)](#cyst_ch37_lateral_periodontal_botryoid_glandular_gingival_cysts) - *Cysts and Tumors*
+100. [Calcifying Odontogenic Cyst (Gorlin's Cyst): Classification, Ghost Cells and Treatment](#cyst_ch37_calcifying_odontogenic_gorlin_cyst) - *Cysts and Tumors*
+101. [Radicular Cyst, Residual Cyst, Paradental Cyst and Multiple Cysts](#cyst_ch37_radicular_residual_paradental_and_multiple_cysts) - *Cysts and Tumors*
+102. [Nonodontogenic Developmental Cysts: Median Mandibular, Median Palatal, Globulomaxillary, Nasopalatine, Nasolabial and Median Lingual](#cyst_ch37_fissural_nasopalatine_nasolabial_cysts) - *Cysts and Tumors*
+103. [Pseudocysts: Solitary (Traumatic) Bone Cyst and Stafne's Idiopathic Bone Cavity](#cyst_ch37_solitary_bone_cyst_and_stafne_cavity) - *Cysts and Tumors*
+104. [Aneurysmal Bone Cyst: Features, Histology and Treatment Options Including Embolization](#cyst_ch37_aneurysmal_bone_cyst) - *Cysts and Tumors*
+105. [Cysts of the Maxillary Antrum, Mucocele and Ranula](#cyst_ch37_antral_cysts_mucocele_and_ranula) - *Cysts and Tumors*
+106. [Developmental Soft Tissue Cysts: Dermoid, Epidermoid, Branchial, Thyroglossal, Cystic Hygroma, Parasitic and Heterotopic](#cyst_ch37_dermoid_branchial_thyroglossal_hygroma_parasitic) - *Cysts and Tumors*
+107. [Diagnosis of Cysts of the Jaws: Clinical Features, Vitality Tests, Radiography, Aspiration, Biopsy and Assessment](#cyst_ch37_diagnosis_aspiration_biopsy_assessment) - *Cysts and Tumors*
+108. [Marsupialization (Decompression): Principle, Indications, Partsch I, Partsch II (Waldron) and Opening into Nose or Antrum](#cyst_ch37_marsupialization_partsch_and_modifications) - *Cysts and Tumors*
+109. [Enucleation of Cysts: Packing, Primary Closure (Intraoral and Extraoral), Reconstruction, Complications and Follow Up](#cyst_ch37_enucleation_complications_follow_up) - *Cysts and Tumors*
+110. [Benign Jaw Tumors: Definitions and Classifications (Odontogenic and Nonodontogenic)](#cyst_ch38_definitions_classification) - *Cysts and Tumors*
+111. [Clinical Evaluation of a Jaw Lesion: History, Examination, Imaging and Biopsy](#cyst_ch38_evaluation_biopsy) - *Cysts and Tumors*
+112. [Principles of Surgical Management of Jaw Tumors, Resection Terminology and Enucleation](#cyst_ch38_surgical_principles_enucleation) - *Cysts and Tumors*
+113. [Marginal (En Bloc) Resection and Peripheral Osteotomy: Intraoral and Extraoral](#cyst_ch38_marginal_resection_peripheral_osteotomy) - *Cysts and Tumors*
+114. [Segmental Resection of the Mandible: Intraoral and Extraoral Approach, Disarticulation and Midline Resection](#cyst_ch38_segmental_resection_disarticulation) - *Cysts and Tumors*
+115. [Maxillectomy for Jaw Tumors: Weber-Fergusson Access, Bone Cuts, Obturator and Modifications](#cyst_ch38_maxillectomy) - *Cysts and Tumors*
+116. [Reconstruction after Jaw Resection: Need, Timing, Immediate and Delayed](#cyst_ch38_reconstruction_after_resection) - *Cysts and Tumors*
+117. [Ameloblastoma: Definition, Origin, Classification, Clinical and Radiological Features](#cyst_ch38_ameloblastoma_clinical_radiology) - *Cysts and Tumors*
+118. [Ameloblastoma: Histopathology and Variants](#cyst_ch38_ameloblastoma_histology_variants) - *Cysts and Tumors*
+119. [Ameloblastoma: Management, Margins, Maxillary Guidelines and Recurrence](#cyst_ch38_ameloblastoma_management) - *Cysts and Tumors*
+120. [Calcifying Epithelial Odontogenic (Pindborg), Squamous and Clear Cell Odontogenic Tumors](#cyst_ch38_ceot_squamous_clear_cell) - *Cysts and Tumors*
+121. [Ameloblastic Fibroma, Fibro-odontoma, Fibrodentinoma and Adenomatoid Odontogenic Tumor](#cyst_ch38_mixed_tumors_aot) - *Cysts and Tumors*
+122. [Odontoma: Compound and Complex Composite Odontoma](#cyst_ch38_odontoma) - *Cysts and Tumors*
+123. [Odontogenic Fibroma, Odontogenic Myxoma and Benign Cementoblastoma](#cyst_ch38_odontogenic_fibroma_myxoma_cementoblastoma) - *Cysts and Tumors*
+124. [Ossifying Fibroma and Juvenile Aggressive Ossifying Fibroma](#cyst_ch38_ossifying_fibroma) - *Cysts and Tumors*
+125. [Osteoma, Gardner Syndrome, Benign Osteoblastoma and Osteochondroma](#cyst_ch38_osteoma_osteoblastoma_osteochondroma) - *Cysts and Tumors*
+126. [Fibro-osseous Lesions and Fibrous Dysplasia of the Jaws](#cyst_ch38_fibrous_dysplasia) - *Cysts and Tumors*
+127. [Cemento-osseous Dysplasias: Periapical, Focal and Florid](#cyst_ch38_cemento_osseous_dysplasias) - *Cysts and Tumors*
+128. [Giant Cell Lesions of the Jaws: Cherubism and Central Giant Cell Granuloma](#cyst_ch38_cherubism_giant_cell_granuloma) - *Cysts and Tumors*
+129. [Keratocystic Odontogenic Tumor: History, Definition, Etiology, Clinical and Radiological Features](#cyst_ch38_kcot_features) - *Cysts and Tumors*
+130. [KCOT: Histopathology, Malignant Change, Recurrence, Genetics and Aspiration](#cyst_ch38_kcot_histology_recurrence) - *Cysts and Tumors*
+131. [KCOT: Treatment Modalities, Bramley's Plan, Carnoy's Solution and Recurrence Data](#cyst_ch38_kcot_treatment) - *Cysts and Tumors*
+132. [Basal Cell Nevus (Gorlin) Syndrome and Future Trends in KCOT](#cyst_ch38_basal_cell_nevus_syndrome) - *Cysts and Tumors*
+133. [Etiology, Classification and Pathways of Odontogenic Infection: Abscess versus Cellulitis, Acute and Chronic Forms](#inf_ch42_etiology_classification_pathways_abscess_cellulitis) - *Orofacial Infections*
+134. [Microbiology of Odontogenic Infections and Antibiotic Therapy: Indications, Selection and Choice of Drug](#inf_ch42_microbiology_and_antibiotic_therapy_of_odontogenic_infection) - *Orofacial Infections*
+135. [Spread of Orofacial Infection: Routes, Lymph Nodes, Factors, Barriers and Anatomical Considerations](#inf_ch42_spread_of_orofacial_infection_lymph_nodes_barriers) - *Orofacial Infections*
+136. [Evaluation of the Patient with Orofacial Infection: History, Examination, Clinical Features and Imaging](#inf_ch42_evaluation_of_patient_with_orofacial_infection_imaging) - *Orofacial Infections*
+137. [Principles of Management of Acute Extensive Orofacial Infection: Airway, Admission, Drainage, Hilton's Method and Supportive Care](#inf_ch42_principles_of_management_incision_drainage_hiltons_method) - *Orofacial Infections*
+138. [Fascial Spaces of the Head and Neck: Organization of Cervical Fascia, Grodinsky and Holyoke Spaces and Classification of Spaces](#inf_ch42_fascial_spaces_cervical_fascia_classification) - *Orofacial Infections*
+139. [Primary Maxillary Spaces: Upper Lip, Canine Fossa, Palatal, Buccal and Infratemporal Space Infections](#inf_ch42_primary_maxillary_spaces_lip_canine_palatal_buccal_infratemporal) - *Orofacial Infections*
+140. [Primary Mandibular Spaces: Submental, Submandibular and Sublingual Space Infections](#inf_ch42_primary_mandibular_spaces_submental_submandibular_sublingual) - *Orofacial Infections*
+141. [Secondary Fascial Spaces: Temporal, Parotid, Masticatory and Submasseteric Space Infections](#inf_ch42_secondary_spaces_temporal_parotid_masticatory_submasseteric) - *Orofacial Infections*
+142. [Pterygomandibular, Lateral Pharyngeal, Retropharyngeal and Peritonsillar Spaces: Anatomy, Features and Drainage](#inf_ch42_pterygomandibular_lateral_pharyngeal_retropharyngeal_peritonsillar) - *Orofacial Infections*
+143. [Pericoronitis and Pericoronal Abscess: Definition, Etiology, Clinical Features and Spread](#inf_ch42_pericoronitis_pericoronal_abscess) - *Orofacial Infections*
+144. [Ludwig's Angina: Definition, Etiology, Pathology, Microbiology, Clinical Features, Spread and Fate](#inf_ch42_ludwigs_angina_definition_etiology_microbiology_clinical_features) - *Orofacial Infections*
+145. [Ludwig's Angina: Principles of Treatment, Airway Maintenance, Surgical Decompression, Antibiotics and Protocol](#inf_ch42_ludwigs_angina_principles_of_treatment_airway_drainage_antibiotics) - *Orofacial Infections*
+146. [Life-Threatening Complications: Carotid Sheath, Brain Abscess, Meningitis, Mediastinitis and Cavernous Sinus Thrombophlebitis](#inf_ch42_complications_carotid_sheath_brain_abscess_meningitis_mediastinitis_cavernous_sinus) - *Orofacial Infections*
+147. [Osteomyelitis of the Jaws: Definition, Predisposing Factors, Etiology, Pathogenesis, Blood Supply and Microbiology](#inf_ch43_osteomyelitis_definition_predisposing_pathogenesis_microbiology) - *Orofacial Infections*
+148. [Classification and Staging of Osteomyelitis: Hudson, Vibhagool and Cierny Systems](#inf_ch43_classification_and_staging_of_osteomyelitis) - *Orofacial Infections*
+149. [Acute Pyogenic Osteomyelitis: Microbiology, Etiology and Clinical Features](#inf_ch43_acute_pyogenic_osteomyelitis_etiology_clinical_features) - *Orofacial Infections*
+150. [Chronic Osteomyelitis: Clinical Features, Radiographic Findings and Imaging (CT, Radioisotope, PET)](#inf_ch43_chronic_osteomyelitis_radiographic_findings_and_imaging) - *Orofacial Infections*
+151. [Management of Osteomyelitis: Principles, Conservative Treatment, Antibiotic Regimens and Complications](#inf_ch43_diagnosis_conservative_management_antibiotic_regimens_complications) - *Orofacial Infections*
+152. [Hyperbaric Oxygen Therapy in Osteomyelitis and Osteoradionecrosis: Principle, Protocols, Contraindications and Complications](#inf_ch43_hyperbaric_oxygen_therapy_in_osteomyelitis_and_orn) - *Orofacial Infections*
+153. [Surgical Management of Osteomyelitis: Drainage, Debridement, Decortication, Sequestrectomy, Saucerization, Resection and Reconstruction](#inf_ch43_surgical_management_decortication_sequestrectomy_saucerization_resection) - *Orofacial Infections*
+154. [Infantile Osteomyelitis, Garre's Sclerosing Osteomyelitis and Chronic Sclerosing Osteomyelitis](#inf_ch43_infantile_garres_and_chronic_sclerosing_osteomyelitis) - *Orofacial Infections*
+155. [Actinomycotic Osteomyelitis of the Jaws: Definition, Types, Pathogenesis, Clinical Features, Diagnosis and Management](#inf_ch43_actinomycotic_osteomyelitis_of_the_jaws) - *Orofacial Infections*
+156. [Tuberculous Osteomyelitis of the Jaw Bones: Etiopathogenesis, Clinical Presentation and the Ten-Point Protocol](#inf_ch43_tuberculous_osteomyelitis_of_the_jaw_bones) - *Orofacial Infections*
+157. [Osteoradionecrosis of the Facial Bones: Radiation Effects, Definition, Incidence, Etiopathology, Clinical and Radiological Features](#inf_ch43_osteoradionecrosis_radiation_effects_definition_etiopathology_clinical_features) - *Orofacial Infections*
+158. [Osteoradionecrosis: Treatment, Marx Staging Protocol (Flowchart 43.1) and Prevention (Pre- and Postirradiation Dental Care)](#inf_ch43_osteoradionecrosis_treatment_staging_algorithm_and_prevention) - *Orofacial Infections*
+159. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -7102,6 +7109,1178 @@ Draw in exam: flowchart of causes of reankylosis, and a face outline showing the
 - Radiation dose? (Answer: 50 Gy (p393).)
 - Safe outpatient operation? (Answer: Tympanic neurectomy (p393).)
 - Why do children recur more? (Answer: Higher osteogenic and periosteal potential (p393).)
+
+
+---
+
+<a id='tmj_ch24_mpds_definition_etiology'></a>
+## Myofascial Pain Dysfunction Syndrome: Definition, History, Trigger Points and Etiopathogenesis
+**Category:** Temporomandibular Joint | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- MPDS is a pain disorder in which unilateral pain is referred from trigger points in myofascial structures to muscles of the head and neck; the pain is constant and dull (OMS Reference, p394).
+- Costen 1934 (occlusal), Schwartz 1956 (pain dysfunction syndrome), Laskin 1969 (psychophysiologic theory, MPDS) (p394).
+- At least 30% of the population is affected; female to male 3:1; target group women of 15 to 40 years (p394).
+- Clinical characteristics: zone of reference, trigger points, occasional associated symptoms, contributing factors (p395).
+- Etiology is multifactorial: psychologic (central), occlusal (peripheral) and intrinsic joint disorder groups (p395).
+
+> [!TIP]
+> **Clinical Pearl:** Press the trigger point, watch the patient jump and ask where the pain travels: the zone of reference is often far from the sore spot.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Define myofascial pain dysfunction syndrome. Discuss its etiology, pathophysiology, clinical features and management.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Trigger points and jump sign.
+2. **[Predicted]** Laskin's theory.
+3. **[Predicted]** Role of occlusion in MPDS.
+4. **[Predicted]** Parafunctional habits.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Who coined pain dysfunction syndrome?
+2. **[Predicted]** What is Costen's syndrome?
+3. **[Predicted]** Female to male ratio?
+
+
+#### 2. Introduction and Terminology
+
+(`OMS Reference` [p394])
+
+- TMJ disorders are among the most misdiagnosed and mistreated maladies in medicine.
+- Origin is multifactorial, and part of the confusion comes from not being able to point to exact factors and from the many terms used: **Costen's syndrome, TMJ syndrome, TMJ pain dysfunction syndrome, myofascial pain dysfunction syndrome (MPDS)**.
+- The clinician must distinguish the types of TMJ dysfunction, because organic diseases, certain dental conditions and periodontal disease can mimic the symptoms.
+
+
+#### 3. Definition
+
+(`OMS Reference` [p394])
+
+> **MPDS:** "The MPDS is a pain disorder, in which unilateral pain is referred from the trigger points in myofascial structures, to the muscles of the head and neck. Pain is constant, dull in nature, in contrast to the sudden sharp, shooting, intermittent pain of neuralgias (chronic pain). But the pain may range from mild to intolerable." (`OMS Reference` [p394])
+
+
+#### 4. History of the Concept
+
+(`OMS Reference` [p394])
+
+| Author | Contribution |
+|---|---|
+| **Costen (1934)** | First to indicate an **occlusal etiology**: bite overclosure from loss of posterior teeth with ear pain, sinus pain, decreased hearing, tinnitus, dizziness, burning, vertigo and occipital headache (**bite raising era**) |
+| **Schwartz (1956)** | Coined TMJ **"pain dysfunction syndrome"**; blamed spasm of masticatory and perimasticatory muscles; noted altered psychologic make up; advocated muscle relaxants and restricted opening |
+| **Laskin (1969)** | **Myofascial pain dysfunction syndrome**; **psychophysiologic theory**: stress leads to myospasm (tranquilizers, muscle relaxants) |
+| **Mackenzie and Banks, Toller and Poswillo (1975)** | Stressed diagnosis and treatment of **intrinsic joint disorders** (disk surgeries) |
+
+Historically the causes were placed in malocclusion, psychological status or intrinsic joint pathology.
+
+
+#### 5. Significance and Epidemiology
+
+(`OMS Reference` [p394])
+
+- Not life threatening, but treatment improves quality of life; painful function disturbs daily activity and body image and can impair emotional stability.
+- Patients often run from pillar to post, and are dismissed because nothing shows on radiographs or visual examination.
+- **At least 30%** of the population suffers; **female : male 3 : 1**; target group for therapy is **women aged 15 to 40 years**.
+
+
+#### 6. Clinical Characteristics and Trigger Points
+
+(`OMS Reference` [p395])
+
+**Clinical characteristics**
+
+- A zone of reference.
+- Trigger points in muscles.
+- Occasional associated symptoms.
+- Presence of contributing factors.
+
+**Trigger points** are localised tender areas within taut bands of skeletal muscle. Stimulated by macrotraumatic and microtraumatic episodes, they refer a characteristic pain pattern to a distant group of muscles, the **zone of reference**. Palpating a trigger point gives a positive **"jump sign"**.
+
+
+#### 7. Etiology: the Vicious Cycle
+
+(`OMS Reference` [p395])
+
+Contributing factors form a vicious cycle; the starting point is hard to identify.
+
+- Muscular hyperfunction.
+- Physical disorders.
+- Injuries to the tissues.
+- Parafunctional habits.
+- Disuse.
+- Nutritional problems.
+- Physiological stress.
+- Sleep disturbances.
+
+**Major groups of theories:** psychologic or **central** etiology; occlusal or **peripheral** etiology; and, more recently, **intrinsic joint disorder** etiology.
+
+
+#### 8. Psychogenic Cause and Parafunctional Habits
+
+(`OMS Reference` [p395])
+
+- Some psychologically unbalanced individuals perpetuate muscular disturbance by unusual habits, leading to occlusal disharmony that affects the joints.
+- Muscle spasm causes **muscle fatigue**, believed related to persistent, psychologically motivated, tension relieving oral habits.
+- Under emotional stress the skeletal musculature shows general sustained **hyperfunction**, making neurotic contraction and fatigue likely.
+
+**Persistent tension relieving oral habits:** pipe smoking; sleeping on the stomach with the mandible supported by the forearm; clenching; grinding (bruxism); lip licking; jaw thrusting; nail biting; tongue thrusting; pencil or pen biting; constant chewing of tobacco or chewing gum.
+
+**Sleep disturbances** under stress aggravate the problem and the habits through irritability.
+
+
+#### 9. Occlusal Disharmony
+
+(`OMS Reference` [p395])
+
+| Type | Cause |
+|---|---|
+| **Inherent** | Developmental deformities; gross occlusal discrepancy causes TMJ disorder through constant microtrauma |
+| **Acquired** | Failure to replace lost teeth for a long period, causing drifting and occlusal imbalance |
+| **Iatrogenic** | Faulty restorations with high points; unbalanced vertical dimension in dentures |
+
+- Faulty occlusion leads to muscle spasm and changes TMJ physiodynamics, giving pain.
+- **Loss of vertical dimension or deep bite shifts the condyles posteriorly**, impinging on the sensitive **bilaminar zone** and causing constant pain.
+- All these lead to micro or macrotrauma and then muscle spasm.
+
+
+#### 10. Pathophysiology of the Pain
+
+(`OMS Reference` [p395])
+
+1. Micro or macrotrauma injures the musculoskeletal system.
+2. Sensory input from the injured area increases muscle tone to stabilise the part.
+3. Hypertonicity leads to muscle fatigue and accumulation of **lactic acid, prostaglandins, bradykinins, histamine and leukotrienes**.
+4. These mediators **lower the threshold of pain receptors** to mechanical and chemical stimuli, producing MPDS.
+5. Chronic pain often has a psychogenic component that modifies the reaction to pain and complicates treatment.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: vicious cycle diagram: stress and habits or occlusal fault, muscle hyperactivity, fatigue, chemical mediators, pain, more spasm; with a muscle showing a trigger point and zone of reference. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### MPDS Pain versus Neuralgia Pain
+
+| Feature | MPDS | Neuralgia |
+| --- | --- | --- |
+| Character | Constant, dull | Sudden, sharp, shooting |
+| Timing | Continuous (chronic) | Intermittent |
+| Source | Trigger points in muscle | Nerve |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** vicious cycle diagram: stress and habits or occlusal fault, muscle hyperactivity, fatigue, chemical mediators, pain, more spasm; with a muscle showing a trigger point and zone of reference.
+
+
+### High-Yield Viva Voce Pearls
+- Who gave the occlusal etiology? (Answer: Costen, 1934 (OMS Reference [p394]).)
+- Who coined pain dysfunction syndrome? (Answer: Schwartz, 1956 (p394).)
+- Who proposed the psychophysiologic theory? (Answer: Laskin, 1969 (p394).)
+- Who stressed intrinsic joint disorders? (Answer: Mackenzie and Banks, Toller and Poswillo, 1975 (p394).)
+- Prevalence and sex ratio? (Answer: At least 30%, female to male 3 to 1 (p394).)
+- Age group? (Answer: Women of 15 to 40 years (p394).)
+- Define a trigger point. (Answer: Localised tender area in a taut muscle band that refers pain (p395).)
+- Jump sign is? (Answer: Response to palpation of a trigger point (p395).)
+- Three etiological groups? (Answer: Central, peripheral and intrinsic joint (p395).)
+- Name three parafunctional habits. (Answer: Bruxism, clenching, nail biting (p395).)
+- Types of occlusal disharmony? (Answer: Inherent, acquired, iatrogenic (p395).)
+- Effect of loss of vertical dimension? (Answer: Condyles shift back onto the bilaminar zone (p395).)
+- Chemical mediators of pain? (Answer: Lactic acid, prostaglandins, bradykinin, histamine, leukotrienes (p395).)
+
+
+---
+
+<a id='tmj_ch24_symptoms_history_examination'></a>
+## MPDS: Symptoms, History Taking and Physical Examination of the Masticatory System
+**Category:** Temporomandibular Joint | **Standard:** 15-Mark Essay Model | **Reading Time:** 15 min read
+
+### High-Yield Key Points
+- Cardinal symptoms: unexplained pain about head or neck, limited jaw motion, joint noises and tenderness of masticatory muscles, with no recent history of trauma, infection, ear, joint or sinus disease (OMS Reference, p396).
+- Normal vertical range of motion is 40 to 50 mm; protrusion 10 mm; lateral excursion about 10 mm (p397).
+- Early deviation on opening is lateral pterygoid spasm on the side deviated towards; gradual deviation is muscle imbalance (p397).
+- Muscles are palpated bilaterally with firm gentle pressure for 1 to 2 minutes (p398).
+- Seven R's of occlusal rehabilitation: remove, reshape, reposition, restore, replace, reconstruct, regulate (p396).
+
+> [!TIP]
+> **Clinical Pearl:** A complete standardised history is probably the most useful diagnostic aid in this disorder.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the clinical examination of a patient with temporomandibular pain and dysfunction.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Symptoms of MPDS.
+2. **[Predicted]** Examination of muscles of mastication.
+3. **[Predicted]** Range of motion of the mandible.
+4. **[Predicted]** The seven R's of occlusal rehabilitation.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Cardinal symptoms of MPDS?
+2. **[Predicted]** Normal mouth opening?
+3. **[Predicted]** What do AROM and PROM stand for?
+
+
+#### 2. Symptoms
+
+(`OMS Reference` [p395-p396])
+
+MPDS has varied symptoms: one patient may have all of them, another only one.
+
+**Table 24.1: Symptoms of MPDS** `[p396]`
+
+**Cardinal symptoms**
+
+- Pain or discomfort of unexplained nature, anywhere about the head or neck.
+- Limitation of motion of the jaw.
+- Joint noises: grating, clicking, snapping and so on.
+- Tenderness to palpation of the muscles of mastication.
+- With a **negative** recent history of trauma, infection, ear, joint or maxillary sinus pathosis.
+
+**Associated symptoms**
+
+| Neurologic | Gastrointestinal | Musculoskeletal | Otologic |
+|---|---|---|---|
+| Tingling, numbness, blurred vision, twitches, trembling, lacrimation | Nausea, vomiting, diarrhea, constipation, indigestion, dry mouth | Fatigue, tension, shifting joint pains, tiredness, weakness | Tinnitus, ear pain, dizziness, vertigo, diminished hearing |
+
+
+#### 3. History Taking
+
+(`OMS Reference` [p396])
+
+Let the patient describe the symptoms in detail; accurate diagnosis needs a complete standardised history and examination. Ask about:
+
+- Mode of onset, duration, frequency and quality of pain; site and reference point.
+- Time of day at which pain is worst.
+- Occupation.
+- Sleeping habits.
+- Parafunctional habits.
+- Previous trauma, prolonged dental work and so on.
+- Family or emotional problems.
+- Associated symptoms.
+- What relieves and what aggravates the pain.
+
+**Table 24.2: Three components of the history**
+
+| Physical | Psychologic | Dental |
+|---|---|---|
+| General health, nutrition, age, occupation, lifestyle | Ethnic background, social customs, behavior, emotional health, personal annoyances, parafunctional stress relieving habits | Supracontacts, incorrect dynamics, improper vertical dimension |
+
+**Seven R's for occlusal rehabilitation:** Remove (extract); Reshape (grind); Reposition (orthodontics or orthognathic surgery); Restore (conservative dentistry); Replace (prosthesis); Reconstruct (TMJ surgery); Regulate (control habit and symptoms).
+
+
+#### 4. Articular Examination: Function and Palpation
+
+(`OMS Reference` [p396])
+
+Physical examination covers the whole masticatory system with head and neck: **articular, muscular, dental and cervical**.
+
+- Amount of oral opening and the excursions.
+- Extent of movement: **ROM** (range of motion), **AROM** (active), **PROM** (passive).
+- Palpation for tenderness.
+- Grading of click or crepitation.
+- Stethoscopic auscultation if needed.
+
+**Palpation technique:** palpate both joints simultaneously with the index finger laterally over the joint and through the external auditory canal, in open and closed movements.
+
+
+#### 5. Range of Motion, Deviation, Excursions and Clicks
+
+(`OMS Reference` [p397])
+
+| Parameter | Normal value or interpretation |
+|---|---|
+| Vertical range of motion (adult) | **40 to 50 mm** |
+| Hypomobility without pain | Early indication of pathology; record maximum pain-free movement |
+| Early opening deviation | Spasm of the lateral pterygoid on the side towards which it deviates |
+| Gradual deviation | Muscle imbalance: stronger opening muscles overpower the opposite weaker ones |
+| Protrusive movement | **10 mm** |
+| Left and right lateral excursion | about **10 mm**; pain or restriction suggests joint inflammation, muscle dysfunction, anteriorly displaced disk and so on |
+
+**AROM and PROM** separate articular from muscular restriction. As printed: "Limited AROM with pain indicates structural restriction, but PROM tests all inert structures. Restricted movements suggest all contractile elements, i.e. muscle problems" (`OMS Reference` [p397]); AROM tests all anatomic structures.
+
+**Tenderness:** in posterior joint palpation, pain unrelated to closure or lateral palpation may indicate an ear problem or inflammation.
+
+**Click:** note whether early, intermediate or wide-open zone; opening, closing or both; a distinct click or only crepitus and grating. Use a stethoscope and posterior joint palpation.
+
+
+#### 6. Muscular Examination
+
+(`OMS Reference` [p398])
+
+Systematic palpation of muscles and tendons is the best way to find subclinical and clinical dysfunction; responsive areas are **trigger points**.
+
+- Palpate **bilaterally and simultaneously** with firm gentle pressure for **1 to 2 minutes**, mainly with the **middle finger** of each hand (adjacent fingers for large areas).
+
+**Uses of palpation:** locate muscle pathology; assess tone; find trigger points; assess temperature change; locate swelling; identify anatomic landmarks.
+
+Follow a set sequence, map the pain pattern precisely, ask whether it is unilateral or bilateral and mild, moderate or severe; note eye wincing or bodily withdrawal; locate the reference zone.
+
+**Resistance tests:** primary muscle disorders respond to maximal resistance. With the head supported and the mouth open a finger breadth, the examiner gradually builds up force to move the jaw while the patient resists; stop if pain appears. A positive response reproduces the original complaint. **Biting tests** also load the muscles and joints.
+
+
+#### 7. Dental and Cervical Examination
+
+(`OMS Reference` [p398-p399])
+
+**Dental or occlusal**
+
+- Gross discrepancies, prematurities, interferences.
+- Anterior open bite, collapsed bite, cross bite, reduced vertical dimension.
+- Attrition, wear facets, mobility, missing teeth.
+- Type of malocclusion; skeletal and dentofacial deformity.
+
+**Cervical**
+
+- Palpate neck muscles and check neck range of motion; note posture (TMJ and cervical spine are interrelated).
+- Palpate shoulder and neck muscles, which control anteroposterior and lateral head position, with the head inclined forward; look for tender points.
+- **Hyoid bone palpation:** ask the patient to swallow; irregular contraction can be noted in breathing, speaking or swallowing (digastric links supra and infrahyoid muscles).
+
+
+#### Must-Draw Diagram
+
+Draw in exam: jaw movement chart showing straight opening, early deviation and gradual deviation, with normal values 40 to 50 mm, 10 mm and 10 mm. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Early versus Gradual Opening Deviation
+
+| Feature | Early | Gradual |
+| --- | --- | --- |
+| Cause | Lateral pterygoid spasm | Muscle imbalance |
+| Direction | Towards the spastic side | Away from the stronger muscles |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** jaw movement chart showing straight opening, early deviation and gradual deviation, with normal values 40 to 50 mm, 10 mm and 10 mm.
+
+
+### High-Yield Viva Voce Pearls
+- Four cardinal symptoms? (Answer: Pain, limitation of motion, joint noises and muscle tenderness (OMS Reference [p396]).)
+- What history must be negative? (Answer: Trauma, infection, ear, joint or sinus disease (p396).)
+- Otologic symptoms? (Answer: Tinnitus, ear pain, dizziness, vertigo, diminished hearing (p396).)
+- Three components of history? (Answer: Physical, psychologic, dental (p396).)
+- The seven R's? (Answer: Remove, reshape, reposition, restore, replace, reconstruct, regulate (p396).)
+- Normal vertical opening? (Answer: 40 to 50 mm (p397).)
+- Normal protrusion? (Answer: 10 mm (p397).)
+- Normal lateral excursion? (Answer: About 10 mm (p397).)
+- Cause of early deviation? (Answer: Lateral pterygoid spasm on that side (p397).)
+- How long is each muscle palpated? (Answer: 1 to 2 minutes (p398).)
+- Which finger applies main pressure? (Answer: Middle finger (p398).)
+- Mouth position in the resistance test? (Answer: Open a finger breadth (p398).)
+- Which muscle links supra and infrahyoid groups? (Answer: Digastric (p399).)
+
+
+---
+
+<a id='tmj_ch24_imaging_psychological_evaluation'></a>
+## MPDS and TMJ Disorders: Radiographs, Advanced Imaging and Psychological Evaluation
+**Category:** Temporomandibular Joint | **Standard:** 15-Mark Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Radiographs are used judiciously according to signs and symptoms, not as a routine set (OMS Reference, p399).
+- Transcranial views compare both joints open and closed for internal pathology and condylar range of motion (p400).
+- Arthrography: 0.3 to 0.6 mL contrast in upper and lower spaces, withdrawn and replaced with 1.0 to 1.5 mL air (p400).
+- CT gives the most accurate bony assessment; MRI shows the soft tissue disk without ionizing radiation (p400).
+- Bone scintigraphy: 99Tc, imaged about 3 hours after injection with a gamma camera; SPECT shows hot spots (p400-p401).
+
+> [!TIP]
+> **Clinical Pearl:** Bone scan sees change earlier than plain film but cannot say what it is: always read it against the history and examination.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss the investigations used in temporomandibular joint disorders.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** TMJ arthrography.
+2. **[Predicted]** Bone scintigraphy.
+3. **[Predicted]** Psychological evaluation in MPDS.
+4. **[Predicted]** Transcranial radiograph.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Best imaging for the disk?
+2. **[Predicted]** Isotope used in scintigraphy?
+3. **[Predicted]** Name three psychological symptoms.
+
+
+#### 2. Role of Radiographs
+
+(`OMS Reference` [p399])
+
+Radiographs help diagnose **intra-articular pathology, osseous pathology and soft tissue pathology**. In MPDS they are used judiciously according to signs and symptoms rather than as a routine set.
+
+
+#### 3. Conventional Views
+
+(`OMS Reference` [p399-p400])
+
+| View | Use |
+|---|---|
+| **Panoramic** | Overall screening of both joints together; articular surfaces of condyle and fossa; other osseous deformities; evaluation of both joint spaces |
+| **Tomogram** | Removes superimposition for a clear detailed picture |
+| **Transcranial** | Compares both joints open and closed; detects internal joint pathology; shows range of motion of the condyle |
+
+
+#### 4. Arthrography and Computed Radiography
+
+(`OMS Reference` [p400])
+
+**TMJ arthrography**
+
+- Double contrast is more useful than single contrast.
+- Invasive and uncomfortable; examines soft tissue, especially the disk.
+- Inject **0.3 to 0.6 mL** contrast into upper and lower spaces to coat the surfaces, withdraw it, then reinject **1.0 to 1.5 mL air**: a thin coating shows the shape and position of the disk.
+
+**Computed radiography (CR):** uses an imaging plate instead of film; data are stored and processed by computer; assesses soft and hard tissue.
+
+
+#### 5. CT, MRI, Bone Scintigraphy and SPECT
+
+(`OMS Reference` [p400-p401])
+
+| Method | Principle and value |
+|---|---|
+| **CT and MRI** | Noninvasive, superior images of the dense soft tissue disk and hard tissue |
+| **MRI** | No ionizing radiation; uses the weak resonance energy from spinning hydrogen nuclei in a strong magnetic field |
+| **CT** | Most accurate radiographic assessment of the bony components; acquired in one plane with reconstruction in others |
+| **Bone scintigram** | Injection of **99Tc** (gamma emitter concentrated where bone metabolism is active); imaged with a gamma camera about **3 hours** later |
+| **SPECT** | Shows active areas ("hot spots"); very sensitive, detects change much earlier than radiographs, but difficult to interpret, so read with history and findings |
+
+
+#### 6. Psychological Evaluation
+
+(`OMS Reference` [p401])
+
+If the patient is apparently depressed, symptoms may be exaggerated. Involve a **psychiatrist** when there is a definite history of a stressful living environment or an emotional personality.
+
+**Psychological symptoms:** frustration, maladaptive behavior, anxiety, pain verbalization, depression, poor sleep, hypochondriasis, poor dietary habits, anger, clenching or bruxism, fear, medication dependencies.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: chart matching each imaging method to what it shows: panoramic for screening, transcranial for open and closed movement, arthrography and MRI for the disk, CT for bone, scintigraphy for activity. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### CT versus MRI of the TMJ
+
+| Feature | CT | MRI |
+| --- | --- | --- |
+| Best for | Bony components | Soft tissue disk |
+| Radiation | Ionizing | Non-ionizing |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** chart matching each imaging method to what it shows: panoramic for screening, transcranial for open and closed movement, arthrography and MRI for the disk, CT for bone, scintigraphy for activity.
+
+
+### High-Yield Viva Voce Pearls
+- Are routine radiographs ordered in MPDS? (Answer: No, judiciously as symptoms indicate (OMS Reference [p399]).)
+- View for overall screening? (Answer: Panoramic radiograph (p399).)
+- Why tomograms? (Answer: To remove superimposition (p400).)
+- View to compare condylar movement? (Answer: Transcranial, open and closed (p400).)
+- Contrast volume in arthrography? (Answer: 0.3 to 0.6 mL (p400).)
+- Air volume in double contrast? (Answer: 1.0 to 1.5 mL (p400).)
+- Drawback of arthrography? (Answer: Invasive and uncomfortable (p400).)
+- What replaces film in CR? (Answer: An imaging plate (p400).)
+- MRI signal comes from? (Answer: Hydrogen nuclei (p400).)
+- Best method for bone? (Answer: CT (p400).)
+- Isotope in bone scan? (Answer: 99Tc (p400).)
+- Time to imaging? (Answer: About 3 hours (p400).)
+- Uptake areas are called? (Answer: Hot spots (p401).)
+- Whom to involve for stress history? (Answer: A psychiatrist (p401).)
+
+
+---
+
+<a id='tmj_ch24_internal_derangement'></a>
+## Internal Derangement of the TMJ: Disk Displacement with and without Reduction
+**Category:** Temporomandibular Joint | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- Internal derangement is a disruption inside the TMJ with an abnormal relationship between disk and condyle, fossa and eminence (OMS Reference, p401).
+- Etiology: microtrauma (bruxism, parafunction, hypermobility) and macrotrauma (p401).
+- Anteromedial displacement is commonest and prevalence rises with age (p402).
+- With reduction: reciprocal clicking, louder on opening. Without reduction: closed lock with deviation to the painful side (p402).
+- Without reduction: limited opening, unilateral, ipsilateral excursion unrestricted (10 to 12 mm), contralateral under 8 mm, joint sounds lost (p402).
+
+> [!TIP]
+> **Clinical Pearl:** A click that has stopped while the opening has become limited is not improvement: it is the change from reducing to non-reducing disk.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Define internal derangement of the TMJ. Classify it and describe disk displacement with and without reduction.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Reciprocal click.
+2. **[Predicted]** Closed lock.
+3. **[Predicted]** Systemic joint diseases causing internal derangement.
+4. **[Predicted]** Stages of internal derangement.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Define internal derangement.
+2. **[Predicted]** Commonest direction of disk displacement?
+3. **[Predicted]** Restricted excursion in closed lock?
+
+
+#### 2. Definition, Associated Changes and Etiology
+
+(`OMS Reference` [p401])
+
+> **Internal derangement:** "Internal derangement (ID) is a disruption of the internal aspects of the TMJ, in which an abnormal relationship exists between the disk and the condyle, fossa and articular eminence." (`OMS Reference` [p401])
+
+**Associated changes:** synovitis; intracapsular scarring or adhesions; hemorrhage; fibrocartilaginous metaplasia; dystrophic calcification; osteoarthritis.
+
+**Etiology (multifactorial)**
+
+- **Microtrauma:** overloading from bruxism and other parafunctional habits; joint hypermobility.
+- **Macrotrauma:** obvious history of trauma with osseous morphologic change.
+
+Disk displacement may stretch or tear the retrodiscal tissues, which can then degenerate.
+
+**Symptoms:** pain during function; limited oral opening; masticatory and cervical tenderness.
+
+
+#### 3. Classification
+
+(`OMS Reference` [p402])
+
+**A. Disk displacement**
+
+- With reduction.
+- Without reduction.
+
+**B. Structural incompatibility of the articular surfaces**
+
+- Adhesions.
+- Alterations in form.
+- Due to systemic joint disorders such as rheumatoid arthritis.
+
+**Anteromedial** displacement is more common; prevalence increases with age. Without derangement the relation of the mid-disk to the condyle stays consistent throughout opening and closing.
+
+
+#### 4. Anterior Disk Displacement with Reduction
+
+(`OMS Reference` [p402])
+
+The disk lies anterior to the condylar head, giving pain during translation, with **reciprocal clicking**: a click on opening and a usually less noticeable click on closing. The clicks are not always audible but are felt on posterior joint palpation as the disk slips on and off the condyle.
+
+- **Opening:** as the disk reduces, a click or pop occurs while the posterior part of the disk interferes with translation.
+- **Closing:** the reciprocal click occurs as the condyle returns, gliding over the posterior part of the disk.
+
+
+#### 5. Anterior Disk Displacement without Reduction
+
+(`OMS Reference` [p402])
+
+A **closed lock:** the disk blocks condylar translation and the patient cannot open fully. On trying to open further there is pain in the affected joint and **deviation to the painful side**, because that side stays locked while the opposite side translates. If chronic, it progresses to **perforation of the disk**.
+
+**Clinical findings** (with a positive history of sudden change in condylar movement)
+
+| No. | Finding |
+|---|---|
+| 1 | Limited mandibular opening |
+| 2 | Unilateral condition: one condyle cannot translate fully |
+| 3 | Unrestricted **ipsilateral** eccentric movement, tested by moving the mandible to the affected side (10 to 12 mm normal) |
+| 4 | Restricted **contralateral** eccentric movement, less than 8 mm |
+| 5 | Loss of joint sounds, with earlier history of clicking |
+
+
+#### 6. Stages of Progression
+
+(`OMS Reference` [p406])
+
+1. **First stage:** clicking with normal maximal mouth opening.
+2. **Next stage:** clicking gradually stops with varying restriction of opening (**closed lock**), attributed to a nonreducible anteriorly displaced disk blocking condylar translation.
+
+
+#### 7. Systemic Joint Diseases Causing Internal Derangement
+
+(`OMS Reference` [p403])
+
+| Type | Conditions |
+|---|---|
+| **Degenerative** (articular surface pathology) | Osteoarthritis |
+| **Inflammatory** | Rheumatoid arthritis, juvenile rheumatoid arthritis, ankylosing spondylitis, Reiter's syndrome, lupus erythematosus; immune disorders and hereditary factors |
+| **Infective arthritis** | Bacterial and viral |
+
+
+#### Must-Draw Diagram
+
+Draw in exam: condyle-disk relationship in three rows: normal, anterior displacement with reduction (click on opening and closing) and without reduction (disk bunched in front of the condyle). View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Disk Displacement with versus without Reduction
+
+| Feature | With reduction | Without reduction |
+| --- | --- | --- |
+| Clicking | Reciprocal, on opening and closing | Lost; history of clicking |
+| Opening | Possible | Limited, closed lock |
+| Deviation | Not described | Towards the painful side |
+| Contralateral excursion | Not restricted | Less than 8 mm |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** condyle-disk relationship in three rows: normal, anterior displacement with reduction (click on opening and closing) and without reduction (disk bunched in front of the condyle).
+
+
+### High-Yield Viva Voce Pearls
+- Define internal derangement. (Answer: Disruption with an abnormal relation between disk and condyle, fossa and eminence (OMS Reference [p401]).)
+- Two kinds of trauma? (Answer: Microtrauma and macrotrauma (p401).)
+- Three symptoms? (Answer: Pain in function, limited opening, muscle tenderness (p401).)
+- Two forms of disk displacement? (Answer: With and without reduction (p402).)
+- Commonest direction? (Answer: Anteromedial (p402).)
+- Reciprocal click means? (Answer: Click on opening and again on closing (p402).)
+- Which click is louder? (Answer: The opening click (p402).)
+- Closed lock is? (Answer: Non-reducing disk blocking translation (p402).)
+- Side of deviation in closed lock? (Answer: The painful side (p402).)
+- Contralateral movement in closed lock? (Answer: Less than 8 mm (p402).)
+- Normal ipsilateral movement? (Answer: 10 to 12 mm (p402).)
+- End result of chronic closed lock? (Answer: Disk perforation (p402).)
+- Inflammatory causes? (Answer: Rheumatoid, juvenile rheumatoid, ankylosing spondylitis, Reiter's, lupus (p403).)
+
+
+---
+
+<a id='tmj_ch24_management_medical_physiotherapy'></a>
+## Management of MPDS: Objectives, Diagnostic Blocks, Medication, Physiotherapy and Stress Control
+**Category:** Temporomandibular Joint | **Standard:** 15-Mark Essay Model | **Reading Time:** 16 min read
+
+### High-Yield Key Points
+- Definitive therapy always removes the underlying cause (occlusal discrepancy, stress) (OMS Reference, p403).
+- Muscle injections must not contain a vasoconstrictor: use plain lignocaine or bupivacaine (p403).
+- Auriculotemporal block: 27 or 26 G needle, 1 cm deep behind the condyle, 1.5 mL; joint pain should ease within 5 minutes (p403).
+- NSAIDs for 14 to 21 days; muscle relaxants only for short periods (p404).
+- Moist heat 15 to 20 minutes four times a day; ultrasound 0.7 to 1.0 W per sq cm for 10 minutes on alternate days; ice 20 minutes four times a day (p404).
+
+> [!TIP]
+> **Clinical Pearl:** Counsel first, relieve pain second: a patient who understands the habit and feels better will accept the rest of the treatment.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss the management of myofascial pain dysfunction syndrome.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Physiotherapy in MPDS.
+2. **[Predicted]** Drug therapy in MPDS.
+3. **[Predicted]** Auriculotemporal nerve block.
+4. **[Predicted]** Stress management and biofeedback.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Why no adrenaline in trigger point injections?
+2. **[Predicted]** Frequency of pulse in electrogalvanic stimulation?
+3. **[Predicted]** What is TENS?
+
+
+#### 2. Objectives of Treatment and Diagnostic Blocks
+
+(`OMS Reference` [p403])
+
+All theories revolve around **myospasm** of central or peripheral origin. Definitive therapy always involves eliminating the underlying cause.
+
+- Pain is provoked by palpation or functional manipulation, so a **diagnostic local anesthetic injection** is appropriate.
+- Blocking a muscle **trigger point** is very helpful when myofascial pain is suspected.
+- Anesthetising the TMJ separates true joint pain from other pain.
+- **Vasoconstrictor is contraindicated in muscle injections:** use lignocaine without adrenaline, or bupivacaine.
+- For TMJ pain give an **auriculotemporal nerve block**, which avoids entering the joint by blocking the nerve before its fibres reach it.
+
+
+#### 3. Auriculotemporal Nerve Block Technique
+
+(`OMS Reference` [p403])
+
+1. Prepare the preauricular area aseptically.
+2. Insert a **27 or 26 G needle** through the skin just anterior to the junction of the tragus and the ear lobe.
+3. Advance behind the posterior aspect of the condyle in an **anteromedial** direction to a depth of **1 cm**.
+4. Aspirate, then deposit **1.5 mL**.
+5. If the joint is the source, pain goes or decreases **within 5 minutes**.
+
+
+#### 4. Counselling and First Measures
+
+(`OMS Reference` [p403])
+
+There is no universal agreement on treatment.
+
+- First counsel and reassure about prognosis and plan symptomatic pain relief; after relief the patient accepts further treatment.
+- Explain the nature of myofascial pain from parafunctional habits secondary to stress and anxiety; encourage **behavior modification**.
+- Modify diet and give home exercises; initially a **soft diet** with medication.
+
+
+#### 5. Medications
+
+(`OMS Reference` [p404])
+
+| Drug | Dose as printed |
+|---|---|
+| Aspirin | 2 tabs 0.3 to 0.6 g, 4 hourly |
+| Piroxicam | 10 to 20 mg, 3 to 4 times a day |
+| Ibuprofen | 200 to 600 mg, 3 times a day |
+| Pentazocine | 50 mg, 2 to 3 times a day |
+| Valium or Librium | 5 to 10 mg, 2 to 3 times a day |
+| Methocarbamol | 500 mg, 2 to 3 times a day |
+| Amitriptyline | 10 to 25 mg, 3 times a day or at bedtime |
+
+> **Extra, not from the source:** the printed piroxicam frequency does not agree with standard prescribing, in which piroxicam is a long-acting drug given once a day with a usual maximum of 20 mg daily. Check a current formulary before quoting or prescribing it.
+
+- **NSAIDs:** reduce inflammation and pain in muscles and joints, for **14 to 21 days**.
+- **Muscle relaxants:** only for short duration, as they cause sedation and addiction: diazepam **2 to 5 mg** or cyclobenzaprine **10 mg** at bedtime for **10 days**, or meprobamate **400 mg TDS for 7 days**.
+- **Ethyl chloride spray or intramuscular local anesthetic** in affected muscles, followed by stretch exercises: 2% lignocaine or 0.05% bupivacaine.
+
+
+#### 6. Physiotherapy: Heat, Ultrasound and Cold
+
+(`OMS Reference` [p404])
+
+**Heat:** increases local circulation, sedative, lowers muscle tension, raises membrane permeability and metabolism. Superficial or deep: heating lamps, moist or dry pads or packs, hot moist towels for **15 to 20 minutes, 4 times a day**.
+
+**Ultrasound:** produces deep heat; alters blood flow and metabolism; on muscles and joints **0.7 to 1.0 W per sq cm for 10 minutes every alternate day**, by a physiotherapist.
+
+**Cryotherapy:** ice packs **4 times a day for 20 minutes**; cold lowers the skin thermal gradient and interrupts histamine accumulation; sudden cold interrupts spread of pain and raises the cutaneous pain threshold by counter-irritation.
+
+
+#### 7. Physiotherapy: Massage, Sprays, Currents and Exercise
+
+(`OMS Reference` [p404])
+
+| Modality | Detail |
+|---|---|
+| Massage with counter-irritants and vibrators | Firm friction massage gives temporary ischemia then hyperemia; inactivates trigger points |
+| Vapocoolant spray | Fluoromethane or ethyl chloride on the painful area for **5 seconds**, then gentle stretching; protect eyes, nose and ears |
+| Tetanizing and sinusoidal currents | Fatiguing the muscle helps recover gradual rhythmic movement |
+| Electrogalvanic stimulation | Wide range of voltage; improves circulation and excitability without painful heat; **80 cycles per second for 10 minutes** then exercise for **5 minutes** |
+| TENS (transcutaneous electrical nerve stimulation) | Interferes with pain sensation in the brain; increases blood flow |
+| Active stretch exercises | Open and close **10 times** against resistance as warm up; restores range of motion through flexibility and strength |
+
+Each modality helps reduce pain and increase range of motion along with medication.
+
+
+#### 8. Stress Management
+
+(`OMS Reference` [p404])
+
+- Managing daily stress helps restore harmony between muscles and TMJ.
+- **Biofeedback** teaches relaxation; the instrument gives audio and visual output so the patient can hear and see increased muscle activity and then relax.
+- Also acupressure, acupuncture, yoga, hypnosis, zen therapy, transcendental meditation and deep breathing relaxation.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: stepladder of MPDS treatment: counselling and soft diet, drugs, physiotherapy and stress management, splint, injections and arthrocentesis, arthroscopy, open surgery. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Heat versus Cold in MPDS
+
+| Feature | Heat | Cryotherapy |
+| --- | --- | --- |
+| Schedule | 15-20 min, 4 times a day | 20 min, 4 times a day |
+| Action | Circulation, relaxation | Lowers pain, counter-irritation |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** stepladder of MPDS treatment: counselling and soft diet, drugs, physiotherapy and stress management, splint, injections and arthrocentesis, arthroscopy, open surgery.
+
+
+### High-Yield Viva Voce Pearls
+- Definitive therapy of MPDS? (Answer: Elimination of the underlying cause (OMS Reference [p403]).)
+- Vasoconstrictor in muscle injection? (Answer: Contraindicated (p403).)
+- Needle for auriculotemporal block? (Answer: 27 or 26 G (p403).)
+- Depth and volume? (Answer: 1 cm and 1.5 mL (p403).)
+- First step of treatment? (Answer: Counselling and reassurance (p403).)
+- Duration of NSAIDs? (Answer: 14 to 21 days (p404).)
+- Diazepam bedtime dose? (Answer: 2 to 5 mg (p404).)
+- Why limit muscle relaxants? (Answer: Sedation and addiction (p404).)
+- Heat schedule? (Answer: 15 to 20 minutes, four times a day (p404).)
+- Ultrasound dose? (Answer: 0.7 to 1.0 W per sq cm, 10 minutes, alternate days (p404).)
+- Vapocoolant spray time? (Answer: 5 seconds (p404).)
+- Electrogalvanic pulse rate? (Answer: 80 cycles per second (p404).)
+- Full form of TENS? (Answer: Transcutaneous electrical nerve stimulation (p404).)
+- Instrument that shows muscle activity? (Answer: Biofeedback (p404).)
+
+
+---
+
+<a id='tmj_ch24_injections_splints_arthrocentesis'></a>
+## TMJ Intra-articular Injection, Occlusal Splints and Arthrocentesis
+**Category:** Temporomandibular Joint | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Intra-articular hydrocortisone is not for routine use; selectively once a month (OMS Reference, p404).
+- Stabilization splint: maxillary acrylic, 12 to 18 hours a day for up to 4 to 6 months, reviewed every 2 weeks (p405).
+- Relaxation splint: on maxillary incisors, short term up to 4 weeks (p406).
+- Arthrocentesis lavages the upper joint space with Ringer lactate through two 19 or 18 G needles, up to 200 mL (p407).
+- 80% improve in pain and opening; clicking or grating disappears in at least 50% (p408).
+
+> [!TIP]
+> **Clinical Pearl:** Arthrocentesis needs no arthroscope: two needles, free outflow like a fountain, and hydrocortisone at the end.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the technique, indications and advantages of TMJ arthrocentesis.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Occlusal splints.
+2. **[Predicted]** Intra-articular injection of the TMJ.
+3. **[Predicted]** Arthrocentesis.
+4. **[Predicted]** Stabilization splint.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Uses of occlusal splints?
+2. **[Predicted]** Solution used for lavage?
+3. **[Predicted]** Medication after arthrocentesis?
+
+
+#### 2. Intra-articular Injections: Indication
+
+(`OMS Reference` [p404])
+
+- **Hydrocortisone** treats inflammation within the joint; **0.5 cc of 2% lignocaine** can be mixed with it for pain.
+- Not for routine use; selectively **once a month** with other supportive and corrective treatment.
+
+
+#### 3. Intra-articular Injection Technique
+
+(`OMS Reference` [p404-p405])
+
+1. Prepare the preauricular area aseptically.
+2. Ask the patient to open and close while palpating the joint; place a mouth prop between the last posterior teeth to keep the mouth wide open, making the cavity accessible.
+3. Use a **2 mL Luer-lok syringe** with **1 mL hydrocortisone and 0.5 mL 2% lignocaine** and a **25 G, 1.5 inch needle**.
+4. With the condyle forward, direct the needle **inward, forward and upward** until it strikes the roof of the glenoid fossa at **2 to 3 cm** depth.
+5. Withdraw about half a centimetre, aspirate and inject **1 mL slowly into the upper joint cavity**.
+6. Redirect further downward and inject the rest into the **lower cavity**.
+7. Cover with antibiotic and anti-inflammatory regime.
+
+
+#### 4. Occlusal Splints: Uses
+
+(`OMS Reference` [p405-p406])
+
+- Temporarily disengage the teeth.
+- Create balanced joint-tooth stabilisation of the mandible.
+- Reduce spasm, contracture and hyperactivity of muscles.
+- Improve or restore vertical dimension.
+- Serve as a safety or protective appliance.
+
+Two types are mostly used; both are **removed while eating**.
+
+
+#### 5. Stabilization and Relaxation Splints
+
+(`OMS Reference` [p405-p406])
+
+**Stabilization splint**
+
+- Used **12 to 18 hours** a day for up to **4 to 6 months**.
+- Acrylic, on the maxillary teeth covering occlusal and incisal surfaces; like a Hawley plate with occlusal coverage.
+- A **flat platform perpendicular to the mandibular incisors** disengages the teeth and relaxes the muscles.
+- Recall at **2 week** intervals until occlusion is stable and muscles are free of tenderness; if no relief by **3 months**, re-evaluate the diagnosis.
+- Reduces load on the retrodiscal area, relieving pain; can remove occlusal interferences associated with bruxism.
+- Prefabricated resilient splints are available against trauma or bruxing forces.
+
+**Relaxation splint:** disengages teeth for a short period (up to **4 weeks**); made over the maxillary incisors with a platform that disengages the mandibular anteriors.
+
+
+#### 6. Arthrocentesis: Rationale, Objectives and Indication
+
+(`OMS Reference` [p406-p407])
+
+Arthrocentesis (lavage or irrigation of the upper joint cavity) is a simple treatment for limited opening with severe pain. Earlier, closed lock was treated conservatively and then by surgical contouring and repositioning of the disk; later arthroscopic lysis and lavage and hydraulic pressure in the upper compartment proved effective. Simple arthrocentesis needs no arthroscope.
+
+**Objectives:** improve disk mobility; eliminate joint inflammation; remove resistance to condylar translation and return to normal function; early physiotherapy; eliminate pain.
+
+**Indication:** all patients refractory to conservative treatment (medication, bite appliance, physiotherapy and joint manipulation).
+
+
+#### 7. Arthrocentesis: Step by Step
+
+(`OMS Reference` [p407])
+
+1. Patient supine, head turned; prepare the preauricular area.
+2. Palpate movements with the index finger and mark two points over the **articular fossa** and the **eminence**.
+3. Auriculotemporal block with **0.5 mL of 2% lignocaine**.
+4. Ensure the mouth is fully stretched open with a **mouth prop** for the whole procedure.
+5. Insert a **19 or 18 G, 1.5 inch needle** into the superior compartment at the posterior mark, about **1 inch** deep, and stabilise it.
+6. Insert a second needle at the eminence mark.
+7. Fill a **10 cc** syringe with **Ringer lactate**, connect to the first needle and distend the space; fluid should flow freely from the second needle **like a fountain**; adjust needles until it does.
+8. Outflow is first blood tinged or turbid, then clear as up to **200 mL** is passed.
+9. At the end inject **1 mL hydrocortisone**, then remove the needles.
+
+
+#### 8. Hypothesis, Aftercare, Results and Advantages
+
+(`OMS Reference` [p407-p408])
+
+**Hypothesis:** lavage washes out **prostaglandin E2 and leukotriene B**. Synovitis may make the disk adhere to the fossa (increased synovial fluid viscosity or a vacuum effect); distension lets the disk slide and restores maximal mouth opening.
+
+**Aftercare:** **naproxen sodium 275 mg** three times daily and **diazepam 2.5 to 5 mg** at bedtime for **2 weeks**, with a night bite appliance; soft diet; physiotherapy from the next day. Can be repeated at **1 week** intervals at least **3 to 4 times**.
+
+**Results:** **80%** improve in pain, opening; clicking or grating disappears in at least **50%**.
+
+**Advantages:** simple; minimum armamentarium; less invasive; inexpensive; highly effective; therapeutic benefit.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: arthrocentesis set-up with two needles in the upper joint space at the fossa and eminence marks, syringe of Ringer lactate, inflow and outflow arrows. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Stabilization versus Relaxation Splint
+
+| Feature | Stabilization | Relaxation |
+| --- | --- | --- |
+| Coverage | All maxillary occlusal and incisal surfaces | Maxillary incisors |
+| Wear | 12-18 hours a day | Short term |
+| Duration | Up to 4-6 months | Up to 4 weeks |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** arthrocentesis set-up with two needles in the upper joint space at the fossa and eminence marks, syringe of Ringer lactate, inflow and outflow arrows.
+
+
+### High-Yield Viva Voce Pearls
+- Is intra-articular steroid routine? (Answer: No, selectively once a month (OMS Reference [p404]).)
+- Needle for intra-articular injection? (Answer: 25 G, 1.5 inch (p405).)
+- Depth to the fossa roof? (Answer: 2 to 3 cm (p405).)
+- Which space is injected first? (Answer: Upper joint cavity (p405).)
+- Daily wear of stabilization splint? (Answer: 12 to 18 hours (p405).)
+- When to re-evaluate diagnosis? (Answer: No relief after 3 months (p405).)
+- Duration of relaxation splint? (Answer: Up to 4 weeks (p406).)
+- Indication for arthrocentesis? (Answer: Failure of conservative treatment (p407).)
+- Lavage solution? (Answer: Ringer lactate (p407).)
+- Lavage volume? (Answer: Up to 200 mL (p407).)
+- Drug instilled at the end? (Answer: 1 mL hydrocortisone (p407).)
+- Mediators washed out? (Answer: Prostaglandin E2 and leukotriene B (p407).)
+- Postoperative NSAID? (Answer: Naproxen sodium 275 mg three times daily (p408).)
+- Success figure? (Answer: 80% improvement in pain and opening (p408).)
+
+
+---
+
+<a id='tmj_ch24_arthroscopy_surgical_treatment'></a>
+## TMJ Arthroscopy and Surgical Treatment of Temporomandibular Joint Dysfunction
+**Category:** Temporomandibular Joint | **Standard:** 15-Mark Essay Model | **Reading Time:** 18 min read
+
+### High-Yield Key Points
+- Arthroscopy was popularised by Ohnishi in 1975 with a 1.7 mm needle arthroscope (OMS Reference, p408).
+- First puncture: 10 mm anterior to the tragus and 2 mm below the canthus-tragus line; second: 20 mm anterior and 10 mm below (p410).
+- Single puncture is for diagnosis; double puncture allows anterior space examination, lavage and surgery (p410-p411).
+- Surgery is only for failure of all noninvasive conservative therapy; open surgery was introduced by Humphrey in 1956 (p412).
+- Condylectomy gave mixed results with open bite, malocclusion and deviation (p413).
+
+> [!TIP]
+> **Clinical Pearl:** Palpate the superficial temporal artery before the first puncture: the entry point lies right beside it.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe TMJ arthroscopy: indications, contraindications, armamentarium, technique and complications.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Arthroscopic anatomy of the TMJ.
+2. **[Predicted]** Puncture points in arthroscopy.
+3. **[Predicted]** Surgical treatment of TMJ dysfunction.
+4. **[Predicted]** Disk surgery.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Who popularised TMJ arthroscopy?
+2. **[Predicted]** Diameter of arthroscope?
+3. **[Predicted]** Name two contraindications.
+
+
+#### 2. Arthroscopy: Definition, Types, Selection and Contraindications
+
+(`OMS Reference` [p408])
+
+> **TMJ arthroscopy:** "Temporomandibular joint arthroscopy consists of the insertion of a especially designed fiberoptic endoscope into a joint compartment for observation (diagnostic) and therapeutic purpose." (`OMS Reference` [p408])
+
+Popularised by **Ohnishi (1975)** with a **1.7 mm** needle type arthroscope.
+
+**Techniques:** single puncture (basic diagnostic); double puncture (therapeutic and surgical).
+
+**Patient selection** (after all conservative methods fail): disk dysfunction; osteoarthrosis; synovial disease; hypomobility from disk problems; hypermobility with severe pain.
+
+**Contraindications:** regional infection; tumor; usual medical contraindications to surgery.
+
+
+#### 3. Instrumentation and Sterilization
+
+(`OMS Reference` [p408])
+
+| Group | Items |
+|---|---|
+| Optical | Arthroscope 1.7 to 2 mm; fiberoptic light source and cables; video camera and cable; monitor; video recorder |
+| Percutaneous puncture | Two cannulas; sharp trocar; blunt obturator |
+| Hand instruments | Biopsy forceps (synovium or fibrocartilage); biopsy scissors (adhesions); curved blunt probe |
+| Irrigation | Ringer lactate; IV delivery system with two connecting tubings; two 3-way stopcocks; Luer-Lok syringe |
+
+**Sterilization:** arthroscope by ethylene oxide, formalin chamber or chemical sterilization; non-optical parts and accessories autoclaved.
+
+
+#### 4. Anesthesia, Position and Marking
+
+(`OMS Reference` [p408, p410])
+
+- **Anesthesia:** local with or without sedation for diagnosis; **general anesthesia** for therapeutic or surgical work.
+- **Position:** dorsal supine, head rotated with affected side up; monitor, camera control and light source placed for direct view.
+- **Distraction:** assistant's padded thumb on the lower molar occlusal surfaces, fingers along the lower border; maintain with a mouth prop.
+
+**Marking** `[p410]`
+
+1. Draw a line from the **mid-tragus to the lateral canthus**.
+2. **First point:** **10 mm anterior** to the tragus, **2 mm inferior** to the line: maximum concavity of the glenoid fossa (check the superficial temporal artery pulse).
+3. **Second point:** **20 mm anterior** to mid-tragus, **10 mm below** the line: peak of the eminence, for double puncture.
+
+**Joint injection:** about **1 to 3 cc** local anesthetic with adrenaline into the superior space with an **18 or 19 G, 1.5 inch** needle, from inferior, posterior and lateral, aiming at the middle of the posterior slope of the eminence: anesthesia, hemostasis and distension.
+
+
+#### 5. Single Puncture Technique
+
+(`OMS Reference` [p410-p411])
+
+1. Sharp trocar in cannula, inserted at the first mark.
+2. Keep perpendicular to the skin, directed **anterosuperiorly at 10 degrees** to the horizontal, aiming at the roof of the fossa; depth about **5 to 10 mm**.
+3. When resistance ceases, withdraw the trocar, insert the blunt obturator and advance to the centre of the joint; average depth **25 to 45 mm**.
+4. Remove the obturator; note backflow.
+5. Lavage with **20 to 25 cc Ringer lactate** to clear blood and debris.
+6. Insert the arthroscope and examine **from known to unknown:** identify a structure for orientation, then rotate, move forward and back and side to side.
+
+
+#### 6. Double Puncture Technique, Instruments and Uses
+
+(`OMS Reference` [p411])
+
+A second entry at the second mark takes the arthroscope, operating instruments or an outflow cannula; it allows examination of the anterior space and lavage without much extravasation. An operating arthroscope has a double channel sheath for instruments under direct vision.
+
+**Surgical hand instruments:** probe (palpating and hooking disk, walls, loose bodies); knives (adhesions); YAG laser (burn, coagulate, vaporise); forceps (loose bodies, biopsy); motorised intra-articular shaver with suction; suturing needle (disk, synovium).
+
+**Uses:** lavage (arthrocentesis); lysis of adhesions; improving disk mobility; sclerotherapy or disk suturing for hypermobility; retrodiscal cauterization; shaving of articular surfaces; biopsy; photographic or video documentation.
+
+
+#### 7. Complications and Drawbacks
+
+(`OMS Reference` [p411])
+
+- Inadequate findings.
+- Costly equipment.
+- Otologic: complete or sensory hearing loss and severe vertigo.
+- Facial paralysis.
+- Instrument breakage.
+- Iatrogenic damage to the disk.
+
+
+#### 8. Arthroscopic Anatomy and Postoperative Care
+
+(`OMS Reference` [p411-p412])
+
+Place the scope at maximum permissible depth and withdraw gradually; horizontal sweeping shows the disk; an angled scope rotates through 360 degrees.
+
+| Structure | Normal appearance |
+|---|---|
+| Synovium | Soft, folded, translucent; capillaries in a spider web pattern; a red-white line marks its junction with the disk |
+| Disk | Milky white, smooth |
+| Articular eminence | Rounded protuberance with highly reflective white fibrocartilage; colour and texture change in degeneration |
+| Glenoid fossa | Round, concave, same fibrocartilage; bone is not seen; gray or brown denuded bone is pathological |
+
+**Zones:** (1) anterior: synovium, anterior slope of eminence, anterior disk; (2) intermediate (avascular): cartilage of eminence and meniscus; (3) posterior: synovium and glenoid fossa. Examination **starts in the posterior zone** with the condyle forward: look for synovitis, adhesions, edema, perforation or prolapse of the disk.
+
+**Postoperative care:** antibiotic ointment and small adhesive dressing; analgesics, anti-inflammatory and muscle relaxants; remove dressing after **24 hours** and start physiotherapy.
+
+
+#### 9. Surgical Treatment of TMJ Dysfunction
+
+(`OMS Reference` [p412-p413])
+
+- First introduced by **Humphrey (1956)**; only after all noninvasive conservative therapy fails.
+- Some operations bypass the obstacle (high condylectomy); others remove or correct it (partial or total discectomy, disk recontouring and repositioning, eminectomy). All have had considerably high success rates.
+- Condylar procedures: condylotomy, osteoplasty (condylar shave or high condylectomy). Theoretically they widen the joint space, lowering intra-articular pressure and load on the retrodiscal tissues.
+
+| Procedure | Detail |
+|---|---|
+| Condylar shave and arthroplasty | Remove several millimetres of articular surface and recontour |
+| Condylectomy | Excision of condyle; mixed results with open bite, malocclusion and deviation on opening |
+| Eminectomy | Improves access for disk reconstruction and reduces the obstacle to translation |
+| Disk surgery | After removal: dermis, temporalis fascia, myofascial flaps, auricular cartilage, or lyophilized cartilage, dura, collagen; alloplasts (Silastic, Proplast, Teflon) may fragment, causing giant cell reaction, lymphadenopathy, bone degeneration and pain |
+
+As printed: "Success rate of open joint surgery is generally 70-80% better than disk surgery." (`OMS Reference` [p413])
+
+
+#### Must-Draw Diagram
+
+Draw in exam: side view of the ear with the canthus-tragus line and the two puncture points with their measurements. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Single versus Double Puncture
+
+| Feature | Single puncture | Double puncture |
+| --- | --- | --- |
+| Purpose | Diagnosis | Therapy and surgery |
+| Entry points | One (10 mm, 2 mm) | Two (adds 20 mm, 10 mm) |
+| Advantage | Simple examination | Anterior space and lavage with little extravasation |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** side view of the ear with the canthus-tragus line and the two puncture points with their measurements.
+
+
+### High-Yield Viva Voce Pearls
+- Who popularised TMJ arthroscopy? (Answer: Ohnishi, 1975 (OMS Reference [p408]).)
+- Diameter of arthroscope? (Answer: 1.7 to 2 mm (p408).)
+- Contraindications? (Answer: Regional infection, tumor, medical unfitness (p408).)
+- Sterilization of arthroscope? (Answer: Ethylene oxide, formalin chamber or chemical (p408).)
+- Reference line for marking? (Answer: Mid-tragus to lateral canthus (p410).)
+- First puncture point? (Answer: 10 mm anterior, 2 mm below (p410).)
+- Second puncture point? (Answer: 20 mm anterior, 10 mm below (p410).)
+- Angle of trocar? (Answer: 10 degrees anterosuperiorly (p410).)
+- Otologic complications? (Answer: Hearing loss and vertigo (p411).)
+- Which laser? (Answer: YAG (p411).)
+- Where does examination begin? (Answer: Posterior zone with condyle forward (p412).)
+- Who introduced surgery for dysfunction? (Answer: Humphrey, 1956 (p412).)
+- Complications of condylectomy? (Answer: Open bite, malocclusion, deviation (p413).)
+- Problem with alloplastic disk replacement? (Answer: Fragmentation with foreign body giant cell reaction (p413).)
 
 
 ---
@@ -26188,6 +27367,7 @@ Draw in exam: Flowchart 43.1: ORN, Stage I (exposed bone, 30 HBO, examine the wo
 - Benign jaw tumors (Ch 38): ameloblastoma 18% of odontogenic tumors, mandible to maxilla 5:1, margin about 2 cm, never curette; AOT anterior maxilla with impacted canine; CEOT driven snow; myxoma tennis racket; fibrous dysplasia ground glass, no radiotherapy; CGCG check calcium and PTH; KCOT lining 5-8 cells, PTCH, Carnoy's 1.54 mm (OMS Reference, p692-p751).
 - TMJ (Ch 22): ginglymodiarthrodial joint; disk zones 2, 1, 3 mm; upper space 1.2 mL, lower 0.9 mL; dislocation reduced by downward then backward pressure, barrel bandage 10-14 days; eminence 1.5 cm in front of the meatus; incise temporal fascia within 0.8 cm of the canal (OMS Reference, p351-p375).
 - TMJ ankylosis (Ch 23): trauma 26-75%, infection 44-68%; bird face when bilateral; Sawhney I-IV; gap at least 1 cm; Kaban resection 1-1.5 cm and coronoidectomy to 35 mm; costochondral 5th-7th rib (OMS Reference, p376-p393).
+- MPDS (Ch 24): 3:1 female, 15-40 years; trigger points and jump sign; opening 40-50 mm, protrusion and lateral 10 mm; no adrenaline in muscle injections; NSAIDs 14-21 days; stabilization splint 12-18 h; arthrocentesis with Ringer lactate to 200 mL; arthroscopy points 10/2 and 20/10 mm (OMS Reference, p394-p413).
 
 > [!TIP]
 > **Clinical Pearl:** Keep three number sets sharp: the nerve resting potential (-70 to -90 mV), the dose limits (4.4 or 7.0 mg/kg lignocaine; 0.2 or 0.04 mg epinephrine) and the injection depths (PSA 16 mm, Gow-Gates 25 mm, Vazirani-Akinosi 25-30 mm).
@@ -26649,6 +27829,22 @@ Draw in exam: Flowchart 43.1: ORN, Stage I (exposed bone, 30 HBO, examine the wo
 | Kaban 1990 | Resect **1-1.5 cm**; opening target **35 mm** `[p387]` |
 | Costochondral graft | Ribs **5-7**; junction **1.5 cm**; gap **0.5-1 cm** `[p388]` |
 | Frey's syndrome | Starch iodine test; radiation **50 Gy** `[p393]` |
+
+
+#### MPDS and Internal Derangement (Ch 24): Numbers and Names
+
+| Item | Exact Value / Fact (`OMS Reference`) |
+|---|---|
+| History | Costen **1934**, Schwartz **1956**, Laskin **1969** `[p394]` |
+| Epidemiology | **30%**, female:male **3:1**, **15-40** years `[p394]` |
+| Range of motion | Opening **40-50 mm**; protrusion and lateral **10 mm** `[p397]` |
+| Auriculotemporal block | **27/26 G**, **1 cm**, **1.5 mL** `[p403]` |
+| NSAIDs | **14-21 days** `[p404]` |
+| Ultrasound | **0.7-1.0 W/cm2**, **10 min**, alternate days `[p404]` |
+| Splints | Stabilization **12-18 h**, **4-6 months**; relaxation up to **4 weeks** `[p405-p406]` |
+| Arthrocentesis | Up to **200 mL**; **80%** improve `[p407-p408]` |
+| Arthroscopy | Ohnishi **1975**, **1.7 mm**; points **10/2 mm** and **20/10 mm** `[p408, p410]` |
+| Open surgery | Humphrey **1956**; success **70-80%** `[p412-p413]` |
 
 
 ### High-Yield Viva Voce Pearls
