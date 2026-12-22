@@ -126,7 +126,7 @@ CHAPTERS = [
             "A displaced tooth or root must be retrieved before any other treatment (p833).",
             "Surgical drainage: trocar and cannula below the inferior turbinate through the thin medial wall (p834).",
         ],
-        "Unilateral foul nasal discharge in a dentate adult is dental until proved otherwise.",
+        "Eradicate the dental cause as well: a socket or communication that stays infected keeps the sinusitis going.",
         (
             ["Discuss the etiology, pathology, diagnosis and management of chronic maxillary sinusitis."],
             ["Chronic maxillary sinusitis.", "Surgical drainage of the maxillary sinus."],

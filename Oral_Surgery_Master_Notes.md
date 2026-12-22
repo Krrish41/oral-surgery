@@ -27627,7 +27627,7 @@ Draw in exam: a flow chart of the antral regimen: rest and fluids, antimicrobial
 - Surgical drainage: trocar and cannula below the inferior turbinate through the thin medial wall (p834).
 
 > [!TIP]
-> **Clinical Pearl:** Unilateral foul nasal discharge in a dentate adult is dental until proved otherwise.
+> **Clinical Pearl:** Eradicate the dental cause as well: a socket or communication that stays infected keeps the sinusitis going.
 
 ### Comprehensive 15-Mark Structural Monograph
 
