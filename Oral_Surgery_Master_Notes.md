@@ -40350,7 +40350,13 @@ Draw in exam: the three Spiekermann bone defects around an implant. View the int
 - Loose foreign body in the wound, such as calculus or a broken bone piece.
 - Preexisting extensive granulation tissue in the extraction socket.
 
-The chapter heading also names **reactionary bleeding**, but the text does not define it.
+The chapter heading also names **reactionary bleeding**, but the chapter text does not define it. The book's **Appendix 1** (`OMS Reference` [p1120]) does:
+
+| Type | Definition in Appendix 1 |
+|---|---|
+| **Primary hemorrhage** | Hemorrhage at the time of surgery |
+| **Reactionary hemorrhage** | Hemorrhage within few hours after surgery, when vasoconstriction of damaged blood vessels has ceased |
+| **Secondary hemorrhage** | Hemorrhage up to 14 days postoperatively, as a result of infection |
 
 
 #### 5. Internal, External and Spontaneous Bleeding
