@@ -107,288 +107,299 @@
 102. [Mallampati Grading and Thyromental Distance (Patil's Test)](#ga_ch11_airway_tests) - *General Anesthesia and Sedation*
 103. [Cardiovascular and Respiratory Assessment and Risk Factors](#ga_ch11_systemic_risk) - *General Anesthesia and Sedation*
 104. [Laboratory Tests and ASA Physical Status Classification](#ga_ch11_labs_asa) - *General Anesthesia and Sedation*
-105. [Exodontia: Definitions, Techniques of Extraction, Indications & Contraindications](#exo_ch18_techniques_indications_contraindications) - *Exodontia and Minor Oral Surgery*
-106. [Extraction Forceps, Elevators & Mechanical Principles (Lever, Wedge, Wheel and Axle)](#exo_ch18_forceps_elevators_mechanical_principles) - *Exodontia and Minor Oral Surgery*
-107. [Intra-alveolar (Simple) Extraction: Preparation, Positions & Step-by-Step Procedure](#exo_ch18_simple_extraction_procedure) - *Exodontia and Minor Oral Surgery*
-108. [Complications of Tooth Extraction & Post-Extraction Care (with Appendix 1 Management)](#exo_ch18_complications_post_extraction_care) - *Exodontia and Minor Oral Surgery*
-109. [Minor Oral Surgery: Purpose, Principles, Surgical Diagnosis & Basic Necessities](#exo_ch19_principles_surgical_diagnosis_necessities) - *Exodontia and Minor Oral Surgery*
-110. [Transalveolar (Open) Extraction: Indications, Pre-extraction Assessment, Multiple Extractions & Postage Stamp Technique](#exo_ch19_transalveolar_extraction_assessment_postage_stamp) - *Exodontia and Minor Oral Surgery*
-111. [Incisions and Flap Design in Oral Surgery](#exo_ch19_incisions_flap_design) - *Exodontia and Minor Oral Surgery*
-112. [Tissue Handling, Hemostasis, Dead Space, Decontamination & Debridement](#exo_ch19_tissue_handling_hemostasis_dead_space_debridement) - *Exodontia and Minor Oral Surgery*
-113. [Impacted Teeth: Definitions, Terminology, Etiology & Theories of Impaction](#exo_ch20_impaction_definitions_etiology) - *Exodontia and Minor Oral Surgery*
-114. [Supernumerary Teeth & Frequency of Impacted Teeth](#exo_ch20_supernumerary_teeth_frequency) - *Exodontia and Minor Oral Surgery*
-115. [Indications for Removal of Impacted Third Molars, Pericoronitis & Risk-Benefit](#exo_ch20_indications_pericoronitis_risk_benefit) - *Exodontia and Minor Oral Surgery*
-116. [Classification of Impacted Teeth: AAOMS, Winter, Pell and Gregory, Quek, Maxillary Third Molar & Canine Classes](#exo_ch20_classification_impacted_teeth) - *Exodontia and Minor Oral Surgery*
-117. [Radiological Examination, Factors of Surgical Difficulty & Difficulty Indices](#exo_ch20_radiology_difficulty_indices) - *Exodontia and Minor Oral Surgery*
-118. [Surgical Removal of Impacted Teeth: Isolation, Anesthesia, Flaps, Bone Removal, Sectioning & Closure](#exo_ch20_surgical_removal_technique) - *Exodontia and Minor Oral Surgery*
-119. [Germectomy, Coronectomy & Complications of Impacted Tooth Surgery](#exo_ch20_germectomy_coronectomy_complications) - *Exodontia and Minor Oral Surgery*
-120. [Surgical Endodontics: Definition, Objectives, Indications & Contraindications](#exo_ch21_surgical_endodontics_indications_contraindications) - *Exodontia and Minor Oral Surgery*
-121. [Apicoectomy: Procedures, Flaps, Steps, Retropreparation, Retrograde Filling & Complications](#exo_ch21_apicoectomy_technique_retrograde_filling) - *Exodontia and Minor Oral Surgery*
-122. [Anatomy of the Temporomandibular Joint: Bony Components, Capsule, Ligaments and Articular Disk](#tmj_ch22_anatomy_capsule_ligaments_disk) - *Temporomandibular Joint*
-123. [TMJ: Blood Supply, Nerve Supply, Movements and Distinctive Features](#tmj_ch22_nerve_supply_movements_features) - *Temporomandibular Joint*
-124. [Classification of Temporomandibular Joint Disorders and Trismus](#tmj_ch22_disorders_classification_trismus) - *Temporomandibular Joint*
-125. [Dislocation of the TMJ: Classification, Acute Dislocation, Reduction and Long-standing Dislocation](#tmj_ch22_acute_and_long_standing_dislocation) - *Temporomandibular Joint*
-126. [Chronic Recurrent (Habitual) Dislocation of the TMJ: Etiology, Management and Eminectomy](#tmj_ch22_recurrent_dislocation_and_eminectomy) - *Temporomandibular Joint*
-127. [Surgical Approaches to the Temporomandibular Joint and Mandibular Condyle](#tmj_ch22_surgical_approaches) - *Temporomandibular Joint*
-128. [TMJ Ankylosis: Definition, Classification, Etiopathology and Pathogenesis](#tmj_ch23_definition_classification_etiology) - *Temporomandibular Joint*
-129. [TMJ Ankylosis: Clinical Features, Radiology, Sawhney and CT Grading, and Sequelae](#tmj_ch23_clinical_features_diagnosis_grading) - *Temporomandibular Joint*
-130. [Management of TMJ Ankylosis: Condylectomy, Gap Arthroplasty and Interpositional Arthroplasty](#tmj_ch23_condylectomy_gap_interpositional_arthroplasty) - *Temporomandibular Joint*
-131. [Kaban's Protocol, Temporalis Myofascial Flap and Costochondral Graft Reconstruction](#tmj_ch23_kaban_protocol_temporalis_costochondral) - *Temporomandibular Joint*
-132. [Complications of Ankylosis Surgery, Frey's Syndrome and Reankylosis](#tmj_ch23_complications_frey_syndrome_recurrence) - *Temporomandibular Joint*
-133. [Myofascial Pain Dysfunction Syndrome: Definition, History, Trigger Points and Etiopathogenesis](#tmj_ch24_mpds_definition_etiology) - *Temporomandibular Joint*
-134. [MPDS: Symptoms, History Taking and Physical Examination of the Masticatory System](#tmj_ch24_symptoms_history_examination) - *Temporomandibular Joint*
-135. [MPDS and TMJ Disorders: Radiographs, Advanced Imaging and Psychological Evaluation](#tmj_ch24_imaging_psychological_evaluation) - *Temporomandibular Joint*
-136. [Internal Derangement of the TMJ: Disk Displacement with and without Reduction](#tmj_ch24_internal_derangement) - *Temporomandibular Joint*
-137. [Management of MPDS: Objectives, Diagnostic Blocks, Medication, Physiotherapy and Stress Control](#tmj_ch24_management_medical_physiotherapy) - *Temporomandibular Joint*
-138. [TMJ Intra-articular Injection, Occlusal Splints and Arthrocentesis](#tmj_ch24_injections_splints_arthrocentesis) - *Temporomandibular Joint*
-139. [TMJ Arthroscopy and Surgical Treatment of Temporomandibular Joint Dysfunction](#tmj_ch24_arthroscopy_surgical_treatment) - *Temporomandibular Joint*
-140. [General Care of the Injured Patient and Basic Principles: Priorities, Bleeding Control and Circulation](#trauma_ch29_general_care_principles_abc) - *Maxillofacial Trauma*
-141. [Airway Maintenance in Maxillofacial Trauma: Causes of Obstruction, Nonsurgical Measures and Tracheostomy](#trauma_ch29_airway_maintenance_tracheostomy) - *Maxillofacial Trauma*
-142. [Soft Tissue Injuries of the Face: Wound Management, Types of Wounds, Gunshot Injuries and Supportive Therapy](#trauma_ch29_soft_tissue_injuries_wound_management) - *Maxillofacial Trauma*
-143. [Maxillofacial Skeletal Injuries: Etiology, Preliminary Examination and History Taking](#trauma_ch30_etiology_preliminary_examination_history) - *Maxillofacial Trauma*
-144. [Local Clinical Examination of Maxillofacial Injuries: Extraoral, Intraoral, CSF Leak and Radiological Examination](#trauma_ch30_clinical_examination_radiology) - *Maxillofacial Trauma*
-145. [Fractures of the Jaw Bones: Signs and Symptoms, Principles of Treatment, Reduction (Closed and Open) and Immobilization](#trauma_ch30_fracture_signs_principles_of_treatment) - *Maxillofacial Trauma*
-146. [Intermaxillary Fixation: Dental Wiring Techniques (Essig, Gilmer, Risdon, Ivy, Stout) and Erich Arch Bars](#trauma_ch30_dental_wiring_arch_bars) - *Maxillofacial Trauma*
-147. [Splints for Jaw Fractures: Lateral Compression Splint, Gunning Splint, Peralveolar and Circumferential Wiring, Cast Metal Splint](#trauma_ch30_splints_peralveolar_circumferential_wiring) - *Maxillofacial Trauma*
-148. [Methods of Fixation: External Fixation (Head Cap, Halo), Internal Suspension, Transosseous Wiring, Antral Pack and Balloon](#trauma_ch30_methods_of_fixation_external_internal_suspension) - *Maxillofacial Trauma*
-149. [Bone Plate Osteosynthesis: Compression (AO) Plates, Champy Miniplates, Ideal Osteosynthesis Lines and Complications](#trauma_ch30_bone_plate_osteosynthesis_miniplates) - *Maxillofacial Trauma*
-150. [Applied and Surgical Anatomy of the Middle Third of the Face: Boundaries, Pillars, Nerves, Vessels and Orbit](#trauma_ch31_midface_applied_surgical_anatomy) - *Maxillofacial Trauma*
-151. [Classification of Midfacial Fractures: LeFort, Erich, Rowe and Williams, Marciani Modification and Dentoalveolar Fractures](#trauma_ch31_classification_of_midface_fractures) - *Maxillofacial Trauma*
-152. [LeFort I, II and III Fractures and Midline Separation of the Maxilla: Fracture Lines and Clinical Signs](#trauma_ch31_lefort_fractures_signs) - *Maxillofacial Trauma*
-153. [Fractures of the Zygomatic Complex: Applied Anatomy, Displacement, Classifications (Rowe, Manson, Zing, Ogata) and Signs](#trauma_ch31_zygomatic_complex_fractures) - *Maxillofacial Trauma*
-154. [Diplopia in Midface and Zygomatic Fractures: Types, Causes, Ocular Level, Forced Duction Test and Hess Chart](#trauma_ch31_diplopia_forced_duction_hess) - *Maxillofacial Trauma*
-155. [Enophthalmos, Blindness and Retrobulbar Hemorrhage in Midface Fractures](#trauma_ch31_enophthalmos_blindness_retrobulbar_hemorrhage) - *Maxillofacial Trauma*
-156. [Principles of Treatment of Midfacial Fractures and Methods of Reduction: Manual, Disimpaction Forceps and Elastic Traction](#trauma_ch32_principles_methods_of_reduction_midface) - *Maxillofacial Trauma*
-157. [Conservative and Open Treatment of Midface Fractures: Fixation by LeFort Type, Incisions and Manson's Energy Table](#trauma_ch32_conservative_open_treatment_midface) - *Maxillofacial Trauma*
-158. [Fracture of the Floor of the Orbit (Blow-out Fracture): Mechanism, Diagnosis and Treatment](#trauma_ch32_blowout_orbital_floor_fracture) - *Maxillofacial Trauma*
-159. [Treatment of Zygomatic Complex Fractures: Approaches (Gillies, Keen), Fixation Sites, Orbital Floor and Rim, Coronoid and Malunion](#trauma_ch32_zygomatic_fracture_treatment_approaches) - *Maxillofacial Trauma*
-160. [Fractures of the Nasal Bones: Types, Diagnosis, Closed Reduction (Walsham's and Asche's Forceps), Packing and Splints](#trauma_ch32_nasal_bone_fractures_treatment) - *Maxillofacial Trauma*
-161. [Applied Surgical Anatomy of the Mandible: Structure, Trajectories, Areas of Weakness, Blood Supply and Nerve Supply](#trauma_ch33_applied_anatomy_mandible) - *Maxillofacial Trauma*
-162. [Muscle Action and Displacement of Mandibular Fractures: Symphysis, Canine, Body and Edentulous Mandible](#trauma_ch33_muscle_action_displacement_mandibular_fractures) - *Maxillofacial Trauma*
-163. [Mandibular Fractures: Incidence, Etiology, Kruger's General Classification and Anatomical Classifications](#trauma_ch33_incidence_etiology_kruger_anatomical_classification) - *Maxillofacial Trauma*
-164. [Favorable and Unfavorable Fractures, Kazanjian and Converse Classification, AO (FLOSA) Classification and Grades of Severity](#trauma_ch33_favorability_kazanjian_ao_classification) - *Maxillofacial Trauma*
-165. [Mandibular Fractures in Children: Incidence, Conservative Therapy, Splints and Open Reduction](#trauma_ch34_mandibular_fractures_in_children) - *Maxillofacial Trauma*
-166. [Closed Reduction of Adult Mandibular Fractures and Indications for Open Reduction](#trauma_ch34_closed_reduction_and_open_reduction_indications) - *Maxillofacial Trauma*
-167. [Surgical Approaches to the Mandible: Intraoral Symphysis and Body Approaches and Risdon's Extraoral Incision](#trauma_ch34_surgical_approaches_to_the_mandible) - *Maxillofacial Trauma*
-168. [Transosseous Wiring: Upper Border and Lower Border Techniques and Detached Bone Fragments](#trauma_ch34_transosseous_wiring_upper_and_lower_border) - *Maxillofacial Trauma*
-169. [Teeth in the Line of Fracture: Old and Present Concepts, Management and Absolute Indications for Removal](#trauma_ch34_teeth_in_the_line_of_fracture) - *Maxillofacial Trauma*
-170. [Bone Plating in Mandibular Fractures: Noncompression Miniplate Osteosynthesis, Specifications, Technique and Complications](#trauma_ch34_bone_plating_miniplate_osteosynthesis) - *Maxillofacial Trauma*
-171. [Compression Plates (DCP and Eccentric DCP) and Reconstruction Plates in Mandibular Fractures](#trauma_ch34_compression_and_reconstruction_plates) - *Maxillofacial Trauma*
-172. [Mandibular Fractures with Multiple Facial Fractures and Fractures of the Edentulous Mandible](#trauma_ch34_multiple_facial_fractures_and_edentulous_mandible) - *Maxillofacial Trauma*
-173. [Complications of Mandibular Fracture Management: Early Complications, Malunion, Delayed Union and Nonunion](#trauma_ch34_complications_of_mandibular_fracture_management) - *Maxillofacial Trauma*
-174. [Incidence and Classification of Condylar Fractures: Unilateral or Bilateral, Rowe and Killey, MacLennan and Wassmund](#trauma_ch35_incidence_and_classification_of_condylar_fractures) - *Maxillofacial Trauma*
-175. [Comprehensive and Other Classifications of Condylar Fractures: Lindhal, Thoma, and Spiessel and Schroll](#trauma_ch35_lindhal_thoma_spiessel_classifications) - *Maxillofacial Trauma*
-176. [Etiology and Mechanism of Condylar Fractures](#trauma_ch35_etiology_and_mechanism_of_condylar_fractures) - *Maxillofacial Trauma*
-177. [Diagnostic Findings and Clinical Features of Condylar Fractures](#trauma_ch35_diagnostic_findings_of_condylar_fractures) - *Maxillofacial Trauma*
-178. [Nonsurgical Management of Condylar Fractures](#trauma_ch35_nonsurgical_management_of_condylar_fractures) - *Maxillofacial Trauma*
-179. [Surgical Correction of Condylar Fractures: Indications, Approaches and Fixation by Wiring or Miniplates](#trauma_ch35_surgical_correction_of_condylar_fractures) - *Maxillofacial Trauma*
-180. [Malunion (Dysarthrosis, Meta-arthrosis) and Pseudoarthrosis of the Mandibular Condyle](#trauma_ch35_malunion_dysarthrosis_meta_arthrosis_pseudoarthrosis) - *Maxillofacial Trauma*
-181. [Preprosthetic Surgery: Definition, Objectives, Ideal Denture Base, Examination and Treatment Planning](#prepros_ch36_definition_objectives_denture_base_examination) - *Preprosthetic Surgery*
-182. [Pathophysiology of Edentulous Bone Loss: Causes, Rate and Patterns of Residual Ridge Resorption](#prepros_ch36_edentulous_bone_loss_resorption_patterns) - *Preprosthetic Surgery*
-183. [Alveolectomy and Alveoloplasty: Simple, Intraseptal (Dean), Obwegeser Modification and Secondary](#prepros_ch36_alveolectomy_and_alveoloplasty) - *Preprosthetic Surgery*
-184. [Unfavorable Undercuts and Exostoses: Genial Tubercle, Mylohyoid Ridge, Palatal and Mandibular Tori](#prepros_ch36_genial_tubercle_mylohyoid_ridge_and_tori) - *Preprosthetic Surgery*
-185. [Maxillary Tuberosity Reduction and Soft Tissue Surgery: Flabby Ridge, Denture Hyperplasia, Epulis Fissurata, Papillary Hyperplasia](#prepros_ch36_tuberosity_reduction_and_soft_tissue_surgery) - *Preprosthetic Surgery*
-186. [Frenectomy: Maxillary Labial and Lingual Frenum (Ankyloglossia), Techniques and Complications](#prepros_ch36_frenectomy_labial_and_lingual) - *Preprosthetic Surgery*
-187. [Ridge Extension: Vestibuloplasty of the Labial and Buccal Vestibule (Submucosal, Pocket Inlay, Kazanjian, Godwin, Clark, Obwegeser)](#prepros_ch36_vestibuloplasty_labial_buccal_techniques) - *Preprosthetic Surgery*
-188. [Lingual Vestibuloplasty (Floor of Mouth Lowering): Trauner, Caldwell and Obwegeser Techniques](#prepros_ch36_lingual_vestibuloplasty_floor_of_mouth_lowering) - *Preprosthetic Surgery*
-189. [Ridge Augmentation: Aims, Materials, Superior and Inferior Border, Interpositional, Onlay, Visor and Pedicled Osteotomy](#prepros_ch36_ridge_augmentation_mandibular_and_maxillary) - *Preprosthetic Surgery*
-190. [Sinus Lift, Augmentation with Orthognathic Surgery and Posterior Maxillary Segmental Osteotomy](#prepros_ch36_sinus_lift_orthognathic_augmentation_pmso) - *Preprosthetic Surgery*
-191. [Distraction Osteogenesis for Preprosthetic Purpose and Piezosurgical Ridge Splitting](#prepros_ch36_distraction_osteogenesis_and_ridge_split) - *Preprosthetic Surgery*
-192. [Mental Nerve Transposition and Repositioning of the Inferior Alveolar Nerve](#prepros_ch36_mental_nerve_and_inferior_alveolar_nerve_repositioning) - *Preprosthetic Surgery*
-193. [Cysts of the Jaws and Soft Tissues: Definition, Classification and Cells of Origin](#cyst_ch37_definition_and_classification_of_cysts) - *Cysts and Tumors*
-194. [Cyst Initiation, Enlargement Theories, Bone Resorption and Regression](#cyst_ch37_initiation_enlargement_bone_resorption_regression) - *Cysts and Tumors*
-195. [Primordial Cyst: Clinical, Radiographic and Histological Features, Recurrence and Bramley's Management](#cyst_ch37_primordial_cyst) - *Cysts and Tumors*
-196. [Dentigerous (Follicular) Cyst: Features, Radiographic Types, Treatment and Prognosis](#cyst_ch37_dentigerous_cyst) - *Cysts and Tumors*
-197. [Lateral Periodontal, Botryoid, Glandular Odontogenic and Gingival Cysts (Adult and Newborn)](#cyst_ch37_lateral_periodontal_botryoid_glandular_gingival_cysts) - *Cysts and Tumors*
-198. [Calcifying Odontogenic Cyst (Gorlin's Cyst): Classification, Ghost Cells and Treatment](#cyst_ch37_calcifying_odontogenic_gorlin_cyst) - *Cysts and Tumors*
-199. [Radicular Cyst, Residual Cyst, Paradental Cyst and Multiple Cysts](#cyst_ch37_radicular_residual_paradental_and_multiple_cysts) - *Cysts and Tumors*
-200. [Nonodontogenic Developmental Cysts: Median Mandibular, Median Palatal, Globulomaxillary, Nasopalatine, Nasolabial and Median Lingual](#cyst_ch37_fissural_nasopalatine_nasolabial_cysts) - *Cysts and Tumors*
-201. [Pseudocysts: Solitary (Traumatic) Bone Cyst and Stafne's Idiopathic Bone Cavity](#cyst_ch37_solitary_bone_cyst_and_stafne_cavity) - *Cysts and Tumors*
-202. [Aneurysmal Bone Cyst: Features, Histology and Treatment Options Including Embolization](#cyst_ch37_aneurysmal_bone_cyst) - *Cysts and Tumors*
-203. [Cysts of the Maxillary Antrum, Mucocele and Ranula](#cyst_ch37_antral_cysts_mucocele_and_ranula) - *Cysts and Tumors*
-204. [Developmental Soft Tissue Cysts: Dermoid, Epidermoid, Branchial, Thyroglossal, Cystic Hygroma, Parasitic and Heterotopic](#cyst_ch37_dermoid_branchial_thyroglossal_hygroma_parasitic) - *Cysts and Tumors*
-205. [Diagnosis of Cysts of the Jaws: Clinical Features, Vitality Tests, Radiography, Aspiration, Biopsy and Assessment](#cyst_ch37_diagnosis_aspiration_biopsy_assessment) - *Cysts and Tumors*
-206. [Marsupialization (Decompression): Principle, Indications, Partsch I, Partsch II (Waldron) and Opening into Nose or Antrum](#cyst_ch37_marsupialization_partsch_and_modifications) - *Cysts and Tumors*
-207. [Enucleation of Cysts: Packing, Primary Closure (Intraoral and Extraoral), Reconstruction, Complications and Follow Up](#cyst_ch37_enucleation_complications_follow_up) - *Cysts and Tumors*
-208. [Benign Jaw Tumors: Definitions and Classifications (Odontogenic and Nonodontogenic)](#cyst_ch38_definitions_classification) - *Cysts and Tumors*
-209. [Clinical Evaluation of a Jaw Lesion: History, Examination, Imaging and Biopsy](#cyst_ch38_evaluation_biopsy) - *Cysts and Tumors*
-210. [Principles of Surgical Management of Jaw Tumors, Resection Terminology and Enucleation](#cyst_ch38_surgical_principles_enucleation) - *Cysts and Tumors*
-211. [Marginal (En Bloc) Resection and Peripheral Osteotomy: Intraoral and Extraoral](#cyst_ch38_marginal_resection_peripheral_osteotomy) - *Cysts and Tumors*
-212. [Segmental Resection of the Mandible: Intraoral and Extraoral Approach, Disarticulation and Midline Resection](#cyst_ch38_segmental_resection_disarticulation) - *Cysts and Tumors*
-213. [Maxillectomy for Jaw Tumors: Weber-Fergusson Access, Bone Cuts, Obturator and Modifications](#cyst_ch38_maxillectomy) - *Cysts and Tumors*
-214. [Reconstruction after Jaw Resection: Need, Timing, Immediate and Delayed](#cyst_ch38_reconstruction_after_resection) - *Cysts and Tumors*
-215. [Ameloblastoma: Definition, Origin, Classification, Clinical and Radiological Features](#cyst_ch38_ameloblastoma_clinical_radiology) - *Cysts and Tumors*
-216. [Ameloblastoma: Histopathology and Variants](#cyst_ch38_ameloblastoma_histology_variants) - *Cysts and Tumors*
-217. [Ameloblastoma: Management, Margins, Maxillary Guidelines and Recurrence](#cyst_ch38_ameloblastoma_management) - *Cysts and Tumors*
-218. [Calcifying Epithelial Odontogenic (Pindborg), Squamous and Clear Cell Odontogenic Tumors](#cyst_ch38_ceot_squamous_clear_cell) - *Cysts and Tumors*
-219. [Ameloblastic Fibroma, Fibro-odontoma, Fibrodentinoma and Adenomatoid Odontogenic Tumor](#cyst_ch38_mixed_tumors_aot) - *Cysts and Tumors*
-220. [Odontoma: Compound and Complex Composite Odontoma](#cyst_ch38_odontoma) - *Cysts and Tumors*
-221. [Odontogenic Fibroma, Odontogenic Myxoma and Benign Cementoblastoma](#cyst_ch38_odontogenic_fibroma_myxoma_cementoblastoma) - *Cysts and Tumors*
-222. [Ossifying Fibroma and Juvenile Aggressive Ossifying Fibroma](#cyst_ch38_ossifying_fibroma) - *Cysts and Tumors*
-223. [Osteoma, Gardner Syndrome, Benign Osteoblastoma and Osteochondroma](#cyst_ch38_osteoma_osteoblastoma_osteochondroma) - *Cysts and Tumors*
-224. [Fibro-osseous Lesions and Fibrous Dysplasia of the Jaws](#cyst_ch38_fibrous_dysplasia) - *Cysts and Tumors*
-225. [Cemento-osseous Dysplasias: Periapical, Focal and Florid](#cyst_ch38_cemento_osseous_dysplasias) - *Cysts and Tumors*
-226. [Giant Cell Lesions of the Jaws: Cherubism and Central Giant Cell Granuloma](#cyst_ch38_cherubism_giant_cell_granuloma) - *Cysts and Tumors*
-227. [Keratocystic Odontogenic Tumor: History, Definition, Etiology, Clinical and Radiological Features](#cyst_ch38_kcot_features) - *Cysts and Tumors*
-228. [KCOT: Histopathology, Malignant Change, Recurrence, Genetics and Aspiration](#cyst_ch38_kcot_histology_recurrence) - *Cysts and Tumors*
-229. [KCOT: Treatment Modalities, Bramley's Plan, Carnoy's Solution and Recurrence Data](#cyst_ch38_kcot_treatment) - *Cysts and Tumors*
-230. [Basal Cell Nevus (Gorlin) Syndrome and Future Trends in KCOT](#cyst_ch38_basal_cell_nevus_syndrome) - *Cysts and Tumors*
-231. [Parotid Gland: Surgical Anatomy, Stensen's Duct and Facial Nerve Relations](#saliv_ch39_parotid_anatomy) - *Salivary Gland Disorders*
-232. [Submandibular, Sublingual and Minor Salivary Glands: Surgical Anatomy](#saliv_ch39_submandibular_sublingual_minor) - *Salivary Gland Disorders*
-233. [Salivary Physiology: Secretomotor Pathways, Composition and Functions of Saliva](#saliv_ch39_physiology_saliva) - *Salivary Gland Disorders*
-234. [Classification of Salivary Gland Diseases, Sialorrhea and Xerostomia](#saliv_ch39_classification_sialorrhea_xerostomia) - *Salivary Gland Disorders*
-235. [Sialolithiasis: Etiopathogenesis, Clinical Features, Investigations and Complications](#saliv_ch39_sialolithiasis) - *Salivary Gland Disorders*
-236. [Management of Sialolithiasis: Transoral Sialolithotomy, Lithotripsy and Sialoendoscopy](#saliv_ch39_stone_management) - *Salivary Gland Disorders*
-237. [Sialadenitis: Mumps, Acute Bacterial and Chronic Bacterial Infection](#saliv_ch39_sialadenitis_mumps_bacterial) - *Salivary Gland Disorders*
-238. [Mucocele and Ranula: Salivary Gland Cysts](#saliv_ch39_mucocele_ranula) - *Salivary Gland Disorders*
-239. [Salivary Gland Tumors: Distribution, Pleomorphic Adenoma and Warthin's Tumor](#saliv_ch39_benign_tumors) - *Salivary Gland Disorders*
-240. [Malignant Salivary Tumors and Necrotizing Sialometaplasia](#saliv_ch39_malignant_sialometaplasia) - *Salivary Gland Disorders*
-241. [Sialadenosis and Sjogren's Syndrome](#saliv_ch39_sialadenosis_sjogren) - *Salivary Gland Disorders*
-242. [Sialography: Indications, Contraindications, Technique and Interpretation](#saliv_ch39_sialography) - *Salivary Gland Disorders*
-243. [Salivary Imaging: Plain Films, Scintigraphy, CT, MRI and Ultrasound](#saliv_ch39_imaging_other) - *Salivary Gland Disorders*
-244. [Clinical Examination, Differential Diagnosis and Sialochemistry of Salivary Swellings](#saliv_ch39_examination_dd_sialochemistry) - *Salivary Gland Disorders*
-245. [Parotidectomy: Indications, Incisions, Facial Nerve Identification and Steps](#saliv_ch39_parotidectomy_facial_nerve) - *Salivary Gland Disorders*
-246. [Submandibular Gland Excision and Complications of Salivary Gland Surgery](#saliv_ch39_submandibular_excision_complications) - *Salivary Gland Disorders*
-247. [Orofacial Clefts: Definition, Incidence, Risk of Recurrence and Etiology](#cleft_ch40_incidence_etiology) - *Orofacial Clefts*
-248. [Embryology of the Face and Palate and the Theories of Cleft Formation](#cleft_ch40_embryology) - *Orofacial Clefts*
-249. [Classification of Cleft Lip and Palate, and Associated Syndromes](#cleft_ch40_classification_syndromes) - *Orofacial Clefts*
-250. [Problems of the Cleft Child: Deformity, Hearing, Teeth, Feeding and Speech](#cleft_ch40_problems_feeding_speech) - *Orofacial Clefts*
-251. [Management Protocol of the Cleft Patient: Team, Timing by Age and by Dentition](#cleft_ch40_management_protocol) - *Orofacial Clefts*
-252. [Presurgical Nasoalveolar Moulding (NAM)](#cleft_ch40_nam) - *Orofacial Clefts*
-253. [Alveolar Bone Grafting and Orthodontics in Cleft Lip and Palate](#cleft_ch40_alveolar_graft_orthodontics) - *Orofacial Clefts*
-254. [Unilateral Cleft Lip Repair: Millard's Rotation Advancement](#cleft_ch40_unilateral_lip_repair) - *Orofacial Clefts*
-255. [Bilateral Cleft Lip Repair and Columellar Lengthening](#cleft_ch40_bilateral_lip_repair) - *Orofacial Clefts*
-256. [Cleft Palate Repair: Functions of the Palate, Techniques and Postoperative Care](#cleft_ch40_palate_repair) - *Orofacial Clefts*
-257. [Maxillary Sinus: Anatomy, Blood and Nerve Supply, Growth, Physiology and Functions](#sinus_ch41_anatomy_physiology) - *Maxillary Sinus*
-258. [Applied Surgical Anatomy of the Maxillary Sinus](#sinus_ch41_applied_anatomy) - *Maxillary Sinus*
-259. [Clinical Examination and Radiology of the Maxillary Sinus](#sinus_ch41_examination_radiology) - *Maxillary Sinus*
-260. [Odontogenic Sinusitis: Etiology, Spread from Apical Abscess, Features and Management](#sinus_ch41_odontogenic_sinusitis) - *Maxillary Sinus*
-261. [Acute Maxillary Sinusitis: Signs, Symptoms, Investigations and Management](#sinus_ch41_acute_sinusitis) - *Maxillary Sinus*
-262. [Chronic Maxillary Sinusitis and Surgical Drainage of the Antrum](#sinus_ch41_chronic_sinusitis) - *Maxillary Sinus*
-263. [Oroantral Communication and Fistula: Definition and Etiology](#sinus_ch41_oaf_definition_etiology) - *Maxillary Sinus*
-264. [Oroantral Communication and Fistula: Symptoms, Signs, Confirmation and Sequelae](#sinus_ch41_oaf_clinical_features) - *Maxillary Sinus*
-265. [Management of Oroantral Communication and Fistula: Timing, Supportive and Temporary Measures](#sinus_ch41_oaf_management) - *Maxillary Sinus*
-266. [Buccal Advancement Flap (Rehrmann) and Intranasal Antrostomy](#sinus_ch41_buccal_flap) - *Maxillary Sinus*
-267. [Palatal Rotation Advancement Flap (Ashley) and Combined Flaps](#sinus_ch41_palatal_flap) - *Maxillary Sinus*
-268. [Caldwell-Luc Operation: Indications, Technique and Aftercare](#sinus_ch41_caldwell_luc) - *Maxillary Sinus*
-269. [Functional Endoscopic Sinus Surgery: History, Indications, Anand and Panje Types and Technique](#sinus_ch41_fess) - *Maxillary Sinus*
-270. [Etiology, Classification and Pathways of Odontogenic Infection: Abscess versus Cellulitis, Acute and Chronic Forms](#inf_ch42_etiology_classification_pathways_abscess_cellulitis) - *Orofacial Infections*
-271. [Microbiology of Odontogenic Infections and Antibiotic Therapy: Indications, Selection and Choice of Drug](#inf_ch42_microbiology_and_antibiotic_therapy_of_odontogenic_infection) - *Orofacial Infections*
-272. [Spread of Orofacial Infection: Routes, Lymph Nodes, Factors, Barriers and Anatomical Considerations](#inf_ch42_spread_of_orofacial_infection_lymph_nodes_barriers) - *Orofacial Infections*
-273. [Evaluation of the Patient with Orofacial Infection: History, Examination, Clinical Features and Imaging](#inf_ch42_evaluation_of_patient_with_orofacial_infection_imaging) - *Orofacial Infections*
-274. [Principles of Management of Acute Extensive Orofacial Infection: Airway, Admission, Drainage, Hilton's Method and Supportive Care](#inf_ch42_principles_of_management_incision_drainage_hiltons_method) - *Orofacial Infections*
-275. [Fascial Spaces of the Head and Neck: Organization of Cervical Fascia, Grodinsky and Holyoke Spaces and Classification of Spaces](#inf_ch42_fascial_spaces_cervical_fascia_classification) - *Orofacial Infections*
-276. [Primary Maxillary Spaces: Upper Lip, Canine Fossa, Palatal, Buccal and Infratemporal Space Infections](#inf_ch42_primary_maxillary_spaces_lip_canine_palatal_buccal_infratemporal) - *Orofacial Infections*
-277. [Primary Mandibular Spaces: Submental, Submandibular and Sublingual Space Infections](#inf_ch42_primary_mandibular_spaces_submental_submandibular_sublingual) - *Orofacial Infections*
-278. [Secondary Fascial Spaces: Temporal, Parotid, Masticatory and Submasseteric Space Infections](#inf_ch42_secondary_spaces_temporal_parotid_masticatory_submasseteric) - *Orofacial Infections*
-279. [Pterygomandibular, Lateral Pharyngeal, Retropharyngeal and Peritonsillar Spaces: Anatomy, Features and Drainage](#inf_ch42_pterygomandibular_lateral_pharyngeal_retropharyngeal_peritonsillar) - *Orofacial Infections*
-280. [Pericoronitis and Pericoronal Abscess: Definition, Etiology, Clinical Features and Spread](#inf_ch42_pericoronitis_pericoronal_abscess) - *Orofacial Infections*
-281. [Ludwig's Angina: Definition, Etiology, Pathology, Microbiology, Clinical Features, Spread and Fate](#inf_ch42_ludwigs_angina_definition_etiology_microbiology_clinical_features) - *Orofacial Infections*
-282. [Ludwig's Angina: Principles of Treatment, Airway Maintenance, Surgical Decompression, Antibiotics and Protocol](#inf_ch42_ludwigs_angina_principles_of_treatment_airway_drainage_antibiotics) - *Orofacial Infections*
-283. [Life-Threatening Complications: Carotid Sheath, Brain Abscess, Meningitis, Mediastinitis and Cavernous Sinus Thrombophlebitis](#inf_ch42_complications_carotid_sheath_brain_abscess_meningitis_mediastinitis_cavernous_sinus) - *Orofacial Infections*
-284. [Osteomyelitis of the Jaws: Definition, Predisposing Factors, Etiology, Pathogenesis, Blood Supply and Microbiology](#inf_ch43_osteomyelitis_definition_predisposing_pathogenesis_microbiology) - *Orofacial Infections*
-285. [Classification and Staging of Osteomyelitis: Hudson, Vibhagool and Cierny Systems](#inf_ch43_classification_and_staging_of_osteomyelitis) - *Orofacial Infections*
-286. [Acute Pyogenic Osteomyelitis: Microbiology, Etiology and Clinical Features](#inf_ch43_acute_pyogenic_osteomyelitis_etiology_clinical_features) - *Orofacial Infections*
-287. [Chronic Osteomyelitis: Clinical Features, Radiographic Findings and Imaging (CT, Radioisotope, PET)](#inf_ch43_chronic_osteomyelitis_radiographic_findings_and_imaging) - *Orofacial Infections*
-288. [Management of Osteomyelitis: Principles, Conservative Treatment, Antibiotic Regimens and Complications](#inf_ch43_diagnosis_conservative_management_antibiotic_regimens_complications) - *Orofacial Infections*
-289. [Hyperbaric Oxygen Therapy in Osteomyelitis and Osteoradionecrosis: Principle, Protocols, Contraindications and Complications](#inf_ch43_hyperbaric_oxygen_therapy_in_osteomyelitis_and_orn) - *Orofacial Infections*
-290. [Surgical Management of Osteomyelitis: Drainage, Debridement, Decortication, Sequestrectomy, Saucerization, Resection and Reconstruction](#inf_ch43_surgical_management_decortication_sequestrectomy_saucerization_resection) - *Orofacial Infections*
-291. [Infantile Osteomyelitis, Garre's Sclerosing Osteomyelitis and Chronic Sclerosing Osteomyelitis](#inf_ch43_infantile_garres_and_chronic_sclerosing_osteomyelitis) - *Orofacial Infections*
-292. [Actinomycotic Osteomyelitis of the Jaws: Definition, Types, Pathogenesis, Clinical Features, Diagnosis and Management](#inf_ch43_actinomycotic_osteomyelitis_of_the_jaws) - *Orofacial Infections*
-293. [Tuberculous Osteomyelitis of the Jaw Bones: Etiopathogenesis, Clinical Presentation and the Ten-Point Protocol](#inf_ch43_tuberculous_osteomyelitis_of_the_jaw_bones) - *Orofacial Infections*
-294. [Osteoradionecrosis of the Facial Bones: Radiation Effects, Definition, Incidence, Etiopathology, Clinical and Radiological Features](#inf_ch43_osteoradionecrosis_radiation_effects_definition_etiopathology_clinical_features) - *Orofacial Infections*
-295. [Osteoradionecrosis: Treatment, Marx Staging Protocol (Flowchart 43.1) and Prevention (Pre- and Postirradiation Dental Care)](#inf_ch43_osteoradionecrosis_treatment_staging_algorithm_and_prevention) - *Orofacial Infections*
-296. [Trigeminal Neuralgia: Definition, History, Etiology and Pathogenesis](#neuro_ch44_etiology) - *Facial Neuropathology*
-297. [Trigeminal Neuralgia: General and Clinical Characteristics](#neuro_ch44_clinical) - *Facial Neuropathology*
-298. [Diagnosis of Trigeminal Neuralgia: Criteria, Algorithm and Diagnostic Blocks](#neuro_ch44_diagnosis) - *Facial Neuropathology*
-299. [Medical Management of Trigeminal Neuralgia](#neuro_ch44_medical) - *Facial Neuropathology*
-300. [Surgical Treatment of Trigeminal Neuralgia: Peripheral Injections, Neurectomy, Cryotherapy and Radiofrequency](#neuro_ch44_peripheral) - *Facial Neuropathology*
-301. [Gasserian Ganglion Procedures: Hartel's Points, Glycerol, Radiofrequency and Balloon Compression](#neuro_ch44_gasserian) - *Facial Neuropathology*
-302. [Intracranial Procedures: Microvascular Decompression, Root Section, Tractotomy and Gamma Knife](#neuro_ch44_intracranial) - *Facial Neuropathology*
-303. [Sensory Disturbances: Terminology, Etiology and Incidence of Trigeminal Nerve Injury](#neuro_ch45_terminology) - *Facial Neuropathology*
-304. [Classification of Nerve Injuries: Seddon and Sunderland](#neuro_ch45_classification) - *Facial Neuropathology*
-305. [Neuritis, Neuropathic Events and Traumatic Neuromas](#neuro_ch45_neuroma) - *Facial Neuropathology*
-306. [Evaluation of Trigeminal Nerve Injury and Clinical Neurosensory Testing](#neuro_ch45_evaluation) - *Facial Neuropathology*
-307. [Management of Nerve Injuries: Microneurosurgery, Grafts and Nerve Guidance](#neuro_ch45_management) - *Facial Neuropathology*
-308. [Facial Nerve: Roots, Course, Branches and Ganglia](#neuro_ch46_anatomy) - *Facial Neuropathology*
-309. [Facial Paralysis: Upper and Lower Motor Neuron Types, Signs and Associated Syndromes](#neuro_ch46_palsy_types) - *Facial Neuropathology*
-310. [Etiology of Facial Paralysis, Iatrogenic Injury and Local Anesthetic Palsy](#neuro_ch46_etiology) - *Facial Neuropathology*
-311. [Evaluation of Facial Nerve Function, House-Brackmann Grading and Prognosis](#neuro_ch46_evaluation) - *Facial Neuropathology*
-312. [Surgical Treatment of Facial Nerve Injury: Repair, Grafting, Reanimation and Masking](#neuro_ch46_surgery) - *Facial Neuropathology*
-313. [Bell's Palsy and Ramsay-Hunt Syndrome](#neuro_ch46_bells) - *Facial Neuropathology*
-314. [Premalignant Lesions and Conditions: Definitions, WHO Classification and Risk](#onc_ch47_classification) - *Premalignancy and Oral Cancer*
-315. [Leukoplakia: Definition, Etiology, Clinical Types and Histopathology](#onc_ch47_leukoplakia) - *Premalignancy and Oral Cancer*
-316. [Management of Leukoplakia: Medical Therapy and Surgical Removal](#onc_ch47_leukoplakia_mx) - *Premalignancy and Oral Cancer*
-317. [Erythroplakia](#onc_ch47_erythroplakia) - *Premalignancy and Oral Cancer*
-318. [Oral Submucous Fibrosis: Etiopathogenesis and Clinical Features](#onc_ch47_osmf) - *Premalignancy and Oral Cancer*
-319. [Oral Submucous Fibrosis: Clinical and Histological Classifications](#onc_ch47_osmf_staging) - *Premalignancy and Oral Cancer*
-320. [Management of Oral Submucous Fibrosis](#onc_ch47_osmf_management) - *Premalignancy and Oral Cancer*
-321. [Oral Lichen Planus, Grinspan's Syndrome and Lichenoid Reaction](#onc_ch47_lichen_planus) - *Premalignancy and Oral Cancer*
-322. [Oral Cancer: Incidence, Anatomical Subsites and Etiology](#onc_ch48_etiology) - *Premalignancy and Oral Cancer*
-323. [Oral Cancer: Routes of Spread, Clinical Features and Biopsy](#onc_ch48_spread) - *Premalignancy and Oral Cancer*
-324. [Imaging, FNAC and TNM Staging of Oral Cancer](#onc_ch48_staging) - *Premalignancy and Oral Cancer*
-325. [Management of Oral Cancer: Principles, Early Stage, Radiotherapy and Brachytherapy](#onc_ch48_early) - *Premalignancy and Oral Cancer*
-326. [Surgical Resection: Margins, Approaches, Mandibulectomy and Composite Resection](#onc_ch48_resection) - *Premalignancy and Oral Cancer*
-327. [Reconstruction After Oral Cancer Surgery](#onc_ch48_reconstruction) - *Premalignancy and Oral Cancer*
-328. [Neck Lymph Nodes: Examination, Levels and Management](#onc_ch48_neck) - *Premalignancy and Oral Cancer*
-329. [Neck Dissection: Classification and Skin Incisions](#onc_ch48_neck_dissection) - *Premalignancy and Oral Cancer*
-330. [Adjuvant Therapy, Survival and the Role of the Dental Practitioner](#onc_ch48_adjuvant) - *Premalignancy and Oral Cancer*
-331. [Dental Implants: History, Definitions and Osseointegration](#impl_ch49_osseointegration) - *Implants*
-332. [Implant Rationale and Classification by Placement and Bone Volume](#impl_ch49_classification) - *Implants*
-333. [Bone Density, Prosthetic Options and Loading Protocols](#impl_ch49_density) - *Implants*
-334. [Implant Materials and Titanium Surfaces](#impl_ch49_materials) - *Implants*
-335. [Advantages of Implants and Parts of an Implant System](#impl_ch49_parts) - *Implants*
-336. [Patient Selection, Contraindications and Clinical Examination](#impl_ch49_selection) - *Implants*
-337. [Radiographic Assessment and Treatment Sequence in Implant Dentistry](#impl_ch49_imaging) - *Implants*
-338. [Armamentarium, Surgical Principles, Thermal Injury and Primary Stability](#impl_ch49_principles) - *Implants*
-339. [Surgical Guides, Preoperative Care, Anesthesia, Incisions and Flap Designs](#impl_ch49_flaps) - *Implants*
-340. [Drilling, Insertion, Postoperative Care, Second Stage and Impressions](#impl_ch49_placement) - *Implants*
-341. [Surgical Complications of Implant Therapy](#impl_ch49_complications) - *Implants*
-342. [Peri-implantitis, Explantation, Prosthetic Complications and Maintenance](#impl_ch49_periimplantitis) - *Implants*
-343. [Hemorrhage: Definition, Types and Steps of Hemostasis](#emerg_ch50_types_hemostasis) - *Medical Emergencies*
-344. [Coagulation Factors and the Coagulation Cascade](#emerg_ch50_coagulation) - *Medical Emergencies*
-345. [Evaluation of the Bleeding Patient and Screening Tests (BT, Platelets, PT, PTT)](#emerg_ch50_evaluation) - *Medical Emergencies*
-346. [Local Hemostasis: Mechanical and Thermal Methods](#emerg_ch50_local_mechanical) - *Medical Emergencies*
-347. [Chemical Local Hemostatics and Systemic Agents (Blood Products)](#emerg_ch50_agents) - *Medical Emergencies*
-348. [Control of Hemorrhage from Major Arteries and Arterial Ligation](#emerg_ch50_arteries) - *Medical Emergencies*
-349. [Hemophilia A and B: Severity, Factor Replacement and Dental Management](#emerg_ch50_hemophilia) - *Medical Emergencies*
-350. [Von Willebrand Disease and Acquired Coagulation Disorders (Vitamin K, Liver)](#emerg_ch50_vwd_acquired) - *Medical Emergencies*
-351. [Management of the Patient on Oral Anticoagulants and Antiplatelet Drugs; INR](#emerg_ch50_anticoagulants) - *Medical Emergencies*
-352. [Shock: Definition, Classification, Hypovolemic Shock and Its Management](#emerg_ch50_shock) - *Medical Emergencies*
-353. [Cardiogenic, Septic and Neurogenic Shock (Vasovagal Syncope)](#emerg_ch50_shock_other) - *Medical Emergencies*
-354. [Medical Emergencies in the Dental Clinic: Definition, Patient at Risk and Preparedness](#emerg_ch51_preparedness) - *Medical Emergencies*
-355. [Emergency Drug Kit: Essential and Optional Drugs with Doses](#emerg_ch51_drug_kit) - *Medical Emergencies*
-356. [Emergency Instruments and Equipment: AED, Oxygen, Airway Devices and Monitors](#emerg_ch51_equipment) - *Medical Emergencies*
-357. [Emergency Drugs I: Adrenaline, Oxygen, Diazepam, Salbutamol, Saline, Atropine, Antihistamine, Nitroglycerin, Hydrocortisone](#emerg_ch51_drugs_first) - *Medical Emergencies*
-358. [Emergency Drugs II: Dextrose, Esmolol, Ephedrine, Glucagon, Naloxone, Flumazenil, Aspirin, Ammonia](#emerg_ch51_drugs_second) - *Medical Emergencies*
-359. [Basic Life Support and the Automatic External Defibrillator in the Dental Clinic](#emerg_ch51_bls) - *Medical Emergencies*
-360. [Vasovagal Syncope and Hyperventilation](#emerg_ch51_syncope) - *Medical Emergencies*
-361. [Asthma and Bronchospasm; Allergic Reaction and Anaphylaxis](#emerg_ch51_asthma_anaphylaxis) - *Medical Emergencies*
-362. [Hypoglycemia and Hyperglycemia in the Dental Clinic](#emerg_ch51_glycemic) - *Medical Emergencies*
-363. [Angina Pectoris and Acute Myocardial Infarction](#emerg_ch51_chest_pain) - *Medical Emergencies*
-364. [Seizures and Drug Overdose Reactions (Lidocaine, Opioid, Benzodiazepine)](#emerg_ch51_seizure_overdose) - *Medical Emergencies*
-365. [Choking, Foreign Body Aspiration and Cricothyrotomy](#emerg_ch51_foreign_body) - *Medical Emergencies*
-366. [Hypotension and Hypertension in the Dental Chair](#emerg_ch51_bp) - *Medical Emergencies*
-367. [Cerebrovascular Accident and Transient Ischemic Attack](#emerg_ch51_stroke) - *Medical Emergencies*
-368. [Cardiac Arrest and CPR: Definition, Pathophysiology, Causes and Diagnosis](#emerg_ch52_arrest) - *Medical Emergencies*
-369. [Basic Life Support: Airway Management and Foreign Body Obstruction](#emerg_ch52_airway) - *Medical Emergencies*
-370. [Basic Life Support: Breathing and Expired Air Resuscitation](#emerg_ch52_breathing) - *Medical Emergencies*
-371. [Basic Life Support: Circulation Check and External Cardiac Compression](#emerg_ch52_compression) - *Medical Emergencies*
-372. [Advanced Cardiac Life Support: Surveys and Drug Therapy](#emerg_ch52_acls) - *Medical Emergencies*
-373. [Other CPR Drugs, Post-Arrest Complications and Outcome of Resuscitation](#emerg_ch52_outcome) - *Medical Emergencies*
-374. [Advances in Imaging: Digital Radiography, CT, MRI, PET and PET/CT](#adv_ch53_imaging) - *Recent Advances*
-375. [3D Surface Imaging, Rapid Prototyping, Stereolithography, Surgical Guides and Custom Implants](#adv_ch53_models_guides) - *Recent Advances*
-376. [Intraoperative Navigation and Robotic Surgery](#adv_ch53_navigation_robotics) - *Recent Advances*
-377. [Minimally Invasive Surgery and Endoscopy in the Maxillofacial Region](#adv_ch53_endoscopy) - *Recent Advances*
-378. [Tissue Engineering and Regeneration: BMP, Stem Cells and Scaffolds](#adv_ch53_tissue_engineering) - *Recent Advances*
-379. [Advances in Local Anesthesia: Articaine, Phentolamine Reversal and Delivery Devices](#adv_ch53_local_anesthesia) - *Recent Advances*
-380. [Advances in TMJ Surgery: Arthroscopy, One Point Arthroscopy and Buccal Pad of Fat](#adv_ch53_tmj) - *Recent Advances*
-381. [Trauma Advances I: IMF Screws, Rapid IMF, Resorbable Plates and SonicWeld](#adv_ch53_fixation_resorbable) - *Recent Advances*
-382. [Trauma Advances II: Self-drilling Screws, Locking, 3D and Condylar Plates, Porous Polyethylene](#adv_ch53_fixation_plates) - *Recent Advances*
-383. [Advances in Topical Hemostatic Agents and Tissue Sealants](#adv_ch53_hemostats) - *Recent Advances*
-384. [Atraumatic Extraction: Luxators, Periotomes, Piezotome, Easy X-TRAC and Physics Forceps](#adv_ch53_atraumatic) - *Recent Advances*
-385. [Ultrasonic and Plasma Tissue Dissection; Hydrogen Peroxide Gas Plasma Sterilization](#adv_ch53_dissection_sterilization) - *Recent Advances*
-386. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+105. [Preanesthetic Preparation, Counselling, Skin Test and Consent](#ga_ch12_preparation_consent) - *General Anesthesia and Sedation*
+106. [Premedication: Definition, 10 A's and Selection](#ga_ch12_premed_goals) - *General Anesthesia and Sedation*
+107. [Routes of Premedication](#ga_ch12_routes) - *General Anesthesia and Sedation*
+108. [Premedicant Groups, Benzodiazepines, Flumazenil and Barbiturates](#ga_ch12_benzodiazepines) - *General Anesthesia and Sedation*
+109. [Droperidol, Phenothiazines, Antihistamines and Ketamine](#ga_ch12_other_sedatives) - *General Anesthesia and Sedation*
+110. [Opioid Premedicants](#ga_ch12_opioids) - *General Anesthesia and Sedation*
+111. [Anticholinergic Premedicants: Atropine, Glycopyrrolate and Scopolamine](#ga_ch12_anticholinergics) - *General Anesthesia and Sedation*
+112. [Aspiration Prophylaxis and Antiemetics](#ga_ch12_aspiration_antiemetics) - *General Anesthesia and Sedation*
+113. [Premedication Protocols and ASA Fasting Guidelines](#ga_ch12_protocols_fasting) - *General Anesthesia and Sedation*
+114. [Pre-existing Drug Therapy Before Anesthesia](#ga_ch12_concurrent_drugs) - *General Anesthesia and Sedation*
+115. [Hormones, Smoking and Other Preoperative Instructions](#ga_ch12_other_instructions) - *General Anesthesia and Sedation*
+116. [Exodontia: Definitions, Techniques of Extraction, Indications & Contraindications](#exo_ch18_techniques_indications_contraindications) - *Exodontia and Minor Oral Surgery*
+117. [Extraction Forceps, Elevators & Mechanical Principles (Lever, Wedge, Wheel and Axle)](#exo_ch18_forceps_elevators_mechanical_principles) - *Exodontia and Minor Oral Surgery*
+118. [Intra-alveolar (Simple) Extraction: Preparation, Positions & Step-by-Step Procedure](#exo_ch18_simple_extraction_procedure) - *Exodontia and Minor Oral Surgery*
+119. [Complications of Tooth Extraction & Post-Extraction Care (with Appendix 1 Management)](#exo_ch18_complications_post_extraction_care) - *Exodontia and Minor Oral Surgery*
+120. [Minor Oral Surgery: Purpose, Principles, Surgical Diagnosis & Basic Necessities](#exo_ch19_principles_surgical_diagnosis_necessities) - *Exodontia and Minor Oral Surgery*
+121. [Transalveolar (Open) Extraction: Indications, Pre-extraction Assessment, Multiple Extractions & Postage Stamp Technique](#exo_ch19_transalveolar_extraction_assessment_postage_stamp) - *Exodontia and Minor Oral Surgery*
+122. [Incisions and Flap Design in Oral Surgery](#exo_ch19_incisions_flap_design) - *Exodontia and Minor Oral Surgery*
+123. [Tissue Handling, Hemostasis, Dead Space, Decontamination & Debridement](#exo_ch19_tissue_handling_hemostasis_dead_space_debridement) - *Exodontia and Minor Oral Surgery*
+124. [Impacted Teeth: Definitions, Terminology, Etiology & Theories of Impaction](#exo_ch20_impaction_definitions_etiology) - *Exodontia and Minor Oral Surgery*
+125. [Supernumerary Teeth & Frequency of Impacted Teeth](#exo_ch20_supernumerary_teeth_frequency) - *Exodontia and Minor Oral Surgery*
+126. [Indications for Removal of Impacted Third Molars, Pericoronitis & Risk-Benefit](#exo_ch20_indications_pericoronitis_risk_benefit) - *Exodontia and Minor Oral Surgery*
+127. [Classification of Impacted Teeth: AAOMS, Winter, Pell and Gregory, Quek, Maxillary Third Molar & Canine Classes](#exo_ch20_classification_impacted_teeth) - *Exodontia and Minor Oral Surgery*
+128. [Radiological Examination, Factors of Surgical Difficulty & Difficulty Indices](#exo_ch20_radiology_difficulty_indices) - *Exodontia and Minor Oral Surgery*
+129. [Surgical Removal of Impacted Teeth: Isolation, Anesthesia, Flaps, Bone Removal, Sectioning & Closure](#exo_ch20_surgical_removal_technique) - *Exodontia and Minor Oral Surgery*
+130. [Germectomy, Coronectomy & Complications of Impacted Tooth Surgery](#exo_ch20_germectomy_coronectomy_complications) - *Exodontia and Minor Oral Surgery*
+131. [Surgical Endodontics: Definition, Objectives, Indications & Contraindications](#exo_ch21_surgical_endodontics_indications_contraindications) - *Exodontia and Minor Oral Surgery*
+132. [Apicoectomy: Procedures, Flaps, Steps, Retropreparation, Retrograde Filling & Complications](#exo_ch21_apicoectomy_technique_retrograde_filling) - *Exodontia and Minor Oral Surgery*
+133. [Anatomy of the Temporomandibular Joint: Bony Components, Capsule, Ligaments and Articular Disk](#tmj_ch22_anatomy_capsule_ligaments_disk) - *Temporomandibular Joint*
+134. [TMJ: Blood Supply, Nerve Supply, Movements and Distinctive Features](#tmj_ch22_nerve_supply_movements_features) - *Temporomandibular Joint*
+135. [Classification of Temporomandibular Joint Disorders and Trismus](#tmj_ch22_disorders_classification_trismus) - *Temporomandibular Joint*
+136. [Dislocation of the TMJ: Classification, Acute Dislocation, Reduction and Long-standing Dislocation](#tmj_ch22_acute_and_long_standing_dislocation) - *Temporomandibular Joint*
+137. [Chronic Recurrent (Habitual) Dislocation of the TMJ: Etiology, Management and Eminectomy](#tmj_ch22_recurrent_dislocation_and_eminectomy) - *Temporomandibular Joint*
+138. [Surgical Approaches to the Temporomandibular Joint and Mandibular Condyle](#tmj_ch22_surgical_approaches) - *Temporomandibular Joint*
+139. [TMJ Ankylosis: Definition, Classification, Etiopathology and Pathogenesis](#tmj_ch23_definition_classification_etiology) - *Temporomandibular Joint*
+140. [TMJ Ankylosis: Clinical Features, Radiology, Sawhney and CT Grading, and Sequelae](#tmj_ch23_clinical_features_diagnosis_grading) - *Temporomandibular Joint*
+141. [Management of TMJ Ankylosis: Condylectomy, Gap Arthroplasty and Interpositional Arthroplasty](#tmj_ch23_condylectomy_gap_interpositional_arthroplasty) - *Temporomandibular Joint*
+142. [Kaban's Protocol, Temporalis Myofascial Flap and Costochondral Graft Reconstruction](#tmj_ch23_kaban_protocol_temporalis_costochondral) - *Temporomandibular Joint*
+143. [Complications of Ankylosis Surgery, Frey's Syndrome and Reankylosis](#tmj_ch23_complications_frey_syndrome_recurrence) - *Temporomandibular Joint*
+144. [Myofascial Pain Dysfunction Syndrome: Definition, History, Trigger Points and Etiopathogenesis](#tmj_ch24_mpds_definition_etiology) - *Temporomandibular Joint*
+145. [MPDS: Symptoms, History Taking and Physical Examination of the Masticatory System](#tmj_ch24_symptoms_history_examination) - *Temporomandibular Joint*
+146. [MPDS and TMJ Disorders: Radiographs, Advanced Imaging and Psychological Evaluation](#tmj_ch24_imaging_psychological_evaluation) - *Temporomandibular Joint*
+147. [Internal Derangement of the TMJ: Disk Displacement with and without Reduction](#tmj_ch24_internal_derangement) - *Temporomandibular Joint*
+148. [Management of MPDS: Objectives, Diagnostic Blocks, Medication, Physiotherapy and Stress Control](#tmj_ch24_management_medical_physiotherapy) - *Temporomandibular Joint*
+149. [TMJ Intra-articular Injection, Occlusal Splints and Arthrocentesis](#tmj_ch24_injections_splints_arthrocentesis) - *Temporomandibular Joint*
+150. [TMJ Arthroscopy and Surgical Treatment of Temporomandibular Joint Dysfunction](#tmj_ch24_arthroscopy_surgical_treatment) - *Temporomandibular Joint*
+151. [General Care of the Injured Patient and Basic Principles: Priorities, Bleeding Control and Circulation](#trauma_ch29_general_care_principles_abc) - *Maxillofacial Trauma*
+152. [Airway Maintenance in Maxillofacial Trauma: Causes of Obstruction, Nonsurgical Measures and Tracheostomy](#trauma_ch29_airway_maintenance_tracheostomy) - *Maxillofacial Trauma*
+153. [Soft Tissue Injuries of the Face: Wound Management, Types of Wounds, Gunshot Injuries and Supportive Therapy](#trauma_ch29_soft_tissue_injuries_wound_management) - *Maxillofacial Trauma*
+154. [Maxillofacial Skeletal Injuries: Etiology, Preliminary Examination and History Taking](#trauma_ch30_etiology_preliminary_examination_history) - *Maxillofacial Trauma*
+155. [Local Clinical Examination of Maxillofacial Injuries: Extraoral, Intraoral, CSF Leak and Radiological Examination](#trauma_ch30_clinical_examination_radiology) - *Maxillofacial Trauma*
+156. [Fractures of the Jaw Bones: Signs and Symptoms, Principles of Treatment, Reduction (Closed and Open) and Immobilization](#trauma_ch30_fracture_signs_principles_of_treatment) - *Maxillofacial Trauma*
+157. [Intermaxillary Fixation: Dental Wiring Techniques (Essig, Gilmer, Risdon, Ivy, Stout) and Erich Arch Bars](#trauma_ch30_dental_wiring_arch_bars) - *Maxillofacial Trauma*
+158. [Splints for Jaw Fractures: Lateral Compression Splint, Gunning Splint, Peralveolar and Circumferential Wiring, Cast Metal Splint](#trauma_ch30_splints_peralveolar_circumferential_wiring) - *Maxillofacial Trauma*
+159. [Methods of Fixation: External Fixation (Head Cap, Halo), Internal Suspension, Transosseous Wiring, Antral Pack and Balloon](#trauma_ch30_methods_of_fixation_external_internal_suspension) - *Maxillofacial Trauma*
+160. [Bone Plate Osteosynthesis: Compression (AO) Plates, Champy Miniplates, Ideal Osteosynthesis Lines and Complications](#trauma_ch30_bone_plate_osteosynthesis_miniplates) - *Maxillofacial Trauma*
+161. [Applied and Surgical Anatomy of the Middle Third of the Face: Boundaries, Pillars, Nerves, Vessels and Orbit](#trauma_ch31_midface_applied_surgical_anatomy) - *Maxillofacial Trauma*
+162. [Classification of Midfacial Fractures: LeFort, Erich, Rowe and Williams, Marciani Modification and Dentoalveolar Fractures](#trauma_ch31_classification_of_midface_fractures) - *Maxillofacial Trauma*
+163. [LeFort I, II and III Fractures and Midline Separation of the Maxilla: Fracture Lines and Clinical Signs](#trauma_ch31_lefort_fractures_signs) - *Maxillofacial Trauma*
+164. [Fractures of the Zygomatic Complex: Applied Anatomy, Displacement, Classifications (Rowe, Manson, Zing, Ogata) and Signs](#trauma_ch31_zygomatic_complex_fractures) - *Maxillofacial Trauma*
+165. [Diplopia in Midface and Zygomatic Fractures: Types, Causes, Ocular Level, Forced Duction Test and Hess Chart](#trauma_ch31_diplopia_forced_duction_hess) - *Maxillofacial Trauma*
+166. [Enophthalmos, Blindness and Retrobulbar Hemorrhage in Midface Fractures](#trauma_ch31_enophthalmos_blindness_retrobulbar_hemorrhage) - *Maxillofacial Trauma*
+167. [Principles of Treatment of Midfacial Fractures and Methods of Reduction: Manual, Disimpaction Forceps and Elastic Traction](#trauma_ch32_principles_methods_of_reduction_midface) - *Maxillofacial Trauma*
+168. [Conservative and Open Treatment of Midface Fractures: Fixation by LeFort Type, Incisions and Manson's Energy Table](#trauma_ch32_conservative_open_treatment_midface) - *Maxillofacial Trauma*
+169. [Fracture of the Floor of the Orbit (Blow-out Fracture): Mechanism, Diagnosis and Treatment](#trauma_ch32_blowout_orbital_floor_fracture) - *Maxillofacial Trauma*
+170. [Treatment of Zygomatic Complex Fractures: Approaches (Gillies, Keen), Fixation Sites, Orbital Floor and Rim, Coronoid and Malunion](#trauma_ch32_zygomatic_fracture_treatment_approaches) - *Maxillofacial Trauma*
+171. [Fractures of the Nasal Bones: Types, Diagnosis, Closed Reduction (Walsham's and Asche's Forceps), Packing and Splints](#trauma_ch32_nasal_bone_fractures_treatment) - *Maxillofacial Trauma*
+172. [Applied Surgical Anatomy of the Mandible: Structure, Trajectories, Areas of Weakness, Blood Supply and Nerve Supply](#trauma_ch33_applied_anatomy_mandible) - *Maxillofacial Trauma*
+173. [Muscle Action and Displacement of Mandibular Fractures: Symphysis, Canine, Body and Edentulous Mandible](#trauma_ch33_muscle_action_displacement_mandibular_fractures) - *Maxillofacial Trauma*
+174. [Mandibular Fractures: Incidence, Etiology, Kruger's General Classification and Anatomical Classifications](#trauma_ch33_incidence_etiology_kruger_anatomical_classification) - *Maxillofacial Trauma*
+175. [Favorable and Unfavorable Fractures, Kazanjian and Converse Classification, AO (FLOSA) Classification and Grades of Severity](#trauma_ch33_favorability_kazanjian_ao_classification) - *Maxillofacial Trauma*
+176. [Mandibular Fractures in Children: Incidence, Conservative Therapy, Splints and Open Reduction](#trauma_ch34_mandibular_fractures_in_children) - *Maxillofacial Trauma*
+177. [Closed Reduction of Adult Mandibular Fractures and Indications for Open Reduction](#trauma_ch34_closed_reduction_and_open_reduction_indications) - *Maxillofacial Trauma*
+178. [Surgical Approaches to the Mandible: Intraoral Symphysis and Body Approaches and Risdon's Extraoral Incision](#trauma_ch34_surgical_approaches_to_the_mandible) - *Maxillofacial Trauma*
+179. [Transosseous Wiring: Upper Border and Lower Border Techniques and Detached Bone Fragments](#trauma_ch34_transosseous_wiring_upper_and_lower_border) - *Maxillofacial Trauma*
+180. [Teeth in the Line of Fracture: Old and Present Concepts, Management and Absolute Indications for Removal](#trauma_ch34_teeth_in_the_line_of_fracture) - *Maxillofacial Trauma*
+181. [Bone Plating in Mandibular Fractures: Noncompression Miniplate Osteosynthesis, Specifications, Technique and Complications](#trauma_ch34_bone_plating_miniplate_osteosynthesis) - *Maxillofacial Trauma*
+182. [Compression Plates (DCP and Eccentric DCP) and Reconstruction Plates in Mandibular Fractures](#trauma_ch34_compression_and_reconstruction_plates) - *Maxillofacial Trauma*
+183. [Mandibular Fractures with Multiple Facial Fractures and Fractures of the Edentulous Mandible](#trauma_ch34_multiple_facial_fractures_and_edentulous_mandible) - *Maxillofacial Trauma*
+184. [Complications of Mandibular Fracture Management: Early Complications, Malunion, Delayed Union and Nonunion](#trauma_ch34_complications_of_mandibular_fracture_management) - *Maxillofacial Trauma*
+185. [Incidence and Classification of Condylar Fractures: Unilateral or Bilateral, Rowe and Killey, MacLennan and Wassmund](#trauma_ch35_incidence_and_classification_of_condylar_fractures) - *Maxillofacial Trauma*
+186. [Comprehensive and Other Classifications of Condylar Fractures: Lindhal, Thoma, and Spiessel and Schroll](#trauma_ch35_lindhal_thoma_spiessel_classifications) - *Maxillofacial Trauma*
+187. [Etiology and Mechanism of Condylar Fractures](#trauma_ch35_etiology_and_mechanism_of_condylar_fractures) - *Maxillofacial Trauma*
+188. [Diagnostic Findings and Clinical Features of Condylar Fractures](#trauma_ch35_diagnostic_findings_of_condylar_fractures) - *Maxillofacial Trauma*
+189. [Nonsurgical Management of Condylar Fractures](#trauma_ch35_nonsurgical_management_of_condylar_fractures) - *Maxillofacial Trauma*
+190. [Surgical Correction of Condylar Fractures: Indications, Approaches and Fixation by Wiring or Miniplates](#trauma_ch35_surgical_correction_of_condylar_fractures) - *Maxillofacial Trauma*
+191. [Malunion (Dysarthrosis, Meta-arthrosis) and Pseudoarthrosis of the Mandibular Condyle](#trauma_ch35_malunion_dysarthrosis_meta_arthrosis_pseudoarthrosis) - *Maxillofacial Trauma*
+192. [Preprosthetic Surgery: Definition, Objectives, Ideal Denture Base, Examination and Treatment Planning](#prepros_ch36_definition_objectives_denture_base_examination) - *Preprosthetic Surgery*
+193. [Pathophysiology of Edentulous Bone Loss: Causes, Rate and Patterns of Residual Ridge Resorption](#prepros_ch36_edentulous_bone_loss_resorption_patterns) - *Preprosthetic Surgery*
+194. [Alveolectomy and Alveoloplasty: Simple, Intraseptal (Dean), Obwegeser Modification and Secondary](#prepros_ch36_alveolectomy_and_alveoloplasty) - *Preprosthetic Surgery*
+195. [Unfavorable Undercuts and Exostoses: Genial Tubercle, Mylohyoid Ridge, Palatal and Mandibular Tori](#prepros_ch36_genial_tubercle_mylohyoid_ridge_and_tori) - *Preprosthetic Surgery*
+196. [Maxillary Tuberosity Reduction and Soft Tissue Surgery: Flabby Ridge, Denture Hyperplasia, Epulis Fissurata, Papillary Hyperplasia](#prepros_ch36_tuberosity_reduction_and_soft_tissue_surgery) - *Preprosthetic Surgery*
+197. [Frenectomy: Maxillary Labial and Lingual Frenum (Ankyloglossia), Techniques and Complications](#prepros_ch36_frenectomy_labial_and_lingual) - *Preprosthetic Surgery*
+198. [Ridge Extension: Vestibuloplasty of the Labial and Buccal Vestibule (Submucosal, Pocket Inlay, Kazanjian, Godwin, Clark, Obwegeser)](#prepros_ch36_vestibuloplasty_labial_buccal_techniques) - *Preprosthetic Surgery*
+199. [Lingual Vestibuloplasty (Floor of Mouth Lowering): Trauner, Caldwell and Obwegeser Techniques](#prepros_ch36_lingual_vestibuloplasty_floor_of_mouth_lowering) - *Preprosthetic Surgery*
+200. [Ridge Augmentation: Aims, Materials, Superior and Inferior Border, Interpositional, Onlay, Visor and Pedicled Osteotomy](#prepros_ch36_ridge_augmentation_mandibular_and_maxillary) - *Preprosthetic Surgery*
+201. [Sinus Lift, Augmentation with Orthognathic Surgery and Posterior Maxillary Segmental Osteotomy](#prepros_ch36_sinus_lift_orthognathic_augmentation_pmso) - *Preprosthetic Surgery*
+202. [Distraction Osteogenesis for Preprosthetic Purpose and Piezosurgical Ridge Splitting](#prepros_ch36_distraction_osteogenesis_and_ridge_split) - *Preprosthetic Surgery*
+203. [Mental Nerve Transposition and Repositioning of the Inferior Alveolar Nerve](#prepros_ch36_mental_nerve_and_inferior_alveolar_nerve_repositioning) - *Preprosthetic Surgery*
+204. [Cysts of the Jaws and Soft Tissues: Definition, Classification and Cells of Origin](#cyst_ch37_definition_and_classification_of_cysts) - *Cysts and Tumors*
+205. [Cyst Initiation, Enlargement Theories, Bone Resorption and Regression](#cyst_ch37_initiation_enlargement_bone_resorption_regression) - *Cysts and Tumors*
+206. [Primordial Cyst: Clinical, Radiographic and Histological Features, Recurrence and Bramley's Management](#cyst_ch37_primordial_cyst) - *Cysts and Tumors*
+207. [Dentigerous (Follicular) Cyst: Features, Radiographic Types, Treatment and Prognosis](#cyst_ch37_dentigerous_cyst) - *Cysts and Tumors*
+208. [Lateral Periodontal, Botryoid, Glandular Odontogenic and Gingival Cysts (Adult and Newborn)](#cyst_ch37_lateral_periodontal_botryoid_glandular_gingival_cysts) - *Cysts and Tumors*
+209. [Calcifying Odontogenic Cyst (Gorlin's Cyst): Classification, Ghost Cells and Treatment](#cyst_ch37_calcifying_odontogenic_gorlin_cyst) - *Cysts and Tumors*
+210. [Radicular Cyst, Residual Cyst, Paradental Cyst and Multiple Cysts](#cyst_ch37_radicular_residual_paradental_and_multiple_cysts) - *Cysts and Tumors*
+211. [Nonodontogenic Developmental Cysts: Median Mandibular, Median Palatal, Globulomaxillary, Nasopalatine, Nasolabial and Median Lingual](#cyst_ch37_fissural_nasopalatine_nasolabial_cysts) - *Cysts and Tumors*
+212. [Pseudocysts: Solitary (Traumatic) Bone Cyst and Stafne's Idiopathic Bone Cavity](#cyst_ch37_solitary_bone_cyst_and_stafne_cavity) - *Cysts and Tumors*
+213. [Aneurysmal Bone Cyst: Features, Histology and Treatment Options Including Embolization](#cyst_ch37_aneurysmal_bone_cyst) - *Cysts and Tumors*
+214. [Cysts of the Maxillary Antrum, Mucocele and Ranula](#cyst_ch37_antral_cysts_mucocele_and_ranula) - *Cysts and Tumors*
+215. [Developmental Soft Tissue Cysts: Dermoid, Epidermoid, Branchial, Thyroglossal, Cystic Hygroma, Parasitic and Heterotopic](#cyst_ch37_dermoid_branchial_thyroglossal_hygroma_parasitic) - *Cysts and Tumors*
+216. [Diagnosis of Cysts of the Jaws: Clinical Features, Vitality Tests, Radiography, Aspiration, Biopsy and Assessment](#cyst_ch37_diagnosis_aspiration_biopsy_assessment) - *Cysts and Tumors*
+217. [Marsupialization (Decompression): Principle, Indications, Partsch I, Partsch II (Waldron) and Opening into Nose or Antrum](#cyst_ch37_marsupialization_partsch_and_modifications) - *Cysts and Tumors*
+218. [Enucleation of Cysts: Packing, Primary Closure (Intraoral and Extraoral), Reconstruction, Complications and Follow Up](#cyst_ch37_enucleation_complications_follow_up) - *Cysts and Tumors*
+219. [Benign Jaw Tumors: Definitions and Classifications (Odontogenic and Nonodontogenic)](#cyst_ch38_definitions_classification) - *Cysts and Tumors*
+220. [Clinical Evaluation of a Jaw Lesion: History, Examination, Imaging and Biopsy](#cyst_ch38_evaluation_biopsy) - *Cysts and Tumors*
+221. [Principles of Surgical Management of Jaw Tumors, Resection Terminology and Enucleation](#cyst_ch38_surgical_principles_enucleation) - *Cysts and Tumors*
+222. [Marginal (En Bloc) Resection and Peripheral Osteotomy: Intraoral and Extraoral](#cyst_ch38_marginal_resection_peripheral_osteotomy) - *Cysts and Tumors*
+223. [Segmental Resection of the Mandible: Intraoral and Extraoral Approach, Disarticulation and Midline Resection](#cyst_ch38_segmental_resection_disarticulation) - *Cysts and Tumors*
+224. [Maxillectomy for Jaw Tumors: Weber-Fergusson Access, Bone Cuts, Obturator and Modifications](#cyst_ch38_maxillectomy) - *Cysts and Tumors*
+225. [Reconstruction after Jaw Resection: Need, Timing, Immediate and Delayed](#cyst_ch38_reconstruction_after_resection) - *Cysts and Tumors*
+226. [Ameloblastoma: Definition, Origin, Classification, Clinical and Radiological Features](#cyst_ch38_ameloblastoma_clinical_radiology) - *Cysts and Tumors*
+227. [Ameloblastoma: Histopathology and Variants](#cyst_ch38_ameloblastoma_histology_variants) - *Cysts and Tumors*
+228. [Ameloblastoma: Management, Margins, Maxillary Guidelines and Recurrence](#cyst_ch38_ameloblastoma_management) - *Cysts and Tumors*
+229. [Calcifying Epithelial Odontogenic (Pindborg), Squamous and Clear Cell Odontogenic Tumors](#cyst_ch38_ceot_squamous_clear_cell) - *Cysts and Tumors*
+230. [Ameloblastic Fibroma, Fibro-odontoma, Fibrodentinoma and Adenomatoid Odontogenic Tumor](#cyst_ch38_mixed_tumors_aot) - *Cysts and Tumors*
+231. [Odontoma: Compound and Complex Composite Odontoma](#cyst_ch38_odontoma) - *Cysts and Tumors*
+232. [Odontogenic Fibroma, Odontogenic Myxoma and Benign Cementoblastoma](#cyst_ch38_odontogenic_fibroma_myxoma_cementoblastoma) - *Cysts and Tumors*
+233. [Ossifying Fibroma and Juvenile Aggressive Ossifying Fibroma](#cyst_ch38_ossifying_fibroma) - *Cysts and Tumors*
+234. [Osteoma, Gardner Syndrome, Benign Osteoblastoma and Osteochondroma](#cyst_ch38_osteoma_osteoblastoma_osteochondroma) - *Cysts and Tumors*
+235. [Fibro-osseous Lesions and Fibrous Dysplasia of the Jaws](#cyst_ch38_fibrous_dysplasia) - *Cysts and Tumors*
+236. [Cemento-osseous Dysplasias: Periapical, Focal and Florid](#cyst_ch38_cemento_osseous_dysplasias) - *Cysts and Tumors*
+237. [Giant Cell Lesions of the Jaws: Cherubism and Central Giant Cell Granuloma](#cyst_ch38_cherubism_giant_cell_granuloma) - *Cysts and Tumors*
+238. [Keratocystic Odontogenic Tumor: History, Definition, Etiology, Clinical and Radiological Features](#cyst_ch38_kcot_features) - *Cysts and Tumors*
+239. [KCOT: Histopathology, Malignant Change, Recurrence, Genetics and Aspiration](#cyst_ch38_kcot_histology_recurrence) - *Cysts and Tumors*
+240. [KCOT: Treatment Modalities, Bramley's Plan, Carnoy's Solution and Recurrence Data](#cyst_ch38_kcot_treatment) - *Cysts and Tumors*
+241. [Basal Cell Nevus (Gorlin) Syndrome and Future Trends in KCOT](#cyst_ch38_basal_cell_nevus_syndrome) - *Cysts and Tumors*
+242. [Parotid Gland: Surgical Anatomy, Stensen's Duct and Facial Nerve Relations](#saliv_ch39_parotid_anatomy) - *Salivary Gland Disorders*
+243. [Submandibular, Sublingual and Minor Salivary Glands: Surgical Anatomy](#saliv_ch39_submandibular_sublingual_minor) - *Salivary Gland Disorders*
+244. [Salivary Physiology: Secretomotor Pathways, Composition and Functions of Saliva](#saliv_ch39_physiology_saliva) - *Salivary Gland Disorders*
+245. [Classification of Salivary Gland Diseases, Sialorrhea and Xerostomia](#saliv_ch39_classification_sialorrhea_xerostomia) - *Salivary Gland Disorders*
+246. [Sialolithiasis: Etiopathogenesis, Clinical Features, Investigations and Complications](#saliv_ch39_sialolithiasis) - *Salivary Gland Disorders*
+247. [Management of Sialolithiasis: Transoral Sialolithotomy, Lithotripsy and Sialoendoscopy](#saliv_ch39_stone_management) - *Salivary Gland Disorders*
+248. [Sialadenitis: Mumps, Acute Bacterial and Chronic Bacterial Infection](#saliv_ch39_sialadenitis_mumps_bacterial) - *Salivary Gland Disorders*
+249. [Mucocele and Ranula: Salivary Gland Cysts](#saliv_ch39_mucocele_ranula) - *Salivary Gland Disorders*
+250. [Salivary Gland Tumors: Distribution, Pleomorphic Adenoma and Warthin's Tumor](#saliv_ch39_benign_tumors) - *Salivary Gland Disorders*
+251. [Malignant Salivary Tumors and Necrotizing Sialometaplasia](#saliv_ch39_malignant_sialometaplasia) - *Salivary Gland Disorders*
+252. [Sialadenosis and Sjogren's Syndrome](#saliv_ch39_sialadenosis_sjogren) - *Salivary Gland Disorders*
+253. [Sialography: Indications, Contraindications, Technique and Interpretation](#saliv_ch39_sialography) - *Salivary Gland Disorders*
+254. [Salivary Imaging: Plain Films, Scintigraphy, CT, MRI and Ultrasound](#saliv_ch39_imaging_other) - *Salivary Gland Disorders*
+255. [Clinical Examination, Differential Diagnosis and Sialochemistry of Salivary Swellings](#saliv_ch39_examination_dd_sialochemistry) - *Salivary Gland Disorders*
+256. [Parotidectomy: Indications, Incisions, Facial Nerve Identification and Steps](#saliv_ch39_parotidectomy_facial_nerve) - *Salivary Gland Disorders*
+257. [Submandibular Gland Excision and Complications of Salivary Gland Surgery](#saliv_ch39_submandibular_excision_complications) - *Salivary Gland Disorders*
+258. [Orofacial Clefts: Definition, Incidence, Risk of Recurrence and Etiology](#cleft_ch40_incidence_etiology) - *Orofacial Clefts*
+259. [Embryology of the Face and Palate and the Theories of Cleft Formation](#cleft_ch40_embryology) - *Orofacial Clefts*
+260. [Classification of Cleft Lip and Palate, and Associated Syndromes](#cleft_ch40_classification_syndromes) - *Orofacial Clefts*
+261. [Problems of the Cleft Child: Deformity, Hearing, Teeth, Feeding and Speech](#cleft_ch40_problems_feeding_speech) - *Orofacial Clefts*
+262. [Management Protocol of the Cleft Patient: Team, Timing by Age and by Dentition](#cleft_ch40_management_protocol) - *Orofacial Clefts*
+263. [Presurgical Nasoalveolar Moulding (NAM)](#cleft_ch40_nam) - *Orofacial Clefts*
+264. [Alveolar Bone Grafting and Orthodontics in Cleft Lip and Palate](#cleft_ch40_alveolar_graft_orthodontics) - *Orofacial Clefts*
+265. [Unilateral Cleft Lip Repair: Millard's Rotation Advancement](#cleft_ch40_unilateral_lip_repair) - *Orofacial Clefts*
+266. [Bilateral Cleft Lip Repair and Columellar Lengthening](#cleft_ch40_bilateral_lip_repair) - *Orofacial Clefts*
+267. [Cleft Palate Repair: Functions of the Palate, Techniques and Postoperative Care](#cleft_ch40_palate_repair) - *Orofacial Clefts*
+268. [Maxillary Sinus: Anatomy, Blood and Nerve Supply, Growth, Physiology and Functions](#sinus_ch41_anatomy_physiology) - *Maxillary Sinus*
+269. [Applied Surgical Anatomy of the Maxillary Sinus](#sinus_ch41_applied_anatomy) - *Maxillary Sinus*
+270. [Clinical Examination and Radiology of the Maxillary Sinus](#sinus_ch41_examination_radiology) - *Maxillary Sinus*
+271. [Odontogenic Sinusitis: Etiology, Spread from Apical Abscess, Features and Management](#sinus_ch41_odontogenic_sinusitis) - *Maxillary Sinus*
+272. [Acute Maxillary Sinusitis: Signs, Symptoms, Investigations and Management](#sinus_ch41_acute_sinusitis) - *Maxillary Sinus*
+273. [Chronic Maxillary Sinusitis and Surgical Drainage of the Antrum](#sinus_ch41_chronic_sinusitis) - *Maxillary Sinus*
+274. [Oroantral Communication and Fistula: Definition and Etiology](#sinus_ch41_oaf_definition_etiology) - *Maxillary Sinus*
+275. [Oroantral Communication and Fistula: Symptoms, Signs, Confirmation and Sequelae](#sinus_ch41_oaf_clinical_features) - *Maxillary Sinus*
+276. [Management of Oroantral Communication and Fistula: Timing, Supportive and Temporary Measures](#sinus_ch41_oaf_management) - *Maxillary Sinus*
+277. [Buccal Advancement Flap (Rehrmann) and Intranasal Antrostomy](#sinus_ch41_buccal_flap) - *Maxillary Sinus*
+278. [Palatal Rotation Advancement Flap (Ashley) and Combined Flaps](#sinus_ch41_palatal_flap) - *Maxillary Sinus*
+279. [Caldwell-Luc Operation: Indications, Technique and Aftercare](#sinus_ch41_caldwell_luc) - *Maxillary Sinus*
+280. [Functional Endoscopic Sinus Surgery: History, Indications, Anand and Panje Types and Technique](#sinus_ch41_fess) - *Maxillary Sinus*
+281. [Etiology, Classification and Pathways of Odontogenic Infection: Abscess versus Cellulitis, Acute and Chronic Forms](#inf_ch42_etiology_classification_pathways_abscess_cellulitis) - *Orofacial Infections*
+282. [Microbiology of Odontogenic Infections and Antibiotic Therapy: Indications, Selection and Choice of Drug](#inf_ch42_microbiology_and_antibiotic_therapy_of_odontogenic_infection) - *Orofacial Infections*
+283. [Spread of Orofacial Infection: Routes, Lymph Nodes, Factors, Barriers and Anatomical Considerations](#inf_ch42_spread_of_orofacial_infection_lymph_nodes_barriers) - *Orofacial Infections*
+284. [Evaluation of the Patient with Orofacial Infection: History, Examination, Clinical Features and Imaging](#inf_ch42_evaluation_of_patient_with_orofacial_infection_imaging) - *Orofacial Infections*
+285. [Principles of Management of Acute Extensive Orofacial Infection: Airway, Admission, Drainage, Hilton's Method and Supportive Care](#inf_ch42_principles_of_management_incision_drainage_hiltons_method) - *Orofacial Infections*
+286. [Fascial Spaces of the Head and Neck: Organization of Cervical Fascia, Grodinsky and Holyoke Spaces and Classification of Spaces](#inf_ch42_fascial_spaces_cervical_fascia_classification) - *Orofacial Infections*
+287. [Primary Maxillary Spaces: Upper Lip, Canine Fossa, Palatal, Buccal and Infratemporal Space Infections](#inf_ch42_primary_maxillary_spaces_lip_canine_palatal_buccal_infratemporal) - *Orofacial Infections*
+288. [Primary Mandibular Spaces: Submental, Submandibular and Sublingual Space Infections](#inf_ch42_primary_mandibular_spaces_submental_submandibular_sublingual) - *Orofacial Infections*
+289. [Secondary Fascial Spaces: Temporal, Parotid, Masticatory and Submasseteric Space Infections](#inf_ch42_secondary_spaces_temporal_parotid_masticatory_submasseteric) - *Orofacial Infections*
+290. [Pterygomandibular, Lateral Pharyngeal, Retropharyngeal and Peritonsillar Spaces: Anatomy, Features and Drainage](#inf_ch42_pterygomandibular_lateral_pharyngeal_retropharyngeal_peritonsillar) - *Orofacial Infections*
+291. [Pericoronitis and Pericoronal Abscess: Definition, Etiology, Clinical Features and Spread](#inf_ch42_pericoronitis_pericoronal_abscess) - *Orofacial Infections*
+292. [Ludwig's Angina: Definition, Etiology, Pathology, Microbiology, Clinical Features, Spread and Fate](#inf_ch42_ludwigs_angina_definition_etiology_microbiology_clinical_features) - *Orofacial Infections*
+293. [Ludwig's Angina: Principles of Treatment, Airway Maintenance, Surgical Decompression, Antibiotics and Protocol](#inf_ch42_ludwigs_angina_principles_of_treatment_airway_drainage_antibiotics) - *Orofacial Infections*
+294. [Life-Threatening Complications: Carotid Sheath, Brain Abscess, Meningitis, Mediastinitis and Cavernous Sinus Thrombophlebitis](#inf_ch42_complications_carotid_sheath_brain_abscess_meningitis_mediastinitis_cavernous_sinus) - *Orofacial Infections*
+295. [Osteomyelitis of the Jaws: Definition, Predisposing Factors, Etiology, Pathogenesis, Blood Supply and Microbiology](#inf_ch43_osteomyelitis_definition_predisposing_pathogenesis_microbiology) - *Orofacial Infections*
+296. [Classification and Staging of Osteomyelitis: Hudson, Vibhagool and Cierny Systems](#inf_ch43_classification_and_staging_of_osteomyelitis) - *Orofacial Infections*
+297. [Acute Pyogenic Osteomyelitis: Microbiology, Etiology and Clinical Features](#inf_ch43_acute_pyogenic_osteomyelitis_etiology_clinical_features) - *Orofacial Infections*
+298. [Chronic Osteomyelitis: Clinical Features, Radiographic Findings and Imaging (CT, Radioisotope, PET)](#inf_ch43_chronic_osteomyelitis_radiographic_findings_and_imaging) - *Orofacial Infections*
+299. [Management of Osteomyelitis: Principles, Conservative Treatment, Antibiotic Regimens and Complications](#inf_ch43_diagnosis_conservative_management_antibiotic_regimens_complications) - *Orofacial Infections*
+300. [Hyperbaric Oxygen Therapy in Osteomyelitis and Osteoradionecrosis: Principle, Protocols, Contraindications and Complications](#inf_ch43_hyperbaric_oxygen_therapy_in_osteomyelitis_and_orn) - *Orofacial Infections*
+301. [Surgical Management of Osteomyelitis: Drainage, Debridement, Decortication, Sequestrectomy, Saucerization, Resection and Reconstruction](#inf_ch43_surgical_management_decortication_sequestrectomy_saucerization_resection) - *Orofacial Infections*
+302. [Infantile Osteomyelitis, Garre's Sclerosing Osteomyelitis and Chronic Sclerosing Osteomyelitis](#inf_ch43_infantile_garres_and_chronic_sclerosing_osteomyelitis) - *Orofacial Infections*
+303. [Actinomycotic Osteomyelitis of the Jaws: Definition, Types, Pathogenesis, Clinical Features, Diagnosis and Management](#inf_ch43_actinomycotic_osteomyelitis_of_the_jaws) - *Orofacial Infections*
+304. [Tuberculous Osteomyelitis of the Jaw Bones: Etiopathogenesis, Clinical Presentation and the Ten-Point Protocol](#inf_ch43_tuberculous_osteomyelitis_of_the_jaw_bones) - *Orofacial Infections*
+305. [Osteoradionecrosis of the Facial Bones: Radiation Effects, Definition, Incidence, Etiopathology, Clinical and Radiological Features](#inf_ch43_osteoradionecrosis_radiation_effects_definition_etiopathology_clinical_features) - *Orofacial Infections*
+306. [Osteoradionecrosis: Treatment, Marx Staging Protocol (Flowchart 43.1) and Prevention (Pre- and Postirradiation Dental Care)](#inf_ch43_osteoradionecrosis_treatment_staging_algorithm_and_prevention) - *Orofacial Infections*
+307. [Trigeminal Neuralgia: Definition, History, Etiology and Pathogenesis](#neuro_ch44_etiology) - *Facial Neuropathology*
+308. [Trigeminal Neuralgia: General and Clinical Characteristics](#neuro_ch44_clinical) - *Facial Neuropathology*
+309. [Diagnosis of Trigeminal Neuralgia: Criteria, Algorithm and Diagnostic Blocks](#neuro_ch44_diagnosis) - *Facial Neuropathology*
+310. [Medical Management of Trigeminal Neuralgia](#neuro_ch44_medical) - *Facial Neuropathology*
+311. [Surgical Treatment of Trigeminal Neuralgia: Peripheral Injections, Neurectomy, Cryotherapy and Radiofrequency](#neuro_ch44_peripheral) - *Facial Neuropathology*
+312. [Gasserian Ganglion Procedures: Hartel's Points, Glycerol, Radiofrequency and Balloon Compression](#neuro_ch44_gasserian) - *Facial Neuropathology*
+313. [Intracranial Procedures: Microvascular Decompression, Root Section, Tractotomy and Gamma Knife](#neuro_ch44_intracranial) - *Facial Neuropathology*
+314. [Sensory Disturbances: Terminology, Etiology and Incidence of Trigeminal Nerve Injury](#neuro_ch45_terminology) - *Facial Neuropathology*
+315. [Classification of Nerve Injuries: Seddon and Sunderland](#neuro_ch45_classification) - *Facial Neuropathology*
+316. [Neuritis, Neuropathic Events and Traumatic Neuromas](#neuro_ch45_neuroma) - *Facial Neuropathology*
+317. [Evaluation of Trigeminal Nerve Injury and Clinical Neurosensory Testing](#neuro_ch45_evaluation) - *Facial Neuropathology*
+318. [Management of Nerve Injuries: Microneurosurgery, Grafts and Nerve Guidance](#neuro_ch45_management) - *Facial Neuropathology*
+319. [Facial Nerve: Roots, Course, Branches and Ganglia](#neuro_ch46_anatomy) - *Facial Neuropathology*
+320. [Facial Paralysis: Upper and Lower Motor Neuron Types, Signs and Associated Syndromes](#neuro_ch46_palsy_types) - *Facial Neuropathology*
+321. [Etiology of Facial Paralysis, Iatrogenic Injury and Local Anesthetic Palsy](#neuro_ch46_etiology) - *Facial Neuropathology*
+322. [Evaluation of Facial Nerve Function, House-Brackmann Grading and Prognosis](#neuro_ch46_evaluation) - *Facial Neuropathology*
+323. [Surgical Treatment of Facial Nerve Injury: Repair, Grafting, Reanimation and Masking](#neuro_ch46_surgery) - *Facial Neuropathology*
+324. [Bell's Palsy and Ramsay-Hunt Syndrome](#neuro_ch46_bells) - *Facial Neuropathology*
+325. [Premalignant Lesions and Conditions: Definitions, WHO Classification and Risk](#onc_ch47_classification) - *Premalignancy and Oral Cancer*
+326. [Leukoplakia: Definition, Etiology, Clinical Types and Histopathology](#onc_ch47_leukoplakia) - *Premalignancy and Oral Cancer*
+327. [Management of Leukoplakia: Medical Therapy and Surgical Removal](#onc_ch47_leukoplakia_mx) - *Premalignancy and Oral Cancer*
+328. [Erythroplakia](#onc_ch47_erythroplakia) - *Premalignancy and Oral Cancer*
+329. [Oral Submucous Fibrosis: Etiopathogenesis and Clinical Features](#onc_ch47_osmf) - *Premalignancy and Oral Cancer*
+330. [Oral Submucous Fibrosis: Clinical and Histological Classifications](#onc_ch47_osmf_staging) - *Premalignancy and Oral Cancer*
+331. [Management of Oral Submucous Fibrosis](#onc_ch47_osmf_management) - *Premalignancy and Oral Cancer*
+332. [Oral Lichen Planus, Grinspan's Syndrome and Lichenoid Reaction](#onc_ch47_lichen_planus) - *Premalignancy and Oral Cancer*
+333. [Oral Cancer: Incidence, Anatomical Subsites and Etiology](#onc_ch48_etiology) - *Premalignancy and Oral Cancer*
+334. [Oral Cancer: Routes of Spread, Clinical Features and Biopsy](#onc_ch48_spread) - *Premalignancy and Oral Cancer*
+335. [Imaging, FNAC and TNM Staging of Oral Cancer](#onc_ch48_staging) - *Premalignancy and Oral Cancer*
+336. [Management of Oral Cancer: Principles, Early Stage, Radiotherapy and Brachytherapy](#onc_ch48_early) - *Premalignancy and Oral Cancer*
+337. [Surgical Resection: Margins, Approaches, Mandibulectomy and Composite Resection](#onc_ch48_resection) - *Premalignancy and Oral Cancer*
+338. [Reconstruction After Oral Cancer Surgery](#onc_ch48_reconstruction) - *Premalignancy and Oral Cancer*
+339. [Neck Lymph Nodes: Examination, Levels and Management](#onc_ch48_neck) - *Premalignancy and Oral Cancer*
+340. [Neck Dissection: Classification and Skin Incisions](#onc_ch48_neck_dissection) - *Premalignancy and Oral Cancer*
+341. [Adjuvant Therapy, Survival and the Role of the Dental Practitioner](#onc_ch48_adjuvant) - *Premalignancy and Oral Cancer*
+342. [Dental Implants: History, Definitions and Osseointegration](#impl_ch49_osseointegration) - *Implants*
+343. [Implant Rationale and Classification by Placement and Bone Volume](#impl_ch49_classification) - *Implants*
+344. [Bone Density, Prosthetic Options and Loading Protocols](#impl_ch49_density) - *Implants*
+345. [Implant Materials and Titanium Surfaces](#impl_ch49_materials) - *Implants*
+346. [Advantages of Implants and Parts of an Implant System](#impl_ch49_parts) - *Implants*
+347. [Patient Selection, Contraindications and Clinical Examination](#impl_ch49_selection) - *Implants*
+348. [Radiographic Assessment and Treatment Sequence in Implant Dentistry](#impl_ch49_imaging) - *Implants*
+349. [Armamentarium, Surgical Principles, Thermal Injury and Primary Stability](#impl_ch49_principles) - *Implants*
+350. [Surgical Guides, Preoperative Care, Anesthesia, Incisions and Flap Designs](#impl_ch49_flaps) - *Implants*
+351. [Drilling, Insertion, Postoperative Care, Second Stage and Impressions](#impl_ch49_placement) - *Implants*
+352. [Surgical Complications of Implant Therapy](#impl_ch49_complications) - *Implants*
+353. [Peri-implantitis, Explantation, Prosthetic Complications and Maintenance](#impl_ch49_periimplantitis) - *Implants*
+354. [Hemorrhage: Definition, Types and Steps of Hemostasis](#emerg_ch50_types_hemostasis) - *Medical Emergencies*
+355. [Coagulation Factors and the Coagulation Cascade](#emerg_ch50_coagulation) - *Medical Emergencies*
+356. [Evaluation of the Bleeding Patient and Screening Tests (BT, Platelets, PT, PTT)](#emerg_ch50_evaluation) - *Medical Emergencies*
+357. [Local Hemostasis: Mechanical and Thermal Methods](#emerg_ch50_local_mechanical) - *Medical Emergencies*
+358. [Chemical Local Hemostatics and Systemic Agents (Blood Products)](#emerg_ch50_agents) - *Medical Emergencies*
+359. [Control of Hemorrhage from Major Arteries and Arterial Ligation](#emerg_ch50_arteries) - *Medical Emergencies*
+360. [Hemophilia A and B: Severity, Factor Replacement and Dental Management](#emerg_ch50_hemophilia) - *Medical Emergencies*
+361. [Von Willebrand Disease and Acquired Coagulation Disorders (Vitamin K, Liver)](#emerg_ch50_vwd_acquired) - *Medical Emergencies*
+362. [Management of the Patient on Oral Anticoagulants and Antiplatelet Drugs; INR](#emerg_ch50_anticoagulants) - *Medical Emergencies*
+363. [Shock: Definition, Classification, Hypovolemic Shock and Its Management](#emerg_ch50_shock) - *Medical Emergencies*
+364. [Cardiogenic, Septic and Neurogenic Shock (Vasovagal Syncope)](#emerg_ch50_shock_other) - *Medical Emergencies*
+365. [Medical Emergencies in the Dental Clinic: Definition, Patient at Risk and Preparedness](#emerg_ch51_preparedness) - *Medical Emergencies*
+366. [Emergency Drug Kit: Essential and Optional Drugs with Doses](#emerg_ch51_drug_kit) - *Medical Emergencies*
+367. [Emergency Instruments and Equipment: AED, Oxygen, Airway Devices and Monitors](#emerg_ch51_equipment) - *Medical Emergencies*
+368. [Emergency Drugs I: Adrenaline, Oxygen, Diazepam, Salbutamol, Saline, Atropine, Antihistamine, Nitroglycerin, Hydrocortisone](#emerg_ch51_drugs_first) - *Medical Emergencies*
+369. [Emergency Drugs II: Dextrose, Esmolol, Ephedrine, Glucagon, Naloxone, Flumazenil, Aspirin, Ammonia](#emerg_ch51_drugs_second) - *Medical Emergencies*
+370. [Basic Life Support and the Automatic External Defibrillator in the Dental Clinic](#emerg_ch51_bls) - *Medical Emergencies*
+371. [Vasovagal Syncope and Hyperventilation](#emerg_ch51_syncope) - *Medical Emergencies*
+372. [Asthma and Bronchospasm; Allergic Reaction and Anaphylaxis](#emerg_ch51_asthma_anaphylaxis) - *Medical Emergencies*
+373. [Hypoglycemia and Hyperglycemia in the Dental Clinic](#emerg_ch51_glycemic) - *Medical Emergencies*
+374. [Angina Pectoris and Acute Myocardial Infarction](#emerg_ch51_chest_pain) - *Medical Emergencies*
+375. [Seizures and Drug Overdose Reactions (Lidocaine, Opioid, Benzodiazepine)](#emerg_ch51_seizure_overdose) - *Medical Emergencies*
+376. [Choking, Foreign Body Aspiration and Cricothyrotomy](#emerg_ch51_foreign_body) - *Medical Emergencies*
+377. [Hypotension and Hypertension in the Dental Chair](#emerg_ch51_bp) - *Medical Emergencies*
+378. [Cerebrovascular Accident and Transient Ischemic Attack](#emerg_ch51_stroke) - *Medical Emergencies*
+379. [Cardiac Arrest and CPR: Definition, Pathophysiology, Causes and Diagnosis](#emerg_ch52_arrest) - *Medical Emergencies*
+380. [Basic Life Support: Airway Management and Foreign Body Obstruction](#emerg_ch52_airway) - *Medical Emergencies*
+381. [Basic Life Support: Breathing and Expired Air Resuscitation](#emerg_ch52_breathing) - *Medical Emergencies*
+382. [Basic Life Support: Circulation Check and External Cardiac Compression](#emerg_ch52_compression) - *Medical Emergencies*
+383. [Advanced Cardiac Life Support: Surveys and Drug Therapy](#emerg_ch52_acls) - *Medical Emergencies*
+384. [Other CPR Drugs, Post-Arrest Complications and Outcome of Resuscitation](#emerg_ch52_outcome) - *Medical Emergencies*
+385. [Advances in Imaging: Digital Radiography, CT, MRI, PET and PET/CT](#adv_ch53_imaging) - *Recent Advances*
+386. [3D Surface Imaging, Rapid Prototyping, Stereolithography, Surgical Guides and Custom Implants](#adv_ch53_models_guides) - *Recent Advances*
+387. [Intraoperative Navigation and Robotic Surgery](#adv_ch53_navigation_robotics) - *Recent Advances*
+388. [Minimally Invasive Surgery and Endoscopy in the Maxillofacial Region](#adv_ch53_endoscopy) - *Recent Advances*
+389. [Tissue Engineering and Regeneration: BMP, Stem Cells and Scaffolds](#adv_ch53_tissue_engineering) - *Recent Advances*
+390. [Advances in Local Anesthesia: Articaine, Phentolamine Reversal and Delivery Devices](#adv_ch53_local_anesthesia) - *Recent Advances*
+391. [Advances in TMJ Surgery: Arthroscopy, One Point Arthroscopy and Buccal Pad of Fat](#adv_ch53_tmj) - *Recent Advances*
+392. [Trauma Advances I: IMF Screws, Rapid IMF, Resorbable Plates and SonicWeld](#adv_ch53_fixation_resorbable) - *Recent Advances*
+393. [Trauma Advances II: Self-drilling Screws, Locking, 3D and Condylar Plates, Porous Polyethylene](#adv_ch53_fixation_plates) - *Recent Advances*
+394. [Advances in Topical Hemostatic Agents and Tissue Sealants](#adv_ch53_hemostats) - *Recent Advances*
+395. [Atraumatic Extraction: Luxators, Periotomes, Piezotome, Easy X-TRAC and Physics Forceps](#adv_ch53_atraumatic) - *Recent Advances*
+396. [Ultrasonic and Plasma Tissue Dissection; Hydrogen Peroxide Gas Plasma Sterilization](#adv_ch53_dissection_sterilization) - *Recent Advances*
+397. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -15102,6 +15113,1372 @@ Draw in exam: a staircase from ASA I to ASA V with the E suffix and class VI bes
 - ASA V? (Answer: Moribund, not expected to survive 24 hours)
 - ASA VI? (Answer: Brain dead organ donor)
 - Meaning of E? (Answer: Emergency operation)
+
+
+---
+
+<a id='ga_ch12_preparation_consent'></a>
+## Preanesthetic Preparation, Counselling, Skin Test and Consent
+**Category:** General Anesthesia and Sedation | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- Basic plan: counselling, premedication, preoperative instructions on fasting and current drugs (OMS Reference, p226).
+- Good psychological preparation is often as effective as pharmacological preparation (p226).
+- Box 12.1: local anesthetic toxicity begins with tingling and numbness around the lips and may reach seizures (p226).
+- Skin test: 1 mm intradermal bleb of 1:100, then 1:10, then 1 mL undiluted subcutaneously (p226).
+- Positive test: wheal greater than 1 cm with erythema (p227).
+
+> [!TIP]
+> **Clinical Pearl:** A skin test does not exclude allergy to preservatives or additives: with known allergy use a preservative free preparation.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the preoperative preparation of a patient for oral surgery, including counselling and consent.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Skin sensitivity test for local anesthetic.
+2. **[Predicted]** Signs and symptoms of local anesthetic toxicity.
+3. **[Predicted]** Informed consent.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Criterion of a positive skin test?
+2. **[Predicted]** Who signs for a minor?
+3. **[Predicted]** Minimum gap between test and procedure?
+
+
+#### 2. Basic Plan
+
+(`OMS Reference` [p226])
+
+Preoperative preparation is the beginning of the anesthetic process; it improves outcome and satisfaction and reduces adverse events.
+
+1. Patient **counselling** or psychological preparation
+2. **Premedication**
+3. **Preoperative instructions** for fasting and for current medication or pre-existing drug therapy
+
+Consider the requirements of surgery, the technique (local or general) and the underlying medical condition.
+
+
+#### 3. Counselling
+
+(`OMS Reference` [p226])
+
+- Most surgical patients are highly apprehensive.
+- Discuss with patient and relatives the anticipated events, **risks and limitations, benefits and alternatives**.
+- Answer all questions and give reassurance.
+- Under LA, explain the signs of toxicity so the patient can alert the surgeon early.
+
+
+#### 4. Local Anesthetic Toxicity (Box 12.1)
+
+(`OMS Reference` [p226])
+
+- Tingling and numbness initially around the lips, slowly spreading to the rest of the body
+- Bitter, metallic taste or sensation in the mouth
+- Ringing in the ears
+- Light headedness
+- Tremulousness
+- Dysarthria
+- Confusion
+- Seizures
+
+
+#### 5. Hypersensitivity and Skin Test
+
+(`OMS Reference` [p226-p227])
+
+Reactions may be **allergy, anaphylaxis, toxicity or idiosyncrasy**. Allergy and idiosyncrasy are extremely rare with amides (lignocaine, bupivacaine); additives and preservatives can cause allergy, disastrous in the dental chair. All patients for LA should ideally have a skin test, at a preoperative visit or on the day, with at least **2 to 3 hours** before the procedure.
+
+| Step | What is injected | Route |
+|---|---|---|
+| 1 | 1:100 dilution of additive free 1% lignocaine (0.5% bupivacaine), 1 mm bleb | Intradermal |
+| 2 (20 minutes later, if uneventful) | 1:10 solution, 1 mm bleb | As above |
+| 3 (if uneventful) | 1 mL undiluted lignocaine | Subcutaneous |
+
+- **Positive:** wheal greater than **1 cm** with erythema.
+- Significant flare to a drug: use an alternative.
+- Each response is read after **20 minutes**.
+- Does not exclude allergy to preservatives or additives; with known allergy or a positive test use a preservative free preparation.
+
+
+#### 6. Consent
+
+(`OMS Reference` [p227])
+
+**Written, informed, valid** consent for both anesthesia and surgery before the procedure. **Special consent** for medical problems, and for tracheostomy if a difficult airway is suspected.
+
+| Patient | Who signs |
+|---|---|
+| Adult, mentally stable, well oriented, not under drugs or alcohol | Self |
+| Mentally subnormal | A parent or guardian |
+| Minor | A parent or guardian |
+| From an orphanage | Chief of the orphanage |
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a forearm with three graded injections: intradermal 1:100, intradermal 1:10, subcutaneous undiluted, and a positive wheal over 1 cm. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Allergy testing limits
+
+| The test can | The test cannot |
+| --- | --- |
+| Predict susceptibility to the drug | Exclude allergy to preservatives or additives |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a forearm with three graded injections: intradermal 1:100, intradermal 1:10, subcutaneous undiluted, and a positive wheal over 1 cm.
+
+
+### High-Yield Viva Voce Pearls
+- Three parts of the basic plan? (Answer: Counselling, premedication, preoperative instructions)
+- Is psychological preparation useful? (Answer: Often as effective as drugs)
+- First sign of LA toxicity? (Answer: Tingling and numbness around the lips)
+- Taste change in toxicity? (Answer: Bitter metallic taste)
+- Ear symptom? (Answer: Ringing)
+- Severe end of toxicity? (Answer: Seizures)
+- Dilution of the first test dose? (Answer: 1:100 of additive free solution)
+- Interval before the next dose? (Answer: 20 minutes)
+- Final test dose? (Answer: 1 mL undiluted subcutaneously)
+- Positive result? (Answer: Wheal above 1 cm with erythema)
+- Gap before the dental procedure? (Answer: At least 2 to 3 hours)
+- Extra consent for difficult airway? (Answer: Tracheostomy)
+
+
+---
+
+<a id='ga_ch12_premed_goals'></a>
+## Premedication: Definition, 10 A's and Selection
+**Category:** General Anesthesia and Sedation | **Standard:** 15-Mark Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Premedication is preliminary medication given from a couple of hours to a couple of minutes before surgery (OMS Reference, p227).
+- Table 12.1 lists the objectives as 10 A's (p227).
+- Selection and dose depend on age, weight, physical status, anesthesia, anxiety and medical conditions (p227).
+- Timing depends on onset, peak, duration and route (p227).
+
+> [!TIP]
+> **Clinical Pearl:** Choose the drug for the objective you actually need, then time it by its onset and route.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Define premedication. Discuss its objectives and the factors deciding drug selection.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Objectives of premedication.
+2. **[Predicted]** Factors in selecting a premedicant.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Define premedication.
+2. **[Predicted]** What type of amnesia is wanted?
+3. **[Predicted]** What decides the timing?
+
+
+#### 2. Definition
+
+(`OMS Reference` [p227])
+
+**Word for word:** "Premedication can be defined as “preliminary medication”, drugs with specific pharmacological actions, administered preoperatively from a couple of hours to a couple of minutes before the onset of surgery with specific goals to achieve (Table 12.1)."
+
+"It is also the term applied to the use of drugs prior to the administration of an anesthetic agent to make anesthesia safer and more agreeable to the patient."
+
+
+#### 3. Objectives: the 10 A's (Table 12.1)
+
+(`OMS Reference` [p227])
+
+| No. | A | Objective |
+|---|---|---|
+| 1 | Anxiolysis | Relief of apprehension or anxiety, sedation |
+| 2 | Analgesia | Smooth induction of GA |
+| 3 | Amnesia of perioperative events | Anterograde amnesia |
+| 4 | Antisialagogue effect | Reduce salivary and bronchial secretions |
+| 5 | Antiemetic effect | Prevent nausea and vomiting |
+| 6 | Antacid usage | Reduce stomach acidity and volume |
+| 7 | Allergies | Prophylaxis |
+| 8 | Antiautonomic parasympathetic and sympathetic reflexes care | Vagolytic actions |
+| 9 | Anesthetic induction | Smooth facilitation |
+| 10 | Antibiotic regime | Prophylactic or specific |
+
+
+#### 4. Selection and Timing
+
+(`OMS Reference` [p227])
+
+**Selection and dose depend on:**
+
+- age
+- weight
+- physical status and type of anesthesia
+- anxiety and fear level
+- pre-existing medical conditions
+
+**Timing** depends on initial onset, peak effect, duration of action and route of administration.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a clock face running from two hours to two minutes before surgery, ringed by the ten A objectives. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Selection versus timing factors
+
+| Decides the drug and dose | Decides the timing |
+| --- | --- |
+| Age, weight, status, anxiety, disease | Onset, peak, duration, route |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a clock face running from two hours to two minutes before surgery, ringed by the ten A objectives.
+
+
+### High-Yield Viva Voce Pearls
+- Another meaning of premedication? (Answer: Preliminary medication)
+- How long before surgery is it given? (Answer: A couple of hours to a couple of minutes)
+- Aim for the patient? (Answer: Safer and more agreeable anesthesia)
+- A for apprehension? (Answer: Anxiolysis)
+- A for memory? (Answer: Amnesia, anterograde)
+- A for secretions? (Answer: Antisialagogue)
+- A for stomach acid? (Answer: Antacid)
+- A for reflexes? (Answer: Antiautonomic, vagolytic)
+- A for infection? (Answer: Antibiotic regime)
+- Name two patient factors in selection. (Answer: Age and weight)
+- What fixes timing? (Answer: Onset, peak, duration, route)
+- Table that lists the 10 A's? (Answer: Table 12.1)
+
+
+---
+
+<a id='ga_ch12_routes'></a>
+## Routes of Premedication
+**Category:** General Anesthesia and Sedation | **Standard:** 15-Mark Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- Enteral: oral, sublingual, rectal; parenteral: intranasal, IM, IV (OMS Reference, p227, Table 12.2).
+- Oral is the commonest, easiest, safest and cheapest but cannot be titrated (p227).
+- Sublingual and intranasal avoid first pass metabolism and need concentrated solutions (p227-p228).
+- Rectal is very useful in young children who spit out oral drugs (p228).
+- IM is rapid and reliable but painful and needs trained staff (p228).
+
+> [!TIP]
+> **Clinical Pearl:** In a child who spits out syrup, think rectal or intranasal before reaching for a needle.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss the routes of administration of premedication with their merits and demerits.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Oral premedication.
+2. **[Predicted]** Intramuscular premedication.
+3. **[Predicted]** Intranasal and rectal routes.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Commonest route?
+2. **[Predicted]** Which routes avoid first pass effect?
+3. **[Predicted]** Drugs given intranasally?
+
+
+#### 2. Classification (Table 12.2)
+
+(`OMS Reference` [p227])
+
+The printed table has columns headed Enteral and Parenteral with these entries:
+
+| Enteral | Parenteral |
+|---|---|
+| Oral, sublingual, rectal | Intranasal, intramuscular (IM), intravenous (IV) |
+
+
+#### 3. Oral
+
+(`OMS Reference` [p227])
+
+Commonest route, popular in children: tablets, capsules, syrups, linctuses, gels, lozenges.
+
+| Advantages | Disadvantages |
+|---|---|
+| Easiest, safest, most economical and convenient | Depends on patient compliance |
+| No syringes, needles or trained personnel | Long delay to effect |
+| | Erratic and incomplete gut absorption |
+| | Cannot titrate drug level |
+| | Cannot alter sedation on demand |
+| | May be prolonged |
+
+
+#### 4. Sublingual, Rectal and Intranasal
+
+(`OMS Reference` [p227-p228])
+
+| Route | Points | Drugs named |
+|---|---|---|
+| Sublingual | Vascular mucosa, rapid absorption, avoids first pass effect, concentrated solutions | |
+| Rectal | Very valuable to sedate young children; a loaded rectum is cumbersome and absorption erratic | Midazolam, ketamine |
+| Intranasal | Rapid absorption from vascular mucosa, avoids first pass, concentrated solutions | Midazolam, ketamine, fentanyl |
+
+
+#### 5. Intramuscular
+
+(`OMS Reference` [p228])
+
+| Advantages | Disadvantages |
+|---|---|
+| Onset within a few minutes | Prolonged action |
+| More reliable absorption than enteral | Needs trained personnel |
+| Helpful in anxious children with difficult IV access | All risks of injection |
+| Most premedicants can be given | Needle phobia in many children and some adults |
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a head and body figure with arrows for oral, sublingual, intranasal, rectal, intramuscular and intravenous routes, split into enteral and parenteral. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Oral versus intramuscular
+
+| Feature | Oral | IM |
+| --- | --- | --- |
+| Onset | Slow | Few minutes |
+| Absorption | Erratic | Reliable |
+| Staff | Not needed | Trained personnel |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a head and body figure with arrows for oral, sublingual, intranasal, rectal, intramuscular and intravenous routes, split into enteral and parenteral.
+
+
+### High-Yield Viva Voce Pearls
+- Three enteral routes? (Answer: Oral, sublingual, rectal)
+- Three parenteral routes as listed? (Answer: Intranasal, intramuscular, intravenous)
+- Commonest route? (Answer: Oral)
+- Name three oral formulations. (Answer: Syrup, tablet, lozenge)
+- Main oral drawback in a child? (Answer: Compliance)
+- Can oral drugs be titrated? (Answer: No)
+- Why is sublingual rapid? (Answer: Vascular mucosa)
+- What do sublingual and nasal routes avoid? (Answer: First pass effect)
+- Drugs given rectally? (Answer: Midazolam and ketamine)
+- Drugs given intranasally? (Answer: Midazolam, ketamine, fentanyl)
+- IM onset? (Answer: Within a few minutes)
+- Commonest fear with IM? (Answer: Needle phobia)
+
+
+---
+
+<a id='ga_ch12_benzodiazepines'></a>
+## Premedicant Groups, Benzodiazepines, Flumazenil and Barbiturates
+**Category:** General Anesthesia and Sedation | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- Benzodiazepines are anxiolytic, sedative and amnestic but not analgesic (OMS Reference, p228).
+- Midazolam is water soluble, 3 to 5 times as potent as diazepam and causes no phlebitis (p228).
+- Diazepam is the gold standard; organic solvent makes injection painful (p228-p229).
+- Flumazenil 0.1 to 0.5 mg reverses benzodiazepines and is short acting (p229).
+- Barbiturates give no analgesia, may be antianalgesic and are avoided in porphyria (p229).
+
+> [!TIP]
+> **Clinical Pearl:** Flumazenil wears off before the benzodiazepine does, so the patient can become sedated again.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Classify premedicant drugs and describe the benzodiazepines in detail.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Midazolam.
+2. **[Predicted]** Diazepam.
+3. **[Predicted]** Barbiturates as premedicants.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Antagonist of benzodiazepines?
+2. **[Predicted]** Why does diazepam hurt on injection?
+3. **[Predicted]** Barbiturates are contraindicated in which disease?
+
+
+#### 2. Premedicant Drugs (Table 12.3)
+
+(`OMS Reference` [p228])
+
+| Group | Drugs | Side effects |
+|---|---|---|
+| Benzodiazepine | Diazepam, midazolam, oxazepam, lorazepam | None in clinical doses |
+| Opioids | Pethidine, pentazocine, morphine, fentanyl, buprenorphine | Respiratory depression, dependence |
+| Barbiturates | Thiopentone, methohexitone | Prolonged action |
+| Phenothiazines | Chlorpromazine, promethazine, trimeprazine | Restlessness in presence of pain, residual sedation |
+| Butyrophenones | Haloperidol, droperidol | Extrapyramidal effects |
+| Anticholinergics | Atropine, glycopyrrolate, scopolamine | Dry mouth, raised body temperature |
+| Alpha 2 adrenoceptor agonists | Clonidine, dexmeditomide (as printed) | Hypotension, bradycardia |
+
+
+#### 3. Benzodiazepines: General
+
+(`OMS Reference` [p228])
+
+- Most useful premedicants; also for intraoperative sedation.
+- First introduced to treat anxiety; excellent anxiolytic and sedative.
+- Rapidly absorbed after oral dose.
+- Large doses may give hypnosis and unconsciousness.
+- **Anterograde** amnesia in 50% of patients.
+- May moderately depress circulation and respiration; may cause agitation or restlessness.
+- **Not analgesic**: several drugs are needed for surgical anesthesia.
+
+
+#### 4. Midazolam
+
+(`OMS Reference` [p228])
+
+Sedative, anxiolytic, excellent amnestic; **water soluble**, rapidly metabolized; **3 to 5 times** as potent as diazepam. IM onset 5 to 10 minutes, peak 30 to 60 minutes; mental function normal within 4 hours. No phlebitis.
+
+| Route | Dose |
+|---|---|
+| Intramuscular | 0.07 to 0.15 mg/kg |
+| Intravenous | 0.03 to 0.05 mg/kg; 2 to 5 mg in 0.5 mg increments to effect |
+| Intranasal | 0.3 to 0.4 mg/kg |
+| Oral or sublingual (printed "Oral: Sublingual") | 0.5 to 0.7 mg/kg |
+| Rectal | 0.5 to 0.75 mg/kg |
+
+
+#### 5. Diazepam
+
+(`OMS Reference` [p228-p229])
+
+- The **"gold standard"** for comparison; anxiolytic, amnestic, sedative.
+- 90% of an oral dose absorbed in 30 to 60 minutes in adults, 15 to 30 minutes in children.
+- Hepatic microsomal enzymes form **active metabolites**.
+- Dissolved in **organic solvent**: pain on IV and IM injection, unpredictable absorption.
+- With opioids: respiratory and cardiovascular depression.
+- Long acting, so not ideal for day care; oral dose the **night before** surgery.
+- **Dose** (adults and children over 12): oral 0.2 to 0.5 mg/kg; IV 0.04 to 0.1 mg/kg.
+- **Contraindications:** elderly or deranged liver function and cirrhosis; chronic renal failure or low serum albumin (both prolong effect); children below 12.
+
+
+#### 6. Flumazenil
+
+(`OMS Reference` [p229])
+
+Antagonizes the sedative and amnestic effects of benzodiazepines. Dose **0.1 to 0.5 mg**; short acting, so needs infusion.
+
+
+#### 7. Barbiturates
+
+(`OMS Reference` [p229])
+
+- Long used; cheap; oral and parenteral forms.
+- **No analgesia**; in pain may worsen it (antianalgesic).
+- Cardiorespiratory depression and residual effects.
+- **Avoid in porphyria.** Largely replaced by benzodiazepines; unsuitable for day care.
+- Secobarbital and pentobarbital: printed dose "50 to 200 g orally" (read as mg).
+- Onset 15 to 20 minutes, peak 45 minutes, duration 2 to 4 hours.
+
+**Extra (not from the source):** these doses are in milligrams; the printed gram figure would be lethal.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a time line comparing midazolam and diazepam, with flumazenil shown blocking the benzodiazepine effect. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Midazolam versus diazepam
+
+| Feature | Midazolam | Diazepam |
+| --- | --- | --- |
+| Solubility | Water | Organic solvent |
+| Injection | No phlebitis | Painful |
+| Potency | 3 to 5 times | Reference |
+| Day care | Suitable | Less suitable |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a time line comparing midazolam and diazepam, with flumazenil shown blocking the benzodiazepine effect.
+
+
+### High-Yield Viva Voce Pearls
+- Are benzodiazepines analgesic? (Answer: No)
+- Type of amnesia? (Answer: Anterograde)
+- Midazolam potency to diazepam? (Answer: 3 to 5 times)
+- IM onset of midazolam? (Answer: 5 to 10 minutes)
+- IM midazolam dose? (Answer: 0.07 to 0.15 mg/kg)
+- Intranasal midazolam dose? (Answer: 0.3 to 0.4 mg/kg)
+- Gold standard benzodiazepine? (Answer: Diazepam)
+- Oral diazepam dose? (Answer: 0.2 to 0.5 mg/kg)
+- Why is IV diazepam painful? (Answer: Organic solvent)
+- Flumazenil dose? (Answer: 0.1 to 0.5 mg)
+- Disease barring barbiturates? (Answer: Porphyria)
+- Effect of barbiturates in pain? (Answer: Antianalgesic)
+
+
+---
+
+<a id='ga_ch12_other_sedatives'></a>
+## Droperidol, Phenothiazines, Antihistamines and Ketamine
+**Category:** General Anesthesia and Sedation | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- Droperidol is mainly an antiemetic; IV or IM 2.5 to 7.5 mg (OMS Reference, p229).
+- Phenothiazines are sedative, anticholinergic and antiemetic (p229).
+- Promethazine 10 to 25 mg is especially useful in children (p229).
+- Ketamine is analgesic, keeps airway reflexes, but raises heart rate, BP and salivation (p229).
+- Give a vagolytic with ketamine to control secretions (p229).
+
+> [!TIP]
+> **Clinical Pearl:** Emergence delirium after ketamine is commoner in adults and females, which is why it suits children.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe ketamine as a premedicant with its advantages, disadvantages and doses.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Ketamine.
+2. **[Predicted]** Promethazine.
+3. **[Predicted]** Phenothiazines in premedication.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Lytic cocktail?
+2. **[Predicted]** IM dose of ketamine?
+3. **[Predicted]** Which antihistamine reduces shivering?
+
+
+#### 2. Butyrophenones
+
+(`OMS Reference` [p229])
+
+**Droperidol**: mainly an antiemetic; also sedates and calms, but may cause dysphoria and restlessness. Dose IV or IM **2.5 to 7.5 mg**.
+
+
+#### 3. Phenothiazines and Antihistamines
+
+(`OMS Reference` [p229])
+
+Sedative, anticholinergic and antiemetic; always used with opioid analgesics (promethazine, perphenazine, chlorpromazine).
+
+**Lytic cocktail** (now abandoned): pethidine 50 mg, promethazine 25 mg, chlorpromazine 10 mg.
+
+| Drug | Dose | Points |
+|---|---|---|
+| Promethazine (Phenergan) | 10 to 25 mg oral; similar IM or IV | Antisialagogue, antihistaminic, antiemetic, sedative; useful in children; powerful tranquilizer |
+| Trimeprazine tartrate (Vallergan) | 3 to 4 mg/kg, 2 hours before | Syrup for children; largely replaced by benzodiazepines |
+| Diphenhydramine | 50 mg oral, lasts 3 to 6 hours | Blocks histamine receptors; sedative, antiemetic; for known allergies; reduces postoperative shivering |
+
+
+#### 4. Ketamine: Actions
+
+(`OMS Reference` [p229])
+
+- A **phencyclidine derivative**; potent IV induction agent with **analgesia**.
+- Rarely depresses respiration at clinical doses; upper airway reflexes intact.
+- Stimulates the cardiovascular system: **tachycardia and hypertension**.
+- Disadvantages: **increased salivation**, **emergence delirium** (more in adults and females), so discouraged in day care.
+- Very popular premedicant in anxious children and for parental separation; combine with a **vagolytic** agent.
+
+
+#### 5. Ketamine: Dose
+
+(`OMS Reference` [p230])
+
+| Route | Dose |
+|---|---|
+| Oral | 8 to 10 mg/kg |
+| Intramuscular | 4 to 5 mg/kg |
+| Intravenous | 0.5 to 1 mg/kg |
+| Rectal | 1 to 1.5 mg/kg |
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a child figure with the four ketamine dose routes and arrows for raised heart rate and salivation. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Ketamine versus benzodiazepine
+
+| Feature | Ketamine | Benzodiazepine |
+| --- | --- | --- |
+| Analgesia | Yes | No |
+| Heart rate and BP | Raised | Moderate depression possible |
+| Secretions | Increased | Not increased |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a child figure with the four ketamine dose routes and arrows for raised heart rate and salivation.
+
+
+### High-Yield Viva Voce Pearls
+- Main use of droperidol? (Answer: Antiemetic)
+- Droperidol dose? (Answer: 2.5 to 7.5 mg IV or IM)
+- Contents of lytic cocktail? (Answer: Pethidine, promethazine, chlorpromazine)
+- Trade name of promethazine given? (Answer: Phenergan)
+- Trimeprazine dose? (Answer: 3 to 4 mg/kg)
+- Diphenhydramine oral dose? (Answer: 50 mg)
+- Ketamine chemical class? (Answer: Phencyclidine derivative)
+- Airway reflexes under ketamine? (Answer: Kept intact)
+- Cardiovascular effect of ketamine? (Answer: Tachycardia and hypertension)
+- Psychic adverse effect? (Answer: Emergence delirium)
+- Oral ketamine dose? (Answer: 8 to 10 mg/kg)
+- Drug combined with ketamine? (Answer: A vagolytic)
+
+
+---
+
+<a id='ga_ch12_opioids'></a>
+## Opioid Premedicants
+**Category:** General Anesthesia and Sedation | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Opioids sedate and relieve pain rather than relieve anxiety (OMS Reference, p230).
+- Common effects: respiratory depression, nausea and vomiting, cardiovascular depression (p230).
+- Spasm of the sphincter of Oddi can cause upper quadrant pain (p230).
+- Fentanyl is 50 to 125 times as potent as morphine (p230).
+- Naloxone (Narcan) is the reversal agent (p230).
+
+> [!TIP]
+> **Clinical Pearl:** Fast or excess fentanyl can cause chest rigidity, apnea and bradycardia: give it with caution.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss the use of opioids in premedication.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Fentanyl.
+2. **[Predicted]** Morphine.
+3. **[Predicted]** Side effects of opioids.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Reversal agent for opioids?
+2. **[Predicted]** Potency of pethidine?
+3. **[Predicted]** Onset of fentanyl?
+
+
+#### 2. General Actions
+
+(`OMS Reference` [p230])
+
+Sedative and analgesic more than anxiolytic; more side effects than benzodiazepines:
+
+- respiratory depression, postoperative nausea and vomiting
+- cardiovascular depression
+- spasm of the **sphincter of Oddi**, giving upper quadrant pain
+- flushing, dizziness, **miosis**
+
+
+#### 3. Morphine
+
+(`OMS Reference` [p230])
+
+- Well absorbed IM; analgesia begins in 15 to 30 minutes, peaks at 45 to 90 minutes, lasts 4 hours.
+- Orthostatic hypotension, pruritus, respiratory depression, nausea and vomiting.
+- Habit forming and addictive.
+
+
+#### 4. Fentanyl
+
+(`OMS Reference` [p230])
+
+- **50 to 125 times** more potent than morphine; high incidence of respiratory depression.
+- Dose printed "1 to 2 mgm/kg".
+- Onset 30 to 60 seconds; duration 30 to 60 minutes.
+- Intranasal, oral and transdermal patches.
+- Overdose or rapid injection: respiratory depression, apnea, rigidity, bradycardia; untreated, respiratory arrest, circulatory depression or cardiac arrest.
+- **Reversal:** Narcan (naloxone).
+
+**Extra (not from the source):** the usual unit is micrograms per kg (1 to 2 µg/kg).
+
+
+#### 5. Pethidine, Pentazocine and Buprenorphine
+
+(`OMS Reference` [p230])
+
+| Drug | Dose | Potency to morphine | Points |
+|---|---|---|---|
+| Pethidine | 50 to 100 mg IM or IV; 2 to 4 hours | 1/10 | Raises heart rate, orthostatic hypotension |
+| Pentazocine | not stated here | 1/30 | Rarely respiratory depression; raises heart rate and BP |
+| Buprenorphine | printed "3 to 6 mg/kg" IM or IV | Highly potent | Respiratory depression very common |
+
+**Extra (not from the source):** buprenorphine doses are in micrograms per kg.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a potency ladder with fentanyl, morphine, pethidine and pentazocine, and naloxone blocking the receptor. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Potency against morphine
+
+| Drug | Relative potency |
+| --- | --- |
+| Fentanyl | 50 to 125 times |
+| Morphine | 1 |
+| Pethidine | 1/10 |
+| Pentazocine | 1/30 |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a potency ladder with fentanyl, morphine, pethidine and pentazocine, and naloxone blocking the receptor.
+
+
+### High-Yield Viva Voce Pearls
+- Are opioids mainly anxiolytic? (Answer: No, sedative and analgesic)
+- Commonest dangerous effect? (Answer: Respiratory depression)
+- Biliary effect? (Answer: Spasm of sphincter of Oddi)
+- Pupil effect? (Answer: Miosis)
+- Morphine peak after IM? (Answer: 45 to 90 minutes)
+- Duration of morphine analgesia? (Answer: 4 hours)
+- Fentanyl potency? (Answer: 50 to 125 times morphine)
+- Fentanyl onset? (Answer: 30 to 60 seconds)
+- Pethidine dose? (Answer: 50 to 100 mg)
+- Pethidine potency? (Answer: One tenth of morphine)
+- Pentazocine potency? (Answer: One thirtieth of morphine)
+- Antagonist? (Answer: Naloxone)
+
+
+---
+
+<a id='ga_ch12_anticholinergics'></a>
+## Anticholinergic Premedicants: Atropine, Glycopyrrolate and Scopolamine
+**Category:** General Anesthesia and Sedation | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- Actions: vagolytic, antisialagogue, sedation and amnesia (OMS Reference, p230).
+- Atropine is the most effective at raising heart rate; glycopyrrolate the longer drying agent (p230).
+- Glycopyrrolate does not cross the blood brain barrier (p230).
+- Drying takes 20 to 30 minutes, so give 30 minutes before (p230).
+- Avoid anticholinergic premedication in fever (p231).
+
+> [!TIP]
+> **Clinical Pearl:** Choose by pulse: a slow pulse favours atropine, a pulse above 100 favours glycopyrrolate.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe anticholinergic drugs used in premedication and compare atropine with glycopyrrolate.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Atropine.
+2. **[Predicted]** Glycopyrrolate.
+3. **[Predicted]** Antisialagogues.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which anticholinergic does not sedate?
+2. **[Predicted]** Side effect relevant in glaucoma?
+3. **[Predicted]** Choice in an elderly patient?
+
+
+#### 2. Vagolytic Action
+
+(`OMS Reference` [p230])
+
+- All three block acetylcholine at muscarinic receptors of the **SA node** and raise heart rate.
+- **Atropine** is the most effective: prevents intraoperative bradycardia from vagal or carotid sinus stimulation (surgical stimulation, or drugs such as halothane, alfentanil with vecuronium).
+- Atropine also prevents vasovagal attacks.
+
+
+#### 3. Antisialagogue Action
+
+(`OMS Reference` [p230])
+
+- Dries salivary, gastric, tracheobronchial and sweat secretions.
+- **Glycopyrrolate**: more potent, longer drying, less tachycardia; better than atropine in heart disease or arrhythmia.
+- **Scopolamine**: better antisialagogue than atropine.
+- All need 20 to 30 minutes: give **30 minutes** before.
+
+
+#### 4. Sedation and Amnesia
+
+(`OMS Reference` [p230])
+
+| Drug | Crosses blood brain barrier | Effect |
+|---|---|---|
+| Glycopyrrolate | No | No sedation or amnesia |
+| Atropine | Yes | Delirium in the elderly |
+| Scopolamine | Yes | Good amnesia and sedation; not freely available yet |
+
+In the elderly prefer glycopyrrolate.
+
+
+#### 5. Side Effects
+
+(`OMS Reference` [p230])
+
+- Pupillary dilatation and cycloplegia: harmful in **glaucoma**
+- Tachycardia and arrhythmias
+- Delirium, confusion, restlessness
+- Inspissation of tracheal and bronchial secretions
+- Raised body temperature
+
+
+#### 6. Dose and Choice
+
+(`OMS Reference` [p231])
+
+- Atropine: printed "0.12 mg/kg or 10 to 15 µg/kg".
+- Glycopyrrolate: 4 to 8 µg/kg.
+
+| Patient | Choice |
+|---|---|
+| Children | Atropine |
+| Elderly | Glycopyrrolate |
+| Young adult, low basal pulse | Atropine |
+| Young adult, pulse above 100 per minute | Glycopyrrolate |
+| Fever | Avoid anticholinergic; dry with promethazine |
+
+**Extra (not from the source):** the mg/kg figure for atropine does not match the µg/kg figure; use 10 to 20 µg/kg.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the SA node and salivary gland with muscarinic block, and a blood brain barrier that glycopyrrolate does not cross. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Atropine versus glycopyrrolate versus scopolamine
+
+| Feature | Atropine | Glycopyrrolate | Scopolamine |
+| --- | --- | --- | --- |
+| Heart rate | Most raised | Less raised | Raised |
+| Drying | Good | Strong, long | Better than atropine |
+| Central effect | Delirium in elderly | None | Sedation, amnesia |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the SA node and salivary gland with muscarinic block, and a blood brain barrier that glycopyrrolate does not cross.
+
+
+### High-Yield Viva Voce Pearls
+- Receptor blocked? (Answer: Muscarinic)
+- Most effective for heart rate? (Answer: Atropine)
+- Longer drying agent? (Answer: Glycopyrrolate)
+- Best amnesic? (Answer: Scopolamine)
+- Which does not cross the blood brain barrier? (Answer: Glycopyrrolate)
+- Time needed for drying? (Answer: 20 to 30 minutes)
+- Eye risk? (Answer: Cycloplegia and dilatation, harmful in glaucoma)
+- Temperature effect? (Answer: Raised)
+- Drug of choice in heart disease? (Answer: Glycopyrrolate)
+- Choice in children? (Answer: Atropine)
+- Pulse favouring glycopyrrolate? (Answer: Above 100 per minute)
+- Glycopyrrolate dose? (Answer: 4 to 8 µg/kg)
+
+
+---
+
+<a id='ga_ch12_aspiration_antiemetics'></a>
+## Aspiration Prophylaxis and Antiemetics
+**Category:** General Anesthesia and Sedation | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- Aspiration prophylaxis is not routine; indicated in obesity, pregnancy, diabetes, alcoholism, steroids, ascites, hiatus hernia, reflux (OMS Reference, p231).
+- H2 blockers raise gastric pH but not volume or emptying (p231).
+- Metoclopramide speeds emptying and raises lower esophageal sphincter tone (p231).
+- A clear antacid raises pH above 2.5; particulate antacids can injure the lung if aspirated (p231).
+- Antiemetics are advised for major maxillofacial surgery because blood is swallowed (p231).
+
+> [!TIP]
+> **Clinical Pearl:** The night-before H2 blocker dose matters more than a single dose on the morning of surgery.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss aspiration prophylaxis before general anesthesia.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** H2 receptor blockers.
+2. **[Predicted]** Metoclopramide.
+3. **[Predicted]** Antiemetics in oral surgery.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Indications of aspiration prophylaxis?
+2. **[Predicted]** Which antacid is preferred and why?
+3. **[Predicted]** Commonest antiemetic?
+
+
+#### 2. Indications and Drug Groups
+
+(`OMS Reference` [p231])
+
+Not needed for all routine surgery. Indicated in: obesity, pregnancy, diabetes, alcoholics, long term steroid therapy, ascites, hiatus hernia, gastroesophageal reflux.
+
+Drug groups: **H2 receptor blockers, gastrokinetic drugs, clear antacids, anticholinergics.**
+
+
+#### 3. H2 Receptor Blockers
+
+(`OMS Reference` [p231])
+
+- Raise gastric pH; no effect on volume or emptying.
+- Starting the night before is better than one preoperative dose; parenteral acts faster.
+- Cimetidine has interactions and side effects and is largely replaced; ranitidine is equally effective, safer and longer acting.
+
+| Drug | Dose | Points |
+|---|---|---|
+| Cimetidine | 150 to 300 mg oral or parenteral | 60 to 90 minutes before; repeat 8 hourly |
+| Ranitidine | 50 to 100 mg oral or parenteral | Night before and 1 hour before; lasts 9 to 10 hours; prolongs midazolam sedation |
+| Famotidine | 40 mg at bedtime and 40 mg on the morning | Oral; onset 1 hour; lasts 10 to 12 hours |
+
+
+#### 4. Metoclopramide
+
+(`OMS Reference` [p231])
+
+- **Dopamine antagonist**: stimulates upper GI motility, raises gastroesophageal sphincter tone, relaxes pylorus and duodenum, lowers gastric volume and aspiration risk.
+- May cause extrapyramidal reactions; rapid injection causes abdominal cramps.
+- Oral 10 mg, 30 to 60 minutes before; parenteral 5 to 20 mg over 3 to 5 minutes, 15 to 30 minutes before.
+
+
+#### 5. Antacids
+
+(`OMS Reference` [p231])
+
+- A single clear antacid 15 to 30 minutes before raises gastric pH above 2.5.
+- Particulate (colloid) antacids raise pH better but cause major lung injury if aspirated.
+- Commonly used: 30 mL of sodium citrate solution, printed as "0.3 mg".
+
+**Extra (not from the source):** the usual strength is 0.3 molar.
+
+
+#### 6. Antiemetics
+
+(`OMS Reference` [p231-p232])
+
+- Given with premedication by some, before emergence or in recovery by others.
+- Not regularly needed for routine dental sedation and anesthesia.
+- Advisable in **major maxillofacial surgery**: swallowed blood irritates the stomach.
+- Drugs: droperidol, metoclopramide, prochlorperazine, ondansetron.
+- **Prochlorperazine** is the most commonly used.
+- **Ondansetron**: 5-HT (serotonin) receptor blocker; 4 to 8 mg oral or IV, sublingual forms; lasts 4 to 8 hours.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a stomach with the lower esophageal sphincter and pylorus, marking where H2 blockers, metoclopramide and antacids act. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Three ways to reduce aspiration harm
+
+| Drug | pH | Volume |
+| --- | --- | --- |
+| H2 blocker | Raised | No effect |
+| Metoclopramide | Not the target | Reduced |
+| Clear antacid | Raised at once | No reduction |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a stomach with the lower esophageal sphincter and pylorus, marking where H2 blockers, metoclopramide and antacids act.
+
+
+### High-Yield Viva Voce Pearls
+- Two indications of prophylaxis? (Answer: Pregnancy and obesity)
+- Do H2 blockers reduce gastric volume? (Answer: No)
+- Ranitidine timing? (Answer: Night before and 1 hour before)
+- Famotidine dose? (Answer: 40 mg at bedtime and morning)
+- Which H2 blocker has interactions? (Answer: Cimetidine)
+- Metoclopramide class? (Answer: Dopamine antagonist)
+- Effect on the pylorus? (Answer: Relaxes it)
+- Adverse reaction of metoclopramide? (Answer: Extrapyramidal reaction)
+- Target gastric pH? (Answer: Above 2.5)
+- Danger of particulate antacid? (Answer: Lung injury if aspirated)
+- Most used antiemetic? (Answer: Prochlorperazine)
+- Ondansetron class? (Answer: 5-HT receptor blocker)
+
+
+---
+
+<a id='ga_ch12_protocols_fasting'></a>
+## Premedication Protocols and ASA Fasting Guidelines
+**Category:** General Anesthesia and Sedation | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- Day surgery: atropine or glycopyrrolate 30 minutes before, diazepam 0.25 mg/kg the night before (OMS Reference, p232).
+- Maxillofacial surgery: add pethidine 50 mg with promethazine 25 mg (p232).
+- Children: anticholinergic is mandatory, after oral or nasal sedation (p232).
+- Fasting: clear fluid 2 h, breast milk 4 h, other milk, formula and light meal 6 h, heavy meal 8 h (p232).
+- All Indian foods count as heavy meals (p232).
+
+> [!TIP]
+> **Clinical Pearl:** Remember 2-4-6-8: clear fluids, breast milk, light meal or other milk, heavy meal.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe premedication for day care, maxillofacial surgery and children, with fasting guidelines.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** ASA preoperative fasting guidelines.
+2. **[Predicted]** Premedication in children.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Fasting period for breast milk?
+2. **[Predicted]** Why is anticholinergic mandatory in children?
+3. **[Predicted]** Night-before drug in day surgery?
+
+
+#### 2. Outpatient Day Surgery
+
+(`OMS Reference` [p232])
+
+- All patients: atropine or glycopyrrolate **30 minutes** before, and diazepam **0.25 mg/kg** orally the night before.
+- Short procedure under LA: oral diazepam or midazolam 60 to 90 minutes before.
+- Longer procedures (drilling): midazolam instead, 0.05 to 0.1 mg/kg IM or 0.03 to 0.05 mg/kg IV, 30 minutes before.
+- Already in pain: add pethidine 1.5 mg/kg, or fentanyl "100 mg" (as printed), or pentazocine 0.5 to 0.6 mg/kg; recovery is delayed.
+
+**Extra (not from the source):** the fentanyl figure should be 100 micrograms.
+
+
+#### 3. Maxillofacial Surgery
+
+(`OMS Reference` [p232])
+
+- Atropine or glycopyrrolate, plus **pethidine 50 mg and promethazine 25 mg**, 30 minutes before.
+- Alternatives to pethidine: pentazocine, buprenorphine (printed 3 to 6 mg/kg) or fentanyl.
+- Promethazine: dries secretions, sedates, antiemetic, prevents histamine release after opioids.
+
+
+#### 4. Children
+
+(`OMS Reference` [p232])
+
+- Vagal activity predominates and air passages are small, so secretions are harmful: **anticholinergic premedication is mandatory**.
+- Most fear needles: give syrup trimeprazine or promethazine, or midazolam intranasally or orally (0.6 mg/kg).
+- Once sedated, give the anticholinergic IM or IV.
+- Ketamine is also popular.
+
+
+#### 5. Fasting Guidelines (Table 12.4)
+
+(`OMS Reference` [p232])
+
+The latest ASA guidelines, accepted universally, essentially the same for adults and children.
+
+| Ingested material | Minimum fasting period |
+|---|---|
+| Clear fluids | 2 hours |
+| Breast milk | 4 hours |
+| Non-human milk | 6 hours |
+| Infant formula feeds | 6 hours |
+| Light meal | 6 hours |
+| Heavy meal | 8 hours |
+
+- **Clear fluids:** water, fruit juices without pulp, carbonated drinks, clear tea, black coffee, coconut water.
+- **Non-clear:** milk (breast, formula), orange juice and the like.
+- **Light meal:** toast without butter or cheese, dry biscuit, clear liquids.
+- **Heavy meal:** all fried and fatty meals; all Indian foods.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a fasting ladder of 2, 4, 6 and 8 hours with the foods on each step. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Day surgery versus maxillofacial surgery
+
+| Feature | Day surgery | Maxillofacial |
+| --- | --- | --- |
+| Anticholinergic | Yes | Yes |
+| Night before | Diazepam | Not specified |
+| Opioid | Only if in pain | Pethidine with promethazine |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a fasting ladder of 2, 4, 6 and 8 hours with the foods on each step.
+
+
+### High-Yield Viva Voce Pearls
+- Clear fluid fasting? (Answer: 2 hours)
+- Breast milk? (Answer: 4 hours)
+- Infant formula? (Answer: 6 hours)
+- Light meal? (Answer: 6 hours)
+- Heavy meal? (Answer: 8 hours)
+- Are Indian foods light meals? (Answer: No, heavy)
+- Is coconut water a clear fluid? (Answer: Yes)
+- Diazepam night-before dose? (Answer: 0.25 mg/kg)
+- Maxillofacial combination? (Answer: Pethidine 50 mg and promethazine 25 mg)
+- Why anticholinergic in children? (Answer: Vagal predominance and small airways)
+- Oral or nasal midazolam dose in children? (Answer: 0.6 mg/kg)
+- Effect of adding an opioid in day care? (Answer: Delayed recovery)
+
+
+---
+
+<a id='ga_ch12_concurrent_drugs'></a>
+## Pre-existing Drug Therapy Before Anesthesia
+**Category:** General Anesthesia and Sedation | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- Continue antihypertensives (except MAO inhibitors), angina drugs and anticonvulsants (OMS Reference, p232-p233).
+- Lithium stops 48 to 72 hours before; MAO inhibitors 2 to 3 weeks before (p233).
+- Levodopa is omitted 24 hours before and restarted early (p233).
+- Oral antidiabetics stop on the day; use insulin on a sliding scale (p233).
+- Long term steroid users need replacement cover (p233).
+
+> [!TIP]
+> **Clinical Pearl:** Sudden withdrawal of antihypertensives can cause a hypertensive episode: give the morning dose with a sip of water.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** How will you modify pre-existing drug therapy before general anesthesia?
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Steroid cover.
+2. **[Predicted]** Antidiabetic drugs before surgery.
+3. **[Predicted]** Psychotropic drugs and anesthesia.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which antihypertensive is stopped?
+2. **[Predicted]** When is lithium omitted?
+3. **[Predicted]** Are antibiotics safe?
+
+
+#### 2. Cardiovascular Drugs
+
+(`OMS Reference` [p232])
+
+- **Antihypertensives:** all except MAO inhibitors continue till the day of surgery; morning dose with a sip of water, resume with orals. If oral route unavailable, give another route or drug in consultation with the physician. Sudden withdrawal can cause a hypertensive episode.
+- **Angina drugs:** continue, or ischemia may follow. If no oral route, a glyceryl trinitrate transdermal patch on chest or forehead, lasting almost 24 hours.
+
+
+#### 3. Psychotropic and Neurological Drugs
+
+(`OMS Reference` [p232-p233])
+
+| Drug | Problem | Action |
+|---|---|---|
+| Psychotropics, major tranquilizers, tricyclics | Potentiate anesthetics; anticholinergic effects; with catecholamines, ventricular tachyarrhythmia | Continue till the day of surgery with extreme caution; avoid adrenaline in local infiltration |
+| Lithium | Potentiates muscle relaxants | Omit 48 to 72 hours before; change drug with psychiatrist |
+| MAO inhibitors | React with opioids; cardiovascular instability | Stop 2 to 3 weeks before; change with psychiatrist |
+| Levodopa | Ventricular arrhythmia, orthostatic hypotension | Omit 24 hours before; restart early (Parkinson symptoms, aspiration risk) |
+| Anticonvulsants | Withdrawal convulsions | Continue; change to injections if needed |
+| Phenobarbitone, Eptoin | Potentiate sedation; enzyme induction speeds anesthetic and relaxant metabolism | Keep in mind |
+
+
+#### 4. Alcohol, Antidiabetics, Antituberculous, Antibiotics, Steroids
+
+(`OMS Reference` [p233])
+
+- **Alcohol:** stop before surgery; withdrawal may occur afterwards, give a good benzodiazepine dose; enzyme induction speeds anesthetic metabolism.
+- **Oral antidiabetics:** stop on the day; restart with orals; otherwise crystalline insulin on a sliding scale.
+- **Insulin dependent diabetes:** omit the morning dose; IV insulin on a sliding scale, with the physician.
+- **Antituberculous therapy:** aminoglycosides potentiate muscle relaxants; may continue, with care.
+- **Antibiotics:** all can safely be given.
+- **Long term steroids:** replace with hydrocortisone (short acting) or dexamethasone (long acting); IV on the day and immediately after; resume oral doses when fit.
+
+
+#### 5. Concurrent Drug Therapy (Table 12.5)
+
+(`OMS Reference` [p233])
+
+| To be continued | To be discontinued | To be modified |
+|---|---|---|
+| Antiarrhythmics, antiasthmatics, aspirin (antiplatelet), statins | Diuretics, on the morning of surgery | Insulin sliding scale, oral anticoagulants, heparin dose modification |
+| Antibiotics, antiepileptics, antihypertensives, antipsychotics | Oral antidiabetic on the morning; aspirin or clopidogrel depending on BT, CT, PTT | Steroid cover: dose and route |
+| Beta blockers | | |
+| Calcium channel blockers | MAO inhibitor, 1 week prior | ARBs and ACE inhibitors: stop on the day and replace |
+| Cardiac drugs, diuretics | | |
+| Eye drops (printed "timodal") | Oral contraceptive pills, 1 month cycle | |
+| Sedatives, tranquilizers, anxiolytics | | |
+| Immunosuppressants | | |
+
+The table and text differ: MAO inhibitor **1 week** (table) against **2 to 3 weeks** (text). Aspirin and diuretics also appear in two columns.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a time line before surgery with MAO inhibitor at weeks, lithium at 48 to 72 hours, levodopa at 24 hours and oral antidiabetic on the day. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Continue or stop
+
+| Continue | Stop or change |
+| --- | --- |
+| Antihypertensives, angina drugs, anticonvulsants | MAO inhibitors, lithium, levodopa, oral antidiabetics |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a time line before surgery with MAO inhibitor at weeks, lithium at 48 to 72 hours, levodopa at 24 hours and oral antidiabetic on the day.
+
+
+### High-Yield Viva Voce Pearls
+- Antihypertensive that is stopped? (Answer: MAO inhibitor)
+- How is the morning tablet taken? (Answer: With a sip of water)
+- Angina cover without oral route? (Answer: Glyceryl trinitrate patch)
+- Lithium potentiates? (Answer: Muscle relaxants)
+- Lithium omitted when? (Answer: 48 to 72 hours before)
+- MAO inhibitor in the text? (Answer: 2 to 3 weeks before)
+- Levodopa omitted when? (Answer: 24 hours before)
+- What to avoid with tricyclics? (Answer: Adrenaline in local infiltration)
+- Anticonvulsants? (Answer: Continue)
+- Oral antidiabetic? (Answer: Stop on the day of surgery)
+- Steroid replacement drugs? (Answer: Hydrocortisone or dexamethasone)
+- Which antituberculous class matters? (Answer: Aminoglycosides)
+
+
+---
+
+<a id='ga_ch12_other_instructions'></a>
+## Hormones, Smoking and Other Preoperative Instructions
+**Category:** General Anesthesia and Sedation | **Standard:** 15-Mark Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- Stop estrogen pills at least 4 weeks before major elective surgery; continue for minor surgery (OMS Reference, p234).
+- HRT and progesterone postponement pills need no change (p234).
+- Ideally stop smoking 4 to 6 weeks before surgery (p234).
+- Remove dentures, artificial eyes, contact lenses and artificial limbs; keep hearing aids (p234).
+- Empty the bladder; a responsible adult escorts the patient (p234).
+
+> [!TIP]
+> **Clinical Pearl:** Lipstick, nail varnish and mehendi hide cyanosis and disturb oxygen saturation readings.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Write the preoperative instructions given to a patient before general anesthesia.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Effect of smoking and anesthesia.
+2. **[Predicted]** Contraceptive pills before surgery.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which aid is kept in place?
+2. **[Predicted]** Why remove an artificial limb?
+3. **[Predicted]** Benefit of 12 to 24 hours without smoking?
+
+
+#### 2. Contraceptives and Hormones
+
+(`OMS Reference` [p234])
+
+- **Estrogen pills:** additive effect with anesthesia on antithrombin III, can precipitate thrombosis; stop at least **4 weeks** before major elective surgery; no change for minor surgery.
+- **HRT:** low hormone content, no change.
+- **Progesterone (postponement) pill:** no change.
+
+
+#### 3. Smoking
+
+(`OMS Reference` [p234])
+
+| Stopped before surgery | Benefit |
+|---|---|
+| 4 to 6 weeks (ideal) | Fewer postoperative pulmonary complications |
+| 1 to 2 weeks | Better ciliary activity, less sputum |
+| 12 to 24 hours | Circulating nicotine and carbon monoxide eliminated |
+
+Nicotine causes tachycardia and peripheral vasoconstriction; high carbon monoxide predisposes to hypoxia.
+
+
+#### 4. Things to Remove or Keep
+
+(`OMS Reference` [p234])
+
+| Item | Instruction | Reason |
+|---|---|---|
+| Removable dentures | Remove before induction | Aspiration or airway obstruction |
+| Lipstick, nail varnish, mehendi | Avoid | Hide cyanosis or pallor, disturb oxygen saturation estimation |
+| Artificial limbs | Remove | Metal may cause electrical burns |
+| Artificial eyes, contact lenses | Remove | Dislodgement may injure the cornea or eye |
+| Hearing aids | Keep | Communication |
+
+
+#### 5. Bladder and Escort
+
+(`OMS Reference` [p234])
+
+Ensure the bladder is emptied before surgery. A **responsible adult** accompanies the patient and escorts them home, especially in ambulatory surgery.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a patient figure ready for theatre with each removable item labelled and its reason. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Remove or keep
+
+| Remove | Keep |
+| --- | --- |
+| Dentures, limbs, artificial eyes, contact lenses | Hearing aids |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a patient figure ready for theatre with each removable item labelled and its reason.
+
+
+### High-Yield Viva Voce Pearls
+- Estrogen pill stop time? (Answer: At least 4 weeks before major elective surgery)
+- Protein affected? (Answer: Antithrombin III)
+- Is HRT stopped? (Answer: No)
+- Ideal smoking cessation? (Answer: 4 to 6 weeks before)
+- Benefit at 1 to 2 weeks? (Answer: Better cilia and less sputum)
+- Two effects of nicotine? (Answer: Tachycardia and vasoconstriction)
+- Risk of carbon monoxide? (Answer: Hypoxia)
+- Why remove dentures? (Answer: Aspiration and obstruction)
+- Why no nail varnish? (Answer: Masks cyanosis and disturbs saturation reading)
+- Why remove artificial limbs? (Answer: Electrical burns)
+- What is kept in? (Answer: Hearing aid)
+- Who takes the patient home? (Answer: A responsible adult)
 
 
 ---
@@ -59616,6 +60993,7 @@ Draw in exam: the plasma sterilizer cycle and a comparison of ultrasonic and pla
 - Antimicrobials (Ch 8): course at least 4-5 days; amoxicillin 2 g 1 h before for endocarditis prophylaxis; acyclovir 200 mg 5 times a day; fluconazole for HIV candidiasis (OMS Reference, p162-p176).
 - GA is for pain control, not anxiety control; use it only when LA with or without sedation is not an option (p218).
 - Preanesthetic evaluation: A to G, Mallampati I to IV, thyromental 6.5 cm, ASA I to VI with E (p220-p225).
+- Premedication: 10 A's; fasting 2, 4, 6, 8 hours; lithium off 48-72 h, levodopa 24 h (p227-p233).
 
 > [!TIP]
 > **Clinical Pearl:** Keep three number sets sharp: the nerve resting potential (-70 to -90 mV), the dose limits (4.4 or 7.0 mg/kg lignocaine; 0.2 or 0.04 mg epinephrine) and the injection depths (PSA 16 mm, Gow-Gates 25 mm, Vazirani-Akinosi 25-30 mm).
@@ -60425,6 +61803,18 @@ Draw in exam: the plasma sterilizer cycle and a comparison of ultrasonic and pla
 | II | Mild to moderate disease | Palate, fauces, uvula |
 | III | Severe disease | Palate, uvula base |
 | IV | Constant threat to life | Hard palate only |
+
+
+#### Ch 12: Premedication Doses
+
+| Drug | Dose as given |
+|---|---|
+| Midazolam IM / IV | 0.07-0.15 / 0.03-0.05 mg/kg |
+| Diazepam oral | 0.2-0.5 mg/kg |
+| Ketamine oral / IM | 8-10 / 4-5 mg/kg |
+| Glycopyrrolate | 4-8 microgram/kg |
+| Metoclopramide oral | 10 mg |
+| Ondansetron | 4-8 mg |
 
 
 ### High-Yield Viva Voce Pearls
