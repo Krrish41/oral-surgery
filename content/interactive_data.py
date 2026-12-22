@@ -383,3 +383,10 @@ _sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)
 from content.sinus_extras import SINUS_PRESETS, SINUS_COMPARISONS
 CLASSIFICATION_PRESETS.update(SINUS_PRESETS)
 COMPARISON_PAIRS.extend(SINUS_COMPARISONS)
+
+# --- Section 14: Facial Neuropathology (content/neuro_extras.py) ---
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from content.neuro_extras import NEURO_PRESETS, NEURO_COMPARISONS
+CLASSIFICATION_PRESETS.update(NEURO_PRESETS)
+COMPARISON_PAIRS.extend(NEURO_COMPARISONS)

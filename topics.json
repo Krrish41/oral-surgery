@@ -3743,18 +3743,151 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
-    "title": "Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 33,
-    "readingTime": "33 min read",
+    "id": "trigeminal-neuralgia-definition-history-etiology-and-pathogenesis",
+    "title": "Trigeminal Neuralgia: Definition, History, Etiology and Pathogenesis",
+    "category": "Facial Neuropathology",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
     "portal": "omfs",
     "portalName": "Oral and Maxillofacial Surgery Pro",
     "paper": "Year IV \u00b7 OMFS",
     "chapter": 198,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/trigeminal-neuralgia-definition-history-etiology-and-pathogenesis",
+    "order": 198,
+    "tags": [
+      "Facial Neuropathology",
+      "omfs",
+      "trigeminal-neuralgia-definition-history-etiology-and-pathogenesis"
+    ]
+  },
+  {
+    "id": "trigeminal-neuralgia-general-and-clinical-characteristics",
+    "title": "Trigeminal Neuralgia: General and Clinical Characteristics",
+    "category": "Facial Neuropathology",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 199,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/trigeminal-neuralgia-general-and-clinical-characteristics",
+    "order": 199,
+    "tags": [
+      "Facial Neuropathology",
+      "omfs",
+      "trigeminal-neuralgia-general-and-clinical-characteristics"
+    ]
+  },
+  {
+    "id": "diagnosis-of-trigeminal-neuralgia-criteria-algorithm-and-diagnostic-blocks",
+    "title": "Diagnosis of Trigeminal Neuralgia: Criteria, Algorithm and Diagnostic Blocks",
+    "category": "Facial Neuropathology",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 200,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/diagnosis-of-trigeminal-neuralgia-criteria-algorithm-and-diagnostic-blocks",
+    "order": 200,
+    "tags": [
+      "Facial Neuropathology",
+      "omfs",
+      "diagnosis-of-trigeminal-neuralgia-criteria-algorithm-and-diagnostic-blocks"
+    ]
+  },
+  {
+    "id": "medical-management-of-trigeminal-neuralgia",
+    "title": "Medical Management of Trigeminal Neuralgia",
+    "category": "Facial Neuropathology",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 201,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/medical-management-of-trigeminal-neuralgia",
+    "order": 201,
+    "tags": [
+      "Facial Neuropathology",
+      "omfs",
+      "medical-management-of-trigeminal-neuralgia"
+    ]
+  },
+  {
+    "id": "surgical-treatment-of-trigeminal-neuralgia-peripheral-injections-neurectomy-cryotherapy-and-radiofrequency",
+    "title": "Surgical Treatment of Trigeminal Neuralgia: Peripheral Injections, Neurectomy, Cryotherapy and Radiofrequency",
+    "category": "Facial Neuropathology",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 202,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/surgical-treatment-of-trigeminal-neuralgia-peripheral-injections-neurectomy-cryotherapy-and-radiofrequency",
+    "order": 202,
+    "tags": [
+      "Facial Neuropathology",
+      "omfs",
+      "surgical-treatment-of-trigeminal-neuralgia-peripheral-injections-neurectomy-cryotherapy-and-radiofrequency"
+    ]
+  },
+  {
+    "id": "gasserian-ganglion-procedures-hartel-s-points-glycerol-radiofrequency-and-balloon-compression",
+    "title": "Gasserian Ganglion Procedures: Hartel's Points, Glycerol, Radiofrequency and Balloon Compression",
+    "category": "Facial Neuropathology",
+    "readMinutes": 6,
+    "readingTime": "6 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 203,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/gasserian-ganglion-procedures-hartel-s-points-glycerol-radiofrequency-and-balloon-compression",
+    "order": 203,
+    "tags": [
+      "Facial Neuropathology",
+      "omfs",
+      "gasserian-ganglion-procedures-hartel-s-points-glycerol-radiofrequency-and-balloon-compression"
+    ]
+  },
+  {
+    "id": "intracranial-procedures-microvascular-decompression-root-section-tractotomy-and-gamma-knife",
+    "title": "Intracranial Procedures: Microvascular Decompression, Root Section, Tractotomy and Gamma Knife",
+    "category": "Facial Neuropathology",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 204,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/intracranial-procedures-microvascular-decompression-root-section-tractotomy-and-gamma-knife",
+    "order": 204,
+    "tags": [
+      "Facial Neuropathology",
+      "omfs",
+      "intracranial-procedures-microvascular-decompression-root-section-tractotomy-and-gamma-knife"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
+    "title": "Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 34,
+    "readingTime": "34 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 205,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/oral-surgery/#/topic/rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
-    "order": 198,
+    "order": 205,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "omfs",

@@ -200,7 +200,14 @@
 195. [Tuberculous Osteomyelitis of the Jaw Bones: Etiopathogenesis, Clinical Presentation and the Ten-Point Protocol](#inf_ch43_tuberculous_osteomyelitis_of_the_jaw_bones) - *Orofacial Infections*
 196. [Osteoradionecrosis of the Facial Bones: Radiation Effects, Definition, Incidence, Etiopathology, Clinical and Radiological Features](#inf_ch43_osteoradionecrosis_radiation_effects_definition_etiopathology_clinical_features) - *Orofacial Infections*
 197. [Osteoradionecrosis: Treatment, Marx Staging Protocol (Flowchart 43.1) and Prevention (Pre- and Postirradiation Dental Care)](#inf_ch43_osteoradionecrosis_treatment_staging_algorithm_and_prevention) - *Orofacial Infections*
-198. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+198. [Trigeminal Neuralgia: Definition, History, Etiology and Pathogenesis](#neuro_ch44_etiology) - *Facial Neuropathology*
+199. [Trigeminal Neuralgia: General and Clinical Characteristics](#neuro_ch44_clinical) - *Facial Neuropathology*
+200. [Diagnosis of Trigeminal Neuralgia: Criteria, Algorithm and Diagnostic Blocks](#neuro_ch44_diagnosis) - *Facial Neuropathology*
+201. [Medical Management of Trigeminal Neuralgia](#neuro_ch44_medical) - *Facial Neuropathology*
+202. [Surgical Treatment of Trigeminal Neuralgia: Peripheral Injections, Neurectomy, Cryotherapy and Radiofrequency](#neuro_ch44_peripheral) - *Facial Neuropathology*
+203. [Gasserian Ganglion Procedures: Hartel's Points, Glycerol, Radiofrequency and Balloon Compression](#neuro_ch44_gasserian) - *Facial Neuropathology*
+204. [Intracranial Procedures: Microvascular Decompression, Root Section, Tractotomy and Gamma Knife](#neuro_ch44_intracranial) - *Facial Neuropathology*
+205. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -33560,6 +33567,1136 @@ Draw in exam: Flowchart 43.1: ORN, Stage I (exposed bone, 30 HBO, examine the wo
 
 ---
 
+<a id='neuro_ch44_etiology'></a>
+## Trigeminal Neuralgia: Definition, History, Etiology and Pathogenesis
+**Category:** Facial Neuropathology | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Definition: sudden, usually unilateral, severe, brief, stabbing, lancinating, paroxysmal, recurring pain in one or more branches of the 5th cranial nerve (OMS Reference, p943).
+- Nicholaus Andre (1756) coined Tic Douloureux; John Fothergill (1773) gave a detailed description, hence Fothergill's disease (p943).
+- Cause unknown, usually idiopathic; tumours and vascular anomalies compressing the root point to root injury as an initiating factor (p943).
+- Superior cerebellar artery anomaly or loop at the root entry zone is the most blamed vascular cause (p943-p944).
+- Devor's ignition hypothesis: injured hyperexcitable sensory neurons discharge together and recruit the whole population (p944).
+
+> [!TIP]
+> **Clinical Pearl:** Think compression until imaging says otherwise: an artery, vein, tumour or plaque at the root entry zone can copy classic neuralgia exactly.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Define trigeminal neuralgia and discuss its etiology, pathogenesis, clinical features and management.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Etiology of trigeminal neuralgia.
+2. **[Predicted]** Ignition hypothesis.
+3. **[Predicted]** Fothergill's disease.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Who coined the term Tic Douloureux?
+2. **[Predicted]** What are Ratner's jaw bone cavities?
+3. **[Predicted]** Which artery is most often blamed?
+
+
+#### 2. Definition and History
+
+(`OMS Reference` [p943])
+
+> "Trigeminal neuralgia (TN) is defined as sudden, usually unilateral, severe, brief, stabbing, lancinating, paroxysmal, recurring pain in the distribution of one or more branches of 5th cranial nerve."
+
+- It is a truly agonizing condition: the patient may clutch the hand over the face, with spasmodic contractions of the facial muscles during attacks. This led to the archaic name **Tic Douloureux** (painful jerking).
+
+| Year | Person | Contribution |
+|---|---|---|
+| 1677 | John Locke | First full description with its treatment |
+| 1756 | Nicholaus Andre | Coined the term "Tic Douloureux" |
+| 1773 | John Fothergill | Detailed description, since then called **Fothergill's disease** |
+
+Although known for centuries, its pathogenesis remains an enigma, and many therapies are used.
+
+
+#### 3. General Basis of the Disease
+
+(`OMS Reference` [p943])
+
+- The cause is **unknown**; it is usually **idiopathic**.
+- Benign tumours and vascular anomalies that compress the trigeminal nerve root can produce symptoms clinically indistinguishable from classic TN. This strongly implies that **injury to the nerve root** is an important initiating factor.
+- **Vascular factors:** transient ischaemia and autoimmune hypersensitivity responses have been proposed as causes of demyelination of the nerve.
+- **Mechanical factors:** aneurysms of the intrapetrous portion of the internal carotid artery may erode the floor of the intracranial fossa and exert a pulsatile irritation on the ventral side of the trigeminal ganglion.
+- **Superior cerebellar artery anomaly:** the artery lies in contact with the sensory root; its anomaly is implicated as a cause of demyelination. Surgical elevation of the artery or decompression of the sensory root is highly successful in relieving paroxysmal pain in idiopathic TN.
+
+
+#### 4. Probable Etiologic Factors
+
+(`OMS Reference` [p943-p944])
+
+| Factor | What the source states |
+|---|---|
+| **Dental** | Westrum and Black (1976): differentiation from loss of teeth; degeneration of nerve is not restricted to peripheral parts of the ganglia but proceeds proximally to involve areas of the spinal nucleus. This partly explains affliction of the maxillary and mandibular divisions |
+| **Infections** | Granulomatous and non-granulomatous infections involving the 5th cranial nerve |
+| **Ratner's jaw bone cavities (1979)** | Cavities in alveolar and jaw bones; patients with neuralgia inducing cavitational osteonecrosis also can be candidates |
+| **Multiple sclerosis** | Olfson (1966): sclerotic plaque at the root entry zone; usually an established diagnosis of demyelinating disease |
+| **Petrous ridge (basilar) compression** | Lee (1937): compression at the dural foramen or over the petrous tip; advocated removal of the bony rim of petrous bone |
+| **Post-traumatic neuralgia** | Traumatic neuromas after trauma or some dental procedures |
+| **Intracranial tumours** | Epidermoid tumours, meningiomas of the cerebello-pontine angle and Meckel's cave, arteriovenous malformations, aneurysms, vascular compression; trigeminal neuromas in the middle cranial or posterior fossa |
+| **Intracranial vascular abnormalities** | Jannetta: vascular compression is common and surgical decompression often alleviates symptoms. Distortion of the root entry zone at the pons by an arterial loop (usually superior cerebellar artery) or venous compression; displaced vein or artery on the retrogasserian portion; internal carotid aneurysm |
+| **Viral** | Postherpetic neuralgia in elderly patients; previous varicella zoster infection may be present; viral lesions of the ganglion |
+
+
+#### 5. Ignition Hypothesis (Devor et al.)
+
+(`OMS Reference` [p944])
+
+Based on the morphologic and physiologic changes following partial nerve injury:
+
+1. A trigeminal injury induces physiologic changes.
+2. A population of **hyperexcitable and functionally linked primary sensory neurons** results.
+3. The discharge of any individual neuron in this group can quickly spread to activate the **entire population**.
+4. This sudden synchronous discharge could underlie the sudden jolt of pain of a TN attack.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the trigeminal root entry zone at the pons crossed by a loop of the superior cerebellar artery, with the ganglion in Meckel's cave and V1, V2 and V3. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Causes by level
+
+| Level | Examples |
+| --- | --- |
+| Peripheral | Dental cause, Ratner cavities, post-traumatic neuroma, infection |
+| Root and ganglion | Vascular loop, aneurysm, tumour, viral lesion |
+| Central | Multiple sclerosis plaque at the root entry zone |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the trigeminal root entry zone at the pons crossed by a loop of the superior cerebellar artery, with the ganglion in Meckel's cave and V1, V2 and V3.
+
+
+### High-Yield Viva Voce Pearls
+- Define trigeminal neuralgia. (Answer: Sudden, usually unilateral, severe, brief, stabbing, lancinating, paroxysmal, recurring pain in one or more branches of the 5th cranial nerve)
+- What is the archaic name? (Answer: Tic Douloureux (painful jerking))
+- Who gave the first full description? (Answer: John Locke, 1677)
+- Who coined Tic Douloureux? (Answer: Nicholaus Andre, 1756)
+- Why is it called Fothergill's disease? (Answer: John Fothergill published a detailed description in 1773)
+- Is the cause known? (Answer: No, usually idiopathic)
+- Which artery is most often implicated? (Answer: Superior cerebellar artery)
+- Who proposed multiple sclerosis plaque at the root entry zone? (Answer: Olfson, 1966)
+- Who described petrous ridge compression? (Answer: Lee, 1937)
+- Who described jaw bone cavities? (Answer: Ratner, 1979)
+- Who proposed the dental etiology? (Answer: Westrum and Black, 1976)
+- What is the ignition hypothesis? (Answer: Injured, linked, hyperexcitable neurons discharge synchronously)
+- Which virus is linked to postherpetic neuralgia? (Answer: Varicella zoster)
+
+
+---
+
+<a id='neuro_ch44_clinical'></a>
+## Trigeminal Neuralgia: General and Clinical Characteristics
+**Category:** Facial Neuropathology | **Standard:** 15-Mark Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- Rare: about 4 in 100,000; 5th or 6th decade; female 58%; right side 60% (OMS Reference, p944).
+- V3 is involved more often than V2; V1 is very rare, about 5%, and only its sensory division (p944).
+- No abnormal neurological deficit: corneal reflex, sensation and muscle power are normal (p944).
+- Pain lasts seconds, rarely crosses the midline, has a refractory period and does not occur during sleep (p944-p945).
+- Trigger zones: V2 upper lip, ala nasi, cheek, upper gums; V3 lower lip, teeth, gums; V1 supraorbital ridge (p945).
+
+> [!TIP]
+> **Clinical Pearl:** A patient who cannot shave, wash or brush one side of the face, but has normal sensation, has told you the diagnosis. Do not extract teeth for it.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the clinical features and diagnosis of trigeminal neuralgia.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Trigger zones.
+2. **[Predicted]** Clinical characteristics of trigeminal neuralgia.
+3. **[Predicted]** Frozen or mask like face.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which division is most commonly involved?
+2. **[Predicted]** Do attacks occur during sleep?
+3. **[Predicted]** What is the refractory period?
+
+
+#### 2. General Characteristics
+
+(`OMS Reference` [p944])
+
+| Feature | Value |
+|---|---|
+| Incidence | Rare; about **4 in 100,000** persons |
+| Age | Late middle age or later (**5th or 6th decade**) |
+| Sex | Female predisposition (**58%**) |
+| Side | Predilection for the **right side (60%)** |
+| Division | **V3** more commonly involved than **V2**; very rarely **V1**, about **5%** of cases (only the sensory division is affected) |
+
+
+#### 3. Character of the Pain
+
+(`OMS Reference` [p944])
+
+- Typically arises in persons with **no abnormal neurologic deficit** such as loss of corneal reflexes, anesthesia, paresthesia, muscular atrophy or weakness.
+- Sudden, unilateral, intermittent, paroxysmal, sharp, shooting, lancinating, **shock like** pain.
+- Elicited by **slight touching of superficial trigger points**, radiating from that point across the distribution of one or more branches.
+- Usually confined to one part of one division (mandibular or maxillary); may occasionally spread to an adjacent division, or rarely involve all three.
+- **Rarely crosses the midline.**
+- Lasts a few seconds but may recur with variable frequency.
+- There is a **refractory period** (complete lack of pain) between attacks, although some patients report a dull ache in between.
+
+
+#### 4. During an Attack and Over Time
+
+(`OMS Reference` [p945])
+
+- The patient grimaces, clutches the hands over the affected side, stops all activities and holds or rubs the face, which may redden or the eyes water until the attack subsides.
+- Male patients avoid shaving.
+- Oral hygiene is poor because the patient avoids brushing.
+- Paroxysms occur in **cycles**, each lasting weeks or months; with time the cycles appear closer and closer.
+- With each attack the pain seems more intense and unbearable.
+- In extreme cases there is a motionless face: the **frozen or mask like face**.
+- **More than 50%** of patients experience early remissions of **greater than 6 months** before return of active pain.
+- Many patients lead a very poor quality of life.
+
+
+#### 5. Trigger Points and Trigger Zones
+
+(`OMS Reference` [p945])
+
+A **trigger zone** is an area of facial skin or oral mucosa where low intensity mechanical stimulation (light touch, an air puff, touching the face at a particular site, chewing, speaking, smiling, brushing, shaving, washing the face) can elicit a typical pain attack. Trigger points may be intraoral or extraoral.
+
+| Division | Location of trigger points |
+|---|---|
+| **V1** | Usually over the **supraorbital ridge** of the affected side |
+| **V2** | Skin of the upper lip, ala nasi or cheek, or the upper gums |
+| **V3** | Most frequently involved; lower lip, teeth or gums of the lower jaw. **Tongue is rarely involved** |
+
+- It is characteristic that attacks **do not occur during sleep**.
+
+
+#### 6. Dental Relevance
+
+(`OMS Reference` [p945])
+
+- It is very common for these patients to undergo **indiscriminate dental extractions** on the affected side without any relief.
+- The reason: pain of the trigger zone and pain fibre distributions often mimic pain of odontogenic origin.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a face showing the three trigeminal dermatomes with the common trigger points of V1, V2 and V3 marked. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Division and trigger zone
+
+| Division | Trigger zone | Frequency |
+| --- | --- | --- |
+| V1 | Supraorbital ridge | About 5% |
+| V2 | Upper lip, ala, cheek, upper gums | Less than V3 |
+| V3 | Lower lip, teeth, gums | Commonest |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a face showing the three trigeminal dermatomes with the common trigger points of V1, V2 and V3 marked.
+
+
+### High-Yield Viva Voce Pearls
+- What is the incidence? (Answer: About 4 in 100,000)
+- Which age group? (Answer: 5th or 6th decade)
+- What is the sex predilection? (Answer: Female, 58%)
+- Which side is commoner? (Answer: Right, 60%)
+- Which division is commonest? (Answer: V3, then V2)
+- How often is V1 involved? (Answer: About 5%)
+- Is there a neurological deficit? (Answer: No, the sensory examination is normal)
+- Does the pain cross the midline? (Answer: Rarely)
+- Do attacks occur during sleep? (Answer: No)
+- What is a trigger zone? (Answer: Skin or mucosa where light stimulation provokes an attack)
+- Where is the V1 trigger zone? (Answer: Over the supraorbital ridge)
+- What is the frozen face? (Answer: A motionless mask like face in extreme cases)
+- What proportion have early remission over 6 months? (Answer: More than 50%)
+
+
+---
+
+<a id='neuro_ch44_diagnosis'></a>
+## Diagnosis of Trigeminal Neuralgia: Criteria, Algorithm and Diagnostic Blocks
+**Category:** Facial Neuropathology | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- Sweet (White and Sweet) 5 criteria: paroxysmal, provoked by light touch, confined to trigeminal distribution, unilateral, normal sensory examination (OMS Reference, p945, Table 44.1).
+- ICHD-II divides TN into classical idiopathic and symptomatic; attacks last a fraction of a second to 2 minutes (p945).
+- Under 35 years of age, suspect an intracranial space occupying lesion or arteriovenous anomaly (p945).
+- Response to carbamazepine is used as a diagnostic indicator; failure to improve questions the diagnosis (p946).
+- Diagnostic blocks start at the surface site of pain and move proximally: saline 0.5 cc first, then 0.5 mL 2% lignocaine without adrenaline, waiting 5 minutes (p946-p947).
+
+> [!TIP]
+> **Clinical Pearl:** Normal saline first: relief from saline points to psychogenic pain before any drug or blade is used.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss the diagnosis and differential diagnosis of trigeminal neuralgia.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Sweet's criteria.
+2. **[Predicted]** Diagnostic local anaesthetic nerve blocks.
+3. **[Predicted]** Classical versus symptomatic trigeminal neuralgia.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which investigation localizes the compressive vessel?
+2. **[Predicted]** Why is carbamazepine a diagnostic test?
+3. **[Predicted]** What does pain relief with saline indicate?
+
+
+#### 2. Sweet Criteria (Table 44.1)
+
+(`OMS Reference` [p945])
+
+Diagnosis rests on recognizing a distinctive series of signs and symptoms. White and Sweet articulated precise criteria, used worldwide as the **Sweet Criteria**.
+
+**Sweet diagnostic 5 major criteria for TN**
+
+1. The pain is paroxysmal.
+2. The pain may be provoked by light touch to the face (trigger zones).
+3. The pain is confined to trigeminal distribution.
+4. The pain is unilateral.
+5. The clinical sensory examination is normal.
+
+The criteria were incorporated into the official research criteria by the International Association for the Study of Pain (IASP) and the International Headache Society (IHS).
+
+
+#### 3. ICHD-II Criteria (Tables 44.2 and 44.3)
+
+(`OMS Reference` [p945])
+
+**Classical TN**
+
+- Paroxysmal attacks of pain lasting from a fraction of a second to **2 minutes**, affecting one or more divisions of the trigeminal nerve and fulfilling criteria B and C.
+- Pain has at least one of the following characteristics:
+ - Intense, sharp, superficial or stabbing.
+ - Precipitated from trigger areas or by trigger factors.
+- Attacks are stereotyped in the individual patient.
+- There is no clinically evident neurological deficit.
+- Not attributed to another disorder.
+
+**Symptomatic TN**
+
+- Paroxysmal attacks lasting from a fraction of a second to 2 minutes, **with or without persistence of aching between paroxysms**, affecting one or more divisions and fulfilling criteria B and C.
+- Pain has at least one of the following characteristics:
+ - Intense, sharp, superficial or stabbing.
+ - Precipitated from trigger areas or by trigger factors.
+- Attacks are stereotyped in the individual patient.
+- A **causative lesion, other than vascular compression**, has been demonstrated by special investigations and/or posterior fossa exploration.
+
+
+#### 4. Clinical Workup and Differential Diagnosis
+
+(`OMS Reference` [p945-p946])
+
+- Diagnosis is made from a well-taken history; the classic pattern leads to it.
+- Less classic symptoms may mimic **toothache, sinusitis, stomatitis** or other inflammatory conditions, so proper clinical examination with history is mandatory.
+- Neuralgic symptoms in patients **under 35 years** should alert to a possible intracranial space occupying lesion or arteriovenous anomaly.
+- **Other differential diagnoses:** acoustic neurilemmoma, multiple sclerosis, postherpetic neuroma, post-traumatic neuralgias.
+- All patients should ideally have **MRI** or at least a **CT** scan.
+- Preoperative localization of compressive vessels at the root entry zone is done by **MRI**.
+- **Carbamazepine trial:** response is universal in trigeminal neuralgia and it is not useful in other types of facial pain. Failure to improve should bring the diagnosis into question.
+- Diagnostic injection of local anesthetic into the trigger zone should temporarily eliminate all pain.
+
+
+#### 5. Diagnostic Algorithm (Flowchart 44.1, Scrivani and Mathews)
+
+(`OMS Reference` [p946])
+
+1. Evaluation using formal diagnostic criteria.
+2. Does the patient match TN criteria? **No:** consider other diagnoses and re-evaluate.
+3. **Yes:** are imaging studies normal? **No:** symptomatic TN, neurology or neurosurgery consult, then consider surgical treatment.
+4. **Yes:** classical TN; trial of antiepileptic (AED) medication.
+5. Pain relief? **Yes:** maintenance medication.
+6. **No:** add a second AED. Pain relief? **Yes:** maintenance medication.
+7. **No:** does the patient truly fit the TN criteria? **Yes:** consider surgical treatment. Otherwise return to evaluation.
+
+
+#### 6. Diagnostic Local Anesthetic Peripheral Nerve Blocks
+
+(`OMS Reference` [p946-p947])
+
+Most patients have an extremely sensitive trigger zone in the perioral region. A standard block of the region containing the trigger often gives an immediate reduction in attacks, lets the patient talk so that a full history can be taken, and may eliminate bouts of pain for longer than the duration of the agent.
+
+**Material required**
+
+- Three 1 cc syringes.
+- Three 25 gauge needles.
+- Sterile normal saline.
+- 2% lignocaine without adrenaline.
+- Several alcohol wipes.
+
+**Procedure**
+
+1. Always begin at the surface site of pain and move proximally (for lower lip pain: lower lip, then mental nerve, then inferior alveolar nerve).
+2. Inject **0.5 cc normal saline** at the test site and wait **5 minutes**. Relief: psychogenic pain is likely.
+3. If pain persists, inject **0.5 mL of 2% lignocaine without adrenaline** at the surface site and wait 5 minutes. Relief: direct therapy at small nociceptor fibres.
+4. If pain persists, inject a little deeper and wait 5 minutes. Relief: consider musculoskeletal origin.
+5. If not relieved, inject a more proximal portion of the nerve; if relieved, direct therapy at that site.
+
+Selective inferior alveolar, lingual, buccal, infraorbital and posterior superior alveolar blocks show which branch of the trigeminal nerve is involved.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the Scrivani and Mathews flowchart: criteria, imaging, classical or symptomatic, AED trial, second AED, surgery. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Classical versus symptomatic TN
+
+| Point | Classical | Symptomatic |
+| --- | --- | --- |
+| Aching between attacks | Not part of the criteria | With or without |
+| Neurological deficit | None clinically evident | Not listed as a criterion |
+| Cause | Not attributed to another disorder | Lesion other than vascular compression shown |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the Scrivani and Mathews flowchart: criteria, imaging, classical or symptomatic, AED trial, second AED, surgery.
+
+
+### High-Yield Viva Voce Pearls
+- Name the Sweet criteria. (Answer: Paroxysmal, triggered by light touch, trigeminal distribution, unilateral, normal sensory examination)
+- How many major criteria are in the Sweet list? (Answer: Five)
+- Which societies adopted them? (Answer: IASP and IHS)
+- How long does an ICHD-II attack last? (Answer: Fraction of a second to 2 minutes)
+- What defines symptomatic TN? (Answer: A causative lesion other than vascular compression is demonstrated)
+- At what age suspect an intracranial lesion? (Answer: Under 35 years)
+- Which imaging localizes compressive vessels? (Answer: MRI)
+- Which drug response supports the diagnosis? (Answer: Carbamazepine)
+- What is injected first in diagnostic blocks? (Answer: 0.5 cc normal saline)
+- What does relief with saline mean? (Answer: Psychogenic pain likely)
+- Which anesthetic is used? (Answer: 0.5 mL 2% lignocaine without adrenaline)
+- In which direction are blocks advanced? (Answer: From the surface site of pain proximally)
+- What does relief on deeper injection suggest? (Answer: Musculoskeletal origin)
+
+
+---
+
+<a id='neuro_ch44_medical'></a>
+## Medical Management of Trigeminal Neuralgia
+**Category:** Facial Neuropathology | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- Medical treatment comes first; surgery only if it fails. Analgesics, including opiates, do not work (OMS Reference, p947).
+- Carbamazepine 100 mg three times a day, titrated over 1-5 weeks (p948).
+- Monitor complete blood count, platelets and liver function before treatment, after a month and every 3-4 months, especially at 1,000-1,500 mg/day (p948).
+- Phenytoin 100 mg TDS, oxcarbazepine 1,200 mg/day, valproic acid 600 mg/day, clonazepam 1.5 mg/day, baclofen 10 mg tds (p948).
+- If two antiepileptics fail, a third rarely helps: re-evaluate the diagnosis and consider surgery (p948).
+
+> [!TIP]
+> **Clinical Pearl:** Give most of the daily carbamazepine dose at night so the blood level is high in the early morning, when pain is worst.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss the medical management of trigeminal neuralgia.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Carbamazepine in trigeminal neuralgia.
+2. **[Predicted]** Multiple drug therapy.
+3. **[Predicted]** Side effects of antiepileptic drugs.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What is the starting dose of carbamazepine?
+2. **[Predicted]** What is used when carbamazepine is contraindicated?
+3. **[Predicted]** Which drug causes gingival hypertrophy?
+
+
+#### 2. Principles
+
+(`OMS Reference` [p947])
+
+- Once diagnosed, medicinal management is advocated first; surgery only if the patient does not respond.
+- The medicinal line of treatment modifies the paroxysmal pain at cortical level and is the first-line approach for most patients.
+- TN **does not respond to analgesics, including opiates**.
+- Attacks are probably caused by a group of pathologically hyperexcitable sensory trigeminal neurons that discharge spontaneously, show abnormal after-discharges and spread excitation to adjacent primary afferents. Similar mechanisms occur in epilepsy, so **antiepileptic drugs (AEDs)** are used.
+- **Bourguignon (1942)** used phenytoin; **Blom (1962)** showed a response to anticonvulsants.
+- Carbamazepine is highly specific in relieving only TN, so its response is a diagnostic indicator.
+- Start a single AED at a low dose and escalate over days until satisfactory relief or significant side effects. Therapy consists of titration and maintenance.
+
+
+#### 3. Treatment Modalities (Flowchart 44.2)
+
+(`OMS Reference` [p947])
+
+| Group | Modalities |
+|---|---|
+| **Medical** | Intramuscular morphine, trichloroethylene, diphenylhydantoin sodium, carbamazepine |
+| **Surgical, extracranial** | Alcohol block in peripheral nerve, nerve section and avulsion, electrosurgery, cryosurgery, selective radiofrequency thermocoagulation |
+| **Surgical, intracranial** | Alcohol blockade at the gasserian ganglion, RFTC at the gasserian ganglion, retrogasserian rhizotomy, medullary tractotomy, midbrain tractotomy, intracranial nerve decompression (Jannetta's and Dandy's approaches) |
+| **Peripheral neurectomy** | Supraorbital, infraorbital, lingual, inferior alveolar (Ginwalla's technique) |
+| **Newer approaches** | Physiologic inhibition of pain by transcutaneous neural stimulation, acupuncture |
+| **Psychological** | Biofeedback, psychiatric counseling, hypnosis or autosuggestion |
+
+The flowchart lists morphine among medical measures, while the text states that TN does not respond to opiates. Quote the text statement.
+
+
+#### 4. Carbamazepine
+
+(`OMS Reference` [p948])
+
+- **Trade name:** Tegretol; tablets of **100 mg, 200 mg or 400 mg**; controlled or slow release forms exist.
+- **Dose:** **100 mg three times a day**, titrated over **1-5 weeks** until remission or unacceptable side effects or toxicity. Table 44.4 prints the initial dose as 100 mg **BID** with a maintenance or maximum of 1,200-2,400 mg.
+- Keep the initial dose small, especially in the elderly, to avoid nausea, vomiting and gastric irritation.
+- Take more of the daily dose **at night** so serum levels are adequate in the early morning, when pain most occurs.
+- **Monitoring:** complete blood count with platelet count and liver function before treatment, a month after, and at 3-4 month intervals, particularly at high dose (**1,000-1,500 mg/day**).
+- **Side effects:** visual blurring, dizziness, somnolence, skin rashes, ataxia; rarely hepatic dysfunction, leukopenia, thrombocytopenia and **aplastic anemia** (bone marrow suppression; monitor to avoid agranulocytosis).
+- A reduction of **200 mg** often eliminates side effects.
+- Once remission is achieved, keep a maintenance level or withdraw and restart if symptoms return.
+
+
+#### 5. Other Drugs
+
+(`OMS Reference` [p948])
+
+| Drug | Dose | Side effects or note |
+|---|---|---|
+| Sodium valproate | **600 mg/day** added if carbamazepine is inadequate | Irritability, tremors, confusion, hepatotoxicity, weight gain |
+| Amitriptyline | Added when control is inadequate | no dose printed |
+| Phenytoin (Dilantin) | **100 mg three times a day** | Slurred speech, abnormal movements, swelling of lymph glands, **gingival hypertrophy**, hirsutism, folate deficiency |
+| Clonazepam | **1.5 mg/day** when carbamazepine is contraindicated | Drowsiness, fatigue, lethargy |
+| Oxcarbazepine | **1,200 mg/day** | Hyponatremia, double vision |
+| Mephenesin carbamate (Tolceram) | 5-15 mL, 5 times a day to every 3 hours | |
+| Baclofen (Lioresal) | **10 mg tds** | Fatigue, vomiting |
+
+Co-administration of phenytoin or baclofen with carbamazepine is also advocated.
+
+**Other less toxic agents:** baclofen, gabapentin (Neurontin), lamotrigine, felbamate, topiramate, vigabatrin, clonazepam, levetiracetam, zonisamide.
+
+
+#### 6. Table 44.4: Drug Therapy
+
+(`OMS Reference` [p948])
+
+| Drug | Initial dose | Maintenance / maximum dose |
+|---|---|---|
+| Gabapentin | 300 mg TID | 1,800 mg |
+| Baclofen | 5 mg BID-TID | 80 mg maximum dose |
+| Clonazepam | 0.5 mg TID | 4 mg, maximum 20 mg |
+| Lamotrigine | 50 mg QD | 300-500 mg |
+| Oxcarbazepine | 300 mg BID | 1,200 mg BID |
+| Topiramate (printed "Toprimate") | 50 mg QD | 200 mg BID |
+| Carbamazepine | 100 mg BID | 1,200-2,400 mg |
+
+The text and the table differ for carbamazepine (TDS in text, BID in table) and oxcarbazepine (1,200 mg/day in text, 1,200 mg BID in table). Both are kept as printed.
+
+
+#### 7. Multiple Drug Therapy
+
+(`OMS Reference` [p948])
+
+- With only partial response at doses that cause side effects, adding a **second AED** may enhance the response.
+- AEDs differ in mechanism and side effect pattern, so combination is a good approach.
+- If two AEDs do not satisfy, there is little chance of success with a third.
+- Reappraise the case and the diagnosis; if TN is confirmed, consider **surgical intervention**.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the stepwise drug ladder: single AED, titrate, add second AED, re-evaluate the diagnosis, surgery. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Carbamazepine versus phenytoin
+
+| Point | Carbamazepine | Phenytoin |
+| --- | --- | --- |
+| Dose | 100 mg TDS, titrated | 100 mg TDS |
+| Characteristic toxicity | Marrow suppression, hepatic | Gingival hypertrophy, hirsutism, folate deficiency |
+| Diagnostic value | Response supports TN | Not stated |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the stepwise drug ladder: single AED, titrate, add second AED, re-evaluate the diagnosis, surgery.
+
+
+### High-Yield Viva Voce Pearls
+- What is first-line treatment? (Answer: Medicinal therapy with an antiepileptic drug)
+- Do opiates relieve TN? (Answer: No)
+- What is the carbamazepine starting dose? (Answer: 100 mg three times a day (Table 44.4: BID))
+- Over how long is it titrated? (Answer: 1-5 weeks)
+- Why give more at night? (Answer: Pain occurs most in the early morning)
+- What must be monitored? (Answer: Complete blood count with platelets and liver function)
+- What is the most serious toxicity? (Answer: Aplastic anemia from marrow suppression)
+- What dose reduction often removes side effects? (Answer: 200 mg)
+- Drug if carbamazepine is contraindicated? (Answer: Clonazepam 1.5 mg/day)
+- Which drug causes gingival hypertrophy? (Answer: Phenytoin)
+- What are the side effects of oxcarbazepine? (Answer: Hyponatremia and double vision)
+- Baclofen dose? (Answer: 10 mg tds)
+- Who first used phenytoin for TN? (Answer: Bourguignon, 1942)
+- If two AEDs fail? (Answer: Re-evaluate the diagnosis and consider surgery)
+
+
+---
+
+<a id='neuro_ch44_peripheral'></a>
+## Surgical Treatment of Trigeminal Neuralgia: Peripheral Injections, Neurectomy, Cryotherapy and Radiofrequency
+**Category:** Facial Neuropathology | **Standard:** 15-Mark Essay Model | **Reading Time:** 15 min read
+
+### High-Yield Key Points
+- Alcohol block: 95% absolute alcohol 0.5-2 mL; relief 6-12 months or less (OMS Reference, p949).
+- Peripheral neurectomy is the oldest and most effective peripheral destructive technique; infraorbital, inferior alveolar, mental, rarely lingual (p950).
+- Infraorbital: Caldwell-Luc U incision or Braun's transantral approach (1977) with a 3 cm antral window (p950).
+- Dr Ginwalla's incision: inverted Y along the anterior border of the ascending ramus for inferior alveolar neurectomy (p951).
+- Cryotherapy colder than -60 degrees C: 1-2 minute freeze, 3 minute thaw, three times (p953).
+- Peripheral radiofrequency: 65-75 degrees C for 1-2 minutes; 80% remission, 20% per year recurrence (p953).
+
+> [!TIP]
+> **Clinical Pearl:** Neurectomy trades pain for numbness and the pain often returns with neuroma formation: cauterize or redirect the stump and plug the foramen.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss the surgical management of trigeminal neuralgia.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Peripheral neurectomy.
+2. **[Predicted]** Infraorbital neurectomy.
+3. **[Predicted]** Inferior alveolar neurectomy (Ginwalla).
+4. **[Predicted]** Alcohol injection.
+5. **[Predicted]** Cryoneurolysis.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What concentration of alcohol is used?
+2. **[Predicted]** What is Braun's approach?
+3. **[Predicted]** At what temperature is cryotherapy done?
+
+
+#### 2. Peripheral Nerve Injections
+
+(`OMS Reference` [p949])
+
+- Destructive substances injected into peripheral branches produce anesthesia in the trigger zones; relief usually lasts as long as the anesthesia persists.
+- Avoid intravascular injection.
+- Successful when there is a well localized trigger area.
+
+**Long-acting anesthetic agents**
+
+- Bupivacaine without adrenaline, with or without corticosteroids, at the most proximal possible site.
+- Selective blocks can be an emergency measure for severe suffering; the pain free period is very short and the injection can be repeated.
+
+**Alcohol injections**
+
+- Intraoral injection of **95% absolute alcohol**, **0.5-2 mL**, anesthetizes the region of that branch.
+- Avoid repeated injections: local tissue toxicity, inflammation, fibrosis and **burning alcohol neuritis**.
+- Results are variable: relief for **6-12 months**, or pain returns almost immediately.
+- Extraoral injections into the maxillary and mandibular divisions at the base of the skull can also be given.
+- Peripheral blocks used: infraorbital, mental, inferior alveolar.
+
+
+#### 3. Peripheral Neurectomy (Nerve Avulsion): Features
+
+(`OMS Reference` [p950])
+
+- Oldest and most effective peripheral nerve destructive technique.
+- Simple, repeatable and relatively reliable.
+- Acts by interrupting a significant number of afferent impulses to the central trigeminal apparatus.
+- **Indicated** where craniotomy is contraindicated: age, debility, significant systemic disease, limited life expectancy.
+- Performed mostly on infraorbital, inferior alveolar and mental, rarely lingual nerves.
+- **Disadvantage:** full anesthesia or deep hypoesthesia; eventual return of pain with amputated nerve stump neuromas.
+
+**To get better results**
+
+- Always avulse the nerve from both bone and soft tissues.
+- Cauterize the cut end, or redirect and suture it into viable muscle, periosteum or bone, to prevent neuroma.
+- Plug the bony foramen with non-absorbable material or bone.
+- Carry out under general anesthesia to ensure successful avulsion.
+
+
+#### 4. Infraorbital Neurectomy
+
+(`OMS Reference` [p950-p951])
+
+**1. Intraoral conventional approach**
+
+1. U-shaped **Caldwell-Luc incision** in the upper buccal vestibule in the canine fossa region.
+2. Reflect the mucoperiosteal flap superiorly to locate the infraorbital foramen.
+3. Hold all peripheral branches with a hemostat and avulse them from the skin surface intraorally.
+4. Hold the entire trunk at its exit from the foramen and remove it by winding it around a hemostat and pulling it out.
+5. Plug the foramen with a polyethylene plug and close with interrupted sutures.
+
+**2. Braun's transantral approach (1977)**
+
+For intractable V2 neuralgia because of direct access and visualization; the key is thorough anatomy. Sectioning the maxillary nerve anesthetizes its entire distribution.
+
+1. Intraoral incision from the maxillary tuberosity to the midline in the maxillary vestibule.
+2. Reflect to expose the anterior and lateral antral wall, zygoma and infraorbital nerve.
+3. Make a **3 cm window** in the anterolateral wall of the maxillary sinus.
+4. Use the operating microscope for the rest.
+5. Excise the lining posterosuperiorly and remove bone to create a posterior window.
+6. Expose the descending palatine branches of V2 and trace them up to the sphenopalatine ganglion.
+7. Identify the infraorbital nerve in the sinus roof and follow it back to the trunk of V2.
+8. Section V2 **posterior to the sphenopalatine ganglion**, near the foramen rotundum and close to the inferior orbital fissure.
+9. Reposition and suture the flap.
+
+**Complications:** inadvertent section of vessels in the pterygopalatine fossa; section of branches of the sphenopalatine ganglion or the vidian nerve.
+
+
+#### 5. Anatomy Shown for the Maxillary Nerve Approach
+
+(`OMS Reference` [p950-p951])
+
+**Contents of the pterygomaxillary fossa (Fig. 44.6 legend)**
+
+1. Maxillary nerve.
+2. Infraorbital nerve and artery.
+3. Maxillary artery.
+4. Posterior superior alveolar artery.
+5. Palatine nerves.
+6. Vidian nerve.
+7. Sphenopalatine ganglion.
+8. Sphenopalatine foramen.
+9. Sphenopalatine artery.
+10. Foramen rotundum.
+
+**Branches labelled on the course of the maxillary nerve (Fig. 44.3):** meningeal, zygomatic (with zygomaticofacial and temporal), lacrimal communication to the lacrimal gland, pterygopalatine ganglion, posterior superior alveolar with branches to the gums, palpebral, nasal, labial and the end of the septal branch of the anterior superior alveolar nerve.
+
+
+#### 6. Inferior Alveolar Neurectomy
+
+(`OMS Reference` [p951-p953])
+
+The intraoral approach is preferred: simpler and more cosmetic.
+
+**Extraoral approach**
+
+- Through **Risdon's incision**; reflect masseter, drill a bony window in the outer cortex, lift the nerve with a nerve hook, avulse it from its superior attachment, and avulse the mental nerve anteriorly through the same approach.
+
+**Intraoral approach (Dr Ginwalla's incision)**, mainly in dentulous cases
+
+1. Incision along the anterior border of the ascending ramus, extending lingually and buccally and ending in a fork like an **inverted Y**.
+2. Deepen on the medial aspect of the ramus by blunt and sharp dissection; **split** temporalis and medial pterygoid rather than dividing them at insertion, and locate the nerve.
+3. Loop two heavy black linen threads around the nerve with a nerve hook and divide between them as high as possible; cauterize the upper end and hold the lower end with a hemostat.
+4. Second linear incision in the buccal vestibule over the mental foramen; reflect a flap to expose the mental nerve.
+5. Tie it with heavy black linen a little away from the foramen, hold distal to the knot and divide between the two.
+6. Wind the distal part around the hemostat and avulse the peripheral branches entering the mucosa (puckering of the skin is seen).
+7. At the mandibular foramen, pull the held distal end until the whole canal length of nerve is avulsed.
+8. If obstructed, make a window in the buccal cortex posterior to the mental foramen along the canal and lift the nerve out.
+9. Close with interrupted sutures.
+
+
+#### 7. Lingual Neurectomy
+
+(`OMS Reference` [p953])
+
+1. Vertical incision at the inner border of the ascending ramus, from the coronoid process down to the level of the floor of the mouth.
+2. Retract and dissect downwards until the lingual nerve appears at the border of the medial pterygoid.
+3. In the floor of the mouth it is even more superficial, easily found between the anterior pillar of the fauces and the root of the tongue.
+4. Grasp with a hemostat, then avulse or cauterize and cut.
+5. Close with interrupted sutures.
+
+
+#### 8. Cryotherapy (Cryoneurolysis)
+
+(`OMS Reference` [p953])
+
+- Direct application of a cryoprobe colder than **-60 degrees C** produces Wallerian degeneration without destroying the nerve sheath.
+- Expose the nerve as for neurectomy and freeze with a nitrous oxide cryoprobe for **1-2 minutes**, then **3 minutes thaw**, repeated **three times**.
+- Pain remission follows, but axonal regeneration is expected.
+- No large series compare it with other peripheral cryotherapy techniques; the procedure is relatively simple.
+
+
+#### 9. Peripheral Radiofrequency Neurolysis (Thermocoagulation)
+
+(`OMS Reference` [p953])
+
+- **Gregg and Small (1986)** reported radiofrequency lesions of the peripheral nerves.
+- **Procedure:** topical anesthesia with mild sedation; patient grounded in the circuit; **22 gauge** lesion probe beside the nerve; paresthesias elicited to confirm proximity; tissue temperature measured by the probe thermocouple; lesion at **65-75 degrees C for 1-2 minutes**; reposition as required.
+- **Result:** remission in **80%** of cases with a **20% per year** recurrence rate.
+- **Advantage:** low morbidity in high risk or elderly patients.
+- **Disadvantages:** needs specific electronic equipment and reasonable cooperation; fails when a trigger nerve trunk is inaccessible.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the Dr Ginwalla inverted Y incision on the anterior border of the ramus, and the Caldwell-Luc U incision with the infraorbital foramen. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Peripheral procedures
+
+| Procedure | Key number | Main drawback |
+| --- | --- | --- |
+| Alcohol block | 95%, 0.5-2 mL | Fibrosis, alcohol neuritis |
+| Neurectomy | General anesthesia | Numbness, neuroma, recurrence |
+| Cryotherapy | Below -60 degrees C, 3 cycles | Axons regenerate |
+| Radiofrequency | 65-75 degrees C | 20% per year recurrence |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the Dr Ginwalla inverted Y incision on the anterior border of the ramus, and the Caldwell-Luc U incision with the infraorbital foramen.
+
+
+### High-Yield Viva Voce Pearls
+- What strength of alcohol is injected? (Answer: 95% absolute alcohol, 0.5-2 mL)
+- Name a complication of alcohol injection. (Answer: Burning alcohol neuritis, fibrosis)
+- Which long-acting anesthetic is used? (Answer: Bupivacaine without adrenaline)
+- Which is the oldest peripheral destructive technique? (Answer: Peripheral neurectomy)
+- Which nerves are commonly avulsed? (Answer: Infraorbital, inferior alveolar, mental; rarely lingual)
+- How is neuroma prevented? (Answer: Cauterize or redirect the stump into muscle, periosteum or bone)
+- Name two approaches to the infraorbital nerve. (Answer: Intraoral Caldwell-Luc and Braun's transantral)
+- Window size in Braun's approach? (Answer: 3 cm in the anterolateral antral wall)
+- What is Ginwalla's incision? (Answer: Inverted Y along the anterior border of the ascending ramus)
+- Extraoral incision for inferior alveolar neurectomy? (Answer: Risdon's)
+- Cryotherapy cycle? (Answer: 1-2 minutes freeze, 3 minutes thaw, three times)
+- What degeneration does cryotherapy cause? (Answer: Wallerian, sparing the sheath)
+- Radiofrequency temperature? (Answer: 65-75 degrees C for 1-2 minutes)
+
+
+---
+
+<a id='neuro_ch44_gasserian'></a>
+## Gasserian Ganglion Procedures: Hartel's Points, Glycerol, Radiofrequency and Balloon Compression
+**Category:** Facial Neuropathology | **Standard:** 15-Mark Essay Model | **Reading Time:** 15 min read
+
+### High-Yield Key Points
+- Three percutaneous procedures: glycerol injection, thermocoagulation and balloon compression, all through the foramen ovale (OMS Reference, p953).
+- Premedication: nil by mouth 4 hours, atropine 0.6 mg IM 1 hour before; methohexitone 1.5-2 mg/kg IV (p954).
+- Glycerol 0.5-0.75 mL or absolute alcohol 0.5 mL in Meckel's cave through a 16 gauge needle; relief about 80% for 6 months to 2 years (p955).
+- Radiofrequency lesion 65-75 degrees C for 30-90 seconds; preserves motor function and avoids corneal denervation (p955-p957).
+- Balloon compression: 4FG Fogarty catheter, contrast up to 0.75 mL, pear shaped balloon for 1 minute (p957).
+
+> [!TIP]
+> **Clinical Pearl:** In radiofrequency lesioning keep the patient awake for stimulation: the current must be felt exactly where the neuralgia pain is.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the percutaneous gasserian ganglion procedures for trigeminal neuralgia.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Hartel's three points.
+2. **[Predicted]** Controlled radiofrequency thermocoagulation.
+3. **[Predicted]** Glycerol neurolysis.
+4. **[Predicted]** Balloon compression.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which foramen is used?
+2. **[Predicted]** What shape should the balloon take?
+3. **[Predicted]** What confirms the needle is in the ganglion?
+
+
+#### 2. History
+
+(`OMS Reference` [p953])
+
+- Around **1900**: first open surgeries on the gasserian ganglion, recorded as hazardous.
+- **1910**: Harris, Tapatas and Hartel separately introduced percutaneous approaches via the foramen ovale, with absolute alcohol or phenol-glycerol as the neurolytic.
+- **1931**: Kirschner introduced percutaneous electrocoagulation of the ganglion (later modified by **Sweet, 1970**).
+- Three main procedures now: **glycerol injection, thermocoagulation, balloon compression**.
+- Needle placement is common to all. Early procedures were free hand; X-ray or image intensification now shows the foramen ovale and confirms depth and the contrast medium.
+
+
+#### 3. Preparation
+
+(`OMS Reference` [p954])
+
+- Admit on the day of surgery; nil by mouth at least **4 hours**.
+- **Atropine 0.6 mg IM** 1 hour before, to reduce oral secretions and prevent intraoperative bradycardia.
+- **Methohexitone** (Brevital), ultrashort acting barbiturate, IV **1.5-2 mg/kg** in increments, for unconsciousness during painful parts such as penetrating the foramen ovale.
+- Monitor pulse oximetry, oxygen saturation, blood pressure, respiratory rate, pulse and ECG throughout.
+- Duration usually **1 hour**; give intranasal oxygen and intravenous fluids.
+
+
+#### 4. Hartel's Three Points and Needle Path
+
+(`OMS Reference` [p954-p955])
+
+Patient lies with the neck well extended; the foramen ovale is best seen with the X-ray tube in a submentovertex position. Infiltrate skin and cheek with local anesthetic on the affected side.
+
+1. **First point:** at the lateral orbital rim, with a perpendicular line drawn to the inferior border of the mandible.
+2. **Second point:** printed as "about 15 mm (3 inches)" lateral to the angle of the mouth on that perpendicular line. This is the **point of penetration**. The two units printed do not agree, so verify this distance with your teacher (extra note).
+3. **Third point:** at the level of the TMJ, **2.5 cm** from the centre of the external auditory meatus. Joined to the second point it gives the **plane of elevation**, perpendicular to the floor when the patient is supine with head extended (flat pillow under the shoulder).
+
+**Needle path**
+
+1. Keep a gloved finger inside the mouth to prevent penetration into the oral cavity.
+2. Pass the needle along the plane of elevation to the anterior border of the ramus.
+3. Turn it medial to the ramus and pass upwards to the base of the skull in the **pupillary plane** (below the orbit, medial to ramus, lateral to maxilla).
+4. Confirm engagement in the foramen ovale by biplanar radiology or image intensifier.
+5. Push the final position another half a centimetre.
+
+
+#### 5. Glycerol Injection
+
+(`OMS Reference` [p955])
+
+- Glycerol or absolute alcohol for percutaneous ganglion neurolysis, injected into **Meckel's cave** or the ganglion; it diffuses through the ventral ganglion causing low grade damage, presumably by dehydration.
+- **16 gauge spinal needle** through the foramen ovale until **CSF** is obtained on withdrawing the stylet.
+- Check position with contrast, evacuate it and replace with **0.5-0.75 mL pure glycerol** or **0.5 mL absolute alcohol**.
+- Keep head extended for **2 hours** on the ward.
+- Pain relief in around **80%**, lasting **6 months to 2 years**; repeatable; avoids gross facial sensory loss; **spares the ophthalmic division and motor root**.
+- Under local anesthesia it needs patient cooperation.
+
+
+#### 6. Controlled Radiofrequency Thermocoagulation: Advantages and Indications
+
+(`OMS Reference` [p955-p956])
+
+**Advantages**
+
+- Avoids denervation of the cornea.
+- Lower rate of recurrence; repeatable.
+- Zero mortality.
+- Well tolerated by elderly and medically compromised patients.
+- Preferred by patients over neurectomy, which leads to facial numbness.
+- Can be done as an outpatient where facilities permit.
+- Preserves trigeminal motor function.
+- Simple, accurate, quick, less expensive and comfortable.
+
+**Indications**
+
+- Toxicity of drugs.
+- Failure of other modalities.
+- Lifelong drug dependence.
+- Elderly patients.
+- Medically compromised patients.
+- Recurrence after intracranial surgery or neurectomy.
+
+
+#### 7. Radiofrequency Procedure
+
+(`OMS Reference` [p956-p957])
+
+1. Approach through the foramen ovale with a **22 gauge** probe under fluoroscopy, middle cranial fossa centred on the screen.
+2. The probe has an insulated shaft and a bore for the radiofrequency electrode.
+3. CSF should emerge on removing the stylet (may not after previous surgery or chemical injection).
+4. Insert the electrode just beyond the probe tip and apply low amplitude current with a lesion generator.
+5. With the patient awake, ask whether stimulation is felt (electric like impulse); adjust until it is felt where the pain was. Stimulate with square wave pulses at **50 cycles per second**, raising voltage slowly.
+6. Give neurolept anesthesia and make thermal lesions of **30-90 seconds** at **65-75 degrees C**.
+
+| Parameter | Value |
+|---|---|
+| Power | 25 watts |
+| Voltage | 40-45 volts |
+| Current | 120-140 mA |
+| Electrode | 5 mm bare tip, 2 mm diameter |
+| Lesion at 75 degrees C | 10 mm x 6 mm within the root |
+
+- Heat comes from **ionic friction**, coagulating tissue. Avoid overshooting to preserve touch.
+- A **facial blush** helps localize the region of root being destroyed (vasodilator system from the brainstem travelling with the nerve).
+- At the end ask the patient to perform the triggering manoeuvres; when satisfied, remove the electrode.
+
+
+#### 8. Balloon Compression
+
+(`OMS Reference` [p957])
+
+- Under general anesthesia; mechanical partial destruction of root fibres.
+- A **12 gauge** spinal needle to the foramen ovale; a **4FG Fogarty catheter** passed through it and advanced **1-2 cm** within Meckel's cave.
+- Inflate with contrast up to **0.75 mL**; the balloon should take the **pear shape** of Meckel's cave and stay inflated for **1 minute**.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: Hartel's three points on the face with the plane of elevation and the needle path to the foramen ovale. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Three ganglion procedures
+
+| Point | Glycerol | Radiofrequency | Balloon |
+| --- | --- | --- | --- |
+| Needle | 16 gauge | 22 gauge probe | 12 gauge |
+| Agent | Glycerol 0.5-0.75 mL | Heat 65-75 degrees C | 4FG balloon, 0.75 mL |
+| Anesthesia | Local possible | Awake for testing, then neurolept | General |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Hartel's three points on the face with the plane of elevation and the needle path to the foramen ovale.
+
+
+### High-Yield Viva Voce Pearls
+- Name the three ganglion procedures. (Answer: Glycerol injection, thermocoagulation, balloon compression)
+- Through which foramen? (Answer: Foramen ovale)
+- Who introduced percutaneous electrocoagulation? (Answer: Kirschner, 1931)
+- Why give atropine? (Answer: Reduce secretions and prevent bradycardia)
+- Which barbiturate is used? (Answer: Methohexitone 1.5-2 mg/kg IV)
+- Best radiographic view of foramen ovale? (Answer: Submentovertex)
+- Where is Hartel's third point? (Answer: TMJ level, 2.5 cm from the centre of the external auditory meatus)
+- Glycerol volume? (Answer: 0.5-0.75 mL)
+- What does glycerol spare? (Answer: Ophthalmic division and motor root)
+- RF lesion temperature and time? (Answer: 65-75 degrees C for 30-90 seconds)
+- What helps localize the lesion? (Answer: Facial blush)
+- Balloon catheter used? (Answer: 4FG Fogarty)
+- Shape of correctly placed balloon? (Answer: Pear shaped)
+
+
+---
+
+<a id='neuro_ch44_intracranial'></a>
+## Intracranial Procedures: Microvascular Decompression, Root Section, Tractotomy and Gamma Knife
+**Category:** Facial Neuropathology | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Microvascular decompression (Jannetta, 1967-1976) is the commonest intracranial open procedure (OMS Reference, p957).
+- MVD: 75-80% pain free for at least 5 years, mortality 2%, usually good facial sensation (p957).
+- Extradural root section (Frazier 1901) is historical: profound sensory loss, anesthesia dolorosa, keratitis (p958).
+- Current choices: radiofrequency lesioning, microvascular decompression, gamma knife; relief in 80-90% (p958).
+- Elderly or frail: radiofrequency or gamma knife; young and fit: microvascular decompression (p958).
+
+> [!TIP]
+> **Clinical Pearl:** Microvascular decompression is the only option that treats a presumed cause and keeps sensation, but it needs a patient fit for craniotomy.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss the intracranial surgical procedures for trigeminal neuralgia.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Microvascular decompression.
+2. **[Predicted]** Trigeminal root section.
+3. **[Predicted]** Gamma knife radiosurgery.
+4. **[Predicted]** Trigeminal tractotomy.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Who popularized MVD?
+2. **[Predicted]** What is placed between artery and nerve?
+3. **[Predicted]** Why was extradural root section abandoned?
+
+
+#### 2. Microvascular Decompression (Posterior Fossa Decompression)
+
+(`OMS Reference` [p957])
+
+- Popularized in **1967-1976** by **Jannetta**; the most commonly performed intracranial open procedure.
+- Open craniotomy gives access to the trigeminal root entry zone and adjacent brainstem.
+- Under the microscope a compressing branch of the **superior cerebellar artery** is seen medial to the nerve at the root entry zone.
+- The artery is carefully separated and the space filled with **sponge or Teflon wool**.
+- Patient usually retains good facial sensation without anesthetic dysfunction.
+- **75-80%** are pain free for at least **5 years**.
+- Overall mortality **2%**; infrequent hearing loss, vertigo, cranial nerve VII weakness.
+- **Contraindicated** in elderly and medically compromised patients.
+
+
+#### 3. Trigeminal Root Section
+
+(`OMS Reference` [p958])
+
+| Procedure | Details |
+|---|---|
+| **Extradural sensory root section (Frazier, 1901)** | Subtemporal extradural retrogasserian rhizotomy; sensory root divided close to the brainstem, motor root spared. Rarely used now, historical: profound sensory loss, high incidence of **anesthesia dolorosa**, ophthalmic sensory loss leads to **keratitis** |
+| **Intradural root section (Wilkins, 1966)** | Superior to extradural: less chance of damage to superior petrosal and facial nerves, less bleeding |
+| **Posterior fossa surgery (Dandy, 1932)** | More difficult than Frazier's; may damage 5th, 7th or 8th nerves by retraction or manipulation, or cause vascular damage. Advantage: unsuspected tumours or vascular malformation are better delineated and handled |
+
+
+#### 4. Trigeminal (Medullary) Tractotomy
+
+(`OMS Reference` [p958])
+
+- Incision of the descending trigeminal tract near the cervicomedullary junction reliably causes loss of **pain and temperature** sensation in the ipsilateral face and pharynx, and usually relieves TN.
+- Helpful when pain is in both glossopharyngeal and trigeminal distributions.
+- Can be used for intractable facial pain; should not be used routinely.
+
+
+#### 5. Current Update
+
+(`OMS Reference` [p958])
+
+Three approaches are commonly used now; all relieve symptoms in **80-90%** with a low complication rate.
+
+| Procedure | Points | Best for |
+|---|---|---|
+| Percutaneous stereotactic radiofrequency thermal lesioning (RFL) | Mild injury to root sensory fibres; minimally invasive; over **85%** success; day care; sensory loss and occasional dysesthesia | Elderly and medically frail |
+| Posterior fossa exploration and microvascular decompression (MVD) | More complex and invasive; treats the hypothetical cause while minimizing sensory damage | Young patients who tolerate longer surgery |
+| Gamma knife radiation (GKR) to the root entry zone | Computerized stereotactic concentration of gamma radiation; widely accepted but long-term results remain to be established | Old and frail |
+
+
+#### 6. Sites of Surgical Control (Fig. 44.2)
+
+(`OMS Reference` [p949])
+
+| Level | Procedure |
+|---|---|
+| Frontal cortex | Leukotomy |
+| Posterior thalamus | Thalamotomy |
+| Midbrain | Midbrain tractotomy |
+| Medulla, descending tract | Medullary tractotomy |
+| Sensory root | Retrogasserian rhizotomy |
+| Ganglion | Ganglion block, ganglionolysis |
+| Periphery | Peripheral neurectomy, neurolysis |
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the sites of surgical control from cortex to periphery, with the procedure named at each level. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### RFL versus MVD
+
+| Point | RFL | MVD |
+| --- | --- | --- |
+| Invasiveness | Minimal, day care | Craniotomy |
+| Sensory loss | Yes, in treated fibres | Minimized |
+| Patient | Elderly, frail | Young, fit |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the sites of surgical control from cortex to periphery, with the procedure named at each level.
+
+
+### High-Yield Viva Voce Pearls
+- Who popularized MVD? (Answer: Jannetta, 1967-1976)
+- Which vessel usually compresses the root? (Answer: Superior cerebellar artery)
+- What separates artery from nerve? (Answer: Sponge or Teflon wool)
+- MVD success at 5 years? (Answer: 75-80% pain free)
+- MVD mortality? (Answer: 2%)
+- Who is MVD contraindicated in? (Answer: Elderly and medically compromised)
+- Who described extradural root section? (Answer: Frazier, 1901)
+- Why is it abandoned? (Answer: Sensory loss, anesthesia dolorosa, keratitis)
+- Who described intradural root section? (Answer: Wilkins, 1966)
+- What does tractotomy abolish? (Answer: Pain and temperature sensation on the same side)
+- Name the three current approaches. (Answer: RF lesioning, MVD, gamma knife)
+- Overall relief with these? (Answer: 80-90%)
+
+
+---
+
 <a id='chap_rapid_revision_cheat_sheet'></a>
 ## Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications
 **Category:** Rapid Revision & Cheat Sheet | **Standard:** Rapid Revision Master Cheat Sheet | **Reading Time:** 15 min read
@@ -33597,6 +34734,7 @@ Draw in exam: Flowchart 43.1: ORN, Stage I (exposed bone, 30 HBO, examine the wo
 - Salivary glands (Ch 39): 1-1.5 L a day; stones 80-94% submandibular; 75% of tumours parotid, 80% of those benign; pleomorphic adenoma 90% of benign tumours, radioresistant; nerve trunk 1-1.5 cm deep and inferior to the tragal pointer (OMS Reference, p755-p796).
 - Cleft lip and palate (Ch 40): 1:700; left:right:bilateral 6:3:1; rule of 10 (10 weeks, 10 g, 10 lb); palate before 6-12 months; NAM in the first 2-3 months; alveolar graft 9-12 years from iliac crest (OMS Reference, p799-p821).
 - Maxillary sinus (Ch 41): 15-30 mL, ostium 3-6 mm in middle meatus; OAF 5 Es fresh and 5 Ps established; chronic fistula after 14 days; close within 24 hours or defer about 3 weeks; Rehrmann buccal flap, Ashley palatal flap, Caldwell-Luc through canine fossa (OMS Reference, p825-p847).
+- Trigeminal neuralgia (Ch 44): paroxysmal lancinating pain, trigger zones, normal sensation, V3 commonest; Sweet criteria; carbamazepine 100 mg TDS first; then neurectomy, gasserian procedures or microvascular decompression (OMS Reference, p943-p958).
 
 > [!TIP]
 > **Clinical Pearl:** Keep three number sets sharp: the nerve resting potential (-70 to -90 mV), the dose limits (4.4 or 7.0 mg/kg lignocaine; 0.2 or 0.04 mg epinephrine) and the injection depths (PSA 16 mm, Gow-Gates 25 mm, Vazirani-Akinosi 25-30 mm).
@@ -34125,6 +35263,22 @@ Draw in exam: Flowchart 43.1: ORN, Stage I (exposed bone, 30 HBO, examine the wo
 | Palatal flap | Ashley **1939** `[p843]` |
 | Caldwell-Luc | **1893** and **1897** `[p843-p844]` |
 | FESS types | Anand and Panje **I-V** `[p846]` |
+
+
+#### Trigeminal Neuralgia (Ch 44): Numbers and Names
+
+| Item | Exact Value / Fact (`OMS Reference`) |
+|---|---|
+| Incidence and age | **4 in 100,000**, 5th or 6th decade `[p944]` |
+| Female, right side | **58%**, **60%** `[p944]` |
+| Attack duration (ICHD-II) | Fraction of a second to **2 minutes** `[p945]` |
+| Carbamazepine | **100 mg TDS**, titrate 1-5 weeks `[p948]` |
+| Alcohol block | **95%**, 0.5-2 mL `[p949]` |
+| Cryotherapy | Below **-60 degrees C**, 3 cycles `[p953]` |
+| Glycerol | **0.5-0.75 mL** `[p955]` |
+| RF thermocoagulation | **65-75 degrees C**, 30-90 s `[p956-p957]` |
+| Balloon | **4FG** Fogarty, 0.75 mL, 1 minute `[p957]` |
+| MVD | Jannetta; **75-80%** pain free 5 years; mortality **2%** `[p957]` |
 
 
 ### High-Yield Viva Voce Pearls

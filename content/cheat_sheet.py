@@ -213,3 +213,10 @@ _sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)
 from content.sinus_extras import SINUS_CHEAT_KEY_POINTS, SINUS_CHEAT_SECTIONS
 CHAPTERS[0]['key_points'].extend(SINUS_CHEAT_KEY_POINTS)
 CHAPTERS[0]['sections'].extend(SINUS_CHEAT_SECTIONS[k] for k in sorted(SINUS_CHEAT_SECTIONS))
+
+# --- Section 14: Facial Neuropathology (content/neuro_extras.py) ---
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from content.neuro_extras import NEURO_CHEAT_KEY_POINTS, NEURO_CHEAT_SECTIONS
+CHAPTERS[0]['key_points'].extend(NEURO_CHEAT_KEY_POINTS)
+CHAPTERS[0]['sections'].extend(NEURO_CHEAT_SECTIONS[k] for k in sorted(NEURO_CHEAT_SECTIONS))

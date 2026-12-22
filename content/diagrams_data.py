@@ -670,3 +670,10 @@ _sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)
 from content.sinus_extras import SINUS_SCHEMATICS, SINUS_FLASHCARDS
 _SCHEMATICS.update(SINUS_SCHEMATICS)
 FLASHCARDS.update(SINUS_FLASHCARDS)
+
+# --- Section 14: Facial Neuropathology (content/neuro_extras.py) ---
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from content.neuro_extras import NEURO_SCHEMATICS, NEURO_FLASHCARDS
+_SCHEMATICS.update(NEURO_SCHEMATICS)
+FLASHCARDS.update(NEURO_FLASHCARDS)
