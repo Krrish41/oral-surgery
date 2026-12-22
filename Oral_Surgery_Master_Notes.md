@@ -198,253 +198,264 @@
 193. [Management of MPDS: Objectives, Diagnostic Blocks, Medication, Physiotherapy and Stress Control](#tmj_ch24_management_medical_physiotherapy) - *Temporomandibular Joint*
 194. [TMJ Intra-articular Injection, Occlusal Splints and Arthrocentesis](#tmj_ch24_injections_splints_arthrocentesis) - *Temporomandibular Joint*
 195. [TMJ Arthroscopy and Surgical Treatment of Temporomandibular Joint Dysfunction](#tmj_ch24_arthroscopy_surgical_treatment) - *Temporomandibular Joint*
-196. [General Care of the Injured Patient and Basic Principles: Priorities, Bleeding Control and Circulation](#trauma_ch29_general_care_principles_abc) - *Maxillofacial Trauma*
-197. [Airway Maintenance in Maxillofacial Trauma: Causes of Obstruction, Nonsurgical Measures and Tracheostomy](#trauma_ch29_airway_maintenance_tracheostomy) - *Maxillofacial Trauma*
-198. [Soft Tissue Injuries of the Face: Wound Management, Types of Wounds, Gunshot Injuries and Supportive Therapy](#trauma_ch29_soft_tissue_injuries_wound_management) - *Maxillofacial Trauma*
-199. [Maxillofacial Skeletal Injuries: Etiology, Preliminary Examination and History Taking](#trauma_ch30_etiology_preliminary_examination_history) - *Maxillofacial Trauma*
-200. [Local Clinical Examination of Maxillofacial Injuries: Extraoral, Intraoral, CSF Leak and Radiological Examination](#trauma_ch30_clinical_examination_radiology) - *Maxillofacial Trauma*
-201. [Fractures of the Jaw Bones: Signs and Symptoms, Principles of Treatment, Reduction (Closed and Open) and Immobilization](#trauma_ch30_fracture_signs_principles_of_treatment) - *Maxillofacial Trauma*
-202. [Intermaxillary Fixation: Dental Wiring Techniques (Essig, Gilmer, Risdon, Ivy, Stout) and Erich Arch Bars](#trauma_ch30_dental_wiring_arch_bars) - *Maxillofacial Trauma*
-203. [Splints for Jaw Fractures: Lateral Compression Splint, Gunning Splint, Peralveolar and Circumferential Wiring, Cast Metal Splint](#trauma_ch30_splints_peralveolar_circumferential_wiring) - *Maxillofacial Trauma*
-204. [Methods of Fixation: External Fixation (Head Cap, Halo), Internal Suspension, Transosseous Wiring, Antral Pack and Balloon](#trauma_ch30_methods_of_fixation_external_internal_suspension) - *Maxillofacial Trauma*
-205. [Bone Plate Osteosynthesis: Compression (AO) Plates, Champy Miniplates, Ideal Osteosynthesis Lines and Complications](#trauma_ch30_bone_plate_osteosynthesis_miniplates) - *Maxillofacial Trauma*
-206. [Applied and Surgical Anatomy of the Middle Third of the Face: Boundaries, Pillars, Nerves, Vessels and Orbit](#trauma_ch31_midface_applied_surgical_anatomy) - *Maxillofacial Trauma*
-207. [Classification of Midfacial Fractures: LeFort, Erich, Rowe and Williams, Marciani Modification and Dentoalveolar Fractures](#trauma_ch31_classification_of_midface_fractures) - *Maxillofacial Trauma*
-208. [LeFort I, II and III Fractures and Midline Separation of the Maxilla: Fracture Lines and Clinical Signs](#trauma_ch31_lefort_fractures_signs) - *Maxillofacial Trauma*
-209. [Fractures of the Zygomatic Complex: Applied Anatomy, Displacement, Classifications (Rowe, Manson, Zing, Ogata) and Signs](#trauma_ch31_zygomatic_complex_fractures) - *Maxillofacial Trauma*
-210. [Diplopia in Midface and Zygomatic Fractures: Types, Causes, Ocular Level, Forced Duction Test and Hess Chart](#trauma_ch31_diplopia_forced_duction_hess) - *Maxillofacial Trauma*
-211. [Enophthalmos, Blindness and Retrobulbar Hemorrhage in Midface Fractures](#trauma_ch31_enophthalmos_blindness_retrobulbar_hemorrhage) - *Maxillofacial Trauma*
-212. [Principles of Treatment of Midfacial Fractures and Methods of Reduction: Manual, Disimpaction Forceps and Elastic Traction](#trauma_ch32_principles_methods_of_reduction_midface) - *Maxillofacial Trauma*
-213. [Conservative and Open Treatment of Midface Fractures: Fixation by LeFort Type, Incisions and Manson's Energy Table](#trauma_ch32_conservative_open_treatment_midface) - *Maxillofacial Trauma*
-214. [Fracture of the Floor of the Orbit (Blow-out Fracture): Mechanism, Diagnosis and Treatment](#trauma_ch32_blowout_orbital_floor_fracture) - *Maxillofacial Trauma*
-215. [Treatment of Zygomatic Complex Fractures: Approaches (Gillies, Keen), Fixation Sites, Orbital Floor and Rim, Coronoid and Malunion](#trauma_ch32_zygomatic_fracture_treatment_approaches) - *Maxillofacial Trauma*
-216. [Fractures of the Nasal Bones: Types, Diagnosis, Closed Reduction (Walsham's and Asche's Forceps), Packing and Splints](#trauma_ch32_nasal_bone_fractures_treatment) - *Maxillofacial Trauma*
-217. [Applied Surgical Anatomy of the Mandible: Structure, Trajectories, Areas of Weakness, Blood Supply and Nerve Supply](#trauma_ch33_applied_anatomy_mandible) - *Maxillofacial Trauma*
-218. [Muscle Action and Displacement of Mandibular Fractures: Symphysis, Canine, Body and Edentulous Mandible](#trauma_ch33_muscle_action_displacement_mandibular_fractures) - *Maxillofacial Trauma*
-219. [Mandibular Fractures: Incidence, Etiology, Kruger's General Classification and Anatomical Classifications](#trauma_ch33_incidence_etiology_kruger_anatomical_classification) - *Maxillofacial Trauma*
-220. [Favorable and Unfavorable Fractures, Kazanjian and Converse Classification, AO (FLOSA) Classification and Grades of Severity](#trauma_ch33_favorability_kazanjian_ao_classification) - *Maxillofacial Trauma*
-221. [Mandibular Fractures in Children: Incidence, Conservative Therapy, Splints and Open Reduction](#trauma_ch34_mandibular_fractures_in_children) - *Maxillofacial Trauma*
-222. [Closed Reduction of Adult Mandibular Fractures and Indications for Open Reduction](#trauma_ch34_closed_reduction_and_open_reduction_indications) - *Maxillofacial Trauma*
-223. [Surgical Approaches to the Mandible: Intraoral Symphysis and Body Approaches and Risdon's Extraoral Incision](#trauma_ch34_surgical_approaches_to_the_mandible) - *Maxillofacial Trauma*
-224. [Transosseous Wiring: Upper Border and Lower Border Techniques and Detached Bone Fragments](#trauma_ch34_transosseous_wiring_upper_and_lower_border) - *Maxillofacial Trauma*
-225. [Teeth in the Line of Fracture: Old and Present Concepts, Management and Absolute Indications for Removal](#trauma_ch34_teeth_in_the_line_of_fracture) - *Maxillofacial Trauma*
-226. [Bone Plating in Mandibular Fractures: Noncompression Miniplate Osteosynthesis, Specifications, Technique and Complications](#trauma_ch34_bone_plating_miniplate_osteosynthesis) - *Maxillofacial Trauma*
-227. [Compression Plates (DCP and Eccentric DCP) and Reconstruction Plates in Mandibular Fractures](#trauma_ch34_compression_and_reconstruction_plates) - *Maxillofacial Trauma*
-228. [Mandibular Fractures with Multiple Facial Fractures and Fractures of the Edentulous Mandible](#trauma_ch34_multiple_facial_fractures_and_edentulous_mandible) - *Maxillofacial Trauma*
-229. [Complications of Mandibular Fracture Management: Early Complications, Malunion, Delayed Union and Nonunion](#trauma_ch34_complications_of_mandibular_fracture_management) - *Maxillofacial Trauma*
-230. [Incidence and Classification of Condylar Fractures: Unilateral or Bilateral, Rowe and Killey, MacLennan and Wassmund](#trauma_ch35_incidence_and_classification_of_condylar_fractures) - *Maxillofacial Trauma*
-231. [Comprehensive and Other Classifications of Condylar Fractures: Lindhal, Thoma, and Spiessel and Schroll](#trauma_ch35_lindhal_thoma_spiessel_classifications) - *Maxillofacial Trauma*
-232. [Etiology and Mechanism of Condylar Fractures](#trauma_ch35_etiology_and_mechanism_of_condylar_fractures) - *Maxillofacial Trauma*
-233. [Diagnostic Findings and Clinical Features of Condylar Fractures](#trauma_ch35_diagnostic_findings_of_condylar_fractures) - *Maxillofacial Trauma*
-234. [Nonsurgical Management of Condylar Fractures](#trauma_ch35_nonsurgical_management_of_condylar_fractures) - *Maxillofacial Trauma*
-235. [Surgical Correction of Condylar Fractures: Indications, Approaches and Fixation by Wiring or Miniplates](#trauma_ch35_surgical_correction_of_condylar_fractures) - *Maxillofacial Trauma*
-236. [Malunion (Dysarthrosis, Meta-arthrosis) and Pseudoarthrosis of the Mandibular Condyle](#trauma_ch35_malunion_dysarthrosis_meta_arthrosis_pseudoarthrosis) - *Maxillofacial Trauma*
-237. [Preprosthetic Surgery: Definition, Objectives, Ideal Denture Base, Examination and Treatment Planning](#prepros_ch36_definition_objectives_denture_base_examination) - *Preprosthetic Surgery*
-238. [Pathophysiology of Edentulous Bone Loss: Causes, Rate and Patterns of Residual Ridge Resorption](#prepros_ch36_edentulous_bone_loss_resorption_patterns) - *Preprosthetic Surgery*
-239. [Alveolectomy and Alveoloplasty: Simple, Intraseptal (Dean), Obwegeser Modification and Secondary](#prepros_ch36_alveolectomy_and_alveoloplasty) - *Preprosthetic Surgery*
-240. [Unfavorable Undercuts and Exostoses: Genial Tubercle, Mylohyoid Ridge, Palatal and Mandibular Tori](#prepros_ch36_genial_tubercle_mylohyoid_ridge_and_tori) - *Preprosthetic Surgery*
-241. [Maxillary Tuberosity Reduction and Soft Tissue Surgery: Flabby Ridge, Denture Hyperplasia, Epulis Fissurata, Papillary Hyperplasia](#prepros_ch36_tuberosity_reduction_and_soft_tissue_surgery) - *Preprosthetic Surgery*
-242. [Frenectomy: Maxillary Labial and Lingual Frenum (Ankyloglossia), Techniques and Complications](#prepros_ch36_frenectomy_labial_and_lingual) - *Preprosthetic Surgery*
-243. [Ridge Extension: Vestibuloplasty of the Labial and Buccal Vestibule (Submucosal, Pocket Inlay, Kazanjian, Godwin, Clark, Obwegeser)](#prepros_ch36_vestibuloplasty_labial_buccal_techniques) - *Preprosthetic Surgery*
-244. [Lingual Vestibuloplasty (Floor of Mouth Lowering): Trauner, Caldwell and Obwegeser Techniques](#prepros_ch36_lingual_vestibuloplasty_floor_of_mouth_lowering) - *Preprosthetic Surgery*
-245. [Ridge Augmentation: Aims, Materials, Superior and Inferior Border, Interpositional, Onlay, Visor and Pedicled Osteotomy](#prepros_ch36_ridge_augmentation_mandibular_and_maxillary) - *Preprosthetic Surgery*
-246. [Sinus Lift, Augmentation with Orthognathic Surgery and Posterior Maxillary Segmental Osteotomy](#prepros_ch36_sinus_lift_orthognathic_augmentation_pmso) - *Preprosthetic Surgery*
-247. [Distraction Osteogenesis for Preprosthetic Purpose and Piezosurgical Ridge Splitting](#prepros_ch36_distraction_osteogenesis_and_ridge_split) - *Preprosthetic Surgery*
-248. [Mental Nerve Transposition and Repositioning of the Inferior Alveolar Nerve](#prepros_ch36_mental_nerve_and_inferior_alveolar_nerve_repositioning) - *Preprosthetic Surgery*
-249. [Cysts of the Jaws and Soft Tissues: Definition, Classification and Cells of Origin](#cyst_ch37_definition_and_classification_of_cysts) - *Cysts and Tumors*
-250. [Cyst Initiation, Enlargement Theories, Bone Resorption and Regression](#cyst_ch37_initiation_enlargement_bone_resorption_regression) - *Cysts and Tumors*
-251. [Primordial Cyst: Clinical, Radiographic and Histological Features, Recurrence and Bramley's Management](#cyst_ch37_primordial_cyst) - *Cysts and Tumors*
-252. [Dentigerous (Follicular) Cyst: Features, Radiographic Types, Treatment and Prognosis](#cyst_ch37_dentigerous_cyst) - *Cysts and Tumors*
-253. [Lateral Periodontal, Botryoid, Glandular Odontogenic and Gingival Cysts (Adult and Newborn)](#cyst_ch37_lateral_periodontal_botryoid_glandular_gingival_cysts) - *Cysts and Tumors*
-254. [Calcifying Odontogenic Cyst (Gorlin's Cyst): Classification, Ghost Cells and Treatment](#cyst_ch37_calcifying_odontogenic_gorlin_cyst) - *Cysts and Tumors*
-255. [Radicular Cyst, Residual Cyst, Paradental Cyst and Multiple Cysts](#cyst_ch37_radicular_residual_paradental_and_multiple_cysts) - *Cysts and Tumors*
-256. [Nonodontogenic Developmental Cysts: Median Mandibular, Median Palatal, Globulomaxillary, Nasopalatine, Nasolabial and Median Lingual](#cyst_ch37_fissural_nasopalatine_nasolabial_cysts) - *Cysts and Tumors*
-257. [Pseudocysts: Solitary (Traumatic) Bone Cyst and Stafne's Idiopathic Bone Cavity](#cyst_ch37_solitary_bone_cyst_and_stafne_cavity) - *Cysts and Tumors*
-258. [Aneurysmal Bone Cyst: Features, Histology and Treatment Options Including Embolization](#cyst_ch37_aneurysmal_bone_cyst) - *Cysts and Tumors*
-259. [Cysts of the Maxillary Antrum, Mucocele and Ranula](#cyst_ch37_antral_cysts_mucocele_and_ranula) - *Cysts and Tumors*
-260. [Developmental Soft Tissue Cysts: Dermoid, Epidermoid, Branchial, Thyroglossal, Cystic Hygroma, Parasitic and Heterotopic](#cyst_ch37_dermoid_branchial_thyroglossal_hygroma_parasitic) - *Cysts and Tumors*
-261. [Diagnosis of Cysts of the Jaws: Clinical Features, Vitality Tests, Radiography, Aspiration, Biopsy and Assessment](#cyst_ch37_diagnosis_aspiration_biopsy_assessment) - *Cysts and Tumors*
-262. [Marsupialization (Decompression): Principle, Indications, Partsch I, Partsch II (Waldron) and Opening into Nose or Antrum](#cyst_ch37_marsupialization_partsch_and_modifications) - *Cysts and Tumors*
-263. [Enucleation of Cysts: Packing, Primary Closure (Intraoral and Extraoral), Reconstruction, Complications and Follow Up](#cyst_ch37_enucleation_complications_follow_up) - *Cysts and Tumors*
-264. [Benign Jaw Tumors: Definitions and Classifications (Odontogenic and Nonodontogenic)](#cyst_ch38_definitions_classification) - *Cysts and Tumors*
-265. [Clinical Evaluation of a Jaw Lesion: History, Examination, Imaging and Biopsy](#cyst_ch38_evaluation_biopsy) - *Cysts and Tumors*
-266. [Principles of Surgical Management of Jaw Tumors, Resection Terminology and Enucleation](#cyst_ch38_surgical_principles_enucleation) - *Cysts and Tumors*
-267. [Marginal (En Bloc) Resection and Peripheral Osteotomy: Intraoral and Extraoral](#cyst_ch38_marginal_resection_peripheral_osteotomy) - *Cysts and Tumors*
-268. [Segmental Resection of the Mandible: Intraoral and Extraoral Approach, Disarticulation and Midline Resection](#cyst_ch38_segmental_resection_disarticulation) - *Cysts and Tumors*
-269. [Maxillectomy for Jaw Tumors: Weber-Fergusson Access, Bone Cuts, Obturator and Modifications](#cyst_ch38_maxillectomy) - *Cysts and Tumors*
-270. [Reconstruction after Jaw Resection: Need, Timing, Immediate and Delayed](#cyst_ch38_reconstruction_after_resection) - *Cysts and Tumors*
-271. [Ameloblastoma: Definition, Origin, Classification, Clinical and Radiological Features](#cyst_ch38_ameloblastoma_clinical_radiology) - *Cysts and Tumors*
-272. [Ameloblastoma: Histopathology and Variants](#cyst_ch38_ameloblastoma_histology_variants) - *Cysts and Tumors*
-273. [Ameloblastoma: Management, Margins, Maxillary Guidelines and Recurrence](#cyst_ch38_ameloblastoma_management) - *Cysts and Tumors*
-274. [Calcifying Epithelial Odontogenic (Pindborg), Squamous and Clear Cell Odontogenic Tumors](#cyst_ch38_ceot_squamous_clear_cell) - *Cysts and Tumors*
-275. [Ameloblastic Fibroma, Fibro-odontoma, Fibrodentinoma and Adenomatoid Odontogenic Tumor](#cyst_ch38_mixed_tumors_aot) - *Cysts and Tumors*
-276. [Odontoma: Compound and Complex Composite Odontoma](#cyst_ch38_odontoma) - *Cysts and Tumors*
-277. [Odontogenic Fibroma, Odontogenic Myxoma and Benign Cementoblastoma](#cyst_ch38_odontogenic_fibroma_myxoma_cementoblastoma) - *Cysts and Tumors*
-278. [Ossifying Fibroma and Juvenile Aggressive Ossifying Fibroma](#cyst_ch38_ossifying_fibroma) - *Cysts and Tumors*
-279. [Osteoma, Gardner Syndrome, Benign Osteoblastoma and Osteochondroma](#cyst_ch38_osteoma_osteoblastoma_osteochondroma) - *Cysts and Tumors*
-280. [Fibro-osseous Lesions and Fibrous Dysplasia of the Jaws](#cyst_ch38_fibrous_dysplasia) - *Cysts and Tumors*
-281. [Cemento-osseous Dysplasias: Periapical, Focal and Florid](#cyst_ch38_cemento_osseous_dysplasias) - *Cysts and Tumors*
-282. [Giant Cell Lesions of the Jaws: Cherubism and Central Giant Cell Granuloma](#cyst_ch38_cherubism_giant_cell_granuloma) - *Cysts and Tumors*
-283. [Keratocystic Odontogenic Tumor: History, Definition, Etiology, Clinical and Radiological Features](#cyst_ch38_kcot_features) - *Cysts and Tumors*
-284. [KCOT: Histopathology, Malignant Change, Recurrence, Genetics and Aspiration](#cyst_ch38_kcot_histology_recurrence) - *Cysts and Tumors*
-285. [KCOT: Treatment Modalities, Bramley's Plan, Carnoy's Solution and Recurrence Data](#cyst_ch38_kcot_treatment) - *Cysts and Tumors*
-286. [Basal Cell Nevus (Gorlin) Syndrome and Future Trends in KCOT](#cyst_ch38_basal_cell_nevus_syndrome) - *Cysts and Tumors*
-287. [Parotid Gland: Surgical Anatomy, Stensen's Duct and Facial Nerve Relations](#saliv_ch39_parotid_anatomy) - *Salivary Gland Disorders*
-288. [Submandibular, Sublingual and Minor Salivary Glands: Surgical Anatomy](#saliv_ch39_submandibular_sublingual_minor) - *Salivary Gland Disorders*
-289. [Salivary Physiology: Secretomotor Pathways, Composition and Functions of Saliva](#saliv_ch39_physiology_saliva) - *Salivary Gland Disorders*
-290. [Classification of Salivary Gland Diseases, Sialorrhea and Xerostomia](#saliv_ch39_classification_sialorrhea_xerostomia) - *Salivary Gland Disorders*
-291. [Sialolithiasis: Etiopathogenesis, Clinical Features, Investigations and Complications](#saliv_ch39_sialolithiasis) - *Salivary Gland Disorders*
-292. [Management of Sialolithiasis: Transoral Sialolithotomy, Lithotripsy and Sialoendoscopy](#saliv_ch39_stone_management) - *Salivary Gland Disorders*
-293. [Sialadenitis: Mumps, Acute Bacterial and Chronic Bacterial Infection](#saliv_ch39_sialadenitis_mumps_bacterial) - *Salivary Gland Disorders*
-294. [Mucocele and Ranula: Salivary Gland Cysts](#saliv_ch39_mucocele_ranula) - *Salivary Gland Disorders*
-295. [Salivary Gland Tumors: Distribution, Pleomorphic Adenoma and Warthin's Tumor](#saliv_ch39_benign_tumors) - *Salivary Gland Disorders*
-296. [Malignant Salivary Tumors and Necrotizing Sialometaplasia](#saliv_ch39_malignant_sialometaplasia) - *Salivary Gland Disorders*
-297. [Sialadenosis and Sjogren's Syndrome](#saliv_ch39_sialadenosis_sjogren) - *Salivary Gland Disorders*
-298. [Sialography: Indications, Contraindications, Technique and Interpretation](#saliv_ch39_sialography) - *Salivary Gland Disorders*
-299. [Salivary Imaging: Plain Films, Scintigraphy, CT, MRI and Ultrasound](#saliv_ch39_imaging_other) - *Salivary Gland Disorders*
-300. [Clinical Examination, Differential Diagnosis and Sialochemistry of Salivary Swellings](#saliv_ch39_examination_dd_sialochemistry) - *Salivary Gland Disorders*
-301. [Parotidectomy: Indications, Incisions, Facial Nerve Identification and Steps](#saliv_ch39_parotidectomy_facial_nerve) - *Salivary Gland Disorders*
-302. [Submandibular Gland Excision and Complications of Salivary Gland Surgery](#saliv_ch39_submandibular_excision_complications) - *Salivary Gland Disorders*
-303. [Orofacial Clefts: Definition, Incidence, Risk of Recurrence and Etiology](#cleft_ch40_incidence_etiology) - *Orofacial Clefts*
-304. [Embryology of the Face and Palate and the Theories of Cleft Formation](#cleft_ch40_embryology) - *Orofacial Clefts*
-305. [Classification of Cleft Lip and Palate, and Associated Syndromes](#cleft_ch40_classification_syndromes) - *Orofacial Clefts*
-306. [Problems of the Cleft Child: Deformity, Hearing, Teeth, Feeding and Speech](#cleft_ch40_problems_feeding_speech) - *Orofacial Clefts*
-307. [Management Protocol of the Cleft Patient: Team, Timing by Age and by Dentition](#cleft_ch40_management_protocol) - *Orofacial Clefts*
-308. [Presurgical Nasoalveolar Moulding (NAM)](#cleft_ch40_nam) - *Orofacial Clefts*
-309. [Alveolar Bone Grafting and Orthodontics in Cleft Lip and Palate](#cleft_ch40_alveolar_graft_orthodontics) - *Orofacial Clefts*
-310. [Unilateral Cleft Lip Repair: Millard's Rotation Advancement](#cleft_ch40_unilateral_lip_repair) - *Orofacial Clefts*
-311. [Bilateral Cleft Lip Repair and Columellar Lengthening](#cleft_ch40_bilateral_lip_repair) - *Orofacial Clefts*
-312. [Cleft Palate Repair: Functions of the Palate, Techniques and Postoperative Care](#cleft_ch40_palate_repair) - *Orofacial Clefts*
-313. [Maxillary Sinus: Anatomy, Blood and Nerve Supply, Growth, Physiology and Functions](#sinus_ch41_anatomy_physiology) - *Maxillary Sinus*
-314. [Applied Surgical Anatomy of the Maxillary Sinus](#sinus_ch41_applied_anatomy) - *Maxillary Sinus*
-315. [Clinical Examination and Radiology of the Maxillary Sinus](#sinus_ch41_examination_radiology) - *Maxillary Sinus*
-316. [Odontogenic Sinusitis: Etiology, Spread from Apical Abscess, Features and Management](#sinus_ch41_odontogenic_sinusitis) - *Maxillary Sinus*
-317. [Acute Maxillary Sinusitis: Signs, Symptoms, Investigations and Management](#sinus_ch41_acute_sinusitis) - *Maxillary Sinus*
-318. [Chronic Maxillary Sinusitis and Surgical Drainage of the Antrum](#sinus_ch41_chronic_sinusitis) - *Maxillary Sinus*
-319. [Oroantral Communication and Fistula: Definition and Etiology](#sinus_ch41_oaf_definition_etiology) - *Maxillary Sinus*
-320. [Oroantral Communication and Fistula: Symptoms, Signs, Confirmation and Sequelae](#sinus_ch41_oaf_clinical_features) - *Maxillary Sinus*
-321. [Management of Oroantral Communication and Fistula: Timing, Supportive and Temporary Measures](#sinus_ch41_oaf_management) - *Maxillary Sinus*
-322. [Buccal Advancement Flap (Rehrmann) and Intranasal Antrostomy](#sinus_ch41_buccal_flap) - *Maxillary Sinus*
-323. [Palatal Rotation Advancement Flap (Ashley) and Combined Flaps](#sinus_ch41_palatal_flap) - *Maxillary Sinus*
-324. [Caldwell-Luc Operation: Indications, Technique and Aftercare](#sinus_ch41_caldwell_luc) - *Maxillary Sinus*
-325. [Functional Endoscopic Sinus Surgery: History, Indications, Anand and Panje Types and Technique](#sinus_ch41_fess) - *Maxillary Sinus*
-326. [Etiology, Classification and Pathways of Odontogenic Infection: Abscess versus Cellulitis, Acute and Chronic Forms](#inf_ch42_etiology_classification_pathways_abscess_cellulitis) - *Orofacial Infections*
-327. [Microbiology of Odontogenic Infections and Antibiotic Therapy: Indications, Selection and Choice of Drug](#inf_ch42_microbiology_and_antibiotic_therapy_of_odontogenic_infection) - *Orofacial Infections*
-328. [Spread of Orofacial Infection: Routes, Lymph Nodes, Factors, Barriers and Anatomical Considerations](#inf_ch42_spread_of_orofacial_infection_lymph_nodes_barriers) - *Orofacial Infections*
-329. [Evaluation of the Patient with Orofacial Infection: History, Examination, Clinical Features and Imaging](#inf_ch42_evaluation_of_patient_with_orofacial_infection_imaging) - *Orofacial Infections*
-330. [Principles of Management of Acute Extensive Orofacial Infection: Airway, Admission, Drainage, Hilton's Method and Supportive Care](#inf_ch42_principles_of_management_incision_drainage_hiltons_method) - *Orofacial Infections*
-331. [Fascial Spaces of the Head and Neck: Organization of Cervical Fascia, Grodinsky and Holyoke Spaces and Classification of Spaces](#inf_ch42_fascial_spaces_cervical_fascia_classification) - *Orofacial Infections*
-332. [Primary Maxillary Spaces: Upper Lip, Canine Fossa, Palatal, Buccal and Infratemporal Space Infections](#inf_ch42_primary_maxillary_spaces_lip_canine_palatal_buccal_infratemporal) - *Orofacial Infections*
-333. [Primary Mandibular Spaces: Submental, Submandibular and Sublingual Space Infections](#inf_ch42_primary_mandibular_spaces_submental_submandibular_sublingual) - *Orofacial Infections*
-334. [Secondary Fascial Spaces: Temporal, Parotid, Masticatory and Submasseteric Space Infections](#inf_ch42_secondary_spaces_temporal_parotid_masticatory_submasseteric) - *Orofacial Infections*
-335. [Pterygomandibular, Lateral Pharyngeal, Retropharyngeal and Peritonsillar Spaces: Anatomy, Features and Drainage](#inf_ch42_pterygomandibular_lateral_pharyngeal_retropharyngeal_peritonsillar) - *Orofacial Infections*
-336. [Pericoronitis and Pericoronal Abscess: Definition, Etiology, Clinical Features and Spread](#inf_ch42_pericoronitis_pericoronal_abscess) - *Orofacial Infections*
-337. [Ludwig's Angina: Definition, Etiology, Pathology, Microbiology, Clinical Features, Spread and Fate](#inf_ch42_ludwigs_angina_definition_etiology_microbiology_clinical_features) - *Orofacial Infections*
-338. [Ludwig's Angina: Principles of Treatment, Airway Maintenance, Surgical Decompression, Antibiotics and Protocol](#inf_ch42_ludwigs_angina_principles_of_treatment_airway_drainage_antibiotics) - *Orofacial Infections*
-339. [Life-Threatening Complications: Carotid Sheath, Brain Abscess, Meningitis, Mediastinitis and Cavernous Sinus Thrombophlebitis](#inf_ch42_complications_carotid_sheath_brain_abscess_meningitis_mediastinitis_cavernous_sinus) - *Orofacial Infections*
-340. [Osteomyelitis of the Jaws: Definition, Predisposing Factors, Etiology, Pathogenesis, Blood Supply and Microbiology](#inf_ch43_osteomyelitis_definition_predisposing_pathogenesis_microbiology) - *Orofacial Infections*
-341. [Classification and Staging of Osteomyelitis: Hudson, Vibhagool and Cierny Systems](#inf_ch43_classification_and_staging_of_osteomyelitis) - *Orofacial Infections*
-342. [Acute Pyogenic Osteomyelitis: Microbiology, Etiology and Clinical Features](#inf_ch43_acute_pyogenic_osteomyelitis_etiology_clinical_features) - *Orofacial Infections*
-343. [Chronic Osteomyelitis: Clinical Features, Radiographic Findings and Imaging (CT, Radioisotope, PET)](#inf_ch43_chronic_osteomyelitis_radiographic_findings_and_imaging) - *Orofacial Infections*
-344. [Management of Osteomyelitis: Principles, Conservative Treatment, Antibiotic Regimens and Complications](#inf_ch43_diagnosis_conservative_management_antibiotic_regimens_complications) - *Orofacial Infections*
-345. [Hyperbaric Oxygen Therapy in Osteomyelitis and Osteoradionecrosis: Principle, Protocols, Contraindications and Complications](#inf_ch43_hyperbaric_oxygen_therapy_in_osteomyelitis_and_orn) - *Orofacial Infections*
-346. [Surgical Management of Osteomyelitis: Drainage, Debridement, Decortication, Sequestrectomy, Saucerization, Resection and Reconstruction](#inf_ch43_surgical_management_decortication_sequestrectomy_saucerization_resection) - *Orofacial Infections*
-347. [Infantile Osteomyelitis, Garre's Sclerosing Osteomyelitis and Chronic Sclerosing Osteomyelitis](#inf_ch43_infantile_garres_and_chronic_sclerosing_osteomyelitis) - *Orofacial Infections*
-348. [Actinomycotic Osteomyelitis of the Jaws: Definition, Types, Pathogenesis, Clinical Features, Diagnosis and Management](#inf_ch43_actinomycotic_osteomyelitis_of_the_jaws) - *Orofacial Infections*
-349. [Tuberculous Osteomyelitis of the Jaw Bones: Etiopathogenesis, Clinical Presentation and the Ten-Point Protocol](#inf_ch43_tuberculous_osteomyelitis_of_the_jaw_bones) - *Orofacial Infections*
-350. [Osteoradionecrosis of the Facial Bones: Radiation Effects, Definition, Incidence, Etiopathology, Clinical and Radiological Features](#inf_ch43_osteoradionecrosis_radiation_effects_definition_etiopathology_clinical_features) - *Orofacial Infections*
-351. [Osteoradionecrosis: Treatment, Marx Staging Protocol (Flowchart 43.1) and Prevention (Pre- and Postirradiation Dental Care)](#inf_ch43_osteoradionecrosis_treatment_staging_algorithm_and_prevention) - *Orofacial Infections*
-352. [Trigeminal Neuralgia: Definition, History, Etiology and Pathogenesis](#neuro_ch44_etiology) - *Facial Neuropathology*
-353. [Trigeminal Neuralgia: General and Clinical Characteristics](#neuro_ch44_clinical) - *Facial Neuropathology*
-354. [Diagnosis of Trigeminal Neuralgia: Criteria, Algorithm and Diagnostic Blocks](#neuro_ch44_diagnosis) - *Facial Neuropathology*
-355. [Medical Management of Trigeminal Neuralgia](#neuro_ch44_medical) - *Facial Neuropathology*
-356. [Surgical Treatment of Trigeminal Neuralgia: Peripheral Injections, Neurectomy, Cryotherapy and Radiofrequency](#neuro_ch44_peripheral) - *Facial Neuropathology*
-357. [Gasserian Ganglion Procedures: Hartel's Points, Glycerol, Radiofrequency and Balloon Compression](#neuro_ch44_gasserian) - *Facial Neuropathology*
-358. [Intracranial Procedures: Microvascular Decompression, Root Section, Tractotomy and Gamma Knife](#neuro_ch44_intracranial) - *Facial Neuropathology*
-359. [Sensory Disturbances: Terminology, Etiology and Incidence of Trigeminal Nerve Injury](#neuro_ch45_terminology) - *Facial Neuropathology*
-360. [Classification of Nerve Injuries: Seddon and Sunderland](#neuro_ch45_classification) - *Facial Neuropathology*
-361. [Neuritis, Neuropathic Events and Traumatic Neuromas](#neuro_ch45_neuroma) - *Facial Neuropathology*
-362. [Evaluation of Trigeminal Nerve Injury and Clinical Neurosensory Testing](#neuro_ch45_evaluation) - *Facial Neuropathology*
-363. [Management of Nerve Injuries: Microneurosurgery, Grafts and Nerve Guidance](#neuro_ch45_management) - *Facial Neuropathology*
-364. [Facial Nerve: Roots, Course, Branches and Ganglia](#neuro_ch46_anatomy) - *Facial Neuropathology*
-365. [Facial Paralysis: Upper and Lower Motor Neuron Types, Signs and Associated Syndromes](#neuro_ch46_palsy_types) - *Facial Neuropathology*
-366. [Etiology of Facial Paralysis, Iatrogenic Injury and Local Anesthetic Palsy](#neuro_ch46_etiology) - *Facial Neuropathology*
-367. [Evaluation of Facial Nerve Function, House-Brackmann Grading and Prognosis](#neuro_ch46_evaluation) - *Facial Neuropathology*
-368. [Surgical Treatment of Facial Nerve Injury: Repair, Grafting, Reanimation and Masking](#neuro_ch46_surgery) - *Facial Neuropathology*
-369. [Bell's Palsy and Ramsay-Hunt Syndrome](#neuro_ch46_bells) - *Facial Neuropathology*
-370. [Premalignant Lesions and Conditions: Definitions, WHO Classification and Risk](#onc_ch47_classification) - *Premalignancy and Oral Cancer*
-371. [Leukoplakia: Definition, Etiology, Clinical Types and Histopathology](#onc_ch47_leukoplakia) - *Premalignancy and Oral Cancer*
-372. [Management of Leukoplakia: Medical Therapy and Surgical Removal](#onc_ch47_leukoplakia_mx) - *Premalignancy and Oral Cancer*
-373. [Erythroplakia](#onc_ch47_erythroplakia) - *Premalignancy and Oral Cancer*
-374. [Oral Submucous Fibrosis: Etiopathogenesis and Clinical Features](#onc_ch47_osmf) - *Premalignancy and Oral Cancer*
-375. [Oral Submucous Fibrosis: Clinical and Histological Classifications](#onc_ch47_osmf_staging) - *Premalignancy and Oral Cancer*
-376. [Management of Oral Submucous Fibrosis](#onc_ch47_osmf_management) - *Premalignancy and Oral Cancer*
-377. [Oral Lichen Planus, Grinspan's Syndrome and Lichenoid Reaction](#onc_ch47_lichen_planus) - *Premalignancy and Oral Cancer*
-378. [Oral Cancer: Incidence, Anatomical Subsites and Etiology](#onc_ch48_etiology) - *Premalignancy and Oral Cancer*
-379. [Oral Cancer: Routes of Spread, Clinical Features and Biopsy](#onc_ch48_spread) - *Premalignancy and Oral Cancer*
-380. [Imaging, FNAC and TNM Staging of Oral Cancer](#onc_ch48_staging) - *Premalignancy and Oral Cancer*
-381. [Management of Oral Cancer: Principles, Early Stage, Radiotherapy and Brachytherapy](#onc_ch48_early) - *Premalignancy and Oral Cancer*
-382. [Surgical Resection: Margins, Approaches, Mandibulectomy and Composite Resection](#onc_ch48_resection) - *Premalignancy and Oral Cancer*
-383. [Reconstruction After Oral Cancer Surgery](#onc_ch48_reconstruction) - *Premalignancy and Oral Cancer*
-384. [Neck Lymph Nodes: Examination, Levels and Management](#onc_ch48_neck) - *Premalignancy and Oral Cancer*
-385. [Neck Dissection: Classification and Skin Incisions](#onc_ch48_neck_dissection) - *Premalignancy and Oral Cancer*
-386. [Adjuvant Therapy, Survival and the Role of the Dental Practitioner](#onc_ch48_adjuvant) - *Premalignancy and Oral Cancer*
-387. [Dental Implants: History, Definitions and Osseointegration](#impl_ch49_osseointegration) - *Implants*
-388. [Implant Rationale and Classification by Placement and Bone Volume](#impl_ch49_classification) - *Implants*
-389. [Bone Density, Prosthetic Options and Loading Protocols](#impl_ch49_density) - *Implants*
-390. [Implant Materials and Titanium Surfaces](#impl_ch49_materials) - *Implants*
-391. [Advantages of Implants and Parts of an Implant System](#impl_ch49_parts) - *Implants*
-392. [Patient Selection, Contraindications and Clinical Examination](#impl_ch49_selection) - *Implants*
-393. [Radiographic Assessment and Treatment Sequence in Implant Dentistry](#impl_ch49_imaging) - *Implants*
-394. [Armamentarium, Surgical Principles, Thermal Injury and Primary Stability](#impl_ch49_principles) - *Implants*
-395. [Surgical Guides, Preoperative Care, Anesthesia, Incisions and Flap Designs](#impl_ch49_flaps) - *Implants*
-396. [Drilling, Insertion, Postoperative Care, Second Stage and Impressions](#impl_ch49_placement) - *Implants*
-397. [Surgical Complications of Implant Therapy](#impl_ch49_complications) - *Implants*
-398. [Peri-implantitis, Explantation, Prosthetic Complications and Maintenance](#impl_ch49_periimplantitis) - *Implants*
-399. [Hemorrhage: Definition, Types and Steps of Hemostasis](#emerg_ch50_types_hemostasis) - *Medical Emergencies*
-400. [Coagulation Factors and the Coagulation Cascade](#emerg_ch50_coagulation) - *Medical Emergencies*
-401. [Evaluation of the Bleeding Patient and Screening Tests (BT, Platelets, PT, PTT)](#emerg_ch50_evaluation) - *Medical Emergencies*
-402. [Local Hemostasis: Mechanical and Thermal Methods](#emerg_ch50_local_mechanical) - *Medical Emergencies*
-403. [Chemical Local Hemostatics and Systemic Agents (Blood Products)](#emerg_ch50_agents) - *Medical Emergencies*
-404. [Control of Hemorrhage from Major Arteries and Arterial Ligation](#emerg_ch50_arteries) - *Medical Emergencies*
-405. [Hemophilia A and B: Severity, Factor Replacement and Dental Management](#emerg_ch50_hemophilia) - *Medical Emergencies*
-406. [Von Willebrand Disease and Acquired Coagulation Disorders (Vitamin K, Liver)](#emerg_ch50_vwd_acquired) - *Medical Emergencies*
-407. [Management of the Patient on Oral Anticoagulants and Antiplatelet Drugs; INR](#emerg_ch50_anticoagulants) - *Medical Emergencies*
-408. [Shock: Definition, Classification, Hypovolemic Shock and Its Management](#emerg_ch50_shock) - *Medical Emergencies*
-409. [Cardiogenic, Septic and Neurogenic Shock (Vasovagal Syncope)](#emerg_ch50_shock_other) - *Medical Emergencies*
-410. [Medical Emergencies in the Dental Clinic: Definition, Patient at Risk and Preparedness](#emerg_ch51_preparedness) - *Medical Emergencies*
-411. [Emergency Drug Kit: Essential and Optional Drugs with Doses](#emerg_ch51_drug_kit) - *Medical Emergencies*
-412. [Emergency Instruments and Equipment: AED, Oxygen, Airway Devices and Monitors](#emerg_ch51_equipment) - *Medical Emergencies*
-413. [Emergency Drugs I: Adrenaline, Oxygen, Diazepam, Salbutamol, Saline, Atropine, Antihistamine, Nitroglycerin, Hydrocortisone](#emerg_ch51_drugs_first) - *Medical Emergencies*
-414. [Emergency Drugs II: Dextrose, Esmolol, Ephedrine, Glucagon, Naloxone, Flumazenil, Aspirin, Ammonia](#emerg_ch51_drugs_second) - *Medical Emergencies*
-415. [Basic Life Support and the Automatic External Defibrillator in the Dental Clinic](#emerg_ch51_bls) - *Medical Emergencies*
-416. [Vasovagal Syncope and Hyperventilation](#emerg_ch51_syncope) - *Medical Emergencies*
-417. [Asthma and Bronchospasm; Allergic Reaction and Anaphylaxis](#emerg_ch51_asthma_anaphylaxis) - *Medical Emergencies*
-418. [Hypoglycemia and Hyperglycemia in the Dental Clinic](#emerg_ch51_glycemic) - *Medical Emergencies*
-419. [Angina Pectoris and Acute Myocardial Infarction](#emerg_ch51_chest_pain) - *Medical Emergencies*
-420. [Seizures and Drug Overdose Reactions (Lidocaine, Opioid, Benzodiazepine)](#emerg_ch51_seizure_overdose) - *Medical Emergencies*
-421. [Choking, Foreign Body Aspiration and Cricothyrotomy](#emerg_ch51_foreign_body) - *Medical Emergencies*
-422. [Hypotension and Hypertension in the Dental Chair](#emerg_ch51_bp) - *Medical Emergencies*
-423. [Cerebrovascular Accident and Transient Ischemic Attack](#emerg_ch51_stroke) - *Medical Emergencies*
-424. [Cardiac Arrest and CPR: Definition, Pathophysiology, Causes and Diagnosis](#emerg_ch52_arrest) - *Medical Emergencies*
-425. [Basic Life Support: Airway Management and Foreign Body Obstruction](#emerg_ch52_airway) - *Medical Emergencies*
-426. [Basic Life Support: Breathing and Expired Air Resuscitation](#emerg_ch52_breathing) - *Medical Emergencies*
-427. [Basic Life Support: Circulation Check and External Cardiac Compression](#emerg_ch52_compression) - *Medical Emergencies*
-428. [Advanced Cardiac Life Support: Surveys and Drug Therapy](#emerg_ch52_acls) - *Medical Emergencies*
-429. [Other CPR Drugs, Post-Arrest Complications and Outcome of Resuscitation](#emerg_ch52_outcome) - *Medical Emergencies*
-430. [Advances in Imaging: Digital Radiography, CT, MRI, PET and PET/CT](#adv_ch53_imaging) - *Recent Advances*
-431. [3D Surface Imaging, Rapid Prototyping, Stereolithography, Surgical Guides and Custom Implants](#adv_ch53_models_guides) - *Recent Advances*
-432. [Intraoperative Navigation and Robotic Surgery](#adv_ch53_navigation_robotics) - *Recent Advances*
-433. [Minimally Invasive Surgery and Endoscopy in the Maxillofacial Region](#adv_ch53_endoscopy) - *Recent Advances*
-434. [Tissue Engineering and Regeneration: BMP, Stem Cells and Scaffolds](#adv_ch53_tissue_engineering) - *Recent Advances*
-435. [Advances in Local Anesthesia: Articaine, Phentolamine Reversal and Delivery Devices](#adv_ch53_local_anesthesia) - *Recent Advances*
-436. [Advances in TMJ Surgery: Arthroscopy, One Point Arthroscopy and Buccal Pad of Fat](#adv_ch53_tmj) - *Recent Advances*
-437. [Trauma Advances I: IMF Screws, Rapid IMF, Resorbable Plates and SonicWeld](#adv_ch53_fixation_resorbable) - *Recent Advances*
-438. [Trauma Advances II: Self-drilling Screws, Locking, 3D and Condylar Plates, Porous Polyethylene](#adv_ch53_fixation_plates) - *Recent Advances*
-439. [Advances in Topical Hemostatic Agents and Tissue Sealants](#adv_ch53_hemostats) - *Recent Advances*
-440. [Atraumatic Extraction: Luxators, Periotomes, Piezotome, Easy X-TRAC and Physics Forceps](#adv_ch53_atraumatic) - *Recent Advances*
-441. [Ultrasonic and Plasma Tissue Dissection; Hydrogen Peroxide Gas Plasma Sterilization](#adv_ch53_dissection_sterilization) - *Recent Advances*
-442. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+196. [Dentofacial Deformity: Definition, Types and Treatment Options](#orthog_ch25_deformity) - *Orthognathic Surgery*
+197. [Mandibular Prognathism and Retrognathism: Facial and Dental Features](#orthog_ch25_mandible_types) - *Orthognathic Surgery*
+198. [Maxillary Excess and Deficiency: Vertical Maxillary Excess and VMD](#orthog_ch25_maxilla_types) - *Orthognathic Surgery*
+199. [Bimaxillary Protrusion and Nasomaxillary Hypoplasia](#orthog_ch25_combination) - *Orthognathic Surgery*
+200. [Facial Asymmetry: Mandibular Asymmetry and Condylar Hyperplasia](#orthog_ch25_asymmetry) - *Orthognathic Surgery*
+201. [Combined Surgical Orthodontics: Team, Timing and Treatment Planning](#orthog_ch25_planning) - *Orthognathic Surgery*
+202. [Facial Esthetic Analysis: Frontal, Profile, Oral and Model Evaluation](#orthog_ch25_esthetics) - *Orthognathic Surgery*
+203. [Cephalometric Analysis: Landmarks, Prediction Tracing, PA View and NHP](#orthog_ch25_cephalometry) - *Orthognathic Surgery*
+204. [The Quick Ceph 10 Measurement Analysis: Points, Norms and Meaning](#orthog_ch25_quickceph) - *Orthognathic Surgery*
+205. [Case Evaluation and Final Treatment Plan with the 10 Measurements](#orthog_ch25_case) - *Orthognathic Surgery*
+206. [Virtual Surgical Planning and CAD/CAM Splints](#orthog_ch25_vsp) - *Orthognathic Surgery*
+207. [General Care of the Injured Patient and Basic Principles: Priorities, Bleeding Control and Circulation](#trauma_ch29_general_care_principles_abc) - *Maxillofacial Trauma*
+208. [Airway Maintenance in Maxillofacial Trauma: Causes of Obstruction, Nonsurgical Measures and Tracheostomy](#trauma_ch29_airway_maintenance_tracheostomy) - *Maxillofacial Trauma*
+209. [Soft Tissue Injuries of the Face: Wound Management, Types of Wounds, Gunshot Injuries and Supportive Therapy](#trauma_ch29_soft_tissue_injuries_wound_management) - *Maxillofacial Trauma*
+210. [Maxillofacial Skeletal Injuries: Etiology, Preliminary Examination and History Taking](#trauma_ch30_etiology_preliminary_examination_history) - *Maxillofacial Trauma*
+211. [Local Clinical Examination of Maxillofacial Injuries: Extraoral, Intraoral, CSF Leak and Radiological Examination](#trauma_ch30_clinical_examination_radiology) - *Maxillofacial Trauma*
+212. [Fractures of the Jaw Bones: Signs and Symptoms, Principles of Treatment, Reduction (Closed and Open) and Immobilization](#trauma_ch30_fracture_signs_principles_of_treatment) - *Maxillofacial Trauma*
+213. [Intermaxillary Fixation: Dental Wiring Techniques (Essig, Gilmer, Risdon, Ivy, Stout) and Erich Arch Bars](#trauma_ch30_dental_wiring_arch_bars) - *Maxillofacial Trauma*
+214. [Splints for Jaw Fractures: Lateral Compression Splint, Gunning Splint, Peralveolar and Circumferential Wiring, Cast Metal Splint](#trauma_ch30_splints_peralveolar_circumferential_wiring) - *Maxillofacial Trauma*
+215. [Methods of Fixation: External Fixation (Head Cap, Halo), Internal Suspension, Transosseous Wiring, Antral Pack and Balloon](#trauma_ch30_methods_of_fixation_external_internal_suspension) - *Maxillofacial Trauma*
+216. [Bone Plate Osteosynthesis: Compression (AO) Plates, Champy Miniplates, Ideal Osteosynthesis Lines and Complications](#trauma_ch30_bone_plate_osteosynthesis_miniplates) - *Maxillofacial Trauma*
+217. [Applied and Surgical Anatomy of the Middle Third of the Face: Boundaries, Pillars, Nerves, Vessels and Orbit](#trauma_ch31_midface_applied_surgical_anatomy) - *Maxillofacial Trauma*
+218. [Classification of Midfacial Fractures: LeFort, Erich, Rowe and Williams, Marciani Modification and Dentoalveolar Fractures](#trauma_ch31_classification_of_midface_fractures) - *Maxillofacial Trauma*
+219. [LeFort I, II and III Fractures and Midline Separation of the Maxilla: Fracture Lines and Clinical Signs](#trauma_ch31_lefort_fractures_signs) - *Maxillofacial Trauma*
+220. [Fractures of the Zygomatic Complex: Applied Anatomy, Displacement, Classifications (Rowe, Manson, Zing, Ogata) and Signs](#trauma_ch31_zygomatic_complex_fractures) - *Maxillofacial Trauma*
+221. [Diplopia in Midface and Zygomatic Fractures: Types, Causes, Ocular Level, Forced Duction Test and Hess Chart](#trauma_ch31_diplopia_forced_duction_hess) - *Maxillofacial Trauma*
+222. [Enophthalmos, Blindness and Retrobulbar Hemorrhage in Midface Fractures](#trauma_ch31_enophthalmos_blindness_retrobulbar_hemorrhage) - *Maxillofacial Trauma*
+223. [Principles of Treatment of Midfacial Fractures and Methods of Reduction: Manual, Disimpaction Forceps and Elastic Traction](#trauma_ch32_principles_methods_of_reduction_midface) - *Maxillofacial Trauma*
+224. [Conservative and Open Treatment of Midface Fractures: Fixation by LeFort Type, Incisions and Manson's Energy Table](#trauma_ch32_conservative_open_treatment_midface) - *Maxillofacial Trauma*
+225. [Fracture of the Floor of the Orbit (Blow-out Fracture): Mechanism, Diagnosis and Treatment](#trauma_ch32_blowout_orbital_floor_fracture) - *Maxillofacial Trauma*
+226. [Treatment of Zygomatic Complex Fractures: Approaches (Gillies, Keen), Fixation Sites, Orbital Floor and Rim, Coronoid and Malunion](#trauma_ch32_zygomatic_fracture_treatment_approaches) - *Maxillofacial Trauma*
+227. [Fractures of the Nasal Bones: Types, Diagnosis, Closed Reduction (Walsham's and Asche's Forceps), Packing and Splints](#trauma_ch32_nasal_bone_fractures_treatment) - *Maxillofacial Trauma*
+228. [Applied Surgical Anatomy of the Mandible: Structure, Trajectories, Areas of Weakness, Blood Supply and Nerve Supply](#trauma_ch33_applied_anatomy_mandible) - *Maxillofacial Trauma*
+229. [Muscle Action and Displacement of Mandibular Fractures: Symphysis, Canine, Body and Edentulous Mandible](#trauma_ch33_muscle_action_displacement_mandibular_fractures) - *Maxillofacial Trauma*
+230. [Mandibular Fractures: Incidence, Etiology, Kruger's General Classification and Anatomical Classifications](#trauma_ch33_incidence_etiology_kruger_anatomical_classification) - *Maxillofacial Trauma*
+231. [Favorable and Unfavorable Fractures, Kazanjian and Converse Classification, AO (FLOSA) Classification and Grades of Severity](#trauma_ch33_favorability_kazanjian_ao_classification) - *Maxillofacial Trauma*
+232. [Mandibular Fractures in Children: Incidence, Conservative Therapy, Splints and Open Reduction](#trauma_ch34_mandibular_fractures_in_children) - *Maxillofacial Trauma*
+233. [Closed Reduction of Adult Mandibular Fractures and Indications for Open Reduction](#trauma_ch34_closed_reduction_and_open_reduction_indications) - *Maxillofacial Trauma*
+234. [Surgical Approaches to the Mandible: Intraoral Symphysis and Body Approaches and Risdon's Extraoral Incision](#trauma_ch34_surgical_approaches_to_the_mandible) - *Maxillofacial Trauma*
+235. [Transosseous Wiring: Upper Border and Lower Border Techniques and Detached Bone Fragments](#trauma_ch34_transosseous_wiring_upper_and_lower_border) - *Maxillofacial Trauma*
+236. [Teeth in the Line of Fracture: Old and Present Concepts, Management and Absolute Indications for Removal](#trauma_ch34_teeth_in_the_line_of_fracture) - *Maxillofacial Trauma*
+237. [Bone Plating in Mandibular Fractures: Noncompression Miniplate Osteosynthesis, Specifications, Technique and Complications](#trauma_ch34_bone_plating_miniplate_osteosynthesis) - *Maxillofacial Trauma*
+238. [Compression Plates (DCP and Eccentric DCP) and Reconstruction Plates in Mandibular Fractures](#trauma_ch34_compression_and_reconstruction_plates) - *Maxillofacial Trauma*
+239. [Mandibular Fractures with Multiple Facial Fractures and Fractures of the Edentulous Mandible](#trauma_ch34_multiple_facial_fractures_and_edentulous_mandible) - *Maxillofacial Trauma*
+240. [Complications of Mandibular Fracture Management: Early Complications, Malunion, Delayed Union and Nonunion](#trauma_ch34_complications_of_mandibular_fracture_management) - *Maxillofacial Trauma*
+241. [Incidence and Classification of Condylar Fractures: Unilateral or Bilateral, Rowe and Killey, MacLennan and Wassmund](#trauma_ch35_incidence_and_classification_of_condylar_fractures) - *Maxillofacial Trauma*
+242. [Comprehensive and Other Classifications of Condylar Fractures: Lindhal, Thoma, and Spiessel and Schroll](#trauma_ch35_lindhal_thoma_spiessel_classifications) - *Maxillofacial Trauma*
+243. [Etiology and Mechanism of Condylar Fractures](#trauma_ch35_etiology_and_mechanism_of_condylar_fractures) - *Maxillofacial Trauma*
+244. [Diagnostic Findings and Clinical Features of Condylar Fractures](#trauma_ch35_diagnostic_findings_of_condylar_fractures) - *Maxillofacial Trauma*
+245. [Nonsurgical Management of Condylar Fractures](#trauma_ch35_nonsurgical_management_of_condylar_fractures) - *Maxillofacial Trauma*
+246. [Surgical Correction of Condylar Fractures: Indications, Approaches and Fixation by Wiring or Miniplates](#trauma_ch35_surgical_correction_of_condylar_fractures) - *Maxillofacial Trauma*
+247. [Malunion (Dysarthrosis, Meta-arthrosis) and Pseudoarthrosis of the Mandibular Condyle](#trauma_ch35_malunion_dysarthrosis_meta_arthrosis_pseudoarthrosis) - *Maxillofacial Trauma*
+248. [Preprosthetic Surgery: Definition, Objectives, Ideal Denture Base, Examination and Treatment Planning](#prepros_ch36_definition_objectives_denture_base_examination) - *Preprosthetic Surgery*
+249. [Pathophysiology of Edentulous Bone Loss: Causes, Rate and Patterns of Residual Ridge Resorption](#prepros_ch36_edentulous_bone_loss_resorption_patterns) - *Preprosthetic Surgery*
+250. [Alveolectomy and Alveoloplasty: Simple, Intraseptal (Dean), Obwegeser Modification and Secondary](#prepros_ch36_alveolectomy_and_alveoloplasty) - *Preprosthetic Surgery*
+251. [Unfavorable Undercuts and Exostoses: Genial Tubercle, Mylohyoid Ridge, Palatal and Mandibular Tori](#prepros_ch36_genial_tubercle_mylohyoid_ridge_and_tori) - *Preprosthetic Surgery*
+252. [Maxillary Tuberosity Reduction and Soft Tissue Surgery: Flabby Ridge, Denture Hyperplasia, Epulis Fissurata, Papillary Hyperplasia](#prepros_ch36_tuberosity_reduction_and_soft_tissue_surgery) - *Preprosthetic Surgery*
+253. [Frenectomy: Maxillary Labial and Lingual Frenum (Ankyloglossia), Techniques and Complications](#prepros_ch36_frenectomy_labial_and_lingual) - *Preprosthetic Surgery*
+254. [Ridge Extension: Vestibuloplasty of the Labial and Buccal Vestibule (Submucosal, Pocket Inlay, Kazanjian, Godwin, Clark, Obwegeser)](#prepros_ch36_vestibuloplasty_labial_buccal_techniques) - *Preprosthetic Surgery*
+255. [Lingual Vestibuloplasty (Floor of Mouth Lowering): Trauner, Caldwell and Obwegeser Techniques](#prepros_ch36_lingual_vestibuloplasty_floor_of_mouth_lowering) - *Preprosthetic Surgery*
+256. [Ridge Augmentation: Aims, Materials, Superior and Inferior Border, Interpositional, Onlay, Visor and Pedicled Osteotomy](#prepros_ch36_ridge_augmentation_mandibular_and_maxillary) - *Preprosthetic Surgery*
+257. [Sinus Lift, Augmentation with Orthognathic Surgery and Posterior Maxillary Segmental Osteotomy](#prepros_ch36_sinus_lift_orthognathic_augmentation_pmso) - *Preprosthetic Surgery*
+258. [Distraction Osteogenesis for Preprosthetic Purpose and Piezosurgical Ridge Splitting](#prepros_ch36_distraction_osteogenesis_and_ridge_split) - *Preprosthetic Surgery*
+259. [Mental Nerve Transposition and Repositioning of the Inferior Alveolar Nerve](#prepros_ch36_mental_nerve_and_inferior_alveolar_nerve_repositioning) - *Preprosthetic Surgery*
+260. [Cysts of the Jaws and Soft Tissues: Definition, Classification and Cells of Origin](#cyst_ch37_definition_and_classification_of_cysts) - *Cysts and Tumors*
+261. [Cyst Initiation, Enlargement Theories, Bone Resorption and Regression](#cyst_ch37_initiation_enlargement_bone_resorption_regression) - *Cysts and Tumors*
+262. [Primordial Cyst: Clinical, Radiographic and Histological Features, Recurrence and Bramley's Management](#cyst_ch37_primordial_cyst) - *Cysts and Tumors*
+263. [Dentigerous (Follicular) Cyst: Features, Radiographic Types, Treatment and Prognosis](#cyst_ch37_dentigerous_cyst) - *Cysts and Tumors*
+264. [Lateral Periodontal, Botryoid, Glandular Odontogenic and Gingival Cysts (Adult and Newborn)](#cyst_ch37_lateral_periodontal_botryoid_glandular_gingival_cysts) - *Cysts and Tumors*
+265. [Calcifying Odontogenic Cyst (Gorlin's Cyst): Classification, Ghost Cells and Treatment](#cyst_ch37_calcifying_odontogenic_gorlin_cyst) - *Cysts and Tumors*
+266. [Radicular Cyst, Residual Cyst, Paradental Cyst and Multiple Cysts](#cyst_ch37_radicular_residual_paradental_and_multiple_cysts) - *Cysts and Tumors*
+267. [Nonodontogenic Developmental Cysts: Median Mandibular, Median Palatal, Globulomaxillary, Nasopalatine, Nasolabial and Median Lingual](#cyst_ch37_fissural_nasopalatine_nasolabial_cysts) - *Cysts and Tumors*
+268. [Pseudocysts: Solitary (Traumatic) Bone Cyst and Stafne's Idiopathic Bone Cavity](#cyst_ch37_solitary_bone_cyst_and_stafne_cavity) - *Cysts and Tumors*
+269. [Aneurysmal Bone Cyst: Features, Histology and Treatment Options Including Embolization](#cyst_ch37_aneurysmal_bone_cyst) - *Cysts and Tumors*
+270. [Cysts of the Maxillary Antrum, Mucocele and Ranula](#cyst_ch37_antral_cysts_mucocele_and_ranula) - *Cysts and Tumors*
+271. [Developmental Soft Tissue Cysts: Dermoid, Epidermoid, Branchial, Thyroglossal, Cystic Hygroma, Parasitic and Heterotopic](#cyst_ch37_dermoid_branchial_thyroglossal_hygroma_parasitic) - *Cysts and Tumors*
+272. [Diagnosis of Cysts of the Jaws: Clinical Features, Vitality Tests, Radiography, Aspiration, Biopsy and Assessment](#cyst_ch37_diagnosis_aspiration_biopsy_assessment) - *Cysts and Tumors*
+273. [Marsupialization (Decompression): Principle, Indications, Partsch I, Partsch II (Waldron) and Opening into Nose or Antrum](#cyst_ch37_marsupialization_partsch_and_modifications) - *Cysts and Tumors*
+274. [Enucleation of Cysts: Packing, Primary Closure (Intraoral and Extraoral), Reconstruction, Complications and Follow Up](#cyst_ch37_enucleation_complications_follow_up) - *Cysts and Tumors*
+275. [Benign Jaw Tumors: Definitions and Classifications (Odontogenic and Nonodontogenic)](#cyst_ch38_definitions_classification) - *Cysts and Tumors*
+276. [Clinical Evaluation of a Jaw Lesion: History, Examination, Imaging and Biopsy](#cyst_ch38_evaluation_biopsy) - *Cysts and Tumors*
+277. [Principles of Surgical Management of Jaw Tumors, Resection Terminology and Enucleation](#cyst_ch38_surgical_principles_enucleation) - *Cysts and Tumors*
+278. [Marginal (En Bloc) Resection and Peripheral Osteotomy: Intraoral and Extraoral](#cyst_ch38_marginal_resection_peripheral_osteotomy) - *Cysts and Tumors*
+279. [Segmental Resection of the Mandible: Intraoral and Extraoral Approach, Disarticulation and Midline Resection](#cyst_ch38_segmental_resection_disarticulation) - *Cysts and Tumors*
+280. [Maxillectomy for Jaw Tumors: Weber-Fergusson Access, Bone Cuts, Obturator and Modifications](#cyst_ch38_maxillectomy) - *Cysts and Tumors*
+281. [Reconstruction after Jaw Resection: Need, Timing, Immediate and Delayed](#cyst_ch38_reconstruction_after_resection) - *Cysts and Tumors*
+282. [Ameloblastoma: Definition, Origin, Classification, Clinical and Radiological Features](#cyst_ch38_ameloblastoma_clinical_radiology) - *Cysts and Tumors*
+283. [Ameloblastoma: Histopathology and Variants](#cyst_ch38_ameloblastoma_histology_variants) - *Cysts and Tumors*
+284. [Ameloblastoma: Management, Margins, Maxillary Guidelines and Recurrence](#cyst_ch38_ameloblastoma_management) - *Cysts and Tumors*
+285. [Calcifying Epithelial Odontogenic (Pindborg), Squamous and Clear Cell Odontogenic Tumors](#cyst_ch38_ceot_squamous_clear_cell) - *Cysts and Tumors*
+286. [Ameloblastic Fibroma, Fibro-odontoma, Fibrodentinoma and Adenomatoid Odontogenic Tumor](#cyst_ch38_mixed_tumors_aot) - *Cysts and Tumors*
+287. [Odontoma: Compound and Complex Composite Odontoma](#cyst_ch38_odontoma) - *Cysts and Tumors*
+288. [Odontogenic Fibroma, Odontogenic Myxoma and Benign Cementoblastoma](#cyst_ch38_odontogenic_fibroma_myxoma_cementoblastoma) - *Cysts and Tumors*
+289. [Ossifying Fibroma and Juvenile Aggressive Ossifying Fibroma](#cyst_ch38_ossifying_fibroma) - *Cysts and Tumors*
+290. [Osteoma, Gardner Syndrome, Benign Osteoblastoma and Osteochondroma](#cyst_ch38_osteoma_osteoblastoma_osteochondroma) - *Cysts and Tumors*
+291. [Fibro-osseous Lesions and Fibrous Dysplasia of the Jaws](#cyst_ch38_fibrous_dysplasia) - *Cysts and Tumors*
+292. [Cemento-osseous Dysplasias: Periapical, Focal and Florid](#cyst_ch38_cemento_osseous_dysplasias) - *Cysts and Tumors*
+293. [Giant Cell Lesions of the Jaws: Cherubism and Central Giant Cell Granuloma](#cyst_ch38_cherubism_giant_cell_granuloma) - *Cysts and Tumors*
+294. [Keratocystic Odontogenic Tumor: History, Definition, Etiology, Clinical and Radiological Features](#cyst_ch38_kcot_features) - *Cysts and Tumors*
+295. [KCOT: Histopathology, Malignant Change, Recurrence, Genetics and Aspiration](#cyst_ch38_kcot_histology_recurrence) - *Cysts and Tumors*
+296. [KCOT: Treatment Modalities, Bramley's Plan, Carnoy's Solution and Recurrence Data](#cyst_ch38_kcot_treatment) - *Cysts and Tumors*
+297. [Basal Cell Nevus (Gorlin) Syndrome and Future Trends in KCOT](#cyst_ch38_basal_cell_nevus_syndrome) - *Cysts and Tumors*
+298. [Parotid Gland: Surgical Anatomy, Stensen's Duct and Facial Nerve Relations](#saliv_ch39_parotid_anatomy) - *Salivary Gland Disorders*
+299. [Submandibular, Sublingual and Minor Salivary Glands: Surgical Anatomy](#saliv_ch39_submandibular_sublingual_minor) - *Salivary Gland Disorders*
+300. [Salivary Physiology: Secretomotor Pathways, Composition and Functions of Saliva](#saliv_ch39_physiology_saliva) - *Salivary Gland Disorders*
+301. [Classification of Salivary Gland Diseases, Sialorrhea and Xerostomia](#saliv_ch39_classification_sialorrhea_xerostomia) - *Salivary Gland Disorders*
+302. [Sialolithiasis: Etiopathogenesis, Clinical Features, Investigations and Complications](#saliv_ch39_sialolithiasis) - *Salivary Gland Disorders*
+303. [Management of Sialolithiasis: Transoral Sialolithotomy, Lithotripsy and Sialoendoscopy](#saliv_ch39_stone_management) - *Salivary Gland Disorders*
+304. [Sialadenitis: Mumps, Acute Bacterial and Chronic Bacterial Infection](#saliv_ch39_sialadenitis_mumps_bacterial) - *Salivary Gland Disorders*
+305. [Mucocele and Ranula: Salivary Gland Cysts](#saliv_ch39_mucocele_ranula) - *Salivary Gland Disorders*
+306. [Salivary Gland Tumors: Distribution, Pleomorphic Adenoma and Warthin's Tumor](#saliv_ch39_benign_tumors) - *Salivary Gland Disorders*
+307. [Malignant Salivary Tumors and Necrotizing Sialometaplasia](#saliv_ch39_malignant_sialometaplasia) - *Salivary Gland Disorders*
+308. [Sialadenosis and Sjogren's Syndrome](#saliv_ch39_sialadenosis_sjogren) - *Salivary Gland Disorders*
+309. [Sialography: Indications, Contraindications, Technique and Interpretation](#saliv_ch39_sialography) - *Salivary Gland Disorders*
+310. [Salivary Imaging: Plain Films, Scintigraphy, CT, MRI and Ultrasound](#saliv_ch39_imaging_other) - *Salivary Gland Disorders*
+311. [Clinical Examination, Differential Diagnosis and Sialochemistry of Salivary Swellings](#saliv_ch39_examination_dd_sialochemistry) - *Salivary Gland Disorders*
+312. [Parotidectomy: Indications, Incisions, Facial Nerve Identification and Steps](#saliv_ch39_parotidectomy_facial_nerve) - *Salivary Gland Disorders*
+313. [Submandibular Gland Excision and Complications of Salivary Gland Surgery](#saliv_ch39_submandibular_excision_complications) - *Salivary Gland Disorders*
+314. [Orofacial Clefts: Definition, Incidence, Risk of Recurrence and Etiology](#cleft_ch40_incidence_etiology) - *Orofacial Clefts*
+315. [Embryology of the Face and Palate and the Theories of Cleft Formation](#cleft_ch40_embryology) - *Orofacial Clefts*
+316. [Classification of Cleft Lip and Palate, and Associated Syndromes](#cleft_ch40_classification_syndromes) - *Orofacial Clefts*
+317. [Problems of the Cleft Child: Deformity, Hearing, Teeth, Feeding and Speech](#cleft_ch40_problems_feeding_speech) - *Orofacial Clefts*
+318. [Management Protocol of the Cleft Patient: Team, Timing by Age and by Dentition](#cleft_ch40_management_protocol) - *Orofacial Clefts*
+319. [Presurgical Nasoalveolar Moulding (NAM)](#cleft_ch40_nam) - *Orofacial Clefts*
+320. [Alveolar Bone Grafting and Orthodontics in Cleft Lip and Palate](#cleft_ch40_alveolar_graft_orthodontics) - *Orofacial Clefts*
+321. [Unilateral Cleft Lip Repair: Millard's Rotation Advancement](#cleft_ch40_unilateral_lip_repair) - *Orofacial Clefts*
+322. [Bilateral Cleft Lip Repair and Columellar Lengthening](#cleft_ch40_bilateral_lip_repair) - *Orofacial Clefts*
+323. [Cleft Palate Repair: Functions of the Palate, Techniques and Postoperative Care](#cleft_ch40_palate_repair) - *Orofacial Clefts*
+324. [Maxillary Sinus: Anatomy, Blood and Nerve Supply, Growth, Physiology and Functions](#sinus_ch41_anatomy_physiology) - *Maxillary Sinus*
+325. [Applied Surgical Anatomy of the Maxillary Sinus](#sinus_ch41_applied_anatomy) - *Maxillary Sinus*
+326. [Clinical Examination and Radiology of the Maxillary Sinus](#sinus_ch41_examination_radiology) - *Maxillary Sinus*
+327. [Odontogenic Sinusitis: Etiology, Spread from Apical Abscess, Features and Management](#sinus_ch41_odontogenic_sinusitis) - *Maxillary Sinus*
+328. [Acute Maxillary Sinusitis: Signs, Symptoms, Investigations and Management](#sinus_ch41_acute_sinusitis) - *Maxillary Sinus*
+329. [Chronic Maxillary Sinusitis and Surgical Drainage of the Antrum](#sinus_ch41_chronic_sinusitis) - *Maxillary Sinus*
+330. [Oroantral Communication and Fistula: Definition and Etiology](#sinus_ch41_oaf_definition_etiology) - *Maxillary Sinus*
+331. [Oroantral Communication and Fistula: Symptoms, Signs, Confirmation and Sequelae](#sinus_ch41_oaf_clinical_features) - *Maxillary Sinus*
+332. [Management of Oroantral Communication and Fistula: Timing, Supportive and Temporary Measures](#sinus_ch41_oaf_management) - *Maxillary Sinus*
+333. [Buccal Advancement Flap (Rehrmann) and Intranasal Antrostomy](#sinus_ch41_buccal_flap) - *Maxillary Sinus*
+334. [Palatal Rotation Advancement Flap (Ashley) and Combined Flaps](#sinus_ch41_palatal_flap) - *Maxillary Sinus*
+335. [Caldwell-Luc Operation: Indications, Technique and Aftercare](#sinus_ch41_caldwell_luc) - *Maxillary Sinus*
+336. [Functional Endoscopic Sinus Surgery: History, Indications, Anand and Panje Types and Technique](#sinus_ch41_fess) - *Maxillary Sinus*
+337. [Etiology, Classification and Pathways of Odontogenic Infection: Abscess versus Cellulitis, Acute and Chronic Forms](#inf_ch42_etiology_classification_pathways_abscess_cellulitis) - *Orofacial Infections*
+338. [Microbiology of Odontogenic Infections and Antibiotic Therapy: Indications, Selection and Choice of Drug](#inf_ch42_microbiology_and_antibiotic_therapy_of_odontogenic_infection) - *Orofacial Infections*
+339. [Spread of Orofacial Infection: Routes, Lymph Nodes, Factors, Barriers and Anatomical Considerations](#inf_ch42_spread_of_orofacial_infection_lymph_nodes_barriers) - *Orofacial Infections*
+340. [Evaluation of the Patient with Orofacial Infection: History, Examination, Clinical Features and Imaging](#inf_ch42_evaluation_of_patient_with_orofacial_infection_imaging) - *Orofacial Infections*
+341. [Principles of Management of Acute Extensive Orofacial Infection: Airway, Admission, Drainage, Hilton's Method and Supportive Care](#inf_ch42_principles_of_management_incision_drainage_hiltons_method) - *Orofacial Infections*
+342. [Fascial Spaces of the Head and Neck: Organization of Cervical Fascia, Grodinsky and Holyoke Spaces and Classification of Spaces](#inf_ch42_fascial_spaces_cervical_fascia_classification) - *Orofacial Infections*
+343. [Primary Maxillary Spaces: Upper Lip, Canine Fossa, Palatal, Buccal and Infratemporal Space Infections](#inf_ch42_primary_maxillary_spaces_lip_canine_palatal_buccal_infratemporal) - *Orofacial Infections*
+344. [Primary Mandibular Spaces: Submental, Submandibular and Sublingual Space Infections](#inf_ch42_primary_mandibular_spaces_submental_submandibular_sublingual) - *Orofacial Infections*
+345. [Secondary Fascial Spaces: Temporal, Parotid, Masticatory and Submasseteric Space Infections](#inf_ch42_secondary_spaces_temporal_parotid_masticatory_submasseteric) - *Orofacial Infections*
+346. [Pterygomandibular, Lateral Pharyngeal, Retropharyngeal and Peritonsillar Spaces: Anatomy, Features and Drainage](#inf_ch42_pterygomandibular_lateral_pharyngeal_retropharyngeal_peritonsillar) - *Orofacial Infections*
+347. [Pericoronitis and Pericoronal Abscess: Definition, Etiology, Clinical Features and Spread](#inf_ch42_pericoronitis_pericoronal_abscess) - *Orofacial Infections*
+348. [Ludwig's Angina: Definition, Etiology, Pathology, Microbiology, Clinical Features, Spread and Fate](#inf_ch42_ludwigs_angina_definition_etiology_microbiology_clinical_features) - *Orofacial Infections*
+349. [Ludwig's Angina: Principles of Treatment, Airway Maintenance, Surgical Decompression, Antibiotics and Protocol](#inf_ch42_ludwigs_angina_principles_of_treatment_airway_drainage_antibiotics) - *Orofacial Infections*
+350. [Life-Threatening Complications: Carotid Sheath, Brain Abscess, Meningitis, Mediastinitis and Cavernous Sinus Thrombophlebitis](#inf_ch42_complications_carotid_sheath_brain_abscess_meningitis_mediastinitis_cavernous_sinus) - *Orofacial Infections*
+351. [Osteomyelitis of the Jaws: Definition, Predisposing Factors, Etiology, Pathogenesis, Blood Supply and Microbiology](#inf_ch43_osteomyelitis_definition_predisposing_pathogenesis_microbiology) - *Orofacial Infections*
+352. [Classification and Staging of Osteomyelitis: Hudson, Vibhagool and Cierny Systems](#inf_ch43_classification_and_staging_of_osteomyelitis) - *Orofacial Infections*
+353. [Acute Pyogenic Osteomyelitis: Microbiology, Etiology and Clinical Features](#inf_ch43_acute_pyogenic_osteomyelitis_etiology_clinical_features) - *Orofacial Infections*
+354. [Chronic Osteomyelitis: Clinical Features, Radiographic Findings and Imaging (CT, Radioisotope, PET)](#inf_ch43_chronic_osteomyelitis_radiographic_findings_and_imaging) - *Orofacial Infections*
+355. [Management of Osteomyelitis: Principles, Conservative Treatment, Antibiotic Regimens and Complications](#inf_ch43_diagnosis_conservative_management_antibiotic_regimens_complications) - *Orofacial Infections*
+356. [Hyperbaric Oxygen Therapy in Osteomyelitis and Osteoradionecrosis: Principle, Protocols, Contraindications and Complications](#inf_ch43_hyperbaric_oxygen_therapy_in_osteomyelitis_and_orn) - *Orofacial Infections*
+357. [Surgical Management of Osteomyelitis: Drainage, Debridement, Decortication, Sequestrectomy, Saucerization, Resection and Reconstruction](#inf_ch43_surgical_management_decortication_sequestrectomy_saucerization_resection) - *Orofacial Infections*
+358. [Infantile Osteomyelitis, Garre's Sclerosing Osteomyelitis and Chronic Sclerosing Osteomyelitis](#inf_ch43_infantile_garres_and_chronic_sclerosing_osteomyelitis) - *Orofacial Infections*
+359. [Actinomycotic Osteomyelitis of the Jaws: Definition, Types, Pathogenesis, Clinical Features, Diagnosis and Management](#inf_ch43_actinomycotic_osteomyelitis_of_the_jaws) - *Orofacial Infections*
+360. [Tuberculous Osteomyelitis of the Jaw Bones: Etiopathogenesis, Clinical Presentation and the Ten-Point Protocol](#inf_ch43_tuberculous_osteomyelitis_of_the_jaw_bones) - *Orofacial Infections*
+361. [Osteoradionecrosis of the Facial Bones: Radiation Effects, Definition, Incidence, Etiopathology, Clinical and Radiological Features](#inf_ch43_osteoradionecrosis_radiation_effects_definition_etiopathology_clinical_features) - *Orofacial Infections*
+362. [Osteoradionecrosis: Treatment, Marx Staging Protocol (Flowchart 43.1) and Prevention (Pre- and Postirradiation Dental Care)](#inf_ch43_osteoradionecrosis_treatment_staging_algorithm_and_prevention) - *Orofacial Infections*
+363. [Trigeminal Neuralgia: Definition, History, Etiology and Pathogenesis](#neuro_ch44_etiology) - *Facial Neuropathology*
+364. [Trigeminal Neuralgia: General and Clinical Characteristics](#neuro_ch44_clinical) - *Facial Neuropathology*
+365. [Diagnosis of Trigeminal Neuralgia: Criteria, Algorithm and Diagnostic Blocks](#neuro_ch44_diagnosis) - *Facial Neuropathology*
+366. [Medical Management of Trigeminal Neuralgia](#neuro_ch44_medical) - *Facial Neuropathology*
+367. [Surgical Treatment of Trigeminal Neuralgia: Peripheral Injections, Neurectomy, Cryotherapy and Radiofrequency](#neuro_ch44_peripheral) - *Facial Neuropathology*
+368. [Gasserian Ganglion Procedures: Hartel's Points, Glycerol, Radiofrequency and Balloon Compression](#neuro_ch44_gasserian) - *Facial Neuropathology*
+369. [Intracranial Procedures: Microvascular Decompression, Root Section, Tractotomy and Gamma Knife](#neuro_ch44_intracranial) - *Facial Neuropathology*
+370. [Sensory Disturbances: Terminology, Etiology and Incidence of Trigeminal Nerve Injury](#neuro_ch45_terminology) - *Facial Neuropathology*
+371. [Classification of Nerve Injuries: Seddon and Sunderland](#neuro_ch45_classification) - *Facial Neuropathology*
+372. [Neuritis, Neuropathic Events and Traumatic Neuromas](#neuro_ch45_neuroma) - *Facial Neuropathology*
+373. [Evaluation of Trigeminal Nerve Injury and Clinical Neurosensory Testing](#neuro_ch45_evaluation) - *Facial Neuropathology*
+374. [Management of Nerve Injuries: Microneurosurgery, Grafts and Nerve Guidance](#neuro_ch45_management) - *Facial Neuropathology*
+375. [Facial Nerve: Roots, Course, Branches and Ganglia](#neuro_ch46_anatomy) - *Facial Neuropathology*
+376. [Facial Paralysis: Upper and Lower Motor Neuron Types, Signs and Associated Syndromes](#neuro_ch46_palsy_types) - *Facial Neuropathology*
+377. [Etiology of Facial Paralysis, Iatrogenic Injury and Local Anesthetic Palsy](#neuro_ch46_etiology) - *Facial Neuropathology*
+378. [Evaluation of Facial Nerve Function, House-Brackmann Grading and Prognosis](#neuro_ch46_evaluation) - *Facial Neuropathology*
+379. [Surgical Treatment of Facial Nerve Injury: Repair, Grafting, Reanimation and Masking](#neuro_ch46_surgery) - *Facial Neuropathology*
+380. [Bell's Palsy and Ramsay-Hunt Syndrome](#neuro_ch46_bells) - *Facial Neuropathology*
+381. [Premalignant Lesions and Conditions: Definitions, WHO Classification and Risk](#onc_ch47_classification) - *Premalignancy and Oral Cancer*
+382. [Leukoplakia: Definition, Etiology, Clinical Types and Histopathology](#onc_ch47_leukoplakia) - *Premalignancy and Oral Cancer*
+383. [Management of Leukoplakia: Medical Therapy and Surgical Removal](#onc_ch47_leukoplakia_mx) - *Premalignancy and Oral Cancer*
+384. [Erythroplakia](#onc_ch47_erythroplakia) - *Premalignancy and Oral Cancer*
+385. [Oral Submucous Fibrosis: Etiopathogenesis and Clinical Features](#onc_ch47_osmf) - *Premalignancy and Oral Cancer*
+386. [Oral Submucous Fibrosis: Clinical and Histological Classifications](#onc_ch47_osmf_staging) - *Premalignancy and Oral Cancer*
+387. [Management of Oral Submucous Fibrosis](#onc_ch47_osmf_management) - *Premalignancy and Oral Cancer*
+388. [Oral Lichen Planus, Grinspan's Syndrome and Lichenoid Reaction](#onc_ch47_lichen_planus) - *Premalignancy and Oral Cancer*
+389. [Oral Cancer: Incidence, Anatomical Subsites and Etiology](#onc_ch48_etiology) - *Premalignancy and Oral Cancer*
+390. [Oral Cancer: Routes of Spread, Clinical Features and Biopsy](#onc_ch48_spread) - *Premalignancy and Oral Cancer*
+391. [Imaging, FNAC and TNM Staging of Oral Cancer](#onc_ch48_staging) - *Premalignancy and Oral Cancer*
+392. [Management of Oral Cancer: Principles, Early Stage, Radiotherapy and Brachytherapy](#onc_ch48_early) - *Premalignancy and Oral Cancer*
+393. [Surgical Resection: Margins, Approaches, Mandibulectomy and Composite Resection](#onc_ch48_resection) - *Premalignancy and Oral Cancer*
+394. [Reconstruction After Oral Cancer Surgery](#onc_ch48_reconstruction) - *Premalignancy and Oral Cancer*
+395. [Neck Lymph Nodes: Examination, Levels and Management](#onc_ch48_neck) - *Premalignancy and Oral Cancer*
+396. [Neck Dissection: Classification and Skin Incisions](#onc_ch48_neck_dissection) - *Premalignancy and Oral Cancer*
+397. [Adjuvant Therapy, Survival and the Role of the Dental Practitioner](#onc_ch48_adjuvant) - *Premalignancy and Oral Cancer*
+398. [Dental Implants: History, Definitions and Osseointegration](#impl_ch49_osseointegration) - *Implants*
+399. [Implant Rationale and Classification by Placement and Bone Volume](#impl_ch49_classification) - *Implants*
+400. [Bone Density, Prosthetic Options and Loading Protocols](#impl_ch49_density) - *Implants*
+401. [Implant Materials and Titanium Surfaces](#impl_ch49_materials) - *Implants*
+402. [Advantages of Implants and Parts of an Implant System](#impl_ch49_parts) - *Implants*
+403. [Patient Selection, Contraindications and Clinical Examination](#impl_ch49_selection) - *Implants*
+404. [Radiographic Assessment and Treatment Sequence in Implant Dentistry](#impl_ch49_imaging) - *Implants*
+405. [Armamentarium, Surgical Principles, Thermal Injury and Primary Stability](#impl_ch49_principles) - *Implants*
+406. [Surgical Guides, Preoperative Care, Anesthesia, Incisions and Flap Designs](#impl_ch49_flaps) - *Implants*
+407. [Drilling, Insertion, Postoperative Care, Second Stage and Impressions](#impl_ch49_placement) - *Implants*
+408. [Surgical Complications of Implant Therapy](#impl_ch49_complications) - *Implants*
+409. [Peri-implantitis, Explantation, Prosthetic Complications and Maintenance](#impl_ch49_periimplantitis) - *Implants*
+410. [Hemorrhage: Definition, Types and Steps of Hemostasis](#emerg_ch50_types_hemostasis) - *Medical Emergencies*
+411. [Coagulation Factors and the Coagulation Cascade](#emerg_ch50_coagulation) - *Medical Emergencies*
+412. [Evaluation of the Bleeding Patient and Screening Tests (BT, Platelets, PT, PTT)](#emerg_ch50_evaluation) - *Medical Emergencies*
+413. [Local Hemostasis: Mechanical and Thermal Methods](#emerg_ch50_local_mechanical) - *Medical Emergencies*
+414. [Chemical Local Hemostatics and Systemic Agents (Blood Products)](#emerg_ch50_agents) - *Medical Emergencies*
+415. [Control of Hemorrhage from Major Arteries and Arterial Ligation](#emerg_ch50_arteries) - *Medical Emergencies*
+416. [Hemophilia A and B: Severity, Factor Replacement and Dental Management](#emerg_ch50_hemophilia) - *Medical Emergencies*
+417. [Von Willebrand Disease and Acquired Coagulation Disorders (Vitamin K, Liver)](#emerg_ch50_vwd_acquired) - *Medical Emergencies*
+418. [Management of the Patient on Oral Anticoagulants and Antiplatelet Drugs; INR](#emerg_ch50_anticoagulants) - *Medical Emergencies*
+419. [Shock: Definition, Classification, Hypovolemic Shock and Its Management](#emerg_ch50_shock) - *Medical Emergencies*
+420. [Cardiogenic, Septic and Neurogenic Shock (Vasovagal Syncope)](#emerg_ch50_shock_other) - *Medical Emergencies*
+421. [Medical Emergencies in the Dental Clinic: Definition, Patient at Risk and Preparedness](#emerg_ch51_preparedness) - *Medical Emergencies*
+422. [Emergency Drug Kit: Essential and Optional Drugs with Doses](#emerg_ch51_drug_kit) - *Medical Emergencies*
+423. [Emergency Instruments and Equipment: AED, Oxygen, Airway Devices and Monitors](#emerg_ch51_equipment) - *Medical Emergencies*
+424. [Emergency Drugs I: Adrenaline, Oxygen, Diazepam, Salbutamol, Saline, Atropine, Antihistamine, Nitroglycerin, Hydrocortisone](#emerg_ch51_drugs_first) - *Medical Emergencies*
+425. [Emergency Drugs II: Dextrose, Esmolol, Ephedrine, Glucagon, Naloxone, Flumazenil, Aspirin, Ammonia](#emerg_ch51_drugs_second) - *Medical Emergencies*
+426. [Basic Life Support and the Automatic External Defibrillator in the Dental Clinic](#emerg_ch51_bls) - *Medical Emergencies*
+427. [Vasovagal Syncope and Hyperventilation](#emerg_ch51_syncope) - *Medical Emergencies*
+428. [Asthma and Bronchospasm; Allergic Reaction and Anaphylaxis](#emerg_ch51_asthma_anaphylaxis) - *Medical Emergencies*
+429. [Hypoglycemia and Hyperglycemia in the Dental Clinic](#emerg_ch51_glycemic) - *Medical Emergencies*
+430. [Angina Pectoris and Acute Myocardial Infarction](#emerg_ch51_chest_pain) - *Medical Emergencies*
+431. [Seizures and Drug Overdose Reactions (Lidocaine, Opioid, Benzodiazepine)](#emerg_ch51_seizure_overdose) - *Medical Emergencies*
+432. [Choking, Foreign Body Aspiration and Cricothyrotomy](#emerg_ch51_foreign_body) - *Medical Emergencies*
+433. [Hypotension and Hypertension in the Dental Chair](#emerg_ch51_bp) - *Medical Emergencies*
+434. [Cerebrovascular Accident and Transient Ischemic Attack](#emerg_ch51_stroke) - *Medical Emergencies*
+435. [Cardiac Arrest and CPR: Definition, Pathophysiology, Causes and Diagnosis](#emerg_ch52_arrest) - *Medical Emergencies*
+436. [Basic Life Support: Airway Management and Foreign Body Obstruction](#emerg_ch52_airway) - *Medical Emergencies*
+437. [Basic Life Support: Breathing and Expired Air Resuscitation](#emerg_ch52_breathing) - *Medical Emergencies*
+438. [Basic Life Support: Circulation Check and External Cardiac Compression](#emerg_ch52_compression) - *Medical Emergencies*
+439. [Advanced Cardiac Life Support: Surveys and Drug Therapy](#emerg_ch52_acls) - *Medical Emergencies*
+440. [Other CPR Drugs, Post-Arrest Complications and Outcome of Resuscitation](#emerg_ch52_outcome) - *Medical Emergencies*
+441. [Advances in Imaging: Digital Radiography, CT, MRI, PET and PET/CT](#adv_ch53_imaging) - *Recent Advances*
+442. [3D Surface Imaging, Rapid Prototyping, Stereolithography, Surgical Guides and Custom Implants](#adv_ch53_models_guides) - *Recent Advances*
+443. [Intraoperative Navigation and Robotic Surgery](#adv_ch53_navigation_robotics) - *Recent Advances*
+444. [Minimally Invasive Surgery and Endoscopy in the Maxillofacial Region](#adv_ch53_endoscopy) - *Recent Advances*
+445. [Tissue Engineering and Regeneration: BMP, Stem Cells and Scaffolds](#adv_ch53_tissue_engineering) - *Recent Advances*
+446. [Advances in Local Anesthesia: Articaine, Phentolamine Reversal and Delivery Devices](#adv_ch53_local_anesthesia) - *Recent Advances*
+447. [Advances in TMJ Surgery: Arthroscopy, One Point Arthroscopy and Buccal Pad of Fat](#adv_ch53_tmj) - *Recent Advances*
+448. [Trauma Advances I: IMF Screws, Rapid IMF, Resorbable Plates and SonicWeld](#adv_ch53_fixation_resorbable) - *Recent Advances*
+449. [Trauma Advances II: Self-drilling Screws, Locking, 3D and Condylar Plates, Porous Polyethylene](#adv_ch53_fixation_plates) - *Recent Advances*
+450. [Advances in Topical Hemostatic Agents and Tissue Sealants](#adv_ch53_hemostats) - *Recent Advances*
+451. [Atraumatic Extraction: Luxators, Periotomes, Piezotome, Easy X-TRAC and Physics Forceps](#adv_ch53_atraumatic) - *Recent Advances*
+452. [Ultrasonic and Plasma Tissue Dissection; Hydrogen Peroxide Gas Plasma Sterilization](#adv_ch53_dissection_sterilization) - *Recent Advances*
+453. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -28473,6 +28484,1539 @@ Draw in exam: side view of the ear with the canthus-tragus line and the two punc
 - Who introduced surgery for dysfunction? (Answer: Humphrey, 1956 (p412).)
 - Complications of condylectomy? (Answer: Open bite, malocclusion, deviation (p413).)
 - Problem with alloplastic disk replacement? (Answer: Fragmentation with foreign body giant cell reaction (p413).)
+
+
+---
+
+<a id='orthog_ch25_deformity'></a>
+## Dentofacial Deformity: Definition, Types and Treatment Options
+**Category:** Orthognathic Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- Dentofacial deformity: deviation from normal facial proportions and dental relationships severe enough to bring about esthetic, functional and psychological problems (OMS Reference, p417).
+- They affect 20% of the population; 5% have major severe skeletal deformities (p417).
+- Study them in all three planes of space: anteroposterior, vertical and transverse (p417-p418).
+- Three options: growth modification, orthodontic camouflage and orthognathic surgery (p425).
+- Orthognathic surgery corrects a severe skeletal discrepancy after growth has ceased (p425).
+
+> [!TIP]
+> **Clinical Pearl:** Mild deformities can be treated by orthodontic tooth movement alone; severe skeletal deformities need growth modification, camouflage or surgery according to growth and severity.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Define dentofacial deformity. Classify skeletal dentofacial deformities and discuss the treatment options.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Treatment options for dentofacial deformity.
+2. **[Predicted]** Orthodontic camouflage.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Define dentofacial deformity.
+2. **[Predicted]** What proportion of the population is affected?
+3. **[Predicted]** Name the problems caused by severe deformities.
+
+
+#### 2. Definition and Epidemiology
+
+(`OMS Reference` [p417])
+
+**Dentofacial deformity**, word for word: "the deviation from normal facial proportions and dental relationships that are severe enough to bring about esthetic and functional as well as psychological problems".
+
+- Variations in facial proportions within normal limits make a face interesting; the harmony and symmetry of each segment contribute to total beauty.
+- Deviation from normal facial development brings an unpleasant appearance with disturbance of **esthetics and function**.
+- They may be part of a **syndrome**, associated with **cleft lip and palate**, or an **isolated** problem.
+- They can cause severe psychological problems.
+- A study by the National Research Council of USA: dentofacial deformities affect **20%** of the population, of which **5%** have major severe skeletal deformities.
+- Consider them in all **three planes of space**: anteroposterior, vertical and transverse.
+
+
+#### 3. Classification of Skeletal Deformities
+
+(`OMS Reference` [p418, p421])
+
+Severe skeletal dentofacial deformities are broadly grouped as follows (Tables 25.1 to 25.8):
+
+| Jaw or group | Excess | Deficiency |
+|---|---|---|
+| Mandible | Mandibular prognathism | Mandibular retrognathism |
+| Maxilla | Vertical maxillary excess (VME) | Vertical maxillary deficiency (VMD) |
+
+**Combination deformities**
+
+- Bimaxillary protrusion.
+- Nasomaxillary hypoplasia associated with prognathic mandible.
+- Nasomaxillary hypoplasia associated with cleft lip and palate.
+
+**Facial asymmetry**
+
+- Asymmetric prognathism of the mandible.
+- Unilateral condylar hyperplasia.
+- Hemifacial hypertrophy (rare).
+
+
+#### 4. Associated Problems
+
+(`OMS Reference` [p425])
+
+Severe skeletal dentofacial deformities bring:
+
+1. Esthetic problems.
+2. Functional problems.
+3. Psychological problems (tarnishing of self-image).
+4. Impairment of mastication.
+5. Impact on digestion and general health.
+6. Associated speech problems.
+7. Difficulty in maintaining oral hygiene.
+8. Susceptibility to caries and periodontal problems.
+9. Possible TM joint pain dysfunction.
+
+
+#### 5. Growth Modification
+
+(`OMS Reference` [p425])
+
+Mild dentofacial deformities can be treated with **orthodontic tooth movement alone**. For severe skeletal deformity there are three broad options: growth modification, orthodontic camouflage and orthognathic surgery.
+
+**Growth modification (dentofacial orthopedics)** is useful in **children** who still have growth potential; modification of growth can be achieved in some of them.
+
+- **High pull headgear** to a complete or partial maxillary fixed appliance.
+- **Myofunctional appliances**, used for **14 to 16 hours a day**.
+
+**Limitations:** only a few millimetres of change; myofunctional appliances must be worn for a long time and the result fails if the patient is not cooperative.
+
+
+#### 6. Orthodontic Camouflage
+
+(`OMS Reference` [p425])
+
+A biologically acceptable **dental compensation** built in to mask the skeletal malocclusion by orthodontic treatment, in **borderline** skeletal deformities.
+
+**Carry it out if:**
+
+- the orthodontist can achieve biologically acceptable dental compensations with the desired soft tissue results;
+- the patient is willing to cooperate with the modality and tolerate prolonged treatment;
+- a growth potential study is done: poor quantity, direction or timing of orthodontic treatment can bring disastrous results.
+
+Undertake it only after careful patient selection and examination for final facial esthetics and occlusal stability. A satisfactory occlusion bought at the expense of undesirable facial esthetics is of little value and **should not be attempted**.
+
+
+#### 7. Orthognathic Surgery
+
+(`OMS Reference` [p425])
+
+"Orthognathic surgery includes surgical repositioning of the jaw and/or dentoalveolar segments." It is used to correct a **severe skeletal discrepancy after growth has ceased**.
+
+"Orthognathic surgery is the art and science of diagnosis, treatment planning and execution of treatment by combining orthodontics and oral and maxillofacial surgery to correct musculoskeletal, dento-osseous, and soft tissue deformities of the jaws and associated structures."
+
+- In severe deformities **orthodontics alone** may compromise esthetics and stability.
+- **Surgery alone** may compromise function and stability.
+- **Objective:** best function, best esthetics and best stability, so enhancing personality, lifestyle and self-esteem.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a three branch chart of severe skeletal deformity: growth modification, orthodontic camouflage and orthognathic surgery, with the patient suited to each. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Three treatment options
+
+| Feature | Growth modification | Orthodontic camouflage | Orthognathic surgery |
+| --- | --- | --- | --- |
+| Patient | Child with growth left | Borderline skeletal deformity | Severe discrepancy, growth ceased |
+| Means | Headgear, myofunctional appliance | Dental compensation | Repositioning jaws or segments |
+| Limit | Few millimetres, needs cooperation | Must not cost facial esthetics | Needs combined team |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a three branch chart of severe skeletal deformity: growth modification, orthodontic camouflage and orthognathic surgery, with the patient suited to each.
+
+
+### High-Yield Viva Voce Pearls
+- Define dentofacial deformity. (Answer: Deviation from normal facial proportions and dental relationships severe enough to cause esthetic, functional and psychological problems)
+- How common are dentofacial deformities? (Answer: 20% of the population)
+- How many have major severe skeletal deformity? (Answer: 5%)
+- In how many planes are they studied? (Answer: Three: anteroposterior, vertical and transverse)
+- What are the two mandibular deformities? (Answer: Prognathism and retrognathism)
+- What does VME stand for? (Answer: Vertical maxillary excess)
+- Name a combination deformity. (Answer: Bimaxillary protrusion or nasomaxillary hypoplasia with prognathic mandible)
+- What are the three treatment options? (Answer: Growth modification, orthodontic camouflage, orthognathic surgery)
+- How long are myofunctional appliances worn daily? (Answer: 14 to 16 hours)
+- Which headgear is used for growth modification? (Answer: High pull headgear)
+- When is camouflage used? (Answer: Borderline skeletal deformities)
+- When is orthognathic surgery done? (Answer: After growth has ceased, for severe skeletal discrepancy)
+- What happens with surgery alone? (Answer: Function and stability may be compromised)
+
+
+---
+
+<a id='orthog_ch25_mandible_types'></a>
+## Mandibular Prognathism and Retrognathism: Facial and Dental Features
+**Category:** Orthognathic Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Prognathism: prominent chin, concave profile, class III molars, reverse overjet (OMS Reference, p418).
+- Retrognathism: convex profile, weak chin, class II molars, increased overjet (p418).
+- Gonial angle is obtuse in excess and acute in deficiency (p418).
+- Bird face deformity is the extreme form of mandibular deficiency (p418).
+- Lingually inclined lower and protrusive upper incisors in prognathism are nature's dental compensation (p418).
+
+> [!TIP]
+> **Clinical Pearl:** Read the profile first: concave points to mandibular excess (or maxillary deficiency), convex to mandibular deficiency.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the facial and dental features of mandibular excess and mandibular deficiency.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Mandibular prognathism.
+2. **[Predicted]** Mandibular retrognathism (micrognathism).
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What is bird face deformity?
+2. **[Predicted]** Gonial angle in prognathism?
+3. **[Predicted]** Dental compensation in class III?
+
+
+#### 2. Mandibular Excess (Prognathism)
+
+(`OMS Reference` [p418], Table 25.1)
+
+**Facial features**
+
+1. Prominent chin is the dominant feature (prominent lower third of the face).
+2. A concave profile.
+3. Severe cases show lip incompetence.
+4. Steep mandibular plane which may be parallel to a high palatal plane (angle over 35 degrees; normal 25 degrees).
+5. Obtuse gonial angle.
+6. Middle third of the face appears relatively deficient.
+7. Labiomental fold may be diminished or absent.
+8. Nasolabial angle may be acute.
+9. Anterior facial height may be increased.
+
+**Dental features**
+
+1. Angle's class III molar malocclusion.
+2. Reverse horizontal overjet in the incisor area.
+3. Posterior cross bite.
+4. Mandibular anterior teeth may be inclined lingually (nature's dental compensation) or upright.
+5. Maxillary teeth may be protrusive (nature's dental compensation).
+6. An anterior open bite may be seen.
+
+
+#### 3. Mandibular Deficiency (Retrognathism, Micrognathism)
+
+(`OMS Reference` [p418], Table 25.2)
+
+**Facial features**
+
+1. A convex profile.
+2. Retruded "weak" chin; "bird face deformity" in extreme severe cases.
+3. Short upper lip, curled and protrusive at rest.
+4. An everted lower lip, curled under the protrusive upper incisors, with a deep mentolabial fold.
+5. Acute gonial angle.
+6. Lip strain evident if closure of the mouth is attempted.
+
+**Dental features**
+
+1. Angle's class II molar malocclusion.
+2. Increased overjet.
+3. Accentuated curve of Spee of the lower anteriors.
+4. Lower anterior teeth may be tipped forwards (fanning) or crowded.
+5. Skeletal deep bite may be present.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: two facial profiles side by side, concave with a prominent chin and convex with a retruded chin, each labelled with profile, chin, gonial angle and molar class. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Mandibular excess versus deficiency
+
+| Feature | Excess | Deficiency |
+| --- | --- | --- |
+| Profile | Concave | Convex |
+| Chin | Prominent | Retruded, weak |
+| Gonial angle | Obtuse | Acute |
+| Molars | Class III | Class II |
+| Overjet | Reverse | Increased |
+| Labiomental fold | Diminished or absent | Deep |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** two facial profiles side by side, concave with a prominent chin and convex with a retruded chin, each labelled with profile, chin, gonial angle and molar class.
+
+
+### High-Yield Viva Voce Pearls
+- Dominant facial feature of prognathism? (Answer: Prominent chin)
+- Profile in mandibular excess? (Answer: Concave)
+- Profile in mandibular deficiency? (Answer: Convex)
+- Molar class in prognathism? (Answer: Angle's class III)
+- Molar class in retrognathism? (Answer: Angle's class II)
+- Gonial angle in excess? (Answer: Obtuse)
+- Gonial angle in deficiency? (Answer: Acute)
+- What is bird face deformity? (Answer: Extreme retruded weak chin in severe mandibular deficiency)
+- Overjet in prognathism? (Answer: Reverse horizontal overjet)
+- How are lower incisors compensated in class III? (Answer: Inclined lingually or upright)
+- Upper lip in mandibular deficiency? (Answer: Short, curled and protrusive at rest)
+- Curve of Spee in deficiency? (Answer: Accentuated in the lower anteriors)
+- Which face third looks deficient in prognathism? (Answer: Middle third)
+
+
+---
+
+<a id='orthog_ch25_maxilla_types'></a>
+## Maxillary Excess and Deficiency: Vertical Maxillary Excess and VMD
+**Category:** Orthognathic Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- VME is the long face syndrome: tall lower third, gummy smile, narrow alar base, incompetent lips (OMS Reference, p418).
+- Interlabial gap more than 4 mm at repose in VME (p418).
+- VME has two variants: with anterior open bite (two-thirds of patients) and without (p418).
+- VMD: short square face, edentulous appearance, deep overbite, overclosure of lips (p420).
+
+> [!TIP]
+> **Clinical Pearl:** A gummy smile with a large interlabial gap means vertical maxillary excess; a square overclosed face with no tooth show means vertical maxillary deficiency.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the clinical features of vertical maxillary excess and vertical maxillary deficiency.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Long face syndrome.
+2. **[Predicted]** Vertical maxillary deficiency.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Interlabial gap in VME?
+2. **[Predicted]** Two variants of VME?
+3. **[Predicted]** Chin appearance in VMD?
+
+
+#### 2. Vertical Maxillary Excess (Long Face Syndrome)
+
+(`OMS Reference` [p418], Table 25.3)
+
+**Facial features**
+
+1. Increased height of the lower third of the face.
+2. Recessive paranasal areas.
+3. Narrow alar base.
+4. Prominence of infraorbital rims and cheek bones; prominent nose.
+5. Large interlabial gap (more than 4 mm) with the lips in repose (incompetent lips).
+6. Excessive incisor display: typical **gummy smile**.
+7. Retropositioned or recessive chin.
+8. Steep mandibular plane.
+
+**Dental features**
+
+1. An Angle's class II molar occlusion.
+2. A high arched palate.
+3. V-shaped maxillary dental arch.
+4. Accentuated curve of Spee.
+
+**Two variants**
+
+| Variant | Mechanism | Ramus |
+|---|---|---|
+| With anterior open bite | Excessive posterior maxillary vertical growth; two-thirds of patients have an anterior open bite | Short or normal |
+| Without anterior open bite | Dental compensation with over eruption of incisors | Increased ramus height |
+
+
+#### 3. Vertical Maxillary Deficiency (VMD)
+
+(`OMS Reference` [p420], Table 25.4)
+
+**Facial features**
+
+1. A short, square shaped face with edentulous appearance.
+2. Decreased lower facial height.
+3. The mandible appears square and prominent due to overclosure.
+4. Deep mentolabial fold; "knobby" appearance of the chin (prominent chin button).
+5. Overclosure of the lips.
+
+**Dental features**
+
+1. Angle's class I or class II molar occlusion.
+2. Deep overbite.
+3. Mandibular incisors frequently occlude with the palatal gingiva.
+4. Severe attrition of the teeth may be seen.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: two front faces, a long face with gummy smile and interlabial gap and a short square face with overclosed lips, labelled with their key features. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### VME versus VMD
+
+| Feature | VME | VMD |
+| --- | --- | --- |
+| Face | Long lower third | Short, square |
+| Lips | Incompetent, gap over 4 mm | Overclosed |
+| Incisor display | Excessive, gummy smile | Edentulous appearance |
+| Bite | Open bite in two-thirds | Deep overbite |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** two front faces, a long face with gummy smile and interlabial gap and a short square face with overclosed lips, labelled with their key features.
+
+
+### High-Yield Viva Voce Pearls
+- Another name for VME? (Answer: Long face syndrome)
+- Interlabial gap in VME? (Answer: More than 4 mm)
+- Smile in VME? (Answer: Gummy smile)
+- Alar base in VME? (Answer: Narrow)
+- Palate in VME? (Answer: High arched)
+- Arch shape in VME? (Answer: V-shaped maxillary arch)
+- Molar relation in VME? (Answer: Angle's class II)
+- What fraction of VME has anterior open bite? (Answer: Two-thirds)
+- Ramus in VME without open bite? (Answer: Increased ramus height)
+- Face shape in VMD? (Answer: Short square face with edentulous appearance)
+- Chin in VMD? (Answer: Knobby, prominent chin button with deep mentolabial fold)
+- Bite in VMD? (Answer: Deep overbite)
+- Dental wear in VMD? (Answer: Severe attrition may be seen)
+
+
+---
+
+<a id='orthog_ch25_combination'></a>
+## Bimaxillary Protrusion and Nasomaxillary Hypoplasia
+**Category:** Orthognathic Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Bimaxillary protrusion: convex profile, extreme protrusion of upper and lower incisors, lip incompetence (OMS Reference, p420).
+- It may occur with or without anterior open bite and with a severe tongue thrusting habit (p420).
+- Nasomaxillary hypoplasia with prognathic mandible: flat sunken midface, anterior and posterior cross bites (p421).
+- In cleft cases the mandible only appears prognathic: pseudoprognathism (p421).
+
+> [!TIP]
+> **Clinical Pearl:** In a cleft lip and palate face the prominent mandible is usually relative: call it pseudoprognathism.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the features of combination skeletal dentofacial deformities.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Bimaxillary protrusion.
+2. **[Predicted]** Nasomaxillary hypoplasia associated with cleft lip and palate.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What is pseudoprognathism?
+2. **[Predicted]** Which habit goes with bimaxillary protrusion?
+3. **[Predicted]** Lip in nasomaxillary hypoplasia with prognathism?
+
+
+#### 2. Skeletal Bimaxillary Protrusion
+
+(`OMS Reference` [p420], Table 25.5; with or without anterior open bite)
+
+**Facial features**
+
+1. Convex profile.
+2. Extreme protrusion of maxillary and mandibular incisors.
+3. Anterior teeth prominent and visible in frontal and profile views.
+4. Lip strain evident if the mouth is closed.
+5. Lip incompetence.
+6. Thick looking lips with an everted vermilion border and a rolled appearance.
+7. Apparent chin deficiency.
+
+**Dental features**
+
+1. Anterior open bite or edge to edge bite may be present.
+2. Mild to severe crowding or spaces.
+3. May be associated with a severe tongue thrusting habit.
+4. With severe protrusion of maxillary incisors, an accentuated curve of Spee with mandibular incisor crowding and deep bite may be seen.
+
+
+#### 3. Nasomaxillary Hypoplasia with Prognathic Mandible
+
+(`OMS Reference` [p421], Table 25.6)
+
+**Facial features**
+
+1. Flattening.
+2. Sunken appearance.
+3. Prognathic mandible.
+4. Relatively flat and short upper lip.
+5. No display of upper incisors.
+6. Deepened nasolabial fold.
+
+**Dental features**
+
+1. Anterior and posterior cross bites.
+2. Maxillary incisors tend to be protrusive in relation to the hypoplastic maxilla.
+3. Mandibular incisors upright to the mandibular basal bone.
+4. Mandibular posterior teeth have an exaggerated lingual inclination.
+5. Maxillary posterior teeth tend to lean outwards.
+
+
+#### 4. Nasomaxillary Hypoplasia with Cleft Lip and Palate
+
+(`OMS Reference` [p421], Table 25.7)
+
+**Facial features**
+
+- Severe midface hypoplasia.
+- Short, distorted upper lip.
+- Asymmetry of the nose (typical speech: "nasal twang").
+- Mandible appears relatively prognathic (**pseudoprognathism**).
+
+**Dental features**
+
+- Angle's class III molar malocclusion.
+- Constricted maxillary arch.
+- Anterior cross bite.
+- Crowding of maxillary teeth.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a chart of combination deformities: bimaxillary protrusion, hypoplasia with prognathic mandible and hypoplasia with cleft, with two signs under each. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### The two forms of nasomaxillary hypoplasia
+
+| Feature | With prognathic mandible | With cleft lip and palate |
+| --- | --- | --- |
+| Mandible | Truly prognathic | Appears prognathic (pseudoprognathism) |
+| Upper lip | Flat and short | Short and distorted |
+| Nose and speech | Not described | Nasal asymmetry, nasal twang |
+| Maxillary arch | Posterior teeth lean outwards | Constricted and crowded |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a chart of combination deformities: bimaxillary protrusion, hypoplasia with prognathic mandible and hypoplasia with cleft, with two signs under each.
+
+
+### High-Yield Viva Voce Pearls
+- Profile in bimaxillary protrusion? (Answer: Convex)
+- Lips in bimaxillary protrusion? (Answer: Thick, everted vermilion, rolled, incompetent)
+- Chin in bimaxillary protrusion? (Answer: Apparent deficiency)
+- Habit linked with bimaxillary protrusion? (Answer: Severe tongue thrusting)
+- Bite in bimaxillary protrusion? (Answer: Anterior open bite or edge to edge)
+- Midface in nasomaxillary hypoplasia? (Answer: Flat and sunken)
+- Upper incisor display in hypoplasia with prognathism? (Answer: None)
+- Nasolabial fold there? (Answer: Deepened)
+- Cross bites there? (Answer: Anterior and posterior)
+- What is pseudoprognathism? (Answer: Mandible only appears prognathic relative to a hypoplastic maxilla)
+- Speech in cleft cases? (Answer: Nasal twang)
+- Molar class in cleft hypoplasia? (Answer: Angle's class III)
+- Maxillary arch in cleft cases? (Answer: Constricted with crowding)
+
+
+---
+
+<a id='orthog_ch25_asymmetry'></a>
+## Facial Asymmetry: Mandibular Asymmetry and Condylar Hyperplasia
+**Category:** Orthognathic Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- Causes: asymmetric mandibular prognathism, unilateral condylar hyperplasia and hemifacial hypertrophy (rare) (OMS Reference, p421-p423).
+- Hemimandibular elongation shifts the chin to the unaffected side (p423).
+- Hemimandibular hyperplasia enlarges condyle, neck, ramus and body, ending sharply at the symphysis (p423).
+- Active growth shows increased scintigraphic uptake in the affected condyle (p425).
+
+> [!TIP]
+> **Clinical Pearl:** Elongation pushes the chin away; hyperplasia bows the lower border downwards on the affected side.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Classify facial asymmetry and describe unilateral condylar hyperplasia with its clinical and radiographic features.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Hemimandibular elongation.
+2. **[Predicted]** Hemimandibular hyperplasia.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which investigation shows active condylar growth?
+2. **[Predicted]** Where does hemimandibular hyperplasia stop?
+3. **[Predicted]** Open bite in asymmetric prognathism?
+
+
+#### 2. Classification of Facial Asymmetry
+
+(`OMS Reference` [p423], Table 25.8)
+
+1. Asymmetrical mandibular prognathism: (a) with anterior open bite, (b) without anterior open bite.
+2. Unilateral condylar hyperplasia: (a) hemimandibular elongation, (b) hemimandibular hyperplasia.
+3. Hemifacial hypertrophy (rare).
+
+
+#### 3. Asymmetrical Mandibular Prognathism
+
+(`OMS Reference` [p421-p423])
+
+**With anterior open bite**
+
+- Severe facial asymmetry.
+- Eccentric bilateral mandibular protrusion.
+- Deviation of the chin.
+- High gonial angle.
+- Anterior open bite (anterior and posterior cross bite seen unilaterally).
+- Midline of the mandibular arch is shifted.
+
+**Without anterior open bite**
+
+- Eccentric bilateral mandibular protrusion.
+- Deviation of the chin.
+- Class III dental malocclusion.
+- Associated maxillary hypoplasia.
+- No anterior open bite.
+
+
+#### 4. Hemimandibular Elongation
+
+(`OMS Reference` [p423])
+
+- Horizontal displacement of the mandible and chin **towards the unaffected side**.
+- Usually mild protrusion; the lip line slopes down towards the affected side.
+- A lateral cross bite may be present on the unaffected side.
+- The occlusal plane sometimes slopes upwards to the unaffected side.
+- Secondary over eruption of maxillary teeth on the affected side to maintain functional occlusion.
+- In severe cases a lateral open bite may be present on the affected side.
+- **Radiographs:** OPG and posteroanterior view show elongation of the condylar neck with increased ramal height on the affected side; the condylar head may be enlarged.
+
+
+#### 5. Hemimandibular Hyperplasia
+
+(`OMS Reference` [p423, p425])
+
+A **three-dimensional enlargement of one side of the mandible**: condyle, condylar neck, ascending ramus and body. The abnormal growth terminates precisely at the **symphysis**, giving a sharp "step" in the mandible.
+
+- One side of the face appears enlarged.
+- Unilateral "bowing" of the inferior border on the affected side.
+- The lip line slopes downwards on the affected side.
+- Gross occlusal discrepancies: lateral open bite on the affected side, over eruption of maxillary posterior teeth with occlusal cant, increased vertical maxillary height on the affected side.
+- Associated TMJ pain symptoms may be present.
+
+**Radiographically** the whole hemimandible on the affected side is enlarged and the inferior dental canal is displaced towards the lower border.
+
+**Pathognomonic OPG appearance (all unilateral)**
+
+1. Elongation of the ascending ramus.
+2. Elongation and thickening of the condylar neck.
+3. Irregular and deforming enlargement of the condyle.
+4. Characteristically rounded off angle.
+5. Typical "bowing" of the inferior border of the body.
+6. Increased height of the body of the mandible.
+
+
+#### 6. Investigation of Active Growth
+
+(`OMS Reference` [p425])
+
+During the active growth phase of hemimandibular elongation and hemimandibular hyperplasia, **scintigraphy** shows increased uptake in the condyle of the affected side.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: two front view mandibles: one elongated with the chin pushed to the opposite side, one enlarged and bowed to the symphysis with a canted occlusal plane. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Elongation versus hyperplasia
+
+| Feature | Hemimandibular elongation | Hemimandibular hyperplasia |
+| --- | --- | --- |
+| Growth | Elongated neck and ramus | Three-dimensional enlargement to the symphysis |
+| Chin | Displaced to unaffected side | Face enlarged on affected side |
+| Lower border | Not described as bowed | Bowed on affected side |
+| Cross or open bite | Cross bite opposite; open bite if severe | Lateral open bite on affected side |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** two front view mandibles: one elongated with the chin pushed to the opposite side, one enlarged and bowed to the symphysis with a canted occlusal plane.
+
+
+### High-Yield Viva Voce Pearls
+- Name the causes of facial asymmetry. (Answer: Asymmetric mandibular prognathism, unilateral condylar hyperplasia, hemifacial hypertrophy)
+- Two types of unilateral condylar hyperplasia? (Answer: Hemimandibular elongation and hemimandibular hyperplasia)
+- Chin direction in elongation? (Answer: Towards the unaffected side)
+- Cross bite side in elongation? (Answer: Unaffected side)
+- Where does hyperplastic growth stop? (Answer: Precisely at the symphysis with a step)
+- Lower border in hyperplasia? (Answer: Unilateral bowing)
+- Inferior dental canal in hyperplasia? (Answer: Displaced towards the lower border)
+- Angle of mandible in hyperplasia? (Answer: Rounded off)
+- Lip line in hyperplasia? (Answer: Slopes down on the affected side)
+- Test for active condylar growth? (Answer: Scintigraphy)
+- Radiographs for elongation? (Answer: OPG and posteroanterior view)
+- Open bite in asymmetric prognathism without open bite type? (Answer: Absent; maxillary hypoplasia is associated)
+
+
+---
+
+<a id='orthog_ch25_planning'></a>
+## Combined Surgical Orthodontics: Team, Timing and Treatment Planning
+**Category:** Orthognathic Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- Orthodontist and oral and maxillofacial surgeon are equal partners (OMS Reference, p426).
+- Best timing for surgery is after growth potential is over; severe psychosocial problems are the exception (p426).
+- Goal of diagnosis: a concise problem list and a rational plan of maximum benefit (p426).
+- Planning runs in four phases, ending with maintenance (p426).
+
+> [!TIP]
+> **Clinical Pearl:** Interview the patient together: the chief complaint and expectations of the patient shape the plan.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss the diagnosis and treatment planning of a patient requiring orthognathic surgery.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Timing of orthognathic surgery.
+2. **[Predicted]** Phases of diagnosis and treatment planning.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Who are the team members?
+2. **[Predicted]** What is Phase IV?
+3. **[Predicted]** What data are collected?
+
+
+#### 2. Team Approach and Timing
+
+(`OMS Reference` [p425-p426])
+
+- Orthodontist and oral and maxillofacial surgeon are **equal partners**.
+- The treatment targets **adults**, so total treatment time matters and should be minimized.
+- **Timing:** best after growth potential is over. Surgery can be undertaken in an actively growing patient only when there are **severe psychosocial problems**, with a warning that **resurgery** may be needed later.
+- A team conference with proper communication avoids frustration and disappointing results.
+
+
+#### 3. Diagnosis and Patient Conference
+
+(`OMS Reference` [p426])
+
+- Both specialists take equal interest; ideally both **interview the patient together**.
+- Consider the patient's **expectations and chief complaint**.
+- After the plan is decided hold a patient conference with both members.
+- Discuss all details of the plan and the **time and cost** of the whole treatment; settle questions and doubts of patient and relatives at the onset.
+
+**Goals of the diagnostic process**
+
+- Produce a concise list of the patient's problems.
+- Synthesize the treatment possibilities into a rational plan that gives maximum benefit to the patient.
+
+
+#### 4. Phases (Table 25.9)
+
+(`OMS Reference` [p426])
+
+| Phase | Contents |
+|---|---|
+| I | Assemble the database; synthesize the problem list; diagnosis; team conference |
+| II | Interdisciplinary problem list; dentofacial problems in order of priority; possible solutions; tentative treatment plan; patient and team conference; definitive plan |
+| III | Preparatory therapy (endodontic, periodontics, prosthetics etc.); definitive orthodontic and surgical treatment; continuous team monitoring, re-evaluation, interaction, modifying the therapy |
+| IV | Maintenance |
+
+
+#### 5. Collecting Patient Data
+
+(`OMS Reference` [p426])
+
+- **Personal data:** name, age, sex, race, body type, occupation, hair, habits, physical fitness, allergies, systemic diseases, airway obstruction problems, previous surgeries.
+- **Facial esthetic analysis:** frontal and profile.
+- **Lateral cephalometric analysis:** soft tissue, dental, skeletal.
+- **Occlusal and model analysis:** dental arch form and length, alignment and symmetry, occlusion, tooth mass relation.
+- **Final treatment plan:** presurgical orthodontics, surgery plan, postsurgical orthodontics, maintenance.
+
+
+#### 6. Traditional Planning (Table 25.16)
+
+(`OMS Reference` [p435])
+
+1. Detailed preoperative quantitative clinical analysis.
+2. Standard facial photography.
+3. Radiographic and cephalometric tracing and analysis.
+4. Dental cast preparation.
+5. Articulator mounted models and face bow transfer.
+6. Model or mock surgery (next chapter).
+7. Construction of occlusal intermediate splint and final splint (next chapter).
+
+**Its drawbacks:** time consuming and laborious, risk of error at every manual step, 2D data gives limited understanding of a 3D deformity, and large documentation space; yet it has stood the test of time.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a four step flow of Phase I to Phase IV with the main job of each phase. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Traditional versus virtual planning
+
+| Feature | Traditional | Virtual |
+| --- | --- | --- |
+| Data | 2D radiographs and casts | 3D CBCT with software |
+| Work | Manual, laborious, error at each step | Simulated; CAD/CAM splint |
+| Storage | Large space | Online |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a four step flow of Phase I to Phase IV with the main job of each phase.
+
+
+### High-Yield Viva Voce Pearls
+- Who are the equal partners? (Answer: Orthodontist and oral and maxillofacial surgeon)
+- Best timing for surgery? (Answer: After growth is over)
+- When may surgery be done in a growing patient? (Answer: Severe psychosocial problems)
+- What warning goes with early surgery? (Answer: Resurgery may be needed)
+- First goal of diagnosis? (Answer: A concise problem list)
+- What happens in Phase I? (Answer: Database, problem list, diagnosis, team conference)
+- Where is the definitive plan made? (Answer: Phase II)
+- What is Phase III? (Answer: Preparatory therapy, orthodontic and surgical treatment, monitoring)
+- What is Phase IV? (Answer: Maintenance)
+- Name a factor discussed with the patient. (Answer: Time and cost of the whole treatment)
+- Which data is used for lateral analysis? (Answer: Soft tissue, dental and skeletal cephalometrics)
+- Main limit of traditional planning? (Answer: 2D data and manual error)
+
+
+---
+
+<a id='orthog_ch25_esthetics'></a>
+## Facial Esthetic Analysis: Frontal, Profile, Oral and Model Evaluation
+**Category:** Orthognathic Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 15 min read
+
+### High-Yield Key Points
+- The face is divided into equal thirds: hairline to glabella, glabella to subnasale, subnasale to soft tissue menton (OMS Reference, p427).
+- Intercanthal 32 +/- 3 mm; interpupillary 65 +/- 3 mm (p427).
+- Upper lip length 22 +/- 2 mm (male), 20 +/- 2 mm (female); incisor show at rest 2.5 +/- 1.5 mm (p427).
+- Nasolabial angle 100-110 degrees in males and 110-120 in females (p428).
+- Lip incompetence 0-3 mm; smile shows no more than 1-2 mm of gingiva (p427).
+
+> [!TIP]
+> **Clinical Pearl:** Measure with the head in natural position, teeth in centric and lips relaxed, or the numbers mean nothing.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the clinical facial esthetic analysis of a patient for orthognathic surgery.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Frontal view analysis.
+2. **[Predicted]** Profile analysis.
+3. **[Predicted]** Five major esthetic masses of the face.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Normal intercanthal distance?
+2. **[Predicted]** Normal nasolabial angle?
+3. **[Predicted]** Normal upper lip length?
+
+
+#### 2. Position of the Patient
+
+(`OMS Reference` [p426-p427])
+
+The patient sits upright at the eye level of the clinician.
+
+- Pupillary plane parallel to the floor.
+- Plane of the ears parallel to the floor.
+- **Clinical Frankfort Horizontal Plane** (tragus of the ear to the bony infraorbital rim) parallel to the floor; this is a natural head position and standardizes measurements throughout treatment.
+- Teeth in **centric position** (tip of the tongue touched to the most posterior part of the palate and the teeth closed).
+- **Lips relaxed**, to evaluate tooth to lip measurement, tooth and gum display, lip incompetence and chin position.
+- Looking straight and steady; frontal and profile photographs can be taken in this position.
+
+
+#### 3. Facial Thirds
+
+(`OMS Reference` [p427])
+
+| Third | From | To |
+|---|---|---|
+| Upper | Hairline | Glabella |
+| Middle | Glabella | Subnasale |
+| Lower | Subnasale | Soft tissue menton |
+
+- The lower third divides again: subnasale to upper lip stomion **one-third**; lower lip stomion to soft tissue menton **two-thirds**.
+- Normal proportions are equal thirds, in frontal and profile views.
+- Most orthognathic surgery changes the **lower third**, so preoperative measurements are taken in both views.
+
+
+#### 4. Frontal View Analysis
+
+(`OMS Reference` [p427]; Larry Wolford and Fields recommend evaluating 14 anatomic relationships)
+
+- Forehead, eyes, orbits and nose: symmetry, size, deformity.
+- Intercanthal distance **32 +/- 3 mm**.
+- Interpupillary distance **65 +/- 3 mm**.
+- Intercanthal distance, alar base width and palpebral fissure width should all be equal.
+- Nasal dorsum width = **one-half** the intercanthal distance; nasal lobule width = **two-thirds** of it.
+- A vertical line through the medial canthus, perpendicular to the pupillary plane, should fall on the alar base **+/- 2 mm**.
+- Upper lip length (subnasale to upper lip stomion) **22 +/- 2 mm** in males, **20 +/- 2 mm** in females.
+- Upper tooth to lip: **2.5 +/- 1.5 mm** of incisal edge exposed with lips in repose.
+- Facial, nasal, lip, dental and chin midlines congruent; face reasonably symmetric vertically and transversely.
+- Lip incompetence measured from upper to lower lip stomion, lips in repose and teeth in centric (**0 to 3 mm**).
+- Smile line: upper lip vermilion at the cervicogingival margin with no more than **1 to 2 mm** of gingiva; ask for a full smile to detect a "gummy smile".
+- Glabella to subnasale : subnasale to menton = **1:1**, if upper lip length is normal.
+- Upper lip length = one-third of the lower facial third.
+- Lower eyelid level with or slightly above the lowest part of the iris.
+
+
+#### 5. Profile Analysis
+
+(`OMS Reference` [p427-p428])
+
+Helps to find vertical and anteroposterior problems. The profile is **straight, convex or concave**.
+
+| Measurement | How formed | Norm | Meaning |
+|---|---|---|---|
+| Facial contour angle | Upper facial contour plane with the upward extension of the lower facial contour plane | 8 to 11 degrees | Concavity or convexity; negative if the angle is anterior to the upper plane |
+| Nasolabial angle | At subnasale: tangent to the base of the nose and line from upper lip | 100 to 110 (male), 110 to 120 (female) | Large angle: convex face, usually recessive chin |
+| Lip position | Ahead of the lower facial contour plane | Upper lip 3.5 mm, lower lip 2.2 mm | Lip protrusion |
+| Lower lip, chin-throat angle | Lower lip to soft tissue pogonion with tangent below the mandibular body | 110 +/- 8 degrees | Large: recessive chin; low: excessive chin |
+| Chin to throat length | Angle of throat to soft tissue menton | 51 +/- 6 mm | Increased: mandibular prognathism, concave face, acute chin-throat angle |
+
+Other vertical proportions are as in the frontal analysis.
+
+
+#### 6. Five Esthetic Masses and Presurgical Data
+
+(`OMS Reference` [p428], Tables 25.10 and 25.11)
+
+| Mass | What is evaluated (norm as printed) |
+|---|---|
+| Forehead | Nasofrontal angle |
+| Eyes | Interpupillary 6.5 mm, intercanthal 3.5 mm, outercanthal 9.8 mm |
+| Nose | Length, width, projection, nasolabial angle (90 to 120 degrees) |
+| Lips | Length, width, procumbency, recumbency, interlabial gap (3 mm) |
+| Chin | Mentolabial sulcus, lip-chin complex contour, prominence, deficiency |
+
+**Source note (extra):** Table 25.10 prints the eye distances in mm; by the text on p427 (32 and 65 mm) these figures are evidently centimetres. Quote 32 +/- 3 mm and 65 +/- 3 mm.
+
+**Presurgical data (Table 25.11)**
+
+| Personal data | Frontal and profile view | Dental data |
+|---|---|---|
+| Name, age, sex, race, body type, hair, occupation, habits | Symmetry, proportion, five major esthetic masses (forehead, eyes, nose, lips, chin) | Arch form, alignment, symmetry, tooth mass relation, crowding, spacing, overjet, overbite, anterior and posterior cross bite, edge to edge bite, open bite |
+
+
+#### 7. Oral Examination and Model Analysis
+
+(`OMS Reference` [p428])
+
+**Oral examination**
+
+- Basic occlusal relationship (class I, II, III); anterior overbite or open bite; anterior overjet and cross bites.
+- Health of the dentition; tooth size discrepancies; curve of Wilson; curve of Spee.
+- Crowding or spacing; missing, carious, non-salvageable teeth; periodontal evaluation.
+- Transverse, vertical or anteroposterior discrepancies; functional tongue abnormalities; attrition (loss of vertical dimension); TMJ function.
+
+**Dental model analysis**, as in orthodontics: arch length, tooth size, tooth position, arch width, curve of occlusion, cuspid-molar relationship, tooth-arch symmetry.
+
+Clinical assessment, model evaluation and cephalometric analysis together establish an accurate diagnosis.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a front face divided into equal thirds with the lower third split one-third to two-thirds, and the intercanthal and interpupillary distances marked. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Frontal norms at a glance
+
+| Measure | Norm |
+| --- | --- |
+| Intercanthal distance | 32 +/- 3 mm |
+| Interpupillary distance | 65 +/- 3 mm |
+| Upper lip length | 22 (M), 20 (F) +/- 2 mm |
+| Incisor show at rest | 2.5 +/- 1.5 mm |
+| Lip incompetence | 0 to 3 mm |
+| Gingiva on smile | 1 to 2 mm |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a front face divided into equal thirds with the lower third split one-third to two-thirds, and the intercanthal and interpupillary distances marked.
+
+
+### High-Yield Viva Voce Pearls
+- Boundaries of the middle third? (Answer: Glabella to subnasale)
+- How is the lower third subdivided? (Answer: Upper lip one-third, lower lip to chin two-thirds)
+- Normal intercanthal distance? (Answer: 32 +/- 3 mm)
+- Normal interpupillary distance? (Answer: 65 +/- 3 mm)
+- Upper lip length in males? (Answer: 22 +/- 2 mm)
+- Upper lip length in females? (Answer: 20 +/- 2 mm)
+- Normal incisor exposure at rest? (Answer: 2.5 +/- 1.5 mm)
+- Acceptable gingival display on smile? (Answer: Not more than 1 to 2 mm)
+- Normal facial contour angle? (Answer: 8 to 11 degrees)
+- Normal nasolabial angle in males? (Answer: 100 to 110 degrees)
+- Lower lip chin-throat angle? (Answer: 110 +/- 8 degrees)
+- Chin to throat length? (Answer: 51 +/- 6 mm)
+- How far should the upper lip protrude? (Answer: 3.5 mm ahead of the lower facial contour plane)
+- Which curves are examined? (Answer: Curve of Wilson and curve of Spee)
+
+
+---
+
+<a id='orthog_ch25_cephalometry'></a>
+## Cephalometric Analysis: Landmarks, Prediction Tracing, PA View and NHP
+**Category:** Orthognathic Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- Lateral cephalometry is a two-dimensional diagnostic aid (OMS Reference, p428).
+- Film in natural head position, midsagittal plane parallel to the film, lips in repose, teeth in centric (p429).
+- PA cephalogram mainly assesses facial asymmetry (p430).
+- NHP cephalogram differs by at least one or two degrees from Frankfort positioning (p433).
+
+> [!TIP]
+> **Clinical Pearl:** For asymmetry ask for a posteroanterior cephalogram; the lateral film cannot show it.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss the role of cephalometrics in the diagnosis and planning of orthognathic surgery.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Soft tissue cephalometric landmarks.
+2. **[Predicted]** Cephalometric prediction tracing.
+3. **[Predicted]** Natural head position.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Define soft tissue pogonion.
+2. **[Predicted]** Who proved the value of cephalometrics (1964)?
+3. **[Predicted]** Use of PA cephalogram?
+
+
+#### 2. Value of Cephalometrics
+
+(`OMS Reference` [p428-p429]; Salzman, 1964)
+
+1. Establishing two-dimensional relationships of craniofacial components.
+2. Classifying skeletal and dental abnormalities with respect to cranial base, skeletal pattern, inter and intra-arch relationships and soft tissue profile.
+3. Analyzing growth and development responsible for the dentofacial pattern (cranial base configuration, congenital abnormalities, pathology, facial asymmetry).
+4. Planning orthodontic and surgical treatment.
+5. Analyzing changes after treatment, effectiveness of treatment modalities and of retention.
+6. Determining dentofacial growth changes after treatment.
+7. Predicting hard and soft tissue contours before treatment.
+
+
+#### 3. Taking the Film
+
+(`OMS Reference` [p429])
+
+- Patient in the cephalometer with the head in **natural head position**.
+- Sagittal plane of the head **parallel with the film**.
+- **Lips in repose**, teeth in **centric occlusion**.
+- Soft tissues must be reproduced without sacrificing osseous detail.
+
+
+#### 4. Soft Tissue Landmarks
+
+(`OMS Reference` [p429])
+
+| Landmark | Definition | Use |
+|---|---|---|
+| Glabella | The most prominent point of the forehead | Upper end of upper facial contour plane |
+| Soft tissue nasion | The deepest point of the bridge of the nose | Upper profile reference |
+| Subnasale | The point at which the base of the nose merges with the upper cutaneous lip | Nasolabial angle; splits middle and lower thirds |
+| Labiale superius | The median point of the upper margin of the upper membranous lip | Upper lip position |
+| Labiale inferius | The median point of the lower margin of the lower membranous lip | Lower lip position |
+| Soft tissue pogonion | The foremost point on the soft tissue chin in the midsagittal plane | Lower facial contour plane |
+| Soft tissue menton | The lowermost point on the soft tissue chin in the sagittal plane | Lower facial height; chin-throat length |
+| Angle of throat | Intersection of the horizontal and vertical tangents to the profile of the soft tissue throat | Chin-throat length |
+
+- **Upper facial contour plane:** between glabella and subnasale.
+- **Lower facial contour plane:** between subnasale and soft tissue pogonion.
+
+The "Use" column is a study aid drawn from the profile analysis.
+
+
+#### 5. Prediction Tracing
+
+(`OMS Reference` [p429-p430])
+
+- **Ricketts (1957)** stressed predicting the facial profile from facial growth and pattern.
+- **Fish and Epker (1980)** predicted the profile after surgical orthodontic correction by moving the maxilla and/or mandible with a single acetate sheet over the original pretreatment tracing.
+- **Bell, Profitt and White (1980)** used templates to double check model surgery, predict bony relations not seen on casts and predict soft tissue changes.
+
+**Advantages**
+
+- Simple and accurate prediction of the results.
+- Quantifies the surgical movements needed.
+- Accurately predicts the resultant facial profile.
+- Visual aid with a single overlay.
+- Can be compared with actual postsurgical tracings to re-evaluate results.
+
+
+#### 6. Posteroanterior Cephalometric Analysis
+
+(`OMS Reference` [p430])
+
+Used mainly to assess **asymmetry** of the facial skeleton.
+
+1. A vertical line joining the midline of nose, chin and dental arch: the **midsagittal line**.
+2. A second vertical line through the **zygomatic arch** on each side.
+3. A third vertical line through the **angle of the mandible** on each side.
+
+Horizontal lines along the zygomatic, occlusal, infraorbital and lower mandibular border planes show deviation from the horizontal; measurements are compared with the normal side.
+
+
+#### 7. Natural Head Position
+
+(`OMS Reference` [p433])
+
+- NHP is reliable in Caucasian and non-Caucasian races and has greater clinical application than Frankfort positioning.
+- An NHP cephalogram of a patient with dentofacial deformity differs by at least **one or two degrees** from the traditional Frankfort method, which can be diagnostically significant.
+
+**Technique**
+
+1. The patient looks straight ahead into a mirror, relaxed, head in its natural position.
+2. Ear rods and orbital pointer are **lightly** contacted to the skin to secure the position.
+3. Check the pupil is in the middle of the eye, teeth in occlusion, lips in repose.
+4. Expose the film. The whole procedure takes not more than **5 minutes**.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a soft tissue profile with glabella, nasion, subnasale, labiale superius and inferius, pogonion, menton and the two facial contour planes. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Lateral versus PA cephalogram
+
+| Feature | Lateral | Posteroanterior |
+| --- | --- | --- |
+| Main use | Anteroposterior and vertical relations, profile | Facial asymmetry |
+| Lines | Contour and reference planes | Midsagittal and side verticals, horizontals |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a soft tissue profile with glabella, nasion, subnasale, labiale superius and inferius, pogonion, menton and the two facial contour planes.
+
+
+### High-Yield Viva Voce Pearls
+- Is cephalometry 2D or 3D? (Answer: Two-dimensional)
+- Who showed its clinical and research value in 1964? (Answer: Salzman)
+- Head position for the film? (Answer: Natural head position)
+- Relation of sagittal plane to film? (Answer: Parallel)
+- Define glabella. (Answer: The most prominent point of the forehead)
+- Define subnasale. (Answer: Point where the base of the nose merges with the upper cutaneous lip)
+- Define soft tissue pogonion. (Answer: Foremost point on the soft tissue chin in the midsagittal plane)
+- Upper facial contour plane? (Answer: Glabella to subnasale)
+- Lower facial contour plane? (Answer: Subnasale to soft tissue pogonion)
+- Who used a single acetate overlay? (Answer: Fish and Epker, 1980)
+- Main use of PA cephalogram? (Answer: Assessing asymmetry)
+- How long does the NHP procedure take? (Answer: Not more than 5 minutes)
+- How much does NHP differ from Frankfort positioning? (Answer: At least one or two degrees)
+
+
+---
+
+<a id='orthog_ch25_quickceph'></a>
+## The Quick Ceph 10 Measurement Analysis: Points, Norms and Meaning
+**Category:** Orthognathic Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 16 min read
+
+### High-Yield Key Points
+- Ten measurements: seven skeletal, one soft tissue, two dental (OMS Reference, p431-p432).
+- Indian norms: SNA 81.5, SNB 79, ANB 2.5, SN/MP 31.3, nasolabial 103 degrees (p431).
+- Jarabak ratio 65%: lower means clockwise, higher means anticlockwise rotation (p432).
+- Wit's: 0 mm in females, -1 mm in males; more reliable than SNA and SNB (p432).
+
+> [!TIP]
+> **Clinical Pearl:** Learn each measurement with what a high and a low value mean; examiners ask the interpretation, not only the norm.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the 10 measurement cephalometric analysis used in orthognathic surgery.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** ANB angle and Wit's appraisal.
+2. **[Predicted]** Jarabak ratio.
+3. **[Predicted]** Cephalometric points and planes.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Define point A.
+2. **[Predicted]** Define gonion.
+3. **[Predicted]** Indian norm of SNA?
+
+
+#### 2. Background
+
+(`OMS Reference` [p431])
+
+- Proper pretreatment assessment can make the difference between success and failure.
+- Useful information is often hidden among many analyses: Down's, Steiner's, Tweed's, Jarabak's, Ricketts' and others; cephalometry was invented by Broadbent.
+- The **Quick Ceph** "10" measurement analysis gives a fast diagnostic, treatment and follow up assessment with easily traced points; colour coded tracing helps patients understand.
+- Norms are given for Caucasian and Indian races; Indian norms were published by the Indian Orthodontic Society in 1990.
+
+
+#### 3. Points and Planes (Table 25.12)
+
+(`OMS Reference` [p431])
+
+| Point or plane | Definition |
+|---|---|
+| Nasion (N) | The anterior most point on the nasofrontal suture |
+| Anterior nasal spine (ANS) | The anterior tip of the sharp bony process of the maxilla near the nasal opening |
+| Sella (S) | The center of the pituitary fossa |
+| Gonion (Go) | A point on the curvature of the mandible derived by bisecting the angle formed by the lines joining tangents to the posterior border of the ramus and the lower border of the mandible |
+| Menton (Me) | The lowest point on the mandibular symphysis |
+| Pogonion (Pg) | The most anterior point on the mandibular protuberance or the symphysis |
+| Posterior nasal spine (PNS) | The most posterior projection of the palatine bones |
+| Point A | The deepest point in the concavity of the maxilla between the ANS and the maxillary alveolar process |
+| Point B | The deepest point in the concavity of the mandible between the pogonion and the mandibular alveolar process |
+| Subnasale (Sn) | The point at which the base of the nose (columella) meets the upper lip tangent |
+| Mandibular plane (MP) | A line drawn tangent to the lower border of the mandible |
+| SN plane | The plane formed by the line joining the center of the sella with the nasion |
+| True vertical line (TV) | The line drawn and dropped vertically through the nasion |
+| True horizontal line (TH) | The line drawn perpendicular to the true vertical line |
+| Occlusal plane (OP) | A line through the region of the overlapping cusps of the premolars and molars |
+
+
+#### 4. Norms (Table 25.13)
+
+(`OMS Reference` [p431])
+
+| No. | Measurement | Indian | Caucasian |
+|---|---|---|---|
+| 1 | SNA | 81.5 degrees | 82 degrees |
+| 2 | SNB | 79 degrees | 80 degrees |
+| 3 | ANB | 2.5 degrees | 2 degrees |
+| 4 | Posterior / anterior face height (Jarabak ratio) | 65% | 65% |
+| 5 | SN/MP | 31.3 degrees | 32 degrees |
+| 6 | Wit's | 0 mm female, -1 mm male | 0 mm female, -1 mm male |
+| 7 | Chin angle | 87.5 degrees | 87.5 degrees |
+| 8 | Nasolabial angle | 103 degrees | 110 degrees |
+| 9 | IMPA and upper incisor to SN | 100, 108 degrees | 95, 104 degrees |
+| 10 | Upper to lower incisor (interincisal) | 122 degrees | 131 degrees |
+
+
+#### 5. Skeletal Interpretation
+
+(`OMS Reference` [p432], Table 25.14)
+
+- **SNA (norm 82):** maxilla protrusive or retrusive, and whether in good vertical position.
+- **SNB (norm 80):** less than 80 retrusive mandible; more than 80 protrusive.
+- **ANB (norm 2):** skeletal base discrepancy. Large value (8) = maxillary skeletal protrusion; small value (0) = mild mandibular prognathism; large negative value (-5) = true mandibular prognathism.
+- **Jarabak ratio (norm 65%):** vertical norms N-ANS 40 mm, ANS-Me (printed as 2 mm), S-PNS 32 mm, PNS-MP 55 mm. N-ANS and ANS-Me show anterior upper and lower height; S-PNS and PNS-MP show posterior upper and lower height; deviations suggest VME or VMD. Ratio **55 to 65%**: backward (clockwise) rotation of the mandible, increased anterior height, skeletal open bite. Ratio **65 to 80%**: forward (anticlockwise) rotation, increased posterior height, skeletal deep bite.
+- **SN/MP (norm 31.3):** more than 32 degrees confirms skeletal open bite, less than 32 skeletal deep bite; both warrant surgery.
+- **Wit's appraisal:** perpendiculars from points A and B to the occlusal plane give AO and BO. In females AO and BO coincide (0 mm); in males BO is 1 mm ahead of AO (-1 mm). It measures the anteroposterior jaw discrepancy and is **more reliable than SNA and SNB**. Skeletal class II may read **+8 mm or more**, true class III **-12 mm or more**.
+- **Chin angle (norm 87.5):** between the nasion-pogonion line (NPg) and the true horizontal; a very reliable measure of chin prominence or deficiency.
+
+**Source note (extra):** ANS-Me is printed as "2 mm" in Table 25.14; the case evaluation on p434 gives 62 mm.
+
+
+#### 6. Soft Tissue and Dental Interpretation
+
+(`OMS Reference` [p432])
+
+- **Nasolabial angle (norm 103 +/- 5):** tangent to the columella and upper lip tangent; aids maxillary planning. Acute (96 or less, as in class II): reposition the maxilla **posteriorly**. Obtuse (114 or more, as in class III): reposition it **anteriorly**. A corrected angle of 90 to 110 degrees gives stable lip support.
+- **IMPA (norm 90 +/- 5):** long axis of the lower incisor to the mandibular plane. The source states that values less than 90 indicate mandibular incisor protrusion.
+- **Upper incisor to SN (norm 104 +/- 5):** 110 or more = upper incisor protrusion; less than 95 = retrusion.
+- **Interincisal angle (norm 131):** less than 115 = upper and lower incisor protrusion; more than 150 = retrusion. A corrected angle locks the occlusion and adds stability.
+
+Dental values are brought to normal by orthodontic finishing.
+
+**Source note (extra):** conventionally a **low** IMPA means retroclined (not protrusive) lower incisors. Table 25.13 also prints different IMPA norms (100 Indian, 95 Caucasian) from the 90 +/- 5 used here.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a lateral tracing with sella, nasion, points A and B, pogonion, menton, gonion, the SN and mandibular planes and the angles SNA, SNB and ANB. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Jarabak ratio
+
+| Ratio | Rotation | Result |
+| --- | --- | --- |
+| 55 to 65% | Backward, clockwise | Long anterior height, open bite |
+| 65 to 80% | Forward, anticlockwise | Long posterior height, deep bite |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a lateral tracing with sella, nasion, points A and B, pogonion, menton, gonion, the SN and mandibular planes and the angles SNA, SNB and ANB.
+
+
+### High-Yield Viva Voce Pearls
+- Define sella. (Answer: Center of the pituitary fossa)
+- Define nasion. (Answer: Anterior most point on the nasofrontal suture)
+- Define point A. (Answer: Deepest point in the maxillary concavity between ANS and alveolar process)
+- Define point B. (Answer: Deepest point in the mandibular concavity between pogonion and alveolar process)
+- Define menton. (Answer: Lowest point on the mandibular symphysis)
+- Indian norm for SNA and SNB? (Answer: 81.5 and 79 degrees)
+- What does ANB of -5 indicate? (Answer: True mandibular prognathism)
+- Jarabak ratio norm? (Answer: 65%)
+- SN/MP above 32 degrees means? (Answer: Skeletal open bite)
+- Wit's norm in males? (Answer: -1 mm)
+- Which is more reliable, Wit's or SNA and SNB? (Answer: Wit's appraisal)
+- Acute nasolabial angle: which maxillary move? (Answer: Posterior repositioning)
+- Normal interincisal angle? (Answer: 131 degrees (Caucasian))
+- Chin angle norm? (Answer: 87.5 degrees)
+
+
+---
+
+<a id='orthog_ch25_case'></a>
+## Case Evaluation and Final Treatment Plan with the 10 Measurements
+**Category:** Orthognathic Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Case: 30-year-old Indian man with a protrusive lower jaw and reverse bite (OMS Reference, p433).
+- ANB -5 degrees and Wit's -10 mm confirm true mandibular prognathism (p433-p434).
+- Plan: presurgical orthodontics, Le Fort I with sagittal split set-back, then postsurgical orthodontics and retention (p434-p435).
+- Chin angle 88.5 degrees is normal, so no genioplasty (p434).
+
+> [!TIP]
+> **Clinical Pearl:** Work down the ten measurements in order and end each with a surgical or orthodontic decision.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Given cephalometric values of a patient with mandibular prognathism, discuss the interpretation and the treatment plan.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Phases of the final treatment plan.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which finding rules out genioplasty?
+2. **[Predicted]** Why is maxillary advancement needed here?
+3. **[Predicted]** Why presurgical orthodontics?
+
+
+#### 2. Presentation
+
+(`OMS Reference` [p433])
+
+A 30-year-old Indian male complains of a "protrusive lower jaw" and that his teeth and jaws bite in the "reverse way" compared with his family. A lateral cephalogram is taken in natural head position and analysed with Indian norms.
+
+
+#### 3. Measurements (Table 25.15)
+
+(`OMS Reference` [p433-p434])
+
+| Measurement | Norm | Patient | Interpretation |
+|---|---|---|---|
+| SNA | 81.5 | 88 | Read with SNB |
+| SNB | 79 | 93 | Mandible forward |
+| ANB | 2.5 | -5 | True mandibular prognathism |
+| N-ANS | 40 mm | 55 mm | Excess anterior upper facial height |
+| ANS-Me | 62 mm | 68 mm | Excess anterior lower facial height |
+| Total anterior height | 102 +/- 5 mm | 123 mm | Excessive |
+| S-PNS | 32 +/- 5 mm | 55 mm | Excess posterior upper height |
+| PNS-MP | 55 mm | 33 mm | Reduced posterior lower height |
+| Total posterior height | 87 +/- 5 mm | 88 mm | Normal |
+| Jarabak ratio | 65% | 71.5% | Anticlockwise rotation with deep bite |
+| SN/MP | 31.3 | 28 | Skeletal deep bite |
+| Wit's (male) | -1 mm | -10 mm | Surgical correction of 9 mm |
+| Chin angle | 87.5 | 88.5 | Normal: no genioplasty |
+| Nasolabial angle | 110 +/- 5 | 135 | Move maxilla superiorly and anteriorly for lip support |
+| IMPA | 90 | 87 | Lower incisors retrusive |
+| Upper incisor to SN | 104 | 124 | Upper incisors protrusive |
+| Interincisal | 131 | 123 | Incisor procumbency; correct to avoid relapse |
+
+Posterior lower facial height could be increased and posterior upper height decreased in balance by Le Fort I osteotomy with mandibular push-back and clockwise rotation.
+
+
+#### 4. Final Treatment Plan
+
+(`OMS Reference` [p434-p435])
+
+1. **Phase I:** presurgical orthodontic correction of upper and lower incisor inclinations to their skeletal bases.
+2. **Phase II:** superior and forward repositioning of the maxilla by **Le Fort I osteotomy** with simultaneous mandibular push-back by **sagittal split osteotomy** and clockwise rotation of the mandible. Maxillary superior repositioning **8 to 10 mm**, anterior **4 mm**; mandibular push-back about **5 mm**.
+3. **Phase III:** postsurgical orthodontic detailing of the occlusion followed by retention.
+
+**Conclusion of the chapter:** the analysis can assess and diagnose orthognathic problems when combined with good clinical judgment.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a profile with arrows showing the maxilla moved up and forward and the mandible set back and rotated clockwise, with the millimetres. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Three phases of the plan
+
+| Phase | Work |
+| --- | --- |
+| I | Presurgical orthodontics |
+| II | Le Fort I up and forward; sagittal split set-back |
+| III | Postsurgical detailing and retention |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a profile with arrows showing the maxilla moved up and forward and the mandible set back and rotated clockwise, with the millimetres.
+
+
+### High-Yield Viva Voce Pearls
+- Chief complaint in the case? (Answer: Protrusive lower jaw with reverse bite)
+- Patient's ANB? (Answer: -5 degrees)
+- Patient's Wit's reading? (Answer: -10 mm)
+- Jarabak ratio of the patient? (Answer: 71.5%)
+- What does SN/MP of 28 mean? (Answer: Skeletal deep bite)
+- Why no genioplasty? (Answer: Chin angle 88.5 is near the norm of 87.5)
+- Which maxillary operation is planned? (Answer: Le Fort I osteotomy)
+- Which mandibular operation? (Answer: Sagittal split osteotomy)
+- Maxillary movements planned? (Answer: 8 to 10 mm superior and 4 mm anterior)
+- Mandibular push-back? (Answer: About 5 mm)
+- What is done first? (Answer: Presurgical orthodontics)
+- What follows surgery? (Answer: Orthodontic detailing and retention)
+
+
+---
+
+<a id='orthog_ch25_vsp'></a>
+## Virtual Surgical Planning and CAD/CAM Splints
+**Category:** Orthognathic Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- VSP is three-dimensional planning using CBCT and computer software (OMS Reference, p435).
+- Needs a 3D DICOM dataset, virtual models and optional facial photographs, with intraoral scan or electronic models (p435).
+- Software shows bony interferences in millimetres and condylar rotation (p436).
+- Stereolithographic splints replace mock surgery and laboratory splint making (p436).
+
+> [!TIP]
+> **Clinical Pearl:** The planning model is only as good as the condyle-fossa relationship recorded in centric.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss the recent advances in treatment planning of orthognathic surgery.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Virtual surgical planning.
+2. **[Predicted]** Advantages of VSP.
+3. **[Predicted]** CAD/CAM occlusal splint.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What does DICOM stand for?
+2. **[Predicted]** Name a planning software.
+3. **[Predicted]** What camera captures 3D facial photographs?
+
+
+#### 2. Concept and Requirements
+
+(`OMS Reference` [p435])
+
+- Three-dimensional planning using **cone beam computed tomography (CBCT)** and computer software, known as **virtual surgical planning (VSP)**.
+- A virtual environment visualizes craniofacial anatomy in 3D; simplified VSP is rapidly replacing traditional planning and model surgery.
+- Software provides **3D DICOM** (Digital Imaging and Communication in Medicine) data of the whole craniofacial complex, animates skeletal and facial changes in real time and outputs a precise surgical guide.
+- **Requirements:** 3D DICOM dataset, virtual models, optional facial photographs, combined with intraoral scan or electronic models for accurate virtual model surgery.
+
+
+#### 3. Steps
+
+(`OMS Reference` [p435-p437])
+
+1. **Acquiring a 3D digital copy of the patient:** a 3D stereophotogrammetric camera photographs the face; image fusion registers it on the CBCT to give a photorealistic 3D dataset at relatively low radiation dose. CBCT data are exported as DICOM of skeletal and dental structures with textured skin, in natural head position.
+2. **Computer aided 3D planning software:** several are available; **Dolphin Imaging (USA)** is one of the most used. Images are enhanced and segmented, landmarks plotted on 3D skull models, 3D cephalometric analysis done, teeth and vital structures measured; the diagnosis is shared with patient, team and residents.
+3. **Virtual surgery:** on 3D virtual models following the segmentation wizard; shows movements of segments, bony obstructions and overlaps and vital structures; different plans are compared, the best chosen, simulations discussed and animations stored.
+4. **Interference and condyle check:** overlaps are shown with values in millimetres to guide bone removal; preoperative assessment of rotation and translation in 3D reduces risks, surprises and operating time; shows how the condyle rotates when the segment is mobilized. The **condyle-fossa relationship in centric** is very important.
+5. **Soft tissue simulation:** soft tissue changes follow hard tissue changes, so both are predicted; useful for communication and for comparing with the actual result.
+6. **3D splint fabrication (CAD/CAM, 3D printer):** customized stereolithographic occlusal splint for intraoperative positioning of the jaws; replaces time consuming mock surgery and laboratory splint making and gives accurate splints in a fraction of the time.
+
+
+#### 4. Advantages of VSP
+
+(`OMS Reference` [p437])
+
+1. High precision 3D surface models and dynamic cephalometry for diagnosing skeletal discrepancy and evaluating growth and long term stability.
+2. Greater predictability and precision, especially in complex deformity.
+3. Simplifies choice of the optimum plan.
+4. Semiautomatic mirroring in facial asymmetry.
+5. Presurgical prediction of jaw movements with interactive bone cutting and segment repositioning.
+6. Visualizes and predicts soft and hard tissue change; a motivational tool.
+7. Predicts achievable balance of function and esthetics.
+8. Training module for residents.
+9. Stored online, saving space.
+10. Viewed in different locations.
+11. Assesses intraoperative difficulties.
+12. Accurate CAD/CAM splints obtained easily.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a flow from CBCT and 3D photograph to image fusion, virtual osteotomy, soft tissue simulation and printed splint. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Model surgery versus virtual surgery
+
+| Feature | Model surgery | Virtual surgery |
+| --- | --- | --- |
+| Splint | Made in the laboratory | 3D printed (CAD/CAM) |
+| Interferences | Hard to see | Shown in millimetres |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a flow from CBCT and 3D photograph to image fusion, virtual osteotomy, soft tissue simulation and printed splint.
+
+
+### High-Yield Viva Voce Pearls
+- What imaging is VSP built on? (Answer: CBCT)
+- Full form of DICOM? (Answer: Digital Imaging and Communication in Medicine)
+- Name a planning software. (Answer: Dolphin Imaging)
+- Which camera takes the 3D face photograph? (Answer: 3D stereophotogrammetric camera)
+- What is image fusion? (Answer: Registration of 3D photographs on CBCT)
+- How are interferences shown? (Answer: As values in millimetres)
+- Which relationship matters throughout planning? (Answer: Condyle-fossa relationship in centric)
+- How is the splint made? (Answer: CAD/CAM stereolithographic 3D printing)
+- What does it replace? (Answer: Mock surgery and laboratory splint making)
+- Advantage in asymmetry? (Answer: Semiautomatic mirroring)
+- Is soft tissue change predictable? (Answer: Yes, by soft tissue simulation)
+- Effect on operating time? (Answer: Reduces it)
 
 
 ---
@@ -66265,6 +67809,7 @@ Draw in exam: the plasma sterilizer cycle and a comparison of ultrasonic and pla
 - Sedation: midazolam 0.03-0.05 mg/kg to slurred speech; N2O 35-40% or less; Aldrete and PADSS 9 or more to discharge (p262-p266).
 - Dental chair GA: semisupine, mouth pack with tail; laryngospasm: 100% O2, propofol, suxamethonium 0.5 mg/kg (p269-p271).
 - Intubation: tube ID 7.0 (women) and 8.0 (men) mm; depth 21 and 23 cm at incisors; attempt within 30 seconds; confirm by auscultating both lungs.
+- Orthognathic norms: intercanthal 32, interpupillary 65, upper lip 22 (M) 20 (F), incisor show 2.5 mm; Indian SNA 81.5, SNB 79, ANB 2.5; Jarabak 65%; Wit's 0 (F), -1 mm (M).
 
 > [!TIP]
 > **Clinical Pearl:** Keep three number sets sharp: the nerve resting potential (-70 to -90 mV), the dose limits (4.4 or 7.0 mg/kg lignocaine; 0.2 or 0.04 mg epinephrine) and the injection depths (PSA 16 mm, Gow-Gates 25 mm, Vazirani-Akinosi 25-30 mm).
@@ -67148,6 +68693,22 @@ Draw in exam: the plasma sterilizer cycle and a comparison of ultrasonic and pla
 | Fiberoptic landmarks | Epiglottis, tracheal rings, carina |
 | Recovery phases | 0-24 h, 24-72 h, after 72 h |
 | Dental injury | 1 in 1000 |
+
+
+#### Ch 25: Orthognathic Diagnosis and Planning
+
+| Item | Value |
+|---|---|
+| Deformity incidence | 20% of population; 5% severe skeletal |
+| Options | Growth modification, camouflage, surgery |
+| Facial thirds | Equal; lower third split 1:2 |
+| Nasolabial angle | 100-110 (M), 110-120 (F) |
+| Facial contour angle | 8 to 11 degrees |
+| Jarabak ratio | 55-65% open bite; 65-80% deep bite |
+| SN/MP | 31.3 (Indian), 32 (Caucasian) |
+| Interincisal | 122 (Indian), 131 (Caucasian) |
+| PA cephalogram | Asymmetry |
+| Active condylar growth | Scintigraphy |
 
 
 ### High-Yield Viva Voce Pearls

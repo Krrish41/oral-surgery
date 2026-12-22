@@ -423,3 +423,8 @@ COMPARISON_PAIRS.extend(PRIN_COMPARISONS)
 from content.ga_extras import GA_PRESETS, GA_COMPARISONS
 CLASSIFICATION_PRESETS.update(GA_PRESETS)
 COMPARISON_PAIRS.extend(GA_COMPARISONS)
+
+# --- Section 6: Orthognathic Surgery (content/orthog_extras.py) ---
+from content.orthog_extras import ORTHOG_PRESETS, ORTHOG_COMPARISONS
+CLASSIFICATION_PRESETS.update(ORTHOG_PRESETS)
+COMPARISON_PAIRS.extend(ORTHOG_COMPARISONS)

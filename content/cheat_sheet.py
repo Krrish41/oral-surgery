@@ -253,3 +253,8 @@ CHAPTERS[0]['sections'].extend(PRIN_CHEAT_SECTIONS[k] for k in sorted(PRIN_CHEAT
 from content.ga_extras import GA_CHEAT_KEY_POINTS, GA_CHEAT_SECTIONS
 CHAPTERS[0]['key_points'].extend(GA_CHEAT_KEY_POINTS)
 CHAPTERS[0]['sections'].extend(GA_CHEAT_SECTIONS[k] for k in sorted(GA_CHEAT_SECTIONS))
+
+# --- Section 6: Orthognathic Surgery (content/orthog_extras.py) ---
+from content.orthog_extras import ORTHOG_CHEAT_KEY_POINTS, ORTHOG_CHEAT_SECTIONS
+CHAPTERS[0]['key_points'].extend(ORTHOG_CHEAT_KEY_POINTS)
+CHAPTERS[0]['sections'].extend(ORTHOG_CHEAT_SECTIONS[k] for k in sorted(ORTHOG_CHEAT_SECTIONS))

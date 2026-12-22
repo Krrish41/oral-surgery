@@ -710,3 +710,8 @@ FLASHCARDS.update(PRIN_FLASHCARDS)
 from content.ga_extras import GA_SCHEMATICS, GA_FLASHCARDS
 _SCHEMATICS.update(GA_SCHEMATICS)
 FLASHCARDS.update(GA_FLASHCARDS)
+
+# --- Section 6: Orthognathic Surgery (content/orthog_extras.py) ---
+from content.orthog_extras import ORTHOG_SCHEMATICS, ORTHOG_FLASHCARDS
+_SCHEMATICS.update(ORTHOG_SCHEMATICS)
+FLASHCARDS.update(ORTHOG_FLASHCARDS)
