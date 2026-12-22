@@ -495,4 +495,136 @@ EMERG_CHEAT_SECTIONS["ch52"] = {
 | Outcome | Arrest under **6** and CPR under **15** minutes `[p1086]` |""",
 }
 
-# --- chapter 53 onwards is appended below ---
+# ---------------------------------------------------------------- Chapter 53 schematics
+# Recent Advances (Section 18) registers into the same dictionaries so that one
+# import wires Sections 17 and 18.
+def _svg_pet():
+    body = _title("Principle of PET with FDG (OMS Reference p1089-p1090)")
+    body += _b(20, 40, 150, 40, ["FDG injected", "into a vein"], _BLU, 9)
+    body += _b(200, 40, 170, 40, ["Trapped in cells as", "2-deoxyglucose-6-phosphate"], _AMB, 9)
+    body += _b(400, 40, 150, 40, ["F-18 emits", "a positron"], _RED, 9)
+    body += _arrow("M170 60 L198 60") + _arrow("M370 60 L398 60")
+    body += '<circle cx="320" cy="170" r="14" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>'
+    body += _lab(320, 204, "annihilation with an electron", "middle", bold=True)
+    body += _arrow("M302 170 L110 170", "#b45309", 2.5) + _arrow("M338 170 L530 170", "#b45309", 2.5)
+    body += _arrow("M475 80 Q430 130 336 158")
+    for x in (60, 530):
+        body += _p(f"M{x} 135 L{x + 40} 135 L{x + 40} 205 L{x} 205 Z", "#e2e8f0", "#475569", 2)
+    body += _lab(80, 224, "Detector", "middle") + _lab(550, 224, "Detector", "middle")
+    body += _lab(320, 160, "two gamma photons, 180 degrees apart", "middle")
+    body += _lab(14, 248, "Malignant cells use more glucose; CT fused on the same device supplies the anatomy.")
+    return _svg(640, 258, body)
+
+
+def _svg_delta():
+    body = _title("Condylar stress lines and delta plate (OMS Reference p1101)")
+    body += _p("M250 300 L250 150 Q250 95 225 70 Q215 40 245 36 Q285 34 290 66 L300 100 Q325 130 345 75 L372 68 L380 300 Z", "#f5e6c8", "#92400e", 2)
+    body += _p("M254 290 Q252 150 232 66", stroke="#2563eb", width=3, dash=True)
+    body += _p("M376 290 L366 90 M290 92 Q320 140 356 100", stroke="#b91c1c", width=3, dash=True)
+    body += _p("M272 110 L252 215 L320 215 Z", "none", "#475569", 8)
+    for x, y in ((272, 92), (272, 112), (254, 214), (320, 214)):
+        body += f'<circle cx="{x}" cy="{y}" r="5" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>'
+    body += _p("M272 110 L272 90", stroke="#475569", width=8)
+    body += _lead(244, 180, 180, 180) + _lab(174, 176, "Compressive: posterior", "end", "#2563eb", bold=True)
+    body += _lead(368, 170, 420, 170) + _lab(426, 168, "Tensile: anterior border", color="#b91c1c", bold=True)
+    body += _lab(426, 182, "and below sigmoid notch", color="#b91c1c")
+    body += _lead(318, 205, 420, 230) + _lab(426, 232, "Delta plate: 20 mm long,", bold=True)
+    body += _lab(426, 246, "5 mm top, 12 mm base, 1 mm thick")
+    return _svg(640, 312, body)
+
+
+def _setup53():
+    _add("adv_ch53_imaging", _svg_pet(),
+         [("PET tracer?", "FDG"), ("MRI radiation?", "None"), ("CT best for?", "Bone"), ("PET mimic?", "Tuberculous node")],
+         "Imaging modalities",
+         [("CT", "bone", "3D, DICOM", "Models."), ("MRI", "soft tissue", "No radiation", "TMJ, tumor."),
+          ("PET/CT", "metabolic", "FDG uptake", "Staging.")])
+    _add("adv_ch53_models_guides", _flow("Digital planning workflow (OMS Reference p1090-p1092)", [
+        ("1 Scan", "CT, CBCT or MRI: DICOM"), ("2 Virtual model", "add surface images"), ("3 Plan", "osteotomy, implant, mirror"),
+        ("4 Print", "stereolithography and others"), ("5 Prepare", "prebent plate, guide, custom implant"), ("6 Operate", "shorter and exact")]),
+         [("Commonest printing method?", "Stereolithography"), ("Surface accuracy?", "0.5 mm"), ("Plate use of model?", "Prebending"), ("Scan file type?", "DICOM")],
+         "3D technologies",
+         [("Surface imaging", "face", "Stereophotogrammetry, laser", "Soft tissue."), ("Prototyping", "model", "Layered build", "Rehearse."),
+          ("Guides", "template", "From virtual plan", "Transfer.")])
+    _add("adv_ch53_navigation_robotics", _flow("Navigation and robotic surgery (OMS Reference p1092-p1093)", [
+        ("Virtual patient", "from preoperative scans"), ("Fiducial markers", "same points on both"), ("Trackers", "optical or electromagnetic"),
+        ("Live position", "patient and instrument"), ("Robot", "surgeon controls the arm"), ("TORS", "less blood loss, scar and stay")]),
+         [("Fiducials?", "Stable tracking landmarks"), ("Tracking sources?", "Optical, electromagnetic"), ("Robot?", "da Vinci"), ("TORS means?", "Transoral robotic system")],
+         "Computer aided surgery",
+         [("Navigation", "tracks", "Fiducial based", "Guides the hand."), ("Robotics", "moves", "Surgeon controlled", "Minimal access.")])
+    _add("adv_ch53_endoscopy", _flow("Uses of the endoscope (OMS Reference p1093-p1094)", [
+        ("Sinus", "functional endoscopic sinus surgery"), ("Skull and face", "synostosis, brow lift, frontal sinus"), ("Orbit", "decompression"),
+        ("Condyle", "transoral fixation, no visible scar"), ("Salivary duct", "stones, strictures, plugs"), ("Airway and TMJ", "fiberoptic intubation, arthroscopy")]),
+         [("First use?", "Sinus surgery"), ("Duct scope?", "Sialoendoscope"), ("Nerve spared?", "Facial"), ("Stricture therapy?", "Balloon dilation")],
+         "Endoscopic fields",
+         [("Sinus", "standard", "FESS", "First use."), ("Trauma", "condyle", "Transoral", "Hidden scar."), ("Gland", "duct", "Sialoendoscopy", "Gland saved.")])
+    _add("adv_ch53_tissue_engineering", _flow("Tissue engineering triad (OMS Reference p1094-p1096)", [
+        ("Stem cells", "marrow, fat, dental tissues"), ("Scaffold", "resorbable, CAD/CAM shaped"), ("Signals", "BMPs, TGF beta-1, VEGF"),
+        ("Construct", "cells on scaffold, ex vivo"), ("Implant", "into the defect"), ("Limit", "blood supply")]),
+         [("Triad?", "Cells, scaffold, signals"), ("Approved BMP?", "rhBMP-2"), ("Construct?", "Scaffold plus cells"), ("Main limit?", "Blood supply")],
+         "Cell sources",
+         [("Marrow and fat", "adult", "Autologous", "Clinical."), ("Dental", "adult", "Pulp, follicle", "Third molars."), ("Embryonic", "research", "Blastocyst", "Teratoma risk.")])
+    _add("adv_ch53_local_anesthesia", _flow("Advances in local anesthesia (OMS Reference p1096-p1097)", [
+        ("Articaine", "4% amide, 7 mg/kg, ester side chain"), ("Better diffusion", "buccal infiltration reaches palate"), ("Reversal", "phentolamine mesylate, alpha blocker"),
+        ("Limits", "not under 6 years or 15 kg"), ("Devices", "VibraJect, DentalVibe, Accupal"), ("Computer", "CompuDent")]),
+         [("Articaine maximum?", "7 mg/kg"), ("Reversal agent?", "Phentolamine"), ("Metabolism?", "Plasma and liver"), ("Equals which lidocaine?", "2%")],
+         "Newer options",
+         [("Articaine", "drug", "4% with adrenaline", "Infiltration."), ("Phentolamine", "reversal", "Vasodilator", "Shorter numbness."), ("Vibration", "device", "Gate effect", "Less pain.")])
+    _add("adv_ch53_tmj", _flow("TMJ advances (OMS Reference p1097)", [
+        ("Arthroscopy", "two portals: scope and probe"), ("One point", "1.2 mm scope, 18 G size"), ("Laser", "cuts through the scope"),
+        ("Gap arthroplasty", "leaves dead space"), ("Buccal fat pad", "preauricular route, fills space"), ("Result", "no clot, less reankylosis")]),
+         [("One point scope?", "1.2 mm"), ("Portals?", "Two"), ("Interposed tissue?", "Buccal pad of fat"), ("Fat found?", "Anteromedial to coronoid")],
+         "TMJ procedures",
+         [("Arthrocentesis", "lavage", "Minimal", "Office."), ("Arthroscopy", "vision", "Two portals", "Lysis."), ("Fat flap", "open", "Fills gap", "Prevents reankylosis.")])
+    _add("adv_ch53_fixation_resorbable", _flow("Newer fixation: IMF and resorbable (OMS Reference p1098-p1100)", [
+        ("IMF screws", "quick; avoid roots"), ("Rapid IMF", "bands and elastic chain, 3 weeks"), ("PLLA", "strong, slow"),
+        ("PLDA", "weak, fast"), ("Resorption", "hydrolysis, 12-24 months"), ("SonicWeld", "ultrasonic pin welds to plate")]),
+         [("Strongest polymer?", "PLLA"), ("Resorption time?", "12-24 months"), ("IMF screw risk?", "Root injury"), ("SonicWeld energy?", "Ultrasound")],
+         "Fixation materials",
+         [("Titanium", "metal", "Strong", "Artifact, removal."), ("PLA/PGA", "polymer", "Disappears", "Bulky."), ("PDLLA pin", "weld", "10 weeks strength", "Not load bearing.")])
+    _add("adv_ch53_fixation_plates", _svg_delta(),
+         [("3D plate author?", "Farmand, 1992"), ("Tensile border?", "Anterior"), ("Locking angle range?", "15 degrees either way"), ("Pore size?", "100-250 micrometres")],
+         "Plate designs",
+         [("Locking", "internal fixator", "Screw threads into plate", "No compression."), ("3D", "quadrangle", "Crossbars", "Shape gives stability."),
+          ("Delta", "condyle", "Triangular", "High neck fractures."), ("Trapezoidal", "condyle", "Follows strain lines", "Stable.")])
+    _add("adv_ch53_hemostats", _flow("Newer topical hemostats (OMS Reference p1103-p1105)", [
+        ("Ostene", "soluble bone hemostat, 48 h"), ("ActCel, Gelitacel", "cellulose gauzes"), ("Chitosan", "charge traps red cells"),
+        ("HemoStase", "plant powder, 24-48 h"), ("QuikClot", "activates XI and XII"), ("Floseal", "thrombin and gelatin"),
+        ("Fibrin sealant", "10-14 days, dry field"), ("Artiss", "premixed, skin grafts"), ("Feracrylum", "activates thrombin, antimicrobial")]),
+         [("Bone wax substitute?", "Ostene"), ("Factor independent?", "Chitosan"), ("Floseal needs?", "Fibrinogen"), ("Gelitacel absorbed?", "96 hours")],
+         "Hemostats by action",
+         [("Mechanical", "barrier", "Ostene, gauzes", "Physical."), ("Charge", "cells", "Chitosan", "Factor free."), ("Biological", "fibrin", "Floseal, sealants", "Potent.")])
+    _add("adv_ch53_atraumatic", _flow("Atraumatic extraction tools (OMS Reference p1105-p1108)", [
+        ("Luxator", "thin blade, apical force"), ("Manual periotome", "2-3 mm taps, proximal"), ("Powered periotome", "10 settings, 2-4 mm"),
+        ("Piezotome", "piezosurgery tip"), ("Easy X-TRAC", "screw and lever"), ("Physics forceps", "class I lever with bumper")]),
+         [("Avoid which side?", "Buccal"), ("Physics forceps fulcrum?", "Bumper"), ("Periotome principle?", "Wedge"), ("Screw reuse?", "Three times")],
+         "Tools",
+         [("Cut ligament", "blade", "Luxator, periotomes, piezotome", "Sever."), ("Pull", "screw", "Easy X-TRAC", "Single roots."), ("Lever", "forceps", "Physics forceps", "Loosen.")])
+    _add("adv_ch53_dissection_sterilization", _flow("Dissection and sterilization (OMS Reference p1108-p1109)", [
+        ("Harmonic scalpel", "25-55 kHz, less heat"), ("Plasma dissector", "bipolar, 40-70 degrees C"), ("Sterrad", "peroxide plasma, vacuum"),
+        ("Conditions", "37-44 degrees C, 55-75 min"), ("By-products", "oxygen and water"), ("Not for", "cotton, linen, paper")]),
+         [("Scalpel frequency?", "25-55 kHz"), ("Sterilizer temperature?", "37-44 degrees C"), ("Aeration needed?", "No"), ("Unsuitable?", "Paper and cloth")],
+         "Devices",
+         [("Ultrasonic", "vibration", "Cut and coagulate", "Little heat."), ("Plasma", "ionized saline", "Bipolar", "Bloodless."), ("Sterilizer", "radicals", "Low temperature", "Kills spores.")])
+
+
+_setup53()
+
+EMERG_CHEAT_KEY_POINTS.append(
+    "Recent advances (Ch 53): articaine 4% maximum 7 mg/kg; PLLA strongest resorbable polymer; one point scope 1.2 mm; "
+    "plasma sterilizer 37-44 degrees C (OMS Reference, p1089-p1109).")
+
+EMERG_CHEAT_SECTIONS["ch53"] = {
+    "title": "Recent Advances (Ch 53): Numbers and Names",
+    "content": """| Item | Exact Value / Fact (`OMS Reference`) |
+|---|---|
+| Surface imaging accuracy | **0.5 mm** `[p1090]` |
+| Articaine | **4%**, maximum **7 mg/kg**, FDA 2000 `[p1096]` |
+| Phentolamine | FDA 2009; not under 6 years or 15 kg `[p1096]` |
+| One point arthroscope | **1.2 mm** `[p1097]` |
+| Resorbable plates | 12-24 months; PLLA strongest `[p1098]` |
+| 3D plate | Farmand, **1992** `[p1101]` |
+| Porous polyethylene pores | **100-250 micrometres** `[p1103]` |
+| Harmonic scalpel | **25-55 kHz** `[p1108]` |
+| Plasma sterilizer | **37-44 degrees C**, 55-75 minutes `[p1108-p1109]` |""",
+}

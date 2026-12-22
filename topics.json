@@ -5225,18 +5225,246 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
-    "title": "Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 38,
-    "readingTime": "38 min read",
+    "id": "advances-in-imaging-digital-radiography-ct-mri-pet-and-pet-ct",
+    "title": "Advances in Imaging: Digital Radiography, CT, MRI, PET and PET/CT",
+    "category": "Recent Advances",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
     "portal": "omfs",
     "portalName": "Oral and Maxillofacial Surgery Pro",
     "paper": "Year IV \u00b7 OMFS",
     "chapter": 276,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/advances-in-imaging-digital-radiography-ct-mri-pet-and-pet-ct",
+    "order": 276,
+    "tags": [
+      "Recent Advances",
+      "omfs",
+      "advances-in-imaging-digital-radiography-ct-mri-pet-and-pet-ct"
+    ]
+  },
+  {
+    "id": "3d-surface-imaging-rapid-prototyping-stereolithography-surgical-guides-and-custom-implants",
+    "title": "3D Surface Imaging, Rapid Prototyping, Stereolithography, Surgical Guides and Custom Implants",
+    "category": "Recent Advances",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 277,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/3d-surface-imaging-rapid-prototyping-stereolithography-surgical-guides-and-custom-implants",
+    "order": 277,
+    "tags": [
+      "Recent Advances",
+      "omfs",
+      "3d-surface-imaging-rapid-prototyping-stereolithography-surgical-guides-and-custom-implants"
+    ]
+  },
+  {
+    "id": "intraoperative-navigation-and-robotic-surgery",
+    "title": "Intraoperative Navigation and Robotic Surgery",
+    "category": "Recent Advances",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 278,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/intraoperative-navigation-and-robotic-surgery",
+    "order": 278,
+    "tags": [
+      "Recent Advances",
+      "omfs",
+      "intraoperative-navigation-and-robotic-surgery"
+    ]
+  },
+  {
+    "id": "minimally-invasive-surgery-and-endoscopy-in-the-maxillofacial-region",
+    "title": "Minimally Invasive Surgery and Endoscopy in the Maxillofacial Region",
+    "category": "Recent Advances",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 279,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/minimally-invasive-surgery-and-endoscopy-in-the-maxillofacial-region",
+    "order": 279,
+    "tags": [
+      "Recent Advances",
+      "omfs",
+      "minimally-invasive-surgery-and-endoscopy-in-the-maxillofacial-region"
+    ]
+  },
+  {
+    "id": "tissue-engineering-and-regeneration-bmp-stem-cells-and-scaffolds",
+    "title": "Tissue Engineering and Regeneration: BMP, Stem Cells and Scaffolds",
+    "category": "Recent Advances",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 280,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/tissue-engineering-and-regeneration-bmp-stem-cells-and-scaffolds",
+    "order": 280,
+    "tags": [
+      "Recent Advances",
+      "omfs",
+      "tissue-engineering-and-regeneration-bmp-stem-cells-and-scaffolds"
+    ]
+  },
+  {
+    "id": "advances-in-local-anesthesia-articaine-phentolamine-reversal-and-delivery-devices",
+    "title": "Advances in Local Anesthesia: Articaine, Phentolamine Reversal and Delivery Devices",
+    "category": "Recent Advances",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 281,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/advances-in-local-anesthesia-articaine-phentolamine-reversal-and-delivery-devices",
+    "order": 281,
+    "tags": [
+      "Recent Advances",
+      "omfs",
+      "advances-in-local-anesthesia-articaine-phentolamine-reversal-and-delivery-devices"
+    ]
+  },
+  {
+    "id": "advances-in-tmj-surgery-arthroscopy-one-point-arthroscopy-and-buccal-pad-of-fat",
+    "title": "Advances in TMJ Surgery: Arthroscopy, One Point Arthroscopy and Buccal Pad of Fat",
+    "category": "Recent Advances",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 282,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/advances-in-tmj-surgery-arthroscopy-one-point-arthroscopy-and-buccal-pad-of-fat",
+    "order": 282,
+    "tags": [
+      "Recent Advances",
+      "omfs",
+      "advances-in-tmj-surgery-arthroscopy-one-point-arthroscopy-and-buccal-pad-of-fat"
+    ]
+  },
+  {
+    "id": "trauma-advances-i-imf-screws-rapid-imf-resorbable-plates-and-sonicweld",
+    "title": "Trauma Advances I: IMF Screws, Rapid IMF, Resorbable Plates and SonicWeld",
+    "category": "Recent Advances",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 283,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/trauma-advances-i-imf-screws-rapid-imf-resorbable-plates-and-sonicweld",
+    "order": 283,
+    "tags": [
+      "Recent Advances",
+      "omfs",
+      "trauma-advances-i-imf-screws-rapid-imf-resorbable-plates-and-sonicweld"
+    ]
+  },
+  {
+    "id": "trauma-advances-ii-self-drilling-screws-locking-3d-and-condylar-plates-porous-polyethylene",
+    "title": "Trauma Advances II: Self-drilling Screws, Locking, 3D and Condylar Plates, Porous Polyethylene",
+    "category": "Recent Advances",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 284,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/trauma-advances-ii-self-drilling-screws-locking-3d-and-condylar-plates-porous-polyethylene",
+    "order": 284,
+    "tags": [
+      "Recent Advances",
+      "omfs",
+      "trauma-advances-ii-self-drilling-screws-locking-3d-and-condylar-plates-porous-polyethylene"
+    ]
+  },
+  {
+    "id": "advances-in-topical-hemostatic-agents-and-tissue-sealants",
+    "title": "Advances in Topical Hemostatic Agents and Tissue Sealants",
+    "category": "Recent Advances",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 285,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/advances-in-topical-hemostatic-agents-and-tissue-sealants",
+    "order": 285,
+    "tags": [
+      "Recent Advances",
+      "omfs",
+      "advances-in-topical-hemostatic-agents-and-tissue-sealants"
+    ]
+  },
+  {
+    "id": "atraumatic-extraction-luxators-periotomes-piezotome-easy-x-trac-and-physics-forceps",
+    "title": "Atraumatic Extraction: Luxators, Periotomes, Piezotome, Easy X-TRAC and Physics Forceps",
+    "category": "Recent Advances",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 286,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/atraumatic-extraction-luxators-periotomes-piezotome-easy-x-trac-and-physics-forceps",
+    "order": 286,
+    "tags": [
+      "Recent Advances",
+      "omfs",
+      "atraumatic-extraction-luxators-periotomes-piezotome-easy-x-trac-and-physics-forceps"
+    ]
+  },
+  {
+    "id": "ultrasonic-and-plasma-tissue-dissection-hydrogen-peroxide-gas-plasma-sterilization",
+    "title": "Ultrasonic and Plasma Tissue Dissection; Hydrogen Peroxide Gas Plasma Sterilization",
+    "category": "Recent Advances",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 287,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/ultrasonic-and-plasma-tissue-dissection-hydrogen-peroxide-gas-plasma-sterilization",
+    "order": 287,
+    "tags": [
+      "Recent Advances",
+      "omfs",
+      "ultrasonic-and-plasma-tissue-dissection-hydrogen-peroxide-gas-plasma-sterilization"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
+    "title": "Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 39,
+    "readingTime": "39 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 288,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/oral-surgery/#/topic/rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
-    "order": 276,
+    "order": 288,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "omfs",

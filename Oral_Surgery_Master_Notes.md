@@ -278,7 +278,19 @@
 273. [Basic Life Support: Circulation Check and External Cardiac Compression](#emerg_ch52_compression) - *Medical Emergencies*
 274. [Advanced Cardiac Life Support: Surveys and Drug Therapy](#emerg_ch52_acls) - *Medical Emergencies*
 275. [Other CPR Drugs, Post-Arrest Complications and Outcome of Resuscitation](#emerg_ch52_outcome) - *Medical Emergencies*
-276. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+276. [Advances in Imaging: Digital Radiography, CT, MRI, PET and PET/CT](#adv_ch53_imaging) - *Recent Advances*
+277. [3D Surface Imaging, Rapid Prototyping, Stereolithography, Surgical Guides and Custom Implants](#adv_ch53_models_guides) - *Recent Advances*
+278. [Intraoperative Navigation and Robotic Surgery](#adv_ch53_navigation_robotics) - *Recent Advances*
+279. [Minimally Invasive Surgery and Endoscopy in the Maxillofacial Region](#adv_ch53_endoscopy) - *Recent Advances*
+280. [Tissue Engineering and Regeneration: BMP, Stem Cells and Scaffolds](#adv_ch53_tissue_engineering) - *Recent Advances*
+281. [Advances in Local Anesthesia: Articaine, Phentolamine Reversal and Delivery Devices](#adv_ch53_local_anesthesia) - *Recent Advances*
+282. [Advances in TMJ Surgery: Arthroscopy, One Point Arthroscopy and Buccal Pad of Fat](#adv_ch53_tmj) - *Recent Advances*
+283. [Trauma Advances I: IMF Screws, Rapid IMF, Resorbable Plates and SonicWeld](#adv_ch53_fixation_resorbable) - *Recent Advances*
+284. [Trauma Advances II: Self-drilling Screws, Locking, 3D and Condylar Plates, Porous Polyethylene](#adv_ch53_fixation_plates) - *Recent Advances*
+285. [Advances in Topical Hemostatic Agents and Tissue Sealants](#adv_ch53_hemostats) - *Recent Advances*
+286. [Atraumatic Extraction: Luxators, Periotomes, Piezotome, Easy X-TRAC and Physics Forceps](#adv_ch53_atraumatic) - *Recent Advances*
+287. [Ultrasonic and Plasma Tissue Dissection; Hydrogen Peroxide Gas Plasma Sterilization](#adv_ch53_dissection_sterilization) - *Recent Advances*
+288. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -44596,6 +44608,1531 @@ Draw in exam: a chart of complications of CPR by organ, with the 6 and 15 minute
 
 ---
 
+<a id='adv_ch53_imaging'></a>
+## Advances in Imaging: Digital Radiography, CT, MRI, PET and PET/CT
+**Category:** Recent Advances | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- CT shows bone better than soft tissue; DICOM data can build 3D models (OMS Reference, p1089).
+- MRI uses no ionizing radiation and gives excellent soft tissue detail (p1089).
+- FDG is the most widely used PET tracer; it is trapped as 2-deoxyglucose-6-phosphate (p1089).
+- PET/CT combines metabolic and anatomic information on one device (p1090).
+- Benign causes such as tuberculous cervical nodes may mimic malignancy on PET (p1090).
+
+> [!TIP]
+> **Clinical Pearl:** PET lights up glucose use, not cancer: infection and inflammation glow too.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Write about the recent advances in imaging in oral and maxillofacial surgery.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** PET/CT in head and neck cancer.
+2. **[Predicted]** MRI in maxillofacial surgery.
+3. **[Predicted]** CT and 3D reconstruction.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which tracer is commonest in PET?
+2. **[Predicted]** Why is MRI radiation free useful?
+3. **[Predicted]** What is DICOM?
+
+
+#### 2. Digital Radiography, CT and MRI
+
+(`OMS Reference` [p1089])
+
+**Digital radiography:** images instantly, less ionizing radiation; easy storage, manipulation and retrieval.
+
+**CT**
+
+- Invaluable for craniofacial morphology; better for bone than soft tissue.
+- Multislice scanners capture all three planes in seconds.
+- **CT angiograms** show vascular anatomy in vascular lesions.
+- **DICOM** (digital imaging and communication in medicine) files can build actual 3D models.
+
+**MRI**
+
+- Faster machines; no long stay in closed chambers.
+- **No ionizing radiation**, excellent soft tissue detail.
+- Head and neck malignancies, TMJ pathology, vascular lesions.
+- MR angiograms help differentiate **high flow from low flow** vascular malformations.
+- MRI DICOM data can also produce stereolithographic models.
+
+
+#### 3. PET: Principle
+
+(`OMS Reference` [p1089-p1090])
+
+> "The PET is used to study in vivo metabolic processes by using physiologically active compounds labeled with short-acting positron emitting isotopes."
+
+- Tracers: **oxygen-15, nitrogen-13, fluorine-18** bound to metabolic molecules.
+- **Fluorodeoxyglucose (FDG)** is the most widely used.
+
+1. Given IV, FDG is trapped in cells as 2-deoxyglucose-6-phosphate.
+2. The unstable fluorine nucleus emits a **positron**.
+3. The positron travels a millimetre or less and meets an electron: **annihilation**.
+4. Two **gamma photons** are released at about **180 degrees**.
+5. Detectors build three dimensional images of glucose uptake.
+
+Malignant cells are detected because of **increased glucose metabolism**.
+
+
+#### 4. PET/CT: Advantages and Uses
+
+(`OMS Reference` [p1090])
+
+- PET alone correlates poorly with anatomy, so it is read with CT or MRI; **PET/CT on one device** gives excellent localization.
+
+**Uses**
+
+1. Early detection before morphological change.
+2. Staging, response to nonsurgical therapy, early recurrence.
+3. Metastatic or recurrent disease and **occult primary** of unknown origin.
+4. Demarcating tumor margins where clinical assessment is hard.
+5. Separating recurrence from changes after surgery or radiotherapy.
+6. Whether enlarged nodes are involved or reactive; small foci.
+7. Whole body in one step with much lower dose than whole body CT.
+8. TMJ growth abnormalities such as **condylar hyperplasia**.
+
+
+#### 5. Limitations
+
+(`OMS Reference` [p1090])
+
+- Benign causes and artifacts can simulate FDG uptake, for example **tuberculous cervical lymph nodes**.
+- Radiologists and nuclear medicine physicians must know head and neck uptake patterns.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the PET principle: FDG trapped, positron emitted, annihilation, two photons at 180 degrees. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### CT versus MRI versus PET/CT
+
+| Feature | CT | MRI | PET/CT |
+| --- | --- | --- | --- |
+| Best for | Bone | Soft tissue | Metabolic activity with anatomy |
+| Radiation | Ionizing | None | Ionizing |
+| Typical use | Trauma, 3D models | TMJ, tumors, vessels | Staging, recurrence |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the PET principle: FDG trapped, positron emitted, annihilation, two photons at 180 degrees.
+
+
+### High-Yield Viva Voce Pearls
+- Which tissue does CT show better? (Answer: Bone)
+- What is DICOM? (Answer: Digital imaging and communication in medicine)
+- Main advantage of MRI? (Answer: No ionizing radiation and excellent soft tissue detail)
+- How does MRI angiography help vascular lesions? (Answer: Separates high flow from low flow)
+- Commonest PET tracer? (Answer: Fluorodeoxyglucose)
+- Trapped form of FDG? (Answer: 2-deoxyglucose-6-phosphate)
+- Angle between annihilation photons? (Answer: About 180 degrees)
+- Why do tumors show on PET? (Answer: Increased glucose metabolism)
+- Weakness of PET alone? (Answer: Poor anatomical correlation)
+- A benign mimic on PET? (Answer: Tuberculous cervical lymph node)
+- TMJ use of PET/CT? (Answer: Condylar hyperplasia)
+- Name three positron tracers. (Answer: Oxygen-15, nitrogen-13, fluorine-18)
+
+
+---
+
+<a id='adv_ch53_models_guides'></a>
+## 3D Surface Imaging, Rapid Prototyping, Stereolithography, Surgical Guides and Custom Implants
+**Category:** Recent Advances | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Stereophotogrammetry and laser surface scanning capture the face in 3D, accurate to 0.5 mm (OMS Reference, p1090).
+- Rapid prototyping creates physical models from medical scan data, layer by layer (p1091).
+- Stereolithography is the most used technology: a laser solidifies ultraviolet sensitive resin (p1091).
+- Surgical guides reproduce the virtual plan and reduce operating time (p1092).
+- Mirror imaging of the normal side guides reconstruction (p1092).
+
+> [!TIP]
+> **Clinical Pearl:** Plan on the screen, rehearse on the model, bend the plate before the incision.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the applications of rapid prototyping and computer assisted planning in maxillofacial surgery.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Stereolithography.
+2. **[Predicted]** Surgical guides.
+3. **[Predicted]** Stereophotogrammetry.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What is rapid prototyping?
+2. **[Predicted]** Name the technologies used.
+3. **[Predicted]** How is a mirror image useful?
+
+
+#### 2. 3D Surface Imaging
+
+(`OMS Reference` [p1090-p1091])
+
+| Technique | How it works |
+|---|---|
+| **Stereophotogrammetry** | Two or three cameras linked to a computer capture a stereo image by triangulation |
+| **Laser surface scanning** | Light and camera record the exact position of surface points |
+
+- Accuracy up to **0.5 mm**.
+- Diagnosis, planning, comparing outcomes; orthognathic surgery, orthodontics, craniofacial deformities.
+- Soft tissue photographs can be superimposed on CT or CBCT bone data, allowing 3D cephalometry.
+
+
+#### 3. Rapid Prototyping
+
+(`OMS Reference` [p1091])
+
+> "Rapid prototyping is the process of creation of physical models from medical scan data."
+
+- Built in layers; reproduces internal and external anatomy.
+- Data from CT, CBCT or MRI.
+
+**Technologies (industrial in origin)**
+
+1. Stereolithography (most common).
+2. Selective laser sintering.
+3. 3D printing.
+4. Fused deposition modeling.
+5. Digital light processing.
+6. Polyjet modeling.
+
+
+#### 4. Uses of Stereolithographic Models
+
+(`OMS Reference` [p1091])
+
+- Stereolithography selectively solidifies an **ultraviolet sensitive liquid medical resin** with a laser.
+- Diagnosis, surgical planning, teaching.
+- Custom implants and prosthetic devices.
+- Wax replacement of avulsed structures or mirror image structures.
+- **Prebending osteosynthesis plates**, fabricating templates, choosing stock alloplasts.
+- Surgical guides and tissue engineering scaffolds.
+
+
+#### 5. Surgical Guides and Custom Implants
+
+(`OMS Reference` [p1091-p1092])
+
+- CT or CBCT data becomes a virtual 3D model.
+- Virtual planning for orthognathic surgery, distraction osteogenesis, implants.
+- Produces surgical guides, stents, customized implants; operation follows the plan with **less operating time**.
+- Implant templates transfer the planned position and avoid errors and injury to the **inferior alveolar nerve canal**.
+- Osteotomy, distractor placement and occlusal wafer guides.
+- Guides are a reliable **physical alternative to computer guided navigation**.
+- Mirror image of the normal side guides reconstruction; prototyping makes patient-specific implants.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a workflow: CT or CBCT, DICOM, virtual plan, printed model or guide, surgery. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Surgical guide versus navigation
+
+| Feature | Surgical guide | Navigation |
+| --- | --- | --- |
+| Nature | Physical template | Real time tracking |
+| Made | Before surgery by prototyping | Uses scans and fiducial markers |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a workflow: CT or CBCT, DICOM, virtual plan, printed model or guide, surgery.
+
+
+### High-Yield Viva Voce Pearls
+- Two 3D surface imaging methods? (Answer: Stereophotogrammetry and laser surface scanning)
+- Principle of stereophotogrammetry? (Answer: Triangulation with two or three cameras)
+- Accuracy of surface images? (Answer: Up to 0.5 mm)
+- Define rapid prototyping. (Answer: Creation of physical models from medical scan data)
+- Commonest technology? (Answer: Stereolithography)
+- Material in stereolithography? (Answer: Ultraviolet sensitive liquid resin)
+- What cures it? (Answer: A laser beam)
+- Use of models for plates? (Answer: Prebending)
+- Guides for orthognathic surgery? (Answer: Osteotomy, distractor and occlusal wafer guides)
+- Nerve protected by implant templates? (Answer: Inferior alveolar)
+- Use of mirror imaging? (Answer: Reconstruct the abnormal side from the normal)
+- Scan sources for models? (Answer: CT, CBCT or MRI)
+
+
+---
+
+<a id='adv_ch53_navigation_robotics'></a>
+## Intraoperative Navigation and Robotic Surgery
+**Category:** Recent Advances | **Standard:** 15-Mark Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- Image guided surgery allows smaller incisions, direct access and less invasive procedures (OMS Reference, p1093).
+- Fiducial markers are stable landmarks identified on both the virtual and actual patient (p1093).
+- Tracking uses optical or electromagnetic transmitters, one on the patient and one on the instrument (p1093).
+- Robotic surgery: the surgeon controls a robotic arm from a distance (p1093).
+- Transoral robotic surgery (da Vinci based) means less blood loss, scarring and hospital stay (p1093).
+
+> [!TIP]
+> **Clinical Pearl:** Navigation tells the surgeon where the instrument is; a robot moves it.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** What is image guided surgery? Describe intraoperative navigation and robotic surgery.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Fiducial markers.
+2. **[Predicted]** Transoral robotic surgery.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Define fiducial markers.
+2. **[Predicted]** Which tracking sources are used?
+3. **[Predicted]** Advantages of TORS.
+
+
+#### 2. Why Navigation
+
+(`OMS Reference` [p1092-p1093])
+
+- Cranial surgery has complex anatomy, high-risk structures and high functional and esthetic demands.
+- Conventionally the surgeon transfers the plan by spatial sense and experience.
+- Image guided surgery integrates preoperative 3D imaging with intraoperative manipulation and navigation in sensitive areas.
+
+**Benefits:** smaller incisions, direct access to targets, less invasive procedures; control in difficult areas and fewer human errors.
+
+
+#### 3. Components and Principle
+
+(`OMS Reference` [p1093])
+
+1. A **virtual patient** is generated from preoperative scans.
+2. Stable landmarks are identified on both virtual and actual patient: **fiducial markers**.
+3. Tracking by **transmitters** using an optical or electromagnetic source: one on the patient, one on the instrument.
+4. The computer integrates actual and virtual data using the fiducials and locates patient and instrument in space.
+
+Also used in neurosurgery, endoscopic sinus surgery and some orthopedic procedures.
+
+
+#### 4. Robotic Surgery
+
+(`OMS Reference` [p1093])
+
+- A **robotic arm controlled by the surgeon**, sitting away from the table, performs the procedure.
+- Great precision in difficult areas through minimal access.
+- **TORS** (transoral robotic system, da Vinci arm) for difficult head and neck surgery.
+
+**Benefits of TORS:** less invasive, fewer complications, shorter stay, less blood loss, little scarring, fewer temporary and permanent effects such as loss of speech or swallowing, greater precision, less pain and nerve damage.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the navigation loop: scan, virtual patient, fiducials, trackers on patient and instrument, live position. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Conventional versus image guided surgery
+
+| Feature | Conventional | Image guided |
+| --- | --- | --- |
+| Plan transfer | Surgeon's spatial sense | Computer integration |
+| Incision | Larger | Smaller |
+| Error | More dependent on skill | Reduced |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the navigation loop: scan, virtual patient, fiducials, trackers on patient and instrument, live position.
+
+
+### High-Yield Viva Voce Pearls
+- Benefits of image guided surgery? (Answer: Smaller incisions, direct access, less invasive)
+- What are fiducial markers? (Answer: Stable landmarks on virtual and actual patient used as tracking guides)
+- Two tracking sources? (Answer: Optical and electromagnetic)
+- How many transmitters? (Answer: Two)
+- Where are they placed? (Answer: One on the patient, one on the instrument)
+- Other specialties using it? (Answer: Neurosurgery, sinus surgery, orthopedics)
+- Who controls a surgical robot? (Answer: The surgeon, from a distance)
+- Expand TORS. (Answer: Transoral robotic system)
+- Robot named in the chapter? (Answer: da Vinci)
+- Two functions spared better by TORS? (Answer: Speech and swallowing)
+- Effect on hospital stay? (Answer: Shorter)
+- Effect on blood loss? (Answer: Less)
+
+
+---
+
+<a id='adv_ch53_endoscopy'></a>
+## Minimally Invasive Surgery and Endoscopy in the Maxillofacial Region
+**Category:** Recent Advances | **Standard:** 15-Mark Essay Model | **Reading Time:** 9 min read
+
+### High-Yield Key Points
+- First endoscopic application was sinus surgery; functional endoscopic sinus surgery is standard of care (OMS Reference, p1093).
+- Uses: synostosis, brow lift, frontal sinus fracture, orbital decompression, osteotomies, condylar fractures (p1093).
+- Endoscopic condylar fixation: limited transoral incision, invisible scar, minimal facial nerve risk (p1094).
+- Sialoendoscopy removes stones without open surgery and is advised when the stone is not seen radiologically (p1094).
+- Fiberoptic assisted intubation helps in difficult airways (p1094).
+
+> [!TIP]
+> **Clinical Pearl:** A small incision moves the difficulty from the tissues to the surgeon's eye and hands.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss the role of endoscopes in oral and maxillofacial surgery.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Sialoendoscopy.
+2. **[Predicted]** Endoscopic assisted reduction of condylar fractures.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** First endoscopic surgical application?
+2. **[Predicted]** Why is the facial nerve safer?
+3. **[Predicted]** Uses of sialoendoscopy?
+
+
+#### 2. Development and Applications
+
+(`OMS Reference` [p1093])
+
+- Improved optics and instruments; **flexible endoscopes** changed many fields.
+- First applied in sinus surgery; **functional endoscopic sinus surgery** is now standard of care.
+
+**Craniomaxillofacial uses**
+
+- Cranial synostosis correction.
+- Brow lift and forehead contouring.
+- Frontal sinus fracture repair.
+- Orbital decompression.
+- Osteotomies and fracture repair including the mandibular condyle.
+- Commonly assists trauma, orthognathic, sialoendoscopy and TMJ surgery.
+
+
+#### 3. Advantages
+
+(`OMS Reference` [p1093])
+
+- Teaching: anatomy shown and manoeuvres instructed on a monitor without obstructing the view; others can watch.
+- Deep areas reached through small incisions: less morbidity and shorter stay.
+
+
+#### 4. Condylar Fractures, TMJ and Salivary Glands
+
+(`OMS Reference` [p1094])
+
+- Flexible endoscopes for **TMJ arthroscopy** and **salivary gland endoscopy**.
+- **Condylar fractures:** endoscopically assisted open reduction and internal fixation through a limited transoral incision: invisible scars and minimal facial nerve risk.
+
+**Sialoendoscopy**
+
+- Nonsurgical removal of stones; used for obstructive sialadenitis.
+- Recommended whenever a stone is not seen radiologically.
+- Balloon dilation of ductal strictures, basket retrieval of stones, washing out mucus plugs.
+
+**Airway:** fiberoptic assisted intubation for difficult airways.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a list diagram of endoscopic applications from skull to salivary duct. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Open versus endoscopic condylar fixation
+
+| Feature | Extraoral open | Endoscopic transoral |
+| --- | --- | --- |
+| Scar | Visible | Invisible |
+| Facial nerve risk | Present | Minimal |
+| Incision | Larger | Limited |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a list diagram of endoscopic applications from skull to salivary duct.
+
+
+### High-Yield Viva Voce Pearls
+- First use of endoscopic surgery? (Answer: Sinus surgery)
+- Standard of care mentioned? (Answer: Functional endoscopic sinus surgery)
+- Cranial use? (Answer: Synostosis correction)
+- Orbital use? (Answer: Decompression)
+- Scar with endoscopic condylar fixation? (Answer: Invisible)
+- Nerve protected? (Answer: Facial nerve)
+- Glandular endoscopy name? (Answer: Sialoendoscopy)
+- Main indication? (Answer: Obstructive sialadenitis)
+- Duct stricture treatment? (Answer: Balloon dilation)
+- Stone retrieval tool? (Answer: Basket)
+- Endoscope aid for anesthetists? (Answer: Fiberoptic intubation)
+- Educational benefit? (Answer: Shared monitor view)
+
+
+---
+
+<a id='adv_ch53_tissue_engineering'></a>
+## Tissue Engineering and Regeneration: BMP, Stem Cells and Scaffolds
+**Category:** Recent Advances | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- Three key components: stem cells, resorbable scaffolds and bioactive molecules such as growth factors (OMS Reference, p1094).
+- rhBMP-2 is approved as an alternative to autograft for sinus augmentation and extraction socket ridge defects (p1095).
+- Two stem cell types: adult and embryonic; clinical cells are currently autologous adult cells (p1095).
+- Marrow and adipose cells are seeded on CAD/CAM resorbable scaffolds (p1095).
+- The central problem is generating a blood supply within the construct (p1095-p1096).
+
+> [!TIP]
+> **Clinical Pearl:** Cells, scaffold, signal: and then blood. A graft that cannot be perfused cannot fight infection or remodel.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** What is tissue engineering? Describe its components and applications in maxillofacial reconstruction.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Bone morphogenetic proteins.
+2. **[Predicted]** Stem cells in oral surgery.
+3. **[Predicted]** Dental sources of stem cells.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Name the triad of tissue engineering.
+2. **[Predicted]** What is a construct?
+3. **[Predicted]** What limits bone engineering?
+
+
+#### 2. Need and Definition
+
+(`OMS Reference` [p1094])
+
+- Missing tissue after ablative surgery, trauma or congenital defects; autogenous bone, regional and free flaps are the mainstay but cause donor and recipient morbidity.
+
+> "Tissue engineering is an interdisciplinary field comprising of cell biologists, biochemists, material scientists, engineers, and clinicians, and an understanding of the complex role of the various components with the aim to create limitless and readily available supply of off-the-shelf tissue regenerates."
+
+- Three components: **stem cells, resorbable scaffolds, bioactive molecules** (growth factors).
+- Scaffold plus cells is a **construct**, which may be made ex vivo and implanted.
+
+
+#### 3. Growth Factors and BMPs
+
+(`OMS Reference` [p1095])
+
+- **BMPs:** osteoinductive polypeptides that stimulate adult mesenchymal cells to become osteoblasts. The cells come from periosteum and paraperiosteal connective tissue.
+- **rhBMP-2** (Infuse): approved as an alternative to autogenous graft for **sinus augmentation** and **localized ridge defects of extraction sockets**; also used for mandibular continuity defects.
+- Very costly, but no harvest, so lower surgery cost and hospital stay narrow the difference.
+
+
+#### 4. Stem Cells
+
+(`OMS Reference` [p1095])
+
+| Type | Features |
+|---|---|
+| **Adult** | Autologous cells used clinically; for bone from **marrow and adipose tissue** |
+| **Embryonic** | Pluripotent, from the inner cell mass of blastocysts; research use only in some countries |
+
+- Problems before embryonic cells can be used: culture without animal proteins, avoiding **teratoma** formation and immune rejection.
+- Marrow and fat harvest is not morbid; mesenchymal cells become osteoblasts, then osteocytes laying lamellar bone.
+- The source uses the word dedifferentiate for this step; the usual term is **differentiate** (extra).
+
+
+#### 5. Scaffold, Stimulation and Limits
+
+(`OMS Reference` [p1095-p1096])
+
+- Cells seed a **resorbable CAD/CAM scaffold** of the exact size of the missing segment.
+- Stimulation: magnetic or galvanic, ultrasound, hypoxic or hyperoxic gradients, **TGF beta-1, BMPs, VEGF**.
+
+**Limitations**
+
+- No adequate **blood supply** inside the construct; without it bone regeneration cannot be the method of choice.
+- Mandibular reconstruction reported but very expensive and experimental.
+
+
+#### 6. Dental Stem Cell Sources
+
+(`OMS Reference` [p1096])
+
+- Dental pulp of developing teeth, **shed deciduous teeth** and **dental follicle**: adult epithelial and mesenchymal stem cells.
+- **Third molar removal** yields follicular cells, cementoblast-like cells and pulp stem cells.
+- Hope for synthetic bone, skin, cartilage and muscle needs many disciplines combined.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the tissue engineering triad of cells, scaffold and growth factors forming a construct. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Adult versus embryonic stem cells
+
+| Feature | Adult | Embryonic |
+| --- | --- | --- |
+| Source | Marrow, fat, dental tissues | Blastocyst inner mass |
+| Clinical use | Yes, autologous | Research only |
+| Risk | Low | Teratoma, rejection |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the tissue engineering triad of cells, scaffold and growth factors forming a construct.
+
+
+### High-Yield Viva Voce Pearls
+- Three components of tissue engineering? (Answer: Stem cells, scaffolds, bioactive molecules)
+- What is a construct? (Answer: Scaffold combined with cells)
+- Action of BMPs? (Answer: Turn mesenchymal cells into osteoblasts)
+- Source of adult mesenchymal cells? (Answer: Periosteum and paraperiosteal tissue)
+- Approved uses of rhBMP-2? (Answer: Sinus augmentation and extraction socket ridge defects)
+- Main drawback of rhBMP-2? (Answer: Cost)
+- Two types of stem cells? (Answer: Adult and embryonic)
+- Source of embryonic cells? (Answer: Inner cell mass of blastocyst)
+- Tumor risk of embryonic cells? (Answer: Teratoma)
+- Autologous cell sources for bone? (Answer: Bone marrow and adipose tissue)
+- Central problem in bone constructs? (Answer: Blood supply)
+- Dental sources of stem cells? (Answer: Pulp, shed deciduous teeth, follicle)
+
+
+---
+
+<a id='adv_ch53_local_anesthesia'></a>
+## Advances in Local Anesthesia: Articaine, Phentolamine Reversal and Delivery Devices
+**Category:** Recent Advances | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Articaine: aminoamide, FDA approved 2000, 4% with 1:100,000 or 1:200,000 epinephrine (OMS Reference, p1096).
+- Maximum dose of 4% articaine 7 mg/kg; as efficient as 2% lidocaine (p1096).
+- Its extra ester group allows metabolism in plasma as well as liver (p1096).
+- Phentolamine mesylate (FDA 2009) reverses soft tissue anesthesia; not below 6 years or under 15 kg (p1096).
+- VibraJect, DentalVibe, Accupal and CompuDent use vibration to reduce injection pain (p1097).
+
+> [!TIP]
+> **Clinical Pearl:** Articaine is an amide with an ester side chain: that one detail answers the metabolism question.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the recent advances in local anesthesia.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Articaine.
+2. **[Predicted]** Phentolamine mesylate.
+3. **[Predicted]** Newer local anesthetic delivery devices.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Maximum dose of articaine?
+2. **[Predicted]** How does phentolamine act?
+3. **[Predicted]** Why does articaine penetrate bone well?
+
+
+#### 2. Context
+
+(`OMS Reference` [p1096])
+
+- Local pain management is the most critical aspect of patient care.
+- Better agents and delivery systems are the most significant advances of the last decade; today's agents are safe, effective, reversible, with minimal allergy risk.
+
+
+#### 3. Articaine
+
+(`OMS Reference` [p1096])
+
+- New **aminoamide** local anesthetic; FDA approval **2000**.
+- **4%** with 1:100,000 or 1:200,000 epinephrine.
+- Ring structure: the source says a **thiopentone ring** in place of benzene, giving more lipid solubility and better tissue penetration and diffusion than lidocaine.
+- **Buccal infiltration alone** can anesthetize the palatal and anterior lingual sides.
+- **Additional ester group:** biotransformation in plasma as well as liver.
+- Lower systemic toxicity and wide therapeutic range allow a higher concentration than other amides.
+- **Maximum 7 mg/kg.**
+- 4% articaine is as efficient as 2% lidocaine.
+
+**[WARNING] Source error (extra, not from the source):** the ring is **thiophene**, not thiopentone.
+
+
+#### 4. Reversal of Soft Tissue Anesthesia
+
+(`OMS Reference` [p1096])
+
+- Lingering numbness for hours may be undesirable, especially in children.
+- **Phentolamine mesylate (OraVerse)**, FDA approval **2009**.
+- Adults and children; **not below 6 years or under 15 kg**.
+- **Alpha-adrenergic antagonist:** vasodilatation speeds diffusion of the anesthetic into the vessels.
+- Injected in the **same volume** as the local anesthetic.
+
+
+#### 5. Delivery Devices
+
+(`OMS Reference` [p1096-p1097])
+
+- Fear of the needle and injection pain are the main problems.
+- New devices reduce pain and failure and give a more precise anesthetized area.
+- Vibration technology: **VibraJect, DentalVibe, Accupal**; the source also lists **CompuDent** (vibrotactile group).
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a comparison chart of articaine and lidocaine, and the reversal step with phentolamine. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Articaine versus lidocaine
+
+| Feature | Articaine | Lidocaine |
+| --- | --- | --- |
+| Strength used | 4% | 2% |
+| Ring | Thiophene | Benzene |
+| Metabolism | Plasma and liver | Liver |
+| Diffusion in bone | Better | Less |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a comparison chart of articaine and lidocaine, and the reversal step with phentolamine.
+
+
+### High-Yield Viva Voce Pearls
+- Class of articaine? (Answer: Aminoamide)
+- Year of FDA approval of articaine? (Answer: 2000)
+- Concentration available? (Answer: 4%)
+- Vasoconstrictor strengths? (Answer: 1:100,000 or 1:200,000)
+- Maximum dose? (Answer: 7 mg/kg)
+- Why metabolized in plasma? (Answer: Extra ester group)
+- Equivalent lidocaine strength? (Answer: 2%)
+- Reversal agent? (Answer: Phentolamine mesylate)
+- Its trade name? (Answer: OraVerse)
+- Action of phentolamine? (Answer: Alpha blockade with vasodilatation)
+- Age and weight limit? (Answer: Not under 6 years or 15 kg)
+- Volume injected? (Answer: Same as the local anesthetic)
+- Principle of DentalVibe? (Answer: Vibration reduces injection pain)
+
+
+---
+
+<a id='adv_ch53_tmj'></a>
+## Advances in TMJ Surgery: Arthroscopy, One Point Arthroscopy and Buccal Pad of Fat
+**Category:** Recent Advances | **Standard:** 15-Mark Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- TMJ arthroscopy and arthrocentesis are minimally invasive with low complication rates (OMS Reference, p1097).
+- Standard arthroscopy uses two portals: arthroscope and blunt probe for lysis and lavage (p1097).
+- One point system: disposable 1.2 mm fiberoptic scope, no larger than an 18 gauge needle (p1097).
+- Buccal pad of fat fills the dead space after gap arthroplasty, through the same preauricular approach (p1097).
+- Reported follow up of 60 cases for 1 to 7 years showed no reankylosis (p1097).
+
+> [!TIP]
+> **Clinical Pearl:** Clot in the gap turns to bone: fill the gap with fat and there is no clot to ossify.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the recent advances in the management of temporomandibular joint disorders.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** One point arthroscopy.
+2. **[Predicted]** Buccal pad of fat in TMJ ankylosis.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Diameter of the one point scope?
+2. **[Predicted]** Why does fat prevent reankylosis?
+3. **[Predicted]** What are the two portals for?
+
+
+#### 2. Arthroscopy
+
+(`OMS Reference` [p1097])
+
+- Better optics improved diagnosis and treatment of TMJ disease.
+- A small tube-like camera projects the joint onto a monitor without large incisions.
+- Arthroscopy and arthrocentesis are popular because minimally invasive with few complications.
+- **Lasers** through the arthroscope cut and ablate without iatrogenic tissue damage.
+- **Standard technique:** two portal punctures, one for the arthroscope and one for the blunt probe for **lysis and lavage**.
+
+
+#### 3. One Point Arthroscopy
+
+(`OMS Reference` [p1097])
+
+- **OnPoint 1.2 mm Scope System:** disposable **1.2 mm** fiberoptic scope, no wider than an **18 gauge** needle.
+- Minimally invasive visualization in an office setting.
+
+
+#### 4. Buccal Pad of Fat in TMJ Reconstruction
+
+(`OMS Reference` [p1097])
+
+- Technique introduced in **2004**, used after **gap arthroplasty**.
+- Fat harvested through the **same preauricular approach**.
+- Blunt dissection **anteromedial to the coronoid process**, then transposition to the joint.
+- Because of its fluidity it blocks the dead space completely, preventing clot, the main factor in **heterotopic bone and reankylosis**.
+- Long term viability shown by MRI study.
+- **60 cases, 1 to 7 years: no reankylosis**; the source states it has totally eliminated the chance of reankylosis.
+
+**Extra (not from the source):** a single series cannot show that reankylosis never occurs; say "markedly reduces" in an answer.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the preauricular route with the buccal fat pad moved into the arthroplasty gap. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Standard versus one point arthroscopy
+
+| Feature | Standard | One point |
+| --- | --- | --- |
+| Punctures | Two | One |
+| Scope | Arthroscope and probe | Disposable 1.2 mm fiberoptic |
+| Setting | Operating set-up | Office |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the preauricular route with the buccal fat pad moved into the arthroplasty gap.
+
+
+### High-Yield Viva Voce Pearls
+- Why is arthroscopy popular? (Answer: Minimal invasion and few complications)
+- Number of portals in standard arthroscopy? (Answer: Two)
+- Use of the second portal? (Answer: Blunt probe for lysis and lavage)
+- Energy tool through the scope? (Answer: Laser)
+- Diameter of one point scope? (Answer: 1.2 mm)
+- Equivalent needle? (Answer: 18 gauge)
+- Operation filled with buccal fat? (Answer: Gap arthroplasty)
+- Approach for harvest? (Answer: Same preauricular approach)
+- Where is the fat found? (Answer: Anteromedial to the coronoid process)
+- Why is fat ideal? (Answer: Its fluidity fills the whole dead space)
+- Factor driving reankylosis? (Answer: Blood clot leading to heterotopic bone)
+- Reported series size? (Answer: 60 cases)
+
+
+---
+
+<a id='adv_ch53_fixation_resorbable'></a>
+## Trauma Advances I: IMF Screws, Rapid IMF, Resorbable Plates and SonicWeld
+**Category:** Recent Advances | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- IMF screws have a hole below the head for wire; risk is root injury (OMS Reference, p1098).
+- Rapid IMF is a flexible plastic band around the tooth with elastic chain; holds up to 3 weeks (p1098).
+- Resorbable plates are polylactic and polyglycolic acid; PLLA strongest, PLDA weaker and rapidly degrading (p1098).
+- Complete resorption may take 12-24 months (p1098).
+- SonicWeld drives a resorbable pin with ultrasound; strength lasts about 10 weeks (p1099-p1100).
+
+> [!TIP]
+> **Clinical Pearl:** Resorbable fixation saves a second operation but is bulkier and weaker: not for heavily loaded sites.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss the recent advances in fixation of maxillofacial fractures, with emphasis on resorbable implants.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Intermaxillary fixation screws.
+2. **[Predicted]** Resorbable plates and screws.
+3. **[Predicted]** SonicWeld system.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Drawbacks of titanium plates?
+2. **[Predicted]** Which polymer is strongest?
+3. **[Predicted]** How long do plates take to resorb?
+
+
+#### 2. Background
+
+(`OMS Reference` [p1097])
+
+- High velocity trauma gives comminuted, displaced fractures.
+- Advances: diagnostic and intraoperative imaging, minimal access and endoscopic surgery, biomaterials, rapid prototyping, computer assisted surgery, custom implants.
+
+
+#### 3. IMF Screws and Rapid IMF
+
+(`OMS Reference` [p1098])
+
+**IMF screws**
+
+- A hole below the screw head passes the wire.
+- Placed **above the root apices** in maxilla and mandible.
+- Temporary; removed intraoperatively or later under local anesthesia.
+- Quick, better oral hygiene, no prick injury compared with arch bars and wires.
+- **Risk: tooth root injury**; keep away from roots.
+
+**Rapid IMF (Synthes)**
+
+- Adjustable flexible plastic band around the tooth as anchorage.
+- Designed to reduce needle stick injury; IMF with **elastic chain**.
+- Retains IMF up to **3 weeks**.
+
+
+#### 4. Why Resorbable
+
+(`OMS Reference` [p1098])
+
+**Drawbacks of titanium**
+
+- Soft tissue irritation and cold intolerance.
+- CT and MRI distortion artifact.
+- Bone weakening from over-rigid fixation: **stress shielding**.
+- Possible interference with facial growth.
+- Migration with time.
+- Possible need for removal.
+
+Resorbable plates give initial strength for direct bone healing and then disappear.
+
+
+#### 5. Polymers, Degradation and Problems
+
+(`OMS Reference` [p1098-p1099])
+
+| Polymer | Property |
+|---|---|
+| **PLLA** (poly-L-lactic acid) | Strongest, least tissue reaction and bulk, not as resorbable; 50% of the yield strength needed to break a Champy titanium miniplate |
+| **PLDA** (poly-DL-lactic stereocopolymer) | Weaker, degrades rapidly |
+| PLLA with PLDA | Balance of strength, bulk, crystallinity and resorption rate |
+| **PGA** | Used alone or combined with PLA |
+
+- Manufacturing process also affects biomechanics.
+- Degraded by hydrolysis; citric acid cycle in the liver; lactic and glycolic acid metabolized and eliminated mainly by **respiration**.
+- Complete resorption **12-24 months**, by composition.
+- **Problems:** less strength, screws need tapping, water bath heating to adapt, bulkier, costlier than titanium.
+- **Self-reinforced** plates (BioSorb FXs): fibres of the same material in the matrix; bend at room temperature.
+
+
+#### 6. SonicWeld Rx
+
+(`OMS Reference` [p1099-p1100])
+
+1. A resorbable **SonicPin** is put into a predrilled hole.
+2. The SonicWelder vibrates ultrasonically while driving the pin.
+3. The pin penetrates bone cavities and **welds to the plate**.
+4. It resolidifies, giving a three dimensionally stable construct.
+
+- Takes seconds; minimal stripping or shearing.
+- Pin is **PDLLA** (Resorb-X): homogeneous D and L isomer blend, amorphous.
+- Strength about **10 weeks**; degrades by hydrolysis and metabolism.
+- **Not indicated:** full load bearing, limited blood supply, poor quantity or quality of bone, latent infection.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the SonicWeld sequence: drill, pin, ultrasonic vibration, weld to plate. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Titanium versus resorbable plates
+
+| Feature | Titanium | Resorbable |
+| --- | --- | --- |
+| Strength | High | Lower |
+| Bulk | Less | More |
+| Removal | May be needed | Not needed |
+| Imaging | Artifact | No metal artifact |
+| Cost | Lower | Higher |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the SonicWeld sequence: drill, pin, ultrasonic vibration, weld to plate.
+
+
+### High-Yield Viva Voce Pearls
+- Where is the wire hole on an IMF screw? (Answer: Below the head)
+- Main risk of IMF screws? (Answer: Tooth root injury)
+- How long does Rapid IMF hold? (Answer: Up to 3 weeks)
+- Term for bone weakening by rigid plates? (Answer: Stress shielding)
+- Polymers in resorbable plates? (Answer: PLA and PGA)
+- Strongest polymer? (Answer: PLLA)
+- Rapidly degrading polymer? (Answer: PLDA)
+- Route of elimination? (Answer: Mainly respiration)
+- Time to complete resorption? (Answer: 12-24 months)
+- Why self-reinforced plates are handy? (Answer: Bend at room temperature)
+- Energy used by SonicWeld? (Answer: Ultrasound)
+- SonicPin material? (Answer: PDLLA)
+- SonicWeld strength duration? (Answer: About 10 weeks)
+
+
+---
+
+<a id='adv_ch53_fixation_plates'></a>
+## Trauma Advances II: Self-drilling Screws, Locking, 3D and Condylar Plates, Porous Polyethylene
+**Category:** Recent Advances | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Self-drilling screws match self-tapping screws in thin bone and give threefold retention in cancellous bone (OMS Reference, p1100).
+- Locking plates: a double threaded screw locks to bone and plate, a mini internal fixator (p1100).
+- TriLock allows locking within plus or minus 15 degrees, adjustable three times (p1100).
+- Farmand developed the 3D plate in 1992: two miniplates joined by crossbars (p1101).
+- Delta condylar plate: 1 mm thick, 20 mm long, 5 mm top and 12 mm base (p1101).
+
+> [!TIP]
+> **Clinical Pearl:** A locking plate does not need to hug the bone, so tightening cannot drag the fragments out of occlusion.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the newer plating systems used in maxillofacial trauma.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Locking plate and screw system.
+2. **[Predicted]** 3D plates.
+3. **[Predicted]** Condylar fracture plates.
+4. **[Predicted]** Porous polyethylene implants.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Why do locking plates avoid cortical necrosis?
+2. **[Predicted]** Where are the tensile strain lines in the condyle?
+3. **[Predicted]** Pore size of porous polyethylene?
+
+
+#### 2. Self-drilling, Self-tapping Screws
+
+(`OMS Reference` [p1100])
+
+- No pilot hole: shorter osteosynthesis, fewer instruments.
+- AO center tests (1-3 mm cortical bone and cancellous block): pull out strength equal to self-tapping screws in thin bone; **three times** the retention in cancellous bone (compresses rather than cuts).
+- Much superior for fixing into cancellous grafts.
+- May be hard to apply in dense bone such as the mandible.
+
+
+#### 3. Locking Plate and Screw System
+
+(`OMS Reference` [p1100-p1101])
+
+- **Double threaded** screw: one thread engages bone, the other the threaded plate hole: a **mini internal fixator**.
+
+**Advantages**
+
+1. No screw loosening during healing.
+2. Stability from locking, not compression, so no cortical necrosis under the plate.
+3. Intimate plate to bone contact is unnecessary.
+4. Screw tightening cannot alter the reduction or occlusion.
+5. Fewer inflammatory complications from loose hardware.
+6. More stable than nonlocking systems.
+
+- Screws must align with the plate threads: use a **guiding sleeve**.
+- **TriLock** (multidirectional): spherical three point wedge locking, angle stable; adjustable up to **three times within plus or minus 15 degrees**.
+
+**Failure:** fatigue in long unsupported spans or concentrated stress: mechanical (bending, screw to plate junction) or biological (screw to bone interface, bone quality).
+
+
+#### 4. 3D Plates
+
+(`OMS Reference` [p1101])
+
+- **Farmand, 1992:** quadrangular design of two miniplates with interconnecting crossbars.
+- Stability depends on the **shape**, not the thickness; monocortical screws form a cuboid giving three dimensional stability.
+- Intraoral insertion, low complication rates, small and easy to adjust.
+- A mini locking 3D system was developed with the AO/ASIF Institute to overcome loosening and exact adaptation.
+
+
+#### 5. Condylar Plates: Trapezoidal and Delta
+
+(`OMS Reference` [p1101-p1102])
+
+**Trapezoidal condylar plate (TCP)**
+
+- Based on Meyer's photoelastic studies: compressive stress along the **posterior** ramus border; tensile stress along the **anterior** border and below the sigmoid notch.
+- Plates should follow the tensile lines.
+- Primary stability superior to a single plate, axial lag screw and rectangular plates in the sagittal plane (3D concept and shape).
+
+**Delta plate** (Modus Trauma 2.0 Condylus Fragment Plate)
+
+- Tensile strain mainly anterior and lateral condyle; compressive posterior and medial.
+- **1 mm** thick, **20 mm** long, **5 mm** wide at top, **12 mm** at base; each side **1 x 2.5 mm** cross section.
+- Base towards the mandibular angle so stress lines run parallel to both sides.
+- Top arm with two holes (lower one gliding) and two gliding holes at the base corners.
+- Suits even high condylar neck fractures; can be placed endoscopically through the mouth.
+- **TriLock delta condyle trauma plate:** pure titanium **1.3 mm**, **2.0 mm** monocortical locking screws.
+
+
+#### 6. Porous Polyethylene Implants
+
+(`OMS Reference` [p1102-p1103])
+
+- Linear high density polyethylene, sintered; inert, nonabsorbable (MEDPOR, Porex, Biopore, SynPOR).
+- Uses: facial augmentation, contour deformities, **orbital floor repair and enophthalmos**.
+- Interconnecting pores about **100-250 micrometres** allow fibrovascular ingrowth, reducing extrusion and rejection.
+- Preformed shapes; orbital floor versions with channels for miniplate or titanium mesh; one smooth side reduces soft tissue adhesion; custom versions by rapid prototyping.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a condyle with tensile and compressive lines and the delta plate in place, plus a locking screw beside a conventional one. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Locking versus conventional plates
+
+| Feature | Conventional | Locking |
+| --- | --- | --- |
+| Stability from | Plate compressed on bone | Screw locked to plate |
+| Adaptation | Must be precise | Not essential |
+| Cortical necrosis | Possible | Avoided |
+| Occlusion change on tightening | Possible | Not possible |
+
+
+##### Trapezoidal versus delta plate
+
+| Feature | Trapezoidal | Delta |
+| --- | --- | --- |
+| Shape | Trapezoid | Triangle |
+| Site | Condyle | Condylar neck and subcondyle |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a condyle with tensile and compressive lines and the delta plate in place, plus a locking screw beside a conventional one.
+
+
+### High-Yield Viva Voce Pearls
+- Retention of self-drilling screws in cancellous bone? (Answer: Three times that of self-tapping)
+- Where may they be difficult? (Answer: Dense bone such as mandible)
+- What makes a screw lock? (Answer: A second thread engaging the plate)
+- Why is cortical necrosis avoided? (Answer: The plate is not compressed on bone)
+- Angle range of TriLock? (Answer: Plus or minus 15 degrees)
+- Who developed the 3D plate? (Answer: Farmand in 1992)
+- What gives 3D plate stability? (Answer: Its configuration, not thickness)
+- Tensile stress border of ramus? (Answer: Anterior)
+- Compressive stress border? (Answer: Posterior)
+- Delta plate base width? (Answer: 12 mm)
+- Screw size for TriLock delta plate? (Answer: 2.0 mm monocortical)
+- Pore size of porous polyethylene? (Answer: 100-250 micrometres)
+- Ophthalmic use? (Answer: Orbital floor and enophthalmos)
+
+
+---
+
+<a id='adv_ch53_hemostats'></a>
+## Advances in Topical Hemostatic Agents and Tissue Sealants
+**Category:** Recent Advances | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- Ostene is a water soluble alkylene oxide copolymer replacing bone wax; dissolves within 48 hours (OMS Reference, p1104).
+- Gelitacel oxidized cellulose is absorbed in 96 hours (p1104).
+- Chitosan is a positively charged deacetylated chitin that works independently of clotting factors (p1104).
+- Floseal is bovine thrombin with cross linked gelatin granules; needs only functional fibrinogen (p1105).
+- Feracrylum activates thrombin and is antimicrobial (p1105).
+
+> [!TIP]
+> **Clinical Pearl:** Match the agent to the fault: chitosan when the factors are missing, Floseal when fibrinogen is present, Ostene when the bleeding is from bone.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the newer topical hemostatic agents used in oral and maxillofacial surgery.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Ostene.
+2. **[Predicted]** Chitosan.
+3. **[Predicted]** Floseal.
+4. **[Predicted]** Fibrin sealants.
+5. **[Predicted]** Feracrylum.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** How does QuikClot act?
+2. **[Predicted]** What does Floseal need to work?
+3. **[Predicted]** Why is Ostene preferred to bone wax?
+
+
+#### 2. Principle
+
+(`OMS Reference` [p1103-p1104])
+
+> "Hemostatic agents provide control of bleeding by enhancing or accelerating the natural clotting process."
+
+- Pressure, ligation and electrocautery remain the main techniques; agents are secondary but important in some cases.
+- Act by enzymatic reactions with host factors, mechanical compression or both; sealants and bioadhesives polymerize with each other and tissue.
+
+
+#### 3. Ostene, ActCel, Gelitacel
+
+(`OMS Reference` [p1104])
+
+| Agent | Nature | Key points |
+|---|---|---|
+| **Ostene** | Wax-like, water soluble alkylene oxide copolymers | Replaces bone wax (which persists, inhibits healing, raises inflammation and infection); dissolves within **48 hours**; lowers bacterial adhesion; possible drug carrier |
+| **ActCel** | Chemically treated cellulose gauze | Hypoallergenic; no additives, thrombin or collagen; expands **3-4 times**; gel dissolves into glucose and saline over **1-2 weeks**; speeds fibrin cross linking, raises viscosity; removed with water |
+| **Gelitacel** | Oxidized resorbable cellulose from cotton | Absorbed in **96 hours**; approved for dental use in Europe; can be cut and sutured; does not stick to gloves or instruments; keeps gauze form |
+
+
+#### 4. Chitosan, HemoStase, QuikClot
+
+(`OMS Reference` [p1104-p1105])
+
+**Chitosan**
+
+- Positively charged polysaccharide from deacetylated chitin (crustacean shells), prepared by sodium hydroxide washing.
+- Positive charge attracts red cells into a sealing coagulum, **independent of clotting factors**.
+- No toxicity apart from very low allergy risk; antibacterial, bacteriostatic, hemostatic, promotes healing.
+- Sponge, bandage (HemCon), granules; wounds, nasal packing, dental use.
+
+**HemoStase**
+
+- Plant based powder that dehydrates blood and promotes clotting; FDA premarket approval **2006**.
+- Diffuse and profuse bleeding, even with anticoagulants; ready applicator, no special storage.
+- Absorbed in **24-48 hours** (others may take 3-8 weeks or more).
+
+**QuikClot**
+
+- Granules of an inert volcanic mineral with active substance printed as "Koline"; prehospital use; nonallergenic.
+- Apply and add a pressure dressing.
+- Activates the **intrinsic pathway** through **factors XI and XII**.
+
+**Extra (not from the source):** the active mineral is **kaolin**.
+
+
+#### 5. Floseal and Fibrin Sealants
+
+(`OMS Reference` [p1105])
+
+| Feature | Floseal | Fibrin sealant |
+|---|---|---|
+| Content | Bovine thrombin and cross linked gelatin granules | Human fibrinogen, bovine thrombin, aprotinin (Tisseal and others) |
+| Action | Thrombin converts fibrinogen to fibrin monomer; common pathway, bypasses other factors | Thrombin makes fibrin monomer; patient's factor XIII and calcium polymerize it |
+| Requirement | Functional fibrinogen | Relatively dry field |
+| Absorption | About **6-8 weeks** | **10-14 days** |
+| Risks | Arterial embolization near large vessels; bovine antigens and antibodies | Infection from pooled human fibrinogen; embolization and antibodies near large torn vessels; expensive |
+
+- Floseal differs from thrombin with Gelfoam because the cross linked granules swell much less.
+- The source calls fibrin sealants the most efficacious topical hemostatics.
+
+
+#### 6. Artiss and Feracrylum
+
+(`OMS Reference` [p1105])
+
+**Artiss**
+
+- Premixed ready to use human fibrin sealant for tissue adherence in face lift and burns.
+- FDA **2008** for adhering autologous skin grafts to burn beds in adults and children from 1 year.
+
+**Feracrylum (Sepagard)**
+
+- Biocompatible, biodegradable, water soluble polyacrylic acid polymer; hygroscopic; not absorbed.
+- **Activates thrombin**, so fibrinogen becomes fibrin.
+- Molecular weight **500,000-800,000 daltons**: no systemic effects.
+- Forms a thin film barrier with serum proteins; antimicrobial.
+- Gel and **1% solution**: irrigate, spray or apply on gauze.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a chart of agents by action: barrier, charge, thrombin, intrinsic pathway, sealant. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Old versus new bone hemostat
+
+| Feature | Bone wax | Ostene |
+| --- | --- | --- |
+| Fate | Stays indefinitely | Dissolves within 48 hours |
+| Healing | Inhibited | Not reported to inhibit |
+| Infection | Increased | Reduced risk |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a chart of agents by action: barrier, charge, thrombin, intrinsic pathway, sealant.
+
+
+### High-Yield Viva Voce Pearls
+- What is Ostene? (Answer: Water soluble synthetic bone hemostat)
+- Time for Ostene to dissolve? (Answer: Within 48 hours)
+- Expansion of ActCel? (Answer: Three to four times)
+- Absorption of Gelitacel? (Answer: 96 hours)
+- Source of chitosan? (Answer: Chitin of crustacean shells)
+- Charge of chitosan? (Answer: Positive)
+- Absorption of HemoStase? (Answer: 24-48 hours)
+- Factors activated by QuikClot? (Answer: XI and XII)
+- Contents of Floseal? (Answer: Bovine thrombin and gelatin granules)
+- Floseal requirement? (Answer: Functional fibrinogen)
+- Absorption of fibrin sealant? (Answer: 10-14 days)
+- Premixed fibrin sealant? (Answer: Artiss)
+- Action of feracrylum? (Answer: Activates thrombin)
+
+
+---
+
+<a id='adv_ch53_atraumatic'></a>
+## Atraumatic Extraction: Luxators, Periotomes, Piezotome, Easy X-TRAC and Physics Forceps
+**Category:** Recent Advances | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- Aim: extract with minimal trauma and maximum preservation of bone for immediate implants (OMS Reference, p1105).
+- Manual periotome: advance 2-3 mm at a time, proximally, never buccally (p1106).
+- Powered periotome: solenoid driven blade, 10 power settings, 2-4 mm increments (p1106).
+- Easy X-TRAC: corkscrew style screw and lever; each screw used at most three times (p1107).
+- Physics forceps: class I lever with a bumper as fulcrum over the mucogingival junction (p1107).
+
+> [!TIP]
+> **Clinical Pearl:** The buccal plate is the thinnest and the most valuable: keep instruments and force off it.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** What is atraumatic extraction? Describe the instruments and techniques used.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Periotome.
+2. **[Predicted]** Physics forceps.
+3. **[Predicted]** Luxators.
+4. **[Predicted]** Piezotome.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Why is the periotome kept off the buccal side?
+2. **[Predicted]** What is the fulcrum of physics forceps?
+3. **[Predicted]** Limitations of Easy X-TRAC.
+
+
+#### 2. Aim and Principle
+
+(`OMS Reference` [p1105])
+
+- To place implants in immediate sockets, exodontia must be fast, predictable and atraumatic.
+- Remove the tooth with minimal alveolar trauma and maximum bone and soft tissue preservation.
+- All techniques use efficient **class I lever** principles and the biomechanics of releasing the tooth.
+
+
+#### 3. Luxators and Manual Periotome
+
+(`OMS Reference` [p1105-p1106])
+
+**Luxators**
+
+- Special elevators with a thin tapering blade and varied angles that compress bone and cut periodontal ligament.
+- Apical hand force **parallel to the long axis** eases the tooth out; less damage, quicker healing.
+
+**Manual periotome**
+
+- Thin tipped steel or titanium blade used as a ligament knife; works on the **wedge** principle.
+- Handle tapped with a mallet along the root axis, **2-3 mm** each time.
+- Placed **proximally, not buccally** (buccal bone is thinnest and weakest).
+- Best for single rooted teeth; multirooted teeth are sectioned and roots removed separately.
+- Forceps then lift the luxated tooth gently.
+
+
+#### 4. Powered Periotome and Piezotome
+
+(`OMS Reference` [p1106-p1107])
+
+**Powered periotome (Powertome 100S)**
+
+- Electric handpiece, foot switch, blade driven by a **solenoid**; controller with **10 power settings**.
+- Begin interproximally; insert in the ligament space and activate.
+- Keep parallel to the long axis, sweep around the contour, advance **2-4 mm** at a time.
+- Faster and less tiring with minimal hand pressure; then rotate out with forceps.
+- Multirooted teeth may need sectioning; fused or convergent roots may not; flared roots are sectioned to protect bone.
+
+**Piezotome:** thin ligament cutting tip on a piezosurgery handpiece, same principle.
+
+
+#### 5. Easy X-TRAC
+
+(`OMS Reference` [p1107])
+
+- Claimed by the manufacturer: no rotary movement, zero bone loss, no swelling.
+- An endodontic post-like screw is driven into a single rooted tooth; a special lever pulls it out (corkscrew mechanism).
+
+**Limitations:** not for badly mutilated teeth or teeth with posts; expensive; each screw at most **three times**.
+
+
+#### 6. Physics Forceps
+
+(`OMS Reference` [p1107-p1108])
+
+- Golden-Misch design on a **first class lever**.
+- One handle carries a **bumper** (fulcrum) on the facial side over the mucogingival junction; the beak goes lingually or palatally.
+- Traditional forceps are like pliers pulling a nail (force and fulcrum at the same place); an elevator is a somewhat better lever; a claw hammer (this design) is better still.
+- **Instruments:** four standard (upper anterior, upper right, upper left, lower universal) and four for second and third molars (upper right and left, lower right and left).
+- Light constant **rotational pressure** around the tooth axis until lateral or occlusal movement.
+- It does not remove the tooth: it severs the attachment, then a rongeur or forceps lifts it; the **buccal plate** is protected.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the physics forceps as a class I lever with bumper, beak and tooth marked. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Forceps versus physics forceps
+
+| Feature | Traditional forceps | Physics forceps |
+| --- | --- | --- |
+| Fulcrum | Same place as force | Bumper on facial mucosa |
+| Force | High | Light, constant |
+| Buccal plate | At risk | Preserved |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the physics forceps as a class I lever with bumper, beak and tooth marked.
+
+
+### High-Yield Viva Voce Pearls
+- Purpose of atraumatic extraction? (Answer: Preserve bone, especially for immediate implants)
+- Lever class used? (Answer: Class I)
+- Direction of luxator force? (Answer: Apical, parallel to the long axis)
+- Principle of periotome? (Answer: Wedge)
+- Increment of manual periotome? (Answer: 2-3 mm)
+- Side to avoid? (Answer: Buccal)
+- Drive of powered periotome? (Answer: Solenoid)
+- Power settings? (Answer: Ten)
+- Increment of powered periotome? (Answer: 2-4 mm)
+- Piezotome handpiece belongs to? (Answer: Piezosurgery unit)
+- Screw reuse limit in Easy X-TRAC? (Answer: Three times)
+- Fulcrum of physics forceps? (Answer: Bumper over the mucogingival junction)
+- Does physics forceps deliver the tooth? (Answer: No, it loosens it)
+
+
+---
+
+<a id='adv_ch53_dissection_sterilization'></a>
+## Ultrasonic and Plasma Tissue Dissection; Hydrogen Peroxide Gas Plasma Sterilization
+**Category:** Recent Advances | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
+
+### High-Yield Key Points
+- Harmonic scalpel blade vibrates at 25-55 kHz over 100 micrometres (OMS Reference, p1108).
+- Plasma dissection works in bipolar mode at 40-70 degrees C (p1108).
+- Plasma sterilizer: hydrogen peroxide radicals at 37-44 degrees C, cycle 55-75 minutes (p1108-p1109).
+- By-products are oxygen and water vapour; no aeration is needed, unlike ethylene oxide (p1109).
+- Not suitable for cotton, linen or paper (p1109).
+
+> [!TIP]
+> **Clinical Pearl:** Low temperature sterilization is for what heat destroys; paper and cloth still go to the autoclave.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Write about the advances in tissue dissection and sterilization techniques.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Harmonic scalpel.
+2. **[Predicted]** Plasma sterilizer.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Frequency of the ultrasonic blade?
+2. **[Predicted]** By-products of plasma sterilization?
+3. **[Predicted]** What cannot be plasma sterilized?
+
+
+#### 2. Ultrasonic Cutting and Coagulating Devices
+
+(`OMS Reference` [p1108])
+
+- **Harmonic Scalpel:** blade vibrating at **25-55 kHz** over **100 micrometres**.
+- Vibration breaks hydrogen bonds and produces frictional heat.
+- Cuts and coagulates together; much less heat than electrocautery and lasers, so less thermal injury and better visibility.
+
+
+#### 3. Plasma Tissue Management System
+
+(`OMS Reference` [p1108])
+
+- Radiofrequency energy makes a plasma field of ionized particles of normal saline that disrupt molecular bonds.
+- Field between the two beaks; **bipolar**, so no current through the body.
+- No return current: no burns or pacemaker problems.
+- **40-70 degrees C**: cuts and coagulates without collateral damage; bloodless field.
+
+
+#### 4. Hydrogen Peroxide Gas Plasma Sterilizer
+
+(`OMS Reference` [p1108-p1109])
+
+- **Sterrad:** gas plasma in a closed chamber under deep vacuum.
+- High radiofrequency energy excites gas molecules into charged particles, many **free radicals** (atoms with unpaired electrons).
+- From hydrogen peroxide: **hydroxyl and hydroperoxyl** radicals, which destroy cell metabolism of microorganisms **including spores**.
+- Temperature **37-44 degrees C**: for heat and moisture sensitive plastics and electrical devices.
+- Cycle **55-75 minutes**; by-products **oxygen and water vapour**; immediately usable, no aeration.
+- About **95%** of medical items: narrow lumen endoscopes, fiberoptics, micromotors with cables, dental handpieces, polymers.
+- **Not for cotton, linen, paper.**
+
+
+#### Must-Draw Diagram
+
+Draw in exam: the plasma sterilizer cycle and a comparison of ultrasonic and plasma dissection. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Plasma sterilization versus ethylene oxide
+
+| Feature | Plasma | Ethylene oxide |
+| --- | --- | --- |
+| Aeration | Not needed | Needed |
+| By-products | Oxygen and water | Residual gas |
+| Temperature | 37-44 degrees C | Low temperature |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** the plasma sterilizer cycle and a comparison of ultrasonic and plasma dissection.
+
+
+### High-Yield Viva Voce Pearls
+- Frequency of harmonic scalpel? (Answer: 25-55 kHz)
+- Blade excursion? (Answer: 100 micrometres)
+- Bond broken by vibration? (Answer: Hydrogen bond)
+- Mode of plasma dissector? (Answer: Bipolar)
+- Tissue temperature? (Answer: 40-70 degrees C)
+- Agent in the plasma sterilizer? (Answer: Hydrogen peroxide)
+- Radicals formed? (Answer: Hydroxyl and hydroperoxyl)
+- Temperature of sterilization? (Answer: 37-44 degrees C)
+- Cycle time? (Answer: 55-75 minutes)
+- By-products? (Answer: Oxygen and water vapour)
+- Share of items suitable? (Answer: About 95%)
+- Unsuitable items? (Answer: Cotton, linen, paper)
+
+
+---
+
 <a id='chap_rapid_revision_cheat_sheet'></a>
 ## Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications
 **Category:** Rapid Revision & Cheat Sheet | **Standard:** Rapid Revision Master Cheat Sheet | **Reading Time:** 15 min read
@@ -44642,6 +46179,7 @@ Draw in exam: a chart of complications of CPR by organ, with the 6 and 15 minute
 - Hemorrhage and shock (Ch 50): press 5 minutes; platelets above 80,000-100,000 for minor surgery; simple extraction with INR below 3.5; urine output above 40 mL/h in shock (OMS Reference, p1049-p1063).
 - Dental emergencies (Ch 51): adrenaline 0.3 mg IM for anaphylaxis; sugar for hypoglycemia; nitroglycerin 0.4 mg for angina; diazepam 10 mg IV in status epilepticus; C-A-B and 30:2 for arrest (OMS Reference, p1065-p1079).
 - CPR (Ch 52): brain damage at 4 minutes, irreversible at 7; adult depth 2 to 2.4 inches; current rate 100-120 and ratio 30:2 (the chapter prints older figures) (OMS Reference, p1080-p1086).
+- Recent advances (Ch 53): articaine 4% maximum 7 mg/kg; PLLA strongest resorbable polymer; one point scope 1.2 mm; plasma sterilizer 37-44 degrees C (OMS Reference, p1089-p1109).
 
 > [!TIP]
 > **Clinical Pearl:** Keep three number sets sharp: the nerve resting potential (-70 to -90 mV), the dose limits (4.4 or 7.0 mg/kg lignocaine; 0.2 or 0.04 mg epinephrine) and the injection depths (PSA 16 mm, Gow-Gates 25 mm, Vazirani-Akinosi 25-30 mm).
@@ -45302,6 +46840,21 @@ Draw in exam: a chart of complications of CPR by organ, with the 6 and 15 minute
 | Adrenaline | **10 microgram/kg** every 5 minutes `[p1085]` |
 | Lignocaine | 1 then 0.5 mg/kg; maximum **3 mg/kg** `[p1085]` |
 | Outcome | Arrest under **6** and CPR under **15** minutes `[p1086]` |
+
+
+#### Recent Advances (Ch 53): Numbers and Names
+
+| Item | Exact Value / Fact (`OMS Reference`) |
+|---|---|
+| Surface imaging accuracy | **0.5 mm** `[p1090]` |
+| Articaine | **4%**, maximum **7 mg/kg**, FDA 2000 `[p1096]` |
+| Phentolamine | FDA 2009; not under 6 years or 15 kg `[p1096]` |
+| One point arthroscope | **1.2 mm** `[p1097]` |
+| Resorbable plates | 12-24 months; PLLA strongest `[p1098]` |
+| 3D plate | Farmand, **1992** `[p1101]` |
+| Porous polyethylene pores | **100-250 micrometres** `[p1103]` |
+| Harmonic scalpel | **25-55 kHz** `[p1108]` |
+| Plasma sterilizer | **37-44 degrees C**, 55-75 minutes `[p1108-p1109]` |
 
 
 ### High-Yield Viva Voce Pearls
