@@ -1083,18 +1083,151 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
-    "title": "Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 21,
-    "readingTime": "21 min read",
+    "id": "incidence-and-classification-of-condylar-fractures-unilateral-or-bilateral-rowe-and-killey-maclennan-and-wassmund",
+    "title": "Incidence and Classification of Condylar Fractures: Unilateral or Bilateral, Rowe and Killey, MacLennan and Wassmund",
+    "category": "Maxillofacial Trauma",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
     "portal": "omfs",
     "portalName": "Oral and Maxillofacial Surgery Pro",
     "paper": "Year IV \u00b7 OMFS",
     "chapter": 58,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/incidence-and-classification-of-condylar-fractures-unilateral-or-bilateral-rowe-and-killey-maclennan-and-wassmund",
+    "order": 58,
+    "tags": [
+      "Maxillofacial Trauma",
+      "omfs",
+      "incidence-and-classification-of-condylar-fractures-unilateral-or-bilateral-rowe-and-killey-maclennan-and-wassmund"
+    ]
+  },
+  {
+    "id": "comprehensive-and-other-classifications-of-condylar-fractures-lindhal-thoma-and-spiessel-and-schroll",
+    "title": "Comprehensive and Other Classifications of Condylar Fractures: Lindhal, Thoma, and Spiessel and Schroll",
+    "category": "Maxillofacial Trauma",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 59,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/comprehensive-and-other-classifications-of-condylar-fractures-lindhal-thoma-and-spiessel-and-schroll",
+    "order": 59,
+    "tags": [
+      "Maxillofacial Trauma",
+      "omfs",
+      "comprehensive-and-other-classifications-of-condylar-fractures-lindhal-thoma-and-spiessel-and-schroll"
+    ]
+  },
+  {
+    "id": "etiology-and-mechanism-of-condylar-fractures",
+    "title": "Etiology and Mechanism of Condylar Fractures",
+    "category": "Maxillofacial Trauma",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 60,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/etiology-and-mechanism-of-condylar-fractures",
+    "order": 60,
+    "tags": [
+      "Maxillofacial Trauma",
+      "omfs",
+      "etiology-and-mechanism-of-condylar-fractures"
+    ]
+  },
+  {
+    "id": "diagnostic-findings-and-clinical-features-of-condylar-fractures",
+    "title": "Diagnostic Findings and Clinical Features of Condylar Fractures",
+    "category": "Maxillofacial Trauma",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 61,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/diagnostic-findings-and-clinical-features-of-condylar-fractures",
+    "order": 61,
+    "tags": [
+      "Maxillofacial Trauma",
+      "omfs",
+      "diagnostic-findings-and-clinical-features-of-condylar-fractures"
+    ]
+  },
+  {
+    "id": "nonsurgical-management-of-condylar-fractures",
+    "title": "Nonsurgical Management of Condylar Fractures",
+    "category": "Maxillofacial Trauma",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 62,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/nonsurgical-management-of-condylar-fractures",
+    "order": 62,
+    "tags": [
+      "Maxillofacial Trauma",
+      "omfs",
+      "nonsurgical-management-of-condylar-fractures"
+    ]
+  },
+  {
+    "id": "surgical-correction-of-condylar-fractures-indications-approaches-and-fixation-by-wiring-or-miniplates",
+    "title": "Surgical Correction of Condylar Fractures: Indications, Approaches and Fixation by Wiring or Miniplates",
+    "category": "Maxillofacial Trauma",
+    "readMinutes": 8,
+    "readingTime": "8 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 63,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/surgical-correction-of-condylar-fractures-indications-approaches-and-fixation-by-wiring-or-miniplates",
+    "order": 63,
+    "tags": [
+      "Maxillofacial Trauma",
+      "omfs",
+      "surgical-correction-of-condylar-fractures-indications-approaches-and-fixation-by-wiring-or-miniplates"
+    ]
+  },
+  {
+    "id": "malunion-dysarthrosis-meta-arthrosis-and-pseudoarthrosis-of-the-mandibular-condyle",
+    "title": "Malunion (Dysarthrosis, Meta-arthrosis) and Pseudoarthrosis of the Mandibular Condyle",
+    "category": "Maxillofacial Trauma",
+    "readMinutes": 5,
+    "readingTime": "5 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 64,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/malunion-dysarthrosis-meta-arthrosis-and-pseudoarthrosis-of-the-mandibular-condyle",
+    "order": 64,
+    "tags": [
+      "Maxillofacial Trauma",
+      "omfs",
+      "malunion-dysarthrosis-meta-arthrosis-and-pseudoarthrosis-of-the-mandibular-condyle"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
+    "title": "Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 22,
+    "readingTime": "22 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 65,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/oral-surgery/#/topic/rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
-    "order": 58,
+    "order": 65,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "omfs",

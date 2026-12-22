@@ -1623,3 +1623,267 @@ TRAUMA_CHEAT_SECTIONS["ch34"] = {
 | Edentulous resorption | **Four times** greater than the maxilla `[p602]` |
 | Complication rate | Up to **40%** or more `[p604]` |""",
 }
+
+# ================================================================ Chapter 35
+def _svg_ch35_classification():
+    return _flow("Classification of condylar fractures (OMS Reference p606-p607)", [
+        ("Incidence", "5-8% of mandibular fractures"),
+        ("Rowe and Killey 1968", "intracapsular (high); extracapsular (low, subcondylar); capsule, ligament, meniscus injury; adjacent bone"),
+        ("MacLennan 1952", "no displacement; deviation; displacement; dislocation (lateral pterygoid pulls anteriorly and medially)"),
+        ("Wassmund I", "10-45 degrees; reduces spontaneously"),
+        ("Wassmund II and III", "45-90 degrees, medial capsule tear; III: no contact, head medial and forward: open reduction"),
+        ("Wassmund IV and V", "head on or forward of the eminence; vertical or oblique through the head (rare)"),
+    ])
+
+
+def _svg_ch35_lindhal():
+    return _flow("Lindhal, Thoma, Spiessel and Schroll (OMS Reference p607-p609)", [
+        ("Lindhal 1977: level", "head (vertical, compression, comminuted); neck; subcondylar"),
+        ("Lindhal: fragment", "undisplaced; deviated; medial or lateral overlap; no contact"),
+        ("Lindhal: head-fossa", "normal; increased joint space; meniscus torn, ruptured or herniated"),
+        ("Thoma 1945", "direction of displacement; old fractures: pseudoarthrosis, ankylosis"),
+        ("Spiessel and Schroll 1972", "nondisplaced; low or high neck with displacement; low or high neck with dislocation; head"),
+        ("Needs", "radiographs in two planes at right angles"),
+    ])
+
+
+def _svg_ch35_mechanism():
+    return _flow("Mechanism of condylar fractures (OMS Reference p609-p610)", [
+        ("Causes", "violence, fist fight; vehicles, falls on the chin, sports, industrial"),
+        ("Lateral blow", "zygomatic arch protects condyle and coronoid; arch may fracture"),
+        ("Position depends on", "force direction and degree, point of impact, occlusion, edentulous state"),
+        ("Chin blow", "force up and back; slender neck fractures: spares the middle cranial fossa"),
+        ("Central chin blow", "bilateral neck fractures plus symphysis (countercoup)"),
+        ("Occlusion and denture", "molar support and teeth in contact minimize displacement"),
+    ])
+
+
+def _svg_ch35_signs():
+    return _flow("Clinical signs of condylar fractures (OMS Reference p611)", [
+        ("Unilateral", "deviation to the involved side; contralateral posterior open bite; ipsilateral shift, possible cross bite"),
+        ("Bilateral subcondylar", "anterior open bite; posterior gagging; cannot protrude"),
+        ("Muscle action", "elevators: class I lever on the molars; lateral pterygoid telescopes the ramus"),
+        ("Ear", "blood in the canal; persistent CSF otorrhea means middle fossa fracture"),
+        ("High fracture", "no displacement; hemarthrosis separates the teeth; children: early mobilization"),
+        ("Diagnosis", "clinical, confirmed by radiographs"),
+    ])
+
+
+def _svg_ch35_nonsurgical():
+    return _flow("Nonsurgical management of condylar fractures (OMS Reference p612)", [
+        ("No or minimal displacement", "restrict movement, semisolid soft diet 10-15 days, then active movement"),
+        ("Deviation on opening", "mirror muscle training; class II elastics on the involved side; vertical elastics on the normal side"),
+        ("Overriding with malocclusion", "elastic traction, then IMF 2-3 weeks"),
+        ("Young children", "early mobilization to avoid ankylosis"),
+        ("Why conservative", "avoids surgical morbidity and complications"),
+        ("Residual problems", "ankylosis, malocclusion, pain, dysfunction"),
+    ])
+
+
+def _svg_ch35_surgery():
+    return _flow("Open treatment of condylar fractures (OMS Reference p612-p616)", [
+        ("Absolute indications", "dislocation into the auditory canal or middle fossa; anterior dislocation with restricted movement; bilateral with comminuted LeFort III"),
+        ("Relative indications", "overriding with open bite; anteromedial displacement; painful malunion; loss of posterior teeth"),
+        ("Approaches", "modified preauricular (high); postramal (subcondylar); subtemporal envelope spares the facial nerve"),
+        ("Wiring", "inverted L incision; 26-G double wire; temporary IMF; immobilization 15-20 days"),
+        ("Miniplate", "four-hole or two-hole plate, monocortical self-tapping screws"),
+        ("Last resort", "condylectomy if replantation is not possible"),
+    ])
+
+
+def _svg_ch35_sequelae():
+    return _flow("Malunion and pseudoarthrosis of the condyle (OMS Reference p616)", [
+        ("Dysarthrosis", "deformed nonarticulating condyle from an unreduced dislocation; pain and limited movement"),
+        ("Meta-arthrosis", "healed in malposition; no symptoms; functionally acceptable"),
+        ("Pseudoarthrosis", "false joint; very painful; condylectomy may be required"),
+    ])
+
+
+TRAUMA_SCHEMATICS.update({
+    "trauma_ch35_incidence_and_classification_of_condylar_fractures": _svg_ch35_classification(),
+    "trauma_ch35_lindhal_thoma_spiessel_classifications": _svg_ch35_lindhal(),
+    "trauma_ch35_etiology_and_mechanism_of_condylar_fractures": _svg_ch35_mechanism(),
+    "trauma_ch35_diagnostic_findings_of_condylar_fractures": _svg_ch35_signs(),
+    "trauma_ch35_nonsurgical_management_of_condylar_fractures": _svg_ch35_nonsurgical(),
+    "trauma_ch35_surgical_correction_of_condylar_fractures": _svg_ch35_surgery(),
+    "trauma_ch35_malunion_dysarthrosis_meta_arthrosis_pseudoarthrosis": _svg_ch35_sequelae(),
+})
+
+TRAUMA_FLASHCARDS.update({
+    "trauma_ch35_incidence_and_classification_of_condylar_fractures": _fc([
+        ("Incidence?", "5% to 8% of mandibular fractures (OMS Reference [p606])."),
+        ("MacLennan's four types?", "No displacement, deviation, displacement, dislocation (OMS Reference [p606])."),
+        ("Subcondylar fracture line?", "From the lowest point of the sigmoid notch, down and back below the surgical neck (OMS Reference [p606])."),
+        ("Wassmund Type I?", "10-45 degrees; tends to reduce spontaneously (OMS Reference [p607])."),
+        ("Wassmund Type III?", "Fragments not in contact, head medial and forward outside the capsule; open reduction (OMS Reference [p607])."),
+    ]),
+    "trauma_ch35_lindhal_thoma_spiessel_classifications": _fc([
+        ("Lindhal requires?", "Radiographs in two planes at right angles (OMS Reference [p607])."),
+        ("Head fracture types?", "Vertical, compression (mushroom), comminuted (OMS Reference [p607])."),
+        ("Neck corresponds to?", "Inferior attachment of the joint capsule (OMS Reference [p607])."),
+        ("Thoma 1945?", "Classified by direction of displacement (OMS Reference [p608])."),
+        ("Spiessel and Schroll 1972?", "Nondisplaced; low or high neck with displacement or dislocation; head fracture (OMS Reference [p609])."),
+    ]),
+    "trauma_ch35_etiology_and_mechanism_of_condylar_fractures": _fc([
+        ("Chin blow path?", "Upward and backward; the slender neck fractures (OMS Reference [p610])."),
+        ("Central chin blow?", "Bilateral neck fractures plus symphysis fracture, countercoup (OMS Reference [p610])."),
+        ("Minimal displacement when?", "Molar support and teeth in occlusion at impact (OMS Reference [p610])."),
+        ("Lateral blow?", "Zygomatic arch protects the condyle but may fracture (OMS Reference [p610])."),
+    ]),
+    "trauma_ch35_diagnostic_findings_of_condylar_fractures": _fc([
+        ("Unilateral sign?", "Deviation to the involved side; contralateral posterior open bite (OMS Reference [p611])."),
+        ("Bilateral subcondylar sign?", "Anterior open bite with posterior gagging (OMS Reference [p611])."),
+        ("Persistent CSF otorrhea?", "Associated middle cranial fossa fracture (OMS Reference [p611])."),
+        ("Premature contact mechanism?", "Elevator pull; class I lever, fulcrum on the molars (OMS Reference [p611])."),
+        ("Children?", "Early active mobilization; ankylosis risk (OMS Reference [p611])."),
+    ]),
+    "trauma_ch35_nonsurgical_management_of_condylar_fractures": _fc([
+        ("Minimal displacement?", "Soft diet and restricted movement 10-15 days, then movement (OMS Reference [p612])."),
+        ("Deviation?", "Mirror training; class II elastics involved side; vertical elastics normal side (OMS Reference [p612])."),
+        ("Overriding with malocclusion?", "Elastic traction then IMF 2-3 weeks (OMS Reference [p612])."),
+        ("Most condylar fractures?", "Best managed nonsurgically (OMS Reference [p612])."),
+    ]),
+    "trauma_ch35_surgical_correction_of_condylar_fractures": _fc([
+        ("Absolute indications?", "Dislocation into the auditory canal or middle fossa; anterior dislocation with restriction; bilateral with comminuted LeFort III (OMS Reference [p612])."),
+        ("Approach for subcondylar?", "Postramal (OMS Reference [p613])."),
+        ("Wire?", "26-G double wire; immobilization 15-20 days (OMS Reference [p614-p615])."),
+        ("Miniplate?", "Four-hole or two-hole with monocortical self-tapping screws (OMS Reference [p616])."),
+        ("If replantation impossible?", "Condylectomy (OMS Reference [p616])."),
+    ]),
+    "trauma_ch35_malunion_dysarthrosis_meta_arthrosis_pseudoarthrosis": _fc([
+        ("Dysarthrosis?", "Nonarticulating deformed condyle; pain and limited movement (OMS Reference [p616])."),
+        ("Meta-arthrosis?", "Healed malposition, symptom free, functionally acceptable (OMS Reference [p616])."),
+        ("Pseudoarthrosis?", "False joint, very painful; condylectomy may be required (OMS Reference [p616])."),
+    ]),
+})
+
+TRAUMA_PRESETS.update({
+    "trauma_ch35_incidence_and_classification_of_condylar_fractures": {
+        "title": "Condylar Fracture Classification Explorer",
+        "types": [
+            {"name": "Incidence", "badge": "5-8%", "hemodynamics": "Direct | Indirect",
+             "summary": "Condylar fractures among all mandibular fractures (p606)."},
+            {"name": "Rowe and Killey", "badge": "1968", "hemodynamics": "Intracapsular | Extracapsular",
+             "summary": "High, low and associated capsule, ligament, meniscus or adjacent bone injury (p606)."},
+            {"name": "MacLennan", "badge": "1952", "hemodynamics": "None | Deviation | Displacement | Dislocation",
+             "summary": "Dislocation pulled anteriorly and medially by the lateral pterygoid (p606)."},
+            {"name": "Wassmund", "badge": "I to V", "hemodynamics": "10-45 | 45-90 | Open reduction",
+             "summary": "Type III head outside the capsule: open reduction advocated (p607)."},
+        ],
+    },
+    "trauma_ch35_lindhal_thoma_spiessel_classifications": {
+        "title": "Lindhal, Thoma and Spiessel Explorer",
+        "types": [
+            {"name": "Lindhal", "badge": "1977", "hemodynamics": "Level | Fragment | Head-fossa",
+             "summary": "Two-plane radiographs (p607-p608)."},
+            {"name": "Head fractures", "badge": "Three", "hemodynamics": "Vertical | Compression | Comminuted",
+             "summary": "Intracapsular, within the capsule (p607)."},
+            {"name": "Thoma", "badge": "1945", "hemodynamics": "Direction of displacement",
+             "summary": "Includes old fractures with pseudoarthrosis or ankylosis (p608)."},
+            {"name": "Spiessel and Schroll", "badge": "1972", "hemodynamics": "Six groups",
+             "summary": "Low or high neck, displacement or dislocation, head fracture (p609)."},
+        ],
+    },
+    "trauma_ch35_etiology_and_mechanism_of_condylar_fractures": {
+        "title": "Condylar Fracture Mechanism Explorer",
+        "types": [
+            {"name": "Causes", "badge": "Two groups", "hemodynamics": "Intentional | Unintentional",
+             "summary": "Violence versus vehicles, falls, sports, industry (p609)."},
+            {"name": "Lateral blow", "badge": "Arch", "hemodynamics": "Zygomatic arch",
+             "summary": "Arch protects but may fracture (p610)."},
+            {"name": "Chin blow", "badge": "Neck", "hemodynamics": "Up and back",
+             "summary": "Slender neck spares the middle cranial fossa (p610)."},
+            {"name": "Central blow", "badge": "Countercoup", "hemodynamics": "Bilateral necks | Symphysis",
+             "summary": "Epileptic patients or soldiers on parade (p610)."},
+        ],
+    },
+    "trauma_ch35_diagnostic_findings_of_condylar_fractures": {
+        "title": "Condylar Fracture Signs Explorer",
+        "types": [
+            {"name": "Unilateral", "badge": "Deviation", "hemodynamics": "Involved side | Open bite opposite",
+             "summary": "Ipsilateral shift, possible cross bite (p611)."},
+            {"name": "Bilateral", "badge": "Open bite", "hemodynamics": "Anterior | Posterior gagging",
+             "summary": "Cannot protrude below the pterygoid attachment (p611)."},
+            {"name": "Ear", "badge": "Otorrhea", "hemodynamics": "Blood | CSF",
+             "summary": "Persistent CSF leak means middle cranial fossa fracture (p611)."},
+            {"name": "High fracture", "badge": "Hemarthrosis", "hemodynamics": "No displacement",
+             "summary": "Teeth separated; children need early mobilization (p611)."},
+        ],
+    },
+    "trauma_ch35_nonsurgical_management_of_condylar_fractures": {
+        "title": "Condylar Nonsurgical Management Explorer",
+        "types": [
+            {"name": "Minimal displacement", "badge": "10-15 days", "hemodynamics": "Soft diet | Restrict",
+             "summary": "No active treatment; then active movement (p612)."},
+            {"name": "Deviation", "badge": "Elastics", "hemodynamics": "Mirror | Class II | Vertical",
+             "summary": "Muscle training with elastics (p612)."},
+            {"name": "Overriding", "badge": "IMF 2-3 weeks", "hemodynamics": "Traction then IMF",
+             "summary": "Elastic traction corrects the malocclusion first (p612)."},
+            {"name": "Children", "badge": "Mobilize", "hemodynamics": "Early",
+             "summary": "Avoids ankylosis (p612)."},
+        ],
+    },
+    "trauma_ch35_surgical_correction_of_condylar_fractures": {
+        "title": "Condylar Open Reduction Explorer",
+        "types": [
+            {"name": "Absolute", "badge": "Three", "hemodynamics": "Auditory canal | Anterior | LeFort III",
+             "summary": "Fracture dislocations, anterior dislocation, bilateral with LeFort III (p612)."},
+            {"name": "Approaches", "badge": "Two", "hemodynamics": "Preauricular | Postramal",
+             "summary": "Subtemporal envelope spares the facial nerve (p613)."},
+            {"name": "Wiring", "badge": "26-G", "hemodynamics": "Inverted L | IMF | 15-20 days",
+             "summary": "Reduce under direct vision; twist and bend ends (p613-p615)."},
+            {"name": "Plate or condylectomy", "badge": "Options", "hemodynamics": "Four-hole | Two-hole",
+             "summary": "Condylectomy if replantation is not possible (p615-p616)."},
+        ],
+    },
+    "trauma_ch35_malunion_dysarthrosis_meta_arthrosis_pseudoarthrosis": {
+        "title": "Condylar Sequelae Explorer",
+        "types": [
+            {"name": "Dysarthrosis", "badge": "Painful", "hemodynamics": "Deformed | Nonarticulating",
+             "summary": "Unreduced fracture dislocation (p616)."},
+            {"name": "Meta-arthrosis", "badge": "Symptom free", "hemodynamics": "Malposition | Functional",
+             "summary": "Transformed, modified joint (p616)."},
+            {"name": "Pseudoarthrosis", "badge": "False joint", "hemodynamics": "Very painful",
+             "summary": "Condylectomy may be required (p616)."},
+        ],
+    },
+})
+
+TRAUMA_COMPARISONS.extend([
+    {
+        "id": "comp_intracapsular_vs_extracapsular_condylar_fracture",
+        "title": "Intracapsular versus Extracapsular (Subcondylar) Condylar Fractures",
+        "table": [
+            ["Level", "Articular surface or above or through the anatomical neck", "From the sigmoid notch low point, down and back below the surgical neck to the upper posterior ramus"],
+            ["Name", "High condylar fracture", "Low condylar or subcondylar fracture"],
+        ],
+    },
+    {
+        "id": "comp_dysarthrosis_vs_meta_arthrosis",
+        "title": "Dysarthrosis versus Meta-arthrosis",
+        "table": [
+            ["Condyle", "Deformed, nonarticulating", "Healed in malposition, altered anatomy"],
+            ["Symptoms", "Pain and limited movement", "None; functionally acceptable"],
+        ],
+    },
+])
+
+TRAUMA_CHEAT_KEY_POINTS.extend([
+    "Condylar fractures (Ch 35): 5-8% of mandibular fractures; Wassmund 1934 Types I-V (10-45, 45-90 degrees); MacLennan 1952; Lindhal 1977; Thoma 1945; Spiessel and Schroll 1972; soft diet 10-15 days; IMF 2-3 weeks; open reduction 26-G wire, immobilization 15-20 days (OMS Reference, p606-p616).",
+])
+
+TRAUMA_CHEAT_SECTIONS["ch35"] = {
+    "title": "Fractures of the Condylar Process (Ch 35): Numbers and Rules",
+    "content": """| Item | Exact Value / Fact (`OMS Reference`) |
+|---|---|
+| Incidence | **5-8%** of mandibular fractures `[p606]` |
+| Rowe and Killey; MacLennan; Wassmund | **1968**; **1952**; **1934** `[p606-p607]` |
+| Wassmund Type I; Type II | **10-45 degrees**; **45-90 degrees** `[p607]` |
+| Lindhal; Thoma; Spiessel and Schroll | **1977**; **1945**; **1972** `[p607-p609]` |
+| Nonsurgical: undisplaced | Soft diet and restricted movement **10-15 days** `[p612]` |
+| Nonsurgical: overriding | Elastic traction then IMF **2-3 weeks** `[p612]` |
+| Absolute indications for open surgery | Dislocation into the auditory canal or middle fossa; anterior dislocation with restriction; bilateral with comminuted LeFort III `[p612]` |
+| Wiring | **26-G** double wire; immobilization **15-20 days** `[p614-p615]` |
+| Miniplate | **Four-hole or two-hole**, monocortical self-tapping screws `[p616]` |
+| Sequelae | Dysarthrosis, meta-arthrosis, pseudoarthrosis `[p616]` |""",
+}

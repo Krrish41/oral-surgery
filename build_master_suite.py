@@ -46,12 +46,13 @@ from content.trauma_ch31_midface import CHAPTERS as c_trauma31
 from content.trauma_ch32_treatment import CHAPTERS as c_trauma32
 from content.trauma_ch33_mandible_classification import CHAPTERS as c_trauma33
 from content.trauma_ch34_management import CHAPTERS as c_trauma34
+from content.trauma_ch35_condyle import CHAPTERS as c_trauma35
 from content.cheat_sheet import CHAPTERS as c_cheat
 from content.formatter import ICONS, FAVICON_SVG, clean_latex, parse_markdown_to_html
 from content.interactive_data import CLASSIFICATION_PRESETS, SPOTTER_HOTSPOTS, COMPARISON_PAIRS, EXAM_RUBRIC_CRITERIA
 from content.diagrams_data import generate_svg_schematic, LAYMAN_ANALOGIES, FLASHCARDS
 
-ALL_CHAPTERS = c1 + c_exo18 + c_exo19 + c_exo20 + c_exo21 + c_trauma29 + c_trauma30 + c_trauma31 + c_trauma32 + c_trauma33 + c_trauma34 + c_cheat
+ALL_CHAPTERS = c1 + c_exo18 + c_exo19 + c_exo20 + c_exo21 + c_trauma29 + c_trauma30 + c_trauma31 + c_trauma32 + c_trauma33 + c_trauma34 + c_trauma35 + c_cheat
 
 def generate_markdown(chapters):
     md_lines = []
