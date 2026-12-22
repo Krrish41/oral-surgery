@@ -474,3 +474,386 @@ INF_CHEAT_SECTIONS["ch42"] = {
 | Mediastinitis | Mortality **40%**; male to female **5:1**; third to fifth decade `[p899-p900]` |
 | Cavernous sinus treatment | Chloramphenicol **1 g** 6 hourly; heparin **20,000 units** in **1,500 mL** 5% dextrose `[p903]` |""",
 }
+
+
+# ================================================================ Chapter 43
+_Q = "inf_ch43_"
+
+_add(
+    _Q + "osteomyelitis_definition_predisposing_pathogenesis_microbiology",
+    "Osteomyelitis of the jaws: definition to microbiology (OMS Reference p904-p907)",
+    [
+        ("Definition", "inflammation beginning in the medullary cavity and haversian systems, extending to the periosteum; Nelaton 1834"),
+        ("Predisposing", "host resistance, vascular perfusion, virulence; diabetes, leukemia, irradiation, Paget's"),
+        ("Etiology", "odontogenic; trauma is second; periostitis, nodes, peritonsillar abscess; hematogenous"),
+        ("Mandible", "myeloid cavity; inferior alveolar artery plus periosteal supply; maxilla spared"),
+        ("Pathogenesis", "pus, raised pressure, ischemia, sequestrum; involucrum; cloacae"),
+        ("Microbiology", "streptococci, Peptostreptococci, Fusobacteria, Bacteroides; polymicrobial"),
+    ],
+    [
+        ("Who coined osteomyelitis?", "Nelaton, 1834 (OMS Reference [p904])."),
+        ("Which craniofacial bones have a myeloid compartment?", "The mandible and the calvarium (OMS Reference [p905])."),
+        ("Why is the maxilla spared?", "Extensive collateral supply, porous bone, thin cortical plates and abundant medullary spaces (OMS Reference [p906])."),
+        ("What is a cloaca?", "A channel through the involucrum through which pus escapes (OMS Reference [p906])."),
+        ("Second leading cause of jaw osteomyelitis?", "Trauma: compound fracture and iatrogenic surgery (OMS Reference [p905])."),
+    ],
+    "Osteomyelitis Pathogenesis Explorer",
+    [
+        ("Predisposing", "Three", "Host | Vascular | Virulence", "Hudson 1993 adds noncompliance and inaccessibility (p904)."),
+        ("Blood supply", "Mandible", "Inferior alveolar | Periosteal", "Coronoid from temporalis vessels (p905-p906)."),
+        ("Sequestrum", "Dead bone", "Involucrum | Cloacae", "Pus travels haversian canals under the periosteum (p906)."),
+        ("Microbes", "Polymicrobial", "Streptococci | Anaerobes", "S. aureus not primary in tooth-bearing bone (p906)."),
+    ],
+)
+
+_add(
+    _Q + "classification_and_staging_of_osteomyelitis",
+    "Classification and staging of osteomyelitis (OMS Reference p907-p908)",
+    [
+        ("Clinical course", "acute and chronic; 1 month limit"),
+        ("Vibhagool", "hematogenous; contiguous focus; with or without peripheral vascular disease"),
+        ("Suppurative", "acute, chronic primary and secondary, infantile"),
+        ("Nonsuppurative", "chronic sclerosing, Garre's, actinomycotic, radiation, tuberculosis, syphilis"),
+        ("Cierny stages", "I medullary; II superficial; III localized; IV diffuse"),
+        ("Host", "A normal; B systemic Bs or local Bl; C treatment worse than disease"),
+    ],
+    [
+        ("Time limit between acute and chronic OML?", "1 month (OMS Reference [p907])."),
+        ("Stage I of the Cierny system?", "Medullary OML without cortical involvement, usually hematogenous (OMS Reference [p908])."),
+        ("Host class C?", "Treatment is worse than the disease (OMS Reference [p908])."),
+        ("CROML?", "Chronic refractory osteomyelitis (OMS Reference [p907])."),
+    ],
+    "Osteomyelitis Classification Explorer",
+    [
+        ("Hudson acute", "Three", "Contiguous | Progressive | Hematogenous", "Table 43.2 (p907)."),
+        ("Hudson chronic", "Four", "Recurrent multifocal | Garre's | Suppurative | Diffuse sclerosing", "Table 43.2 (p907)."),
+        ("Anatomic stages", "I to IV", "Medullary | Superficial | Localized | Diffuse", "Table 43.4 (p908)."),
+        ("Host types", "A B C", "Bs | Bl", "Systemic and local compromise (p908)."),
+    ],
+)
+
+_add(
+    _Q + "acute_pyogenic_osteomyelitis_etiology_clinical_features",
+    "Acute pyogenic osteomyelitis (OMS Reference p907-p909)",
+    [
+        ("Organisms", "S. aureus, S. pyogenes, Vincent's spirochetes, E. coli"),
+        ("Causes", "odontogenic, trauma, peritonsillar abscess, furuncle, hematogenous, odontoma, fracture"),
+        ("Early signs", "high fever; deep boring pain; lower lip paresthesia; loose tender teeth; trismus"),
+        ("Children", "fulminating; necrotic tooth buds act as foreign bodies"),
+        ("Established", "sinuses, fetid odor, lymphadenopathy, dehydration, acidosis, toxemia"),
+        ("Laboratory", "leukocytosis, raised ESR, anemia, albuminuria; no early radiographic change"),
+    ],
+    [
+        ("Sign that separates OML from alveolar abscess?", "Intermittent paresthesia or anesthesia of the lower lip (OMS Reference [p908])."),
+        ("Why does paresthesia occur?", "Thrombosis of vasa nervorum and edema pressure in the inferior alveolar canal (OMS Reference [p908])."),
+        ("Rare jaw site?", "The condyle (OMS Reference [p908])."),
+        ("Radiographs in early OML?", "Changes absent initially (OMS Reference [p909])."),
+    ],
+    "Acute Osteomyelitis Explorer",
+    [
+        ("Early", "Constitutional", "Fever | Pain | Paresthesia", "Teeth tender and loose, trismus (p908)."),
+        ("Established", "Sinuses", "Intraoral | Extraoral", "Fetid odor, lymphadenopathy (p909)."),
+        ("Children", "Fulminating", "Tooth buds", "Necrotic buds prolong disease (p908)."),
+        ("Labs", "Moderate", "WBC | ESR | Anemia | Albuminuria", "Cultures and CBC regularly (p909)."),
+    ],
+)
+
+_add(
+    _Q + "chronic_osteomyelitis_radiographic_findings_and_imaging",
+    "Chronic osteomyelitis and imaging (OMS Reference p909-p913)",
+    [
+        ("Chronic features", "minimal pain, nonhealing wounds, fistulae, wooden bone, enlargement, fracture"),
+        ("Timing", "changes at 3 weeks; 30-60% mineral loss; 4-8 days minimum"),
+        ("Early", "mottled: widened marrow spaces and Volkmann's canals"),
+        ("Established", "moth-eaten; sequestrum dense; involucrum onion skin"),
+        ("Worth 1969", "scattered destruction; sequestra with involucrum; stippled densifications"),
+        ("Advanced imaging", "CT cortex; Tc-99m poor; PET positive from day 3"),
+    ],
+    [
+        ("When do radiographic changes appear?", "About 3 weeks; 30-60% of mineral must be lost (OMS Reference [p909-p910])."),
+        ("Moth-eaten appearance?", "Irregular radiolucent zones from granulation between living and dead bone (OMS Reference [p911])."),
+        ("Involucrum sign?", "Laminated onion skin, fingerprint or orange-peel; marked in children, absent in adults (OMS Reference [p911])."),
+        ("Earliest imaging?", "PET, within 3 days (OMS Reference [p913])."),
+    ],
+    "Osteomyelitis Radiology Explorer",
+    [
+        ("Mottled", "Early", "Marrow spaces | Volkmann's canals", "Widened and enlarged (p910)."),
+        ("Moth-eaten", "Established", "Granulation tissue", "Irregular radiolucent zones (p911)."),
+        ("Sequestrum", "Dense", "Calcified", "Separated by peripheral resorption (p911)."),
+        ("PET", "Day 3", "Glucose | Ammonia | Fluoride", "Negative scan supports stopping antibiotics (p913)."),
+    ],
+)
+
+_add(
+    _Q + "diagnosis_conservative_management_antibiotic_regimens_complications",
+    "Management of osteomyelitis: conservative (OMS Reference p913-p915)",
+    [
+        ("Principles", "early diagnosis, culture, antibiotics, pain control, surgery, reconstruction"),
+        ("Marx steps", "disrupt, debride, culture, drain, empiric antibiotics, stabilize, adjuncts, reconstruct"),
+        ("First choice", "aqueous penicillin 2 million units IV 4-hourly or oxacillin 1 g; then oral 2-4 weeks"),
+        ("Allergy", "clindamycin 300-600 mg; cefazolin or cephalexin; erythromycin"),
+        ("Why not first", "clindamycin bacteriostatic and colitis; cephalosporins resistance; erythromycin resistance"),
+        ("Complications", "carcinoma 0.2-1.5%; discontinuity defects; diffuse sclerosis"),
+    ],
+    [
+        ("Empiric antibiotic of choice?", "Penicillin (OMS Reference [p914])."),
+        ("When to switch to oral therapy?", "After 48-72 hours without symptoms (OMS Reference [p914])."),
+        ("Why is clindamycin not first choice?", "It is bacteriostatic and causes pseudomembranous colitis (OMS Reference [p914])."),
+        ("Malignant change rate?", "0.2-1.5% squamous cell carcinoma (OMS Reference [p914])."),
+    ],
+    "Osteomyelitis Antibiotic Explorer",
+    [
+        ("Regimen I", "First choice", "Penicillin | Oxacillin", "2-4 weeks oral dicloxacillin and penicillin V (p914)."),
+        ("Regimen II", "Culture", "Penicillinase-resistant", "Oxacillin, cloxacillin, dicloxacillin, flucloxacillin (p914)."),
+        ("Allergy", "Order", "Clindamycin | Cephalosporin | Erythromycin", "Preference sequence (p914)."),
+        ("Specific forms", "Duration", "TB up to a year | Actinomycosis 2-3 months", "Plus specific drugs (p914)."),
+    ],
+)
+
+_add(
+    _Q + "hyperbaric_oxygen_therapy_in_osteomyelitis_and_orn",
+    "Hyperbaric oxygen therapy (OMS Reference p915-p916)",
+    [
+        ("Definition", "intermittent 100% humidified O2 above 1 ATA; 90-minute dives, 2.4 ATA, 30-60 dives"),
+        ("Actions", "leukocyte killing, oxygen radicals vs anaerobes, inert exotoxins, hypoxia reversal, angiogenesis"),
+        ("Hart and Mainous", "2 ATA, 60 sessions (120 hours)"),
+        ("Marx ORN", "30 dives; improving 60; sequestrectomy plus 30; resection plus 60 and 20 more"),
+        ("Contraindications", "pneumothorax, COPD, optic neuritis, viral infection, seizures, pregnancy, malignancy"),
+        ("Complications", "ear barotrauma, oxygen toxicity, decompression sickness, gas embolism, fire"),
+    ],
+    [
+        ("Usual dive length and pressure?", "90 minutes at 2.4 ATA in a monoplace chamber (OMS Reference [p915])."),
+        ("Why is HBO avoided in cancer?", "Increased oxygen tension affects mitosis and proliferation (OMS Reference [p916])."),
+        ("Antioxidant drugs?", "Allopurinol and tocopherol (OMS Reference [p916])."),
+        ("Fracture, fistula, border resorption in ORN?", "30 dives before resection (OMS Reference [p916])."),
+    ],
+    "HBO Explorer",
+    [
+        ("Mechanism", "Five actions", "Leukocytes | Radicals | Exotoxins | Hypoxia | Angiogenesis", "Raises dissolved plasma oxygen (p915)."),
+        ("Hart and Mainous", "60 sessions", "2 ATA", "ORN second course at 6 months (p916)."),
+        ("Marx", "Three stages", "30 | 60 | 20", "Based on response (p916)."),
+        ("Safety", "Contraindications", "Twelve", "Neoplastic disease excluded (p916)."),
+    ],
+)
+
+_add(
+    _Q + "surgical_management_decortication_sequestrectomy_saucerization_resection",
+    "Surgical management of osteomyelitis (OMS Reference p916-p924)",
+    [
+        ("Rules", "antibiotics 1-2 days before; hot moist compresses; no cold; minimal trauma"),
+        ("Decortication", "plates 1-2 cm beyond (Obwegeser 1960); subacute or chronic; failed conservative care"),
+        ("Irrigation", "two 3-4 mm tubes, 6-10 inches; suction and antibiotic; antibiotics 2-3 months"),
+        ("Sequestrectomy", "splint first; intraoral small, submandibular large; curette to healthy bone"),
+        ("Saucerization", "large round bur; buccal cortex to unattached mucosa; after acute phase"),
+        ("Reconstruction", "iliac crest with mesh; reconstruction plate as spacer"),
+    ],
+    [
+        ("Who advocated decortication?", "Obwegeser, 1960 (OMS Reference [p918])."),
+        ("Extent of decortication?", "1-2 cm beyond the area of involvement (OMS Reference [p918])."),
+        ("What is saucerization?", "Excision of necrotic bone margins, reducing the buccal cortex to unattached mucosa (OMS Reference [p919])."),
+        ("Hudson antibiotic duration in the acute healthy host?", "3-4 weeks; compromised host 6-12 weeks (OMS Reference [p924])."),
+    ],
+    "Osteomyelitis Surgery Explorer",
+    [
+        ("Drainage", "Four methods", "Pulp chamber | Fenestration | Crestal window | Angle incision", "Drain early (p918)."),
+        ("Decortication", "Chisel", "One piece", "Primary closure with pressure bandage (p918)."),
+        ("Sequestrectomy", "Integral", "Intraoral | Extraoral", "Iodoform and betadine pack (p919)."),
+        ("Hudson plan", "Table 43.6", "3-4 | 6-12 weeks | 3-6 months", "HBO 20-40 dives at 2.5 ATA in chronic OML (p924)."),
+    ],
+)
+
+_add(
+    _Q + "infantile_garres_and_chronic_sclerosing_osteomyelitis",
+    "Infantile, Garre's and sclerosing osteomyelitis (OMS Reference p921-p926)",
+    [
+        ("Infantile", "maxilla of infants; perinatal trauma, sinus, nipples; orbital cellulitis; IV antibiotics 2-4 weeks"),
+        ("Infantile risks", "optic damage, tooth bud loss, cavernous sinus thrombophlebitis"),
+        ("Garre's", "Carl Garre 1893; subperiosteal bone; hard nontender mandibular swelling; onion skin"),
+        ("Garre's treatment", "remove infected tooth, recontour, endodontics, antibiotics if infected"),
+        ("Caffey's", "infantile cortical hyperostosis; no bacteria; self-limiting"),
+        ("Sclerosing", "focal: under 20, lower molars; diffuse: both jaws, painful, no pus"),
+    ],
+    [
+        ("Where does infantile osteomyelitis occur?", "In the maxilla of infants (OMS Reference [p921])."),
+        ("Radiograph of Garre's osteomyelitis?", "Laminated onion skin cortical bone (OMS Reference [p925])."),
+        ("Garre's synonyms?", "Chronic nonsuppurative sclerosing OML, proliferative periostitis, periostitis ossificans (OMS Reference [p925])."),
+        ("Treatment of focal sclerosing OML?", "Endodontic therapy and/or extraction (OMS Reference [p926])."),
+    ],
+    "Infantile and Sclerosing Osteomyelitis Explorer",
+    [
+        ("Infantile", "Maxilla", "Orbit | Fluctuation", "Conservative sequestrectomy (p922-p925)."),
+        ("Garre's", "Periostitis", "Onion skin", "Mild irritation; mandible (p925)."),
+        ("Caffey's", "Hyperostosis", "Clavicle | Ulna | Mandible", "No antibiotic response (p926)."),
+        ("Sclerosing", "Focal | Diffuse", "Condensing osteitis", "Pulp infection in lower molars (p926)."),
+    ],
+)
+
+_add(
+    _Q + "actinomycotic_osteomyelitis_of_the_jaws",
+    "Actinomycotic osteomyelitis (OMS Reference p926-p927)",
+    [
+        ("Definition", "chronic granulomatous and suppurative infection; soft tissue, occasionally bone"),
+        ("Types", "cervicofacial (two-thirds), thoracic, abdominal"),
+        ("Organism", "A. israelii; Gram-positive, non-acid-fast, not a fungus"),
+        ("Features", "purplish skin masses; sulfur granules; afebrile; trismus uncommon"),
+        ("Diagnosis", "culture, direct fluorescent antibody, biopsy"),
+        ("Treatment", "disrupt abscesses; penicillin 10-20 million units daily 3-4 months; probenecid 0.5 g qid"),
+    ],
+    [
+        ("Types of actinomycosis?", "Cervicofacial, thoracic, abdominal (OMS Reference [p926])."),
+        ("Species in human disease?", "A. israelii (OMS Reference [p926])."),
+        ("Sulfur granules are?", "Yellowish colonies of bacteria in the drainage (OMS Reference [p927])."),
+        ("Penicillin dose?", "10-20 million units daily for 3-4 months, or 3 million units IV 4-hourly for 2 weeks or more (OMS Reference [p927])."),
+    ],
+    "Actinomycosis Explorer",
+    [
+        ("Cervicofacial", "Two-thirds", "Mandible | Parotid | Tongue", "Spreads without regard to fascial planes (p926)."),
+        ("Species", "Three", "A. israelii | A. bovis | A. baudetti", "Human, cattle, cats and dogs (p926)."),
+        ("Allergy", "Alternatives", "Minocycline 250 mg | Erythromycin 500 mg", "8-16 weeks; 6 months (p927)."),
+        ("Ineffective", "Old therapy", "Iodides | Radiotherapy", "Currently ineffective (p927)."),
+    ],
+)
+
+_add(
+    _Q + "tuberculous_osteomyelitis_of_the_jaw_bones",
+    "Tuberculous osteomyelitis: ten-point protocol (OMS Reference p927-p932)",
+    [
+        ("Lesions", "closed (lumpy jaw, central swelling) and open (multiple sinuses)"),
+        ("Inoculation", "mucosal ulcer; socket or fracture; hematogenous or lymphatic spread"),
+        ("Tests", "aspiration 18-G; Lowenstein Jensen; radiographs; scintigraphy; CT; Mantoux 5 TU; sputum; biopsy"),
+        ("Closed lesion", "AFB positive: Antikoch's, review 6-8 weeks; negative: excisional biopsy"),
+        ("Open lesion", "biopsy, Antikoch's, no immediate surgery to avoid miliary spread"),
+        ("Antikoch's", "isoniazid, rifampicin, ethambutol, pyrazinamide; later isoniazid and rifampicin; LFT every 6 weeks"),
+    ],
+    [
+        ("Closed tuberculous lesion is also called?", "Lumpy jaw (OMS Reference [p928])."),
+        ("Culture medium and time?", "Lowenstein Jensen; 48 hours to 8 weeks (OMS Reference [p928])."),
+        ("Mantoux dose?", "5 TU in 0.1 mL PPD, 27-G needle, read at 48 hours (OMS Reference [p929])."),
+        ("Why no surgery first in open lesions?", "To prevent miliary spread through the blood (OMS Reference [p931])."),
+    ],
+    "Tuberculous Osteomyelitis Explorer",
+    [
+        ("Closed", "Lumpy jaw", "Central | No sinus", "Mimics parotid swelling or submasseteric abscess (p928)."),
+        ("Open", "Sinuses", "Extraoral | Intraoral", "Mucopurulent discharge (p928)."),
+        ("Scintigraphy", "Sensitive", "89-100%", "Whole body Tc-99m (p929)."),
+        ("Antikoch's", "Four drugs", "H | R | E | Z", "Ciprofloxacin may be added (p931)."),
+    ],
+)
+
+_add(
+    _Q + "osteoradionecrosis_radiation_effects_definition_etiopathology_clinical_features",
+    "Osteoradionecrosis: causes and features (OMS Reference p932-p936)",
+    [
+        ("Definition", "exposed nonviable, nonhealing, nonseptic irradiated bone; hypocellular, hypovascular, hypoxic"),
+        ("Incidence", "mandible 2-3%; extraction trigger 60-89%; maxilla rare; mean 7.5 years"),
+        ("Marx Three H", "hypocellularity, hypovascularity, hypoxia"),
+        ("Mechanism", "endothelial death, obliterative endarteritis, fibrosis, osteocyte loss"),
+        ("Clinical", "boring pain, sinuses, exposed bone, trismus, fetor, fracture"),
+        ("Radiology", "little early change; moth-eaten; sequestra late or absent"),
+    ],
+    [
+        ("Define osteoradionecrosis.", "An exposure of nonviable, nonhealing, nonseptic lesion in irradiated bone that fails to heal without intervention (OMS Reference [p932])."),
+        ("Marx's Three H?", "Hypocellularity, hypovascularity, hypoxia (OMS Reference [p933])."),
+        ("Commonest trigger?", "Tooth extraction, 60-89% (OMS Reference [p932])."),
+        ("Why the mandible and not the maxilla?", "The mandible depends on the inferior alveolar artery; the maxilla has multiple supply (OMS Reference [p933])."),
+    ],
+    "Osteoradionecrosis Explorer",
+    [
+        ("Three H", "Marx 1983", "Cells | Vessels | Oxygen", "Chronic nonhealing wound (p933)."),
+        ("Incidence", "2-3%", "Extraction 60-89%", "Latency mean 7.5 years (p932)."),
+        ("Radiation effects", "Oral", "Xerostomia | Caries | Mucositis", "Salivary flow down 83% or more (p932)."),
+        ("Features", "Painful", "Sinuses | Exposed bone | Fracture", "Slow sequestration of a large piece (p934)."),
+    ],
+)
+
+_add(
+    _Q + "osteoradionecrosis_treatment_staging_algorithm_and_prevention",
+    "Osteoradionecrosis: treatment and prevention (OMS Reference p936-p938)",
+    [
+        ("Approach", "conservative versus radical; salvage viable tissue; HBO and free flaps"),
+        ("Intraoral surgery", "sequestrectomy and resection preferably intraoral; fracture: excise ends and graft"),
+        ("Stage I", "30 HBO; responders 10 more; nonresponders to Stage II"),
+        ("Stages II and III", "debridement plus 10 HBO; 30 HBO then resection; III R graft plus 10 HBO"),
+        ("Preirradiation", "extract in the beam 10-14 days before; trim margins; fluoride; chlorhexidine 0.2%"),
+        ("Postirradiation", "no dentures for 1 year; saliva substitutes; 1-2 atraumatic extractions with antibiotics"),
+    ],
+    [
+        ("Why do antibiotics not work well in ORN?", "No circulation in necrotic bone (OMS Reference [p936])."),
+        ("Delay of irradiation after extractions?", "10-14 days (OMS Reference [p938])."),
+        ("Dentures after irradiation?", "Avoid for 1 year (OMS Reference [p938])."),
+        ("When is the ORN risk highest?", "First 4-12 months after RT, but it persists for life (OMS Reference [p938])."),
+    ],
+    "ORN Treatment Explorer",
+    [
+        ("Stage I", "30 HBO", "Review", "10 more if responding (p937)."),
+        ("Stage II", "Debridement", "10 HBO", "Induce fresh bleeding (p937)."),
+        ("Stage III", "30 HBO", "Resection", "External fixation or IMF (p937)."),
+        ("Prevention", "Dental care", "Fluoride | Chlorhexidine | Extractions", "Beumer: extractions 26.5% (p938)."),
+    ],
+)
+
+INF_COMPARISONS.extend([
+    {
+        "id": "comp_mandible_vs_maxilla_osteomyelitis",
+        "title": "Osteomyelitis in the Mandible versus the Maxilla",
+        "table": [
+            ["Myeloid compartment", "Present", "Absent; true osteomyelitis does not occur"],
+            ["Blood supply", "Inferior alveolar artery plus periosteal supply", "Extensive collateral supply"],
+            ["Outcome of pus", "Confined: ischemia and sequestrum", "Dissipates into soft tissue and sinuses"],
+        ],
+    },
+    {
+        "id": "comp_sequestrum_vs_involucrum",
+        "title": "Sequestrum versus Involucrum",
+        "table": [
+            ["Nature", "Necrotic bone separated from vital bone", "New bone sheath around the sequestrum"],
+            ["Radiograph", "Sclerosed, highly calcified", "Onion skin laminations; fingerprint or orange-peel"],
+        ],
+    },
+    {
+        "id": "comp_closed_vs_open_tuberculous_lesion",
+        "title": "Closed versus Open Tuberculous Lesion of the Jaw",
+        "table": [
+            ["Presentation", "Lumpy jaw: central swelling, no sinus", "Multiple extraoral and intraoral sinuses"],
+            ["Sampling", "Aspiration (18-G)", "Incisional biopsy of the sinus tract"],
+            ["Surgery", "After Antikoch's review at 6-8 weeks, or excisional biopsy if AFB negative", "Not immediately; Antikoch's first"],
+        ],
+    },
+    {
+        "id": "comp_garres_vs_caffeys",
+        "title": "Garre's Osteomyelitis versus Caffey's Disease",
+        "table": [
+            ["Age", "Children and young adults", "Young infants"],
+            ["Course", "Persists until the source is removed", "Self-limiting; no antibiotic response"],
+        ],
+    },
+])
+
+INF_CHEAT_KEY_POINTS.extend([
+    "Osteomyelitis and ORN (Ch 43): Nelaton 1834; acute versus chronic limit 1 month; radiographic change after 3 weeks and 30-60% mineral loss; penicillin first choice; decortication 1-2 cm (Obwegeser 1960); HBO 90 minutes at 2.4 ATA; Antikoch's four drugs; ORN mandible 2-3%, extraction trigger 60-89%, Marx Three H (OMS Reference, p904-p938).",
+])
+
+INF_CHEAT_SECTIONS["ch43"] = {
+    "title": "Osteomyelitis and Osteoradionecrosis (Ch 43): Numbers and Rules",
+    "content": """| Item | Exact Value / Fact (`OMS Reference`) |
+|---|---|
+| Name of the disease coined | Nelaton, **1834** `[p904]` |
+| Acute versus chronic | Arbitrary limit of **1 month** `[p907]` |
+| Cierny stages | I medullary, II superficial, III localized, IV diffuse; defect **under 2 cm** `[p908]` |
+| Radiographic change | After **3 weeks**; **30-60%** mineral loss; **4-8 days** minimum `[p909-p910]` |
+| PET | Changes from **3 days** `[p913]` |
+| Penicillin regimen | Aqueous penicillin **2 million units IV** 4-hourly or oxacillin **1 g IV** 4-hourly; oral penicillin V **500 mg** with dicloxacillin **250 mg** 4-hourly for **2-4 weeks** `[p914]` |
+| Clindamycin | **300-600 mg** orally 6-hourly `[p914]` |
+| Malignant change in chronic OML | **0.2-1.5%** `[p914]` |
+| HBO | **90-minute** dives, **2.4 ATA**, 5 days/week, **30-60** dives `[p915]` |
+| Marx ORN protocol | **30** dives, then **60**; resection plus **60** and **20** more `[p916]` |
+| Decortication | **1-2 cm** beyond the involvement; Obwegeser **1960** `[p918]` |
+| Irrigation tubes | **3-4 mm**, **6-10 inches**; antibiotics **2-3 months** after disease ceases `[p918]` |
+| Hudson antibiotic durations | Acute healthy **3-4 weeks**; compromised **6-12 weeks**; chronic **3-6 months** `[p924]` |
+| Actinomycosis penicillin | **10-20 million units** daily for **3-4 months**; probenecid **0.5 g** qid `[p927]` |
+| Tuberculosis | Culture **48 hours to 8 weeks**; Mantoux **5 TU** in **0.1 mL**, **27-G**, positive over **5-10 mm**; scintigraphy **89-100%** `[p928-p929]` |
+| Antikoch's | Isoniazid, rifampicin, ethambutol, pyrazinamide; LFT every **6 weeks** `[p931]` |
+| ORN incidence | Mandible **2-3%**; extraction trigger **60-89%**; mean latency **7.5 years**, up to **20** `[p932]` |
+| ORN HBO stages | Stage I **30** then **10**; Stage II **10**; Stage III **30**; III R **10** plus **10** `[p937]` |
+| Prevention | RT delay **10-14 days**; no dentures for **1 year**; fluoride gel **15 minutes** twice daily for **2 weeks** `[p938]` |""",
+}
