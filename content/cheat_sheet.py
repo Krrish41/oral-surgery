@@ -241,3 +241,10 @@ _sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)
 from content.emerg_extras import EMERG_CHEAT_KEY_POINTS, EMERG_CHEAT_SECTIONS
 CHAPTERS[0]['key_points'].extend(EMERG_CHEAT_KEY_POINTS)
 CHAPTERS[0]['sections'].extend(EMERG_CHEAT_SECTIONS[k] for k in sorted(EMERG_CHEAT_SECTIONS))
+
+# --- Section 1: Principles of Oral Surgery (content/prin_extras.py) ---
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from content.prin_extras import PRIN_CHEAT_KEY_POINTS, PRIN_CHEAT_SECTIONS
+CHAPTERS[0]['key_points'].extend(PRIN_CHEAT_KEY_POINTS)
+CHAPTERS[0]['sections'].extend(PRIN_CHEAT_SECTIONS[k] for k in sorted(PRIN_CHEAT_SECTIONS))

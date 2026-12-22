@@ -411,3 +411,10 @@ _sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)
 from content.emerg_extras import EMERG_PRESETS, EMERG_COMPARISONS
 CLASSIFICATION_PRESETS.update(EMERG_PRESETS)
 COMPARISON_PAIRS.extend(EMERG_COMPARISONS)
+
+# --- Section 1: Principles of Oral Surgery (content/prin_extras.py) ---
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from content.prin_extras import PRIN_PRESETS, PRIN_COMPARISONS
+CLASSIFICATION_PRESETS.update(PRIN_PRESETS)
+COMPARISON_PAIRS.extend(PRIN_COMPARISONS)
