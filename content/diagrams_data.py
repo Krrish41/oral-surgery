@@ -607,3 +607,11 @@ _sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)
 from content.trauma_extras import TRAUMA_SCHEMATICS, TRAUMA_FLASHCARDS
 _SCHEMATICS.update(TRAUMA_SCHEMATICS)
 FLASHCARDS.update(TRAUMA_FLASHCARDS)
+
+
+# --- Section 13: Orofacial Infections (content/inf_extras.py) ---
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from content.inf_extras import INF_SCHEMATICS, INF_FLASHCARDS
+_SCHEMATICS.update(INF_SCHEMATICS)
+FLASHCARDS.update(INF_FLASHCARDS)

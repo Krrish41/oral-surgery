@@ -320,3 +320,11 @@ _sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)
 from content.trauma_extras import TRAUMA_PRESETS, TRAUMA_COMPARISONS
 CLASSIFICATION_PRESETS.update(TRAUMA_PRESETS)
 COMPARISON_PAIRS.extend(TRAUMA_COMPARISONS)
+
+
+# --- Section 13: Orofacial Infections (content/inf_extras.py) ---
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from content.inf_extras import INF_PRESETS, INF_COMPARISONS
+CLASSIFICATION_PRESETS.update(INF_PRESETS)
+COMPARISON_PAIRS.extend(INF_COMPARISONS)
