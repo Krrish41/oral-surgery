@@ -190,3 +190,10 @@ _sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)
 from content.tmj_extras import TMJ_CHEAT_KEY_POINTS, TMJ_CHEAT_SECTIONS
 CHAPTERS[0]['key_points'].extend(TMJ_CHEAT_KEY_POINTS)
 CHAPTERS[0]['sections'].extend(TMJ_CHEAT_SECTIONS[k] for k in sorted(TMJ_CHEAT_SECTIONS))
+
+# --- Section 10: Salivary Gland Disorders (content/saliv_extras.py) ---
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from content.saliv_extras import SALIV_CHEAT_KEY_POINTS, SALIV_CHEAT_SECTIONS
+CHAPTERS[0]['key_points'].extend(SALIV_CHEAT_KEY_POINTS)
+CHAPTERS[0]['sections'].extend(SALIV_CHEAT_SECTIONS[k] for k in sorted(SALIV_CHEAT_SECTIONS))

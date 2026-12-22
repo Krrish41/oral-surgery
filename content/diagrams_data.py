@@ -647,3 +647,10 @@ _sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)
 from content.tmj_extras import TMJ_SCHEMATICS, TMJ_FLASHCARDS
 _SCHEMATICS.update(TMJ_SCHEMATICS)
 FLASHCARDS.update(TMJ_FLASHCARDS)
+
+# --- Section 10: Salivary Gland Disorders (content/saliv_extras.py) ---
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from content.saliv_extras import SALIV_SCHEMATICS, SALIV_FLASHCARDS
+_SCHEMATICS.update(SALIV_SCHEMATICS)
+FLASHCARDS.update(SALIV_FLASHCARDS)

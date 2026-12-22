@@ -135,33 +135,49 @@
 130. [KCOT: Histopathology, Malignant Change, Recurrence, Genetics and Aspiration](#cyst_ch38_kcot_histology_recurrence) - *Cysts and Tumors*
 131. [KCOT: Treatment Modalities, Bramley's Plan, Carnoy's Solution and Recurrence Data](#cyst_ch38_kcot_treatment) - *Cysts and Tumors*
 132. [Basal Cell Nevus (Gorlin) Syndrome and Future Trends in KCOT](#cyst_ch38_basal_cell_nevus_syndrome) - *Cysts and Tumors*
-133. [Etiology, Classification and Pathways of Odontogenic Infection: Abscess versus Cellulitis, Acute and Chronic Forms](#inf_ch42_etiology_classification_pathways_abscess_cellulitis) - *Orofacial Infections*
-134. [Microbiology of Odontogenic Infections and Antibiotic Therapy: Indications, Selection and Choice of Drug](#inf_ch42_microbiology_and_antibiotic_therapy_of_odontogenic_infection) - *Orofacial Infections*
-135. [Spread of Orofacial Infection: Routes, Lymph Nodes, Factors, Barriers and Anatomical Considerations](#inf_ch42_spread_of_orofacial_infection_lymph_nodes_barriers) - *Orofacial Infections*
-136. [Evaluation of the Patient with Orofacial Infection: History, Examination, Clinical Features and Imaging](#inf_ch42_evaluation_of_patient_with_orofacial_infection_imaging) - *Orofacial Infections*
-137. [Principles of Management of Acute Extensive Orofacial Infection: Airway, Admission, Drainage, Hilton's Method and Supportive Care](#inf_ch42_principles_of_management_incision_drainage_hiltons_method) - *Orofacial Infections*
-138. [Fascial Spaces of the Head and Neck: Organization of Cervical Fascia, Grodinsky and Holyoke Spaces and Classification of Spaces](#inf_ch42_fascial_spaces_cervical_fascia_classification) - *Orofacial Infections*
-139. [Primary Maxillary Spaces: Upper Lip, Canine Fossa, Palatal, Buccal and Infratemporal Space Infections](#inf_ch42_primary_maxillary_spaces_lip_canine_palatal_buccal_infratemporal) - *Orofacial Infections*
-140. [Primary Mandibular Spaces: Submental, Submandibular and Sublingual Space Infections](#inf_ch42_primary_mandibular_spaces_submental_submandibular_sublingual) - *Orofacial Infections*
-141. [Secondary Fascial Spaces: Temporal, Parotid, Masticatory and Submasseteric Space Infections](#inf_ch42_secondary_spaces_temporal_parotid_masticatory_submasseteric) - *Orofacial Infections*
-142. [Pterygomandibular, Lateral Pharyngeal, Retropharyngeal and Peritonsillar Spaces: Anatomy, Features and Drainage](#inf_ch42_pterygomandibular_lateral_pharyngeal_retropharyngeal_peritonsillar) - *Orofacial Infections*
-143. [Pericoronitis and Pericoronal Abscess: Definition, Etiology, Clinical Features and Spread](#inf_ch42_pericoronitis_pericoronal_abscess) - *Orofacial Infections*
-144. [Ludwig's Angina: Definition, Etiology, Pathology, Microbiology, Clinical Features, Spread and Fate](#inf_ch42_ludwigs_angina_definition_etiology_microbiology_clinical_features) - *Orofacial Infections*
-145. [Ludwig's Angina: Principles of Treatment, Airway Maintenance, Surgical Decompression, Antibiotics and Protocol](#inf_ch42_ludwigs_angina_principles_of_treatment_airway_drainage_antibiotics) - *Orofacial Infections*
-146. [Life-Threatening Complications: Carotid Sheath, Brain Abscess, Meningitis, Mediastinitis and Cavernous Sinus Thrombophlebitis](#inf_ch42_complications_carotid_sheath_brain_abscess_meningitis_mediastinitis_cavernous_sinus) - *Orofacial Infections*
-147. [Osteomyelitis of the Jaws: Definition, Predisposing Factors, Etiology, Pathogenesis, Blood Supply and Microbiology](#inf_ch43_osteomyelitis_definition_predisposing_pathogenesis_microbiology) - *Orofacial Infections*
-148. [Classification and Staging of Osteomyelitis: Hudson, Vibhagool and Cierny Systems](#inf_ch43_classification_and_staging_of_osteomyelitis) - *Orofacial Infections*
-149. [Acute Pyogenic Osteomyelitis: Microbiology, Etiology and Clinical Features](#inf_ch43_acute_pyogenic_osteomyelitis_etiology_clinical_features) - *Orofacial Infections*
-150. [Chronic Osteomyelitis: Clinical Features, Radiographic Findings and Imaging (CT, Radioisotope, PET)](#inf_ch43_chronic_osteomyelitis_radiographic_findings_and_imaging) - *Orofacial Infections*
-151. [Management of Osteomyelitis: Principles, Conservative Treatment, Antibiotic Regimens and Complications](#inf_ch43_diagnosis_conservative_management_antibiotic_regimens_complications) - *Orofacial Infections*
-152. [Hyperbaric Oxygen Therapy in Osteomyelitis and Osteoradionecrosis: Principle, Protocols, Contraindications and Complications](#inf_ch43_hyperbaric_oxygen_therapy_in_osteomyelitis_and_orn) - *Orofacial Infections*
-153. [Surgical Management of Osteomyelitis: Drainage, Debridement, Decortication, Sequestrectomy, Saucerization, Resection and Reconstruction](#inf_ch43_surgical_management_decortication_sequestrectomy_saucerization_resection) - *Orofacial Infections*
-154. [Infantile Osteomyelitis, Garre's Sclerosing Osteomyelitis and Chronic Sclerosing Osteomyelitis](#inf_ch43_infantile_garres_and_chronic_sclerosing_osteomyelitis) - *Orofacial Infections*
-155. [Actinomycotic Osteomyelitis of the Jaws: Definition, Types, Pathogenesis, Clinical Features, Diagnosis and Management](#inf_ch43_actinomycotic_osteomyelitis_of_the_jaws) - *Orofacial Infections*
-156. [Tuberculous Osteomyelitis of the Jaw Bones: Etiopathogenesis, Clinical Presentation and the Ten-Point Protocol](#inf_ch43_tuberculous_osteomyelitis_of_the_jaw_bones) - *Orofacial Infections*
-157. [Osteoradionecrosis of the Facial Bones: Radiation Effects, Definition, Incidence, Etiopathology, Clinical and Radiological Features](#inf_ch43_osteoradionecrosis_radiation_effects_definition_etiopathology_clinical_features) - *Orofacial Infections*
-158. [Osteoradionecrosis: Treatment, Marx Staging Protocol (Flowchart 43.1) and Prevention (Pre- and Postirradiation Dental Care)](#inf_ch43_osteoradionecrosis_treatment_staging_algorithm_and_prevention) - *Orofacial Infections*
-159. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+133. [Parotid Gland: Surgical Anatomy, Stensen's Duct and Facial Nerve Relations](#saliv_ch39_parotid_anatomy) - *Salivary Gland Disorders*
+134. [Submandibular, Sublingual and Minor Salivary Glands: Surgical Anatomy](#saliv_ch39_submandibular_sublingual_minor) - *Salivary Gland Disorders*
+135. [Salivary Physiology: Secretomotor Pathways, Composition and Functions of Saliva](#saliv_ch39_physiology_saliva) - *Salivary Gland Disorders*
+136. [Classification of Salivary Gland Diseases, Sialorrhea and Xerostomia](#saliv_ch39_classification_sialorrhea_xerostomia) - *Salivary Gland Disorders*
+137. [Sialolithiasis: Etiopathogenesis, Clinical Features, Investigations and Complications](#saliv_ch39_sialolithiasis) - *Salivary Gland Disorders*
+138. [Management of Sialolithiasis: Transoral Sialolithotomy, Lithotripsy and Sialoendoscopy](#saliv_ch39_stone_management) - *Salivary Gland Disorders*
+139. [Sialadenitis: Mumps, Acute Bacterial and Chronic Bacterial Infection](#saliv_ch39_sialadenitis_mumps_bacterial) - *Salivary Gland Disorders*
+140. [Mucocele and Ranula: Salivary Gland Cysts](#saliv_ch39_mucocele_ranula) - *Salivary Gland Disorders*
+141. [Salivary Gland Tumors: Distribution, Pleomorphic Adenoma and Warthin's Tumor](#saliv_ch39_benign_tumors) - *Salivary Gland Disorders*
+142. [Malignant Salivary Tumors and Necrotizing Sialometaplasia](#saliv_ch39_malignant_sialometaplasia) - *Salivary Gland Disorders*
+143. [Sialadenosis and Sjogren's Syndrome](#saliv_ch39_sialadenosis_sjogren) - *Salivary Gland Disorders*
+144. [Sialography: Indications, Contraindications, Technique and Interpretation](#saliv_ch39_sialography) - *Salivary Gland Disorders*
+145. [Salivary Imaging: Plain Films, Scintigraphy, CT, MRI and Ultrasound](#saliv_ch39_imaging_other) - *Salivary Gland Disorders*
+146. [Clinical Examination, Differential Diagnosis and Sialochemistry of Salivary Swellings](#saliv_ch39_examination_dd_sialochemistry) - *Salivary Gland Disorders*
+147. [Parotidectomy: Indications, Incisions, Facial Nerve Identification and Steps](#saliv_ch39_parotidectomy_facial_nerve) - *Salivary Gland Disorders*
+148. [Submandibular Gland Excision and Complications of Salivary Gland Surgery](#saliv_ch39_submandibular_excision_complications) - *Salivary Gland Disorders*
+149. [Etiology, Classification and Pathways of Odontogenic Infection: Abscess versus Cellulitis, Acute and Chronic Forms](#inf_ch42_etiology_classification_pathways_abscess_cellulitis) - *Orofacial Infections*
+150. [Microbiology of Odontogenic Infections and Antibiotic Therapy: Indications, Selection and Choice of Drug](#inf_ch42_microbiology_and_antibiotic_therapy_of_odontogenic_infection) - *Orofacial Infections*
+151. [Spread of Orofacial Infection: Routes, Lymph Nodes, Factors, Barriers and Anatomical Considerations](#inf_ch42_spread_of_orofacial_infection_lymph_nodes_barriers) - *Orofacial Infections*
+152. [Evaluation of the Patient with Orofacial Infection: History, Examination, Clinical Features and Imaging](#inf_ch42_evaluation_of_patient_with_orofacial_infection_imaging) - *Orofacial Infections*
+153. [Principles of Management of Acute Extensive Orofacial Infection: Airway, Admission, Drainage, Hilton's Method and Supportive Care](#inf_ch42_principles_of_management_incision_drainage_hiltons_method) - *Orofacial Infections*
+154. [Fascial Spaces of the Head and Neck: Organization of Cervical Fascia, Grodinsky and Holyoke Spaces and Classification of Spaces](#inf_ch42_fascial_spaces_cervical_fascia_classification) - *Orofacial Infections*
+155. [Primary Maxillary Spaces: Upper Lip, Canine Fossa, Palatal, Buccal and Infratemporal Space Infections](#inf_ch42_primary_maxillary_spaces_lip_canine_palatal_buccal_infratemporal) - *Orofacial Infections*
+156. [Primary Mandibular Spaces: Submental, Submandibular and Sublingual Space Infections](#inf_ch42_primary_mandibular_spaces_submental_submandibular_sublingual) - *Orofacial Infections*
+157. [Secondary Fascial Spaces: Temporal, Parotid, Masticatory and Submasseteric Space Infections](#inf_ch42_secondary_spaces_temporal_parotid_masticatory_submasseteric) - *Orofacial Infections*
+158. [Pterygomandibular, Lateral Pharyngeal, Retropharyngeal and Peritonsillar Spaces: Anatomy, Features and Drainage](#inf_ch42_pterygomandibular_lateral_pharyngeal_retropharyngeal_peritonsillar) - *Orofacial Infections*
+159. [Pericoronitis and Pericoronal Abscess: Definition, Etiology, Clinical Features and Spread](#inf_ch42_pericoronitis_pericoronal_abscess) - *Orofacial Infections*
+160. [Ludwig's Angina: Definition, Etiology, Pathology, Microbiology, Clinical Features, Spread and Fate](#inf_ch42_ludwigs_angina_definition_etiology_microbiology_clinical_features) - *Orofacial Infections*
+161. [Ludwig's Angina: Principles of Treatment, Airway Maintenance, Surgical Decompression, Antibiotics and Protocol](#inf_ch42_ludwigs_angina_principles_of_treatment_airway_drainage_antibiotics) - *Orofacial Infections*
+162. [Life-Threatening Complications: Carotid Sheath, Brain Abscess, Meningitis, Mediastinitis and Cavernous Sinus Thrombophlebitis](#inf_ch42_complications_carotid_sheath_brain_abscess_meningitis_mediastinitis_cavernous_sinus) - *Orofacial Infections*
+163. [Osteomyelitis of the Jaws: Definition, Predisposing Factors, Etiology, Pathogenesis, Blood Supply and Microbiology](#inf_ch43_osteomyelitis_definition_predisposing_pathogenesis_microbiology) - *Orofacial Infections*
+164. [Classification and Staging of Osteomyelitis: Hudson, Vibhagool and Cierny Systems](#inf_ch43_classification_and_staging_of_osteomyelitis) - *Orofacial Infections*
+165. [Acute Pyogenic Osteomyelitis: Microbiology, Etiology and Clinical Features](#inf_ch43_acute_pyogenic_osteomyelitis_etiology_clinical_features) - *Orofacial Infections*
+166. [Chronic Osteomyelitis: Clinical Features, Radiographic Findings and Imaging (CT, Radioisotope, PET)](#inf_ch43_chronic_osteomyelitis_radiographic_findings_and_imaging) - *Orofacial Infections*
+167. [Management of Osteomyelitis: Principles, Conservative Treatment, Antibiotic Regimens and Complications](#inf_ch43_diagnosis_conservative_management_antibiotic_regimens_complications) - *Orofacial Infections*
+168. [Hyperbaric Oxygen Therapy in Osteomyelitis and Osteoradionecrosis: Principle, Protocols, Contraindications and Complications](#inf_ch43_hyperbaric_oxygen_therapy_in_osteomyelitis_and_orn) - *Orofacial Infections*
+169. [Surgical Management of Osteomyelitis: Drainage, Debridement, Decortication, Sequestrectomy, Saucerization, Resection and Reconstruction](#inf_ch43_surgical_management_decortication_sequestrectomy_saucerization_resection) - *Orofacial Infections*
+170. [Infantile Osteomyelitis, Garre's Sclerosing Osteomyelitis and Chronic Sclerosing Osteomyelitis](#inf_ch43_infantile_garres_and_chronic_sclerosing_osteomyelitis) - *Orofacial Infections*
+171. [Actinomycotic Osteomyelitis of the Jaws: Definition, Types, Pathogenesis, Clinical Features, Diagnosis and Management](#inf_ch43_actinomycotic_osteomyelitis_of_the_jaws) - *Orofacial Infections*
+172. [Tuberculous Osteomyelitis of the Jaw Bones: Etiopathogenesis, Clinical Presentation and the Ten-Point Protocol](#inf_ch43_tuberculous_osteomyelitis_of_the_jaw_bones) - *Orofacial Infections*
+173. [Osteoradionecrosis of the Facial Bones: Radiation Effects, Definition, Incidence, Etiopathology, Clinical and Radiological Features](#inf_ch43_osteoradionecrosis_radiation_effects_definition_etiopathology_clinical_features) - *Orofacial Infections*
+174. [Osteoradionecrosis: Treatment, Marx Staging Protocol (Flowchart 43.1) and Prevention (Pre- and Postirradiation Dental Care)](#inf_ch43_osteoradionecrosis_treatment_staging_algorithm_and_prevention) - *Orofacial Infections*
+175. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -22573,6 +22589,2696 @@ Draw in exam: A body map of Gorlin syndrome: face, falx, ribs, hands, skin and m
 
 ---
 
+<a id='saliv_ch39_parotid_anatomy'></a>
+## Parotid Gland: Surgical Anatomy, Stensen's Duct and Facial Nerve Relations
+**Category:** Salivary Gland Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- Parotid is the largest salivary gland: serous, 15-30 g, 6 cm x 3 cm, preauricular, pyramidal (OMS Reference, p756).
+- 80% overlies masseter and mandible below the external auditory canal; 20% is retromandibular (p756).
+- The facial nerve divides it into superficial and deep lobes joined by an isthmus (p756).
+- Stensen's duct: 4-6 cm long, 1-5 mm wide, 1.5 cm below the zygomatic arch, opens opposite the maxillary second molar (p757-p758).
+- Parotid abscess: the skin incision can be vertical but the deeper incision through parotid fascia must be horizontal (p758).
+
+> [!TIP]
+> **Clinical Pearl:** The fascia is tight, so parotid swellings are tense, hard and very painful; the facial nerve inside it rules every incision.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the surgical anatomy of the parotid gland and its duct. Add a note on the applied anatomy.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Stensen's duct.
+2. **[Predicted]** Relations of the parotid gland.
+3. **[Predicted]** Applied anatomy of the parotid gland.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Where does Stensen's duct open?
+2. **[Predicted]** Which nerve divides the gland into two lobes?
+3. **[Predicted]** What is the parotid capsule derived from?
+
+
+#### 2. Salivary Glands: Grouping
+
+(`OMS Reference` [p755])
+
+- **Major glands (paired):** (1) parotid, (2) submandibular, (3) sublingual.
+- **Minor glands:** numerous, widely distributed in the oral cavity.
+- **By type of secretion:** (1) serous, (2) mucous, (3) mixed.
+
+| Gland | Type of secretion |
+|---|---|
+| Parotid | Serous |
+| Minor glands | Mucous |
+| Sublingual | Serous and mucous, predominantly mucous |
+| Submandibular | Mixed, predominantly serous |
+
+Serous secretions are high in **alpha amylase** (digests starch). Mucous secretions are high in **sialomucin** (neutral and acid) and glycoproteins, which give a lubricating film on the oral mucosa. Parotid secretions are more concentrated than those of the other salivary glands.
+
+
+#### 3. Gross Features and Surfaces
+
+(`OMS Reference` [p756])
+
+- Largest salivary gland; secretion serous. The source calls it "paired and unilobular"; surgically it is described as two lobes (below).
+- Weight **15-30 g**; size **6 cm x 3 cm**; shape **pyramidal**.
+- Preauricular, inferomedial to the external auditory meatus, between the mandible and sternocleidomastoid.
+- **80%** overlies the masseter and mandible below the level of the external auditory canal; **20%** is in the retromandibular region.
+
+**Apex:** towards the angle of the mandible, overlapping the posterior belly of digastric. Passing through the apex: (1) cervical branch of the facial nerve, (2) anterior division of the retromandibular vein, (3) formation of the external jugular vein.
+
+**Base (concave):** related to the external auditory meatus and the posterior part of the TMJ. At the base: (1) temporal branch of the facial nerve, (2) superficial temporal vessels, (3) auriculotemporal nerve.
+
+**Anteriorly** it reaches the buccal pad of fat; **posteriorly** it encircles the posterior border of the mandible.
+
+**Anteromedial surface** (deeply grooved by the posterior border of the ramus): posteroinferior part of masseter; insertion of medial pterygoid; outer lip with branches of the facial nerve; inner lip with the internal maxillary artery, medial to the neck of the condyle.
+
+**Posteromedially** the gland extends into the retromandibular area through the stylomastoid tunnel into the parapharyngeal space. Relations: mastoid process with sternocleidomastoid; tympanic part of the temporal bone; posterior belly of digastric; styloid process with its muscle attachments; the facial nerve, which emerges from the stylomastoid foramen and pierces the gland.
+
+
+#### 4. Lobes and the Deep Lobe Bed
+
+(`OMS Reference` [p756])
+
+- The facial nerve, running forwards from the stylomastoid foramen to the muscles of facial expression, divides the gland into the **superficial lobe** and the **deep lobe**.
+- The lobes are connected by an **isthmus** at the posterior part of the gland (stylomandibular tunnel, isthmus of parotid).
+
+**The deep lobe lies on (VANS):**
+
+| Letter | Structures |
+|---|---|
+| V | Internal jugular vein |
+| A | External and internal carotid arteries |
+| N | Glossopharyngeal, vagus, spinal accessory and hypoglossal nerves |
+| S | Styloid process, styloglossus and stylohyoid muscles |
+
+
+#### 5. Capsule
+
+(`OMS Reference` [p756])
+
+- Own capsule, continuous with the superficial layer of the **deep cervical fascia** (investing layer).
+- The fascia invests the whole gland and suspends it from the zygomatic arch.
+- **Superficial thick lamina:** adherent to the gland and sends septa into it.
+- **Deep thin lamina:** attached to the styloid process and tympanic plate; forms the **stylomandibular ligament**, which separates the parotid from the submandibular gland.
+
+
+#### 6. Parotid (Stensen's) Duct
+
+(`OMS Reference` [p756-p758])
+
+1. Arises from the anterior part of the gland, **1.5 cm inferior to the zygomatic arch**.
+2. Follows a line from the external auditory meatus to a point just above the commissure; lies inferior to the transverse facial artery.
+3. Passes horizontally across and superficial to the masseter, between the **upper and lower buccal branches** of the facial nerve.
+4. Pierces the buccal pad of fat, buccopharyngeal fascia and buccinator, turning at a right angle to reach the oral cavity.
+5. Opens as a papilla in the buccal mucosa **opposite the maxillary second molar**.
+
+| Measurement | Value |
+|---|---|
+| Length | 4-6 cm `[p758]` (the sialography section gives 5-6 cm `[p785]`) |
+| Diameter | 1-5 mm `[p758]` (the sialography section gives 3 mm width `[p785]`) |
+
+- An **accessory parotid gland** may extend along the duct into the buccal space (20% have an accessory gland and duct).
+
+
+#### 7. Relations to Vessels, Blood Supply and Lymphatics
+
+(`OMS Reference` [p758])
+
+- The **external carotid artery** divides at the inferior level of the gland into the superficial temporal and internal maxillary arteries, near the retromandibular vein and the facial nerve.
+- The facial nerve emerges from the stylomastoid foramen and branches out from the anterior and inferior margins of the gland.
+- **Blood supply:** terminal branches of the external carotid and internal maxillary arteries.
+- **Venous drainage:** external jugular vein.
+- **Lymphatic drainage:** superficial and deep cervical nodes via the parotid nodes.
+
+
+#### 8. Clinical Considerations
+
+(`OMS Reference` [p758])
+
+- Inflammatory swelling is **tense, hard and very painful** because of the adherent fibrous fascia.
+- The duct is **wider some distance before its opening**, so saliva is stored there; epithelial cells and organic matter lodge and cause obstruction and stones. The **right angle turn** also causes stagnation.
+- The facial nerve's close association is the key surgical consideration.
+- **Parotid abscess:** the skin incision for drainage can be vertical, but through the parotid fascia the deeper incision must be **horizontal**, to protect the branches.
+- **Frey's (auriculotemporal) syndrome:** damage to the autonomic innervation with inappropriate regeneration of parasympathetic fibres. Secretomotor fibres of the auriculotemporal nerve join the greater auricular nerve, so salivary stimulation also stimulates the sweat glands of the overlying skin.
+- Viral parotitis (mumps) characteristically **does not suppurate**.
+- Tumours of the **deep portion** may extend into the lateral pharyngeal space and bulge the lateral pharyngeal wall.
+- A mixed parotid tumour is a slow-growing, lobulated, painless mass without facial nerve involvement. **Signs of malignant change:** pain, rapid growth, fixity with hardness, facial nerve involvement and enlarged cervical nodes.
+- At parotidectomy the facial nerve is preserved by removing the superficial and deep parts separately; the **plane of cleavage** is defined by tracing the nerve from behind forwards.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: horizontal section or lateral view of the parotid showing apex, base, superficial and deep lobes, facial nerve, Stensen's duct crossing masseter and piercing buccinator opposite the maxillary second molar. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Superficial versus Deep Lobe
+
+| Feature | Superficial lobe | Deep lobe |
+| --- | --- | --- |
+| Relation to facial nerve | Lateral to the nerve | Medial to the nerve |
+| Tumour sign | Swelling on the face | Bulge of the lateral pharyngeal wall |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** horizontal section or lateral view of the parotid showing apex, base, superficial and deep lobes, facial nerve, Stensen's duct crossing masseter and piercing buccinator opposite the maxillary second molar.
+
+
+### High-Yield Viva Voce Pearls
+- Largest salivary gland? (Answer: Parotid (OMS Reference [p756]).)
+- Weight and size of the parotid? (Answer: 15 to 30 g; 6 cm by 3 cm (p756).)
+- How much of it is retromandibular? (Answer: 20% (p756).)
+- Structures at the apex? (Answer: Cervical branch of facial nerve, anterior division of retromandibular vein, formation of external jugular vein (p756).)
+- Structures at the base? (Answer: Temporal branch of facial nerve, superficial temporal vessels, auriculotemporal nerve (p756).)
+- What does VANS stand for? (Answer: Internal jugular vein, carotid arteries, cranial nerves IX to XII, styloid and its muscles (p756).)
+- What separates parotid from submandibular gland? (Answer: Stylomandibular ligament (p756).)
+- Distance of the duct below the zygomatic arch? (Answer: 1.5 cm (p757).)
+- Muscle the duct pierces? (Answer: Buccinator (p758).)
+- Opening of the duct? (Answer: Opposite the maxillary second molar (p758).)
+- How common is an accessory parotid gland? (Answer: 20% (p758).)
+- Which incision for a parotid abscess? (Answer: Vertical skin incision, horizontal deep incision (p758).)
+- Signs of malignant change in a mixed tumour? (Answer: Pain, rapid growth, fixity, hardness, facial nerve palsy, nodes (p758).)
+
+
+---
+
+<a id='saliv_ch39_submandibular_sublingual_minor'></a>
+## Submandibular, Sublingual and Minor Salivary Glands: Surgical Anatomy
+**Category:** Salivary Gland Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- Submandibular gland: mixed, predominantly serous; 7-15 g; J-shaped around the posterior border of mylohyoid (OMS Reference, p758-p759).
+- Wharton's duct: 2-4 mm wide, 5 cm long, opens at the sublingual papilla; the lingual nerve winds round it lateral, then inferior, then medial (p759).
+- Sublingual gland: 3-4 g, predominantly mucous, no capsule; ducts of Rivinus (8-20) and Bartholin's duct (p760).
+- 800 to 1,000 or more minor glands, mostly at the hard and soft palate junction; Ebner's glands are serous (p760).
+- Incision for submandibular gland excision is placed well below the mandible to spare the marginal mandibular branch (p759, p793).
+
+> [!TIP]
+> **Clinical Pearl:** Long tortuous uphill duct plus thick alkaline saliva: the submandibular gland is built to make stones.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the surgical anatomy of the submandibular gland and its duct with its applied importance.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Wharton's duct.
+2. **[Predicted]** Sublingual salivary gland.
+3. **[Predicted]** Minor salivary glands.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which nerve loops under Wharton's duct?
+2. **[Predicted]** What are the ducts of Rivinus?
+3. **[Predicted]** Name the serous minor glands.
+
+
+#### 2. Submandibular Gland: Position, Size and Parts
+
+(`OMS Reference` [p758-p759])
+
+- **Secretion:** both serous and mucous.
+- **Location:** submandibular space in the digastric (submandibular) triangle, formed by the anterior and posterior bellies of digastric and the inferior margin of the mandible; wedged between the body of the mandible, extending down to the digastric and up to the mylohyoid, back to the angle and forward to the middle of the body.
+- **Size:** about that of a walnut. **Weight:** 7-15 g.
+- **Shape:** roughly J-shaped, indented by the posterior border of mylohyoid, which divides it into a large **superficial part** and a small **deep part**. The two are connected round that border.
+- The deep part extends up to the posterior end of the sublingual gland, deep to the posterior border of mylohyoid and superficial to hyoglossus and styloglossus.
+
+
+#### 3. Surfaces and Relations
+
+(`OMS Reference` [p759])
+
+Four surfaces are described: inferior, medial, lateral and posterior.
+
+| Surface or part | Relations |
+|---|---|
+| Inferior | Skin, superficial fascia, platysma, deep fascia, cervical branch of facial nerve, facial vein, submandibular lymph nodes |
+| Medial, anterior part | Mylohyoid muscle, nerve and vessels, deep lingual vein |
+| Middle part | Hyoglossus, styloglossus, lingual nerve, submandibular ganglion, hypoglossal nerve |
+| Lateral | Submandibular fossa of the mandible, insertion of medial pterygoid, facial artery |
+| Posterior | Styloglossus, stylohyoid ligament, ninth nerve, wall of pharynx |
+
+- Closely associated with the facial artery, facial vein, chorda tympani, the branch of the facial nerve and the lingual nerve.
+- **Blood supply:** facial artery; drains into the common facial or lingual vein.
+- **Lymph:** submandibular nodes.
+
+
+#### 4. Submandibular (Wharton's) Duct
+
+(`OMS Reference` [p759])
+
+1. Starts from the deep part of the gland.
+2. Turns sharply at the posterior border of the superior surface of mylohyoid, between the lingual and hypoglossal nerves.
+3. Runs anteriorly and superiorly across hyoglossus.
+4. Opens through a punctum at the **sublingual papilla** beside the frenulum; right and left ducts open a few millimetres apart.
+
+- **Lingual nerve:** winds round the duct, first **lateral**, then **inferior**, finally **medial**.
+- **Hypoglossal nerve:** runs inferior and parallel to the duct.
+- **Diameter** about 2-4 mm, **length** 5 cm (the sialography section gives 5-6 cm `[p785]`).
+
+
+#### 5. Clinical Considerations: Submandibular
+
+(`OMS Reference` [p759-p760])
+
+- Gland and duct lie **lower than the oral cavity**, so they are prone to retrograde infection; the **constricted punctum** limits reflux of bacteria-laden fluid.
+- The duct is wider before the papilla (stagnation of saliva and organic matter).
+- The long tortuous course also causes stagnation.
+- The **sharp bend** at the posterior border of mylohyoid causes stasis and favours stone formation.
+- **Sialolithiasis is the most frequent reason** for submandibular gland resection.
+- The incision for excision is taken **5 cm below the angle of the jaw** to avoid the marginal mandibular branch `[p759]`; the operative section gives **2.5-5 cm below the submandibular border** `[p793]`. Both are as printed.
+- **Bimanual palpation** differentiates an enlarged gland from a mass of submandibular lymph nodes.
+- The submandibular glands produce **over 60% of resting saliva**, so preserving them where possible reduces xerostomia after radiation.
+- It is routinely excised in neck dissection although it contains no nodes; recent literature says that unless there is gross disease the nodes can usually be cleared without sacrificing the gland, which rarely harbours occult tumour.
+
+
+#### 6. Sublingual Gland
+
+(`OMS Reference` [p760])
+
+- Smallest of the three; weighs about **3-4 g**; predominantly **mucous**.
+- In the sublingual space, beneath the oral mucosa, in contact with the sublingual fossa of the mandible, above mylohyoid, lateral to genioglossus, in the sublingual folds; divided into anterior and posterior parts; many small ducts. **No capsule.**
+- **Ducts of Rivinus (8-20):** those of the posterior part open through the sublingual folds into the floor of the mouth. Ducts of the anterior part may join into **Bartholin's duct**, which opens at the sublingual papilla or joins Wharton's duct.
+- **Blood supply (artery and vein):** sublingual branch of lingual and submental branch of facial.
+- **Lymphatics:** submandibular nodes.
+- **Clinical:** sialography is not possible; involved in **ranula**, treated by complete excision of the gland.
+- **At risk during dissection:** submandibular duct, lingual nerve, and the sublingual artery and vein on its medial aspect.
+
+
+#### 7. Minor Salivary Glands
+
+(`OMS Reference` [p760])
+
+- More than **800-1,000** glands in groups scattered over the mouth, mostly at the **junction of hard and soft palate**; also lips, cheeks, floor of mouth, retromolar area.
+- Also elsewhere in the upper aerodigestive tract: tongue, oropharynx, larynx, trachea and paranasal sinuses.
+- Secrete **mucous** saliva, except **Ebner's glands**, serous glands in the circumvallate papillae.
+- Each gland is a unit with its own simple duct.
+
+**Clinical considerations:** sublingual and minor glands have short ducts, so stasis and **obstructive lesions do not occur** in them. Minor glands lie superficially, so traumatic lesions such as **mucoceles** commonly affect them.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: submandibular gland hooked round the posterior border of mylohyoid, Wharton's duct crossing hyoglossus with the lingual nerve looping under it and the hypoglossal nerve below, and the sublingual gland in front. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Wharton's Duct versus Stensen's Duct
+
+| Feature | Wharton's | Stensen's |
+| --- | --- | --- |
+| Gland | Submandibular | Parotid |
+| Length | 5 cm | 4-6 cm |
+| Diameter | 2-4 mm | 1-5 mm |
+| Opening | Sublingual papilla | Opposite maxillary second molar |
+| Sharp turn | Posterior border of mylohyoid | Right angle at buccinator |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** submandibular gland hooked round the posterior border of mylohyoid, Wharton's duct crossing hyoglossus with the lingual nerve looping under it and the hypoglossal nerve below, and the sublingual gland in front.
+
+
+### High-Yield Viva Voce Pearls
+- Shape of the submandibular gland? (Answer: J-shaped (OMS Reference [p759]).)
+- What divides it into two parts? (Answer: Posterior border of mylohyoid (p759).)
+- Weight of the submandibular gland? (Answer: 7 to 15 g (p759).)
+- Length and width of Wharton's duct? (Answer: 5 cm; 2 to 4 mm (p759).)
+- Course of the lingual nerve round the duct? (Answer: Lateral, then inferior, then medial (p759).)
+- Arterial supply? (Answer: Facial artery (p759).)
+- Commonest reason for submandibular resection? (Answer: Sialolithiasis (p759).)
+- Share of resting saliva? (Answer: Over 60% (p759).)
+- Weight of the sublingual gland? (Answer: 3 to 4 g (p760).)
+- Number of ducts of Rivinus? (Answer: 8 to 20 (p760).)
+- Name of the main anterior sublingual duct? (Answer: Bartholin's duct (p760).)
+- Is sialography possible for the sublingual gland? (Answer: No (p760).)
+- Where are most minor glands? (Answer: Junction of hard and soft palate (p760).)
+- Serous minor glands? (Answer: Ebner's glands of the circumvallate papillae (p760).)
+
+
+---
+
+<a id='saliv_ch39_physiology_saliva'></a>
+## Salivary Physiology: Secretomotor Pathways, Composition and Functions of Saliva
+**Category:** Salivary Gland Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- Secretion is under neural control, mainly parasympathetic (OMS Reference, p760-p761).
+- Parotid path: inferior salivary nucleus, IX, lesser petrosal nerve, otic ganglion, auriculotemporal nerve (p761).
+- Submandibular and sublingual path: VII, chorda tympani, lingual nerve, submandibular ganglion (p761).
+- Daily output 1-1.5 L (1 cc/min): parotid 45%, submandibular 45%, sublingual and minor 5% each; 98-99.5% water (p761).
+- Resting pH about 6-7, active secretion about 8 (p755).
+
+> [!TIP]
+> **Clinical Pearl:** Parasympathetic gives plenty of watery saliva; sympathetic gives a little thick enzyme-rich saliva.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the secretomotor nerve supply of the major salivary glands and the composition and functions of saliva.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Functions of saliva.
+2. **[Predicted]** Composition of saliva.
+3. **[Predicted]** Secretomotor pathway to the parotid gland.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What is the daily salivary output?
+2. **[Predicted]** What is opiorphin?
+3. **[Predicted]** Why does injury to the spine of sphenoid cause dry mouth?
+
+
+#### 2. Control and Stimuli
+
+(`OMS Reference` [p760-p761])
+
+Secretion is under neural control, mainly by parasympathetic signals from the **superior and inferior salivary nuclei**. The nuclei are excited by:
+
+- Taste and tactile stimuli from the tongue, mouth and pharynx.
+- Stimuli from the oesophagus and stomach (vagal afferents, **unconditional reflex**).
+- Higher centres: sight, smell or thought of food (**conditional reflex**).
+
+
+#### 3. Autonomic Innervation
+
+(`OMS Reference` [p761])
+
+Both arms increase amylase outflow and volume flow. Parasympathetic stimulation gives **abundant watery saliva**, with less amylase in saliva and more in serum. Interrupting the parasympathetic supply causes **atrophy**; interrupting the sympathetic causes no significant change. Increased sympathetic activity reduces gland blood flow and secretion, giving a **scant, viscous, enzyme-rich** saliva.
+
+**Parotid (glossopharyngeal, CN IX)**
+
+1. Inferior salivary nucleus.
+2. Preganglionic fibres via the **lesser petrosal nerve** to the **otic ganglion**.
+3. Postganglionic fibres via the **auriculotemporal nerve** (V3) to the parotid.
+
+**Submandibular and sublingual (facial, CN VII)**
+
+1. Superior salivary nucleus.
+2. Sensory root of the facial nerve, geniculate ganglion, facial nerve, **chorda tympani**, lingual nerve.
+3. **Submandibular ganglion**; postganglionic fibres enter the gland.
+
+The source's sentence on the parotid ("from both inferior salivary nucleus and auriculotemporal branch of V3") is loosely worded; the pathway above follows the relay it then describes `[p761]`.
+
+**Sympathetic (vasomotor):** preganglionic fibres from **T1-T3** synapse in the **superior cervical ganglion**; postganglionic fibres travel with the arteries. It regulates all the glands by vasoconstriction and gives scant viscous saliva, rich in solutes, with more amylase in saliva and no change in serum amylase.
+
+Arteries carrying these fibres, as printed `[p761]`: external carotid for the parotid, **lingual** for the submandibular, **facial** for the sublingual. The anatomy pages name the facial artery for the submandibular gland `[p759]` and the sublingual and submental arteries for the sublingual gland `[p760]`.
+
+
+#### 4. Applied Anatomy: Spine of Sphenoid
+
+(`OMS Reference` [p761])
+
+- **Chorda tympani** (secretomotor to submandibular and sublingual glands) lies **medial** to the spine of sphenoid.
+- **Auriculotemporal nerve** (secretomotor to parotid) is related to the **lateral** aspect.
+- Injury to the spine may involve both, with loss of secretion from all three major glands.
+
+
+#### 5. Production and Contents
+
+(`OMS Reference` [p755-p756, p761])
+
+- Normal daily production **1-1.5 litres** (1 cc/min): **45%** parotid, **45%** submandibular, **5%** sublingual, **5%** minor glands.
+- Low basal rate through the day; flow rises **10-fold** during meals.
+- **98-99.5% water.**
+- Contains water, electrolytes, urea, ammonia, glucose, fats, proteins and other substances. Saliva can be used for diagnostic testing.
+- pH of resting saliva about **6-7**; active secretion about **8**.
+
+**Table 39.1B: Composition of saliva** `[p756]`
+
+| Organic | Inorganic |
+|---|---|
+| Proteins | Sodium |
+| Urea, uric acid | Potassium |
+| Lysozymes | Chloride |
+| IgA | Bicarbonate |
+| Amylase | Calcium and phosphate |
+
+- **Antibacterial:** immunoglobulins, lysozyme, lactoferrin, sialoperoxidase, histamine and many other proteins, mucopolysaccharides and glycoproteins.
+- **Mucosal integrity and wound healing:** epithelial growth factor, nerve growth factor and somatostatin (printed "stomatostatin").
+- **Digestive enzymes:** salivary amylase, lipase.
+- **Opiorphin:** a newly researched pain-killing substance found in human saliva.
+
+
+#### 6. Functions of Saliva
+
+(`OMS Reference` [p755, p761])
+
+**Table 39.1A** `[p755]`
+
+- Moistens and lubricates the oral mucosa; helps speech.
+- Moistens and cools food; helps mastication and swallowing.
+- Assists taste; medium for dissolved food.
+- Buffer: bicarbonate (HCO3) acts as buffer.
+- Digestive (amylase, lipase).
+- Antibacterial and immunological (lysozyme, IgA, peroxidase, flow).
+- Mineralisation.
+- Protective pellicle.
+
+Its protective functions are cleansing, lubrication, maintaining mucosal integrity and immunity.
+
+
+#### 7. Whole Saliva and Functions by Constituent
+
+(`OMS Reference` [p762])
+
+**Flowchart 39.1: Sources of whole saliva**
+
+| Source | Contribution |
+|---|---|
+| Salivary glands | Water, proteins, electrolytes, small organic molecules |
+| Blood and blood derivatives | Intraoral bleeding (serum and cells), gingival crevicular fluid (serum exudate and inflammatory cells) |
+| Microbiota | Oral bacteria (enzymes and bacterial products), viruses, fungi |
+| Extrinsic substances | Food debris, toothpaste and mouthrinse components |
+| Lining cells | Epithelial keratins |
+| Other fluids | Bronchial and nasal secretions |
+
+**Flowchart 39.2: Functions in relation to constituents**
+
+| Function | Constituents |
+|---|---|
+| Bolus formation | Mucins, water |
+| Taste | Gustin (carbonic anhydrase), Zn2+, water |
+| Digestion | Amylase, protease, lipase, DNAse, RNAse |
+| Buffer | Bicarbonate, phosphate, proteins |
+| Protection against demineralisation | Mucins, Ca2+, phosphate |
+| Remineralisation | PRPs, statherin, Ca2+, phosphate |
+| Lubrication | Mucins, PRG |
+| Antibacterial | Lysozyme, lactoferrin, calprotectin, lactoperoxidase, immunoglobulins, chromogranin A, cystatins, histatins, VEGh, SLPI |
+| Antifungal | Histatins, chromogranin A, immunoglobulins |
+| Antiviral | Cystatins, mucins, immunoglobulins, SLPI |
+
+
+#### 8. Effects of Ageing and Calculus
+
+(`OMS Reference` [p762])
+
+- **Ageing:** total salivary flow is independent of age, although acinar cells degenerate with age. The submandibular gland is more sensitive to metabolic and physiological change. Unstimulated flow is more affected by physiological change.
+- **Calculus on teeth:** several salivary proteins influence it. **Statherins** inhibit calculus by preventing crystallisation of supersaturated calcium phosphate in ductal saliva and oral fluids. **Phytate and magnesium** also inhibit apatite crystallisation by chelating ionised calcium.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: two secretomotor flowcharts: inferior salivary nucleus to otic ganglion to parotid, and superior salivary nucleus to submandibular ganglion to submandibular and sublingual glands. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Parasympathetic versus Sympathetic Stimulation
+
+| Feature | Parasympathetic | Sympathetic |
+| --- | --- | --- |
+| Saliva | Abundant, watery | Scant, viscous, rich in solutes |
+| Serum amylase | Increased | No change |
+| Interruption | Gland atrophy | No significant change |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** two secretomotor flowcharts: inferior salivary nucleus to otic ganglion to parotid, and superior salivary nucleus to submandibular ganglion to submandibular and sublingual glands.
+
+
+### High-Yield Viva Voce Pearls
+- Daily salivary production? (Answer: 1 to 1.5 litres (OMS Reference [p761]).)
+- Contribution of the parotid? (Answer: 45% (p761).)
+- Water content? (Answer: 98 to 99.5% (p761).)
+- Rise in flow during meals? (Answer: Ten-fold (p761).)
+- Resting and active pH? (Answer: 6 to 7 and about 8 (p755).)
+- Parotid secretomotor relay ganglion? (Answer: Otic ganglion (p761).)
+- Nerve carrying preganglionic fibres to the otic ganglion? (Answer: Lesser petrosal nerve (p761).)
+- Relay for the submandibular gland? (Answer: Submandibular ganglion, via chorda tympani (p761).)
+- Sympathetic segments? (Answer: T1 to T3, superior cervical ganglion (p761).)
+- Nerve medial to the spine of sphenoid? (Answer: Chorda tympani (p761).)
+- Pain-killing substance in saliva? (Answer: Opiorphin (p761).)
+- Salivary protein that inhibits calculus? (Answer: Statherin (p762).)
+- Remineralising constituents? (Answer: PRPs, statherin, calcium, phosphate (p762).)
+
+
+---
+
+<a id='saliv_ch39_classification_sialorrhea_xerostomia'></a>
+## Classification of Salivary Gland Diseases, Sialorrhea and Xerostomia
+**Category:** Salivary Gland Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Two classifications are given: a simple one (Table 39.3) and a general plus etiological one (Table 39.2) (OMS Reference, p762-p764).
+- Sialorrhea is excessive salivation: rabies, heavy metals, lithium, cholinergic agonists, cerebral palsy (p764).
+- Sialorrhea is treated conservatively; atropine; botulinum toxin A worked for only 2 months (p764).
+- Xerostomia is a subjective sensation of dry mouth, commoner in women and the elderly (p764).
+- Systemic pilocarpine 5-10 mg 3 or 4 times daily; bromhexine 8 mg three times daily in adults (p765).
+
+> [!TIP]
+> **Clinical Pearl:** A dry mouth shows itself on the teeth: rampant cervical and root caries, plus candidiasis.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Classify diseases of the salivary glands. Discuss xerostomia and its management.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Sialorrhea.
+2. **[Predicted]** Xerostomia.
+3. **[Predicted]** Classification of salivary gland diseases.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Define xerostomia.
+2. **[Predicted]** Drugs causing dry mouth?
+3. **[Predicted]** Dose of pilocarpine?
+
+
+#### 2. Classification (Simple)
+
+(`OMS Reference` [p764], Table 39.3)
+
+**A. Developmental and congenital:** aplasia (absence of the gland); atresia (absence of the duct); aberrancy (ectopic gland); hyperplasia; congenital fistula.
+
+**B. Enlargement of the gland**
+
+- **Inflammatory, acquired:** viral (mumps, coxsackie virus A, CMV, echovirus, parainfluenza virus I, influenza virus); bacterial and fungal; allergic; sarcoidosis; obstructive.
+- **Non-inflammatory:** autoimmune (Sjogren's syndrome and Mikulicz's disease); alcoholic cirrhosis; diabetes mellitus; nutritional deficiency; HIV associated.
+
+**C. Cysts:** extravasation cysts; retention cysts; ranula.
+
+**D. Tumours**
+
+- **Benign:** pleomorphic adenoma, Warthin's tumour, basal cell adenoma, myoepithelioma, canalicular adenoma, ductal papilloma.
+- **Malignant:** mucoepidermoid carcinoma, adenoid cystic carcinoma, malignant pleomorphic adenoma.
+
+**E. Necrotizing sialometaplasia.**
+
+**F. Salivary gland dysfunction:** xerostomia; sialorrhea.
+
+
+#### 3. General Classification, Groups 1 to 5
+
+(`OMS Reference` [p763], Table 39.2 A)
+
+1. **Developmental anomalies:** aplasia or agenesis; atresia of ducts; hypoplasia; congenital fistula; aberrancy; accessory ducts and lobes.
+2. **Inflammatory (sialadenitis):** bacterial (acute, chronic, recurrent parotitis of childhood); specific infections; allergic; viral (mumps, salivary inclusion disease); post-irradiation; sialadenitis of minor glands.
+3. **Obstructive and traumatic:** papillary obstruction of duct; obstruction of duct lumen (e.g. sialolithiasis); obstruction from changes in and around the duct wall (strictures, stenosis, ductal atresia); salivary duct fistula; Frey's syndrome; mucocele (mucous extravasation cyst, mucous retention cyst, ranula: superficial, deep, plunging).
+4. **Changes in secretion and composition in disease:** functional disorders; factors influencing flow rate; xerostomia.
+5. **Ptyalism (sialorrhea):** acute inflammation (abscess, herpes, aphthae); tooth eruption; mental retardation; parkinsonism; schizophrenia; epilepsy; mercury poisoning; acrodynia; rabies; familial dysautonomia.
+
+
+#### 4. General Classification, Group 6: Tumours (Revised WHO)
+
+(`OMS Reference` [p763], Table 39.2)
+
+**Benign adenomas:** pleomorphic adenoma; myoepithelioma (myoepithelial adenoma); basal cell adenoma; Warthin tumour (adenolymphoma); oncocytoma (oncocytic adenoma); canalicular adenoma; sebaceous adenoma; ductal papilloma (inverted ductal papilloma, intraductal papilloma, sialadenoma papilliferum); cystadenoma (papillary, mucinous).
+
+**Carcinomas:** acinic cell; mucoepidermoid; adenoid cystic (cylindroma); polymorphous low grade adenocarcinoma (terminal duct adenocarcinoma); epithelial-myoepithelial; basal cell; sebaceous; papillary cystadenocarcinoma; mucinous adenocarcinoma; oncocytic; salivary duct; adenocarcinoma not otherwise specified; malignant myoepithelioma; carcinoma in pleomorphic adenoma; squamous cell; small cell; undifferentiated; other carcinomas.
+
+**Non-epithelial tumours:** angioma, lipoma, neural tumours. **Malignant lymphomas. Secondary tumours. Unclassified tumours.**
+
+**Tumour-like lesions:** sialadenosis; oncocytosis; necrotizing sialometaplasia; benign lymphoepithelial lesion; salivary gland cysts; chronic sclerosing sialadenitis of submandibular gland (Kuttner tumour); cystic lymphoid hyperplasia in AIDS.
+
+
+#### 5. General Classification, Groups 7 to 9 and Etiological Classification
+
+(`OMS Reference` [p763])
+
+7. **Autoimmune disorders:** Sjogren's syndrome; benign lymphoepithelial lesions (Godwin's, Mikulicz disease).
+8. **Degenerative disorders:** (a) hormonal: diabetes, acromegaly, gynaecomastia, pregnancy, menopause; (b) neurohumoral: cardiac spasm, gastric spasm, bronchial asthma; (c) dysenzymatic sialosis (hepatogenic); (d) sialosis: metabolic, drugs, hormonal, hypoglycaemic, malnutrition; (e) Sjogren's syndrome: primary, secondary, aggressive; (f) lymphoepithelial lesions (currently Mikulicz disease: Sjogren's syndrome; Mikulicz syndrome: mostly lymphomas).
+9. **Age changes and oncocytosis.**
+
+**Etiological classification (Table 39.2 B)**
+
+| Factors | Examples |
+|---|---|
+| Affecting the salivary centre | Emotions (fear, excitement, depression); neurosis (endogenous depression); organic disease (brain tumour); drugs (atropine) |
+| Affecting the autonomic outflow pathway | Encephalitis; brain tumour; trauma to the autonomic system; neurosurgical operation; drugs (atropine) |
+| Affecting gland function | Aplasia; Sjogren's syndrome; obstruction; infection; irradiation; excision |
+| Changing fluid and electrolyte balance | Dehydration; diabetes insipidus; cardiac failure; uraemia; oedema |
+| Ptyalism | Abscess, herpes, aphthae; tooth eruption; mental retardation; parkinsonism; schizophrenia; epilepsy; mercury poisoning; acrodynia; rabies; familial dysautonomia |
+
+
+#### 6. Sialorrhea (Ptyalism)
+
+(`OMS Reference` [p764])
+
+> **Sialorrhea or ptyalism:** "It is excessive salivation seen in affected patients."
+
+- Mild, intermittent or continuous profuse drooling; can cause choking and social embarrassment. Not common.
+- **Minor sialorrhea:** local irritation (aphthous ulcer, ill-fitting denture).
+- **Idiopathic paroxysmal sialorrhea:** short episodes of **2-5 minutes**.
+- **Profuse salivation:** rabies, heavy metal poisoning, lithium and cholinergic agonists.
+- Also mentally retarded children, neurologically disabled persons (cerebral palsy), and after mandibular resection (poor neuromuscular control).
+
+**Treatment:** conservative; anticholinergic (atropine); behaviour modification; physical therapy.
+
+**Suggested surgical treatment**
+
+- Submandibular gland resection.
+- Transposition of parotid duct.
+- Parotid duct ligation.
+- Botulinum neurotoxin type A into the major glands (Tiigimae-Saar et al., 2012) to produce xerostomia: reduced drooling but needed GA and lasted only **2 months**.
+
+
+#### 7. Xerostomia: Causes and Features
+
+(`OMS Reference` [p764])
+
+> **Xerostomia:** "This is a subjective sensation of a dry mouth."
+
+- Affects women more than men; commoner in older people (age-related fall in secretion and medications).
+- **Drugs:** antihistamines, decongestants, antidepressants, antipsychotics, antihypertensives, anticholinergics.
+- **Other causes:** salivary gland aplasia, ageing, excessive smoking, mouth breathing, local radiation therapy, Sjogren's syndrome, HIV infection.
+
+**Clinical features**
+
+- Dry mouth with foamy, thick, ropy saliva.
+- Leathery, fissured tongue with atrophy of filiform papillae.
+- Oral candidiasis (loss of cleansing and antimicrobial action).
+- Rampant decay, with more cervical and root caries.
+
+
+#### 8. Xerostomia: Management
+
+(`OMS Reference` [p765])
+
+- Conservative treatment and maintenance of oral hygiene.
+- Sialogogues (pilocarpine): **systemic pilocarpine 5-10 mg, 3 or 4 times daily**.
+- Sugarless chewing gum.
+- Topical fluoride to the teeth.
+- **Bromhexine 8 mg three times daily** in adults.
+- Modification of medications in elderly patients.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: tree classification with the branches developmental, enlargement (inflammatory and non-inflammatory), cysts, tumours, necrotizing sialometaplasia and dysfunction. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Sialorrhea versus Xerostomia
+
+| Feature | Sialorrhea | Xerostomia |
+| --- | --- | --- |
+| Complaint | Drooling | Dry mouth |
+| Typical drug cause | Lithium, cholinergic agonists | Antihistamines, anticholinergics |
+| Drug treatment | Atropine | Pilocarpine, bromhexine |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** tree classification with the branches developmental, enlargement (inflammatory and non-inflammatory), cysts, tumours, necrotizing sialometaplasia and dysfunction.
+
+
+### High-Yield Viva Voce Pearls
+- Define sialorrhea. (Answer: Excessive salivation (OMS Reference [p764]).)
+- Define xerostomia. (Answer: Subjective sensation of a dry mouth (p764).)
+- Define aberrancy. (Answer: Ectopic salivary gland (p764).)
+- What is atresia in Table 39.3? (Answer: Absence of the duct (p764).)
+- What is Kuttner tumour? (Answer: Chronic sclerosing sialadenitis of the submandibular gland (p763).)
+- Another name for Warthin tumour? (Answer: Adenolymphoma (p763).)
+- Another name for adenoid cystic carcinoma? (Answer: Cylindroma (p763).)
+- Episode length of idiopathic paroxysmal sialorrhea? (Answer: 2 to 5 minutes (p764).)
+- Drug for sialorrhea? (Answer: Atropine (p764).)
+- How long did botulinum toxin last? (Answer: 2 months (p764).)
+- Dose of systemic pilocarpine? (Answer: 5 to 10 mg, 3 or 4 times daily (p765).)
+- Dose of bromhexine? (Answer: 8 mg three times daily in adults (p765).)
+- Caries pattern in xerostomia? (Answer: Rampant cervical and root caries (p764).)
+
+
+---
+
+<a id='saliv_ch39_sialolithiasis'></a>
+## Sialolithiasis: Etiopathogenesis, Clinical Features, Investigations and Complications
+**Category:** Salivary Gland Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Sialolithiasis: formation of salivary stones causing mechanical obstruction of flow; over 50% of major gland disease (OMS Reference, p765).
+- Sites: submandibular 80-94%, parotid 5-18%, sublingual 2% or less; males slightly more (4:3); 3rd to 5th decades (p765).
+- Gout is the only systemic disease known to cause salivary calculi (uric acid) (p765).
+- Meal time syndrome: pain and swelling during and after eating (p766).
+- 80-90% of submandibular stones are radio-opaque; 50-80% of parotid stones are radiolucent (p766).
+
+> [!TIP]
+> **Clinical Pearl:** Swelling that comes with food and goes with rest is a duct stone until proved otherwise.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Define sialolithiasis. Discuss the etiology, clinical features, investigations and management of submandibular sialolithiasis.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Sialolith.
+2. **[Predicted]** Meal time syndrome.
+3. **[Predicted]** Why are stones common in the submandibular gland?
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Commonest site of a sialolith?
+2. **[Predicted]** Which systemic disease causes salivary stones?
+3. **[Predicted]** View for a Wharton's duct stone?
+
+
+#### 2. Definition and Epidemiology
+
+(`OMS Reference` [p765])
+
+> **Sialolithiasis:** "Sialolithiasis is the formation of sialolith (salivary calculi, salivary stone) in the salivary duct or the gland resulting in the mechanical obstruction of the salivary flow."
+
+- A sialolith is a calcareous substance in the parenchyma or duct of major or minor glands.
+- Accounts for **more than 50%** of diseases of the major glands and is the **most common cause of acute and chronic infections** of the salivary glands.
+- **3rd to 5th decades**; slightly more in males (**4:3**).
+- **Submandibular duct or gland 80-94%**, parotid **5-18%**, sublingual **2% or less**.
+- Simultaneous stones in more than one gland are rare, as is bilateral involvement; **multiple stones in one duct or gland are common**.
+
+
+#### 3. Etiology and Predisposing Factors
+
+(`OMS Reference` [p765])
+
+The exact pathogenesis is **unknown**. Factors thought responsible:
+
+- Dehydration (more viscous, concentrated saliva).
+- Reduced food intake, fasting, anorexia (less demand, stasis).
+- Drugs that lower saliva: antihistamines, antihypertensives, antipsychotics, antidepressants, anticholinergics, diuretics.
+- Lack of saliva from ageing, inflammation, local irritation, Sjogren's xerostomia, tobacco smoking, hypercalcaemia, head and neck radiotherapy.
+
+Stagnation builds an **organic nidus**, which calcifies. **Gout is the only systemic disease known to cause salivary calculi**, composed of uric acid.
+
+**Predisposing factors**
+
+- Alkaline pH of saliva.
+- Long tortuous duct lying lower than its orifice.
+- Neurohumoral condition causing stagnation.
+- A nidus or matrix for calculus formation.
+- A metabolic mechanism favouring precipitation of salts into the matrix with coexisting inflammation.
+
+
+#### 4. Why the Submandibular Gland
+
+(`OMS Reference` [p765])
+
+- More **alkaline, mucinous, thicker** secretion.
+- **Tortuous** duct with an **uphill** course against gravity; **dependent** gland.
+- **Wider lumen** with a **smaller, tighter orifice**.
+- Long curved duct traps organic debris.
+- Secretion **higher in calcium and phosphate**.
+
+
+#### 5. The Sialolith
+
+(`OMS Reference` [p765-p766])
+
+- Calcified mass with **laminated** inorganic layers round a central nidus, from crystallisation of salivary solutes; inorganic at the periphery.
+- Minerals: forms of calcium phosphate such as **hydroxyapatite** and **octacalcium phosphate**.
+- **Nidus:** desquamated epithelial cells, bacteria, foreign particles, bacterial products, glycoproteins, mucopolysaccharides.
+- Reported foreign bodies: toothbrush bristles, fingernail sliver, wood splinter, hair, blade of grass (printed "blade of glass"), fish bones.
+- Grows about **1 mm a year**; yellowish white; single or multiple; round, ovoid or elongated; may reach 2 cm or more.
+- Commonly **1-10 mm**; giant stones over **3.5 cm** occur (Ledesma-Montes et al. reported only 16 giant sialoliths of 1.5-7 cm).
+
+
+#### 6. Clinical Features
+
+(`OMS Reference` [p766])
+
+- Any age; common in the middle aged. **Most common salivary disease in adults** and second most common in children (after mumps).
+- Major cause of **unilateral** diffuse (or focal, in the duct) parotid or submandibular swelling.
+- **Meal time syndrome:** moderate to severe pain with psychic stimulation of flow; pain and swelling during and after eating. The swelling may be diffuse and resemble cellulitis, then subsides at rest and recurs with stimulation, until complete obstruction or infection sets in.
+- Obstruction raises pressure and causes severe pain; secondary infection often supervenes with **fever**.
+- Tenseness, tenderness, trismus, reduced or absent flow, purulent discharge at the orifice.
+- **Bimanual palpation** of the floor of the mouth along the duct may find the stone; saliva cannot be milked from the orifice.
+- Occasionally symptomless: only a firm palpable mass in the peripheral duct or gland.
+
+
+#### 7. Investigations
+
+(`OMS Reference` [p766])
+
+- **Radiographs:** AP, lateral and lateral oblique mandibular views for a stone in the hilum or gland substance; **mandibular occlusal view** for a stone in Wharton's duct.
+- **Submandibular stones:** 80-90% radio-opaque; 30% multiple; "20-43% radiolucent" is also printed. The two radio-density figures do not add up and are quoted as they stand.
+- **Parotid stones:** 50-80% radiolucent; 60% multiple.
+- Small intraglandular stones may be missed because they are radiolucent; they are removed by sialadenectomy.
+- 15-20% of sialoliths appear as elongated smooth cylindrical radio-opacities in the duct, and round or oval in the gland.
+- **Xeroradiography** for radiolucent stones.
+- **Scintigraphy, MRI** in selected cases.
+- **Ultrasonography:** operator dependent, detects stones larger than 2 mm, inexpensive and non-invasive.
+- **Sialography:** locates the calculus.
+- **CT:** for chronic problems with gland enlargement.
+
+
+#### 8. Complications
+
+(`OMS Reference` [p766])
+
+- Bacterial infection from long obstruction: chronic recurrent and acute suppurative sialadenitis.
+- **Sialoangiectasis:** dilatation of the gland and duct system from stasis (stone, stricture or chronic infection).
+- Retention of saliva forming mucoceles (mucous retention phenomenon).
+- Rarely, **atrophy** of the gland from complete obstruction.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: flowchart from stasis and organic nidus to laminated calcification, obstruction, meal time swelling and infection. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Submandibular versus Parotid Stones
+
+| Feature | Submandibular | Parotid |
+| --- | --- | --- |
+| Frequency | 80-94% | 5-18% |
+| Radiodensity | 80-90% radio-opaque | 50-80% radiolucent |
+| Multiple | 30% | 60% |
+| Best plain view | Mandibular occlusal, lateral oblique | Intrabuccal periapical film |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** flowchart from stasis and organic nidus to laminated calcification, obstruction, meal time swelling and infection.
+
+
+### High-Yield Viva Voce Pearls
+- Define sialolithiasis. (Answer: Formation of sialolith in the duct or gland causing mechanical obstruction of salivary flow (OMS Reference [p765]).)
+- Share of major gland disease? (Answer: More than 50% (p765).)
+- Sex ratio? (Answer: Male to female 4:3 (p765).)
+- Commonest gland? (Answer: Submandibular, 80 to 94% (p765).)
+- Systemic disease causing calculi? (Answer: Gout, uric acid stones (p765).)
+- Minerals in a sialolith? (Answer: Hydroxyapatite, octacalcium phosphate and other calcium phosphates (p765).)
+- Rate of growth? (Answer: About 1 mm a year (p766).)
+- Usual size? (Answer: 1 to 10 mm; giant over 3.5 cm (p766).)
+- What is meal time syndrome? (Answer: Pain and swelling during and after eating from duct obstruction (p766).)
+- Proportion of radio-opaque submandibular stones? (Answer: 80 to 90% (p766).)
+- Smallest stone seen on ultrasound? (Answer: Over 2 mm (p766).)
+- View for Wharton's duct stone? (Answer: Mandibular occlusal (p766).)
+- What is sialoangiectasis? (Answer: Dilatation of gland and duct system from stasis (p766).)
+
+
+---
+
+<a id='saliv_ch39_stone_management'></a>
+## Management of Sialolithiasis: Transoral Sialolithotomy, Lithotripsy and Sialoendoscopy
+**Category:** Salivary Gland Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Treatment depends on the number, size and location of the stone (OMS Reference, p766).
+- A small peripheral stone no further than 2 cm from the opening can be milked out with lacrimal probes or dilators (p766).
+- Larger anterior stones: sialolithectomy through an intraoral ductotomy under LA; posterior stones under GA (p767).
+- Multiple, very posterior or failed transoral cases need gland removal by an extraoral approach under GA (p767).
+- Endoscopic removal: intraoral technique up to 5 mm; larger stones need dissection plus a sialastic stent for 2-4 weeks (p789).
+
+> [!TIP]
+> **Clinical Pearl:** Place a suture behind the stone before you cut, or you will chase it back into the gland.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the management of a calculus in the submandibular duct.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Transoral sialolithotomy.
+2. **[Predicted]** Sialoendoscopy.
+3. **[Predicted]** Lithotripsy.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** When is the gland removed?
+2. **[Predicted]** Why is a suture passed behind the stone?
+3. **[Predicted]** Who first used shock waves for sialoliths?
+
+
+#### 2. Conservative Management
+
+(`OMS Reference` [p766])
+
+- **Small single stone:** local heat, massage and sialogogues.
+- **With infection:** first antibiotics and anti-inflammatory drugs, more sialogogues, sour food, gland massage and hyperhydration, hoping for spontaneous passage.
+- The procedure for removal is chosen by the number, size and site of the stone and the age of the patient.
+- **Milking the gland:** smaller stones lying peripherally, **no further than 2 cm** from the duct opening, removed by manipulation with lacrimal probes or dilators.
+
+
+#### 3. Surgical Options
+
+(`OMS Reference` [p767])
+
+| Situation | Procedure |
+|---|---|
+| Larger stone in the anterior duct | Sialolithectomy through an intraoral **ductotomy** under LA |
+| Posterior stone | Removal under **GA** |
+| Non-impacted stone | Intubate the duct with a fine soft plastic catheter and apply suction |
+| Multiple stones, stones in the gland, very posterior stones, failed transoral route | **Removal of the gland**, extraoral approach under GA |
+
+**Ductal cannulation**
+
+1. After removing the stone, insert a paediatric cannula into the duct.
+2. Suture in **two layers**: the duct over the cannula (keeps the duct intact and the orifice patent), then the superficial mucosa.
+3. Secure the cannula to the adjoining mucosa with a suture and keep it for **2-4 weeks**.
+
+This keeps the anatomical continuity, prevents stenosis and restores function of the whole gland.
+
+
+#### 4. Transoral Sialolithotomy of the Submandibular Duct
+
+(`OMS Reference` [p767-p768])
+
+The best procedure to remove submandibular duct stones surgically; it can be done under **local anaesthesia**.
+
+1. Locate the exact site by X-rays and palpation.
+2. Place a **suture behind the stone** to prevent backward movement.
+3. Lift and hold the tongue with gauze.
+4. Incise the mucosa **parallel to the duct**, sparing the lingual nerve and sublingual gland.
+5. Dissect bluntly and displace tissues to find the duct.
+6. Make a **longitudinal incision over the stone**.
+7. Remove it with small forceps; crush a large stone with the forceps.
+8. Pass a cannula to aspirate fragments and mucin.
+9. Confirm patency of the duct anterior to the site with a probe.
+10. Suture at the level of the **mucosa**.
+
+
+#### 5. Approaches to Avoid Surgery
+
+(`OMS Reference` [p767])
+
+**1. Extracorporeal piezoelectric shock wave lithotripsy (ESWL)**
+
+- Non-invasive; shock waves from an external lithotripter fragment the stone.
+- Fragments pass down the duct as flow is stimulated with sialogogues.
+- First reported by **Marmary in 1986**. Average fragment size about **0.7 mm**.
+
+**2. Intracorporeal (sialendoscopic) lithotripsy**
+
+- Minimally invasive; shock waves delivered directly to the surface of the stone in the duct without damaging adjacent structures.
+- Nahlieli sialendoscope (Karl Storz, Germany) with a **0.8 mm** lithotripter probe in the working channel.
+- Retrieves stones; may also use laser to fragment them.
+
+
+#### 6. Sialoendoscopy: Instrument and Indications
+
+(`OMS Reference` [p788])
+
+- New minimally invasive technique for **diagnosis and treatment**, especially obstructive disease (stones, strictures, mucous plugs, adhesions). Strictures follow earlier gland infection, childhood infection such as mumps, or chronic recurrent sialadenitis.
+- Superior diagnostic potential and less morbidity than traditional invasive techniques; safe and effective for sialadenitis and other conditions.
+- A small video camera and light source at the end of a flexible cannula, introduced through the duct.
+- Highly flexible **semirigid** cannula with a **nitinol** sheath; usually **80 mm long**, **1.1 mm** outer diameter. Semirigidity allows both visualisation and navigation.
+- **Katz (1991)** introduced a **0.8 mm** flexible endoscope for salivary pathology.
+- Under **LA** in the dental office or under **GA** in the operating room, depending on the obstruction.
+
+
+#### 7. Sialoendoscopy: Procedure
+
+(`OMS Reference` [p788-p789])
+
+1. Introduce the endoscope into the duct orifice after dilatation or through a small incision.
+2. Dilate the duct and its branches with **saline**.
+3. Keep up constant irrigation through a separate channel to overcome the sphincter-like contraction of the collapsed duct; it also removes debris and mucous plugs and improves vision.
+4. Explore the internal anatomy for diagnosis or treatment.
+
+| Problem | Technique |
+|---|---|
+| Stone **5 mm or less** | Intraoral technique: grasping or biopsy forceps; small wire Dormia basket; mechanical fragmentation (drills, needles); laser fibre fragmentation (carbon dioxide laser, with coagulative effect and protection of surrounding soft tissue) |
+| Stone **over 5 mm** | Twofold: localise through the endoscope, dissect and remove; then insert a **sialastic stent** for **2-4 weeks** |
+| Ductal stricture | Dilation balloon inflated up to **3 mm** (dilates most strictures), or expansion with grasping forceps used as a dilator |
+
+
+#### Must-Draw Diagram
+
+Draw in exam: floor of mouth view of transoral sialolithotomy: retaining suture behind the stone, mucosal incision parallel to Wharton's duct, longitudinal duct incision over the stone. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Extracorporeal versus Intracorporeal Lithotripsy
+
+| Feature | Extracorporeal | Intracorporeal |
+| --- | --- | --- |
+| Invasiveness | Non-invasive | Minimally invasive |
+| Energy source | External lithotripter | Probe at the stone surface |
+| Fragment removal | Pass with stimulated flow | Retrieved through the scope |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** floor of mouth view of transoral sialolithotomy: retaining suture behind the stone, mucosal incision parallel to Wharton's duct, longitudinal duct incision over the stone.
+
+
+### High-Yield Viva Voce Pearls
+- What decides treatment of a sialolith? (Answer: Number, size and location (OMS Reference [p766]).)
+- Treatment of a small single stone? (Answer: Local heat, massage and sialogogues (p766).)
+- How far from the orifice can a stone be milked out? (Answer: No further than 2 cm (p766).)
+- Best surgical procedure for submandibular duct stones? (Answer: Transoral sialolithotomy (p767).)
+- Why the suture behind the stone? (Answer: To prevent its backward movement (p768).)
+- Direction of the mucosal incision? (Answer: Parallel to the duct (p768).)
+- Structures at risk? (Answer: Lingual nerve and sublingual gland (p768).)
+- How long is the cannula kept? (Answer: 2 to 4 weeks (p767).)
+- Who first reported shock waves for sialoliths? (Answer: Marmary, 1986 (p767).)
+- Fragment size after ESWL? (Answer: About 0.7 mm (p767).)
+- Size of the usual sialoendoscope? (Answer: 80 mm long, 1.1 mm outer diameter (p788).)
+- Stone size for endoscopic intraoral retrieval? (Answer: 5 mm or less (p789).)
+- Balloon diameter for a stricture? (Answer: Up to 3 mm (p789).)
+- When is the gland removed? (Answer: Multiple, intraglandular or very posterior stones, or failed transoral route (p767).)
+
+
+---
+
+<a id='saliv_ch39_sialadenitis_mumps_bacterial'></a>
+## Sialadenitis: Mumps, Acute Bacterial and Chronic Bacterial Infection
+**Category:** Salivary Gland Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Sialadenitis is inflammation of the salivary glands, from retrograde contamination and stasis (OMS Reference, p768).
+- Mumps: paramyxovirus, droplet spread, 75% bilateral parotid, incubation 2-3 weeks (p769).
+- Mumps does not suppurate; serum amylase rises; complications include orchitis in 20% of young men (p769).
+- Acute bacterial: Staphylococcus aureus and streptococci; unilateral tense tender gland with pus at Stensen's duct (p770).
+- Sialography must not be done during suppuration (p770).
+
+> [!TIP]
+> **Clinical Pearl:** Pus at the duct mouth separates bacterial parotitis from mumps.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Classify sialadenitis. Describe the clinical features, complications and management of mumps and acute bacterial parotitis.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Mumps.
+2. **[Predicted]** Acute suppurative sialadenitis.
+3. **[Predicted]** Chronic recurrent sialadenitis.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Causative virus of mumps?
+2. **[Predicted]** Why is sialography avoided in acute infection?
+3. **[Predicted]** Age of mumps vaccination?
+
+
+#### 2. Definition and Pathogenesis
+
+(`OMS Reference` [p768-p769])
+
+> **Sialadenitis:** "Inflammation of the salivary glands is known as sialadenitis."
+
+**Pathogenesis:** (1) retrograde contamination of duct and parenchyma by oral bacteria; (2) stasis of salivary flow promotes acute suppurative infection. **Causes:** viral infections, bacterial infections, allergic reactions, systemic diseases. It may be acute or chronic.
+
+
+#### 3. Mumps (Epidemic Parotitis): Etiology and Features
+
+(`OMS Reference` [p769])
+
+- **Most common systemic viral infection** of the salivary glands; a **paramyxovirus**.
+- Acute, contagious; airborne droplets through the upper respiratory tract; also urine or saliva. Usually the parotid; occasionally submandibular or sublingual.
+- **75% bilateral** parotid, **25% unilateral**.
+- Self-limiting, not dangerous; less common with vaccine. A childhood disease with greater complications in adults.
+- History of local epidemic or contact. **Incubation 2-3 weeks.** Contagious up to **14 days after** symptoms resolve.
+
+**Clinical features**
+
+- Mild fever, headache, chills, vomiting, then pain below the ear and sudden firm rubbery or elastic swelling, often **raising the ear lobe**.
+- Both sides, together or one following the other in **24-48 hours**.
+- Excruciating ear pain on mastication; xerostomia, trismus, cervical lymphadenitis, tender glands, oedema of overlying skin.
+- Symptoms last about a **week**.
+- Reduced, viscous, turbid saliva increases the chance of ascending infection.
+- Without secondary infection there is **no suppuration and no pus** from Stensen's duct; the papilla may be puffy and red.
+
+
+#### 4. Mumps: Complications, Investigations and Management
+
+(`OMS Reference` [p769])
+
+**Complications in adults** (gonads and central nervous system)
+
+| Complication | Frequency as printed |
+|---|---|
+| Meningitis | 10% |
+| Encephalitis | |
+| Orchitis (testicular atrophy, sterility) | 20% of young men |
+| Oophoritis | 5% of females |
+| Epididymitis | |
+| Deafness | Under 5%; permanent in 80% unilateral |
+| Myocarditis, thyroiditis | |
+| Pancreatitis | 5% |
+
+Secondary infection leads to bacterial sialadenitis.
+
+**Investigations:** raised **serum amylase** in the acute phase; antibodies confirm; culture of urine, saliva and CSF.
+
+**Differential diagnosis:** swelling near the angle must not be mistaken for an infection from lower molars.
+
+**Management:** self-limiting; antipyretics; antibiotics to prevent secondary infection.
+
+**Prevention:** live attenuated vaccine (available **1967**), usually combined with measles and rubella, a single **subcutaneous** dose after **1 year** of age; booster at **4-6 years**.
+
+
+#### 5. Acute Bacterial Sialadenitis
+
+(`OMS Reference` [p769-p770])
+
+- Bacterial sialadenitis affects the **parotid** more commonly; the submandibular rarely.
+- **Organisms:** Staphylococcus aureus, Streptococcus pyogenes, Streptococcus viridans, Pneumococcus, Actinomycetes.
+- **Who:** neonates and children, or debilitated adults with poor oral hygiene.
+- **Drugs reducing flow:** tranquillisers, anti-parkinson drugs, diuretics, antihistamines, tricyclic antidepressants.
+
+**Clinical features:** sudden unilateral pain at the angle of the jaw; enlarged, tender, extremely painful gland; very tense swelling with little fluctuation; warm red skin; **pus from Stensen's duct** on pressing; fever and other signs of acute inflammation.
+
+**Differential diagnosis:** from mumps by the pus at the ductal opening.
+
+**Investigations:** leucocytosis; pus collected from Stensen's duct for culture and sensitivity without contamination by oral flora. **Sialography should not be performed during suppuration.**
+
+**Management**
+
+- Antibiotics.
+- Palliative care; hydration.
+- Sialogogues to stimulate flow.
+- Oral hygiene by debridement and irrigation.
+- If no improvement, drainage by **needle aspiration guided by CT or ultrasonography**.
+
+
+#### 6. Chronic (Recurrent) Bacterial Sialadenitis
+
+(`OMS Reference` [p770])
+
+- In children and adults. Idiopathic, or with duct obstruction, congenital stenosis, Sjogren's syndrome or viral infection; all except obstruction by stone are seen commonly in the parotid.
+- **Organisms (low virulence, so changes are gradual):** S. viridans, Escherichia coli, Proteus, Pneumococci.
+- **Features:** unilateral swelling at the angle of the jaw; recurrent disease has remissions; the gland may atrophy with reduced flow.
+
+**Management**
+
+- Antibiotics.
+- Intraductal infusion of **erythromycin or tetracycline**.
+- Occluding the ductal system with a protein solution.
+- Excision of the gland in intractable cases.
+
+
+#### 7. Specialty Considerations
+
+(`OMS Reference` [p758, p761, p783])
+
+- Parotid swellings are very painful because of the tight fascia; drain with a vertical skin and horizontal deep incision `[p758]`.
+- Sialography is contraindicated in acute infection: the contrast irritates, may rupture the duct and extravasate, and can push pyogenic organisms back through the gland `[p783]`.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: comparison chart of mumps and acute bacterial parotitis with cause, side, pus at the duct and treatment. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Mumps versus Acute Bacterial Parotitis
+
+| Feature | Mumps | Acute bacterial |
+| --- | --- | --- |
+| Cause | Paramyxovirus | Staphylococci, streptococci |
+| Side | 75% bilateral | Unilateral |
+| Pus at duct | Absent | Present |
+| Lab | Raised serum amylase, antibodies | Leucocytosis, culture |
+| Treatment | Symptomatic | Antibiotics, hydration, drainage |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** comparison chart of mumps and acute bacterial parotitis with cause, side, pus at the duct and treatment.
+
+
+### High-Yield Viva Voce Pearls
+- Define sialadenitis. (Answer: Inflammation of the salivary glands (OMS Reference [p768]).)
+- Virus of mumps? (Answer: Paramyxovirus (p769).)
+- Incubation period? (Answer: 2 to 3 weeks (p769).)
+- Proportion bilateral? (Answer: 75% (p769).)
+- Contagious until when? (Answer: 14 days after symptoms resolve (p769).)
+- Serum marker in acute mumps? (Answer: Raised amylase (p769).)
+- Orchitis risk in young men? (Answer: 20% (p769).)
+- Year the mumps vaccine became available? (Answer: 1967 (p769).)
+- Booster age? (Answer: 4 to 6 years (p769).)
+- Commonest gland in bacterial sialadenitis? (Answer: Parotid (p770).)
+- Pathognomonic bedside sign of bacterial parotitis? (Answer: Purulent discharge from Stensen's duct (p770).)
+- Intraductal antibiotics in chronic disease? (Answer: Erythromycin or tetracycline (p770).)
+- Why no sialography during suppuration? (Answer: Irritation, duct rupture and retrograde spread (p783).)
+
+
+---
+
+<a id='saliv_ch39_mucocele_ranula'></a>
+## Mucocele and Ranula: Salivary Gland Cysts
+**Category:** Salivary Gland Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- Salivary gland cysts are called mucoceles (muco: mucous; coele: cavity) (OMS Reference, p771).
+- Extravasation type (common): trauma lacerates a duct; wall of granulation tissue, no epithelial lining (p771).
+- Retention type: duct obstruction dilates the duct; may show ductal epithelium (p771-p772).
+- Ranula is a floor of mouth mucocele resembling the belly of a frog; plunging ranula herniates through mylohyoid (p774-p775).
+- Remove the associated gland acini to reduce recurrence (p774).
+
+> [!TIP]
+> **Clinical Pearl:** A firm well-demarcated lump of the upper lip is more likely a salivary neoplasm than a mucocele.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Define mucocele. Describe its types, pathogenesis, clinical features and treatment. Add a note on ranula.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Ranula.
+2. **[Predicted]** Plunging ranula.
+3. **[Predicted]** Mucous extravasation versus retention cyst.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which mucocele has no epithelial lining?
+2. **[Predicted]** Why is it called ranula?
+3. **[Predicted]** Treatment of simple ranula?
+
+
+#### 2. Definition and Types
+
+(`OMS Reference` [p771])
+
+> **Mucocele:** "This is a swelling due to the accumulation of saliva, as a result of obstruction or trauma to the salivary gland ducts."
+
+Two types, differing in pathogenesis: (1) **extravasation** type (the common one) and (2) **retention** type.
+
+
+#### 3. Pathogenesis
+
+(`OMS Reference` [p771-p772])
+
+**Mucous extravasation cyst**
+
+1. Trauma (biting the lip or cheek, pinching the lip with extraction forceps) lacerates a duct, commonly of a minor gland.
+2. Mucin extravasates into connective tissue.
+3. Inflammation draws neutrophils and macrophages.
+4. Granulation tissue forms the wall; **no epithelial lining** is seen.
+5. Scarring follows in and around the gland.
+
+**Mucous retention cyst**
+
+1. Obstruction of the duct, commonly by a sialolith, periductal scar or impinging tumour.
+2. Saliva accumulates and dilates the duct into a cyst-like lesion.
+3. **Ductal epithelium** may be present histologically.
+
+
+#### 4. Clinical Features
+
+(`OMS Reference` [p772-p773])
+
+- Painless swelling, may be recurrent; some patients notice an increase at meal time.
+- **Extravasation type:** lower lip and tongue (common sites of trauma); 2nd decade and children.
+- **Retention type:** less common, rarely in the lower lip; palate, cheek, floor of mouth, maxillary sinus; middle aged.
+- A **well-demarcated lesion of the upper lip** could be a salivary neoplasm rather than a mucocele.
+
+| Superficial mucocele | Deep mucocele |
+|---|---|
+| Resembles a vesicle or bulla | Covered by normal-looking mucosa |
+| Bluish translucency | Normal colour |
+| Fluctuant | Firm, well circumscribed |
+| Usually 4 mm to 1 cm; thin wall, ruptures easily | Present longer; some regress and enlarge periodically |
+
+
+#### 5. Differential Diagnosis and Treatment
+
+(`OMS Reference` [p774])
+
+**Differential diagnosis:** salivary gland neoplasms, vascular malformation, neurofibroma, lipoma.
+
+**Treatment:** surgical excision. Recurrence is common; it is minimised by removing the **associated salivary gland acini** as well.
+
+
+#### 6. Ranula
+
+(`OMS Reference` [p774-p775])
+
+- A special mucocele of the **floor of the mouth**; the translucent bluish dome looks like the underbelly of a frog (**rana**).
+- Formed by **trauma to the submandibular or sublingual ducts**.
+- Painless swelling on one side of the floor of the mouth; **fluctuant, non-pitting**.
+- Superficial or deep to mylohyoid. **Superficial:** bluish translucency. **Deep:** mucosal colour, soft, freely movable.
+- A very large one displaces the tongue **medially and upwards**.
+- **Plunging ranula:** a rare variety that herniates through mylohyoid as a neck swelling; from mucous extravasation.
+
+
+#### 7. Treatment of Ranula
+
+(`OMS Reference` [p775])
+
+- Large ranulas may be **marsupialised**.
+- The thinned mucosa ruptures when injured, mucoid fluid spills into the tissues and re-accumulates as the area heals, so ranulas show **remissions and reappearances**.
+- **Simple ranula:** removal of the **sublingual gland** by an intraoral approach.
+- **Long-standing plunging ranula:** excision of **both sublingual and submandibular glands** with the lesion to prevent recurrence, as printed.
+
+
+#### 8. Differential Diagnosis of Ranula
+
+(`OMS Reference` [p775])
+
+| Lesion | Distinguishing point |
+|---|---|
+| Angioma | Not as firm as ranula |
+| Lipoma | Firmer than ranula |
+| Dermoid cyst | In the midline; doughy on pressure |
+
+
+#### Must-Draw Diagram
+
+Draw in exam: side by side sketch of extravasation and retention mucocele, and a coronal floor of mouth sketch of simple and plunging ranula in relation to mylohyoid. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Extravasation versus Retention Cyst
+
+| Feature | Extravasation | Retention |
+| --- | --- | --- |
+| Cause | Trauma, duct laceration | Duct obstruction |
+| Lining | Granulation tissue, no epithelium | Ductal epithelium may be present |
+| Age | 2nd decade, children | Middle age |
+| Site | Lower lip, tongue | Palate, cheek, floor of mouth, sinus |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** side by side sketch of extravasation and retention mucocele, and a coronal floor of mouth sketch of simple and plunging ranula in relation to mylohyoid.
+
+
+### High-Yield Viva Voce Pearls
+- Meaning of mucocele? (Answer: Muco is mucous, coele is cavity (OMS Reference [p771]).)
+- Commoner type? (Answer: Extravasation (p771).)
+- Lining of an extravasation cyst? (Answer: No epithelium; granulation tissue wall (p771).)
+- Causes of retention cyst? (Answer: Sialolith, periductal scar, impinging tumour (p771).)
+- Usual size of a superficial mucocele? (Answer: 4 mm to 1 cm (p773).)
+- Commonest site of extravasation mucocele? (Answer: Lower lip (p772).)
+- Why remove the acini? (Answer: To reduce recurrence (p774).)
+- Why is it called ranula? (Answer: Looks like the underbelly of a frog (rana) (p774).)
+- Pitting or non-pitting? (Answer: Non-pitting and fluctuant (p774).)
+- Define plunging ranula. (Answer: Ranula herniating through mylohyoid to present in the neck (p775).)
+- Treatment of simple ranula? (Answer: Intraoral removal of the sublingual gland (p775).)
+- Midline doughy swelling is? (Answer: Dermoid cyst (p775).)
+- Effect of a large ranula on the tongue? (Answer: Medial deviation and elevation (p775).)
+
+
+---
+
+<a id='saliv_ch39_benign_tumors'></a>
+## Salivary Gland Tumors: Distribution, Pleomorphic Adenoma and Warthin's Tumor
+**Category:** Salivary Gland Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- 75% of salivary tumours are parotid and 80% of those are benign; 10% are sublingual or minor, of which 60-70% are malignant (OMS Reference, p775).
+- Pleomorphic adenoma: over 50% of all salivary tumours and 90% of benign ones; 90% parotid (p775).
+- 4th to 6th decades, females; painless, firm, encapsulated, mobile, does not ulcerate or paralyse (p775-p776).
+- Excise with adequate margins, spare the facial nerve, do not spill; radioresistant (p776).
+- Warthin's tumour: parotid, males in the 5th decade, linked to smoking (p776).
+
+> [!TIP]
+> **Clinical Pearl:** The smaller the gland, the more likely a salivary tumour is malignant.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Classify salivary gland tumours. Describe the clinical features and management of pleomorphic adenoma of the parotid.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Pleomorphic adenoma.
+2. **[Predicted]** Warthin's tumour.
+3. **[Predicted]** Mixed tumour.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Why is it called mixed tumour?
+2. **[Predicted]** Is pleomorphic adenoma radiosensitive?
+3. **[Predicted]** Other name of Warthin's tumour?
+
+
+#### 2. Distribution of Salivary Tumours
+
+(`OMS Reference` [p775])
+
+| Gland | Share of tumours | Behaviour |
+|---|---|---|
+| Parotid | About 75% | 80% benign |
+| Submandibular | 15% | 50% benign, 50% malignant |
+| Sublingual and minor | 10% | 60-70% malignant |
+
+**Benign tumours:** pleomorphic adenoma, Warthin's tumour, basal cell adenoma, canalicular adenoma, oxyphilic adenoma, myoepithelioma, ductal papilloma.
+
+
+#### 3. Pleomorphic Adenoma: Nature and Histogenesis
+
+(`OMS Reference` [p775])
+
+- More than **50% of all** salivary tumours and **90% of benign** ones.
+- Major and minor glands; **90% parotid, 7% submandibular, 3% others**.
+- Histogenesis and management have been much debated. Most workers believe it arises from the **myoepithelial cell**.
+- Both epithelial and connective tissue elements are seen, giving the name **mixed tumour**.
+
+
+#### 4. Pleomorphic Adenoma: Clinical Features
+
+(`OMS Reference` [p775-p776])
+
+- Parotid most commonly, then minor glands of palate and lip; less often submandibular.
+- **4th to 6th decades**, commoner in **females**.
+- Small painless nodule at the angle of the mandible or beneath the ear lobe; slow growth, characteristically **intermittent**.
+- Well circumscribed, **encapsulated**, firm, may show cystic degeneration.
+- Readily movable, not fixed to deeper tissues or skin.
+- May grow very large but **does not ulcerate**; no tissue destruction, pain or facial paralysis.
+- **Palatal** tumours are noticed early (difficulty in mastication and speech); they may be fixed to the underlying bone but do not invade it.
+
+
+#### 5. Diagnosis and Differential Diagnosis
+
+(`OMS Reference` [p776])
+
+- A painless, nodular, firm growth without ulceration suggests it; **biopsy** confirms.
+- Minor gland lesions are usually not more than 2 cm: **excisional biopsy** is preferred.
+
+**Differential diagnosis:** other adenomas such as Warthin's tumour; lipoma; hyperplastic lymph nodes; neurilemmoma of the facial nerve.
+
+
+#### 6. Treatment and Complications
+
+(`OMS Reference` [p776])
+
+- **Surgical excision.** Parotid: removal with adequate margins, careful dissection and **preservation of the facial nerve**.
+- Intraoral lesions can be treated a little more conservatively.
+- Submandibular: excision of the gland with the tumour.
+- **Do not spill** tumour tissue, which is highly implantable.
+- **Irradiation is contraindicated:** the tumour is radioresistant.
+
+**Complications**
+
+- Incomplete excision leads to **recurrence**.
+- Long-standing untreated tumours may undergo **malignant transformation**: hardness, ulceration, facial paralysis or nodal involvement.
+
+
+#### 7. Warthin's Tumour (Papillary Cystadenoma Lymphomatosum)
+
+(`OMS Reference` [p776])
+
+- Benign tumour of the **parotid**; submandibular or minor involvement very rare.
+- Usually **males**, **5th decade**; association with **smoking** highlighted.
+- Firm, non-tender, circumscribed mass at the angle or ramus or beneath the ear lobe; may affect **both parotids**, one side after the other.
+- **Sialography:** when large enough, a non-filling, space-occupying, tissue-displacing tumour.
+- Confirm by biopsy; **treat by surgical excision**.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: diagram of the share of tumours by gland with the benign to malignant ratio, and a lobulated encapsulated parotid mass raising the ear lobe. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Pleomorphic Adenoma versus Warthin's Tumour
+
+| Feature | Pleomorphic adenoma | Warthin's tumour |
+| --- | --- | --- |
+| Age and sex | 4th-6th decade, female | 5th decade, male |
+| Site | Parotid, palate, submandibular | Parotid |
+| Bilateral | Not described | May be |
+| Risk factor | Not given | Smoking |
+| Feel | Firm, lobulated, mobile | Softer, cystic |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** diagram of the share of tumours by gland with the benign to malignant ratio, and a lobulated encapsulated parotid mass raising the ear lobe.
+
+
+### High-Yield Viva Voce Pearls
+- Share of salivary tumours in the parotid? (Answer: About 75% (OMS Reference [p775]).)
+- Share of parotid tumours that are benign? (Answer: 80% (p775).)
+- Submandibular benign to malignant ratio? (Answer: 50:50 (p775).)
+- Commonest salivary tumour? (Answer: Pleomorphic adenoma (p775).)
+- Its share of benign tumours? (Answer: 90% (p775).)
+- Cell of origin favoured? (Answer: Myoepithelial cell (p775).)
+- Peak decades? (Answer: 4th to 6th, females (p775).)
+- Does it ulcerate? (Answer: No (p776).)
+- Radiosensitivity? (Answer: Radioresistant; irradiation contraindicated (p776).)
+- Why avoid spillage? (Answer: The tumour is highly implantable (p776).)
+- Other name of Warthin's tumour? (Answer: Papillary cystadenoma lymphomatosum (p776).)
+- Habit linked with Warthin's tumour? (Answer: Smoking (p776).)
+- Signs of malignant transformation? (Answer: Hardness, ulceration, facial palsy, nodes (p776).)
+
+
+---
+
+<a id='saliv_ch39_malignant_sialometaplasia'></a>
+## Malignant Salivary Tumors and Necrotizing Sialometaplasia
+**Category:** Salivary Gland Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- Malignant tumours occur at 50-60 years, 10 years later than benign ones (OMS Reference, p776).
+- Mucoepidermoid carcinoma: low, intermediate and high grade; equal sex ratio; commonest in children (p776).
+- Adenoid cystic carcinoma (cylindroma): perineural invasion; radical excision; radioresistant (p778).
+- Necrotizing sialometaplasia: ischaemic inflammatory lesion of minor glands that mimics cancer (p778).
+- Necrotizing sialometaplasia heals by itself in 6-8 weeks (p779).
+
+> [!TIP]
+> **Clinical Pearl:** A palatal ulcer that looks like cancer in a man of 50 may heal by itself: biopsy deeply before cutting widely.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the malignant tumours of the salivary glands and their management.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Mucoepidermoid carcinoma.
+2. **[Predicted]** Adenoid cystic carcinoma.
+3. **[Predicted]** Necrotizing sialometaplasia.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Why is it called cylindroma?
+2. **[Predicted]** Which carcinoma shows perineural invasion?
+3. **[Predicted]** Healing time of necrotizing sialometaplasia?
+
+
+#### 2. Malignant Tumours: Overview
+
+(`OMS Reference` [p776])
+
+- Common ones: **mucoepidermoid carcinoma, adenoid cystic carcinoma, malignant mixed tumour, acinic cell carcinoma**.
+- Major and minor glands; usually **50-60 years**, about 10 years older than for benign tumours.
+- Some occur younger, most often mucoepidermoid carcinoma, which can affect children.
+
+
+#### 3. Mucoepidermoid Carcinoma
+
+(`OMS Reference` [p776-p778])
+
+- Famous for **varied biological behaviour**. Graded **low, intermediate and high**.
+- Low grade behaves almost like a benign tumour with very good prognosis; high grade is very aggressive.
+- Equal in males and females.
+
+**Clinical features (depend on grade)**
+
+- Slow or rapid growth; usually painless swelling of parotid, other major or minor glands.
+- Intraorally: palate, buccal mucosa, tongue, retromolar area.
+- **High grade:** pain, ulceration, facial paralysis, local destruction, regional nodes, late metastasis to **lung, bone and brain**.
+- Intraoral tumours often undergo **cystic degeneration** and mimic a mucocele: confirm by biopsy.
+
+**Intraosseous mucoepidermoid carcinoma:** within the jaws, commonly the mandible, from entrapped mucous glands, epithelium of odontogenic cysts or aberrant salivary tissue; behaves like the extraosseous form.
+
+**Treatment:** surgical excision, **more radical than for pleomorphic adenoma**.
+
+
+#### 4. Adenoid Cystic Carcinoma (Cylindroma)
+
+(`OMS Reference` [p778])
+
+- Called **cylindroma** from its histological appearance.
+- Slow-growing swelling that may mimic a benign tumour clinically and histologically, but with greater local destruction and invasiveness, commonly **perineural invasion**.
+- **Treatment:** radical excision. **Radioresistant**, so irradiation is not a primary treatment.
+
+
+#### 5. Other Malignant Tumours
+
+(`OMS Reference` [p778])
+
+Basal cell carcinoma, papillary cystadenocarcinoma, serous cell adenocarcinoma, malignant oncocytoma and others. Biologically aggressive: treat **radically, followed by irradiation**.
+
+
+#### 6. Necrotizing Sialometaplasia: Nature and Features
+
+(`OMS Reference` [p778-p779])
+
+- Inflammatory lesion of **unknown etiology** affecting **minor** salivary glands.
+- **Pathogenesis:** trauma causing ischaemia, acinar necrosis and squamous metaplasia of ductal epithelium.
+- Mimics malignancy clinically and histologically.
+- Commonly **men in the 5th and 6th decades**; palate, lip or retromolar pad.
+- A large ulcer or ulcerated nodule, well demarcated, with an inflamed edge.
+
+
+#### 7. Necrotizing Sialometaplasia: Diagnosis and Management
+
+(`OMS Reference` [p779])
+
+**Differential diagnosis:** mucoepidermoid carcinoma, adenoid cystic carcinoma, squamous cell carcinoma. Confirm by biopsy with **adequate tissue**, because of histological confusion with malignancy.
+
+**Management**
+
+- Debridement with hydrogen peroxide or saline.
+- Gentian violet.
+- Self-limiting; heals in **6-8 weeks**.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: flowchart of mucoepidermoid carcinoma grades with behaviour, and of necrotizing sialometaplasia from ischaemia to ulcer to healing in 6 to 8 weeks. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Mucoepidermoid versus Adenoid Cystic Carcinoma
+
+| Feature | Mucoepidermoid | Adenoid cystic |
+| --- | --- | --- |
+| Special point | Three grades; cystic change mimics mucocele | Perineural invasion |
+| Age | Can affect children | Older adults |
+| Treatment | Excision, more radical than for pleomorphic adenoma | Radical excision; radioresistant |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** flowchart of mucoepidermoid carcinoma grades with behaviour, and of necrotizing sialometaplasia from ischaemia to ulcer to healing in 6 to 8 weeks.
+
+
+### High-Yield Viva Voce Pearls
+- Usual age of salivary malignancy? (Answer: 50 to 60 years (OMS Reference [p776]).)
+- Commonest malignancy in children? (Answer: Mucoepidermoid carcinoma (p776).)
+- Grades of mucoepidermoid carcinoma? (Answer: Low, intermediate and high (p776).)
+- Distant metastasis of high grade tumour? (Answer: Lung, bone and brain (p778).)
+- What can intraoral mucoepidermoid carcinoma mimic? (Answer: Mucocele (p778).)
+- Commonest jaw for intraosseous type? (Answer: Mandible (p778).)
+- Cylindroma is? (Answer: Adenoid cystic carcinoma (p778).)
+- Its typical spread? (Answer: Perineural invasion (p778).)
+- Is it radiosensitive? (Answer: No, radioresistant (p778).)
+- Pathogenesis of necrotizing sialometaplasia? (Answer: Ischaemia, acinar necrosis, squamous metaplasia (p778).)
+- Commonest patients? (Answer: Men in the 5th and 6th decades (p778).)
+- Local applications? (Answer: Hydrogen peroxide or saline debridement, gentian violet (p779).)
+- Healing time? (Answer: 6 to 8 weeks (p779).)
+
+
+---
+
+<a id='saliv_ch39_sialadenosis_sjogren'></a>
+## Sialadenosis and Sjogren's Syndrome
+**Category:** Salivary Gland Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- Sialadenosis: non-inflammatory, non-neoplastic, painless, usually bilateral parotid swelling, commoner in women (OMS Reference, p779).
+- Sjogren's: primary is dry eyes and dry mouth; secondary adds rheumatoid arthritis, SLE or polyarteritis nodosa (p779).
+- Women over 40; female to male 10:1 (p780).
+- Schirmer test: normal wets 15 mm in 5 minutes; Sjogren's under 5 mm (p781).
+- Sialogram: branchless fruit laden tree, snowstorm or cherry blossom (p779, p781).
+
+> [!TIP]
+> **Clinical Pearl:** Two of three eye tests abnormal means dry eyes: Schirmer, Rose Bengal and tear break-up time.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the clinical features, investigations and diagnosis of Sjogren's syndrome.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Sjogren's syndrome.
+2. **[Predicted]** Sialadenosis.
+3. **[Predicted]** Schirmer test.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Triad originally described?
+2. **[Predicted]** Sex ratio in Sjogren's?
+3. **[Predicted]** Sialographic appearance?
+
+
+#### 2. Sialadenosis (Sialoses)
+
+(`OMS Reference` [p779])
+
+> **Sialadenosis:** "There are several conditions which can produce noninflammatory, nonneoplastic swelling of the salivary gland, which are referred to as sialadenosis (sialoses)."
+
+Painless, usually **bilateral**, commoner in **women**, commonly the **parotid**.
+
+**Occurs in**
+
+- Autoimmune disorders.
+- Hormonal disorders: pregnancy, hypothyroidism.
+- Diabetes mellitus.
+- Alcoholic cirrhosis.
+- Diseases of pancreas and kidney.
+- Anorexia nervosa.
+- Malnutrition.
+- HIV-associated salivary gland disorders.
+
+
+#### 3. Sjogren's Syndrome: Definition and Etiology
+
+(`OMS Reference` [p779-p780])
+
+- Originally described as a **triad: dry eyes, xerostomia and rheumatoid arthritis**.
+- **Primary:** dry eyes and xerostomia only.
+- **Secondary:** the two symptoms with rheumatoid arthritis, systemic lupus erythematosus, polyarteritis nodosa and others.
+- Etiology unknown; genetic, hormonal, infective and immunological factors suggested; most authorities hold an **immunological mechanism** to be the main intrinsic factor.
+
+
+#### 4. Clinical Features
+
+(`OMS Reference` [p780])
+
+- Mainly women **over 40**, though children and young adults can be affected; **female to male 10:1**.
+- Dry eyes and dry mouth from lacrimal and salivary hypofunction, with pain, burning and ulceration of oral and conjunctival mucosa.
+- Nasal, bronchial, vaginal and other glands may also be hyposecretory.
+- **Rheumatoid arthritis** most often accompanies secondary disease.
+- **Primary** disease shows parotid enlargement, purpura and lymphadenopathy.
+
+
+#### 5. Laboratory Findings
+
+(`OMS Reference` [p780-p781])
+
+- Over **75%** have polyclonal hyperglobulinaemia; many develop cryoglobulins.
+- Organ and tissue specific antibodies: **antisalivary duct antibodies, rheumatoid factor, antinuclear antibodies**.
+- Raised ESR in **80%**.
+
+
+#### 6. Eye Tests
+
+(`OMS Reference` [p781])
+
+| Test | Method and result |
+|---|---|
+| **Schirmer** | Strip of filter paper in the lower conjunctival sac: normal wets **15 mm in 5 minutes**; Sjogren's **under 5 mm** |
+| **Rose Bengal dye** | Detects damaged and denuded areas of the cornea |
+| **Tear break-up time (BUT)** | Slit lamp: interval between a complete blink and appearance of a dry spot on the cornea |
+
+**If two of the three tests are abnormal, the patient has dry eyes.**
+
+
+#### 7. Salivary Tests and Sialography
+
+(`OMS Reference` [p781-p782])
+
+- Parotid flow rate, biopsy and salivary scintigraphy measure gland function.
+- **Sialochemistry:** raised IgA, K, Na.
+- **Sialography:** cavitary defects filled with contrast, the "**branchless fruit laden tree**" or "**cherry blossom**" appearance (also called snowstorm `[p779]`).
+- Widespread punctate sialectasis, considerable retention in the emptying phase, main duct usually normal.
+
+**Management:** the chapter does not set out a specific treatment for Sjogren's syndrome; the xerostomia measures (topic on xerostomia, `[p765]`) apply to the dry mouth.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: triad diagram of Sjogren's syndrome with primary and secondary forms and the three eye tests. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Primary versus Secondary Sjogren's
+
+| Feature | Primary | Secondary |
+| --- | --- | --- |
+| Components | Dry eyes, dry mouth | Plus rheumatoid arthritis, SLE, polyarteritis nodosa |
+| Noted features | Parotid enlargement, purpura, lymphadenopathy | Most often rheumatoid arthritis |
+
+
+##### Sialadenosis versus Sialadenitis
+
+| Feature | Sialadenosis | Sialadenitis |
+| --- | --- | --- |
+| Nature | Non-inflammatory, non-neoplastic | Inflammatory |
+| Pain | Painless | Painful in acute disease |
+| Sides | Usually bilateral | Bacterial usually unilateral |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** triad diagram of Sjogren's syndrome with primary and secondary forms and the three eye tests.
+
+
+### High-Yield Viva Voce Pearls
+- Define sialadenosis. (Answer: Non-inflammatory, non-neoplastic swelling of the salivary gland (OMS Reference [p779]).)
+- Commonest gland in sialadenosis? (Answer: Parotid, bilateral (p779).)
+- Original Sjogren triad? (Answer: Dry eyes, xerostomia, rheumatoid arthritis (p779).)
+- Difference between primary and secondary? (Answer: Secondary has an associated connective tissue disease (p779).)
+- Sex ratio? (Answer: Female to male 10:1 (p780).)
+- Age? (Answer: Women over 40 (p780).)
+- ESR raised in what share? (Answer: 80% (p781).)
+- Normal Schirmer value? (Answer: 15 mm in 5 minutes (p781).)
+- Schirmer value in Sjogren's? (Answer: Under 5 mm (p781).)
+- Dye used for the cornea? (Answer: Rose Bengal (p781).)
+- Antibodies found? (Answer: Antisalivary duct, rheumatoid factor, antinuclear (p781).)
+- Sialographic appearance? (Answer: Cherry blossom or branchless fruit laden tree (p781).)
+- Sialochemistry changes? (Answer: Raised IgA, potassium, sodium (p781).)
+
+
+---
+
+<a id='saliv_ch39_sialography'></a>
+## Sialography: Indications, Contraindications, Technique and Interpretation
+**Category:** Salivary Gland Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 17 min read
+
+### High-Yield Key Points
+- First performed by Carpy in 1902 with mercury; used mainly for parotid and submandibular glands (OMS Reference, p783).
+- Contraindicated in iodine or contrast allergy, acute infection and before thyroid function tests (p783).
+- Three phases: ductal, acinar, postevacuation (p783-p784).
+- Contrast: 0.76-1.0 mL parotid, 0.5-0.75 mL submandibular (p785).
+- Normal parotid is tree in winter, normal submandibular bush in winter (p779-p780).
+
+> [!TIP]
+> **Clinical Pearl:** Name the pattern and you have the diagnosis: sausage, ball in hand, pruned tree, cherry blossom.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Define sialography. Describe its indications, contraindications, technique and interpretation.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Phases of sialography.
+2. **[Predicted]** Contrast media for sialography.
+3. **[Predicted]** Sialographic appearances in disease.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Appearance in Sjogren's syndrome?
+2. **[Predicted]** Why is sialography contraindicated in acute infection?
+3. **[Predicted]** Dye volume for the parotid?
+
+
+#### 2. Definition and History
+
+(`OMS Reference` [p783])
+
+> **Sialography:** "It is a specialized radiographic procedure performed for detection of disorders of the major salivary glands (usually parotid and submandibular glands)."
+
+- First performed by **Carpy in 1902**, using **mercury** as contrast.
+- Examines both parenchymal (acinar) and ductal abnormalities.
+- The duct is cannulated and filled with a water or oil based radio-opaque agent, showing the internal architecture, location and integrity of the gland.
+
+
+#### 3. Indications
+
+(`OMS Reference` [p783])
+
+- Calculi or foreign bodies, obstruction, dilatation or narrowing of the duct.
+- Extent of gland destruction secondary to obstruction.
+- Fistulae, diverticula, strictures.
+- Recurrent swelling, inflammatory processes, abscess cavity.
+- Tumour: size, location, origin, extraglandular mass.
+- Selecting a biopsy site.
+- Outlining the plane of the facial nerve before biopsy or dissection.
+- Residual stone or tumour, fistula, stenosis or retention cyst after lithotomy or other surgery.
+
+
+#### 4. Contraindications
+
+(`OMS Reference` [p783])
+
+- **Allergy to iodine or other contrast media.** Ask every patient about reactions: marked urticaria, dyspnoea, asthmatic attacks, anaphylaxis.
+- **Acute inflammation or infection** (e.g. acute suppurative sialadenitis): contrast irritates; risk of duct rupture and extravasation into an inflamed gland; retrograde dissemination of pyogenic organisms.
+- **Forthcoming thyroid function tests:** absorbed iodine may interfere; defer sialography or do the tests first.
+
+
+#### 5. Phases
+
+(`OMS Reference` [p783-p784])
+
+**1. Ductal phase:** begins with retrograde injection and ends when the parenchyma starts to become hazy. Normal parotid ducts look like a **leafless tree** with progressive tapering. Accessory parotid ducts often fill now. Spot films: AP, puffed cheek AP, lateral.
+
+- Wharton's duct has a **vertical or superficial segment** below mylohyoid and a **horizontal or deep segment** above it; the deep segment joins the sublingual (Bartholin's) duct before entering the mouth.
+- Its normal system shows **abrupt** changes of calibre, unlike the orderly branching in the parotid.
+- Submandibular films: horizontal portion, AP, lateral oblique, intraoral occlusal or submentovertex (deep segment).
+
+**2. Acinar phase:** from completion of ductal filling until generalised density of the gland. Parotid: AP and lateral. Submandibular: AP and oblique lateral.
+
+**3. Evacuation phase:** assesses secretory function and brings out ductal pathology. Subphase 1, about **60 seconds**, unstimulated clearing. Subphase 2, clearing after a sialogogue (lemon juice), only if clearing was incomplete.
+
+**Causes of incomplete clearing:** sialolith or stricture; extraductal or extravasated contrast; collection in abscess cavities; underlying physiological abnormality.
+
+
+#### 6. Contrast Media
+
+(`OMS Reference` [p784])
+
+| Feature | Lipid soluble (oil based) | Water soluble |
+|---|---|---|
+| Iodine | **37%** (e.g. Ethiodol) | **28-38%** (Hypaque 50%, Hypaque M 75%, Renografin 60 and 76%, Sinografin, Isopaque, Triosil, Dionosil) |
+| Viscosity | High; needs higher injection pressure | Low viscosity and surface tension; mixes with saliva |
+| Opacification | Optimal for acini and ducts; not diluted or absorbed | Poorer; diluted by saliva and rapidly absorbed, peripheral ducts and acini poorly shown |
+| Discomfort | Greater pain | Little pain |
+| Calculus | May be pushed backwards | Coats and outlines calculi better |
+| Extravasation | Not readily resorbed; spray artifacts on later CT; foreign body reaction, inflammation, granuloma | Residual contrast absorbed and excreted by the kidney |
+
+
+#### 7. Equipment and Procedure
+
+(`OMS Reference` [p784-p785])
+
+**Equipment:** polyethylene tubing with a blunt metal tip with **side holes** for the parotid; similar tubing with an **end hole** for the submandibular; 5-10 mL syringe; lacrimal dilator; contrast; lemon slices or lemon extract.
+
+1. **Find the orifice.** Parotid: at the base of the papilla opposite the maxillary first and second molars; dry the mucosa and press over the gland to express saliva. Submandibular: summit of the papilla beside the lingual frenum.
+2. **Probe the duct** with a lacrimal probe. Parotid: evert the cheek to avoid penetrating the duct at its angles. Submandibular: pass to the posterior border of mylohyoid, about **5 cm**. The probe should slide and rotate freely.
+3. **Cannulate:** enlarge the orifice slightly and insert the cannula so tissue grips it (no reflux); tape the tubing or have the patient bite on it in a sponge.
+4. **Inject slowly**, ideally under fluoroscopy; the patient reports when the gland feels tight or full. About **0.76-1.0 mL** parotid, **0.5-0.75 mL** submandibular. Stop on mild discomfort, extravasation or when full.
+5. After the last views remove the cannula; stimulate with gum, lemon or **1% citric acid**, rinse, and repeat lateral jaw, lateral oblique or AP views **5 minutes** after removal.
+
+
+#### 8. Radiographic Projections
+
+(`OMS Reference` [p785])
+
+| Projection | Use |
+|---|---|
+| Lateral oblique | Best for the submandibular gland (image below the ramus) |
+| Lateral | Ductal pattern |
+| Occlusal | Stone in the anterior part of Wharton's duct |
+| AP | Medial and lateral gland structures. Parotid: mouth open to see the deep part. Submandibular: chin raised so the lower border and skull base are level |
+| Panoramic | During filling: easy to expose, relatively low dose, satisfactory bony detail |
+
+
+#### 9. Normal Interpretation
+
+(`OMS Reference` [p779-p780, p785])
+
+**Parotid (tree in winter):** main duct of even diameter **1-2 mm**, completely and uniformly filled; branches uniform, tapering to the periphery. On AP, parenchyma and ducts opacify; superficial and deep parts joined by the isthmus, where ducts are normally **stretched** (not pathology). Stensen's duct **5-6 cm** long, **3 mm** wide, **2 cm** from the lateral border of the mandible; lateral displacement suggests a mass. An accessory gland may lie above the duct. Ducts are finer in children.
+
+**Submandibular (bush in winter):** main duct **3-4 mm**, uniformly filled; uniform branching and tapering; gland slightly shorter than the parotid. Wharton's duct **5-6 cm** long, **2-4 mm** wide, with a narrow orifice.
+
+A sialogram shows duct distribution, uniformity of calibre and filling or non-filling of acini; dye reaches only areas continuous with intact ducts.
+
+
+#### 10. Appearances in Disease
+
+(`OMS Reference` [p779-p782, p785-p786])
+
+| Condition | Appearance (Table 39.4) | Details (Table 39.5) |
+|---|---|---|
+| Sialolithiasis of main duct | Filling defect | Ductal dilatation proximal to the stone; contrast retained behind it in the emptying phase |
+| Sialodochitis | **Sausage like** | Segmented sacculation or dilatation; strictures of main duct; associated calculi or stenosis |
+| Sialadenitis | **Pruning of tree** | Dots or blobs of contrast (sialectasis); main duct usually normal |
+| Sjogren's syndrome | **Branchless fruit laden tree, snowstorm, cherry blossom** | Widespread punctate sialectasis; considerable retention on emptying; main duct usually normal |
+| Tumour or cyst | **Ball in hand** | Under-filled area from duct compression; duct displacement |
+
+**Sialectasis** (contrast blobs): **punctate** (small spherical), **globular** (large spherical), **cavitatory** (largest, non-spherical).
+
+- Calculi, strictures and other obstructions appear as **radiolucent** areas `[p785]`.
+- Sjogren's: many large dye-filled spaces; the dye may pass through the weakened duct `[p785-p786]`.
+- Tumours: the source states sialography is **not useful** for salivary tumours, although adenomas displace the gland and curve the collecting ducts (hand holding the ball) `[p786]`.
+
+
+#### 11. Integrity of Architecture by Phase (Table 39.6)
+
+(`OMS Reference` [p786])
+
+| Phase | Calculus | Sialodochitis | Sialadenitis | Sjogren's syndrome |
+|---|---|---|---|---|
+| Filling | Filling defect, segmental strictures from repeated passage of stones | Segmental constriction secondary to inflammation and fibrosis | Acinar and terminal ductal ectasia, mildly dilated ducts from flattened epithelium | Acinar ectasia and extravasation from acinar atrophy; thin few ductules as myoepithelial hyperplasia obliterates the lumen |
+| Emptying | Large amount retained | Small residue | Small residue | Residue only in acini |
+| Advanced | Secondary infection, pseudodiverticulum, abscess, fistula | Combined sialadenitis and adenitis, abscess, fistula | Irregular cystic formation, sialadenitis and adenitis, abscess, fistula | Pseudocystic formation, cavitations, superimposed infection |
+
+
+#### 12. Architecture in Tumours and Cysts (Table 39.7)
+
+(`OMS Reference` [p786])
+
+| Lesion | Filling phase | Emptying phase |
+|---|---|---|
+| Extrinsic tumour | Architecture preserved but displaced; acini compressed, ducts intact | Ducts empty normally; parenchyma functions |
+| Intrinsic solid encapsulated tumour | Architecture intact, but the nodule impinges on ducts causing **localised narrowing**; surrounding acini may be lacking from atrophy | **Trapping of contrast distal to the narrowing** is characteristic |
+| Intrinsic encapsulated inflammatory cyst | Large cyst **stretches** adjacent ducts; no localised narrowing, as pressure is uniform | No localised obstruction; contrast almost completely evacuated |
+| Intrinsic invasive tumour | Ducts destroyed, replaced by bizarre puddling and pooling | Pattern unchanged apart from further diffusion; secretory function lost |
+
+
+#### Must-Draw Diagram
+
+Draw in exam: panel of five sialogram patterns: tree in winter, filling defect, sausage string, cherry blossom and ball in hand. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Parotid versus Submandibular Sialogram
+
+| Feature | Parotid | Submandibular |
+| --- | --- | --- |
+| Normal pattern | Tree in winter | Bush in winter |
+| Main duct | 1-2 mm | 3-4 mm |
+| Dye volume | 0.76-1.0 mL | 0.5-0.75 mL |
+| Cannula tip | Side holes | End hole |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** panel of five sialogram patterns: tree in winter, filling defect, sausage string, cherry blossom and ball in hand.
+
+
+### High-Yield Viva Voce Pearls
+- Who first did sialography? (Answer: Carpy, 1902, with mercury (OMS Reference [p783]).)
+- Name the three phases. (Answer: Ductal, acinar, postevacuation (p783).)
+- Normal parotid appearance? (Answer: Tree in winter (p779).)
+- Normal submandibular appearance? (Answer: Bush in winter (p779).)
+- Iodine in oil based agent? (Answer: 37% (p784).)
+- Iodine in water soluble agents? (Answer: 28 to 38% (p784).)
+- Dye volume for parotid? (Answer: 0.76 to 1.0 mL (p785).)
+- Sialogogue used at the end? (Answer: Gum, lemon or 1% citric acid (p785).)
+- Sausage like pattern? (Answer: Sialodochitis (p779).)
+- Ball in hand? (Answer: Tumour or cyst (p779).)
+- Pruning of tree? (Answer: Sialadenitis (p779).)
+- Three sizes of sialectasis? (Answer: Punctate, globular, cavitatory (p782).)
+- Why defer before thyroid tests? (Answer: Absorbed iodine interferes (p783).)
+- Characteristic of an intrinsic tumour on emptying? (Answer: Contrast trapped distal to the narrowing (p786).)
+
+
+---
+
+<a id='saliv_ch39_imaging_other'></a>
+## Salivary Imaging: Plain Films, Scintigraphy, CT, MRI and Ultrasound
+**Category:** Salivary Gland Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- Plain radiographs show change only after 30% of mineral content is lost (OMS Reference, p783).
+- Radionuclide imaging uses technetium 99m pertechnetate with a gamma camera; three phases (p786-p787).
+- CT: displacement of the retromandibular vein shows whether a parotid mass is medial or lateral to the facial nerve (p787).
+- MRI shows the facial nerve directly and early perineural spread; contrast gadolinium-DTPA (p787-p788).
+- Ultrasound is the cheap first-line test and separates malignant from benign in almost 90% (p788).
+
+> [!TIP]
+> **Clinical Pearl:** Retromandibular vein pushed outwards: the mass is deep to the facial nerve.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Enumerate the imaging modalities for salivary gland disease and discuss their uses.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Salivary scintigraphy.
+2. **[Predicted]** Ultrasonography of salivary glands.
+3. **[Predicted]** CT and MRI in parotid masses.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Isotope for salivary scan?
+2. **[Predicted]** Region poorly seen on ultrasound?
+3. **[Predicted]** Film for a Stensen's duct stone?
+
+
+#### 2. Modalities and Disease Groups
+
+(`OMS Reference` [p782-p783])
+
+Conventional radiography, sialography, ultrasonography, computed tomography, radionuclide imaging, magnetic resonance imaging.
+
+Abnormalities are grouped as developmental, inflammatory, autoimmune, metabolic, traumatic and neoplastic.
+
+
+#### 3. Conventional Radiography
+
+(`OMS Reference` [p783])
+
+- Widely available; detects **calcification** within glands and metastasis to the glands.
+- Not useful for the extent of rapid destructive invasive lesions: changes appear only after **30% of mineral** is removed.
+- Views: posteroanterior, lateral, lateral oblique, frontal.
+- **Parotid:** head turned **10 degrees** to the opposite side. **Intrabuccal view:** periapical film against the buccal mucosa near the Stensen's duct opening, for duct calculi.
+- **Submandibular duct stones:** occlusal and lateral oblique views.
+
+
+#### 4. Radionuclide Salivary Imaging
+
+(`OMS Reference` [p786-p787])
+
+- Evaluates physiology and pathology of the major glands.
+- Particularly for suspected **obstructive sialadenitis** when contrast sialography is contraindicated or technically impossible.
+- Differentiates acute obstructive from non-obstructive sialadenitis; shows masses **over 1 cm** and identifies specific tumour types.
+- **Procedure:** IV **10-20 microcurie** of technetium 99m pertechnetate, gamma camera; time-activity curves and images. The dose unit is quoted as printed (extra: clinical scintigraphy doses are normally stated in millicuries, so check before quoting).
+
+| Phase | Timing | Curve and image |
+|---|---|---|
+| Flow | About **15-25 seconds** | Positive slope (submaximal accumulation); bolus in great vessels |
+| Concentration | Starts **44-60 seconds**, runs 10 minutes | Horizontal line; rising activity in major glands and oral cavity |
+| Excretory (washout) | After sialogogue (lemon juice) on the tongue | Marked fall in normal glands within **3-5 minutes**; transient rise in oral activity |
+
+It does **not** allow volumetric measurement of actual salivary flow.
+
+
+#### 5. Gallium Scanning
+
+(`OMS Reference` [p787])
+
+- **Gallium-67 citrate**, for inflammatory and neoplastic processes.
+- Imaged at **24, 48 and 72 hours** after IV **3-5 microcurie** (unit as printed).
+- Increased uptake: salivary tumours, lymphoma, acute and chronic inflammation, post-irradiation sialadenitis, abscess, active sarcoid. Sarcoid often shows raised lacrimal uptake.
+
+
+#### 6. Computed Tomography
+
+(`OMS Reference` [p787])
+
+Excellent soft tissue detail: lesions and involvement of adjacent structures.
+
+- Inflammatory processes, with sialoliths readily seen.
+- Better definition of cyst walls: true cyst versus sialocele versus abscess.
+- Contrast CT: enhancing wall of an abscess.
+- Focal bony erosion or sclerosis.
+- Palpable parotid masses and their relation to the facial nerve, which decides the surgical approach.
+
+**Retromandibular vein rule (axial CT):** **lateral** displacement of the vein indicates a lesion arising **medial** to the facial nerve; no displacement or **medial** displacement indicates a lesion **lateral** to the nerve.
+
+**Technique:** continuous **5 mm** slices (thinner for more detail), usually true axial; semiaxial or direct coronal possible; with or without IV contrast.
+
+| Non-enhanced images show | Enhanced images assess |
+|---|---|
+| Radiodense sialoliths, enlargement, focal masses, altered texture, lost tissue planes, masses in adjacent structures, adenopathy | Normal enhancement, abnormal enhancing masses (tumour, abscess wall), nodal enhancement |
+
+
+#### 7. Magnetic Resonance Imaging
+
+(`OMS Reference` [p787-p788])
+
+- No ionising radiation; magnetic field and radiofrequency energy.
+- **Direct axial, sagittal and coronal** images.
+- Visualises the **facial nerve directly** and early **perineural spread**; better soft tissue definition.
+- **T2:** highly cellular masses (high grade malignancy) are low to intermediate intensity; less cellular masses (benign or low grade malignant) are **bright**.
+- IV contrast **gadolinium-DTPA** shows extent of neoplasm and helps separate benign from malignant.
+- Fine needle aspiration can be done under CT guidance.
+
+
+#### 8. Ultrasonography
+
+(`OMS Reference` [p788])
+
+- Non-invasive, cheap, accurate, accessible **first-line** test with no ionising radiation; differentiates malignant from benign in almost **90%**; distinguishes stones, cystic and non-cystic disease.
+- High resolution suits the submandibular gland and most of the parotid.
+- **Blind area:** anterior part of the deep lobe of the parotid, hidden by the ramus.
+- Separates intraglandular from extraglandular masses; shows solid, cystic, complex masses and stones; with **FNAC or core biopsy** helps diagnose major gland disease.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: axial section of the parotid showing the retromandibular vein as a marker of the facial nerve plane, with a superficial and a deep mass. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### CT versus MRI versus Ultrasound
+
+| Feature | CT | MRI | Ultrasound |
+| --- | --- | --- | --- |
+| Radiation | Yes | No | No |
+| Best for | Stones, abscess, bone | Facial nerve, perineural spread, soft tissue | First line, superficial masses |
+| Limit | Facial nerve inferred from the vein | Not discussed | Deep lobe behind ramus |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** axial section of the parotid showing the retromandibular vein as a marker of the facial nerve plane, with a superficial and a deep mass.
+
+
+### High-Yield Viva Voce Pearls
+- Mineral loss needed before radiographs change? (Answer: 30% (OMS Reference [p783]).)
+- Head position for parotid film? (Answer: Turned 10 degrees to the opposite side (p783).)
+- Film for Stensen's duct stone? (Answer: Intrabuccal periapical film (p783).)
+- Isotope used? (Answer: Technetium 99m pertechnetate (p786).)
+- Three phases of scintigraphy? (Answer: Flow, concentration, excretory (p787).)
+- When is washout expected? (Answer: Within 3 to 5 minutes of stimulation (p787).)
+- Gallium imaging times? (Answer: 24, 48 and 72 hours (p787).)
+- CT slice thickness? (Answer: 5 mm continuous (p787).)
+- Lateral displacement of retromandibular vein means? (Answer: Lesion medial to the facial nerve (p787).)
+- Bright on T2 suggests? (Answer: Benign or low grade lesion (p787).)
+- MRI contrast agent? (Answer: Gadolinium-DTPA (p788).)
+- Accuracy of ultrasound for benign versus malignant? (Answer: Almost 90% (p788).)
+- Ultrasound blind spot? (Answer: Anterior part of the deep lobe (p788).)
+
+
+---
+
+<a id='saliv_ch39_examination_dd_sialochemistry'></a>
+## Clinical Examination, Differential Diagnosis and Sialochemistry of Salivary Swellings
+**Category:** Salivary Gland Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- Sudden painful onset suggests acute inflammation; relation to eating suggests a stone (OMS Reference, p789).
+- Slow mobile lobulated painless swelling suggests pleomorphic adenoma; sudden rapid painless growth suggests high grade malignancy (p790).
+- Palpate bimanually, express the duct and check mobility (p790).
+- Pain on palpation means inflammation; no pain in neoplasms (p790).
+- Sialometry measures flow; parotid Na, K and IgA rise in Sjogren's syndrome (p789).
+
+> [!TIP]
+> **Clinical Pearl:** Inflammation makes the whole gland hard; a malignancy usually hardens only part of it.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** How will you examine and differentiate a swelling of the parotid or submandibular region?
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Sialochemistry.
+2. **[Predicted]** Differential diagnosis of salivary swellings.
+3. **[Predicted]** Bimanual palpation.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What is sialometry?
+2. **[Predicted]** Feature of a sialolith swelling?
+3. **[Predicted]** Parotid saliva change in cirrhosis?
+
+
+#### 2. History: Duration, Nature and Rate of Growth
+
+(`OMS Reference` [p789-p790])
+
+| History | Suggests |
+|---|---|
+| Sudden onset, painful | Acute inflammatory lesion such as mumps |
+| Long duration, related to eating, remissions and exacerbations | Obstruction by a sialolith; sometimes recurrent salivary colic |
+| Slow growing swelling recurring periodically | Cyst of the salivary gland |
+| Slow steady growth; long-standing painless mobile lobulated | Pleomorphic adenoma (true neoplasms may be inactive for periods but do not regress) |
+| Sudden painless swelling growing rapidly | High grade malignant tumour |
+
+For sialolith the source prints "painful swelling 60%, painless swelling 30%, pain only 12%" (they total more than 100%; quoted as printed).
+
+
+#### 3. Inspection and Palpation
+
+(`OMS Reference` [p790])
+
+- Skin over an inflammatory lesion is red and oedematous. Parotid swellings are tense, confined by fascia.
+- Look for facial muscle changes if malignancy is suspected.
+- **Bimanual palpation:** one finger on the lesion, the other in the mouth. It separates lesions of adjacent structures (branchial cleft cyst, dermoid cyst, lymph nodes). The uninvolved gland feels normal. Intraoral palpation helps with duct pathology. If the intraoral finger can displace the lesion and the outside finger feels it, it is **lateral to the muscles of the mouth**.
+- Press the gland and duct and examine the secretion: **pus** means bacterial infection.
+- **Pain on palpation** indicates inflammation; neoplasms are painless.
+
+
+#### 4. Fixation and Consistency
+
+(`OMS Reference` [p790])
+
+| Readily movable | Not readily movable |
+|---|---|
+| Pleomorphic adenoma, schwannoma, inflammatory lymph nodes | Acute inflammation, abscess, malignant neoplasm, metastatic lymph nodes |
+
+- An indurated hard lesion suggests malignancy. An inflamed parotid may also be hard, but the **whole gland** is involved, whereas malignancy usually involves a **portion**.
+
+
+#### 5. Neighbouring Lesions That Mimic
+
+(`OMS Reference` [p790])
+
+- Lymph nodes beside the parotid or submandibular gland enlarged from inflammation or neoplasm.
+- Separated by radiographs: osteoma; odontogenic tumours such as ameloblastoma; odontogenic keratocyst; lesions of the angle or ramus; Garre's osteomyelitis; metastatic carcinoma.
+
+
+#### 6. Diagnostic Features (Table 39.9)
+
+(`OMS Reference` [p790])
+
+| Lesion | Features |
+|---|---|
+| Sialolith | Relation with food, remission and exacerbation |
+| Acute sialadenitis | Red erythematous surrounding area, warm tender gland, pus from the duct |
+| Mucocele | Blue, fluctuant, history of recurrence |
+| Ranula | Soft, blue, floor of the mouth |
+| Associated with AIDS | Multiple bilateral cysts |
+| Pleomorphic adenoma | Slow growing, mobile, painless, nodular, no ulceration, no facial paralysis, periods of inactivity |
+| Warthin's tumour | Elderly male, softer, cystic consistency |
+| Malignant tumour | Rapid growth, surface ulceration, fixity, induration, facial paralysis |
+
+
+#### 7. Sialochemistry: Scope
+
+(`OMS Reference` [p789])
+
+Examination of the electrolyte composition of saliva gives much information, though its diagnostic use is not fully known. Whole mixed saliva and secretions collected from the parotid, submandibular and sublingual glands (special cups) are used.
+
+Applications: total salivary flow; rate of flow (**sialometry**, the measure of salivary flow); parotid saliva Na and K, phosphate, sodium and chloride; salivary IgA; amylase; potassium; calcium; protein; immunoglobulins.
+
+Na and K normally change with flow rate; changes in electrolyte concentration indicate gland disease. Saliva is also being explored for exfoliative cytology, virus isolation, immunoglobulins and taste dysfunction.
+
+
+#### 8. Salivary Analysis (Table 39.8)
+
+(`OMS Reference` [p789])
+
+| Investigation | Observation | Condition |
+|---|---|---|
+| Total salivary flow | Decreased; increased | Xerostomia; sialorrhea |
+| Rate of flow | Reduced; increased | Sjogren's syndrome; cirrhosis enlargement |
+| Parotid Na | Increased | Inflammation, Sjogren's syndrome |
+| Parotid K | Increased | Sialadenosis, cirrhosis enlargement |
+| Salivary IgA | Increased | Sjogren's syndrome |
+| Parotid phosphate | Reduced | Sjogren's syndrome |
+| Parotid calcium | Increased | Cirrhosis enlargement |
+| Parotid protein | Increased | Cirrhosis enlargement |
+| Amylase | Increased | Cirrhosis enlargement |
+
+
+#### Must-Draw Diagram
+
+Draw in exam: algorithm for a salivary swelling: history of onset and eating, bimanual palpation, duct secretion, mobility, then imaging and biopsy. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Inflammatory versus Malignant Parotid Swelling
+
+| Feature | Inflammatory | Malignant |
+| --- | --- | --- |
+| Onset | Sudden, painful | Sudden or rapid, often painless |
+| Extent of hardness | Entire gland | A portion of the gland |
+| Skin | Red, oedematous, warm | Ulceration may occur |
+| Facial nerve | Spared | Paralysis may occur |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** algorithm for a salivary swelling: history of onset and eating, bimanual palpation, duct secretion, mobility, then imaging and biopsy.
+
+
+### High-Yield Viva Voce Pearls
+- Swelling related to meals suggests? (Answer: Obstruction by a sialolith (OMS Reference [p789]).)
+- Sudden painless rapid growth suggests? (Answer: High grade malignancy (p790).)
+- Define sialometry. (Answer: Measure of salivary flow (p789).)
+- Why bimanual palpation? (Answer: To separate gland lesions from adjacent structures (p790).)
+- Pus from the duct means? (Answer: Bacterial infection (p790).)
+- Pain on palpation means? (Answer: Inflammation (p790).)
+- Three readily movable swellings? (Answer: Pleomorphic adenoma, schwannoma, inflammatory node (p790).)
+- Multiple bilateral cysts suggest? (Answer: AIDS association (p790).)
+- Parotid phosphate in Sjogren's? (Answer: Reduced (p789).)
+- Salivary IgA in Sjogren's? (Answer: Increased (p789).)
+- Parotid K rises in? (Answer: Sialadenosis and cirrhosis enlargement (p789).)
+- Soft blue floor of mouth swelling? (Answer: Ranula (p790).)
+- Jaw lesions that mimic gland swellings? (Answer: Ameloblastoma, keratocyst, osteoma, Garre's osteomyelitis (p790).)
+
+
+---
+
+<a id='saliv_ch39_parotidectomy_facial_nerve'></a>
+## Parotidectomy: Indications, Incisions, Facial Nerve Identification and Steps
+**Category:** Salivary Gland Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 16 min read
+
+### High-Yield Key Points
+- Commonest indication for superficial parotidectomy is pleomorphic adenoma (OMS Reference, p790).
+- Extraoral Y-shaped incision; close the fascial sheath, corrugated drain, pressure dressing (p791).
+- Facial nerve trunk: 1-1.5 cm deep and inferior to the tip of the tragal (Conley's) pointer (p792).
+- Retrograde dissection has a 10% higher incidence of nerve injury (p792).
+- In total parotidectomy the external carotid artery and posterior facial vein are ligated (p792).
+
+> [!TIP]
+> **Clinical Pearl:** Find the trunk before you touch the tumour: tragal pointer, posterior belly of digastric, tympanomastoid fissure.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe superficial parotidectomy. How is the facial nerve identified and preserved?
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Identification of the facial nerve.
+2. **[Predicted]** Total parotidectomy.
+3. **[Predicted]** Parotid bed.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Commonest indication for superficial parotidectomy?
+2. **[Predicted]** What is Conley's pointer?
+3. **[Predicted]** Why close the parotid fascia?
+
+
+#### 2. Superficial Parotidectomy: Indications and Approaches
+
+(`OMS Reference` [p790])
+
+**Indications**
+
+- **Tumour:** the commonest is pleomorphic adenoma.
+- "Massive" (printed as a one-word item).
+- **Enlargement secondary to:** Sjogren's syndrome; calculus in the hilum (the calculus is removed without removing the gland); chronic infection.
+
+**Approaches:** preauricular, submandibular, or both combined.
+
+**Preauricular** (for a big stone in the posterior part of the parotid duct)
+
+1. Incise the skin; dissect platysma and superficial fascia.
+2. Identify the duct at the anterior border of the gland.
+3. Follow it back through the gland until the calculus is found and recovered.
+
+
+#### 3. Protection, Closure and Incision
+
+(`OMS Reference` [p790-p791])
+
+- Extreme care for facial nerve branches, particularly the **lower zygomatic branch**, which lies on the duct just below the accessory parotid.
+- **Close the fascial sheath completely** to stop saliva leaking into the tissues.
+- Place a **corrugated rubber drain**, close over it in layers, apply a **pressure dressing**.
+- Incision for superficial parotidectomy: **extraoral, Y-shaped**.
+
+
+#### 4. Identifying the Facial Nerve
+
+(`OMS Reference` [p792])
+
+Follow sternocleidomastoid superiorly to find the main trunk. If this fails, find a peripheral branch, usually the **marginal mandibular**, and trace it proximally. The source announces three methods and lists five points:
+
+1. **Direct identification of the main trunk** at the stylomastoid foramen (Lathrop 1949). **Antegrade approach:** trace the inferior part of the cartilaginous canal (**tragal pointer, Conley's pointer**). The nerve is **1-1.5 cm deep and inferior** to its tip, or **1 cm deep to the upper border of the posterior belly of digastric**; its exit is immediately superior to it. A reliable proximal marker is the **tympanomastoid fissure** (Bushey et al.).
+2. **Retrograde approach** from the mandibular branch where it crosses the retromandibular vein (Byars 1952), or from the peripheral branches beside the parotid duct (State 1949). Nerve injury is **10% higher**, but most injuries recover after **12 months**.
+3. **Supravital staining:** blue normal gland against unstained tumour and gleaming white nerve fibres.
+4. **Nerve stimulator** to identify branches during dissection.
+5. **Magnifying loupes** to help prevent injury.
+
+
+#### 5. Complete Excision of the Parotid
+
+(`OMS Reference` [p792-p793])
+
+The prime concern is to conserve the facial nerve and its branches; in malignancy this may not be possible and the deformity must be explained to the patient.
+
+1. **Y-shaped incision:** from the superior attachment of the pinna down and forward towards the angle and forward to the hyoid; second limb behind the pinna.
+2. Retract the ear lobe upwards; raise the cheek skin flap.
+3. Identify the facial nerve with an electrical stimulator; follow the trunk and free the **superficial lobe**.
+4. Locate, **ligate and cut Stensen's duct**.
+5. Approach the **deep lobe** by retracting the ear lobe posterosuperiorly.
+6. Ligate the **external carotid artery** and the **posterior facial vein**.
+7. Carefully elevate the facial nerve from the deep portion.
+8. Divide the retromandibular vein from its inferior and superior branches and ligate the stumps.
+9. Dissect the deep portion out of the retromandibular space; it rests on the styloid process and the stylohyoid, styloglossus and digastric muscles.
+10. For a very bulky tumour, **divide and reflect the ascending ramus**, then rewire the mandible.
+11. Close in layers with a drain (soft rubber Penrose drains in the upper and lower parts).
+
+
+#### 6. Parotid Bed After Total Parotidectomy
+
+(`OMS Reference` [p792], Fig. 39.24 legend)
+
+- Auriculotemporal nerve.
+- Styloid process and stylohyoid muscle.
+- External and internal carotid arteries.
+- Glossopharyngeal, vagus, accessory and hypoglossal nerves.
+- "Ascending pharyngeal nerve" as printed (extra: the structure of this name is an artery).
+- External jugular vein.
+- Posterior belly of digastric.
+- Facial nerve.
+
+
+#### 7. Specialty Considerations
+
+(`OMS Reference` [p758, p794-p795])
+
+- The plane of cleavage between superficial and deep parts is defined by tracing the nerve **from behind forwards** `[p758]`.
+- Take informed consent: most complications come from nerve damage `[p794]`.
+- Dermal grafts over the defect reduce Frey's syndrome `[p795]`.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: Y-shaped incision round the ear, and the facial nerve trunk found below and deep to the tragal pointer above the posterior belly of digastric. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Antegrade versus Retrograde Nerve Dissection
+
+| Feature | Antegrade | Retrograde |
+| --- | --- | --- |
+| Starting point | Trunk at stylomastoid foramen | Marginal mandibular or buccal branches |
+| Landmark | Tragal pointer, digastric, tympanomastoid fissure | Retromandibular vein, parotid duct |
+| Injury | Less | 10% higher, mostly recovers after 12 months |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** Y-shaped incision round the ear, and the facial nerve trunk found below and deep to the tragal pointer above the posterior belly of digastric.
+
+
+### High-Yield Viva Voce Pearls
+- Commonest indication? (Answer: Pleomorphic adenoma (OMS Reference [p790]).)
+- Three approaches? (Answer: Preauricular, submandibular, combined (p790).)
+- Branch at risk on the duct? (Answer: Lower zygomatic branch (p790-p791).)
+- Why close the fascia completely? (Answer: To stop saliva leaking into tissues (p791).)
+- Shape of the incision? (Answer: Y-shaped, extraoral (p791).)
+- Distance of nerve from the tragal pointer? (Answer: 1 to 1.5 cm deep and inferior (p792).)
+- Depth relative to the digastric? (Answer: 1 cm deep to the upper border of the posterior belly (p792).)
+- Proximal bony marker? (Answer: Tympanomastoid fissure (p792).)
+- Who described the mandibular branch method? (Answer: Byars, 1952 (p792).)
+- Extra injury with retrograde approach? (Answer: 10% higher (p792).)
+- Vessels ligated for the deep lobe? (Answer: External carotid artery and posterior facial vein (p792).)
+- Access for a bulky deep lobe tumour? (Answer: Divide and reflect the ascending ramus, then rewire (p793).)
+- Muscles under the deep lobe? (Answer: Stylohyoid, styloglossus, digastric (p793).)
+
+
+---
+
+<a id='saliv_ch39_submandibular_excision_complications'></a>
+## Submandibular Gland Excision and Complications of Salivary Gland Surgery
+**Category:** Salivary Gland Disorders | **Standard:** 15-Mark Essay Model | **Reading Time:** 14 min read
+
+### High-Yield Key Points
+- Skin crease incision 4-5 cm long, about 2.5-5 cm below the submandibular border (OMS Reference, p793).
+- Facial artery is ligated and the lingual nerve dissected off the upper pole; the duct is divided between two ligatures (p794).
+- Most complications are from nerve damage: take informed consent (p794).
+- Frey's syndrome: sweating and flushing over the auriculotemporal area on salivary stimulation (p794).
+- Facial nerve paresis starts 1-3 hours after surgery and usually recovers in days to months (p795).
+
+> [!TIP]
+> **Clinical Pearl:** Tie the duct in front of nothing infected: both ligatures sit short of the diseased segment so it cannot seep into the wound.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe excision of the submandibular salivary gland and the complications of salivary gland surgery.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Frey's syndrome.
+2. **[Predicted]** Submandibular sialadenectomy.
+3. **[Predicted]** Salivary fistula.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which nerves are at risk?
+2. **[Predicted]** Treatment of sialocele?
+3. **[Predicted]** Grafts used to prevent Frey's syndrome?
+
+
+#### 2. Extraoral Excision: Incision and Exposure
+
+(`OMS Reference` [p793-p794])
+
+For biopsy or excision of the gland.
+
+1. **Incision 4-5 cm long** in the submandibular region, in or parallel to the skin creases, about **2.5-5 cm below** the submandibular border.
+2. Deepen through **platysma and deep fascia**.
+3. Identify, mobilise and retract branches of the facial nerve.
+4. Identify and **ligate the facial vein**.
+
+
+#### 3. Mobilising and Removing the Gland
+
+(`OMS Reference` [p794])
+
+1. Grasp the exposed lower pole with **Allis forceps** and turn it upwards and forwards.
+2. Retract the posterior belly of digastric and stylohyoid down and back to expose the **facial artery** deep to the gland; ligate and divide it.
+3. Separate the gland from the lower border of the mandible; here the facial artery lies lateral to the gland and is **divided and ligated again**.
+4. Turn the gland backwards to expose the attachment to the posterior border of mylohyoid; bring the gland down to display the **lingual nerve**, related to the upper pole from the point where the duct emerges. Scarring from a stone may make the nerve adherent.
+5. Dissect the lingual nerve free, identify the duct and retract mylohyoid.
+6. Pass a ligature **anterior to the ductal pathology**, then a second behind the first but still anterior to the pathology, and **section the duct between them** (stops infected material seeping into the wound).
+7. Excise the deep part, preferably with ligation and division.
+8. Place a **vacuum drain** and suture in layers.
+
+
+#### 4. Complications by Approach
+
+(`OMS Reference` [p794])
+
+Most complications result from **nerve damage**; explain them and take informed consent.
+
+| Intraoral approach | Extraoral approach |
+|---|---|
+| Anaesthesia or paraesthesia from lingual nerve damage | Weakness of facial expression from facial nerve branch damage (meticulous dissection; resection must be judicious in malignancy) |
+| Damage to Wharton's duct | Weakness of the upper eyelid muscles: patch the eye to prevent corneal abrasion |
+| | Auriculotemporal nerve or Frey's syndrome |
+| | Numbness of the ear from severance of the greater auricular nerve |
+
+
+#### 5. Frey's (Auriculotemporal) Syndrome
+
+(`OMS Reference` [p794-p795])
+
+> "It is a condition wherein sweating and sometimes flushing of the skin in the area of distribution of the auriculotemporal nerve occurs, which is caused by a stimulus to secretion of saliva."
+
+- Thought to result from damage to the auriculotemporal nerve: postganglionic **parasympathetic** fibres from the **otic ganglion** unite with **sympathetic** fibres from the superior cervical ganglion supplying the sweat glands of the skin.
+- The anatomy section describes it instead as secretomotor fibres of the auriculotemporal nerve joining the **greater auricular nerve** `[p758]`.
+- The source states it **rarely occurs and has no treatment** (the fistula section separately lists botulinum toxin for salivary collections).
+- **Follows:** parotid surgery, TMJ surgery, injuries to the area, injections into the region.
+- **Minimising it:** cover the defect after parotid excision with porcine dermal collagen (Permacol) or human derived grafts (DermaMatrix, AlloDerm) `[p795]`.
+
+
+#### 6. Facial Nerve Paralysis
+
+(`OMS Reference` [p795])
+
+- Transient weakness is common, mainly of the **marginal mandibular** branch, also the **zygomatic** (depressor of the lip and orbicularis oculi).
+- Onset usually **1-3 hours** after surgery.
+- Supportive care to protect the cornea.
+- Full recovery usually within **days to months**.
+
+
+#### 7. Salivary Fistulae and Sialoceles
+
+(`OMS Reference` [p795])
+
+- Uncommon: saliva collects under the skin flap and drains through the wound.
+- **Treatment:** aspiration, compression dressings, removal of salivary stimulants.
+- Currently the most used treatment is **botulinum neurotoxin type A** and systemic **hyoscine** or **propantheline bromide**.
+- Usually resolves gradually.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: submandibular excision field with the crease incision below the mandible, ligated facial artery and vein, lingual nerve above and hypoglossal nerve below the duct. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Nerves at Risk by Operation
+
+| Operation | Nerves |
+| --- | --- |
+| Transoral duct surgery | Lingual nerve |
+| Submandibular excision | Marginal mandibular branch, lingual, hypoglossal |
+| Parotidectomy | Facial nerve, auriculotemporal, greater auricular |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** submandibular excision field with the crease incision below the mandible, ligated facial artery and vein, lingual nerve above and hypoglossal nerve below the duct.
+
+
+### High-Yield Viva Voce Pearls
+- Length of the incision? (Answer: 4 to 5 cm (OMS Reference [p793]).)
+- How far below the border? (Answer: About 2.5 to 5 cm (p793).)
+- Layers opened? (Answer: Skin, platysma, deep fascia (p793).)
+- Instrument to hold the gland? (Answer: Allis forceps (p794).)
+- How many times is the facial artery ligated? (Answer: Twice: behind the gland and at the mandibular border (p794).)
+- Nerve at the upper pole? (Answer: Lingual nerve (p794).)
+- Why two ligatures on the duct? (Answer: Divide between them without seepage of infected material (p794).)
+- Drain used? (Answer: Vacuum drain (p794).)
+- Define Frey's syndrome. (Answer: Sweating and flushing in the auriculotemporal area on salivary stimulation (p794).)
+- Ear numbness is from? (Answer: Severed greater auricular nerve (p794).)
+- Onset of facial paresis? (Answer: 1 to 3 hours after surgery (p795).)
+- Branch most often affected? (Answer: Marginal mandibular (p795).)
+- Drugs for salivary fistula? (Answer: Botulinum toxin A, hyoscine or propantheline (p795).)
+
+
+---
+
 <a id='inf_ch42_etiology_classification_pathways_abscess_cellulitis'></a>
 ## Etiology, Classification and Pathways of Odontogenic Infection: Abscess versus Cellulitis, Acute and Chronic Forms
 **Category:** Orofacial Infections | **Standard:** 15-Mark Essay Model | **Reading Time:** 10 min read
@@ -27368,6 +30074,7 @@ Draw in exam: Flowchart 43.1: ORN, Stage I (exposed bone, 30 HBO, examine the wo
 - TMJ (Ch 22): ginglymodiarthrodial joint; disk zones 2, 1, 3 mm; upper space 1.2 mL, lower 0.9 mL; dislocation reduced by downward then backward pressure, barrel bandage 10-14 days; eminence 1.5 cm in front of the meatus; incise temporal fascia within 0.8 cm of the canal (OMS Reference, p351-p375).
 - TMJ ankylosis (Ch 23): trauma 26-75%, infection 44-68%; bird face when bilateral; Sawhney I-IV; gap at least 1 cm; Kaban resection 1-1.5 cm and coronoidectomy to 35 mm; costochondral 5th-7th rib (OMS Reference, p376-p393).
 - MPDS (Ch 24): 3:1 female, 15-40 years; trigger points and jump sign; opening 40-50 mm, protrusion and lateral 10 mm; no adrenaline in muscle injections; NSAIDs 14-21 days; stabilization splint 12-18 h; arthrocentesis with Ringer lactate to 200 mL; arthroscopy points 10/2 and 20/10 mm (OMS Reference, p394-p413).
+- Salivary glands (Ch 39): 1-1.5 L a day; stones 80-94% submandibular; 75% of tumours parotid, 80% of those benign; pleomorphic adenoma 90% of benign tumours, radioresistant; nerve trunk 1-1.5 cm deep and inferior to the tragal pointer (OMS Reference, p755-p796).
 
 > [!TIP]
 > **Clinical Pearl:** Keep three number sets sharp: the nerve resting potential (-70 to -90 mV), the dose limits (4.4 or 7.0 mg/kg lignocaine; 0.2 or 0.04 mg epinephrine) and the injection depths (PSA 16 mm, Gow-Gates 25 mm, Vazirani-Akinosi 25-30 mm).
@@ -27845,6 +30552,22 @@ Draw in exam: Flowchart 43.1: ORN, Stage I (exposed bone, 30 HBO, examine the wo
 | Arthrocentesis | Up to **200 mL**; **80%** improve `[p407-p408]` |
 | Arthroscopy | Ohnishi **1975**, **1.7 mm**; points **10/2 mm** and **20/10 mm** `[p408, p410]` |
 | Open surgery | Humphrey **1956**; success **70-80%** `[p412-p413]` |
+
+
+#### Salivary Gland Diseases (Ch 39): Numbers and Names
+
+| Item | Exact Value / Fact (`OMS Reference`) |
+|---|---|
+| Gland weights | Parotid **15-30 g**, submandibular **7-15 g**, sublingual **3-4 g** `[p756-p760]` |
+| Ducts | Stensen **4-6 cm**, 1-5 mm; Wharton **5 cm**, 2-4 mm `[p758-p759]` |
+| Daily saliva | **1-1.5 L**; parotid 45%, submandibular 45% `[p761]` |
+| Stones | Submandibular **80-94%**, parotid 5-18%; grow **1 mm a year** `[p765-p766]` |
+| Pilocarpine | **5-10 mg** 3-4 times daily `[p765]` |
+| Mumps | Incubation **2-3 weeks**; orchitis **20%** `[p769]` |
+| Tumour share | Parotid **75%** (80% benign); minor **60-70%** malignant `[p775]` |
+| Sjogren | F:M **10:1**; Schirmer **under 5 mm** `[p780-p781]` |
+| Sialography | Carpy **1902**; **0.76-1.0 mL** parotid, **0.5-0.75 mL** submandibular `[p783, p785]` |
+| Nerve landmark | **1-1.5 cm** deep and inferior to tragal pointer `[p792]` |
 
 
 ### High-Yield Viva Voce Pearls

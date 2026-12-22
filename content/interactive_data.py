@@ -360,3 +360,10 @@ _sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)
 from content.tmj_extras import TMJ_PRESETS, TMJ_COMPARISONS
 CLASSIFICATION_PRESETS.update(TMJ_PRESETS)
 COMPARISON_PAIRS.extend(TMJ_COMPARISONS)
+
+# --- Section 10: Salivary Gland Disorders (content/saliv_extras.py) ---
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from content.saliv_extras import SALIV_PRESETS, SALIV_COMPARISONS
+CLASSIFICATION_PRESETS.update(SALIV_PRESETS)
+COMPARISON_PAIRS.extend(SALIV_COMPARISONS)
