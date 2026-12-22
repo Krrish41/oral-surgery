@@ -215,253 +215,266 @@
 210. [Vertical Plane Preparation, Root Paralleling and Completing the Phase](#orthog_ch26_vertical) - *Orthognathic Surgery*
 211. [Postsurgical Orthodontic Phase](#orthog_ch26_postsurgical) - *Orthognathic Surgery*
 212. [Model (Mock) Surgery, Marking the Casts and the Wafer Splint](#orthog_ch26_model_surgery) - *Orthognathic Surgery*
-213. [General Care of the Injured Patient and Basic Principles: Priorities, Bleeding Control and Circulation](#trauma_ch29_general_care_principles_abc) - *Maxillofacial Trauma*
-214. [Airway Maintenance in Maxillofacial Trauma: Causes of Obstruction, Nonsurgical Measures and Tracheostomy](#trauma_ch29_airway_maintenance_tracheostomy) - *Maxillofacial Trauma*
-215. [Soft Tissue Injuries of the Face: Wound Management, Types of Wounds, Gunshot Injuries and Supportive Therapy](#trauma_ch29_soft_tissue_injuries_wound_management) - *Maxillofacial Trauma*
-216. [Maxillofacial Skeletal Injuries: Etiology, Preliminary Examination and History Taking](#trauma_ch30_etiology_preliminary_examination_history) - *Maxillofacial Trauma*
-217. [Local Clinical Examination of Maxillofacial Injuries: Extraoral, Intraoral, CSF Leak and Radiological Examination](#trauma_ch30_clinical_examination_radiology) - *Maxillofacial Trauma*
-218. [Fractures of the Jaw Bones: Signs and Symptoms, Principles of Treatment, Reduction (Closed and Open) and Immobilization](#trauma_ch30_fracture_signs_principles_of_treatment) - *Maxillofacial Trauma*
-219. [Intermaxillary Fixation: Dental Wiring Techniques (Essig, Gilmer, Risdon, Ivy, Stout) and Erich Arch Bars](#trauma_ch30_dental_wiring_arch_bars) - *Maxillofacial Trauma*
-220. [Splints for Jaw Fractures: Lateral Compression Splint, Gunning Splint, Peralveolar and Circumferential Wiring, Cast Metal Splint](#trauma_ch30_splints_peralveolar_circumferential_wiring) - *Maxillofacial Trauma*
-221. [Methods of Fixation: External Fixation (Head Cap, Halo), Internal Suspension, Transosseous Wiring, Antral Pack and Balloon](#trauma_ch30_methods_of_fixation_external_internal_suspension) - *Maxillofacial Trauma*
-222. [Bone Plate Osteosynthesis: Compression (AO) Plates, Champy Miniplates, Ideal Osteosynthesis Lines and Complications](#trauma_ch30_bone_plate_osteosynthesis_miniplates) - *Maxillofacial Trauma*
-223. [Applied and Surgical Anatomy of the Middle Third of the Face: Boundaries, Pillars, Nerves, Vessels and Orbit](#trauma_ch31_midface_applied_surgical_anatomy) - *Maxillofacial Trauma*
-224. [Classification of Midfacial Fractures: LeFort, Erich, Rowe and Williams, Marciani Modification and Dentoalveolar Fractures](#trauma_ch31_classification_of_midface_fractures) - *Maxillofacial Trauma*
-225. [LeFort I, II and III Fractures and Midline Separation of the Maxilla: Fracture Lines and Clinical Signs](#trauma_ch31_lefort_fractures_signs) - *Maxillofacial Trauma*
-226. [Fractures of the Zygomatic Complex: Applied Anatomy, Displacement, Classifications (Rowe, Manson, Zing, Ogata) and Signs](#trauma_ch31_zygomatic_complex_fractures) - *Maxillofacial Trauma*
-227. [Diplopia in Midface and Zygomatic Fractures: Types, Causes, Ocular Level, Forced Duction Test and Hess Chart](#trauma_ch31_diplopia_forced_duction_hess) - *Maxillofacial Trauma*
-228. [Enophthalmos, Blindness and Retrobulbar Hemorrhage in Midface Fractures](#trauma_ch31_enophthalmos_blindness_retrobulbar_hemorrhage) - *Maxillofacial Trauma*
-229. [Principles of Treatment of Midfacial Fractures and Methods of Reduction: Manual, Disimpaction Forceps and Elastic Traction](#trauma_ch32_principles_methods_of_reduction_midface) - *Maxillofacial Trauma*
-230. [Conservative and Open Treatment of Midface Fractures: Fixation by LeFort Type, Incisions and Manson's Energy Table](#trauma_ch32_conservative_open_treatment_midface) - *Maxillofacial Trauma*
-231. [Fracture of the Floor of the Orbit (Blow-out Fracture): Mechanism, Diagnosis and Treatment](#trauma_ch32_blowout_orbital_floor_fracture) - *Maxillofacial Trauma*
-232. [Treatment of Zygomatic Complex Fractures: Approaches (Gillies, Keen), Fixation Sites, Orbital Floor and Rim, Coronoid and Malunion](#trauma_ch32_zygomatic_fracture_treatment_approaches) - *Maxillofacial Trauma*
-233. [Fractures of the Nasal Bones: Types, Diagnosis, Closed Reduction (Walsham's and Asche's Forceps), Packing and Splints](#trauma_ch32_nasal_bone_fractures_treatment) - *Maxillofacial Trauma*
-234. [Applied Surgical Anatomy of the Mandible: Structure, Trajectories, Areas of Weakness, Blood Supply and Nerve Supply](#trauma_ch33_applied_anatomy_mandible) - *Maxillofacial Trauma*
-235. [Muscle Action and Displacement of Mandibular Fractures: Symphysis, Canine, Body and Edentulous Mandible](#trauma_ch33_muscle_action_displacement_mandibular_fractures) - *Maxillofacial Trauma*
-236. [Mandibular Fractures: Incidence, Etiology, Kruger's General Classification and Anatomical Classifications](#trauma_ch33_incidence_etiology_kruger_anatomical_classification) - *Maxillofacial Trauma*
-237. [Favorable and Unfavorable Fractures, Kazanjian and Converse Classification, AO (FLOSA) Classification and Grades of Severity](#trauma_ch33_favorability_kazanjian_ao_classification) - *Maxillofacial Trauma*
-238. [Mandibular Fractures in Children: Incidence, Conservative Therapy, Splints and Open Reduction](#trauma_ch34_mandibular_fractures_in_children) - *Maxillofacial Trauma*
-239. [Closed Reduction of Adult Mandibular Fractures and Indications for Open Reduction](#trauma_ch34_closed_reduction_and_open_reduction_indications) - *Maxillofacial Trauma*
-240. [Surgical Approaches to the Mandible: Intraoral Symphysis and Body Approaches and Risdon's Extraoral Incision](#trauma_ch34_surgical_approaches_to_the_mandible) - *Maxillofacial Trauma*
-241. [Transosseous Wiring: Upper Border and Lower Border Techniques and Detached Bone Fragments](#trauma_ch34_transosseous_wiring_upper_and_lower_border) - *Maxillofacial Trauma*
-242. [Teeth in the Line of Fracture: Old and Present Concepts, Management and Absolute Indications for Removal](#trauma_ch34_teeth_in_the_line_of_fracture) - *Maxillofacial Trauma*
-243. [Bone Plating in Mandibular Fractures: Noncompression Miniplate Osteosynthesis, Specifications, Technique and Complications](#trauma_ch34_bone_plating_miniplate_osteosynthesis) - *Maxillofacial Trauma*
-244. [Compression Plates (DCP and Eccentric DCP) and Reconstruction Plates in Mandibular Fractures](#trauma_ch34_compression_and_reconstruction_plates) - *Maxillofacial Trauma*
-245. [Mandibular Fractures with Multiple Facial Fractures and Fractures of the Edentulous Mandible](#trauma_ch34_multiple_facial_fractures_and_edentulous_mandible) - *Maxillofacial Trauma*
-246. [Complications of Mandibular Fracture Management: Early Complications, Malunion, Delayed Union and Nonunion](#trauma_ch34_complications_of_mandibular_fracture_management) - *Maxillofacial Trauma*
-247. [Incidence and Classification of Condylar Fractures: Unilateral or Bilateral, Rowe and Killey, MacLennan and Wassmund](#trauma_ch35_incidence_and_classification_of_condylar_fractures) - *Maxillofacial Trauma*
-248. [Comprehensive and Other Classifications of Condylar Fractures: Lindhal, Thoma, and Spiessel and Schroll](#trauma_ch35_lindhal_thoma_spiessel_classifications) - *Maxillofacial Trauma*
-249. [Etiology and Mechanism of Condylar Fractures](#trauma_ch35_etiology_and_mechanism_of_condylar_fractures) - *Maxillofacial Trauma*
-250. [Diagnostic Findings and Clinical Features of Condylar Fractures](#trauma_ch35_diagnostic_findings_of_condylar_fractures) - *Maxillofacial Trauma*
-251. [Nonsurgical Management of Condylar Fractures](#trauma_ch35_nonsurgical_management_of_condylar_fractures) - *Maxillofacial Trauma*
-252. [Surgical Correction of Condylar Fractures: Indications, Approaches and Fixation by Wiring or Miniplates](#trauma_ch35_surgical_correction_of_condylar_fractures) - *Maxillofacial Trauma*
-253. [Malunion (Dysarthrosis, Meta-arthrosis) and Pseudoarthrosis of the Mandibular Condyle](#trauma_ch35_malunion_dysarthrosis_meta_arthrosis_pseudoarthrosis) - *Maxillofacial Trauma*
-254. [Preprosthetic Surgery: Definition, Objectives, Ideal Denture Base, Examination and Treatment Planning](#prepros_ch36_definition_objectives_denture_base_examination) - *Preprosthetic Surgery*
-255. [Pathophysiology of Edentulous Bone Loss: Causes, Rate and Patterns of Residual Ridge Resorption](#prepros_ch36_edentulous_bone_loss_resorption_patterns) - *Preprosthetic Surgery*
-256. [Alveolectomy and Alveoloplasty: Simple, Intraseptal (Dean), Obwegeser Modification and Secondary](#prepros_ch36_alveolectomy_and_alveoloplasty) - *Preprosthetic Surgery*
-257. [Unfavorable Undercuts and Exostoses: Genial Tubercle, Mylohyoid Ridge, Palatal and Mandibular Tori](#prepros_ch36_genial_tubercle_mylohyoid_ridge_and_tori) - *Preprosthetic Surgery*
-258. [Maxillary Tuberosity Reduction and Soft Tissue Surgery: Flabby Ridge, Denture Hyperplasia, Epulis Fissurata, Papillary Hyperplasia](#prepros_ch36_tuberosity_reduction_and_soft_tissue_surgery) - *Preprosthetic Surgery*
-259. [Frenectomy: Maxillary Labial and Lingual Frenum (Ankyloglossia), Techniques and Complications](#prepros_ch36_frenectomy_labial_and_lingual) - *Preprosthetic Surgery*
-260. [Ridge Extension: Vestibuloplasty of the Labial and Buccal Vestibule (Submucosal, Pocket Inlay, Kazanjian, Godwin, Clark, Obwegeser)](#prepros_ch36_vestibuloplasty_labial_buccal_techniques) - *Preprosthetic Surgery*
-261. [Lingual Vestibuloplasty (Floor of Mouth Lowering): Trauner, Caldwell and Obwegeser Techniques](#prepros_ch36_lingual_vestibuloplasty_floor_of_mouth_lowering) - *Preprosthetic Surgery*
-262. [Ridge Augmentation: Aims, Materials, Superior and Inferior Border, Interpositional, Onlay, Visor and Pedicled Osteotomy](#prepros_ch36_ridge_augmentation_mandibular_and_maxillary) - *Preprosthetic Surgery*
-263. [Sinus Lift, Augmentation with Orthognathic Surgery and Posterior Maxillary Segmental Osteotomy](#prepros_ch36_sinus_lift_orthognathic_augmentation_pmso) - *Preprosthetic Surgery*
-264. [Distraction Osteogenesis for Preprosthetic Purpose and Piezosurgical Ridge Splitting](#prepros_ch36_distraction_osteogenesis_and_ridge_split) - *Preprosthetic Surgery*
-265. [Mental Nerve Transposition and Repositioning of the Inferior Alveolar Nerve](#prepros_ch36_mental_nerve_and_inferior_alveolar_nerve_repositioning) - *Preprosthetic Surgery*
-266. [Cysts of the Jaws and Soft Tissues: Definition, Classification and Cells of Origin](#cyst_ch37_definition_and_classification_of_cysts) - *Cysts and Tumors*
-267. [Cyst Initiation, Enlargement Theories, Bone Resorption and Regression](#cyst_ch37_initiation_enlargement_bone_resorption_regression) - *Cysts and Tumors*
-268. [Primordial Cyst: Clinical, Radiographic and Histological Features, Recurrence and Bramley's Management](#cyst_ch37_primordial_cyst) - *Cysts and Tumors*
-269. [Dentigerous (Follicular) Cyst: Features, Radiographic Types, Treatment and Prognosis](#cyst_ch37_dentigerous_cyst) - *Cysts and Tumors*
-270. [Lateral Periodontal, Botryoid, Glandular Odontogenic and Gingival Cysts (Adult and Newborn)](#cyst_ch37_lateral_periodontal_botryoid_glandular_gingival_cysts) - *Cysts and Tumors*
-271. [Calcifying Odontogenic Cyst (Gorlin's Cyst): Classification, Ghost Cells and Treatment](#cyst_ch37_calcifying_odontogenic_gorlin_cyst) - *Cysts and Tumors*
-272. [Radicular Cyst, Residual Cyst, Paradental Cyst and Multiple Cysts](#cyst_ch37_radicular_residual_paradental_and_multiple_cysts) - *Cysts and Tumors*
-273. [Nonodontogenic Developmental Cysts: Median Mandibular, Median Palatal, Globulomaxillary, Nasopalatine, Nasolabial and Median Lingual](#cyst_ch37_fissural_nasopalatine_nasolabial_cysts) - *Cysts and Tumors*
-274. [Pseudocysts: Solitary (Traumatic) Bone Cyst and Stafne's Idiopathic Bone Cavity](#cyst_ch37_solitary_bone_cyst_and_stafne_cavity) - *Cysts and Tumors*
-275. [Aneurysmal Bone Cyst: Features, Histology and Treatment Options Including Embolization](#cyst_ch37_aneurysmal_bone_cyst) - *Cysts and Tumors*
-276. [Cysts of the Maxillary Antrum, Mucocele and Ranula](#cyst_ch37_antral_cysts_mucocele_and_ranula) - *Cysts and Tumors*
-277. [Developmental Soft Tissue Cysts: Dermoid, Epidermoid, Branchial, Thyroglossal, Cystic Hygroma, Parasitic and Heterotopic](#cyst_ch37_dermoid_branchial_thyroglossal_hygroma_parasitic) - *Cysts and Tumors*
-278. [Diagnosis of Cysts of the Jaws: Clinical Features, Vitality Tests, Radiography, Aspiration, Biopsy and Assessment](#cyst_ch37_diagnosis_aspiration_biopsy_assessment) - *Cysts and Tumors*
-279. [Marsupialization (Decompression): Principle, Indications, Partsch I, Partsch II (Waldron) and Opening into Nose or Antrum](#cyst_ch37_marsupialization_partsch_and_modifications) - *Cysts and Tumors*
-280. [Enucleation of Cysts: Packing, Primary Closure (Intraoral and Extraoral), Reconstruction, Complications and Follow Up](#cyst_ch37_enucleation_complications_follow_up) - *Cysts and Tumors*
-281. [Benign Jaw Tumors: Definitions and Classifications (Odontogenic and Nonodontogenic)](#cyst_ch38_definitions_classification) - *Cysts and Tumors*
-282. [Clinical Evaluation of a Jaw Lesion: History, Examination, Imaging and Biopsy](#cyst_ch38_evaluation_biopsy) - *Cysts and Tumors*
-283. [Principles of Surgical Management of Jaw Tumors, Resection Terminology and Enucleation](#cyst_ch38_surgical_principles_enucleation) - *Cysts and Tumors*
-284. [Marginal (En Bloc) Resection and Peripheral Osteotomy: Intraoral and Extraoral](#cyst_ch38_marginal_resection_peripheral_osteotomy) - *Cysts and Tumors*
-285. [Segmental Resection of the Mandible: Intraoral and Extraoral Approach, Disarticulation and Midline Resection](#cyst_ch38_segmental_resection_disarticulation) - *Cysts and Tumors*
-286. [Maxillectomy for Jaw Tumors: Weber-Fergusson Access, Bone Cuts, Obturator and Modifications](#cyst_ch38_maxillectomy) - *Cysts and Tumors*
-287. [Reconstruction after Jaw Resection: Need, Timing, Immediate and Delayed](#cyst_ch38_reconstruction_after_resection) - *Cysts and Tumors*
-288. [Ameloblastoma: Definition, Origin, Classification, Clinical and Radiological Features](#cyst_ch38_ameloblastoma_clinical_radiology) - *Cysts and Tumors*
-289. [Ameloblastoma: Histopathology and Variants](#cyst_ch38_ameloblastoma_histology_variants) - *Cysts and Tumors*
-290. [Ameloblastoma: Management, Margins, Maxillary Guidelines and Recurrence](#cyst_ch38_ameloblastoma_management) - *Cysts and Tumors*
-291. [Calcifying Epithelial Odontogenic (Pindborg), Squamous and Clear Cell Odontogenic Tumors](#cyst_ch38_ceot_squamous_clear_cell) - *Cysts and Tumors*
-292. [Ameloblastic Fibroma, Fibro-odontoma, Fibrodentinoma and Adenomatoid Odontogenic Tumor](#cyst_ch38_mixed_tumors_aot) - *Cysts and Tumors*
-293. [Odontoma: Compound and Complex Composite Odontoma](#cyst_ch38_odontoma) - *Cysts and Tumors*
-294. [Odontogenic Fibroma, Odontogenic Myxoma and Benign Cementoblastoma](#cyst_ch38_odontogenic_fibroma_myxoma_cementoblastoma) - *Cysts and Tumors*
-295. [Ossifying Fibroma and Juvenile Aggressive Ossifying Fibroma](#cyst_ch38_ossifying_fibroma) - *Cysts and Tumors*
-296. [Osteoma, Gardner Syndrome, Benign Osteoblastoma and Osteochondroma](#cyst_ch38_osteoma_osteoblastoma_osteochondroma) - *Cysts and Tumors*
-297. [Fibro-osseous Lesions and Fibrous Dysplasia of the Jaws](#cyst_ch38_fibrous_dysplasia) - *Cysts and Tumors*
-298. [Cemento-osseous Dysplasias: Periapical, Focal and Florid](#cyst_ch38_cemento_osseous_dysplasias) - *Cysts and Tumors*
-299. [Giant Cell Lesions of the Jaws: Cherubism and Central Giant Cell Granuloma](#cyst_ch38_cherubism_giant_cell_granuloma) - *Cysts and Tumors*
-300. [Keratocystic Odontogenic Tumor: History, Definition, Etiology, Clinical and Radiological Features](#cyst_ch38_kcot_features) - *Cysts and Tumors*
-301. [KCOT: Histopathology, Malignant Change, Recurrence, Genetics and Aspiration](#cyst_ch38_kcot_histology_recurrence) - *Cysts and Tumors*
-302. [KCOT: Treatment Modalities, Bramley's Plan, Carnoy's Solution and Recurrence Data](#cyst_ch38_kcot_treatment) - *Cysts and Tumors*
-303. [Basal Cell Nevus (Gorlin) Syndrome and Future Trends in KCOT](#cyst_ch38_basal_cell_nevus_syndrome) - *Cysts and Tumors*
-304. [Parotid Gland: Surgical Anatomy, Stensen's Duct and Facial Nerve Relations](#saliv_ch39_parotid_anatomy) - *Salivary Gland Disorders*
-305. [Submandibular, Sublingual and Minor Salivary Glands: Surgical Anatomy](#saliv_ch39_submandibular_sublingual_minor) - *Salivary Gland Disorders*
-306. [Salivary Physiology: Secretomotor Pathways, Composition and Functions of Saliva](#saliv_ch39_physiology_saliva) - *Salivary Gland Disorders*
-307. [Classification of Salivary Gland Diseases, Sialorrhea and Xerostomia](#saliv_ch39_classification_sialorrhea_xerostomia) - *Salivary Gland Disorders*
-308. [Sialolithiasis: Etiopathogenesis, Clinical Features, Investigations and Complications](#saliv_ch39_sialolithiasis) - *Salivary Gland Disorders*
-309. [Management of Sialolithiasis: Transoral Sialolithotomy, Lithotripsy and Sialoendoscopy](#saliv_ch39_stone_management) - *Salivary Gland Disorders*
-310. [Sialadenitis: Mumps, Acute Bacterial and Chronic Bacterial Infection](#saliv_ch39_sialadenitis_mumps_bacterial) - *Salivary Gland Disorders*
-311. [Mucocele and Ranula: Salivary Gland Cysts](#saliv_ch39_mucocele_ranula) - *Salivary Gland Disorders*
-312. [Salivary Gland Tumors: Distribution, Pleomorphic Adenoma and Warthin's Tumor](#saliv_ch39_benign_tumors) - *Salivary Gland Disorders*
-313. [Malignant Salivary Tumors and Necrotizing Sialometaplasia](#saliv_ch39_malignant_sialometaplasia) - *Salivary Gland Disorders*
-314. [Sialadenosis and Sjogren's Syndrome](#saliv_ch39_sialadenosis_sjogren) - *Salivary Gland Disorders*
-315. [Sialography: Indications, Contraindications, Technique and Interpretation](#saliv_ch39_sialography) - *Salivary Gland Disorders*
-316. [Salivary Imaging: Plain Films, Scintigraphy, CT, MRI and Ultrasound](#saliv_ch39_imaging_other) - *Salivary Gland Disorders*
-317. [Clinical Examination, Differential Diagnosis and Sialochemistry of Salivary Swellings](#saliv_ch39_examination_dd_sialochemistry) - *Salivary Gland Disorders*
-318. [Parotidectomy: Indications, Incisions, Facial Nerve Identification and Steps](#saliv_ch39_parotidectomy_facial_nerve) - *Salivary Gland Disorders*
-319. [Submandibular Gland Excision and Complications of Salivary Gland Surgery](#saliv_ch39_submandibular_excision_complications) - *Salivary Gland Disorders*
-320. [Orofacial Clefts: Definition, Incidence, Risk of Recurrence and Etiology](#cleft_ch40_incidence_etiology) - *Orofacial Clefts*
-321. [Embryology of the Face and Palate and the Theories of Cleft Formation](#cleft_ch40_embryology) - *Orofacial Clefts*
-322. [Classification of Cleft Lip and Palate, and Associated Syndromes](#cleft_ch40_classification_syndromes) - *Orofacial Clefts*
-323. [Problems of the Cleft Child: Deformity, Hearing, Teeth, Feeding and Speech](#cleft_ch40_problems_feeding_speech) - *Orofacial Clefts*
-324. [Management Protocol of the Cleft Patient: Team, Timing by Age and by Dentition](#cleft_ch40_management_protocol) - *Orofacial Clefts*
-325. [Presurgical Nasoalveolar Moulding (NAM)](#cleft_ch40_nam) - *Orofacial Clefts*
-326. [Alveolar Bone Grafting and Orthodontics in Cleft Lip and Palate](#cleft_ch40_alveolar_graft_orthodontics) - *Orofacial Clefts*
-327. [Unilateral Cleft Lip Repair: Millard's Rotation Advancement](#cleft_ch40_unilateral_lip_repair) - *Orofacial Clefts*
-328. [Bilateral Cleft Lip Repair and Columellar Lengthening](#cleft_ch40_bilateral_lip_repair) - *Orofacial Clefts*
-329. [Cleft Palate Repair: Functions of the Palate, Techniques and Postoperative Care](#cleft_ch40_palate_repair) - *Orofacial Clefts*
-330. [Maxillary Sinus: Anatomy, Blood and Nerve Supply, Growth, Physiology and Functions](#sinus_ch41_anatomy_physiology) - *Maxillary Sinus*
-331. [Applied Surgical Anatomy of the Maxillary Sinus](#sinus_ch41_applied_anatomy) - *Maxillary Sinus*
-332. [Clinical Examination and Radiology of the Maxillary Sinus](#sinus_ch41_examination_radiology) - *Maxillary Sinus*
-333. [Odontogenic Sinusitis: Etiology, Spread from Apical Abscess, Features and Management](#sinus_ch41_odontogenic_sinusitis) - *Maxillary Sinus*
-334. [Acute Maxillary Sinusitis: Signs, Symptoms, Investigations and Management](#sinus_ch41_acute_sinusitis) - *Maxillary Sinus*
-335. [Chronic Maxillary Sinusitis and Surgical Drainage of the Antrum](#sinus_ch41_chronic_sinusitis) - *Maxillary Sinus*
-336. [Oroantral Communication and Fistula: Definition and Etiology](#sinus_ch41_oaf_definition_etiology) - *Maxillary Sinus*
-337. [Oroantral Communication and Fistula: Symptoms, Signs, Confirmation and Sequelae](#sinus_ch41_oaf_clinical_features) - *Maxillary Sinus*
-338. [Management of Oroantral Communication and Fistula: Timing, Supportive and Temporary Measures](#sinus_ch41_oaf_management) - *Maxillary Sinus*
-339. [Buccal Advancement Flap (Rehrmann) and Intranasal Antrostomy](#sinus_ch41_buccal_flap) - *Maxillary Sinus*
-340. [Palatal Rotation Advancement Flap (Ashley) and Combined Flaps](#sinus_ch41_palatal_flap) - *Maxillary Sinus*
-341. [Caldwell-Luc Operation: Indications, Technique and Aftercare](#sinus_ch41_caldwell_luc) - *Maxillary Sinus*
-342. [Functional Endoscopic Sinus Surgery: History, Indications, Anand and Panje Types and Technique](#sinus_ch41_fess) - *Maxillary Sinus*
-343. [Etiology, Classification and Pathways of Odontogenic Infection: Abscess versus Cellulitis, Acute and Chronic Forms](#inf_ch42_etiology_classification_pathways_abscess_cellulitis) - *Orofacial Infections*
-344. [Microbiology of Odontogenic Infections and Antibiotic Therapy: Indications, Selection and Choice of Drug](#inf_ch42_microbiology_and_antibiotic_therapy_of_odontogenic_infection) - *Orofacial Infections*
-345. [Spread of Orofacial Infection: Routes, Lymph Nodes, Factors, Barriers and Anatomical Considerations](#inf_ch42_spread_of_orofacial_infection_lymph_nodes_barriers) - *Orofacial Infections*
-346. [Evaluation of the Patient with Orofacial Infection: History, Examination, Clinical Features and Imaging](#inf_ch42_evaluation_of_patient_with_orofacial_infection_imaging) - *Orofacial Infections*
-347. [Principles of Management of Acute Extensive Orofacial Infection: Airway, Admission, Drainage, Hilton's Method and Supportive Care](#inf_ch42_principles_of_management_incision_drainage_hiltons_method) - *Orofacial Infections*
-348. [Fascial Spaces of the Head and Neck: Organization of Cervical Fascia, Grodinsky and Holyoke Spaces and Classification of Spaces](#inf_ch42_fascial_spaces_cervical_fascia_classification) - *Orofacial Infections*
-349. [Primary Maxillary Spaces: Upper Lip, Canine Fossa, Palatal, Buccal and Infratemporal Space Infections](#inf_ch42_primary_maxillary_spaces_lip_canine_palatal_buccal_infratemporal) - *Orofacial Infections*
-350. [Primary Mandibular Spaces: Submental, Submandibular and Sublingual Space Infections](#inf_ch42_primary_mandibular_spaces_submental_submandibular_sublingual) - *Orofacial Infections*
-351. [Secondary Fascial Spaces: Temporal, Parotid, Masticatory and Submasseteric Space Infections](#inf_ch42_secondary_spaces_temporal_parotid_masticatory_submasseteric) - *Orofacial Infections*
-352. [Pterygomandibular, Lateral Pharyngeal, Retropharyngeal and Peritonsillar Spaces: Anatomy, Features and Drainage](#inf_ch42_pterygomandibular_lateral_pharyngeal_retropharyngeal_peritonsillar) - *Orofacial Infections*
-353. [Pericoronitis and Pericoronal Abscess: Definition, Etiology, Clinical Features and Spread](#inf_ch42_pericoronitis_pericoronal_abscess) - *Orofacial Infections*
-354. [Ludwig's Angina: Definition, Etiology, Pathology, Microbiology, Clinical Features, Spread and Fate](#inf_ch42_ludwigs_angina_definition_etiology_microbiology_clinical_features) - *Orofacial Infections*
-355. [Ludwig's Angina: Principles of Treatment, Airway Maintenance, Surgical Decompression, Antibiotics and Protocol](#inf_ch42_ludwigs_angina_principles_of_treatment_airway_drainage_antibiotics) - *Orofacial Infections*
-356. [Life-Threatening Complications: Carotid Sheath, Brain Abscess, Meningitis, Mediastinitis and Cavernous Sinus Thrombophlebitis](#inf_ch42_complications_carotid_sheath_brain_abscess_meningitis_mediastinitis_cavernous_sinus) - *Orofacial Infections*
-357. [Osteomyelitis of the Jaws: Definition, Predisposing Factors, Etiology, Pathogenesis, Blood Supply and Microbiology](#inf_ch43_osteomyelitis_definition_predisposing_pathogenesis_microbiology) - *Orofacial Infections*
-358. [Classification and Staging of Osteomyelitis: Hudson, Vibhagool and Cierny Systems](#inf_ch43_classification_and_staging_of_osteomyelitis) - *Orofacial Infections*
-359. [Acute Pyogenic Osteomyelitis: Microbiology, Etiology and Clinical Features](#inf_ch43_acute_pyogenic_osteomyelitis_etiology_clinical_features) - *Orofacial Infections*
-360. [Chronic Osteomyelitis: Clinical Features, Radiographic Findings and Imaging (CT, Radioisotope, PET)](#inf_ch43_chronic_osteomyelitis_radiographic_findings_and_imaging) - *Orofacial Infections*
-361. [Management of Osteomyelitis: Principles, Conservative Treatment, Antibiotic Regimens and Complications](#inf_ch43_diagnosis_conservative_management_antibiotic_regimens_complications) - *Orofacial Infections*
-362. [Hyperbaric Oxygen Therapy in Osteomyelitis and Osteoradionecrosis: Principle, Protocols, Contraindications and Complications](#inf_ch43_hyperbaric_oxygen_therapy_in_osteomyelitis_and_orn) - *Orofacial Infections*
-363. [Surgical Management of Osteomyelitis: Drainage, Debridement, Decortication, Sequestrectomy, Saucerization, Resection and Reconstruction](#inf_ch43_surgical_management_decortication_sequestrectomy_saucerization_resection) - *Orofacial Infections*
-364. [Infantile Osteomyelitis, Garre's Sclerosing Osteomyelitis and Chronic Sclerosing Osteomyelitis](#inf_ch43_infantile_garres_and_chronic_sclerosing_osteomyelitis) - *Orofacial Infections*
-365. [Actinomycotic Osteomyelitis of the Jaws: Definition, Types, Pathogenesis, Clinical Features, Diagnosis and Management](#inf_ch43_actinomycotic_osteomyelitis_of_the_jaws) - *Orofacial Infections*
-366. [Tuberculous Osteomyelitis of the Jaw Bones: Etiopathogenesis, Clinical Presentation and the Ten-Point Protocol](#inf_ch43_tuberculous_osteomyelitis_of_the_jaw_bones) - *Orofacial Infections*
-367. [Osteoradionecrosis of the Facial Bones: Radiation Effects, Definition, Incidence, Etiopathology, Clinical and Radiological Features](#inf_ch43_osteoradionecrosis_radiation_effects_definition_etiopathology_clinical_features) - *Orofacial Infections*
-368. [Osteoradionecrosis: Treatment, Marx Staging Protocol (Flowchart 43.1) and Prevention (Pre- and Postirradiation Dental Care)](#inf_ch43_osteoradionecrosis_treatment_staging_algorithm_and_prevention) - *Orofacial Infections*
-369. [Trigeminal Neuralgia: Definition, History, Etiology and Pathogenesis](#neuro_ch44_etiology) - *Facial Neuropathology*
-370. [Trigeminal Neuralgia: General and Clinical Characteristics](#neuro_ch44_clinical) - *Facial Neuropathology*
-371. [Diagnosis of Trigeminal Neuralgia: Criteria, Algorithm and Diagnostic Blocks](#neuro_ch44_diagnosis) - *Facial Neuropathology*
-372. [Medical Management of Trigeminal Neuralgia](#neuro_ch44_medical) - *Facial Neuropathology*
-373. [Surgical Treatment of Trigeminal Neuralgia: Peripheral Injections, Neurectomy, Cryotherapy and Radiofrequency](#neuro_ch44_peripheral) - *Facial Neuropathology*
-374. [Gasserian Ganglion Procedures: Hartel's Points, Glycerol, Radiofrequency and Balloon Compression](#neuro_ch44_gasserian) - *Facial Neuropathology*
-375. [Intracranial Procedures: Microvascular Decompression, Root Section, Tractotomy and Gamma Knife](#neuro_ch44_intracranial) - *Facial Neuropathology*
-376. [Sensory Disturbances: Terminology, Etiology and Incidence of Trigeminal Nerve Injury](#neuro_ch45_terminology) - *Facial Neuropathology*
-377. [Classification of Nerve Injuries: Seddon and Sunderland](#neuro_ch45_classification) - *Facial Neuropathology*
-378. [Neuritis, Neuropathic Events and Traumatic Neuromas](#neuro_ch45_neuroma) - *Facial Neuropathology*
-379. [Evaluation of Trigeminal Nerve Injury and Clinical Neurosensory Testing](#neuro_ch45_evaluation) - *Facial Neuropathology*
-380. [Management of Nerve Injuries: Microneurosurgery, Grafts and Nerve Guidance](#neuro_ch45_management) - *Facial Neuropathology*
-381. [Facial Nerve: Roots, Course, Branches and Ganglia](#neuro_ch46_anatomy) - *Facial Neuropathology*
-382. [Facial Paralysis: Upper and Lower Motor Neuron Types, Signs and Associated Syndromes](#neuro_ch46_palsy_types) - *Facial Neuropathology*
-383. [Etiology of Facial Paralysis, Iatrogenic Injury and Local Anesthetic Palsy](#neuro_ch46_etiology) - *Facial Neuropathology*
-384. [Evaluation of Facial Nerve Function, House-Brackmann Grading and Prognosis](#neuro_ch46_evaluation) - *Facial Neuropathology*
-385. [Surgical Treatment of Facial Nerve Injury: Repair, Grafting, Reanimation and Masking](#neuro_ch46_surgery) - *Facial Neuropathology*
-386. [Bell's Palsy and Ramsay-Hunt Syndrome](#neuro_ch46_bells) - *Facial Neuropathology*
-387. [Premalignant Lesions and Conditions: Definitions, WHO Classification and Risk](#onc_ch47_classification) - *Premalignancy and Oral Cancer*
-388. [Leukoplakia: Definition, Etiology, Clinical Types and Histopathology](#onc_ch47_leukoplakia) - *Premalignancy and Oral Cancer*
-389. [Management of Leukoplakia: Medical Therapy and Surgical Removal](#onc_ch47_leukoplakia_mx) - *Premalignancy and Oral Cancer*
-390. [Erythroplakia](#onc_ch47_erythroplakia) - *Premalignancy and Oral Cancer*
-391. [Oral Submucous Fibrosis: Etiopathogenesis and Clinical Features](#onc_ch47_osmf) - *Premalignancy and Oral Cancer*
-392. [Oral Submucous Fibrosis: Clinical and Histological Classifications](#onc_ch47_osmf_staging) - *Premalignancy and Oral Cancer*
-393. [Management of Oral Submucous Fibrosis](#onc_ch47_osmf_management) - *Premalignancy and Oral Cancer*
-394. [Oral Lichen Planus, Grinspan's Syndrome and Lichenoid Reaction](#onc_ch47_lichen_planus) - *Premalignancy and Oral Cancer*
-395. [Oral Cancer: Incidence, Anatomical Subsites and Etiology](#onc_ch48_etiology) - *Premalignancy and Oral Cancer*
-396. [Oral Cancer: Routes of Spread, Clinical Features and Biopsy](#onc_ch48_spread) - *Premalignancy and Oral Cancer*
-397. [Imaging, FNAC and TNM Staging of Oral Cancer](#onc_ch48_staging) - *Premalignancy and Oral Cancer*
-398. [Management of Oral Cancer: Principles, Early Stage, Radiotherapy and Brachytherapy](#onc_ch48_early) - *Premalignancy and Oral Cancer*
-399. [Surgical Resection: Margins, Approaches, Mandibulectomy and Composite Resection](#onc_ch48_resection) - *Premalignancy and Oral Cancer*
-400. [Reconstruction After Oral Cancer Surgery](#onc_ch48_reconstruction) - *Premalignancy and Oral Cancer*
-401. [Neck Lymph Nodes: Examination, Levels and Management](#onc_ch48_neck) - *Premalignancy and Oral Cancer*
-402. [Neck Dissection: Classification and Skin Incisions](#onc_ch48_neck_dissection) - *Premalignancy and Oral Cancer*
-403. [Adjuvant Therapy, Survival and the Role of the Dental Practitioner](#onc_ch48_adjuvant) - *Premalignancy and Oral Cancer*
-404. [Dental Implants: History, Definitions and Osseointegration](#impl_ch49_osseointegration) - *Implants*
-405. [Implant Rationale and Classification by Placement and Bone Volume](#impl_ch49_classification) - *Implants*
-406. [Bone Density, Prosthetic Options and Loading Protocols](#impl_ch49_density) - *Implants*
-407. [Implant Materials and Titanium Surfaces](#impl_ch49_materials) - *Implants*
-408. [Advantages of Implants and Parts of an Implant System](#impl_ch49_parts) - *Implants*
-409. [Patient Selection, Contraindications and Clinical Examination](#impl_ch49_selection) - *Implants*
-410. [Radiographic Assessment and Treatment Sequence in Implant Dentistry](#impl_ch49_imaging) - *Implants*
-411. [Armamentarium, Surgical Principles, Thermal Injury and Primary Stability](#impl_ch49_principles) - *Implants*
-412. [Surgical Guides, Preoperative Care, Anesthesia, Incisions and Flap Designs](#impl_ch49_flaps) - *Implants*
-413. [Drilling, Insertion, Postoperative Care, Second Stage and Impressions](#impl_ch49_placement) - *Implants*
-414. [Surgical Complications of Implant Therapy](#impl_ch49_complications) - *Implants*
-415. [Peri-implantitis, Explantation, Prosthetic Complications and Maintenance](#impl_ch49_periimplantitis) - *Implants*
-416. [Hemorrhage: Definition, Types and Steps of Hemostasis](#emerg_ch50_types_hemostasis) - *Medical Emergencies*
-417. [Coagulation Factors and the Coagulation Cascade](#emerg_ch50_coagulation) - *Medical Emergencies*
-418. [Evaluation of the Bleeding Patient and Screening Tests (BT, Platelets, PT, PTT)](#emerg_ch50_evaluation) - *Medical Emergencies*
-419. [Local Hemostasis: Mechanical and Thermal Methods](#emerg_ch50_local_mechanical) - *Medical Emergencies*
-420. [Chemical Local Hemostatics and Systemic Agents (Blood Products)](#emerg_ch50_agents) - *Medical Emergencies*
-421. [Control of Hemorrhage from Major Arteries and Arterial Ligation](#emerg_ch50_arteries) - *Medical Emergencies*
-422. [Hemophilia A and B: Severity, Factor Replacement and Dental Management](#emerg_ch50_hemophilia) - *Medical Emergencies*
-423. [Von Willebrand Disease and Acquired Coagulation Disorders (Vitamin K, Liver)](#emerg_ch50_vwd_acquired) - *Medical Emergencies*
-424. [Management of the Patient on Oral Anticoagulants and Antiplatelet Drugs; INR](#emerg_ch50_anticoagulants) - *Medical Emergencies*
-425. [Shock: Definition, Classification, Hypovolemic Shock and Its Management](#emerg_ch50_shock) - *Medical Emergencies*
-426. [Cardiogenic, Septic and Neurogenic Shock (Vasovagal Syncope)](#emerg_ch50_shock_other) - *Medical Emergencies*
-427. [Medical Emergencies in the Dental Clinic: Definition, Patient at Risk and Preparedness](#emerg_ch51_preparedness) - *Medical Emergencies*
-428. [Emergency Drug Kit: Essential and Optional Drugs with Doses](#emerg_ch51_drug_kit) - *Medical Emergencies*
-429. [Emergency Instruments and Equipment: AED, Oxygen, Airway Devices and Monitors](#emerg_ch51_equipment) - *Medical Emergencies*
-430. [Emergency Drugs I: Adrenaline, Oxygen, Diazepam, Salbutamol, Saline, Atropine, Antihistamine, Nitroglycerin, Hydrocortisone](#emerg_ch51_drugs_first) - *Medical Emergencies*
-431. [Emergency Drugs II: Dextrose, Esmolol, Ephedrine, Glucagon, Naloxone, Flumazenil, Aspirin, Ammonia](#emerg_ch51_drugs_second) - *Medical Emergencies*
-432. [Basic Life Support and the Automatic External Defibrillator in the Dental Clinic](#emerg_ch51_bls) - *Medical Emergencies*
-433. [Vasovagal Syncope and Hyperventilation](#emerg_ch51_syncope) - *Medical Emergencies*
-434. [Asthma and Bronchospasm; Allergic Reaction and Anaphylaxis](#emerg_ch51_asthma_anaphylaxis) - *Medical Emergencies*
-435. [Hypoglycemia and Hyperglycemia in the Dental Clinic](#emerg_ch51_glycemic) - *Medical Emergencies*
-436. [Angina Pectoris and Acute Myocardial Infarction](#emerg_ch51_chest_pain) - *Medical Emergencies*
-437. [Seizures and Drug Overdose Reactions (Lidocaine, Opioid, Benzodiazepine)](#emerg_ch51_seizure_overdose) - *Medical Emergencies*
-438. [Choking, Foreign Body Aspiration and Cricothyrotomy](#emerg_ch51_foreign_body) - *Medical Emergencies*
-439. [Hypotension and Hypertension in the Dental Chair](#emerg_ch51_bp) - *Medical Emergencies*
-440. [Cerebrovascular Accident and Transient Ischemic Attack](#emerg_ch51_stroke) - *Medical Emergencies*
-441. [Cardiac Arrest and CPR: Definition, Pathophysiology, Causes and Diagnosis](#emerg_ch52_arrest) - *Medical Emergencies*
-442. [Basic Life Support: Airway Management and Foreign Body Obstruction](#emerg_ch52_airway) - *Medical Emergencies*
-443. [Basic Life Support: Breathing and Expired Air Resuscitation](#emerg_ch52_breathing) - *Medical Emergencies*
-444. [Basic Life Support: Circulation Check and External Cardiac Compression](#emerg_ch52_compression) - *Medical Emergencies*
-445. [Advanced Cardiac Life Support: Surveys and Drug Therapy](#emerg_ch52_acls) - *Medical Emergencies*
-446. [Other CPR Drugs, Post-Arrest Complications and Outcome of Resuscitation](#emerg_ch52_outcome) - *Medical Emergencies*
-447. [Advances in Imaging: Digital Radiography, CT, MRI, PET and PET/CT](#adv_ch53_imaging) - *Recent Advances*
-448. [3D Surface Imaging, Rapid Prototyping, Stereolithography, Surgical Guides and Custom Implants](#adv_ch53_models_guides) - *Recent Advances*
-449. [Intraoperative Navigation and Robotic Surgery](#adv_ch53_navigation_robotics) - *Recent Advances*
-450. [Minimally Invasive Surgery and Endoscopy in the Maxillofacial Region](#adv_ch53_endoscopy) - *Recent Advances*
-451. [Tissue Engineering and Regeneration: BMP, Stem Cells and Scaffolds](#adv_ch53_tissue_engineering) - *Recent Advances*
-452. [Advances in Local Anesthesia: Articaine, Phentolamine Reversal and Delivery Devices](#adv_ch53_local_anesthesia) - *Recent Advances*
-453. [Advances in TMJ Surgery: Arthroscopy, One Point Arthroscopy and Buccal Pad of Fat](#adv_ch53_tmj) - *Recent Advances*
-454. [Trauma Advances I: IMF Screws, Rapid IMF, Resorbable Plates and SonicWeld](#adv_ch53_fixation_resorbable) - *Recent Advances*
-455. [Trauma Advances II: Self-drilling Screws, Locking, 3D and Condylar Plates, Porous Polyethylene](#adv_ch53_fixation_plates) - *Recent Advances*
-456. [Advances in Topical Hemostatic Agents and Tissue Sealants](#adv_ch53_hemostats) - *Recent Advances*
-457. [Atraumatic Extraction: Luxators, Periotomes, Piezotome, Easy X-TRAC and Physics Forceps](#adv_ch53_atraumatic) - *Recent Advances*
-458. [Ultrasonic and Plasma Tissue Dissection; Hydrogen Peroxide Gas Plasma Sterilization](#adv_ch53_dissection_sterilization) - *Recent Advances*
-459. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
+213. [Orthognathic Surgery: Indications, History and Biological Basis](#orthog_ch27_history) - *Orthognathic Surgery*
+214. [Protocol, Classification of Procedures and Soft Tissue Incisions](#orthog_ch27_protocol) - *Orthognathic Surgery*
+215. [Mandibular Body Osteotomies: Anterior, Posterior and Midsymphysis](#orthog_ch27_body) - *Orthognathic Surgery*
+216. [Segmental Subapical Mandibular Osteotomies](#orthog_ch27_subapical) - *Orthognathic Surgery*
+217. [Genioplasty: Augmentation, Reduction, Straightening and Lengthening](#orthog_ch27_genioplasty) - *Orthognathic Surgery*
+218. [Extraoral Subcondylar (Subsigmoid) Vertical Ramus Osteotomy](#orthog_ch27_subsigmoid) - *Orthognathic Surgery*
+219. [Intraoral Vertical Ramus Osteotomy (IVRO)](#orthog_ch27_ivro) - *Orthognathic Surgery*
+220. [Bilateral Sagittal Split Osteotomy (BSSO)](#orthog_ch27_bsso) - *Orthognathic Surgery*
+221. [Segmental Maxillary Surgery: Single Tooth, Interdental and Posterior Osteotomies](#orthog_ch27_segmental) - *Orthognathic Surgery*
+222. [Anterior Maxillary Osteotomy](#orthog_ch27_anterior_maxillary) - *Orthognathic Surgery*
+223. [Le Fort I Osteotomy: Principles, Indications and Movements](#orthog_ch27_lefort_indications) - *Orthognathic Surgery*
+224. [Superior Repositioning by Le Fort I Osteotomy: Operative Technique](#orthog_ch27_lefort_technique) - *Orthognathic Surgery*
+225. [Horseshoe Osteotomy and Surgical Planning for Vertical Maxillary Excess](#orthog_ch27_horseshoe) - *Orthognathic Surgery*
+226. [General Care of the Injured Patient and Basic Principles: Priorities, Bleeding Control and Circulation](#trauma_ch29_general_care_principles_abc) - *Maxillofacial Trauma*
+227. [Airway Maintenance in Maxillofacial Trauma: Causes of Obstruction, Nonsurgical Measures and Tracheostomy](#trauma_ch29_airway_maintenance_tracheostomy) - *Maxillofacial Trauma*
+228. [Soft Tissue Injuries of the Face: Wound Management, Types of Wounds, Gunshot Injuries and Supportive Therapy](#trauma_ch29_soft_tissue_injuries_wound_management) - *Maxillofacial Trauma*
+229. [Maxillofacial Skeletal Injuries: Etiology, Preliminary Examination and History Taking](#trauma_ch30_etiology_preliminary_examination_history) - *Maxillofacial Trauma*
+230. [Local Clinical Examination of Maxillofacial Injuries: Extraoral, Intraoral, CSF Leak and Radiological Examination](#trauma_ch30_clinical_examination_radiology) - *Maxillofacial Trauma*
+231. [Fractures of the Jaw Bones: Signs and Symptoms, Principles of Treatment, Reduction (Closed and Open) and Immobilization](#trauma_ch30_fracture_signs_principles_of_treatment) - *Maxillofacial Trauma*
+232. [Intermaxillary Fixation: Dental Wiring Techniques (Essig, Gilmer, Risdon, Ivy, Stout) and Erich Arch Bars](#trauma_ch30_dental_wiring_arch_bars) - *Maxillofacial Trauma*
+233. [Splints for Jaw Fractures: Lateral Compression Splint, Gunning Splint, Peralveolar and Circumferential Wiring, Cast Metal Splint](#trauma_ch30_splints_peralveolar_circumferential_wiring) - *Maxillofacial Trauma*
+234. [Methods of Fixation: External Fixation (Head Cap, Halo), Internal Suspension, Transosseous Wiring, Antral Pack and Balloon](#trauma_ch30_methods_of_fixation_external_internal_suspension) - *Maxillofacial Trauma*
+235. [Bone Plate Osteosynthesis: Compression (AO) Plates, Champy Miniplates, Ideal Osteosynthesis Lines and Complications](#trauma_ch30_bone_plate_osteosynthesis_miniplates) - *Maxillofacial Trauma*
+236. [Applied and Surgical Anatomy of the Middle Third of the Face: Boundaries, Pillars, Nerves, Vessels and Orbit](#trauma_ch31_midface_applied_surgical_anatomy) - *Maxillofacial Trauma*
+237. [Classification of Midfacial Fractures: LeFort, Erich, Rowe and Williams, Marciani Modification and Dentoalveolar Fractures](#trauma_ch31_classification_of_midface_fractures) - *Maxillofacial Trauma*
+238. [LeFort I, II and III Fractures and Midline Separation of the Maxilla: Fracture Lines and Clinical Signs](#trauma_ch31_lefort_fractures_signs) - *Maxillofacial Trauma*
+239. [Fractures of the Zygomatic Complex: Applied Anatomy, Displacement, Classifications (Rowe, Manson, Zing, Ogata) and Signs](#trauma_ch31_zygomatic_complex_fractures) - *Maxillofacial Trauma*
+240. [Diplopia in Midface and Zygomatic Fractures: Types, Causes, Ocular Level, Forced Duction Test and Hess Chart](#trauma_ch31_diplopia_forced_duction_hess) - *Maxillofacial Trauma*
+241. [Enophthalmos, Blindness and Retrobulbar Hemorrhage in Midface Fractures](#trauma_ch31_enophthalmos_blindness_retrobulbar_hemorrhage) - *Maxillofacial Trauma*
+242. [Principles of Treatment of Midfacial Fractures and Methods of Reduction: Manual, Disimpaction Forceps and Elastic Traction](#trauma_ch32_principles_methods_of_reduction_midface) - *Maxillofacial Trauma*
+243. [Conservative and Open Treatment of Midface Fractures: Fixation by LeFort Type, Incisions and Manson's Energy Table](#trauma_ch32_conservative_open_treatment_midface) - *Maxillofacial Trauma*
+244. [Fracture of the Floor of the Orbit (Blow-out Fracture): Mechanism, Diagnosis and Treatment](#trauma_ch32_blowout_orbital_floor_fracture) - *Maxillofacial Trauma*
+245. [Treatment of Zygomatic Complex Fractures: Approaches (Gillies, Keen), Fixation Sites, Orbital Floor and Rim, Coronoid and Malunion](#trauma_ch32_zygomatic_fracture_treatment_approaches) - *Maxillofacial Trauma*
+246. [Fractures of the Nasal Bones: Types, Diagnosis, Closed Reduction (Walsham's and Asche's Forceps), Packing and Splints](#trauma_ch32_nasal_bone_fractures_treatment) - *Maxillofacial Trauma*
+247. [Applied Surgical Anatomy of the Mandible: Structure, Trajectories, Areas of Weakness, Blood Supply and Nerve Supply](#trauma_ch33_applied_anatomy_mandible) - *Maxillofacial Trauma*
+248. [Muscle Action and Displacement of Mandibular Fractures: Symphysis, Canine, Body and Edentulous Mandible](#trauma_ch33_muscle_action_displacement_mandibular_fractures) - *Maxillofacial Trauma*
+249. [Mandibular Fractures: Incidence, Etiology, Kruger's General Classification and Anatomical Classifications](#trauma_ch33_incidence_etiology_kruger_anatomical_classification) - *Maxillofacial Trauma*
+250. [Favorable and Unfavorable Fractures, Kazanjian and Converse Classification, AO (FLOSA) Classification and Grades of Severity](#trauma_ch33_favorability_kazanjian_ao_classification) - *Maxillofacial Trauma*
+251. [Mandibular Fractures in Children: Incidence, Conservative Therapy, Splints and Open Reduction](#trauma_ch34_mandibular_fractures_in_children) - *Maxillofacial Trauma*
+252. [Closed Reduction of Adult Mandibular Fractures and Indications for Open Reduction](#trauma_ch34_closed_reduction_and_open_reduction_indications) - *Maxillofacial Trauma*
+253. [Surgical Approaches to the Mandible: Intraoral Symphysis and Body Approaches and Risdon's Extraoral Incision](#trauma_ch34_surgical_approaches_to_the_mandible) - *Maxillofacial Trauma*
+254. [Transosseous Wiring: Upper Border and Lower Border Techniques and Detached Bone Fragments](#trauma_ch34_transosseous_wiring_upper_and_lower_border) - *Maxillofacial Trauma*
+255. [Teeth in the Line of Fracture: Old and Present Concepts, Management and Absolute Indications for Removal](#trauma_ch34_teeth_in_the_line_of_fracture) - *Maxillofacial Trauma*
+256. [Bone Plating in Mandibular Fractures: Noncompression Miniplate Osteosynthesis, Specifications, Technique and Complications](#trauma_ch34_bone_plating_miniplate_osteosynthesis) - *Maxillofacial Trauma*
+257. [Compression Plates (DCP and Eccentric DCP) and Reconstruction Plates in Mandibular Fractures](#trauma_ch34_compression_and_reconstruction_plates) - *Maxillofacial Trauma*
+258. [Mandibular Fractures with Multiple Facial Fractures and Fractures of the Edentulous Mandible](#trauma_ch34_multiple_facial_fractures_and_edentulous_mandible) - *Maxillofacial Trauma*
+259. [Complications of Mandibular Fracture Management: Early Complications, Malunion, Delayed Union and Nonunion](#trauma_ch34_complications_of_mandibular_fracture_management) - *Maxillofacial Trauma*
+260. [Incidence and Classification of Condylar Fractures: Unilateral or Bilateral, Rowe and Killey, MacLennan and Wassmund](#trauma_ch35_incidence_and_classification_of_condylar_fractures) - *Maxillofacial Trauma*
+261. [Comprehensive and Other Classifications of Condylar Fractures: Lindhal, Thoma, and Spiessel and Schroll](#trauma_ch35_lindhal_thoma_spiessel_classifications) - *Maxillofacial Trauma*
+262. [Etiology and Mechanism of Condylar Fractures](#trauma_ch35_etiology_and_mechanism_of_condylar_fractures) - *Maxillofacial Trauma*
+263. [Diagnostic Findings and Clinical Features of Condylar Fractures](#trauma_ch35_diagnostic_findings_of_condylar_fractures) - *Maxillofacial Trauma*
+264. [Nonsurgical Management of Condylar Fractures](#trauma_ch35_nonsurgical_management_of_condylar_fractures) - *Maxillofacial Trauma*
+265. [Surgical Correction of Condylar Fractures: Indications, Approaches and Fixation by Wiring or Miniplates](#trauma_ch35_surgical_correction_of_condylar_fractures) - *Maxillofacial Trauma*
+266. [Malunion (Dysarthrosis, Meta-arthrosis) and Pseudoarthrosis of the Mandibular Condyle](#trauma_ch35_malunion_dysarthrosis_meta_arthrosis_pseudoarthrosis) - *Maxillofacial Trauma*
+267. [Preprosthetic Surgery: Definition, Objectives, Ideal Denture Base, Examination and Treatment Planning](#prepros_ch36_definition_objectives_denture_base_examination) - *Preprosthetic Surgery*
+268. [Pathophysiology of Edentulous Bone Loss: Causes, Rate and Patterns of Residual Ridge Resorption](#prepros_ch36_edentulous_bone_loss_resorption_patterns) - *Preprosthetic Surgery*
+269. [Alveolectomy and Alveoloplasty: Simple, Intraseptal (Dean), Obwegeser Modification and Secondary](#prepros_ch36_alveolectomy_and_alveoloplasty) - *Preprosthetic Surgery*
+270. [Unfavorable Undercuts and Exostoses: Genial Tubercle, Mylohyoid Ridge, Palatal and Mandibular Tori](#prepros_ch36_genial_tubercle_mylohyoid_ridge_and_tori) - *Preprosthetic Surgery*
+271. [Maxillary Tuberosity Reduction and Soft Tissue Surgery: Flabby Ridge, Denture Hyperplasia, Epulis Fissurata, Papillary Hyperplasia](#prepros_ch36_tuberosity_reduction_and_soft_tissue_surgery) - *Preprosthetic Surgery*
+272. [Frenectomy: Maxillary Labial and Lingual Frenum (Ankyloglossia), Techniques and Complications](#prepros_ch36_frenectomy_labial_and_lingual) - *Preprosthetic Surgery*
+273. [Ridge Extension: Vestibuloplasty of the Labial and Buccal Vestibule (Submucosal, Pocket Inlay, Kazanjian, Godwin, Clark, Obwegeser)](#prepros_ch36_vestibuloplasty_labial_buccal_techniques) - *Preprosthetic Surgery*
+274. [Lingual Vestibuloplasty (Floor of Mouth Lowering): Trauner, Caldwell and Obwegeser Techniques](#prepros_ch36_lingual_vestibuloplasty_floor_of_mouth_lowering) - *Preprosthetic Surgery*
+275. [Ridge Augmentation: Aims, Materials, Superior and Inferior Border, Interpositional, Onlay, Visor and Pedicled Osteotomy](#prepros_ch36_ridge_augmentation_mandibular_and_maxillary) - *Preprosthetic Surgery*
+276. [Sinus Lift, Augmentation with Orthognathic Surgery and Posterior Maxillary Segmental Osteotomy](#prepros_ch36_sinus_lift_orthognathic_augmentation_pmso) - *Preprosthetic Surgery*
+277. [Distraction Osteogenesis for Preprosthetic Purpose and Piezosurgical Ridge Splitting](#prepros_ch36_distraction_osteogenesis_and_ridge_split) - *Preprosthetic Surgery*
+278. [Mental Nerve Transposition and Repositioning of the Inferior Alveolar Nerve](#prepros_ch36_mental_nerve_and_inferior_alveolar_nerve_repositioning) - *Preprosthetic Surgery*
+279. [Cysts of the Jaws and Soft Tissues: Definition, Classification and Cells of Origin](#cyst_ch37_definition_and_classification_of_cysts) - *Cysts and Tumors*
+280. [Cyst Initiation, Enlargement Theories, Bone Resorption and Regression](#cyst_ch37_initiation_enlargement_bone_resorption_regression) - *Cysts and Tumors*
+281. [Primordial Cyst: Clinical, Radiographic and Histological Features, Recurrence and Bramley's Management](#cyst_ch37_primordial_cyst) - *Cysts and Tumors*
+282. [Dentigerous (Follicular) Cyst: Features, Radiographic Types, Treatment and Prognosis](#cyst_ch37_dentigerous_cyst) - *Cysts and Tumors*
+283. [Lateral Periodontal, Botryoid, Glandular Odontogenic and Gingival Cysts (Adult and Newborn)](#cyst_ch37_lateral_periodontal_botryoid_glandular_gingival_cysts) - *Cysts and Tumors*
+284. [Calcifying Odontogenic Cyst (Gorlin's Cyst): Classification, Ghost Cells and Treatment](#cyst_ch37_calcifying_odontogenic_gorlin_cyst) - *Cysts and Tumors*
+285. [Radicular Cyst, Residual Cyst, Paradental Cyst and Multiple Cysts](#cyst_ch37_radicular_residual_paradental_and_multiple_cysts) - *Cysts and Tumors*
+286. [Nonodontogenic Developmental Cysts: Median Mandibular, Median Palatal, Globulomaxillary, Nasopalatine, Nasolabial and Median Lingual](#cyst_ch37_fissural_nasopalatine_nasolabial_cysts) - *Cysts and Tumors*
+287. [Pseudocysts: Solitary (Traumatic) Bone Cyst and Stafne's Idiopathic Bone Cavity](#cyst_ch37_solitary_bone_cyst_and_stafne_cavity) - *Cysts and Tumors*
+288. [Aneurysmal Bone Cyst: Features, Histology and Treatment Options Including Embolization](#cyst_ch37_aneurysmal_bone_cyst) - *Cysts and Tumors*
+289. [Cysts of the Maxillary Antrum, Mucocele and Ranula](#cyst_ch37_antral_cysts_mucocele_and_ranula) - *Cysts and Tumors*
+290. [Developmental Soft Tissue Cysts: Dermoid, Epidermoid, Branchial, Thyroglossal, Cystic Hygroma, Parasitic and Heterotopic](#cyst_ch37_dermoid_branchial_thyroglossal_hygroma_parasitic) - *Cysts and Tumors*
+291. [Diagnosis of Cysts of the Jaws: Clinical Features, Vitality Tests, Radiography, Aspiration, Biopsy and Assessment](#cyst_ch37_diagnosis_aspiration_biopsy_assessment) - *Cysts and Tumors*
+292. [Marsupialization (Decompression): Principle, Indications, Partsch I, Partsch II (Waldron) and Opening into Nose or Antrum](#cyst_ch37_marsupialization_partsch_and_modifications) - *Cysts and Tumors*
+293. [Enucleation of Cysts: Packing, Primary Closure (Intraoral and Extraoral), Reconstruction, Complications and Follow Up](#cyst_ch37_enucleation_complications_follow_up) - *Cysts and Tumors*
+294. [Benign Jaw Tumors: Definitions and Classifications (Odontogenic and Nonodontogenic)](#cyst_ch38_definitions_classification) - *Cysts and Tumors*
+295. [Clinical Evaluation of a Jaw Lesion: History, Examination, Imaging and Biopsy](#cyst_ch38_evaluation_biopsy) - *Cysts and Tumors*
+296. [Principles of Surgical Management of Jaw Tumors, Resection Terminology and Enucleation](#cyst_ch38_surgical_principles_enucleation) - *Cysts and Tumors*
+297. [Marginal (En Bloc) Resection and Peripheral Osteotomy: Intraoral and Extraoral](#cyst_ch38_marginal_resection_peripheral_osteotomy) - *Cysts and Tumors*
+298. [Segmental Resection of the Mandible: Intraoral and Extraoral Approach, Disarticulation and Midline Resection](#cyst_ch38_segmental_resection_disarticulation) - *Cysts and Tumors*
+299. [Maxillectomy for Jaw Tumors: Weber-Fergusson Access, Bone Cuts, Obturator and Modifications](#cyst_ch38_maxillectomy) - *Cysts and Tumors*
+300. [Reconstruction after Jaw Resection: Need, Timing, Immediate and Delayed](#cyst_ch38_reconstruction_after_resection) - *Cysts and Tumors*
+301. [Ameloblastoma: Definition, Origin, Classification, Clinical and Radiological Features](#cyst_ch38_ameloblastoma_clinical_radiology) - *Cysts and Tumors*
+302. [Ameloblastoma: Histopathology and Variants](#cyst_ch38_ameloblastoma_histology_variants) - *Cysts and Tumors*
+303. [Ameloblastoma: Management, Margins, Maxillary Guidelines and Recurrence](#cyst_ch38_ameloblastoma_management) - *Cysts and Tumors*
+304. [Calcifying Epithelial Odontogenic (Pindborg), Squamous and Clear Cell Odontogenic Tumors](#cyst_ch38_ceot_squamous_clear_cell) - *Cysts and Tumors*
+305. [Ameloblastic Fibroma, Fibro-odontoma, Fibrodentinoma and Adenomatoid Odontogenic Tumor](#cyst_ch38_mixed_tumors_aot) - *Cysts and Tumors*
+306. [Odontoma: Compound and Complex Composite Odontoma](#cyst_ch38_odontoma) - *Cysts and Tumors*
+307. [Odontogenic Fibroma, Odontogenic Myxoma and Benign Cementoblastoma](#cyst_ch38_odontogenic_fibroma_myxoma_cementoblastoma) - *Cysts and Tumors*
+308. [Ossifying Fibroma and Juvenile Aggressive Ossifying Fibroma](#cyst_ch38_ossifying_fibroma) - *Cysts and Tumors*
+309. [Osteoma, Gardner Syndrome, Benign Osteoblastoma and Osteochondroma](#cyst_ch38_osteoma_osteoblastoma_osteochondroma) - *Cysts and Tumors*
+310. [Fibro-osseous Lesions and Fibrous Dysplasia of the Jaws](#cyst_ch38_fibrous_dysplasia) - *Cysts and Tumors*
+311. [Cemento-osseous Dysplasias: Periapical, Focal and Florid](#cyst_ch38_cemento_osseous_dysplasias) - *Cysts and Tumors*
+312. [Giant Cell Lesions of the Jaws: Cherubism and Central Giant Cell Granuloma](#cyst_ch38_cherubism_giant_cell_granuloma) - *Cysts and Tumors*
+313. [Keratocystic Odontogenic Tumor: History, Definition, Etiology, Clinical and Radiological Features](#cyst_ch38_kcot_features) - *Cysts and Tumors*
+314. [KCOT: Histopathology, Malignant Change, Recurrence, Genetics and Aspiration](#cyst_ch38_kcot_histology_recurrence) - *Cysts and Tumors*
+315. [KCOT: Treatment Modalities, Bramley's Plan, Carnoy's Solution and Recurrence Data](#cyst_ch38_kcot_treatment) - *Cysts and Tumors*
+316. [Basal Cell Nevus (Gorlin) Syndrome and Future Trends in KCOT](#cyst_ch38_basal_cell_nevus_syndrome) - *Cysts and Tumors*
+317. [Parotid Gland: Surgical Anatomy, Stensen's Duct and Facial Nerve Relations](#saliv_ch39_parotid_anatomy) - *Salivary Gland Disorders*
+318. [Submandibular, Sublingual and Minor Salivary Glands: Surgical Anatomy](#saliv_ch39_submandibular_sublingual_minor) - *Salivary Gland Disorders*
+319. [Salivary Physiology: Secretomotor Pathways, Composition and Functions of Saliva](#saliv_ch39_physiology_saliva) - *Salivary Gland Disorders*
+320. [Classification of Salivary Gland Diseases, Sialorrhea and Xerostomia](#saliv_ch39_classification_sialorrhea_xerostomia) - *Salivary Gland Disorders*
+321. [Sialolithiasis: Etiopathogenesis, Clinical Features, Investigations and Complications](#saliv_ch39_sialolithiasis) - *Salivary Gland Disorders*
+322. [Management of Sialolithiasis: Transoral Sialolithotomy, Lithotripsy and Sialoendoscopy](#saliv_ch39_stone_management) - *Salivary Gland Disorders*
+323. [Sialadenitis: Mumps, Acute Bacterial and Chronic Bacterial Infection](#saliv_ch39_sialadenitis_mumps_bacterial) - *Salivary Gland Disorders*
+324. [Mucocele and Ranula: Salivary Gland Cysts](#saliv_ch39_mucocele_ranula) - *Salivary Gland Disorders*
+325. [Salivary Gland Tumors: Distribution, Pleomorphic Adenoma and Warthin's Tumor](#saliv_ch39_benign_tumors) - *Salivary Gland Disorders*
+326. [Malignant Salivary Tumors and Necrotizing Sialometaplasia](#saliv_ch39_malignant_sialometaplasia) - *Salivary Gland Disorders*
+327. [Sialadenosis and Sjogren's Syndrome](#saliv_ch39_sialadenosis_sjogren) - *Salivary Gland Disorders*
+328. [Sialography: Indications, Contraindications, Technique and Interpretation](#saliv_ch39_sialography) - *Salivary Gland Disorders*
+329. [Salivary Imaging: Plain Films, Scintigraphy, CT, MRI and Ultrasound](#saliv_ch39_imaging_other) - *Salivary Gland Disorders*
+330. [Clinical Examination, Differential Diagnosis and Sialochemistry of Salivary Swellings](#saliv_ch39_examination_dd_sialochemistry) - *Salivary Gland Disorders*
+331. [Parotidectomy: Indications, Incisions, Facial Nerve Identification and Steps](#saliv_ch39_parotidectomy_facial_nerve) - *Salivary Gland Disorders*
+332. [Submandibular Gland Excision and Complications of Salivary Gland Surgery](#saliv_ch39_submandibular_excision_complications) - *Salivary Gland Disorders*
+333. [Orofacial Clefts: Definition, Incidence, Risk of Recurrence and Etiology](#cleft_ch40_incidence_etiology) - *Orofacial Clefts*
+334. [Embryology of the Face and Palate and the Theories of Cleft Formation](#cleft_ch40_embryology) - *Orofacial Clefts*
+335. [Classification of Cleft Lip and Palate, and Associated Syndromes](#cleft_ch40_classification_syndromes) - *Orofacial Clefts*
+336. [Problems of the Cleft Child: Deformity, Hearing, Teeth, Feeding and Speech](#cleft_ch40_problems_feeding_speech) - *Orofacial Clefts*
+337. [Management Protocol of the Cleft Patient: Team, Timing by Age and by Dentition](#cleft_ch40_management_protocol) - *Orofacial Clefts*
+338. [Presurgical Nasoalveolar Moulding (NAM)](#cleft_ch40_nam) - *Orofacial Clefts*
+339. [Alveolar Bone Grafting and Orthodontics in Cleft Lip and Palate](#cleft_ch40_alveolar_graft_orthodontics) - *Orofacial Clefts*
+340. [Unilateral Cleft Lip Repair: Millard's Rotation Advancement](#cleft_ch40_unilateral_lip_repair) - *Orofacial Clefts*
+341. [Bilateral Cleft Lip Repair and Columellar Lengthening](#cleft_ch40_bilateral_lip_repair) - *Orofacial Clefts*
+342. [Cleft Palate Repair: Functions of the Palate, Techniques and Postoperative Care](#cleft_ch40_palate_repair) - *Orofacial Clefts*
+343. [Maxillary Sinus: Anatomy, Blood and Nerve Supply, Growth, Physiology and Functions](#sinus_ch41_anatomy_physiology) - *Maxillary Sinus*
+344. [Applied Surgical Anatomy of the Maxillary Sinus](#sinus_ch41_applied_anatomy) - *Maxillary Sinus*
+345. [Clinical Examination and Radiology of the Maxillary Sinus](#sinus_ch41_examination_radiology) - *Maxillary Sinus*
+346. [Odontogenic Sinusitis: Etiology, Spread from Apical Abscess, Features and Management](#sinus_ch41_odontogenic_sinusitis) - *Maxillary Sinus*
+347. [Acute Maxillary Sinusitis: Signs, Symptoms, Investigations and Management](#sinus_ch41_acute_sinusitis) - *Maxillary Sinus*
+348. [Chronic Maxillary Sinusitis and Surgical Drainage of the Antrum](#sinus_ch41_chronic_sinusitis) - *Maxillary Sinus*
+349. [Oroantral Communication and Fistula: Definition and Etiology](#sinus_ch41_oaf_definition_etiology) - *Maxillary Sinus*
+350. [Oroantral Communication and Fistula: Symptoms, Signs, Confirmation and Sequelae](#sinus_ch41_oaf_clinical_features) - *Maxillary Sinus*
+351. [Management of Oroantral Communication and Fistula: Timing, Supportive and Temporary Measures](#sinus_ch41_oaf_management) - *Maxillary Sinus*
+352. [Buccal Advancement Flap (Rehrmann) and Intranasal Antrostomy](#sinus_ch41_buccal_flap) - *Maxillary Sinus*
+353. [Palatal Rotation Advancement Flap (Ashley) and Combined Flaps](#sinus_ch41_palatal_flap) - *Maxillary Sinus*
+354. [Caldwell-Luc Operation: Indications, Technique and Aftercare](#sinus_ch41_caldwell_luc) - *Maxillary Sinus*
+355. [Functional Endoscopic Sinus Surgery: History, Indications, Anand and Panje Types and Technique](#sinus_ch41_fess) - *Maxillary Sinus*
+356. [Etiology, Classification and Pathways of Odontogenic Infection: Abscess versus Cellulitis, Acute and Chronic Forms](#inf_ch42_etiology_classification_pathways_abscess_cellulitis) - *Orofacial Infections*
+357. [Microbiology of Odontogenic Infections and Antibiotic Therapy: Indications, Selection and Choice of Drug](#inf_ch42_microbiology_and_antibiotic_therapy_of_odontogenic_infection) - *Orofacial Infections*
+358. [Spread of Orofacial Infection: Routes, Lymph Nodes, Factors, Barriers and Anatomical Considerations](#inf_ch42_spread_of_orofacial_infection_lymph_nodes_barriers) - *Orofacial Infections*
+359. [Evaluation of the Patient with Orofacial Infection: History, Examination, Clinical Features and Imaging](#inf_ch42_evaluation_of_patient_with_orofacial_infection_imaging) - *Orofacial Infections*
+360. [Principles of Management of Acute Extensive Orofacial Infection: Airway, Admission, Drainage, Hilton's Method and Supportive Care](#inf_ch42_principles_of_management_incision_drainage_hiltons_method) - *Orofacial Infections*
+361. [Fascial Spaces of the Head and Neck: Organization of Cervical Fascia, Grodinsky and Holyoke Spaces and Classification of Spaces](#inf_ch42_fascial_spaces_cervical_fascia_classification) - *Orofacial Infections*
+362. [Primary Maxillary Spaces: Upper Lip, Canine Fossa, Palatal, Buccal and Infratemporal Space Infections](#inf_ch42_primary_maxillary_spaces_lip_canine_palatal_buccal_infratemporal) - *Orofacial Infections*
+363. [Primary Mandibular Spaces: Submental, Submandibular and Sublingual Space Infections](#inf_ch42_primary_mandibular_spaces_submental_submandibular_sublingual) - *Orofacial Infections*
+364. [Secondary Fascial Spaces: Temporal, Parotid, Masticatory and Submasseteric Space Infections](#inf_ch42_secondary_spaces_temporal_parotid_masticatory_submasseteric) - *Orofacial Infections*
+365. [Pterygomandibular, Lateral Pharyngeal, Retropharyngeal and Peritonsillar Spaces: Anatomy, Features and Drainage](#inf_ch42_pterygomandibular_lateral_pharyngeal_retropharyngeal_peritonsillar) - *Orofacial Infections*
+366. [Pericoronitis and Pericoronal Abscess: Definition, Etiology, Clinical Features and Spread](#inf_ch42_pericoronitis_pericoronal_abscess) - *Orofacial Infections*
+367. [Ludwig's Angina: Definition, Etiology, Pathology, Microbiology, Clinical Features, Spread and Fate](#inf_ch42_ludwigs_angina_definition_etiology_microbiology_clinical_features) - *Orofacial Infections*
+368. [Ludwig's Angina: Principles of Treatment, Airway Maintenance, Surgical Decompression, Antibiotics and Protocol](#inf_ch42_ludwigs_angina_principles_of_treatment_airway_drainage_antibiotics) - *Orofacial Infections*
+369. [Life-Threatening Complications: Carotid Sheath, Brain Abscess, Meningitis, Mediastinitis and Cavernous Sinus Thrombophlebitis](#inf_ch42_complications_carotid_sheath_brain_abscess_meningitis_mediastinitis_cavernous_sinus) - *Orofacial Infections*
+370. [Osteomyelitis of the Jaws: Definition, Predisposing Factors, Etiology, Pathogenesis, Blood Supply and Microbiology](#inf_ch43_osteomyelitis_definition_predisposing_pathogenesis_microbiology) - *Orofacial Infections*
+371. [Classification and Staging of Osteomyelitis: Hudson, Vibhagool and Cierny Systems](#inf_ch43_classification_and_staging_of_osteomyelitis) - *Orofacial Infections*
+372. [Acute Pyogenic Osteomyelitis: Microbiology, Etiology and Clinical Features](#inf_ch43_acute_pyogenic_osteomyelitis_etiology_clinical_features) - *Orofacial Infections*
+373. [Chronic Osteomyelitis: Clinical Features, Radiographic Findings and Imaging (CT, Radioisotope, PET)](#inf_ch43_chronic_osteomyelitis_radiographic_findings_and_imaging) - *Orofacial Infections*
+374. [Management of Osteomyelitis: Principles, Conservative Treatment, Antibiotic Regimens and Complications](#inf_ch43_diagnosis_conservative_management_antibiotic_regimens_complications) - *Orofacial Infections*
+375. [Hyperbaric Oxygen Therapy in Osteomyelitis and Osteoradionecrosis: Principle, Protocols, Contraindications and Complications](#inf_ch43_hyperbaric_oxygen_therapy_in_osteomyelitis_and_orn) - *Orofacial Infections*
+376. [Surgical Management of Osteomyelitis: Drainage, Debridement, Decortication, Sequestrectomy, Saucerization, Resection and Reconstruction](#inf_ch43_surgical_management_decortication_sequestrectomy_saucerization_resection) - *Orofacial Infections*
+377. [Infantile Osteomyelitis, Garre's Sclerosing Osteomyelitis and Chronic Sclerosing Osteomyelitis](#inf_ch43_infantile_garres_and_chronic_sclerosing_osteomyelitis) - *Orofacial Infections*
+378. [Actinomycotic Osteomyelitis of the Jaws: Definition, Types, Pathogenesis, Clinical Features, Diagnosis and Management](#inf_ch43_actinomycotic_osteomyelitis_of_the_jaws) - *Orofacial Infections*
+379. [Tuberculous Osteomyelitis of the Jaw Bones: Etiopathogenesis, Clinical Presentation and the Ten-Point Protocol](#inf_ch43_tuberculous_osteomyelitis_of_the_jaw_bones) - *Orofacial Infections*
+380. [Osteoradionecrosis of the Facial Bones: Radiation Effects, Definition, Incidence, Etiopathology, Clinical and Radiological Features](#inf_ch43_osteoradionecrosis_radiation_effects_definition_etiopathology_clinical_features) - *Orofacial Infections*
+381. [Osteoradionecrosis: Treatment, Marx Staging Protocol (Flowchart 43.1) and Prevention (Pre- and Postirradiation Dental Care)](#inf_ch43_osteoradionecrosis_treatment_staging_algorithm_and_prevention) - *Orofacial Infections*
+382. [Trigeminal Neuralgia: Definition, History, Etiology and Pathogenesis](#neuro_ch44_etiology) - *Facial Neuropathology*
+383. [Trigeminal Neuralgia: General and Clinical Characteristics](#neuro_ch44_clinical) - *Facial Neuropathology*
+384. [Diagnosis of Trigeminal Neuralgia: Criteria, Algorithm and Diagnostic Blocks](#neuro_ch44_diagnosis) - *Facial Neuropathology*
+385. [Medical Management of Trigeminal Neuralgia](#neuro_ch44_medical) - *Facial Neuropathology*
+386. [Surgical Treatment of Trigeminal Neuralgia: Peripheral Injections, Neurectomy, Cryotherapy and Radiofrequency](#neuro_ch44_peripheral) - *Facial Neuropathology*
+387. [Gasserian Ganglion Procedures: Hartel's Points, Glycerol, Radiofrequency and Balloon Compression](#neuro_ch44_gasserian) - *Facial Neuropathology*
+388. [Intracranial Procedures: Microvascular Decompression, Root Section, Tractotomy and Gamma Knife](#neuro_ch44_intracranial) - *Facial Neuropathology*
+389. [Sensory Disturbances: Terminology, Etiology and Incidence of Trigeminal Nerve Injury](#neuro_ch45_terminology) - *Facial Neuropathology*
+390. [Classification of Nerve Injuries: Seddon and Sunderland](#neuro_ch45_classification) - *Facial Neuropathology*
+391. [Neuritis, Neuropathic Events and Traumatic Neuromas](#neuro_ch45_neuroma) - *Facial Neuropathology*
+392. [Evaluation of Trigeminal Nerve Injury and Clinical Neurosensory Testing](#neuro_ch45_evaluation) - *Facial Neuropathology*
+393. [Management of Nerve Injuries: Microneurosurgery, Grafts and Nerve Guidance](#neuro_ch45_management) - *Facial Neuropathology*
+394. [Facial Nerve: Roots, Course, Branches and Ganglia](#neuro_ch46_anatomy) - *Facial Neuropathology*
+395. [Facial Paralysis: Upper and Lower Motor Neuron Types, Signs and Associated Syndromes](#neuro_ch46_palsy_types) - *Facial Neuropathology*
+396. [Etiology of Facial Paralysis, Iatrogenic Injury and Local Anesthetic Palsy](#neuro_ch46_etiology) - *Facial Neuropathology*
+397. [Evaluation of Facial Nerve Function, House-Brackmann Grading and Prognosis](#neuro_ch46_evaluation) - *Facial Neuropathology*
+398. [Surgical Treatment of Facial Nerve Injury: Repair, Grafting, Reanimation and Masking](#neuro_ch46_surgery) - *Facial Neuropathology*
+399. [Bell's Palsy and Ramsay-Hunt Syndrome](#neuro_ch46_bells) - *Facial Neuropathology*
+400. [Premalignant Lesions and Conditions: Definitions, WHO Classification and Risk](#onc_ch47_classification) - *Premalignancy and Oral Cancer*
+401. [Leukoplakia: Definition, Etiology, Clinical Types and Histopathology](#onc_ch47_leukoplakia) - *Premalignancy and Oral Cancer*
+402. [Management of Leukoplakia: Medical Therapy and Surgical Removal](#onc_ch47_leukoplakia_mx) - *Premalignancy and Oral Cancer*
+403. [Erythroplakia](#onc_ch47_erythroplakia) - *Premalignancy and Oral Cancer*
+404. [Oral Submucous Fibrosis: Etiopathogenesis and Clinical Features](#onc_ch47_osmf) - *Premalignancy and Oral Cancer*
+405. [Oral Submucous Fibrosis: Clinical and Histological Classifications](#onc_ch47_osmf_staging) - *Premalignancy and Oral Cancer*
+406. [Management of Oral Submucous Fibrosis](#onc_ch47_osmf_management) - *Premalignancy and Oral Cancer*
+407. [Oral Lichen Planus, Grinspan's Syndrome and Lichenoid Reaction](#onc_ch47_lichen_planus) - *Premalignancy and Oral Cancer*
+408. [Oral Cancer: Incidence, Anatomical Subsites and Etiology](#onc_ch48_etiology) - *Premalignancy and Oral Cancer*
+409. [Oral Cancer: Routes of Spread, Clinical Features and Biopsy](#onc_ch48_spread) - *Premalignancy and Oral Cancer*
+410. [Imaging, FNAC and TNM Staging of Oral Cancer](#onc_ch48_staging) - *Premalignancy and Oral Cancer*
+411. [Management of Oral Cancer: Principles, Early Stage, Radiotherapy and Brachytherapy](#onc_ch48_early) - *Premalignancy and Oral Cancer*
+412. [Surgical Resection: Margins, Approaches, Mandibulectomy and Composite Resection](#onc_ch48_resection) - *Premalignancy and Oral Cancer*
+413. [Reconstruction After Oral Cancer Surgery](#onc_ch48_reconstruction) - *Premalignancy and Oral Cancer*
+414. [Neck Lymph Nodes: Examination, Levels and Management](#onc_ch48_neck) - *Premalignancy and Oral Cancer*
+415. [Neck Dissection: Classification and Skin Incisions](#onc_ch48_neck_dissection) - *Premalignancy and Oral Cancer*
+416. [Adjuvant Therapy, Survival and the Role of the Dental Practitioner](#onc_ch48_adjuvant) - *Premalignancy and Oral Cancer*
+417. [Dental Implants: History, Definitions and Osseointegration](#impl_ch49_osseointegration) - *Implants*
+418. [Implant Rationale and Classification by Placement and Bone Volume](#impl_ch49_classification) - *Implants*
+419. [Bone Density, Prosthetic Options and Loading Protocols](#impl_ch49_density) - *Implants*
+420. [Implant Materials and Titanium Surfaces](#impl_ch49_materials) - *Implants*
+421. [Advantages of Implants and Parts of an Implant System](#impl_ch49_parts) - *Implants*
+422. [Patient Selection, Contraindications and Clinical Examination](#impl_ch49_selection) - *Implants*
+423. [Radiographic Assessment and Treatment Sequence in Implant Dentistry](#impl_ch49_imaging) - *Implants*
+424. [Armamentarium, Surgical Principles, Thermal Injury and Primary Stability](#impl_ch49_principles) - *Implants*
+425. [Surgical Guides, Preoperative Care, Anesthesia, Incisions and Flap Designs](#impl_ch49_flaps) - *Implants*
+426. [Drilling, Insertion, Postoperative Care, Second Stage and Impressions](#impl_ch49_placement) - *Implants*
+427. [Surgical Complications of Implant Therapy](#impl_ch49_complications) - *Implants*
+428. [Peri-implantitis, Explantation, Prosthetic Complications and Maintenance](#impl_ch49_periimplantitis) - *Implants*
+429. [Hemorrhage: Definition, Types and Steps of Hemostasis](#emerg_ch50_types_hemostasis) - *Medical Emergencies*
+430. [Coagulation Factors and the Coagulation Cascade](#emerg_ch50_coagulation) - *Medical Emergencies*
+431. [Evaluation of the Bleeding Patient and Screening Tests (BT, Platelets, PT, PTT)](#emerg_ch50_evaluation) - *Medical Emergencies*
+432. [Local Hemostasis: Mechanical and Thermal Methods](#emerg_ch50_local_mechanical) - *Medical Emergencies*
+433. [Chemical Local Hemostatics and Systemic Agents (Blood Products)](#emerg_ch50_agents) - *Medical Emergencies*
+434. [Control of Hemorrhage from Major Arteries and Arterial Ligation](#emerg_ch50_arteries) - *Medical Emergencies*
+435. [Hemophilia A and B: Severity, Factor Replacement and Dental Management](#emerg_ch50_hemophilia) - *Medical Emergencies*
+436. [Von Willebrand Disease and Acquired Coagulation Disorders (Vitamin K, Liver)](#emerg_ch50_vwd_acquired) - *Medical Emergencies*
+437. [Management of the Patient on Oral Anticoagulants and Antiplatelet Drugs; INR](#emerg_ch50_anticoagulants) - *Medical Emergencies*
+438. [Shock: Definition, Classification, Hypovolemic Shock and Its Management](#emerg_ch50_shock) - *Medical Emergencies*
+439. [Cardiogenic, Septic and Neurogenic Shock (Vasovagal Syncope)](#emerg_ch50_shock_other) - *Medical Emergencies*
+440. [Medical Emergencies in the Dental Clinic: Definition, Patient at Risk and Preparedness](#emerg_ch51_preparedness) - *Medical Emergencies*
+441. [Emergency Drug Kit: Essential and Optional Drugs with Doses](#emerg_ch51_drug_kit) - *Medical Emergencies*
+442. [Emergency Instruments and Equipment: AED, Oxygen, Airway Devices and Monitors](#emerg_ch51_equipment) - *Medical Emergencies*
+443. [Emergency Drugs I: Adrenaline, Oxygen, Diazepam, Salbutamol, Saline, Atropine, Antihistamine, Nitroglycerin, Hydrocortisone](#emerg_ch51_drugs_first) - *Medical Emergencies*
+444. [Emergency Drugs II: Dextrose, Esmolol, Ephedrine, Glucagon, Naloxone, Flumazenil, Aspirin, Ammonia](#emerg_ch51_drugs_second) - *Medical Emergencies*
+445. [Basic Life Support and the Automatic External Defibrillator in the Dental Clinic](#emerg_ch51_bls) - *Medical Emergencies*
+446. [Vasovagal Syncope and Hyperventilation](#emerg_ch51_syncope) - *Medical Emergencies*
+447. [Asthma and Bronchospasm; Allergic Reaction and Anaphylaxis](#emerg_ch51_asthma_anaphylaxis) - *Medical Emergencies*
+448. [Hypoglycemia and Hyperglycemia in the Dental Clinic](#emerg_ch51_glycemic) - *Medical Emergencies*
+449. [Angina Pectoris and Acute Myocardial Infarction](#emerg_ch51_chest_pain) - *Medical Emergencies*
+450. [Seizures and Drug Overdose Reactions (Lidocaine, Opioid, Benzodiazepine)](#emerg_ch51_seizure_overdose) - *Medical Emergencies*
+451. [Choking, Foreign Body Aspiration and Cricothyrotomy](#emerg_ch51_foreign_body) - *Medical Emergencies*
+452. [Hypotension and Hypertension in the Dental Chair](#emerg_ch51_bp) - *Medical Emergencies*
+453. [Cerebrovascular Accident and Transient Ischemic Attack](#emerg_ch51_stroke) - *Medical Emergencies*
+454. [Cardiac Arrest and CPR: Definition, Pathophysiology, Causes and Diagnosis](#emerg_ch52_arrest) - *Medical Emergencies*
+455. [Basic Life Support: Airway Management and Foreign Body Obstruction](#emerg_ch52_airway) - *Medical Emergencies*
+456. [Basic Life Support: Breathing and Expired Air Resuscitation](#emerg_ch52_breathing) - *Medical Emergencies*
+457. [Basic Life Support: Circulation Check and External Cardiac Compression](#emerg_ch52_compression) - *Medical Emergencies*
+458. [Advanced Cardiac Life Support: Surveys and Drug Therapy](#emerg_ch52_acls) - *Medical Emergencies*
+459. [Other CPR Drugs, Post-Arrest Complications and Outcome of Resuscitation](#emerg_ch52_outcome) - *Medical Emergencies*
+460. [Advances in Imaging: Digital Radiography, CT, MRI, PET and PET/CT](#adv_ch53_imaging) - *Recent Advances*
+461. [3D Surface Imaging, Rapid Prototyping, Stereolithography, Surgical Guides and Custom Implants](#adv_ch53_models_guides) - *Recent Advances*
+462. [Intraoperative Navigation and Robotic Surgery](#adv_ch53_navigation_robotics) - *Recent Advances*
+463. [Minimally Invasive Surgery and Endoscopy in the Maxillofacial Region](#adv_ch53_endoscopy) - *Recent Advances*
+464. [Tissue Engineering and Regeneration: BMP, Stem Cells and Scaffolds](#adv_ch53_tissue_engineering) - *Recent Advances*
+465. [Advances in Local Anesthesia: Articaine, Phentolamine Reversal and Delivery Devices](#adv_ch53_local_anesthesia) - *Recent Advances*
+466. [Advances in TMJ Surgery: Arthroscopy, One Point Arthroscopy and Buccal Pad of Fat](#adv_ch53_tmj) - *Recent Advances*
+467. [Trauma Advances I: IMF Screws, Rapid IMF, Resorbable Plates and SonicWeld](#adv_ch53_fixation_resorbable) - *Recent Advances*
+468. [Trauma Advances II: Self-drilling Screws, Locking, 3D and Condylar Plates, Porous Polyethylene](#adv_ch53_fixation_plates) - *Recent Advances*
+469. [Advances in Topical Hemostatic Agents and Tissue Sealants](#adv_ch53_hemostats) - *Recent Advances*
+470. [Atraumatic Extraction: Luxators, Periotomes, Piezotome, Easy X-TRAC and Physics Forceps](#adv_ch53_atraumatic) - *Recent Advances*
+471. [Ultrasonic and Plasma Tissue Dissection; Hydrogen Peroxide Gas Plasma Sterilization](#adv_ch53_dissection_sterilization) - *Recent Advances*
+472. [Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications](#chap_rapid_revision_cheat_sheet) - *Rapid Revision & Cheat Sheet*
 
 ---
 
@@ -30777,6 +30790,1596 @@ Draw in exam: a maxillary cast with base line, vertical reference lines at molar
 - Material and thickness of splint? (Answer: Acrylic, 2 to 3 mm)
 - Occlusion used for mounting? (Answer: Class I canine and molar)
 - What must tracing and model measurements do? (Answer: Coincide)
+
+
+---
+
+<a id='orthog_ch27_history'></a>
+## Orthognathic Surgery: Indications, History and Biological Basis
+**Category:** Orthognathic Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- Simple splitting of bone is osteotomy; removal of part of the bone is ostectomy (OMS Reference, p449).
+- Hullihen did the first anterior mandibular osteotomy in 1849; Blair the St Louis operation in 1897 (p449).
+- Obwegeser published the intraoral sagittal split in 1955 (p449).
+- Bell (1969-1975, rhesus monkeys): one intact soft tissue pedicle maintains the blood supply of the segment (p450).
+
+> [!TIP]
+> **Clinical Pearl:** Keep at least one soft tissue pedicle on every segment: it is the whole biological licence for the operation.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss the historical development and biological basis of orthognathic surgery.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Biological basis of osteotomies (Bell's studies).
+2. **[Predicted]** History of orthognathic surgery.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Differentiate osteotomy and ostectomy.
+2. **[Predicted]** What is the St Louis operation?
+3. **[Predicted]** Who introduced miniplate fixation in orthognathic surgery?
+
+
+#### 2. Definition and Indications
+
+(`OMS Reference` [p449])
+
+"Orthognathic surgery is the surgical procedure carried out to to correct the dentofacial deformities, which are not amenable to orthodontic treatment." (the doubled "to" is in the source)
+
+It is used to improve or correct:
+
+1. Gross jaw bone discrepancies in the anteroposterior, vertical or transverse plane.
+2. Facial skeletal discrepancies associated with documented sleep apnea, airway defects and soft tissue discrepancies.
+3. Facial skeletal discrepancies associated with documented temporomandibular joint pathology.
+
+
+#### 3. Osteotomy and Ostectomy
+
+(`OMS Reference` [p449-p450])
+
+- "Simple splitting of the bone is known as osteotomy and removal of part of the bone is known as ostectomy."
+- In orthognathic surgery the jaw bones are intentionally sectioned at various sites and repositioned at the desired position.
+
+
+#### 4. History
+
+(`OMS Reference` [p449], with Table 27.1)
+
+- **1849, Hullihen** (USA): first anterior mandibular osteotomy, for facial distortion from severe burns.
+- The early work was in **St. Louis**, by the orthodontist **Edward Angle** and the surgeon **Blair**.
+- **1897, Blair:** osteotomy of the mandibular body, the "**St Louis operation**"; 1907, first to describe several operative techniques. He was the first surgeon to realize the value of orthodontist and surgeon cooperation: "Treating the skeletal deformities is really surgical work, but the earlier a competent, congenial orthodontist is associated with the case, the better it will be for both the surgeon and the patient."
+- **1955, Trauner** (Vienna): inverted L osteotomy of the ramus for prognathism; he trained Kole and **Hugo Obwegeser**, who gave the decisive boost to orthognathic surgery.
+
+| Year | Author | Contribution |
+|---|---|---|
+| 1921 | Cohn-Stock | Anterior maxillary osteotomies (two stage) |
+| 1935 | Wassmund | One stage anterior maxillary osteotomy |
+| 1952 | Converse | Step osteotomy of mandibular body for prognathism |
+| 1954 | Caldwell-Letterman | Vertical subsigmoid osteotomy of ramus |
+| 1955 | Schuchardt | Posterior maxillary osteotomy |
+| 1955 | Obwegeser | Intraoral sagittal split of the mandible |
+| 1958 | Dal Pont | Modified intraoral sagittal split |
+| 1959 | Kole | First bimaxillary surgery for bimaxillary protrusion; open bite closure and genioplasty |
+| 1968 | Hunsuck | Further modified sagittal split |
+| 1969 | Obwegeser | Large series of Le Fort I osteotomies |
+| 1970 | Obwegeser | Two-jaw surgery |
+| 1974 | Spiessel | First rigid fixation in orthognathic surgery |
+| 1979 | Luhr | Miniplate fixation |
+
+**Source note (extra):** the text elsewhere gives 1959 for Schuchardt (p473), 1957 for Obwegeser and Trauner's sagittal split and 1961 for Dal Pont's change (p465).
+
+
+#### 5. Biological Basis
+
+(`OMS Reference` [p450])
+
+- Maxillary osteotomies became popular after **Bell's** studies on **rhesus monkeys, 1969 to 1975**, on revascularization and bone healing.
+- The blood supply of the osteotomized segment is maintained adequately if **at least one soft tissue pedicle** is preserved intact.
+- As long as the maxilla is pedicled to the **palatal mucosa and the labial gingiva and mucosa**, downfracture with complete mobilization keeps an adequate blood supply.
+- Vessels of the anterior maxilla shown (Fig. 27.1): labial artery, apical vessels, intra-alveolar vessels, palatal plexus, periodontal plexus, gingival plexus, pulp vessels, with anastomoses.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a maxilla and mandible with their soft tissue pedicles and the anastomosing labial, palatal, periodontal and gingival plexuses. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Osteotomy versus ostectomy
+
+| Feature | Osteotomy | Ostectomy |
+| --- | --- | --- |
+| Meaning | Splitting bone | Removing part of bone |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a maxilla and mandible with their soft tissue pedicles and the anastomosing labial, palatal, periodontal and gingival plexuses.
+
+
+### High-Yield Viva Voce Pearls
+- Define osteotomy. (Answer: Simple splitting of the bone)
+- Define ostectomy. (Answer: Removal of part of the bone)
+- Who did the first anterior mandibular osteotomy? (Answer: Hullihen, 1849)
+- What is the St Louis operation? (Answer: Blair's osteotomy of the mandibular body, 1897)
+- Who described inverted L osteotomy in 1955? (Answer: Trauner)
+- Who published the intraoral sagittal split? (Answer: Obwegeser, 1955)
+- Who first did bimaxillary surgery for protrusion? (Answer: Kole, 1959)
+- Who introduced two-jaw surgery? (Answer: Obwegeser, 1970)
+- Who first applied rigid fixation? (Answer: Spiessel, 1974)
+- Who introduced miniplates? (Answer: Luhr, 1979)
+- Whose animal studies gave the biological basis? (Answer: Bell, on rhesus monkeys)
+- Minimum needed to keep a segment alive? (Answer: At least one intact soft tissue pedicle)
+- Which pedicles keep a downfractured maxilla alive? (Answer: Palatal mucosa and labial gingiva and mucosa)
+
+
+---
+
+<a id='orthog_ch27_protocol'></a>
+## Protocol, Classification of Procedures and Soft Tissue Incisions
+**Category:** Orthognathic Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- Subapical cuts stay at least 4-5 mm away from tooth apices (OMS Reference, p450).
+- Cut under constant normal saline irrigation and aim for class I canine and molar occlusion (p450).
+- Body osteotomies and genioplasty use an intraoral degloving incision (p450).
+- Extraoral ramus approaches: submandibular Risdon's or postramal Hind's incision (p451).
+
+> [!TIP]
+> **Clinical Pearl:** Plan the incision for the blood supply first and the access second.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Classify orthognathic osteotomy procedures and describe the protocol and incisions.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Principles of osteotomy.
+2. **[Predicted]** Soft tissue incisions for orthognathic surgery.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Safe distance from apices?
+2. **[Predicted]** Incision for an intraoral ramus osteotomy?
+3. **[Predicted]** Which extraoral incision is more cosmetic?
+
+
+#### 2. Protocol for Osteotomies
+
+(`OMS Reference` [p450])
+
+1. Design the soft tissue incision to keep adequate collateral blood supply to the segment and avoid vital structures.
+2. Provide optimum exposure.
+3. Minimum or judicious periosteal stripping.
+4. Gentle soft tissue handling.
+5. Cut without damaging the neurovascular bundle; determine the exact bone cutting by **mock surgery** and prepare an **occlusal guide splint**.
+6. Cut under **constant irrigation with normal saline**.
+7. Plan interdental cuts without damaging the periodontium of adjoining teeth.
+8. Keep subapical cuts at least **4 to 5 mm** from the apices.
+9. Remove all bony interferences while approximating.
+10. Approximate with broad bony contact and **stable fixation**.
+11. Approximate ideally in **class I canine and molar** occlusion.
+12. Adequate soft tissue cover to prevent dehiscence.
+13. Proper follow up.
+
+
+#### 3. Classification (Table 27.2)
+
+(`OMS Reference` [p451])
+
+**1. Mandibular body osteotomies**
+
+- I. Intraoral body osteotomies: anterior body, posterior body, midsymphysis.
+- II. Segmental subapical: anterior, posterior, total.
+- III. Genioplasties (horizontal osteotomy of chin): augmentation, reduction, straightening, lengthening.
+
+**2. Mandibular ramus osteotomies**
+
+- I. Subcondylar ramus osteotomy: extraoral subsigmoid, intraoral subsigmoid, arching ramus osteotomy (extraoral).
+- II. Intraoral modified sagittal split osteotomy.
+
+**3. Maxillary osteotomies (intraoral)**
+
+- I. Segmental: single tooth dento-osseous, interdental, anterior maxillary, posterior maxillary.
+- II. Total (Le Fort I): superior repositioning; superior repositioning leaving nasal floor intact (horseshoe); advancement (with expansion or narrowing); inferior repositioning; levelling.
+
+
+#### 4. Soft Tissue Incisions
+
+(`OMS Reference` [p450-p452])
+
+| Procedure | Incision |
+|---|---|
+| All body osteotomies including genioplasty | Intraoral "degloving" vestibular incision, extent by site |
+| Intraoral ramus osteotomy | Like that for an impacted lower third molar |
+| Extraoral ramus osteotomy | Submandibular **Risdon's** or postramal **Hind's** (Irby's), the latter more cosmetic |
+| Anterior maxillary | Three small horizontal vestibular incisions: canine to second premolar each side and one midline over the anterior nasal spine; tunnel to pyriform aperture and premolar sites; palatal pedicle intact |
+| Interdental | The same type |
+| Posterior maxillary | Buccal vestibular incision from first molar to tuberosity |
+| Total maxillary | Complete vestibular incision from first molar to first molar, or three small ones (midline, and second premolar towards third molar each side) with tunnelling; palatal pedicle intact |
+
+In the three incision anterior maxillary approach the horizontal central incision is sutured vertically to lengthen the lip and prevent scar contraction.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a chart of the three groups of osteotomy (mandibular body, ramus, maxilla) with their procedures. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Intraoral versus extraoral ramus access
+
+| Feature | Intraoral | Extraoral |
+| --- | --- | --- |
+| Incision | Third molar type | Risdon's or Hind's |
+| Scar | None | External |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a chart of the three groups of osteotomy (mandibular body, ramus, maxilla) with their procedures.
+
+
+### High-Yield Viva Voce Pearls
+- Irrigant during cuts? (Answer: Normal saline)
+- Safe distance of subapical cuts from apices? (Answer: At least 4 to 5 mm)
+- Ideal occlusion at approximation? (Answer: Class I canine and molar)
+- How much periosteal stripping? (Answer: Minimum or judicious)
+- What prevents wound dehiscence? (Answer: Adequate soft tissue coverage)
+- Incision for genioplasty? (Answer: Degloving vestibular incision)
+- Incision for intraoral ramus osteotomy? (Answer: Like impacted lower third molar incision)
+- Submandibular ramus incision is named? (Answer: Risdon's)
+- Postramal incision is named? (Answer: Hind's (Irby's))
+- Posterior maxillary access? (Answer: Buccal vestibule, first molar to tuberosity)
+- Which pedicle stays intact in total maxillary surgery? (Answer: Palatal)
+- Why suture the midline vertically? (Answer: Lip lengthening and less scar contraction)
+
+
+---
+
+<a id='orthog_ch27_body'></a>
+## Mandibular Body Osteotomies: Anterior, Posterior and Midsymphysis
+**Category:** Orthognathic Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 12 min read
+
+### High-Yield Key Points
+- Anterior to the mental foramen is an anterior body osteotomy; posterior to it is a posterior body osteotomy (OMS Reference, p452).
+- Anterior body osteotomy uses a first or second premolar extraction site (p453).
+- Posterior body osteotomy: preserving the neurovascular bundle is of utmost importance (p453).
+- Midsymphysis osteotomy widens or narrows the anterior arch (p452, p454).
+
+> [!TIP]
+> **Clinical Pearl:** A step cut instead of a straight vertical one spares the mental nerve and gives better bone contact.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the mandibular body osteotomies with indications and technique.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Anterior body osteotomy.
+2. **[Predicted]** Posterior body osteotomy.
+3. **[Predicted]** Midsymphysis osteotomy.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Where may body osteotomies be placed?
+2. **[Predicted]** Which teeth are removed in anterior body osteotomy?
+3. **[Predicted]** How is the superior margin fixed?
+
+
+#### 2. Sites and Definitions
+
+(`OMS Reference` [p452])
+
+Body osteotomies can be done between adjacent teeth, through a pre-existing edentulous space or through extraction sites.
+
+- Anterior to the mental foramen: **anterior body osteotomy**.
+- Posterior to the mental foramen: **posterior body osteotomy**.
+- **Midsymphysis osteotomy** widens or narrows the anterior arch width.
+- Posterior body osteotomy corrects the level of the posterior segment, posterior cross bite or lingual inclination.
+
+
+#### 3. Anterior Body Osteotomy: Indications
+
+(`OMS Reference` [p452-p453])
+
+- Mandibular prognathism with functional posterior occlusion.
+- Class III malocclusion with or without anterior open bite where the posterior cross bite is dental (correctable by orthodontics).
+- Removal of **first or second premolars** is needed to correct the anterior cross bite.
+
+
+#### 4. Anterior Body Osteotomy: Technique
+
+(`OMS Reference` [p453])
+
+1. Two small vestibular incisions bilaterally in the first and second premolar region, leaving attached gingiva intact.
+2. Mucoperiosteal tunnelling up to the alveolar crest and down to the inferior border at the extraction area; protect the **mental nerve**.
+3. Periosteal elevator lingually through the socket to protect lingual tissue.
+4. Modified retractor at the inferior border at the proposed cut.
+5. Start the vertical cut in the socket at the alveolar margin through both cortices towards the inferior border. Use the whole socket; make cuts **parallel or slightly convergent buccal to lingual**.
+6. Do not remove excess crestal bone (periodontal defects). Repeat on the other side.
+7. Try the occlusal splint and modify cuts if there are interferences.
+8. Fix: **figure of eight wires** around the necks of canine and premolar above, **miniplate or intraosseous wiring** below.
+9. Close in a single layer.
+
+The straight cut can be changed to a **step osteotomy** to avoid the mental nerve and improve bony contact.
+
+
+#### 5. Posterior Body Osteotomy
+
+(`OMS Reference` [p453-p454])
+
+Not commonly used. Uses: (1) missing posterior teeth, (2) selected class III cases, (3) correction of cross bite.
+
+1. Vestibular incision from one tooth anterior to one tooth distal to the site; may extend up the external oblique ridge for relaxation.
+2. Channel retractor at the inferior border.
+3. Start the cut **above** the neurovascular bundle through both cortices.
+4. At the level of the bundle make a window in the **external cortex only** to expose it.
+5. Pull the bundle buccally with a nerve hook and complete the lingual cut.
+6. Retract the bundle gently upwards and complete the inferior border cut through and through.
+7. Repeat on the other side; approximate without damaging the bundle; fit the splint; fix with intraosseous wiring or plate at the inferior border.
+
+
+#### 6. Midsymphysis Osteotomy
+
+(`OMS Reference` [p454])
+
+- If combined with anterior or posterior body osteotomy, plan a complete vestibular incision.
+- Cut between the two lower central incisors from alveolar crest to inferior border with a thin tapering bur or saw.
+- Do not damage the roots.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a mandible with the mental foramen and the cut lines of anterior, posterior and midsymphysis osteotomy. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Anterior versus posterior body osteotomy
+
+| Feature | Anterior | Posterior |
+| --- | --- | --- |
+| Relation to mental foramen | Anterior | Posterior |
+| Main risk | Mental nerve | Inferior alveolar bundle |
+| Use | Common in prognathism | Uncommon |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a mandible with the mental foramen and the cut lines of anterior, posterior and midsymphysis osteotomy.
+
+
+### High-Yield Viva Voce Pearls
+- Dividing landmark for body osteotomies? (Answer: Mental foramen)
+- Use of midsymphysis osteotomy? (Answer: Widen or narrow the anterior arch)
+- Teeth removed in anterior body osteotomy? (Answer: First or second premolars)
+- Nerve at risk in anterior body osteotomy? (Answer: Mental nerve)
+- Direction of the paired cuts? (Answer: Parallel or slightly convergent buccal to lingual)
+- Superior fixation? (Answer: Figure of eight wires around canine and premolar)
+- Inferior fixation? (Answer: Miniplate or intraosseous wiring)
+- Advantage of step cut? (Answer: Spares mental nerve and improves bone contact)
+- Is posterior body osteotomy common? (Answer: No)
+- How is the bundle exposed? (Answer: Window in the external cortex)
+- Instrument used to pull the bundle? (Answer: Nerve hook)
+- Midsymphysis cut passes between? (Answer: The two mandibular incisors)
+
+
+---
+
+<a id='orthog_ch27_subapical'></a>
+## Segmental Subapical Mandibular Osteotomies
+**Category:** Orthognathic Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- Anterior subapical: corrects dentoalveolar proclination and closes mild open bite (OMS Reference, p454).
+- Horizontal subapical cut about 5 mm below the anterior apices (p455).
+- Posterior subapical is rare: technically difficult with high risk to the inferior alveolar bundle (p455).
+- Total subapical cut lies below the neurovascular bundle; the nerve tolerates 3-6 mm stretch (p456).
+
+> [!TIP]
+> **Clinical Pearl:** To level only the curve of Spee no tooth needs to be extracted: remove a horizontal wedge and depress the segment.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the segmental subapical mandibular osteotomies.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Anterior subapical mandibular osteotomy.
+2. **[Predicted]** Total subapical mandibular osteotomy.
+3. **[Predicted]** Posterior subapical osteotomy.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** How far below the apices is the cut?
+2. **[Predicted]** Stretch tolerated by the nerve?
+3. **[Predicted]** Name two uses of anterior subapical osteotomy.
+
+
+#### 2. Anterior Subapical Osteotomy: Uses
+
+(`OMS Reference` [p454-p455])
+
+Segmental subapical surgery repositions the anterior, posterior or entire mandibular dentoalveolar segment. The anterior one is very popular.
+
+**Alone:** correct dentoalveolar proclination; close mild anterior open bite; level an accentuated curve of Spee; correct dental arch asymmetry.
+
+**Adjunct:** with anterior maxillary osteotomy (bimaxillary protrusion); with mandibular advancement (level curve of Spee); with genioplasty.
+
+
+#### 3. Anterior Subapical Osteotomy: Technique
+
+(`OMS Reference` [p455])
+
+1. After premolar extraction, circumvestibular incision canine to canine, into the lip and tangentially down to bone, a finger on the skin side to judge depth so the lip is not cut through.
+2. Find and protect the **mental nerve**; subperiosteal degloving of the symphysis to the inferior border.
+3. Elevator lingual to the socket; **vertical cut** from alveolar crest to the premolar apex level through both cortices; repeat on the other side.
+4. Join with a **horizontal subapical cut about 5 mm below the anterior apices**.
+5. Mobilize with an osteotome, seat teeth in the prefabricated splint, remove interferences.
+6. **Miniplate** fixation; close in **two layers** (muscle and mucosa); external pressure dressing.
+
+**Levelling the curve of Spee only:** no extraction; vertical interdental cuts between canine and first premolar on each side with a fine bur and osteotome or saw; remove a horizontal wedge to depress the fragment.
+
+
+#### 4. Posterior Subapical Osteotomy
+
+(`OMS Reference` [p455-p456])
+
+Used rarely: technically difficult, high risk to the inferior alveolar neurovascular bundle.
+
+**Uses:** upright a posterior segment in extreme lingual or buccal version; close a premolar or molar space; level over erupted posterior teeth.
+
+1. Horizontal vestibular incision; reflect to the inferior border.
+2. Anterior vertical cut at the missing first premolar or first molar; posterior one behind the last molar; horizontal cut below the apices protecting the bundle.
+3. Vertical cuts from crest to the level of the bundle.
+4. Remove the **buccal cortex window** over the bundle, extending several millimetres behind the distal cut; save the plate.
+5. Identify and protect the nerve, then cut the lingual cortex and complete the cuts; mobilize.
+6. Stabilize with the splint and a **circummandibular wire** over it; replace the saved cortical plate before suturing.
+
+
+#### 5. Total Subapical Osteotomy
+
+(`OMS Reference` [p456])
+
+Not routine: difficult, high risk to the bundle. Repositions the whole dentoalveolar segment anteriorly, posteriorly or superiorly; lengthens the lower third or advances the segment.
+
+1. Horizontal cut **below the inferior alveolar bundle**, level fixed from radiographs and marked by measurement from the occlusal plane.
+2. Begin at the symphysis and go back; guide finger lingually, bur at **45 degrees** buccal to lingual.
+3. Carry the cut just behind the last molar; vertical cut about **5 mm posterior** to the last tooth, through and through to just above the bundle.
+4. Buccal cut through outer cortex only; fracture the remaining lingual cortex with an osteotome.
+5. In advancement do not overstretch the nerve: it tolerates **3 to 6 mm**.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a front mandible with two vertical cuts at the premolar sites joined by a horizontal cut 5 mm below the apices. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Three subapical procedures
+
+| Feature | Anterior | Posterior | Total |
+| --- | --- | --- | --- |
+| Frequency | Very popular | Rare | Not routine |
+| Risk | Mental nerve | Inferior alveolar bundle | Inferior alveolar bundle |
+| Fixation | Miniplate | Splint and circummandibular wire | Not stated |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a front mandible with two vertical cuts at the premolar sites joined by a horizontal cut 5 mm below the apices.
+
+
+### High-Yield Viva Voce Pearls
+- Most popular subapical osteotomy? (Answer: Anterior)
+- Which teeth are usually removed? (Answer: Premolars)
+- Distance of horizontal cut below apices? (Answer: About 5 mm)
+- Layers of closure? (Answer: Two: muscular and mucosal)
+- Dressing after anterior subapical? (Answer: External pressure dressing)
+- Is extraction needed only to level the curve of Spee? (Answer: No)
+- How is the anterior segment depressed? (Answer: By removing a horizontal bone wedge)
+- Why is posterior subapical rare? (Answer: Difficult, high risk to the nerve bundle)
+- How is its segment stabilized? (Answer: Occlusal splint with circummandibular wire)
+- Where is the total subapical cut? (Answer: Below the inferior alveolar bundle)
+- Bur angle from buccal to lingual? (Answer: 45 degrees)
+- Stretch tolerated by the nerve? (Answer: 3 to 6 mm)
+
+
+---
+
+<a id='orthog_ch27_genioplasty'></a>
+## Genioplasty: Augmentation, Reduction, Straightening and Lengthening
+**Category:** Orthognathic Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- Genioplasty is done alone or with other osteotomies, in all three planes (OMS Reference, p456).
+- Augmentation: sliding osteotomy, autogenous graft or alloplast (p457).
+- Cut at least 4-5 mm below the canine apices; advancement 8-12 mm is possible (p457-p458).
+- Lengthening: push the segment down and sandwich a bone graft (p461).
+
+> [!TIP]
+> **Clinical Pearl:** Keep the advanced chin pedicled on geniohyoid and the lingual periosteum.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Classify genioplasty and describe augmentation and reduction genioplasty.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Augmentation genioplasty.
+2. **[Predicted]** Reduction genioplasty.
+3. **[Predicted]** Straightening and lengthening genioplasty.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Materials for augmentation?
+2. **[Predicted]** Muscle pedicle of the mobilized chin?
+3. **[Predicted]** Indication for lengthening genioplasty?
+
+
+#### 2. General Principles
+
+(`OMS Reference` [p456])
+
+- Used alone or as an adjunct to major osteotomies.
+- Consider chin deformity in **anteroposterior, vertical and transverse** planes: symphysis shape varies greatly even with the same basic deformity.
+- Can **augment, reduce, straighten or lengthen** the chin.
+
+
+#### 3. Augmentation Genioplasty
+
+(`OMS Reference` [p457-p458])
+
+Increases chin projection by (a) sliding horizontal osteotomy, (b) autogenous bone graft, (c) alloplast such as silastic or hydroxyapatite.
+
+1. Deglove the whole inferior border of the symphysis through a vestibular incision.
+2. Separate the **digastric muscles** from the mandible to reduce tension after advancement.
+3. Make a periosteal releasing incision for cover.
+4. The AP width of the symphysis is about **8 to 12 mm**, so that much advancement is possible.
+5. Horizontal cut at least **4 to 5 mm below the canine apices**, through both cortices.
+6. Mobilize downwards and forwards with an osteotome; the segment stays pedicled on **geniohyoid** and some lingual periosteum.
+7. Remove interferences, advance with **towel clips**, check the external contour and set the final position.
+8. Fix to the upper body with **two intraosseous wires at the canine region or two mini plates**.
+9. With major advancement add a periosteal relaxing incision; suture in two or three layers.
+
+**Alloplastic augmentation:** a shorter incision of the same type; tunnel a pocket on both sides and slide in the onlay (silastic or hydroxyapatite blocks).
+
+
+#### 4. Reduction Genioplasty
+
+(`OMS Reference` [p458])
+
+Reduces the symphysis in the AP plane, vertical plane or both; also an adjunct.
+
+1. **Horizontal osteotomy and set back**; the excess bony wedge left behind is excised and the segment fixed.
+2. **Vertical reduction:** determine the movement; two horizontal cuts, **lower one first**, then the upper; remove the wedge; push the lower segment up and stabilize.
+3. **Vertical reduction with posterior push back** in some cases.
+
+
+#### 5. Straightening Genioplasty
+
+(`OMS Reference` [p458, p461])
+
+- For facial asymmetry where jaw osteotomies cannot fully correct it, for example condylar hyperplasia or TMJ ankylosis.
+- May be combined with AP, vertical or transverse augmentation or reduction.
+- After the horizontal osteotomy the segment is **shifted laterally** and contoured.
+
+
+#### 6. Lengthening Genioplasty
+
+(`OMS Reference` [p461])
+
+- For short vertical facial height with **class I and class II deep bites**.
+- After horizontal osteotomy the segment is pushed **inferiorly** and a **bone graft is sandwiched** to add height.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a chin with a horizontal cut below the canine apices and the segment advanced, with geniohyoid pedicle labelled. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Four genioplasties
+
+| Type | Indication | Key step |
+| --- | --- | --- |
+| Augmentation | Deficient projection | Advance or graft |
+| Reduction | Excess AP or height | Excise wedge |
+| Straightening | Asymmetry | Shift laterally |
+| Lengthening | Short face, deep bite | Sandwich graft |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a chin with a horizontal cut below the canine apices and the segment advanced, with geniohyoid pedicle labelled.
+
+
+### High-Yield Viva Voce Pearls
+- Three planes considered for the chin? (Answer: Anteroposterior, vertical, transverse)
+- Three ways to augment the chin? (Answer: Sliding osteotomy, autogenous graft, alloplast)
+- Name two alloplasts. (Answer: Silastic and hydroxyapatite)
+- Which muscle is separated to reduce tension? (Answer: Digastric)
+- AP width of the symphysis? (Answer: About 8 to 12 mm)
+- Cut below canine apices? (Answer: At least 4 to 5 mm)
+- Pedicle of the mobile segment? (Answer: Geniohyoid and lingual periosteum)
+- Instrument to advance the segment? (Answer: Towel clips)
+- Fixation? (Answer: Two wires at canine region or two mini plates)
+- Which cut first in vertical reduction? (Answer: The lower cut)
+- Straightening genioplasty is for? (Answer: Facial asymmetry)
+- How is the chin lengthened? (Answer: Push segment down and sandwich bone graft)
+
+
+---
+
+<a id='orthog_ch27_subsigmoid'></a>
+## Extraoral Subcondylar (Subsigmoid) Vertical Ramus Osteotomy
+**Category:** Orthognathic Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- First proposed by Caldwell-Letterman in 1954 (OMS Reference, p461).
+- Indications: set back more than 10 mm, asymmetric set back, reoperation (p461).
+- Behrman's bump marks the lingula and mandibular foramen on the lateral ramus (p462).
+- Proximal (condylar) segment overlaps the distal segment laterally (p462).
+
+> [!TIP]
+> **Clinical Pearl:** Join the upper and lower cuts last: if the vessel bleeds, the fragments can be separated at once.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the extraoral subcondylar vertical ramus osteotomy for mandibular prognathism.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Caldwell-Letterman osteotomy.
+2. **[Predicted]** Advantages and disadvantage of subsigmoid osteotomy.
+3. **[Predicted]** C-shaped osteotomy.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** What is Behrman's bump?
+2. **[Predicted]** Indications of the extraoral approach?
+3. **[Predicted]** Contraindication to the extraoral approach?
+
+
+#### 2. Indications and Outline
+
+(`OMS Reference` [p461])
+
+First proposed by **Caldwell-Letterman (1954)**.
+
+**Indications**
+
+1. Major set back of the mandible, more than **10 mm**.
+2. Asymmetric set back.
+3. Reoperation of a previously operated case.
+
+The ramus is approached through a **postramal or submandibular** incision and sectioned from the **sigmoid notch to the lower border just ahead of the angle**. The mandibular foramen stays on the **distal** fragment, avoiding nerve injury; the condyle stays with the **proximal** segment.
+
+
+#### 3. Technique
+
+(`OMS Reference` [p461-p462])
+
+1. Cut through the pterygomasseteric sling; expose the angle and inferior border.
+2. Reflect subperiosteally from the lateral ramus; expose the sigmoid notch and coronoid process.
+3. Engage a hook at the sigmoid notch and pull the ramus slightly down.
+4. Locate the bony prominence over the lingula and mandibular foramen on the **lateral** surface: **Behrman's bump**.
+5. Score the vertical line from sigmoid notch to inferior border **just posterior to the foramen**.
+6. Cut from the sigmoid notch down to the level of the foramen through both cortices, protecting medial tissues.
+7. Cut from the inferior border up to the level of the foramen, then **join** the cuts; if the bundle bleeds, the fragments can be quickly separated and the vessel ligated.
+8. Repeat on the other side; place proximal fragments **over** the distal ones; assistant applies temporary **IMF** in the planned occlusion.
+9. **Decorticate** the lateral aspect of the distal segment in the overlap and the medial aspect of the proximal one.
+10. Fix the proximal segment lateral to the distal one with intraosseous wires or plates.
+
+
+#### 4. Variations
+
+(`OMS Reference` [p462-p463])
+
+- **Subsigmoid oblique subcondylar osteotomy** (Robinson and Hinds, 1955): cut from the sigmoid notch to the **posterior border**.
+- **C-shaped or arching osteotomy:** curve the cut above the level of the foramen to the **anterior border** instead of the sigmoid notch.
+- Both can also advance the mandible with bone grafts between the segments.
+
+
+#### 5. Advantages and Disadvantage
+
+(`OMS Reference` [p463])
+
+**Advantages**
+
+- Adequate direct access.
+- Adequate control of bony fragments.
+- Good surface contact.
+- Minimal relapse tendency.
+- Gonial angle contour can be changed.
+- No loss of teeth or arch size.
+
+**Disadvantage:** external scar. **Contraindicated** with keloid tendency. A carefully planned postramal incision leaves a small scar hidden in the shadow of the posterior border which fades with years.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a lateral ramus with sigmoid notch, Behrman's bump and the vertical, oblique and C-shaped cut lines. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Vertical, oblique and C-shaped cuts
+
+| Cut | Ends at |
+| --- | --- |
+| Vertical subsigmoid | Lower border just ahead of angle |
+| Oblique | Posterior border |
+| C-shaped | Anterior border |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a lateral ramus with sigmoid notch, Behrman's bump and the vertical, oblique and C-shaped cut lines.
+
+
+### High-Yield Viva Voce Pearls
+- Who proposed subcondylar vertical osteotomy? (Answer: Caldwell-Letterman, 1954)
+- Set back that calls for the extraoral route? (Answer: More than 10 mm)
+- Course of the cut? (Answer: Sigmoid notch to lower border just ahead of the angle)
+- Which segment carries the foramen? (Answer: Distal)
+- Which segment carries the condyle? (Answer: Proximal)
+- What is Behrman's bump? (Answer: Lateral ramus prominence over the lingula and foramen)
+- How are the segments overlapped? (Answer: Proximal lies lateral to distal)
+- Which surfaces are decorticated? (Answer: Lateral of distal, medial of proximal)
+- Who advocated the oblique cut? (Answer: Robinson and Hinds, 1955)
+- Main disadvantage? (Answer: External scar)
+- Contraindication? (Answer: Keloid tendency)
+- Effect on relapse? (Answer: Minimal tendency)
+
+
+---
+
+<a id='orthog_ch27_ivro'></a>
+## Intraoral Vertical Ramus Osteotomy (IVRO)
+**Category:** Orthognathic Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 8 min read
+
+### High-Yield Key Points
+- First described by Winstanley in 1968; used for mandibular excess set back (OMS Reference, p464).
+- Faster and simpler than SSRO with less inferior alveolar nerve injury (p464).
+- Also indicated with TMJ complaints (p464).
+- Cut with a 120 degree bevelled reciprocating saw from sigmoid notch to angle region (p464).
+
+> [!TIP]
+> **Clinical Pearl:** For set back with TMJ symptoms think of IVRO.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the intraoral vertical ramus osteotomy and compare it with the sagittal split.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** IVRO.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Who described IVRO?
+2. **[Predicted]** Length of the incision?
+3. **[Predicted]** Position of the proximal segment?
+
+
+#### 2. Indications and Advantages
+
+(`OMS Reference` [p464])
+
+First described by **Winstanley (1968)**.
+
+- For mandibular **set back** in mandibular excess.
+- Faster and simpler than the sagittal split ramus osteotomy (SSRO).
+- Much shorter rehabilitation and **lower incidence of inferior alveolar nerve injury**.
+- Also indicated with **TMJ complaints**.
+
+
+#### 3. Technique
+
+(`OMS Reference` [p464])
+
+1. Intraoral incision at the level of the mandibular occlusal plane, medial to the external oblique ridge, to the mandibular first molar; length **2 to 3 cm**.
+2. Bite block on the opposite side to open the mouth fully.
+3. Subperiosteal reflection of the whole lateral, posterior and inferior borders of the ascending ramus.
+4. **J periosteal elevator** separates the pterygomasseteric sling.
+5. A special curved retractor engages the posterior border and pulls the ramus slightly forward.
+6. Cut from the sigmoid notch down to the angle region with a **120 degree bevelled reciprocating saw blade**.
+7. Both sides done, place the mandible in the occlusal splint and apply **IMF**.
+8. Check the segments: the **proximal segment lies lateral** to the distal; approximate and fix with intraosseous wiring.
+
+The section heading also names the **inverted L osteotomy**; the chapter gives no separate technique for it beyond Trauner's 1955 description (p449).
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a medial to external oblique ridge incision and the vertical cut from sigmoid notch to angle behind the lingula. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### IVRO versus SSRO
+
+| Feature | IVRO | SSRO |
+| --- | --- | --- |
+| Movement | Set back | Set back or advancement |
+| Speed | Faster, simpler | Skill demanding |
+| Nerve injury | Lower | Higher by comparison |
+| Bone contact | Overlap | Broad |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a medial to external oblique ridge incision and the vertical cut from sigmoid notch to angle behind the lingula.
+
+
+### High-Yield Viva Voce Pearls
+- Who described IVRO? (Answer: Winstanley, 1968)
+- Main indication? (Answer: Mandibular set back in excess)
+- Two advantages over SSRO? (Answer: Faster and less nerve injury)
+- Joint indication? (Answer: Patients with TMJ complaints)
+- Incision length? (Answer: 2 to 3 cm)
+- Incision relative to external oblique ridge? (Answer: Medial to it)
+- Elevator for the sling? (Answer: J periosteal elevator)
+- Saw used? (Answer: 120 degree bevelled reciprocating saw)
+- Cut runs from and to? (Answer: Sigmoid notch to the angle region)
+- What follows the cuts? (Answer: Seat in splint and IMF)
+- Position of proximal segment? (Answer: Lateral to distal)
+- Fixation? (Answer: Intraosseous wiring)
+
+
+---
+
+<a id='orthog_ch27_bsso'></a>
+## Bilateral Sagittal Split Osteotomy (BSSO)
+**Category:** Orthognathic Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 17 min read
+
+### High-Yield Key Points
+- The most popular and versatile ramus and body procedure; set back or advancement (OMS Reference, p464).
+- Obwegeser and Trauner; modified by Dal Pont, Hunsuck and Epker (p464-p465).
+- Medial cut about 2 mm above the neurovascular bundle, just posterior to the lingula (p466).
+- Vertical buccal cut by the second molar for set back, premolar region for major advancement (p466).
+- Only drawback: needs high operative skill and experience (p465).
+
+> [!TIP]
+> **Clinical Pearl:** Remove an impacted third molar with minimum bone loss, or the split may fracture unfavourably.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the bilateral sagittal split osteotomy with its modifications, technique and advantages.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Modifications of the sagittal split.
+2. **[Predicted]** Advantages of BSSO.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Where is the medial cut?
+2. **[Predicted]** What did Dal Pont change?
+3. **[Predicted]** What did Hunsuck change?
+
+
+#### 2. Features and Advantages
+
+(`OMS Reference` [p464-p465])
+
+- Very popular and the **most versatile** procedure on the ramus and body; splits them **sagittally**, allowing set back or advancement.
+- First described by **Obwegeser and Trauner**, later modified by **Dal Pont, Hunsuck and Epker**.
+- Transoral incision like that for IVRO: **cosmetic**, no extraoral scar.
+- **Broad bony contact**, good healing.
+- **No bone graft** for advancement: no donor site morbidity or second site.
+- **Drawback:** demands high operative skill and experience to minimize complications.
+
+
+#### 3. Modifications
+
+(`OMS Reference` [p465])
+
+| Year | Author | Change |
+|---|---|---|
+| 1957 | Obwegeser and Trauner | Original split with buccal and lingual horizontal cortical cuts in the ramus |
+| 1961 | Dal Pont | Lower horizontal cut changed to a **vertical buccal cut between first and second molars**: broader contact, minimal muscle displacement, better access |
+| 1968 | Hunsuck | **Shorter horizontal medial cut**, just behind the lingula instead of to the posterior border; less dissection; vertical cut as Dal Pont |
+| 1977 | Epker | **Minimal masseter stripping** and limited medial dissection: less swelling, edema, hemorrhage |
+
+
+#### 4. Incision and Dissection
+
+(`OMS Reference` [p465-p466])
+
+1. Bite block on the opposite side for access and to project the ramus forward.
+2. Incision on the lateral side of the anterior border of the ramus over the external oblique ridge, from **midway up the ramus** (to avoid the buccal pad of fat) down into the vestibule to the **first molar**.
+3. Subperiosteal dissection up the anterior border towards the coronoid.
+4. Reflect medially until the **lingula** and inferior alveolar nerve and foramen are identified; stop slightly posterior and superior to the lingula.
+
+
+#### 5. Bone Cuts and Split
+
+(`OMS Reference` [p466])
+
+1. **Medial cut:** lingual cortex only, about **2 mm above the neurovascular bundle**, just posterior to the lingula.
+2. Carry the cut down the lateral most part of the anterior border to the **second molar**, parallel to the lateral cortex.
+3. Remove the bite block; elevate periosteum laterally in the molar area to the inferior border.
+4. **Vertical buccal cut:** lateral to the **second molar** for set back; forward in the **premolar** region for major advancement. Lateral cortex only, but **both cortices at the inferior border**.
+5. Check all cuts with an osteotome, lever apart with **two osteotomes**, finish with a spreader.
+6. Repeat on the other side.
+
+
+#### 6. Repositioning and Fixation
+
+(`OMS Reference` [p466-p467])
+
+- **Advancement:** check interferences, advance the distal fragment and lock into the desired occlusion.
+- **Set back:** push the distal fragment back; the proximal fragment overlaps in the molar region; cut off the excess with another vertical cut distal to the first, **on the proximal fragment only**.
+- Fix with intraosseous wiring, **lag screws or bone plates**.
+- Results are excellent and stable.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: medial and buccal views of the mandible showing the horizontal medial cut above the lingula, the cut down the anterior border and the vertical buccal cut. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Set back versus advancement
+
+| Step | Set back | Advancement |
+| --- | --- | --- |
+| Vertical cut | By second molar | Premolar region (major) |
+| Extra step | Trim proximal overlap | Check interferences |
+| Graft | None | None |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** medial and buccal views of the mandible showing the horizontal medial cut above the lingula, the cut down the anterior border and the vertical buccal cut.
+
+
+### High-Yield Viva Voce Pearls
+- Full form of BSSO? (Answer: Bilateral sagittal split osteotomy)
+- Who described it first? (Answer: Obwegeser and Trauner)
+- Who added the buccal vertical cut? (Answer: Dal Pont)
+- Who shortened the medial cut? (Answer: Hunsuck)
+- Epker's contribution? (Answer: Minimal masseter stripping and limited medial dissection)
+- Why start the incision midway up the ramus? (Answer: To avoid the buccal pad of fat)
+- Height of medial cut? (Answer: About 2 mm above the neurovascular bundle)
+- Vertical cut for set back? (Answer: Lateral to the second molar)
+- Vertical cut for major advancement? (Answer: Premolar region)
+- Where are both cortices cut? (Answer: At the inferior border)
+- Is a graft needed for advancement? (Answer: No)
+- Only drawback? (Answer: Needs high skill and experience)
+- Fixation options? (Answer: Intraosseous wire, lag screws, bone plates)
+- Risk with an impacted third molar? (Answer: Inadvertent fracture during the split)
+
+
+---
+
+<a id='orthog_ch27_segmental'></a>
+## Segmental Maxillary Surgery: Single Tooth, Interdental and Posterior Osteotomies
+**Category:** Orthognathic Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- Single tooth osteotomy corrects malposition, ankylosis or closes a diastema (OMS Reference, p467).
+- Sufficient space between roots is the basic criterion (p467).
+- Posterior maxillary osteotomy: Schuchardt, originally two stage, now single stage (p472).
+- Horizontal cut at least 5 mm above posterior apices; segment pedicled on palatal mucosa (p473-p474).
+
+> [!TIP]
+> **Clinical Pearl:** Keep a finger on the palate whenever the bur or osteotome is working towards it.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the segmental maxillary osteotomy procedures.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Single tooth dento-osseous osteotomy.
+2. **[Predicted]** Posterior maxillary osteotomy.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Who advocated interdental osteotomy first?
+2. **[Predicted]** How are attached tissues handled in single tooth osteotomy?
+3. **[Predicted]** Uses of posterior maxillary osteotomy?
+
+
+#### 2. Concept
+
+(`OMS Reference` [p467])
+
+Segmental surgery is used where only a **portion** of the maxillary arch needs repositioning for function and esthetics.
+
+- Single tooth osteotomy: tooth malposition, dental ankylosis, closure of a diastema.
+- Interdental osteotomy was first advocated by **Kole** to close diastema before surgical orthodontics; now diastemas are closed presurgically and residual space is left **behind the canines** for the segmental cut.
+
+
+#### 3. Single Tooth Dento-osseous Osteotomy
+
+(`OMS Reference` [p467, p469])
+
+**Criteria:** enough space between adjacent roots for a fine cut without injury; enough arch space to reposition the segment without interference.
+
+**Incision:** (a) horizontal vestibular or (b) multiple vertical incisions.
+
+1. Horizontal vestibular incision one tooth distal to those moved; reflect to expose the anterior nasal spine and piriform apertures.
+2. Protect nasal mucosa with an elevator at the nasal floor and aperture.
+3. Reflect oral mucoperiosteum only to attached gingiva (blood supply).
+4. Vertical interdental cuts with a fine fissure bur through the labial cortex from the nasal floor to the level of attached gingiva (**4 mm above the alveolar crest**); finger on the palate, complete through the palatal cortex.
+5. Remove interdental bone where a diastema is to be closed.
+6. Section the alveolar crest with a fine osteotome. Cuts usually reach the nasal floor; with enough bone above the apex, make a separate horizontal cut and leave the floor intact.
+7. Mobilize, seat the splint and suture.
+
+With multiple large (**4 to 6 mm**) diastemas use multiple vertical soft tissue incisions: the labial pedicle moves freely and stays attached to each segment.
+
+
+#### 4. Posterior Maxillary Osteotomy: Uses
+
+(`OMS Reference` [p472-p473])
+
+Described by **Schuchardt (1959)** as a two stage operation; now single stage, unilateral or bilateral.
+
+- Correct cross bite.
+- Superiorly reposition a supraerupted posterior segment.
+- Close posterior open bite by moving it inferiorly.
+
+
+#### 5. Posterior Maxillary Osteotomy: Technique
+
+(`OMS Reference` [p473-p474])
+
+1. Horizontal buccal vestibular incision from canine to first molar; tunnel to expose the lateral wall and the region behind the pterygoid plates.
+2. Mark the horizontal cut at least **5 mm above** the posterior apices.
+3. Vertical cut interdentally or through the planned extraction site.
+4. Beyond the second molar taper the horizontal cut down towards the pterygomaxillary fissure behind the tuberosity.
+5. Complete cuts through the palatal cortex with a finger on the palate.
+6. Separate the pterygomaxillary junction with a small curved osteotome; downfracture, pedicled on palatal mucosa.
+7. Remove palatal bone under vision; fit and wire the splint; wires or plates.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a maxillary side view with a posterior segment outlined: horizontal cut above the apices, vertical cut and pterygomaxillary separation. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Single tooth versus posterior segment
+
+| Feature | Single tooth | Posterior maxillary |
+| --- | --- | --- |
+| Use | Malposition, ankylosis, diastema | Cross bite, supraeruption, open bite |
+| Horizontal cut | Optional above apex | At least 5 mm above apices |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a maxillary side view with a posterior segment outlined: horizontal cut above the apices, vertical cut and pterygomaxillary separation.
+
+
+### High-Yield Viva Voce Pearls
+- When is segmental surgery used? (Answer: Only part of the arch needs moving)
+- Name three uses of single tooth osteotomy. (Answer: Malposition, ankylosis, diastema closure)
+- Who first advocated interdental osteotomy? (Answer: Kole)
+- Where is residual space now left? (Answer: Behind the canines)
+- Basic criterion for single tooth cuts? (Answer: Enough space between roots)
+- Lower limit of the labial cut? (Answer: 4 mm above the alveolar crest, at attached gingiva)
+- Who described posterior maxillary osteotomy? (Answer: Schuchardt)
+- Was it one stage originally? (Answer: No, two stage)
+- Horizontal cut level? (Answer: At least 5 mm above posterior apices)
+- Behind which tooth is the cut tapered down? (Answer: Second molar)
+- Pedicle of the downfractured segment? (Answer: Palatal mucosa)
+- Instrument for pterygomaxillary junction? (Answer: Small curved osteotome)
+
+
+---
+
+<a id='orthog_ch27_anterior_maxillary'></a>
+## Anterior Maxillary Osteotomy
+**Category:** Orthognathic Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 16 min read
+
+### High-Yield Key Points
+- Most popular technique for anterior maxillary dentoalveolar protrusion (OMS Reference, p469).
+- Cohn Stock 1921; Wassmund 1935; Wunderer 1962 (p469).
+- Upper first premolars are usually extracted (p470).
+- Horizontal cut 5 mm above the canine apex (p471).
+- Splint stays 3-4 weeks; the midline incision is sutured vertically to lengthen the lip (p472).
+
+> [!TIP]
+> **Clinical Pearl:** Complete the midline split before the segment is finally mobilized.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the anterior maxillary osteotomy: indications, variants, technique and advantages.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Wassmund and Wunderer techniques.
+2. **[Predicted]** Anterior maxillary osteotomy for bimaxillary protrusion.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Who did the first anterior maxillary set back?
+2. **[Predicted]** Which teeth are usually removed?
+3. **[Predicted]** How long is the splint kept?
+
+
+#### 2. Indications and Variants
+
+(`OMS Reference` [p469-p470])
+
+The most popular technique for **dentoalveolar protrusion** of the anterior maxilla, with or without a midline split. The segment can move superiorly, inferiorly and posteriorly; combined with mandibular subapical osteotomy for **bimaxillary protrusion**.
+
+| Year | Author | Contribution |
+|---|---|---|
+| 1921 | Cohn Stock | First anterior maxillary set back |
+| 1935 | Wassmund | Tunnelling of palatal mucosa; vertical incisions between canine and premolar to the nasal floor; midline incision for septum; small midpalatal incision if needed |
+| 1962 | Wunderer | Transverse palatal incision anterior to the planned cut; segment pedicled on the **labial** mucosa |
+| 1959, 1963, 1972 | Kole, Heiss, Steinhauser | Midline splitting of the maxilla |
+| 1980 | Epker | Horizontal vestibular incision premolar to premolar |
+
+
+#### 3. Planning and Incisions
+
+(`OMS Reference` [p470-p471])
+
+- Usually **upper first premolars** are extracted; in extreme bimaxillary protrusion first and second premolars.
+- If diastemas were closed presurgically leaving space behind the canines, that space is used; carious, unsalvageable first molar space can take the vertical cuts.
+- Two buccal vestibular incisions preserving maximum pedicle; **one small horizontal midline incision** over the anterior nasal spine (sutured vertically later to lengthen the upper lip); two horizontal vestibular incisions from **canine to first molar**.
+
+
+#### 4. Technique
+
+(`OMS Reference` [p471])
+
+1. Elevate mucoperiosteum to expose the anterior maxillary wall and piriform aperture; tunnel from side to side for mobility.
+2. Separate nasal mucoperiosteum from the floor and rims without tearing it.
+3. Tunnel at the extraction site to the crest for a small L retractor.
+4. **Vertical cuts** through labial and palatal cortices at the extraction sites to the level of canine apices.
+5. Elevator along the lateral nasal wall; **horizontal cut** from the deepest part of the piriform aperture, **5 mm above the canine apex**, to the top of the vertical cut. Finger on the palate to prevent laceration.
+6. Do any **midline split** before final mobilization.
+7. Trim a prominent anterior nasal spine with rongeurs.
+8. **Nasal septal osteotome**, angled slightly down, separates the septum only as far as the transverse palatal cut.
+9. Final mobilization with a **transpalatal** osteotome from the vertical cuts downward and forward; **downfracture** with finger pressure; if resistance, check the cuts.
+
+
+#### 5. Repositioning and Fixation
+
+(`OMS Reference` [p471-p472])
+
+1. Remove the nasal crest with a large round bur to prevent septal deviation; groove the nasal floor further for superior movement.
+2. Seat the segment in the splint; remove interferences selectively under vision.
+3. Fix the splint to the arch with interdental wiring; vertical stability by intraosseous wiring or plates.
+4. Close side incisions horizontally with absorbable sutures, midline **vertically**.
+5. Keep the splint **3 to 4 weeks**.
+
+
+#### 6. Advantages
+
+(`OMS Reference` [p472])
+
+- Simple and versatile.
+- Direct access to nasal crest and septum; prevents septal buckling.
+- Allows easy removal of midpalatal bone.
+- Excellent vascular pedicle.
+- Complete preservation of the palatal pedicle.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: an anterior maxilla with premolar extraction site, the vertical cuts, the horizontal cut 5 mm above the canine apex and the three incisions. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Wassmund versus Wunderer
+
+| Feature | Wassmund | Wunderer |
+| --- | --- | --- |
+| Palatal access | Tunnelling | Transverse palatal incision |
+| Pedicle | Palatal and labial | Labial |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** an anterior maxilla with premolar extraction site, the vertical cuts, the horizontal cut 5 mm above the canine apex and the three incisions.
+
+
+### High-Yield Viva Voce Pearls
+- Indication of anterior maxillary osteotomy? (Answer: Dentoalveolar protrusion of anterior maxilla)
+- Who did the first set back? (Answer: Cohn Stock, 1921)
+- Wassmund's palatal approach? (Answer: Tunnelling)
+- Wunderer's palatal approach? (Answer: Transverse incision, labial pedicle)
+- Teeth usually removed? (Answer: Upper first premolars)
+- Height of horizontal cut above canine apex? (Answer: 5 mm)
+- Why keep a finger on the palate? (Answer: To prevent palatal laceration)
+- What instrument frees the septum? (Answer: Nasal septal osteotome)
+- How is the segment downfractured? (Answer: Finger pressure)
+- Why remove the nasal crest? (Answer: To prevent septal deviation)
+- Splint duration? (Answer: 3 to 4 weeks)
+- How does the midline suture lengthen the lip? (Answer: Horizontal incision closed vertically)
+- Name an advantage. (Answer: Excellent vascular pedicle with intact palate)
+
+
+---
+
+<a id='orthog_ch27_lefort_indications'></a>
+## Le Fort I Osteotomy: Principles, Indications and Movements
+**Category:** Orthognathic Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 13 min read
+
+### High-Yield Key Points
+- Versatile, dependable, predictable with low complication rate (OMS Reference, p474).
+- Allows simultaneous correction of vertical, AP and transverse deformity (p476).
+- Advancement: post-trauma, cleft, nasomaxillary hypoplasia, severe prognathism (p474).
+- Inferior positioning (VMD, cleft palate) needs bone grafts (p474).
+- In adults levelling the maxilla needs simultaneous mandibular repositioning (p475).
+
+> [!TIP]
+> **Clinical Pearl:** A canted occlusal plane in an adult is a two jaw problem.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss the indications of Le Fort I osteotomy and the various maxillary movements.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Maxillary advancement.
+2. **[Predicted]** Levelling of the maxilla.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Which movement needs bone grafting?
+2. **[Predicted]** Causes of vertical maxillary asymmetry?
+3. **[Predicted]** Who provided the revascularization studies?
+
+
+#### 2. Principles
+
+(`OMS Reference` [p474])
+
+- A versatile, dependable, predictable procedure with low complication rate.
+- **Bell's** revascularization studies: the maxilla heals after mobilization as long as it is pedicled on a **broad soft tissue base**, even when segmented into multiple pieces.
+- Vascular channels: soft tissues of the **palate, lateral pharyngeal walls and buccal mucosa**, with a rich anastomosing collateral circulation.
+
+
+#### 3. Indications
+
+(`OMS Reference` [p474, p476])
+
+- Deformities of the maxilla coexist in several planes, so Le Fort I is used alone or with mandibular osteotomy, with multiple segments if required.
+- Repositions the whole dentoalveolar segment **superiorly, inferiorly, anteriorly, posteriorly**, while segmenting to widen, narrow, level or improve symmetry.
+- Its unique feature: **simultaneous correction of vertical, AP and transverse** deformities.
+
+
+#### 4. Advancement
+
+(`OMS Reference` [p474])
+
+**Indications:** post-trauma patients, cleft lip and palate, nasomaxillary hypoplasia, severe mandibular prognathism (to reduce the amount of mandibular set back).
+
+May be combined with expansion or narrowing by an additional **midpalatal split**.
+
+
+#### 5. Inferior Positioning
+
+(`OMS Reference` [p474])
+
+**Indications:** vertically deficient maxilla (VMD), cleft palate. **Bone grafting is necessary** after downfracture; grafts are secured with circumferential wiring or plates.
+
+
+#### 6. Levelling
+
+(`OMS Reference` [p474-p475])
+
+Vertical maxillary asymmetry may be idiopathic or associated with **hemifacial microsomia, Romberg's disease, unilateral condylar hyperplasia, TMJ ankylosis**. The occlusal plane is canted from lack of growth on one side or excess on the other.
+
+**Ways to level**
+
+1. Raise one side.
+2. Lower one side.
+3. Lower one side and raise the other together.
+
+The amount is decided by clinical evaluation and posterior, anterior and lateral cephalometric analysis. In **adults** the mandible must always be repositioned at the same time.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a maxilla on the Le Fort I line with arrows for superior, inferior, anterior, posterior movement and a midpalatal split. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Movements of the maxilla
+
+| Movement | Indication | Special need |
+| --- | --- | --- |
+| Advancement | Cleft, hypoplasia, trauma, severe prognathism | Midpalatal split if width changes |
+| Inferior | VMD, cleft palate | Bone graft |
+| Superior | VME | Bone removal |
+| Levelling | Canted plane | Mandible too in adults |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a maxilla on the Le Fort I line with arrows for superior, inferior, anterior, posterior movement and a midpalatal split.
+
+
+### High-Yield Viva Voce Pearls
+- Unique feature of Le Fort I? (Answer: Corrects vertical, AP and transverse deformity together)
+- Complication rate? (Answer: Low)
+- What keeps the maxilla alive? (Answer: A broad soft tissue pedicle)
+- Name the vascular soft tissues. (Answer: Palate, lateral pharyngeal walls, buccal mucosa)
+- Name two indications for advancement. (Answer: Cleft lip and palate, nasomaxillary hypoplasia)
+- Why advance in severe prognathism? (Answer: To reduce the mandibular set back)
+- How is width changed? (Answer: Additional midpalatal split)
+- Which movement needs grafts? (Answer: Inferior positioning)
+- How are grafts secured? (Answer: Circumferential wiring or bone plates)
+- Name two causes of canted plane. (Answer: Hemifacial microsomia, Romberg's disease)
+- Three ways to level? (Answer: Raise one side, lower one side, or both)
+- Extra step in adults? (Answer: Reposition the mandible)
+
+
+---
+
+<a id='orthog_ch27_lefort_technique'></a>
+## Superior Repositioning by Le Fort I Osteotomy: Operative Technique
+**Category:** Orthognathic Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 17 min read
+
+### High-Yield Key Points
+- For VME with gummy smile and overexposed anterior teeth (OMS Reference, p475).
+- Entire maxilla Le Fort I for superior movement under 5 mm (p476).
+- External reference: Kirschner wire in the nasal bridge (p477).
+- Pterygomaxillary dysjunction with a curved osteotome behind the tuberosity (p479).
+- Fixation at piriform aperture and zygomaticomaxillary buttress (p481).
+
+> [!TIP]
+> **Clinical Pearl:** Seat the condyles passively before fixing the maxilla, or the bite will be wrong when IMF is released.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Describe the surgical technique of Le Fort I osteotomy for superior repositioning of the maxilla.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Pterygomaxillary dysjunction.
+2. **[Predicted]** Le Fort I incision and reference points.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Where is the external reference pin?
+2. **[Predicted]** Where is the final fixation?
+3. **[Predicted]** How is septal deviation prevented?
+
+
+#### 2. Indications
+
+(`OMS Reference` [p475-p476])
+
+**Vertical maxillary excess** with typical "gummy smile" and overexposure of anterior teeth needs superior repositioning; VME often coexists with AP (class II), transverse (posterior cross bite) and vertical (open bite) faults.
+
+**Superior positioning of the entire maxilla (Le Fort I)** when:
+
+- superior movement is **less than 5 mm**;
+- there is an existing functional septal deviation or excessively large inferior turbinates;
+- the maxilla moves as a single unit, or multiple segments move only slightly.
+
+
+#### 3. Incision and Exposure
+
+(`OMS Reference` [p477])
+
+1. Place an **external reference pin** (Kirschner wire through skin into the nasal bridge bone) and measure to a reproducible point on the maxillary incisors whenever vertical change is planned.
+2. **Circumvestibular incision** high in the buccal vestibule from one zygomaticomaxillary buttress across the midline to the other, lower at the midline than posteriorly, through mucosa to periosteum.
+3. Elevate from the anterior nasal floor and reflect the septum from the vomerine groove.
+4. Expose lateral walls superiorly and posteriorly and tunnel to the tuberosity; **nothing is elevated below** the incision.
+5. Elevate nasal mucoperiosteum from the lateral nasal wall from the aperture **10 to 15 mm** posteriorly.
+6. Score **vertical reference points** at the piriform, canine and buttress regions; with calipers mark a point about **4 mm above the canine and first molar apices** to set the first osteotomy line. For superior movement draw a second line above it by the planned distance.
+
+
+#### 4. Osteotomy and Dysjunction
+
+(`OMS Reference` [p478-p479])
+
+1. Elevator submucosally at the piriform aperture; start the cut at the lateral nasal wall, across the lateral maxilla to the buttress, descending posteriorly to the pterygomaxillary fissure; cut buccal to palatal.
+2. After the lower cut make an identical upper cut at the planned level and remove the intervening bone.
+3. Repeat on the other side.
+4. **Pterygomaxillary dysjunction:** curved osteotome behind the tuberosity, directed downward, light tapping, palpating finger guiding to avoid palatal laceration.
+5. **Nasal septum osteotome** separates the septum; straight osteotome cuts the lateral nasal wall posteriorly.
+6. **Downfracture** manually or with mobilization forceps.
+
+
+#### 5. Repositioning and Fixation
+
+(`OMS Reference` [p479-p481])
+
+1. Groove the midline with a round bur to take the septum, or resect its lower part, to avoid deviation.
+2. Trim interferences at the lateral nasal wall and tuberosity with rongeurs; check the superior position.
+3. If segmenting, do the vertical interdental or extraction site cuts first; the transverse palatal cut is easy under vision after downfracture.
+4. Wire the splint to the segments and guide the mandible passively into it with **condyles seated in the fossa**; temporary IMF.
+5. Check vertical correction with calipers; remove more bone if needed.
+6. Fix with intraosseous wiring or small plates at the **piriform aperture and zygomaticomaxillary buttress**.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a frontal maxilla with the two parallel horizontal cuts, the removed strip of bone and plates at piriform rim and zygomatic buttress. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Total versus horseshoe
+
+| Feature | Le Fort I (entire) | Horseshoe |
+| --- | --- | --- |
+| Superior movement | Under 5 mm | 5 to 15 mm |
+| Nasal floor | Moves with maxilla | Left intact |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a frontal maxilla with the two parallel horizontal cuts, the removed strip of bone and plates at piriform rim and zygomatic buttress.
+
+
+### High-Yield Viva Voce Pearls
+- Sign calling for superior repositioning? (Answer: Gummy smile with excess tooth display)
+- Movement limit for conventional Le Fort I? (Answer: Less than 5 mm)
+- External reference used? (Answer: Kirschner wire in the nasal bridge)
+- Incision? (Answer: High circumvestibular)
+- Nasal mucosa elevated how far back? (Answer: 10 to 15 mm)
+- Lower line above the apices? (Answer: About 4 mm)
+- Direction of cut posteriorly? (Answer: Descends to the pterygomaxillary fissure)
+- Osteotome for dysjunction? (Answer: Curved, behind the tuberosity)
+- How is the maxilla downfractured? (Answer: Manually or with mobilization forceps)
+- Prevent septal deviation how? (Answer: Midline groove or trim the septum)
+- Condyle position before fixation? (Answer: Seated in the fossa)
+- Sites of fixation? (Answer: Piriform aperture and zygomaticomaxillary buttress)
+
+
+---
+
+<a id='orthog_ch27_horseshoe'></a>
+## Horseshoe Osteotomy and Surgical Planning for Vertical Maxillary Excess
+**Category:** Orthognathic Surgery | **Standard:** 15-Mark Essay Model | **Reading Time:** 11 min read
+
+### High-Yield Key Points
+- Horseshoe-shaped osteotomy spares the nasal floor (OMS Reference, p477, p481).
+- For superior movement of 5-15 mm, reduced airway or 3-4 segments (p477).
+- More than 5-6 mm superior movement would shrink the nose and flare the alar bases (p481).
+- Transantral cut stops at the first molar to protect the greater palatine bundle (p481).
+- Superior maxillary movement autorotates the mandible forwards and upwards (p481).
+
+> [!TIP]
+> **Clinical Pearl:** Large impaction needs the horseshoe; small impaction needs only a Le Fort I.
+
+### Comprehensive 15-Mark Structural Monograph
+
+#### 1. Likely Exam Questions (Predicted)
+
+*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+
+### Long Essays (10-15 Marks)
+1. **[Predicted]** Discuss the surgical management of vertical maxillary excess.
+
+### Short Notes (5 Marks)
+1. **[Predicted]** Horseshoe-shaped osteotomy.
+2. **[Predicted]** Autorotation of the mandible.
+
+### Brief Answers (2-3 Marks)
+1. **[Predicted]** Indications of horseshoe osteotomy?
+2. **[Predicted]** Which vessel bundle is protected?
+3. **[Predicted]** Effect on alar bases of large impaction?
+
+
+#### 2. Indications and Rationale
+
+(`OMS Reference` [p477, p481])
+
+A **modification of Le Fort I**.
+
+**Indications**
+
+- Superior repositioning of **5 to 15 mm** (major movement).
+- Pre-existing reduced nasal airway not due to septal deviation.
+- Segmentation into **3 to 4 pieces** with considerable individual movement.
+
+Above **5 to 6 mm** of superior movement the nasal cavity is reduced and the alar bases flare, a very unesthetic result. The horseshoe includes the dentoalveolar segment and **spares the central palatal vault**, so the posterior segments can telescope into the maxillary sinus and the nasal floor stays intact.
+
+
+#### 3. Technique
+
+(`OMS Reference` [p481])
+
+1. Soft tissue incision and lateral wall cuts as for Le Fort I.
+2. After the buccal horizontal cut, complete the vertical interdental or extraction site cuts.
+3. Start the **transnasal** palatal osteotomy with a fissure bur, finger on the palate to feel perforation.
+4. Run it from in front of the nasal floor laterally and backwards into the medial antral floor.
+5. Carry the **transantral cut only to the first molar** to spare the **greater palatine neurovascular bundle**.
+6. Behind the first molar the thin palatal bone is fractured along the palatomaxillary and pterygomaxillary sutures with a curved osteotome.
+7. Downfracture excluding the nasal floor using one or two osteotomes in the transnasal cut.
+8. For large anterior impaction remove a horizontal wedge **5 mm above the canine roots**.
+9. The rest is as for Le Fort I.
+
+
+#### 4. Planning for VME
+
+(`OMS Reference` [p481])
+
+According to severity:
+
+1. Superior positioning by **total** maxillary osteotomy.
+2. Superior positioning by **segmental** maxillary osteotomy; **autorotation** of the mandible brings the chin forward and upward, so no mandibular surgery.
+3. Superior positioning with **mandibular advancement** by ramus osteotomy.
+4. The same plus **anterior mandibular subapical** osteotomy and maxillary segmentation.
+5. Additional **genioplasty**.
+
+
+#### Must-Draw Diagram
+
+Draw in exam: a coronal and palatal view showing the horseshoe cut sparing the central vault and intact nasal floor with segments telescoping into the sinus. View the interactive vector diagram in the **Diagrams & Spotters** tab.
+
+
+### Structured Differential Diagnosis & Comparisons
+
+##### Planning ladder for VME
+
+| Option | Mandibular surgery |
+| --- | --- |
+| Total or segmental impaction | None; autorotation |
+| Impaction with advancement | Ramus osteotomy |
+| With subapical | Ramus and subapical |
+| Adjunct | Genioplasty |
+
+
+> [!IMPORTANT]
+> **Must-Draw Diagram / Flowchart:** a coronal and palatal view showing the horseshoe cut sparing the central vault and intact nasal floor with segments telescoping into the sinus.
+
+
+### High-Yield Viva Voce Pearls
+- Another name for nasal floor sparing Le Fort I? (Answer: Horseshoe-shaped osteotomy)
+- Range of superior movement? (Answer: 5 to 15 mm)
+- Segments possible? (Answer: 3 to 4)
+- Problem with large total impaction? (Answer: Smaller nasal cavity and alar flaring)
+- What is spared? (Answer: Central palatal vault and nasal floor)
+- Where do posterior segments telescope? (Answer: Into the maxillary sinus)
+- Bur for transnasal cut? (Answer: Fissure bur)
+- How far back is the transantral cut? (Answer: To the first molar)
+- Bundle protected? (Answer: Greater palatine)
+- Wedge level above canine roots? (Answer: 5 mm)
+- What is autorotation? (Answer: Mandible rotates so the chin moves forward and upward)
+- Adjunct for the chin? (Answer: Genioplasty)
 
 
 ---
@@ -68571,6 +70174,7 @@ Draw in exam: the plasma sterilizer cycle and a comparison of ultrasonic and pla
 - Intubation: tube ID 7.0 (women) and 8.0 (men) mm; depth 21 and 23 cm at incisors; attempt within 30 seconds; confirm by auscultating both lungs.
 - Orthognathic norms: intercanthal 32, interpupillary 65, upper lip 22 (M) 20 (F), incisor show 2.5 mm; Indian SNA 81.5, SNB 79, ANB 2.5; Jarabak 65%; Wit's 0 (F), -1 mm (M).
 - Presurgical orthodontics: decompensate (3-12 months); class II lower 4s, class III upper 4s and lower 5s; no open bite closure; stabilizing wire 3 weeks before surgery; wafer 2-3 mm.
+- Osteotomy: cuts 4-5 mm from apices; BSSO medial cut 2 mm above bundle; extraoral ramus for set back over 10 mm; Le Fort I under 5 mm, horseshoe 5-15 mm; genioplasty cut 4-5 mm below canine apices.
 
 > [!TIP]
 > **Clinical Pearl:** Keep three number sets sharp: the nerve resting potential (-70 to -90 mV), the dose limits (4.4 or 7.0 mg/kg lignocaine; 0.2 or 0.04 mg epinephrine) and the injection depths (PSA 16 mm, Gow-Gates 25 mm, Vazirani-Akinosi 25-30 mm).
@@ -69485,6 +71089,22 @@ Draw in exam: the plasma sterilizer cycle and a comparison of ultrasonic and pla
 | Stabilizing wire | At least 3 weeks before |
 | Rest after surgery | 4 to 6 weeks |
 | Base line | 35 mm canine, 25 mm molar |
+
+
+#### Ch 27: Osteotomy Procedures
+
+| Procedure | Key fact |
+|---|---|
+| Anterior body | Premolar site, anterior to mental foramen |
+| Anterior subapical | Cut 5 mm below apices |
+| Total subapical | Nerve stretches 3 to 6 mm |
+| Genioplasty | Advance up to 8-12 mm |
+| Extraoral subsigmoid | Set back over 10 mm |
+| IVRO | Winstanley 1968 |
+| BSSO | Dal Pont, Hunsuck, Epker modifications |
+| Anterior maxillary | Cut 5 mm above canine apex |
+| Le Fort I | Entire maxilla under 5 mm |
+| Horseshoe | 5 to 15 mm, nasal floor intact |
 
 
 ### High-Yield Viva Voce Pearls
