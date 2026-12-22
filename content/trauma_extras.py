@@ -1042,3 +1042,201 @@ TRAUMA_CHEAT_SECTIONS["ch32"] = {
 | Infraorbital nerve observation | **6-12 months** `[p573]` |
 | Nasal fracture repair | Within **7-10 days**; pack **3-4 days**; splint **5-7 days** `[p576-p577]` |""",
 }
+
+# ================================================================ Chapter 33
+def _svg_mandible_weakness():
+    body = _t(14, 18, "Mandible: areas of weakness and trajectories (OMS Reference p578-p579)", 11, "#0f172a", weight="bold")
+    # schematic lateral mandible
+    body += '<path d="M40,48 L70,48 L84,150 Q110,176 150,176 L260,176 Q300,176 312,150 L312,128 L150,128 L120,48" fill="#fff" stroke="#475569" stroke-width="1.6"/>'
+    body += '<path d="M60,60 Q120,150 250,150" fill="none" stroke="#0369a1" stroke-width="2" stroke-dasharray="6,3"/>'
+    body += _t(190, 120, "trajectories to the condyles", 8, "#0369a1")
+    body += '<circle cx="55" cy="54" r="7" fill="#fecaca" stroke="#b91c1c"/>' + '<circle cx="84" cy="150" r="7" fill="#fecaca" stroke="#b91c1c"/>' + '<circle cx="300" cy="148" r="7" fill="#fecaca" stroke="#b91c1c"/>' + '<circle cx="222" cy="168" r="7" fill="#fecaca" stroke="#b91c1c"/>' + '<circle cx="150" cy="128" r="7" fill="#fecaca" stroke="#b91c1c"/>'
+    body += _t(46, 38, "condylar neck", 8.5, "#b91c1c") + _t(14, 168, "angle", 8.5, "#b91c1c") + _t(262, 196, "symphysis", 8.5, "#b91c1c") + _t(170, 196, "parasymphysis", 8.5, "#b91c1c") + _t(132, 118, "alveolar-basal junction", 8, "#b91c1c")
+    rows = [("Alveolar-basal junction", "line of weakness"), ("Symphysis", "union of halves in 1st year"), ("Parasymphysis", "incisive fossa, mental foramen"), ("Angle", "thick body meets thin ramus"), ("Teeth", "impacted third molar, long canine root"), ("Condylar neck", "slender: protects middle cranial fossa")]
+    for j, (a, b) in enumerate(rows):
+        body += _t(340, 40 + j * 24, a + ": " + b, 9)
+    body += _t(340, 190, "Angle 110-140 degrees; energy 44.6-74.4 kg/m", 8.5, "#334155")
+    return _svg(640, 210, body, 640)
+
+
+def _svg_muscle_pull():
+    body = _t(14, 18, "Muscle pull on mandibular fragments (OMS Reference p580-p581)", 11, "#0f172a", weight="bold")
+    cols = [("Elevators (ramus)", ["Masseter, medial pterygoid, temporalis", "Pull up, forward, medially", "Splint the ramus: minimum displacement"], _GRN),
+            ("Depressors and suprahyoids", ["Mylohyoid, geniohyoid, genioglossus, digastric", "Centripetal: back and down, medially", "Anterior segment collapses"], _RED),
+            ("Lateral pterygoid", ["Medial fossa of the condyle", "Head forward and medially", "Possible lateral rotation"], _BLU)]
+    for i, (h, items, pal) in enumerate(cols):
+        x = 12 + i * 208
+        body += _b(x, 30, 200, 30, [h], pal, 9.5)
+        for j, s in enumerate(items):
+            body += _t(x + 4, 80 + j * 16, s, 8.5)
+    body += _b(12, 140, 300, 34, ["Bilateral canine, oblique line", "Whole anterior section back: tongue fall, airway"], _RED, 8.5)
+    body += _b(328, 140, 300, 34, ["Edentulous body, bilateral", "Bucket handle: digastric and mylohyoid; stabilize early"], _AMB, 8.5)
+    body += _t(14, 196, "Facial expression muscles: no effect. Line through the anterior masseter margin: depressors in front, elevators for the ramus.", 8.5)
+    return _svg(640, 210, body, 640)
+
+
+def _svg_mandible_classes():
+    body = _t(14, 18, "Classification of mandibular fractures (OMS Reference p581-p583)", 11, "#0f172a", weight="bold")
+    regions = [("Body 38%", "symphysis 16%, rest 22%", _AMB), ("Condyle 29%", "", _BLU), ("Angle 25%", "", _RED), ("Ramus 4%", "", _SLT), ("Dentoalveolar 3%", "", _GRN), ("Coronoid 1%", "", _SLT)]
+    for i, (a, b, pal) in enumerate(regions):
+        x = 12 + (i % 3) * 208
+        y = 28 + (i // 3) * 46
+        body += _b(x, y, 200, 36, [a] + ([b] if b else []), pal, 9)
+    body += _b(12, 128, 620, 28, ["Kruger: simple, compound, comminuted, complicated, impacted, greenstick, pathological"], _AMB, 9)
+    body += _b(12, 164, 620, 28, ["Rowe and Killey: dentoalveolar or basal bone (single, double, bilateral, multiple). Dingman and Natvig: regions"], _BLU, 9)
+    body += _t(14, 210, "Location per Olson 1982; ratio mandibular : zygomatic : maxillary = 6:2:1 (Hang 1983); male to female 3:1; age 20-30 years 35%.", 8.5)
+    return _svg(640, 222, body, 640)
+
+
+def _svg_favorability_ao():
+    body = _t(14, 18, "Favorability, Kazanjian and Converse, AO FLOSA (OMS Reference p583-p585)", 11, "#0f172a", weight="bold")
+    items = [("Horizontally favorable", "alveolar margin down and forward", _GRN), ("Horizontally unfavorable", "down and backward", _RED), ("Vertically favorable", "buccal plate back and lingually", _GRN), ("Vertically unfavorable", "lingual plate back and buccally", _RED)]
+    for i, (a, b, pal) in enumerate(items):
+        x = 12 + (i % 2) * 312
+        y = 28 + (i // 2) * 44
+        body += _b(x, y, 304, 36, [a, b], pal, 9)
+    kz = [("Class I", "teeth both sides", _GRN), ("Class II", "teeth one side", _AMB), ("Class III", "both fragments edentulous", _SLT)]
+    for i, (a, b, pal) in enumerate(kz):
+        body += _b(12 + i * 208, 120, 200, 34, [a, b], pal, 9)
+    body += _b(12, 164, 620, 34, ["AO: F number (F0-F4), L site (L1-L8), O occlusion (O0-O2), S soft tissue (S0-S4), A associated (A0-A6)", "Example F0 L1 O0 S0 A0: incomplete, precanine, normal occlusion, closed, none"], _BLU, 8.5)
+    body += _t(14, 216, "Grades of severity: I and II closed; III and IV open; V open with bony defect (gunshot).", 8.5)
+    return _svg(640, 228, body, 640)
+
+
+TRAUMA_SCHEMATICS.update({
+    "trauma_ch33_applied_anatomy_mandible": _svg_mandible_weakness(),
+    "trauma_ch33_muscle_action_displacement_mandibular_fractures": _svg_muscle_pull(),
+    "trauma_ch33_incidence_etiology_kruger_anatomical_classification": _svg_mandible_classes(),
+    "trauma_ch33_favorability_kazanjian_ao_classification": _svg_favorability_ao(),
+})
+
+TRAUMA_FLASHCARDS.update({
+    "trauma_ch33_applied_anatomy_mandible": _fc([
+        ("Angle curvature and energy to fracture?", "110-140 degrees; 44.6-74.4 kg/m (OMS Reference [p578])."),
+        ("Trajectories do what?", "Transmit and disperse masticatory forces to the condyles, protecting the middle cranial fossa (OMS Reference [p579])."),
+        ("Why is the parasymphysis weak?", "Incisive fossa and mental foramen (OMS Reference [p579])."),
+        ("Condylar neck significance?", "Safety mechanism: its fracture spares the middle cranial fossa (OMS Reference [p579])."),
+        ("Atrophic mandible blood supply?", "Depends on periosteum; minimal stripping (OMS Reference [p579])."),
+        ("Severed IAN recovery?", "3-12 months by regeneration (OMS Reference [p580])."),
+    ]),
+    "trauma_ch33_muscle_action_displacement_mandibular_fractures": _fc([
+        ("Centripetal muscles?", "Mylohyoid, geniohyoid, genioglossus, anterior digastric (OMS Reference [p580])."),
+        ("Condylar head displacement?", "Anterior and medial, possible lateral rotation, by lateral pterygoid (OMS Reference [p580])."),
+        ("Which part is well splinted?", "The ramus, by masseter and medial pterygoid (OMS Reference [p580])."),
+        ("Bilateral canine fracture danger?", "Anterior section back: tongue fall and airway obstruction (OMS Reference [p580])."),
+        ("Bucket handle displacement?", "Edentulous bilateral body fractures; respiratory distress; stabilize early (OMS Reference [p581])."),
+    ]),
+    "trauma_ch33_incidence_etiology_kruger_anatomical_classification": _fc([
+        ("Ratio of mandibular, zygomatic, maxillary fractures?", "6:2:1, Hang et al. 1983 (OMS Reference [p581])."),
+        ("Sex ratio and peak age?", "About 3:1 male; 35% at 20-30 years (OMS Reference [p581])."),
+        ("Commonest site (Olson)?", "Body 38%, condyle 29%, angle 25% (OMS Reference [p581])."),
+        ("Commonest cause?", "Vehicular accidents 43%; assault 34% (OMS Reference [p581])."),
+        ("Kruger's types?", "Simple, compound, comminuted, complicated, impacted, greenstick, pathological (OMS Reference [p582])."),
+        ("Greenstick fracture?", "One cortex broken, the other bent; young children (OMS Reference [p582])."),
+    ]),
+    "trauma_ch33_favorability_kazanjian_ao_classification": _fc([
+        ("Horizontally favorable line?", "Alveolar margin downward and forward (OMS Reference [p583])."),
+        ("Vertically unfavorable line?", "Lingual plate obliquely backward and buccally; medial pterygoid pulls inward (OMS Reference [p584])."),
+        ("Kazanjian and Converse?", "Class I teeth both sides; II one side; III edentulous both sides (OMS Reference [p584])."),
+        ("AO letters?", "F number, L location, O occlusion, S soft tissue, A associated fractures (OMS Reference [p584])."),
+        ("Grades of severity?", "I and II closed; III and IV open; V open with bony defect (OMS Reference [p585])."),
+        ("Example fracture formula?", "F0 L1 O0 S0 A0: incomplete, precanine, normal occlusion, closed, none (OMS Reference [p585])."),
+    ]),
+})
+
+TRAUMA_PRESETS.update({
+    "trauma_ch33_applied_anatomy_mandible": {
+        "title": "Mandibular Anatomy Explorer",
+        "types": [
+            {"name": "Structure", "badge": "Archery bow", "hemodynamics": "110-140 degrees | 44.6-74.4 kg/m",
+             "summary": "Horseshoe body, cortical plates and spongiosa trajectories; strongest at the center (p578)."},
+            {"name": "Weak areas", "badge": "Six", "hemodynamics": "Symphysis | Parasymphysis | Angle | Condyle",
+             "summary": "Alveolar-basal junction, symphysis, parasymphysis, angle, tooth sites and condylar neck (p579)."},
+            {"name": "Blood supply", "badge": "Two", "hemodynamics": "IAA | Periosteum",
+             "summary": "Central and peripheral supply; atrophic jaw relies on periosteum (p579)."},
+            {"name": "Nerve", "badge": "IAN", "hemodynamics": "3-12 months",
+             "summary": "Lip paresthesia; recovery depends on approximation, infection, fixation, no interposition (p580)."},
+        ],
+    },
+    "trauma_ch33_muscle_action_displacement_mandibular_fractures": {
+        "title": "Muscle Displacement Explorer",
+        "types": [
+            {"name": "Muscle action", "badge": "Centripetal", "hemodynamics": "Mylohyoid | Geniohyoid | Genioglossus | Digastric",
+             "summary": "Fragments collapse posteriorly or medially; lateral pterygoid moves the condylar head (p580)."},
+            {"name": "Factors", "badge": "Six", "hemodynamics": "Force | Site | Line | Muscle | Teeth | Soft tissue",
+             "summary": "Ramus splinted by masseter and medial pterygoid (p580)."},
+            {"name": "Symphysis and canine", "badge": "Airway", "hemodynamics": "Straight | Oblique | Bilateral",
+             "summary": "Bilateral oblique canine fractures displace the anterior segment back (p580)."},
+            {"name": "Edentulous", "badge": "Bucket handle", "hemodynamics": "Digastric | Mylohyoid",
+             "summary": "Downward and backward angulation; respiratory distress; early stabilization (p581)."},
+        ],
+    },
+    "trauma_ch33_incidence_etiology_kruger_anatomical_classification": {
+        "title": "Mandibular Fracture Classification Explorer",
+        "types": [
+            {"name": "Incidence", "badge": "6:2:1", "hemodynamics": "70% | 3:1 | 20-30 years",
+             "summary": "Mandibular fractures about two-thirds of facial fractures (p581)."},
+            {"name": "Location", "badge": "Olson", "hemodynamics": "Body 38 | Condyle 29 | Angle 25",
+             "summary": "Also ramus 4, dentoalveolar 3, coronoid 1 percent (p581)."},
+            {"name": "Kruger", "badge": "Seven", "hemodynamics": "Simple | Compound | Comminuted",
+             "summary": "Plus complicated, impacted, greenstick and pathological (p582)."},
+            {"name": "Anatomical", "badge": "Two systems", "hemodynamics": "Rowe and Killey | Dingman and Natvig",
+             "summary": "Basal bone involvement versus anatomic region (p582-p583)."},
+        ],
+    },
+    "trauma_ch33_favorability_kazanjian_ao_classification": {
+        "title": "Favorability and AO Explorer",
+        "types": [
+            {"name": "Horizontal", "badge": "Lateral view", "hemodynamics": "Favorable | Unfavorable",
+             "summary": "Downward and forward is favorable; downward and backward is unfavorable (p583-p584)."},
+            {"name": "Vertical", "badge": "Occlusal view", "hemodynamics": "Buccal plate | Lingual plate",
+             "summary": "Buccal to lingual backward is favorable; lingual to buccal is unfavorable (p584)."},
+            {"name": "Kazanjian", "badge": "I II III", "hemodynamics": "Both | One | None",
+             "summary": "Teeth on both, one or neither side of the fracture line (p584)."},
+            {"name": "AO and grades", "badge": "FLOSA", "hemodynamics": "F L O S A | Grade I-V",
+             "summary": "Number, location, occlusion, soft tissue, associated fractures; grades I-V (p584-p585)."},
+        ],
+    },
+})
+
+TRAUMA_COMPARISONS.extend([
+    {
+        "id": "comp_horizontal_vs_vertical_favorability",
+        "title": "Horizontally versus Vertically Favorable Angle Fractures",
+        "table": [
+            ["View", "Oblique lateral radiograph", "Occlusal (from above)"],
+            ["Favorable line", "Alveolar margin downward and forward", "Buccal plate obliquely backward and lingually"],
+            ["Unfavorable line", "Alveolar margin downward and backward", "Lingual plate obliquely backward and buccally"],
+        ],
+    },
+    {
+        "id": "comp_simple_vs_compound_mandibular_fracture",
+        "title": "Simple versus Compound Mandibular Fracture (Kruger)",
+        "table": [
+            ["Communication", "None with exterior or interior", "Through skin, mucosa or periodontal membrane"],
+            ["Typical sites", "Condyle, coronoid process, ascending ramus", "All fractures of the tooth-bearing area"],
+        ],
+    },
+])
+
+TRAUMA_CHEAT_KEY_POINTS.extend([
+    "Mandible anatomy and classification (Ch 33): angle 110-140 degrees; 44.6-74.4 kg/m to fracture; ratio 6:2:1 (Hang 1983); body 38%, condyle 29%, angle 25% (Olson 1982); Kruger's seven types; Kazanjian and Converse Class I-III; AO FLOSA; grades I-V (OMS Reference, p578-p585).",
+])
+
+TRAUMA_CHEAT_SECTIONS["ch33"] = {
+    "title": "Mandible Anatomy and Classification of Fractures (Ch 33): Numbers and Rules",
+    "content": """| Item | Exact Value / Fact (`OMS Reference`) |
+|---|---|
+| Angle curvature; energy to fracture | **110-140 degrees**; **44.6-74.4 kg/m** `[p578]` |
+| Symphysis union | **1st year of life** `[p579]` |
+| Severed IAN regeneration | **3-12 months** `[p580]` |
+| Incidence ratio (Hang 1983) | Mandibular : zygomatic : maxillary **6:2:1**; nearly **70%** of facial fractures `[p581]` |
+| Sex ratio; peak age | **3:1** male; **35%** at **20-30 years** `[p581]` |
+| Single, double, multiple | **53%**, **37%**, **10%** `[p581]` |
+| Olson 1982 location | Body **38%** (symphysis **16%**, rest **22%**), condyle **29%**, angle **25%**, ramus **4%**, dentoalveolar **3%**, coronoid **1%** `[p581]` |
+| Etiology | Vehicular **43%**, assault **34%**, industrial **10%**, fall **7%**, sports **4%**, pathological **2%** `[p581]` |
+| Kruger types | Simple, compound, comminuted, complicated, impacted, greenstick, pathological `[p582]` |
+| Kazanjian and Converse | Class **I** teeth both sides; **II** one side; **III** both edentulous `[p584]` |
+| AO FLOSA | F **0-4**; L **1-8**; O **0-2**; S **0-4**; A **0-6** `[p584-p585]` |
+| Grades of severity | **I, II** closed; **III, IV** open; **V** open with bony defect `[p585]` |""",
+}

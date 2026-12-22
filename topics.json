@@ -836,18 +836,94 @@
     ]
   },
   {
-    "id": "rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
-    "title": "Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications",
-    "category": "Rapid Revision & Cheat Sheet",
-    "readMinutes": 19,
-    "readingTime": "19 min read",
+    "id": "applied-surgical-anatomy-of-the-mandible-structure-trajectories-areas-of-weakness-blood-supply-and-nerve-supply",
+    "title": "Applied Surgical Anatomy of the Mandible: Structure, Trajectories, Areas of Weakness, Blood Supply and Nerve Supply",
+    "category": "Maxillofacial Trauma",
+    "readMinutes": 10,
+    "readingTime": "10 min read",
     "portal": "omfs",
     "portalName": "Oral and Maxillofacial Surgery Pro",
     "paper": "Year IV \u00b7 OMFS",
     "chapter": 45,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/applied-surgical-anatomy-of-the-mandible-structure-trajectories-areas-of-weakness-blood-supply-and-nerve-supply",
+    "order": 45,
+    "tags": [
+      "Maxillofacial Trauma",
+      "omfs",
+      "applied-surgical-anatomy-of-the-mandible-structure-trajectories-areas-of-weakness-blood-supply-and-nerve-supply"
+    ]
+  },
+  {
+    "id": "muscle-action-and-displacement-of-mandibular-fractures-symphysis-canine-body-and-edentulous-mandible",
+    "title": "Muscle Action and Displacement of Mandibular Fractures: Symphysis, Canine, Body and Edentulous Mandible",
+    "category": "Maxillofacial Trauma",
+    "readMinutes": 7,
+    "readingTime": "7 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 46,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/muscle-action-and-displacement-of-mandibular-fractures-symphysis-canine-body-and-edentulous-mandible",
+    "order": 46,
+    "tags": [
+      "Maxillofacial Trauma",
+      "omfs",
+      "muscle-action-and-displacement-of-mandibular-fractures-symphysis-canine-body-and-edentulous-mandible"
+    ]
+  },
+  {
+    "id": "mandibular-fractures-incidence-etiology-kruger-s-general-classification-and-anatomical-classifications",
+    "title": "Mandibular Fractures: Incidence, Etiology, Kruger's General Classification and Anatomical Classifications",
+    "category": "Maxillofacial Trauma",
+    "readMinutes": 9,
+    "readingTime": "9 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 47,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/mandibular-fractures-incidence-etiology-kruger-s-general-classification-and-anatomical-classifications",
+    "order": 47,
+    "tags": [
+      "Maxillofacial Trauma",
+      "omfs",
+      "mandibular-fractures-incidence-etiology-kruger-s-general-classification-and-anatomical-classifications"
+    ]
+  },
+  {
+    "id": "favorable-and-unfavorable-fractures-kazanjian-and-converse-classification-ao-flosa-classification-and-grades-of-severity",
+    "title": "Favorable and Unfavorable Fractures, Kazanjian and Converse Classification, AO (FLOSA) Classification and Grades of Severity",
+    "category": "Maxillofacial Trauma",
+    "readMinutes": 9,
+    "readingTime": "9 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 48,
+    "type": "essay",
+    "url": "https://krrish41.github.io/oral-surgery/#/topic/favorable-and-unfavorable-fractures-kazanjian-and-converse-classification-ao-flosa-classification-and-grades-of-severity",
+    "order": 48,
+    "tags": [
+      "Maxillofacial Trauma",
+      "omfs",
+      "favorable-and-unfavorable-fractures-kazanjian-and-converse-classification-ao-flosa-classification-and-grades-of-severity"
+    ]
+  },
+  {
+    "id": "rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
+    "title": "Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications",
+    "category": "Rapid Revision & Cheat Sheet",
+    "readMinutes": 20,
+    "readingTime": "20 min read",
+    "portal": "omfs",
+    "portalName": "Oral and Maxillofacial Surgery Pro",
+    "paper": "Year IV \u00b7 OMFS",
+    "chapter": 49,
     "type": "cheat-sheet",
     "url": "https://krrish41.github.io/oral-surgery/#/topic/rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
-    "order": 45,
+    "order": 49,
     "tags": [
       "Rapid Revision & Cheat Sheet",
       "omfs",
