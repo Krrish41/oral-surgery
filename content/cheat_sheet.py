@@ -174,3 +174,11 @@ _sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)
 from content.cyst_extras import CYST_CHEAT_KEY_POINTS, CYST_CHEAT_SECTIONS
 CHAPTERS[0]['key_points'].extend(CYST_CHEAT_KEY_POINTS)
 CHAPTERS[0]['sections'].extend(CYST_CHEAT_SECTIONS[k] for k in sorted(CYST_CHEAT_SECTIONS))
+
+
+# --- Chapter 38: Benign Tumors (content/cyst_ch38_extras.py) ---
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from content.cyst_ch38_extras import TUMOR_CHEAT_KEY_POINTS, TUMOR_CHEAT_SECTIONS
+CHAPTERS[0]['key_points'].extend(TUMOR_CHEAT_KEY_POINTS)
+CHAPTERS[0]['sections'].extend(TUMOR_CHEAT_SECTIONS[k] for k in sorted(TUMOR_CHEAT_SECTIONS))
