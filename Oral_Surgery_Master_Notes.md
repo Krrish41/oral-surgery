@@ -2,6 +2,12 @@
 
 *Comprehensive Clinical Oral Surgery Study Guide for Final-Year BDS (Year IV) Examinations based on primary references & Year IV University Blueprints*
 
+**[Star BDS Clinical Vault on GitHub](https://github.com/Krrish41/bds-vault)** if these notes help you.
+
+**Books behind these notes**
+
+- **OMS** = Textbook of Oral and Maxillofacial Surgery, 4th edition (2016) (Neelima Anil Malik). Printed page = page shown minus 18.
+
 ## Curriculum Table of Contents
 1. [Oral and Maxillofacial Surgery: Definition, History and Scope](#prin_ch01_definition_scope) - *Principles of Oral Surgery*
 2. [Goals of Undergraduate Training, Team Approach and Newer Advances](#prin_ch01_training_team) - *Principles of Oral Surgery*
@@ -504,7 +510,7 @@
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define oral and maxillofacial surgery. Describe the scope of the specialty.
@@ -664,7 +670,7 @@ Draw in exam: a hub and spoke chart: oral and maxillofacial surgery in the centr
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the objectives of undergraduate training in oral and maxillofacial surgery.
@@ -806,7 +812,7 @@ Draw in exam: a flowchart from history and examination to diagnosis, then a deci
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the diagnostic sequence and the method of history taking in an oral surgical patient.
@@ -971,7 +977,7 @@ Draw in exam: a five step ladder: history, examination, radiology, laboratory, f
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the extraoral examination of a patient with a maxillofacial swelling or injury.
@@ -1181,7 +1187,7 @@ Draw in exam: a face showing the bilateral palpation order from supraorbital rid
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the intraoral examination of an oral surgical patient.
@@ -1310,7 +1316,7 @@ Draw in exam: an open mouth map with the areas to examine numbered in order. Vie
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the role of radiographs in oral surgical diagnosis.
@@ -1497,7 +1503,7 @@ Draw in exam: a table of views with what each shows, and two sketches: film besi
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Enumerate the extraoral radiographs used in oral and maxillofacial surgery and the structures each shows.
@@ -1634,7 +1640,7 @@ Draw in exam: a skull with beam directions marked for Water's, PA mandible, subm
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe computed tomography and its uses in maxillofacial surgery.
@@ -1809,7 +1815,7 @@ Draw in exam: the tomography fulcrum diagram, and the three CT planes on a head.
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe magnetic resonance imaging and its applications in the maxillofacial region. Compare it with CT.
@@ -1976,7 +1982,7 @@ Draw in exam: the echo principle: transducer, sound entering tissue, reflection 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe radionuclide imaging and its applications in the maxillofacial region.
@@ -2118,7 +2124,7 @@ Draw in exam: a skeleton or jaw with one hot and one cold area labelled with the
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the contrast radiographic techniques used in maxillofacial surgery.
@@ -2246,7 +2252,7 @@ Draw in exam: three columns: duct, joint space, artery, each with what the contr
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the hematological investigations done before oral surgery.
@@ -2387,7 +2393,7 @@ Draw in exam: a differential count chart with the five cells and their normal pe
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the biochemical investigations relevant to a patient for oral surgery.
@@ -2546,7 +2552,7 @@ Draw in exam: a box chart of normal values grouped as renal, electrolytes, liver
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define biopsy. Describe its indications, types and principles.
@@ -2702,7 +2708,7 @@ Draw in exam: a decision tree: suspicious, infective, obvious cause, or unexplai
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the adjunctive screening methods for oral cancer.
@@ -2872,7 +2878,7 @@ Draw in exam: a toluidine blue sequence: water, acetic acid, dye, acetic acid, w
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Classify biopsy techniques and describe incisional and excisional biopsy.
@@ -3027,7 +3033,7 @@ Draw in exam: an incisional wedge with length three times width reaching into no
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the principles to be followed during a biopsy procedure and the handling of the specimen.
@@ -3183,7 +3189,7 @@ Draw in exam: a specimen bottle with ten volumes of formalin and a suture tagged
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Classify the physical status of a patient and describe the stress reduction protocol.
@@ -3313,7 +3319,7 @@ Draw in exam: a five step ASA ladder with E marked as a prefix, and a box list o
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the management of a patient on anticoagulant therapy who needs an extraction.
@@ -3475,7 +3481,7 @@ Draw in exam: a three band INR scale: 2.0-3.0 continue, 2.5-3.5 may alter, above
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the dental management of a patient with ischemic heart disease.
@@ -3630,7 +3636,7 @@ Draw in exam: an angina chairside flowchart from stop, nitroglycerin, monitor, t
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Classify hypertension and describe the management of a hypertensive patient for oral surgery.
@@ -3790,7 +3796,7 @@ Draw in exam: a blood pressure ladder from normal to crisis with the dental acti
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the dental management of an asthmatic patient.
@@ -3938,7 +3944,7 @@ Draw in exam: a chairside asthma checklist: dose, inhaler, time, oxygen, trigger
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the management of patients with renal and hepatic disease for oral surgery.
@@ -4047,7 +4053,7 @@ Draw in exam: two columns, kidney and liver, each with tests and precautions. Vi
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the pre, intra and postoperative management of a diabetic patient for oral surgery.
@@ -4183,7 +4189,7 @@ Draw in exam: the sliding scale table and a two column comparison of hypoglycemi
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the surgical management of patients with thyroid and adrenal disorders.
@@ -4300,7 +4306,7 @@ Draw in exam: a balance: hypo and hyper signs on each side with their crises. Vi
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the management of a hemophiliac patient requiring extraction.
@@ -4448,7 +4454,7 @@ Draw in exam: the coagulation cascade with intrinsic, extrinsic and common arms.
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Classify the oral lesions associated with HIV infection.
@@ -4588,7 +4594,7 @@ Draw in exam: a three tier pyramid of HIV oral lesion groups with examples. View
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the management of occupational exposure to HIV.
@@ -4750,7 +4756,7 @@ Draw in exam: a time line: first aid, report, PEP within 2 hours, cut off 72 hou
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the protocol for surgery in an HIV positive patient.
@@ -4911,7 +4917,7 @@ Draw in exam: the theatre flow for an HIV positive case from posting to disinfec
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the oral complications of radiotherapy and the dental management before, during and after it.
@@ -5041,7 +5047,7 @@ Draw in exam: a radiation time line with mucositis, xerostomia, caries, trismus 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the management of a pregnant patient requiring oral surgery, including drug prescribing.
@@ -5203,7 +5209,7 @@ Draw in exam: three trimester boxes with the risk in each and the safe window ma
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the handling of surgical instruments and the instruments used to prepare and drape the field.
@@ -5338,7 +5344,7 @@ Draw in exam: the instruments from transfer to draping, with the key feature of 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the instruments used for incising and dissecting soft tissues.
@@ -5447,7 +5453,7 @@ Draw in exam: blades 10, 11, 12 and 15 side by side with their uses. View the in
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the retractors used in oral and maxillofacial surgery.
@@ -5572,7 +5578,7 @@ Draw in exam: a chart of retractors grouped by the job each one does. View the i
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the periosteal elevators and the methods of reflecting a mucoperiosteal flap.
@@ -5677,7 +5683,7 @@ Draw in exam: the steps of raising a flap: probe, pointed end, then broad end wi
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the instruments used for achieving hemostasis and for holding soft tissue.
@@ -5798,7 +5804,7 @@ Draw in exam: a chart of holding forceps by the tissue each one grips. View the 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe Hilton's method of drainage of an abscess and the instruments used.
@@ -5917,7 +5923,7 @@ Draw in exam: the Hilton method step by step. View the interactive vector diagra
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the instruments used to hold, cut and remove bone.
@@ -6033,7 +6039,7 @@ Draw in exam: the working edges of a unibevel chisel and a bibevel osteotome. Vi
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the rotary instruments and saws used in oral surgery.
@@ -6128,7 +6134,7 @@ Draw in exam: a chart of the common burs, their uses and the Gigli saw set. View
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the instruments used to suture soft tissue and to keep a clean surgical field.
@@ -6238,7 +6244,7 @@ Draw in exam: a chart of suturing and suction instruments with the key feature o
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the tracheostomy set and its instruments.
@@ -6351,7 +6357,7 @@ Draw in exam: the tracheostomy set: the two hooks, dilator and three tube parts 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the instruments used in the treatment of jaw and nasal fractures.
@@ -6463,7 +6469,7 @@ Draw in exam: a chart of trauma instruments by bone and task. View the interacti
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Name the special instruments used in orthognathic surgery and their uses.
@@ -6560,7 +6566,7 @@ Draw in exam: a chart matching each osteotomy to its instrument. View the intera
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** What is surgical drainage? Describe the indications and types of drains used in oral and maxillofacial surgery.
@@ -6702,7 +6708,7 @@ Draw in exam: a chart of drain types, including the Ryle's tube marks. View the 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the principles, types and precautions of surgical diathermy.
@@ -6830,7 +6836,7 @@ Draw in exam: the monopolar circuit through the patient and the bipolar current 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define suture. Classify suture materials and discuss the factors governing their selection.
@@ -6945,7 +6951,7 @@ Draw in exam: a chart of suture classes by resorbability, filaments, coating and
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Tabulate the common suture materials with their source, absorption and uses.
@@ -7041,7 +7047,7 @@ Draw in exam: a chart of the materials sorted by absorbable or not and natural o
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** What are the requisites of an ideal suture material? Discuss the principles of its selection.
@@ -7162,7 +7168,7 @@ Draw in exam: a chart matching each clinical situation to the suture chosen. Vie
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the nonabsorbable suture materials.
@@ -7270,7 +7276,7 @@ Draw in exam: a chart of the nonabsorbable sutures with one key property each. V
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe surgical catgut.
@@ -7361,7 +7367,7 @@ Draw in exam: a chart of strength loss times for plain and chromic gut. View the
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe synthetic absorbable sutures with special reference to polyglactin 910.
@@ -7466,7 +7472,7 @@ Draw in exam: the Vicryl family with the ratio of its monomers and strength time
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Write a note on monofilament synthetic absorbable sutures.
@@ -7553,7 +7559,7 @@ Draw in exam: a strength support comparison of Vicryl Rapide, Monocryl, Vicryl a
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the suture needles.
@@ -7662,7 +7668,7 @@ Draw in exam: a half circle needle with its swaged end, body, point and grasping
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** State the principles of suturing. Describe the surgical knots.
@@ -7765,7 +7771,7 @@ Draw in exam: the throws of a surgeon's knot and a granny knot shown in order. V
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the various suturing techniques with their indications.
@@ -7874,7 +7880,7 @@ Draw in exam: surface views of interrupted, continuous, mattress and figure of 8
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe suture removal and alternatives to suturing.
@@ -7971,7 +7977,7 @@ Draw in exam: the three steps of suture removal and the closure alternatives. Vi
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define asepsis, antisepsis, disinfection and sterilization. Classify dental instruments by their sterilization requirement.
@@ -8125,7 +8131,7 @@ Draw in exam: a three column chart of critical, semicritical and noncritical ins
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the processing of contaminated instruments from the operatory to storage.
@@ -8305,7 +8311,7 @@ Draw in exam: a flowchart: transport, clean and decontaminate, pack with indicat
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Classify methods of sterilization. Describe the principle, types, cycle and monitoring of an autoclave.
@@ -8492,7 +8498,7 @@ Draw in exam: a time and temperature curve of an autoclave cycle showing the thr
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the methods of monitoring sterilization.
@@ -8601,7 +8607,7 @@ Draw in exam: a three branch chart of sterilization monitoring: mechanical, chem
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe dry heat sterilization with its temperature and time relations.
@@ -8758,7 +8764,7 @@ Draw in exam: the temperature and time table of dry heat (160, 170, 150, 140 deg
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the non heat methods of sterilization.
@@ -8900,7 +8906,7 @@ Draw in exam: a comparison chart of ethylene oxide, chemical vapor and irradiati
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define disinfection. Describe the methods of disinfection and the chemical disinfectants used in oral surgery.
@@ -9077,7 +9083,7 @@ Draw in exam: a table of the chemical disinfectants with mechanism, spectrum, sp
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define antiseptic. Describe the antiseptics used in oral surgery.
@@ -9227,7 +9233,7 @@ Draw in exam: a spectrum grid of alcohol, quaternary ammonium, hexachlorophene a
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the operating room protocol for asepsis.
@@ -9363,7 +9369,7 @@ Draw in exam: four concentric zones of the theater from outer to aseptic, with t
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the technique of surgical hand scrubbing and gloving.
@@ -9493,7 +9499,7 @@ Draw in exam: a hand and forearm diagram with numbered arrows from fingertips to
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the preparation of the patient for an oral surgical procedure.
@@ -9621,7 +9627,7 @@ Draw in exam: a face with concentric arrows showing scrubbing from the center ou
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define cross infection. Describe its pathways, routes of transmission and the chain of infection in dental practice.
@@ -9793,7 +9799,7 @@ Draw in exam: a chain of three linked rings (pathogen, portal of entry, suscepti
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the infectious diseases of concern in dental practice and their control.
@@ -9925,7 +9931,7 @@ Draw in exam: a chart of viruses of dental concern sorted by inhalation versus i
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe hepatitis B infection, its serology, transmission and the precautions for the dental team.
@@ -10033,7 +10039,7 @@ Draw in exam: a timeline of hepatitis B exposure showing incubation 45 to 180 da
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the HIV infection, its transmission, clinical features and oral manifestations.
@@ -10193,7 +10199,7 @@ Draw in exam: a three tier pyramid of the oral lesions of HIV, with Group I at t
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** What are universal precautions? Describe the barrier techniques used by the dental team.
@@ -10350,7 +10356,7 @@ Draw in exam: a dental operator figure labelled with gown, mask, eye protection,
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the disinfection of dental operatory surfaces and equipment.
@@ -10520,7 +10526,7 @@ Draw in exam: a plan view of the surgery showing zone A around the chair and zon
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the prevention and management of a needlestick injury in the dental clinic.
@@ -10679,7 +10685,7 @@ Draw in exam: a flowchart after a needlestick: wash, inform, test both, then HBV
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the infection control protocol while operating on an HIV positive patient.
@@ -10814,7 +10820,7 @@ Draw in exam: a flowchart of the theater protocol: list last, double glove, no t
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the segregation and disposal of biomedical waste.
@@ -10971,7 +10977,7 @@ Draw in exam: four colour labelled containers (yellow, red, blue or white, black
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define antibiotic. Classify antimicrobial agents and describe their mechanisms of action.
@@ -11100,7 +11106,7 @@ Draw in exam: a bacterial cell with six arrows showing the sites of action: wall
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the principles of antibiotic therapy in oral surgery.
@@ -11212,7 +11218,7 @@ Draw in exam: a decision chart for choosing an antibiotic: diagnosis, culture, a
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss antimicrobial combinations, prophylaxis and principles of administration.
@@ -11372,7 +11378,7 @@ Draw in exam: a time line of an antibiotic course: start, review at 48 to 72 hou
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the penicillins: classification, administration, adverse effects and precautions.
@@ -11517,7 +11523,7 @@ Draw in exam: the beta-lactam nucleus as two fused rings, with the site attacked
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the cephalosporins with their classification.
@@ -11627,7 +11633,7 @@ Draw in exam: a four step ladder of generations with two drugs on each step and 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the tetracyclines: classification, mechanism, spectrum, uses and adverse effects.
@@ -11798,7 +11804,7 @@ Draw in exam: a ribosome with its 30S subunit blocked, and a tooth bud showing w
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe erythromycin: spectrum, preparations, adverse effects and interactions.
@@ -11923,7 +11929,7 @@ Draw in exam: a hub chart of erythromycin interactions with each interacting dru
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the sulfonamides and quinolones used in oral surgery.
@@ -12062,7 +12068,7 @@ Draw in exam: the folate pathway from PABA to DNA with the two blocks of co-trim
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Classify antiviral agents and describe acyclovir.
@@ -12183,7 +12189,7 @@ Draw in exam: a time line of a herpes lesion showing prodrome, vesicles and crus
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the aminoglycosides and vancomycin.
@@ -12297,7 +12303,7 @@ Draw in exam: an ear and a kidney marked as targets of aminoglycoside toxicity, 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Classify antifungal agents and describe the polyenes used in oral candidiasis.
@@ -12422,7 +12428,7 @@ Draw in exam: a fungal cell membrane with ergosterol and a polyene forming a por
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the azole antifungals used in oral candidiasis.
@@ -12568,7 +12574,7 @@ Draw in exam: a comparison chart of the five named azoles with preparation and d
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe metronidazole and clindamycin in oral surgery.
@@ -12683,7 +12689,7 @@ Draw in exam: two side by side boxes of metronidazole and clindamycin with spect
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe antibiotic prophylaxis for infective endocarditis in dental practice.
@@ -12832,7 +12838,7 @@ Draw in exam: a flowchart: cardiac risk, then procedure type, then oral ability 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10–15 Marks)
 1. **[Predicted]** Define local anesthesia. Classify local anesthetic agents. Discuss the theories of mechanism of action, pharmacology, maximum recommended doses, and toxicity of lignocaine.
@@ -13023,7 +13029,7 @@ Draw in exam: Plot resting potential `-70 to -90 mV`, threshold, rapid `Na+` inf
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10–15 Marks)
 1. **[Predicted]** Define local anesthesia. Classify local anesthetic agents. Discuss the theories of mechanism of action, pharmacology, maximum recommended doses, and toxicity of lignocaine.
@@ -13412,7 +13418,7 @@ Draw a three-column chart of the maximum epinephrine dose for a healthy adult (0
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Short Notes (5 Marks)
 7. **[Predicted]** Armamentarium for local anesthesia (syringe types, needle gauge/length/bevel, parts of dental cartridge).
@@ -13673,7 +13679,7 @@ Draw a dental cartridge with its four parts (glass tube, rubber stopper, alumini
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Short Notes (5 Marks)
 2. **[Predicted]** Posterior superior alveolar (PSA) nerve block — landmarks, technique, and complications.
@@ -13841,7 +13847,7 @@ Draw the five maxillary blocks (PSA, infraorbital, greater palatine, nasopalatin
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10–15 Marks)
 3. **[Predicted]** Describe in detail the pterygomandibular (inferior alveolar) nerve block: nerves and areas anesthetized, anatomical landmarks with significance, direct and indirect techniques, signs and symptoms, causes of failure, and errors during injection.
@@ -14079,7 +14085,7 @@ Draw in exam: Medial aspect of mandibular ramus showing condylar neck (Gow-Gates
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10–15 Marks)
 5. **[Predicted]** Classify the complications of local anesthesia (local and systemic). Discuss the etiology, prevention, and management of trismus, hematoma, persistent paresthesia, facial nerve paralysis, needle breakage, and tissue sloughing.
@@ -14222,7 +14228,7 @@ Draw a five-column chart linking trismus, hematoma, persistent paresthesia, faci
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define general anesthesia. Describe its components and the concept of balanced anesthesia.
@@ -14341,7 +14347,7 @@ Draw in exam: a box of general anesthesia split into analgesia, amnesia, unconsc
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Trace the history of anesthesia in dentistry and discuss the choice of pain and anxiety control methods.
@@ -14470,7 +14476,7 @@ Draw in exam: a sloping dose line marking light sedation, deeper sedation, light
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the problems of general anesthesia in a dental chair.
@@ -14581,7 +14587,7 @@ Draw in exam: a seated patient with the shared airway, throat pack, pooled venou
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the preanesthetic evaluation of a patient posted for oral surgery under general anesthesia.
@@ -14725,7 +14731,7 @@ Draw in exam: an A to G ladder, each rung carrying its one line item from Table 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the examination of the airway and the causes of difficult laryngoscopy.
@@ -14864,7 +14870,7 @@ Draw in exam: a head and neck profile marking teeth, mouth opening, chin to hyoi
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the clinical tests used to predict difficult laryngoscopy.
@@ -14979,7 +14985,7 @@ Draw in exam: four open mouths showing the structures visible in Mallampati clas
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the cardiovascular and respiratory assessment of a patient before general anesthesia.
@@ -15107,7 +15113,7 @@ Draw in exam: a risk triangle with difficult airway, aspiration and sedative int
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the ASA physical status classification and the preoperative investigations.
@@ -15218,7 +15224,7 @@ Draw in exam: a staircase from ASA I to ASA V with the E suffix and class VI bes
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the preoperative preparation of a patient for oral surgery, including counselling and consent.
@@ -15355,7 +15361,7 @@ Draw in exam: a forearm with three graded injections: intradermal 1:100, intrade
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define premedication. Discuss its objectives and the factors deciding drug selection.
@@ -15465,7 +15471,7 @@ Draw in exam: a clock face running from two hours to two minutes before surgery,
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the routes of administration of premedication with their merits and demerits.
@@ -15586,7 +15592,7 @@ Draw in exam: a head and body figure with arrows for oral, sublingual, intranasa
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Classify premedicant drugs and describe the benzodiazepines in detail.
@@ -15736,7 +15742,7 @@ Draw in exam: a time line comparing midazolam and diazepam, with flumazenil show
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe ketamine as a premedicant with its advantages, disadvantages and doses.
@@ -15852,7 +15858,7 @@ Draw in exam: a child figure with the four ketamine dose routes and arrows for r
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the use of opioids in premedication.
@@ -15972,7 +15978,7 @@ Draw in exam: a potency ladder with fentanyl, morphine, pethidine and pentazocin
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe anticholinergic drugs used in premedication and compare atropine with glycopyrrolate.
@@ -16104,7 +16110,7 @@ Draw in exam: the SA node and salivary gland with muscarinic block, and a blood 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss aspiration prophylaxis before general anesthesia.
@@ -16231,7 +16237,7 @@ Draw in exam: a stomach with the lower esophageal sphincter and pylorus, marking
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe premedication for day care, maxillofacial surgery and children, with fasting guidelines.
@@ -16353,7 +16359,7 @@ Draw in exam: a fasting ladder of 2, 4, 6 and 8 hours with the foods on each ste
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** How will you modify pre-existing drug therapy before general anesthesia?
@@ -16474,7 +16480,7 @@ Draw in exam: a time line before surgery with MAO inhibitor at weeks, lithium at
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Write the preoperative instructions given to a patient before general anesthesia.
@@ -16584,7 +16590,7 @@ Draw in exam: a patient figure ready for theatre with each removable item labell
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the anesthesia machine, its parts and hazards.
@@ -16701,7 +16707,7 @@ Draw in exam: a block diagram: cylinders and pipeline, flow meters, vaporizer, b
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe anesthetic breathing systems and their classification.
@@ -16820,7 +16826,7 @@ Draw in exam: a circle system with reservoir bag, inspiratory and expiratory lim
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the laryngoscope and the technique of direct laryngoscopy.
@@ -16944,7 +16950,7 @@ Draw in exam: two sagittal sections comparing curved and straight blade tip posi
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe endotracheal tubes: indications, types and special varieties.
@@ -17055,7 +17061,7 @@ Draw in exam: a cuffed tube labelled with bevel, cuff, inflating line, pilot bal
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the oral and nasal airways, their insertion and contraindications.
@@ -17181,7 +17187,7 @@ Draw in exam: a sagittal head showing an oral airway behind the tongue and a nas
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the laryngeal mask airway with its insertion, advantages and disadvantages.
@@ -17309,7 +17315,7 @@ Draw in exam: an inflated laryngeal mask seated over the laryngeal inlet, and an
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the monitoring equipment used under general anesthesia.
@@ -17429,7 +17435,7 @@ Draw in exam: a chest with three ECG electrodes, a finger probe and a square cap
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the devices used for oxygen delivery.
@@ -17541,7 +17547,7 @@ Draw in exam: a ladder of devices from nasal prongs to reservoir mask with valve
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the intravenous infusion equipment and fluids used during anesthesia.
@@ -17656,7 +17662,7 @@ Draw in exam: an infusion bottle, Murphy chamber, drip controller, three way tap
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the newer devices used for difficult intubation.
@@ -17752,7 +17758,7 @@ Draw in exam: a video laryngoscope with camera at the blade tip, cable and scree
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the phases of general anesthesia and the properties of an ideal anesthetic agent.
@@ -17894,7 +17900,7 @@ Draw in exam: a time line of induction, maintenance and emergence with the drugs
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define MAC. Compare the commonly used inhalational anesthetic agents.
@@ -18052,7 +18058,7 @@ Draw in exam: vaporizer to alveoli to blood to brain, with MAC and blood gas coe
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe Guedel's stages of anesthesia with their clinical signs.
@@ -18182,7 +18188,7 @@ Draw in exam: the Guedel chart: four stages down the side and respiration, pupil
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Write the properties and actions of ether.
@@ -18283,7 +18289,7 @@ Draw in exam: a box of ether's properties: boiling point, MAC, blood gas coeffic
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe halothane with its advantages, disadvantages and complications.
@@ -18342,7 +18348,7 @@ Draw in exam: a box of ether's properties: boiling point, MAC, blood gas coeffic
 - Dilates skin and muscle vessels
 - **Sensitizes the myocardium to catecholamines**, serious with adrenaline and hypercapnia; strong depressant and vagomimetic. Avoid hypoxemia, hypercapnia and adrenaline above 1 in 100,000
 - Reduces gut motility
-- Printed "severe postoperative nausea and vomiting", which contradicts the advantage above
+- Postoperative nausea and vomiting are **uncommon**, as the advantage above says (the page also prints "severe")
 - Shivering raises oxygen need and causes hypoxemia
 
 
@@ -18430,7 +18436,7 @@ Draw in exam: the halothane formula with arrows to heart (arrhythmia), liver (he
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Compare isoflurane and sevoflurane.
@@ -18549,7 +18555,7 @@ Draw in exam: two columns comparing smell, induction use, heart, liver and kidne
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe nitrous oxide with its properties, uses and hazards.
@@ -18673,7 +18679,7 @@ Draw in exam: alveolus showing nitrous oxide leaving blood at the end of anesthe
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** How is nitrous oxide pollution controlled and what are the zones of nitrous oxide anesthesia?
@@ -18774,7 +18780,7 @@ Draw in exam: a bar of nitrous oxide concentration from 6 to 80% split into the 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Compare the intravenous induction agents.
@@ -18899,7 +18905,7 @@ Draw in exam: four columns, one per agent, with class, dose and main caution. Vi
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Classify muscle relaxants and describe their mechanism and reversal.
@@ -19017,7 +19023,7 @@ Draw in exam: a neuromuscular junction showing suxamethonium activating and a no
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe emergence from anesthesia and postoperative management, including fluid therapy.
@@ -19145,7 +19151,7 @@ Draw in exam: a flow from agent off to reversal, extubation readiness, waking an
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define the levels of sedation and give the indications for sedation in dentistry.
@@ -19255,7 +19261,7 @@ Draw in exam: a four step staircase from minimal sedation to general anesthesia 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe intravenous sedation in dentistry with its advantages and disadvantages.
@@ -19375,7 +19381,7 @@ Draw in exam: a titration graph with small increments of midazolam rising to the
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the use of propofol and ketamine for sedation in dentistry.
@@ -19492,7 +19498,7 @@ Draw in exam: two columns for propofol and ketamine showing airway, blood pressu
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Write a note on neurolept analgesia.
@@ -19591,7 +19597,7 @@ Draw in exam: a time line showing fentanyl ending at 45 minutes while droperidol
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe inhalational sedation with nitrous oxide: indications, contraindications, merits and demerits.
@@ -19719,7 +19725,7 @@ Draw in exam: a nasal mask on a reclined patient with oxygen and nitrous supply,
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the technique of administration of nitrous oxide oxygen sedation.
@@ -19819,7 +19825,7 @@ Draw in exam: a time line of concentration: oxygen, stepwise nitrous oxide, plat
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** How would you modify sedation for a medically compromised patient?
@@ -19928,7 +19934,7 @@ Draw in exam: a four box grid: heart, lungs, brain and liver with preferred and 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the discharge criteria after sedation.
@@ -20042,7 +20048,7 @@ Draw in exam: two five item score cards side by side with the pass mark of 9. Vi
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Give the indications for general anesthesia in the dental chair.
@@ -20138,7 +20144,7 @@ Draw in exam: a decision ladder: local anesthesia, then behaviour management and
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the selection and preparation of a patient for day stay dental anesthesia.
@@ -20270,7 +20276,7 @@ Draw in exam: a day stay checklist: fitness, duration, complication risk, recove
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the position of the patient and airway protection during dental chair anesthesia.
@@ -20367,7 +20373,7 @@ Draw in exam: a semisupine patient with the head slightly extended and a pack wi
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe induction and maintenance of anesthesia for a child undergoing extractions in the dental chair.
@@ -20468,7 +20474,7 @@ Draw in exam: a child with nasal mask, mouth prop and pack, and the hand support
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe recovery and discharge after dental chair anesthesia.
@@ -20584,7 +20590,7 @@ Draw in exam: a nasotracheal tube with throat pack, then a child in the lateral 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the airway complications of dental anesthesia and their management.
@@ -20695,7 +20701,7 @@ Draw in exam: a flow chart for laryngospasm from stopping surgery to intubation.
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the cardiovascular complications of dental anesthesia.
@@ -20805,7 +20811,7 @@ Draw in exam: a flow from fear to vagal bradycardia, vasodilatation, fall in out
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define tracheal intubation. Give its indications and reasons in oral and maxillofacial surgery.
@@ -20914,7 +20920,7 @@ Draw in exam: a sagittal head and neck with a cuffed tube passing through the vo
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the armamentarium required for intubation.
@@ -21015,7 +21021,7 @@ Draw in exam: the six tube types of Fig. 17.1 labelled, with a straight and a cu
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the procedure of endotracheal intubation after induction of general anesthesia.
@@ -21139,7 +21145,7 @@ Draw in exam: the laryngoscope with curved blade tip in the vallecula lifting to
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the technique of submental intubation.
@@ -21247,7 +21253,7 @@ Draw in exam: a submental view showing the incision, the tunnel through mylohyoi
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Write a note on retromolar intubation.
@@ -21337,7 +21343,7 @@ Draw in exam: an occlusal view with the tube curving behind the last molar and a
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe awake intubation: indications, sedation and airway preparation.
@@ -21448,7 +21454,7 @@ Draw in exam: the airway with each anesthetised zone labelled: nose, pharynx and
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the techniques of awake intubation.
@@ -21577,7 +21583,7 @@ Draw in exam: a retrograde sketch: needle in cricothyroid membrane, catheter upw
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Enumerate the complications of laryngoscopy and tracheal intubation.
@@ -21688,7 +21694,7 @@ Draw in exam: a severity ladder: minor, potentially serious, more serious, life 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Classify the complications of endotracheal intubation and describe them.
@@ -21807,7 +21813,7 @@ Draw in exam: a timeline with four bands: extubation, 0 to 24 h, 24 to 72 h, bey
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define exodontia. Enumerate the indications and contraindications for tooth extraction and describe the techniques of extraction.
@@ -22043,7 +22049,7 @@ Draw in exam: a flowchart with Contraindications at the top, splitting into Syst
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the dental extraction forceps and elevators. Discuss the mechanical principles involved in their use.
@@ -22311,7 +22317,7 @@ Draw in exam: (a) a forceps with handle, hinge joint and beaks labelled, with ma
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the steps of intra-alveolar (simple) extraction of a tooth with forceps, including patient and operator positions.
@@ -22542,7 +22548,7 @@ Draw in exam: a six-box flowchart from severing the soft-tissue attachment, opti
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Enumerate the complications of tooth extraction and describe the causes, prevention and management of any three.
@@ -22793,7 +22799,7 @@ Draw in exam: a tree with Complications of extraction splitting into Intraoperat
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define minor oral surgery and discuss the principles of oral surgery.
@@ -22972,7 +22978,7 @@ Draw in exam: a central box 'Oral surgery' with the principles around it in sequ
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the indications and technique of transalveolar (surgical) extraction. Discuss the pre-extraction clinical and radiological assessment.
@@ -23184,7 +23190,7 @@ Draw in exam: (A) buccal flap with a row of bur holes, (B) holes joined into a b
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the principles of incision and flap design in oral surgery. Name the types of flaps and their complications.
@@ -23385,7 +23391,7 @@ Draw in exam: four small tooth-row sketches showing (A) crevicular/envelope inci
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the principles of tissue handling, hemostasis and dead space management in oral surgery.
@@ -23562,7 +23568,7 @@ Draw in exam: a ladder from pressure (20-30 s small vessels, 5-10 min large vess
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define an impacted tooth. Discuss the etiology and the theories of impaction of the mandibular third molar.
@@ -23756,7 +23762,7 @@ Draw in exam: a fishbone (cause-effect) diagram with Impacted tooth at the head 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define supernumerary teeth. Describe their classification, etiology and the indications for their extraction.
@@ -23931,7 +23937,7 @@ Draw in exam: an upper dental arch showing mesiodens, paramolar and distomolar p
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Enumerate the indications for removal of impacted mandibular third molars. Describe pericoronitis: etiology, clinical features, complications and treatment.
@@ -24107,7 +24113,7 @@ Draw in exam: a sagittal section of a partially erupted mandibular third molar w
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Classify impacted mandibular third molars (Winter, Pell and Gregory). Discuss the factors that determine the difficulty of removal.
@@ -24330,7 +24336,7 @@ Draw in exam: six small mandibular molar sketches for Winter's angulations (mesi
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the radiological evaluation of an impacted mandibular third molar and the factors that influence the difficulty of its removal.
@@ -24632,7 +24638,7 @@ Draw in exam: a lateral view of the lower first, second and impacted third molar
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the surgical removal of an impacted mandibular third molar (flap, bone removal, sectioning, elevation, closure).
@@ -24888,7 +24894,7 @@ Draw in exam: an occlusal view of the lower molar region showing the anterior re
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe coronectomy of the impacted mandibular third molar: indications, procedure, advantages and complications.
@@ -25040,7 +25046,7 @@ Draw in exam: a mandibular third molar close to the IAN canal before treatment, 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define surgical endodontics. Discuss the indications and contraindications of apical surgery.
@@ -25176,7 +25182,7 @@ Draw in exam: a three-branch chart: failed nonsurgical treatment (filling or pos
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the steps of apicoectomy with retrograde filling. Mention the flap designs, root end filling materials and complications.
@@ -25343,7 +25349,7 @@ Draw in exam: eight small panels: semilunar incision, flap reflection, bony wind
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the anatomy of the temporomandibular joint with a neat labelled diagram.
@@ -25567,7 +25573,7 @@ Draw in exam: sagittal section of the TMJ showing glenoid fossa, articular emine
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the movements of the temporomandibular joint and the muscles producing each movement.
@@ -25750,7 +25756,7 @@ Draw in exam: three-position diagram of condyle and disk (closed, half open, ful
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Classify temporomandibular joint disorders. Define trismus and discuss its causes.
@@ -25921,7 +25927,7 @@ Draw in exam: classification tree of TMJ disorders split into extrinsic and intr
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define and classify dislocation of the temporomandibular joint. Describe the etiology, clinical features and management of acute dislocation.
@@ -26169,7 +26175,7 @@ Draw in exam: normal position of condyle under the fossa beside the dislocated c
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the etiology, clinical features and management of recurrent (chronic habitual) dislocation of the temporomandibular joint.
@@ -26378,7 +26384,7 @@ Draw in exam: three sketches of the eminence: Dautry's down-fractured zygomatic 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Enumerate the surgical approaches to the temporomandibular joint and describe the preauricular approach in detail, with its modifications.
@@ -26573,7 +26579,7 @@ Draw in exam: side view of the ear and mandible showing the preauricular, endaur
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define and classify temporomandibular joint ankylosis. Discuss its etiology and pathogenesis.
@@ -26721,7 +26727,7 @@ Draw in exam: flowchart from trauma or infection through hemarthrosis, fibrous b
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the clinical features, investigations and differential features of unilateral and bilateral TMJ ankylosis.
@@ -26924,7 +26930,7 @@ Draw in exam: frontal and profile sketches of unilateral and bilateral ankylosis
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the aims of surgery and the surgical management of temporomandibular joint ankylosis.
@@ -27077,7 +27083,7 @@ Draw in exam: bony ankylotic mass with two horizontal osteotomy cuts and a gap o
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe Kaban's protocol for the management of temporomandibular joint ankylosis.
@@ -27207,7 +27213,7 @@ Draw in exam: ramus after resection and coronoidectomy with a costochondral graf
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Enumerate the complications of ankylosis surgery and discuss the causes of recurrence.
@@ -27361,7 +27367,7 @@ Draw in exam: flowchart of causes of reankylosis, and a face outline showing the
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define myofascial pain dysfunction syndrome. Discuss its etiology, pathophysiology, clinical features and management.
@@ -27544,7 +27550,7 @@ Draw in exam: vicious cycle diagram: stress and habits or occlusal fault, muscle
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the clinical examination of a patient with temporomandibular pain and dysfunction.
@@ -27732,7 +27738,7 @@ Draw in exam: jaw movement chart showing straight opening, early deviation and g
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the investigations used in temporomandibular joint disorders.
@@ -27858,7 +27864,7 @@ Draw in exam: chart matching each imaging method to what it shows: panoramic for
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define internal derangement of the TMJ. Classify it and describe disk displacement with and without reduction.
@@ -28014,7 +28020,7 @@ Draw in exam: condyle-disk relationship in three rows: normal, anterior displace
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the management of myofascial pain dysfunction syndrome.
@@ -28179,7 +28185,7 @@ Draw in exam: stepladder of MPDS treatment: counselling and soft diet, drugs, ph
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the technique, indications and advantages of TMJ arthrocentesis.
@@ -28342,7 +28348,7 @@ Draw in exam: arthrocentesis set-up with two needles in the upper joint space at
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe TMJ arthroscopy: indications, contraindications, armamentarium, technique and complications.
@@ -28533,7 +28539,7 @@ Draw in exam: side view of the ear with the canthus-tragus line and the two punc
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define dentofacial deformity. Classify skeletal dentofacial deformities and discuss the treatment options.
@@ -28701,7 +28707,7 @@ Draw in exam: a three branch chart of severe skeletal deformity: growth modifica
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the facial and dental features of mandibular excess and mandibular deficiency.
@@ -28822,7 +28828,7 @@ Draw in exam: two facial profiles side by side, concave with a prominent chin an
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the clinical features of vertical maxillary excess and vertical maxillary deficiency.
@@ -28943,7 +28949,7 @@ Draw in exam: two front faces, a long face with gummy smile and interlabial gap 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the features of combination skeletal dentofacial deformities.
@@ -29077,7 +29083,7 @@ Draw in exam: a chart of combination deformities: bimaxillary protrusion, hypopl
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Classify facial asymmetry and describe unilateral condylar hyperplasia with its clinical and radiographic features.
@@ -29222,7 +29228,7 @@ Draw in exam: two front view mandibles: one elongated with the chin pushed to th
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the diagnosis and treatment planning of a patient requiring orthognathic surgery.
@@ -29355,7 +29361,7 @@ Draw in exam: a four step flow of Phase I to Phase IV with the main job of each 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the clinical facial esthetic analysis of a patient for orthognathic surgery.
@@ -29533,7 +29539,7 @@ Draw in exam: a front face divided into equal thirds with the lower third split 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the role of cephalometrics in the diagnosis and planning of orthognathic surgery.
@@ -29692,7 +29698,7 @@ Draw in exam: a soft tissue profile with glabella, nasion, subnasale, labiale su
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the 10 measurement cephalometric analysis used in orthognathic surgery.
@@ -29843,7 +29849,7 @@ Draw in exam: a lateral tracing with sella, nasion, points A and B, pogonion, me
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Given cephalometric values of a patient with mandibular prognathism, discuss the interpretation and the treatment plan.
@@ -29956,7 +29962,7 @@ Draw in exam: a profile with arrows showing the maxilla moved up and forward and
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the recent advances in treatment planning of orthognathic surgery.
@@ -30065,7 +30071,7 @@ Draw in exam: a flow from CBCT and 3D photograph to image fusion, virtual osteot
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the role of presurgical orthodontics in orthognathic surgery.
@@ -30206,7 +30212,7 @@ Draw in exam: a three box flow of presurgical orthodontics, surgery and postsurg
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the objectives of presurgical orthodontics and the extraction pattern in class II and class III cases.
@@ -30356,7 +30362,7 @@ Draw in exam: two arch diagrams marking the premolars removed for surgical class
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe presurgical orthodontic decompensation in the sagittal and transverse planes.
@@ -30466,7 +30472,7 @@ Draw in exam: incisor diagrams of class II and class III before and after decomp
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss presurgical orthodontic management of vertical discrepancies.
@@ -30581,7 +30587,7 @@ Draw in exam: a maxillary arch with a step behind the canine and each segment le
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the objectives of postsurgical orthodontics.
@@ -30672,7 +30678,7 @@ Draw in exam: a time line: surgery, 4 to 6 weeks of healing, light wires with bo
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe model surgery in orthognathic surgery: aims, protocol, marking and splint.
@@ -30819,7 +30825,7 @@ Draw in exam: a maxillary cast with base line, vertical reference lines at molar
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the historical development and biological basis of orthognathic surgery.
@@ -30946,7 +30952,7 @@ Draw in exam: a maxilla and mandible with their soft tissue pedicles and the ana
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Classify orthognathic osteotomy procedures and describe the protocol and incisions.
@@ -31071,7 +31077,7 @@ Draw in exam: a chart of the three groups of osteotomy (mandibular body, ramus, 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the mandibular body osteotomies with indications and technique.
@@ -31203,7 +31209,7 @@ Draw in exam: a mandible with the mental foramen and the cut lines of anterior, 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the segmental subapical mandibular osteotomies.
@@ -31327,7 +31333,7 @@ Draw in exam: a front mandible with two vertical cuts at the premolar sites join
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Classify genioplasty and describe augmentation and reduction genioplasty.
@@ -31454,7 +31460,7 @@ Draw in exam: a chin with a horizontal cut below the canine apices and the segme
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the extraoral subcondylar vertical ramus osteotomy for mandibular prognathism.
@@ -31580,7 +31586,7 @@ Draw in exam: a lateral ramus with sigmoid notch, Behrman's bump and the vertica
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the intraoral vertical ramus osteotomy and compare it with the sagittal split.
@@ -31678,7 +31684,7 @@ Draw in exam: a medial to external oblique ridge incision and the vertical cut f
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the bilateral sagittal split osteotomy with its modifications, technique and advantages.
@@ -31805,7 +31811,7 @@ Draw in exam: medial and buccal views of the mandible showing the horizontal med
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the segmental maxillary osteotomy procedures.
@@ -31927,7 +31933,7 @@ Draw in exam: a maxillary side view with a posterior segment outlined: horizonta
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the anterior maxillary osteotomy: indications, variants, technique and advantages.
@@ -32058,7 +32064,7 @@ Draw in exam: an anterior maxilla with premolar extraction site, the vertical cu
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the indications of Le Fort I osteotomy and the various maxillary movements.
@@ -32178,7 +32184,7 @@ Draw in exam: a maxilla on the Le Fort I line with arrows for superior, inferior
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the surgical technique of Le Fort I osteotomy for superior repositioning of the maxilla.
@@ -32296,7 +32302,7 @@ Draw in exam: a frontal maxilla with the two parallel horizontal cuts, the remov
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the surgical management of vertical maxillary excess.
@@ -32410,7 +32416,7 @@ Draw in exam: a coronal and palatal view showing the horseshoe cut sparing the c
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define distraction osteogenesis. Describe its phases and biological principles.
@@ -32529,7 +32535,7 @@ Draw in exam: a time line with latency 3 to 5 days, distraction at 1 mm per day 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Classify distraction osteogenesis and describe transport disk distraction.
@@ -32632,7 +32638,7 @@ Draw in exam: three bone bars showing monofocal, bifocal with one transport disk
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the biological aspects of distraction osteogenesis.
@@ -32733,7 +32739,7 @@ Draw in exam: a regenerate showing the two bone ends, two primary mineralization
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Classify distraction devices and compare external and internal distractors.
@@ -32838,7 +32844,7 @@ Draw in exam: a distractor with nut and bolt rod across an osteotomy and a tree 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the indications of distraction osteogenesis in oral and maxillofacial surgery.
@@ -32929,7 +32935,7 @@ Draw in exam: a chart of indications branching to mandible, maxilla, alveolus, c
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the applications of mandibular distraction osteogenesis.
@@ -33034,7 +33040,7 @@ Draw in exam: a mandible with bilateral ramus or body distractors and an arrow s
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss maxillary distraction osteogenesis.
@@ -33119,7 +33125,7 @@ Draw in exam: a skull with a rigid external distractor frame pulling the midface
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss cranial distraction osteogenesis.
@@ -33207,7 +33213,7 @@ Draw in exam: a skull with a fused coronal suture, parallel osteotomies and dist
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the general care and basic principles of treatment of a patient with severe maxillofacial injuries. Discuss the ABCs of preservation of life.
@@ -33419,7 +33425,7 @@ Draw in exam: a flowchart from arrival to the three principles (life, function, 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the causes of respiratory obstruction in maxillofacial injuries and the methods of maintaining the airway, including tracheostomy.
@@ -33606,7 +33612,7 @@ Draw in exam: a side view of the head with three obstruction sites (fractured ma
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Classify soft tissue injuries of the face and describe the management of each type, including principles of wound cleaning and repair.
@@ -33858,7 +33864,7 @@ Draw in exam: a chart of the eight wound types (abrasion, contusion, hematoma, l
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the etiology of maxillofacial injuries and the preliminary examination and history of a patient with facial trauma.
@@ -34068,7 +34074,7 @@ Draw in exam: a side view of the face divided into upper, middle and lower third
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the clinical and radiological examination of a patient with suspected midfacial and mandibular fractures.
@@ -34259,7 +34265,7 @@ Draw in exam: a flow from history through extraoral inspection, palpation, intra
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the clinical features and general principles of treatment of jaw fractures: reduction, fixation and immobilization.
@@ -34506,7 +34512,7 @@ Draw in exam: a flowchart reduction (closed: manipulation, traction; open) then 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the dental wiring techniques used for intermaxillary fixation, with steps, indications, advantages and disadvantages.
@@ -34740,7 +34746,7 @@ Draw in exam: five small arch sketches (Essig, Gilmer, Risdon, Ivy eyelet, Stout
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the splints used in the management of jaw fractures with their indications, construction and fixation.
@@ -34940,7 +34946,7 @@ Draw in exam: upper and lower gunning splints with posterior bite blocks, anteri
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the methods of fixation of facial fractures: intraoral, external skeletal fixation and internal (suspension) fixation.
@@ -35187,7 +35193,7 @@ Draw in exam: a lateral head view with the head cap, side bars and rods to the a
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss internal fixation of jaw fractures by bone plate osteosynthesis: indications, contraindications, advantages, precautions and the types of plates.
@@ -35395,7 +35401,7 @@ Draw in exam: a lateral mandible showing the inferior alveolar canal, mental for
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the applied and surgical anatomy of the middle third of the facial skeleton relevant to its fractures.
@@ -35576,7 +35582,7 @@ Draw in exam: a lateral and frontal outline of the midface showing the anterior 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Classify fractures of the middle third of the facial skeleton.
@@ -35730,7 +35736,7 @@ Draw in exam: a frontal view of the midface with the three LeFort lines (I horiz
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the LeFort fractures: fracture lines and clinical features of each, and how you distinguish them.
@@ -35920,7 +35926,7 @@ Draw in exam: three frontal midface outlines with the LeFort I (horizontal above
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Classify fractures of the zygomatic complex and describe their clinical features and radiographic examination.
@@ -36137,7 +36143,7 @@ Draw in exam: the zygoma as a four-pointed star with its four articulations (fro
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss diplopia following fractures of the zygomatic complex: types, causes, investigation and management.
@@ -36310,7 +36316,7 @@ Draw in exam: the orbit with Lockwood's suspensory ligament from the lacrimal bo
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss enophthalmos following zygomatic and orbital fractures: causes, clinical features and management. Add a note on blindness.
@@ -36449,7 +36455,7 @@ Draw in exam: an orbital cross-section showing a normal orbit and an enophthalmi
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the principles of treatment of midfacial fractures and the methods of reduction.
@@ -36583,7 +36589,7 @@ Draw in exam: a flowchart from fresh non-impacted fracture (arch bars, manual ma
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the conservative and open management of LeFort I, II and III fractures.
@@ -36743,7 +36749,7 @@ Draw in exam: three midface outlines with the suspension points for LeFort I (zy
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the mechanism, clinical features, diagnosis and treatment of a blow-out fracture of the orbit.
@@ -36851,7 +36857,7 @@ Draw in exam: a coronal section of the orbit with the object larger than the glo
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the treatment of fractures of the zygomatic complex: timing, approaches and fixation.
@@ -37045,7 +37051,7 @@ Draw in exam: a coronal section of the temple showing the zygomatic arch, tempor
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the clinical features, diagnosis and management of fractures of the nasal bones.
@@ -37207,7 +37213,7 @@ Draw in exam: a frontal view of the nose with Walsham's forceps (padded blade ou
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the applied surgical anatomy of the mandible and the areas of weakness that predispose to fracture.
@@ -37408,7 +37414,7 @@ Draw in exam: a lateral outline of the mandible (horseshoe/archery bow shape) wi
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the muscle action and the factors that influence displacement of mandibular fractures, with the displacement at the symphysis, canine, body and edentulous regions.
@@ -37585,7 +37591,7 @@ Draw in exam: a lateral mandible with elevator group (masseter, medial pterygoid
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Classify fractures of the mandible. Describe Kruger's general classification and the anatomical classifications.
@@ -37713,7 +37719,7 @@ Examples: fractures in the region of the **condyle, coronoid process, ascending 
 - **Condylar fractures.** (G)
 - **Dentoalveolar region.** (H) `[p583]`
 
-[NOTE] Source difference inside the chapter: the text list gives eight regions (symphysis, canine, body, angle, ramus, coronoid, condylar, dentoalveolar), while the Fig. 33.4 caption numbers seven: 1 coronoid process; 2 condylar process; 3 ramus region; 4 angle region; 5 body region; 6 alveolar process; 7 symphysis region. Both are kept; the canine region appears only in the text list.
+[NOTE] Source difference inside the chapter: the text list gives eight regions (symphysis, canine, body, angle, ramus, coronoid, condylar, dentoalveolar), while the Fig. 33.4 caption numbers seven: 1 coronoid process; 2 condylar process; 3 ramus region; 4 angle region; 5 body region; 6 alveolar process; 7 symphysis region. **Answer: the eight regions of the text list**, which add the canine region.
 
 
 #### 5. Other Classifications: Site of Injury, Completeness, Mechanism, Fragments, Integument, Shape
@@ -37847,7 +37853,7 @@ Draw in exam: the mandible divided into Dingman and Natvig regions (symphysis, c
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Classify mandibular fractures according to the direction of the fracture line and teeth. Discuss favorable and unfavorable fractures, the Kazanjian and Converse classification and the AO classification.
@@ -38098,7 +38104,7 @@ Draw in exam: two small angle-fracture sketches (horizontally favorable versus u
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the incidence, features and management of mandibular fractures in children.
@@ -38254,7 +38260,7 @@ Draw in exam: a flowchart from greenstick or crack fracture without malocclusion
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the closed reduction of mandibular fractures in adults, with its indications, methods and period of immobilization.
@@ -38432,7 +38438,7 @@ Draw in exam: a two-branch decision chart: closed reduction (indications, arch b
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the surgical approaches to the mandible for open reduction of fractures.
@@ -38582,7 +38588,7 @@ Draw in exam: a lateral mandible with the three incisions: anterior vestibular (
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe transosseous (intraosseous) wiring of mandibular fractures: techniques, indications and steps of the extraoral lower border method.
@@ -38768,7 +38774,7 @@ Draw in exam: a lateral mandible with a fracture at the angle, four drill holes 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the management of teeth in the line of mandibular fracture, with the old and present concepts and the absolute indications for removal.
@@ -38911,7 +38917,7 @@ Draw in exam: a decision tree from a tooth in the fracture line: absolute remova
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe miniplate osteosynthesis of mandibular fractures: advantages, specifications, technique and complications.
@@ -39115,7 +39121,7 @@ Draw in exam: a lateral mandible with a miniplate across an angle fracture (post
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss compression plates and reconstruction plates in the management of mandibular fractures.
@@ -39256,7 +39262,7 @@ Draw in exam: a side view of a plate with two pear-shaped holes either side of t
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the problems and management of fractures of the edentulous mandible.
@@ -39407,7 +39413,7 @@ Draw in exam: an atrophic edentulous mandible with bilateral body fractures near
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the complications of mandibular fractures and their management: early complications, malunion, delayed union and nonunion.
@@ -39546,7 +39552,7 @@ Draw in exam: a two-column chart of early complications (infection, nerve damage
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Classify fractures of the condylar process of the mandible. Describe the classifications of Rowe and Killey, MacLennan and Wassmund.
@@ -39714,7 +39720,7 @@ Draw in exam: a lateral mandible with the condylar process divided into head (in
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the comprehensive classification of condylar fractures by Lindhal and the classifications of Thoma and Spiessel and Schroll.
@@ -39887,7 +39893,7 @@ Draw in exam: three panels for Lindhal's system: fracture levels (head, neck, su
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the etiology and mechanism of condylar fractures of the mandible and the factors that determine displacement of the fractured condyle.
@@ -40018,7 +40024,7 @@ Draw in exam: a frontal view of the mandible with a central chin blow, the equal
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the clinical features and diagnosis of unilateral and bilateral condylar fractures of the mandible.
@@ -40154,7 +40160,7 @@ Draw in exam: a unilateral fracture with deviation toward the affected side and 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the nonsurgical management of condylar fractures of the mandible and the factors that influence the choice of treatment.
@@ -40267,7 +40273,7 @@ Draw in exam: a flowchart from undisplaced fracture (soft diet 10-15 days, then 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the indications and technique of open reduction and fixation of condylar fractures of the mandible, with the surgical approaches.
@@ -40450,7 +40456,7 @@ Draw in exam: the preauricular and postramal incisions with the facial nerve bra
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the complications of condylar fractures: dysarthrosis, meta-arthrosis and pseudoarthrosis.
@@ -40556,7 +40562,7 @@ Draw in exam: three small joint sketches labelled dysarthrosis (deformed nonarti
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define preprosthetic surgery. Give its objectives and aims and describe the examination and treatment planning of a patient needing it.
@@ -40749,7 +40755,7 @@ Draw in exam: a flow chart of preprosthetic surgery: ridge correction (bony and 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the causes, rate and patterns of residual alveolar ridge resorption and their prosthetic significance.
@@ -40904,7 +40910,7 @@ Draw in exam: coronal or sagittal sections showing Mercier Types I to IV, with a
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define alveoloplasty. Describe the various techniques of alveoloplasty.
@@ -41061,7 +41067,7 @@ Draw in exam: Dean's alveoloplasty in steps: extraction sockets, septal bone rem
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define torus. Give the indications, technique and complications of removal of palatal and mandibular tori.
@@ -41218,7 +41224,7 @@ Draw in exam: palatal torus incision (midline with Y releasing ends) and segment
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the soft tissue preprosthetic surgeries of the alveolar ridge and tuberosity.
@@ -41343,7 +41349,7 @@ Draw in exam: the elliptical crestal incision over the tuberosity with tangentia
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the indications and techniques of labial and lingual frenectomy with their complications.
@@ -41470,7 +41476,7 @@ Draw in exam: cross-diamond, Z-plasty and V-Y incisions with their closures. Vie
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define vestibuloplasty. Classify it and describe the labial vestibuloplasty procedures.
@@ -41643,7 +41649,7 @@ Draw in exam: sagittal sections of Kazanjian and Clark flaps showing incision, f
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the procedures for deepening the lingual sulcus of the mandible.
@@ -41754,7 +41760,7 @@ Draw in exam: a coronal section of the mandible with mylohyoid detached and lowe
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Classify ridge augmentation procedures. Describe the methods of mandibular ridge augmentation.
@@ -41932,7 +41938,7 @@ Draw in exam: cross-sections of superior border, inferior border, sandwich, onla
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the sinus lift procedure.
@@ -42052,7 +42058,7 @@ Draw in exam: the lateral sinus wall with the trap door window, raised membrane 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define distraction osteogenesis. Describe its use in ridge augmentation.
@@ -42182,7 +42188,7 @@ Draw in exam: the transport segment with two vertical and one horizontal cut and
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the nerve repositioning procedures used in preprosthetic surgery.
@@ -42286,7 +42292,7 @@ Draw in exam: the buccal cortex with mental foramen, the window below it and the
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define a cyst. Classify cysts of the jaws, oral and facial soft tissues.
@@ -42431,7 +42437,7 @@ Draw in exam: the classification tree of cysts: intraosseous (epithelial odontog
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the pathogenesis of cyst formation and the theories of cyst enlargement.
@@ -42568,7 +42574,7 @@ Draw in exam: a cyst in bone showing lining, semipermeable wall, lumen with prot
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the primordial cyst under incidence, clinical features, radiology, histopathology, recurrence and treatment.
@@ -42697,7 +42703,7 @@ Draw in exam: a mandible with a cyst at the angle where the third molar is missi
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define dentigerous cyst. Describe its clinical and radiographic features, pathogenesis, histology and management.
@@ -42823,7 +42829,7 @@ Draw in exam: circumferential, lateral and central dentigerous cysts around a ma
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the lateral periodontal cyst and its variants.
@@ -42958,7 +42964,7 @@ Draw in exam: positions of lateral periodontal cyst, botryoid cyst, adult gingiv
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the calcifying odontogenic cyst.
@@ -43079,7 +43085,7 @@ Draw in exam: the cyst lining with palisaded ameloblast-like basal cells, stella
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the radicular cyst under pathogenesis, clinical and radiographic features, histology and management.
@@ -43221,7 +43227,7 @@ Draw in exam: a nonvital incisor with periapical granuloma progressing to a cyst
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Classify fissural cysts and describe the nasopalatine duct cyst.
@@ -43366,7 +43372,7 @@ Draw in exam: a palate showing the sites: nasopalatine, median palatal, median a
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the nonepithelial cysts of the jaws.
@@ -43477,7 +43483,7 @@ Draw in exam: a mandible showing the scalloped cyst above the canal and the oval
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the aneurysmal bone cyst of the jaws and its management.
@@ -43594,7 +43600,7 @@ Draw in exam: a ballooned posterior mandible with blood filled spaces and septa 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe mucocele and ranula with their etiology, clinical features and management.
@@ -43710,7 +43716,7 @@ Draw in exam: a coronal floor of mouth showing superficial ranula above mylohyoi
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the developmental cysts of the floor of the mouth and neck.
@@ -43847,7 +43853,7 @@ Draw in exam: a sagittal section of floor of mouth and neck with dermoid above a
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** How will you diagnose a cyst of the jaw? Describe the clinical features and investigations.
@@ -44017,7 +44023,7 @@ Draw in exam: a diagnostic flow chart: history and examination, vitality, radiog
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define marsupialization. Give its indications, advantages, disadvantages and technique.
@@ -44163,7 +44169,7 @@ Draw in exam: cross-sections of Partsch I (window, sutured margin, pack), then s
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe enucleation of jaw cysts by intraoral and extraoral approaches. Add a note on complications.
@@ -44303,7 +44309,7 @@ Draw in exam: the three sided mucoperiosteal flap, bony window, curette with con
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define tumor. Classify benign odontogenic tumors of the jaws.
@@ -44524,7 +44530,7 @@ Draw in exam: The three-group tree of odontogenic tumors (Kramer, Pindborg, Shea
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the general principles of management of a jaw lesion: history, clinical examination, imaging and biopsy.
@@ -44690,7 +44696,7 @@ Draw in exam: A flow chart from history to inspection and palpation, imaging, as
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the principles of surgical management of benign jaw tumors and the factors that decide the operation.
@@ -44816,7 +44822,7 @@ Draw in exam: A lateral view of the mandible showing enucleation, marginal resec
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the indications and technique of marginal resection of the mandible for a benign tumor.
@@ -44942,7 +44948,7 @@ Draw in exam: Marginal resection of a mandibular tumor: vertical cuts through th
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe segmental resection of the mandible: indications, approaches, procedure and precautions.
@@ -45088,7 +45094,7 @@ Draw in exam: Segmental resection lines on the mandible: body segment, disarticu
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the surgical procedure of maxillectomy for a benign aggressive tumor and its postoperative care.
@@ -45207,7 +45213,7 @@ Draw in exam: The Weber-Fergusson incision on the face with its lip, alar and in
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss reconstruction of the mandible after tumor resection: need, timing and methods.
@@ -45310,7 +45316,7 @@ Draw in exam: A mandibular continuity defect bridged by a reconstruction plate w
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define ameloblastoma. Discuss its origin, clinical features, radiological features, histopathology and management.
@@ -45484,7 +45490,7 @@ Draw in exam: A multilocular soap bubble radiolucency at the mandibular angle wi
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the histopathology of ameloblastoma and its variants.
@@ -45605,7 +45611,7 @@ Draw in exam: A follicle of ameloblastoma with tall polarized outer cells and ce
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the management of ameloblastoma of the mandible and maxilla.
@@ -45710,7 +45716,7 @@ Draw in exam: Resection margins of about 2 cm around a multicystic ameloblastoma
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the calcifying epithelial odontogenic tumor: clinical, radiographic, histological features and management.
@@ -45845,7 +45851,7 @@ Draw in exam: CEOT radiograph: an embedded molar with snowflake calcifications r
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the adenomatoid odontogenic tumor.
@@ -46003,7 +46009,7 @@ Draw in exam: AOT around an impacted maxillary canine: radiolucency passing belo
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe odontoma: types, clinical, radiographic and histological features and management.
@@ -46120,7 +46126,7 @@ Draw in exam: Compound odontoma (cluster of tiny teeth) beside complex odontoma 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe odontogenic myxoma: features and management.
@@ -46266,7 +46272,7 @@ Draw in exam: Cementoblastoma fused to a molar root with a radiolucent halo, bes
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the ossifying fibroma: clinical, radiological, histological features and management.
@@ -46368,7 +46374,7 @@ Draw in exam: A well circumscribed mandibular ossifying fibroma bowing the lower
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe osteoma of the jaws and Gardner syndrome.
@@ -46496,7 +46502,7 @@ Draw in exam: Condylar osteochondroma: cartilage cap on a condylar exostosis wit
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe fibrous dysplasia of the jaws: types, clinical, radiological, histological features and management.
@@ -46653,7 +46659,7 @@ Draw in exam: Maxillary fibrous dysplasia with ground glass bone blending into n
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the cemento-osseous dysplasias of the jaws.
@@ -46780,7 +46786,7 @@ Draw in exam: The three stages of periapical cemento-osseous dysplasia at lower 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe cherubism.
@@ -46922,7 +46928,7 @@ Draw in exam: Bilateral multilocular cherubism of the mandibular angles with flo
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the keratocystic odontogenic tumor: etiopathogenesis, clinical features, radiology, histology and management.
@@ -47081,7 +47087,7 @@ Draw in exam: A long anteroposterior radiolucency through body, angle and ramus 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the histopathology of KCOT and the reasons for its recurrence.
@@ -47216,7 +47222,7 @@ Draw in exam: The KCOT lining: corrugated parakeratin, 5 to 8 cell epithelium, t
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the management of the keratocystic odontogenic tumor. Add a note on Carnoy's solution.
@@ -47389,7 +47395,7 @@ Draw in exam: A treatment flow for KCOT by size and outline, from enucleation th
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the basal cell nevus syndrome.
@@ -47493,7 +47499,7 @@ Draw in exam: A body map of Gorlin syndrome: face, falx, ribs, hands, skin and m
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the surgical anatomy of the parotid gland and its duct. Add a note on the applied anatomy.
@@ -47673,7 +47679,7 @@ Draw in exam: horizontal section or lateral view of the parotid showing apex, ba
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the surgical anatomy of the submandibular gland and its duct with its applied importance.
@@ -47832,7 +47838,7 @@ Draw in exam: submandibular gland hooked round the posterior border of mylohyoid
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the secretomotor nerve supply of the major salivary glands and the composition and functions of saliva.
@@ -48032,7 +48038,7 @@ Draw in exam: two secretomotor flowcharts: inferior salivary nucleus to otic gan
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Classify diseases of the salivary glands. Discuss xerostomia and its management.
@@ -48222,7 +48228,7 @@ Draw in exam: tree classification with the branches developmental, enlargement (
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define sialolithiasis. Discuss the etiology, clinical features, investigations and management of submandibular sialolithiasis.
@@ -48392,7 +48398,7 @@ Draw in exam: flowchart from stasis and organic nidus to laminated calcification
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the management of a calculus in the submandibular duct.
@@ -48558,7 +48564,7 @@ Draw in exam: floor of mouth view of transoral sialolithotomy: retaining suture 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Classify sialadenitis. Describe the clinical features, complications and management of mumps and acute bacterial parotitis.
@@ -48737,7 +48743,7 @@ Draw in exam: comparison chart of mumps and acute bacterial parotitis with cause
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define mucocele. Describe its types, pathogenesis, clinical features and treatment. Add a note on ranula.
@@ -48897,7 +48903,7 @@ Draw in exam: side by side sketch of extravasation and retention mucocele, and a
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Classify salivary gland tumours. Describe the clinical features and management of pleomorphic adenoma of the parotid.
@@ -49044,7 +49050,7 @@ Draw in exam: diagram of the share of tumours by gland with the benign to malign
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the malignant tumours of the salivary glands and their management.
@@ -49185,7 +49191,7 @@ Draw in exam: flowchart of mucoepidermoid carcinoma grades with behaviour, and o
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the clinical features, investigations and diagnosis of Sjogren's syndrome.
@@ -49340,7 +49346,7 @@ Draw in exam: triad diagram of Sjogren's syndrome with primary and secondary for
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define sialography. Describe its indications, contraindications, technique and interpretation.
@@ -49558,7 +49564,7 @@ Draw in exam: panel of five sialogram patterns: tree in winter, filling defect, 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Enumerate the imaging modalities for salivary gland disease and discuss their uses.
@@ -49720,7 +49726,7 @@ Draw in exam: axial section of the parotid showing the retromandibular vein as a
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** How will you examine and differentiate a swelling of the parotid or submandibular region?
@@ -49882,7 +49888,7 @@ Draw in exam: algorithm for a salivary swelling: history of onset and eating, bi
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe superficial parotidectomy. How is the facial nerve identified and preserved?
@@ -50038,7 +50044,7 @@ Draw in exam: Y-shaped incision round the ear, and the facial nerve trunk found 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe excision of the submandibular salivary gland and the complications of salivary gland surgery.
@@ -50183,7 +50189,7 @@ Draw in exam: submandibular excision field with the crease incision below the ma
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define cleft lip and palate. Discuss its incidence and etiology.
@@ -50366,7 +50372,7 @@ Draw in exam: chart of the recurrence risk in four family situations, with the 6
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the development of the face and palate and explain how clefts are formed.
@@ -50512,7 +50518,7 @@ Draw in exam: frontal view of the embryonic face showing frontonasal prominence,
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Classify cleft lip and palate.
@@ -50696,7 +50702,7 @@ Draw in exam: Kernahan's striped Y with blocks 1 to 9 and the incisive foramen, 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the problems faced by a child with cleft lip and palate and their management.
@@ -50831,7 +50837,7 @@ Draw in exam: chain from cleft palate to failed velopharyngeal closure and faile
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Outline the protocol for management of a child born with cleft lip and palate from birth to adulthood.
@@ -50955,7 +50961,7 @@ Draw in exam: timeline from prenatal ultrasound through NAM, lip repair, palate 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe presurgical nasoalveolar moulding: principle, aims, technique and advantages.
@@ -51081,7 +51087,7 @@ Draw in exam: intraoral moulding plate with nasal stent rising from the labial f
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss alveolar bone grafting in cleft lip and palate: aims, timing and surgical protocol.
@@ -51219,7 +51225,7 @@ Draw in exam: occlusal view of a unilateral alveolar cleft with the graft betwee
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the repair of a unilateral cleft lip by Millard's rotation advancement technique.
@@ -51385,7 +51391,7 @@ Draw in exam: Millard markings on a unilateral cleft lip: points 1, 2, 3 of Cupi
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the principles and technique of repair of a bilateral cleft lip.
@@ -51538,7 +51544,7 @@ Draw in exam: bilateral cleft lip with prolabium on the premaxilla, markings A, 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the timing, principles and technique of cleft palate repair with its postoperative care.
@@ -51703,7 +51709,7 @@ Draw in exam: palate with a unilateral cleft, lateral releasing incisions, mucop
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the surgical anatomy of the maxillary sinus and add a note on its functions.
@@ -51870,7 +51876,7 @@ Draw in exam: a coronal section of the antrum showing orbit floor, infraorbital 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the applied surgical anatomy of the maxillary sinus.
@@ -52058,7 +52064,7 @@ Draw in exam: the upper posterior teeth with the sinus floor above them, numbere
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the clinical and radiological examination of the maxillary sinus.
@@ -52213,7 +52219,7 @@ Draw in exam: an OM view schematic with a normal antrum on one side and a horizo
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define maxillary sinusitis. Discuss its etiology, clinical features and management.
@@ -52344,7 +52350,7 @@ Draw in exam: the path of pus from an upper molar apex through the floor into th
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the clinical features, investigations and management of acute maxillary sinusitis.
@@ -52496,7 +52502,7 @@ Draw in exam: a flow chart of the antral regimen: rest and fluids, antimicrobial
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the etiology, pathology, diagnosis and management of chronic maxillary sinusitis.
@@ -52639,7 +52645,7 @@ Draw in exam: a trocar and cannula entering the antrum through the inferior meat
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define oroantral fistula. Describe its etiology, clinical features and management.
@@ -52781,7 +52787,7 @@ Draw in exam: a section through an upper molar socket showing a fresh communicat
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the signs, symptoms and diagnosis of oroantral communication and fistula.
@@ -52952,7 +52958,7 @@ Draw in exam: a two column chart of the 5 Es and 5 Ps. View the interactive vect
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the management of oroantral fistula.
@@ -53126,7 +53132,7 @@ Draw in exam: a time line: within 24 hours close; after 24 hours defer 3 weeks; 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the buccal advancement flap for closure of an oroantral fistula.
@@ -53276,7 +53282,7 @@ Draw in exam: a buccal flap with two divergent incisions, excised tract, periost
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the palatal rotation flap for closure of an oroantral fistula.
@@ -53391,7 +53397,7 @@ Draw in exam: an arch with the fistula, the palatal flap outline with greater pa
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the indications and surgical technique of the Caldwell-Luc operation.
@@ -53517,7 +53523,7 @@ Draw in exam: the semilunar vestibular incision from canine to second molar and 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe functional endoscopic sinus surgery: indications, types and technique.
@@ -53682,7 +53688,7 @@ Draw in exam: a ladder of Anand and Panje types I to V, each adding one step. Vi
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Classify orofacial infections. Describe the pathways of odontogenic infection and differentiate between cellulitis and abscess.
@@ -53971,7 +53977,7 @@ Draw in exam: the pulp-to-bone flow chart (caries, necrosis, anaerobic reservoir
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the microbiology of odontogenic infections. Discuss the principles of antibiotic therapy in orofacial infections.
@@ -54154,7 +54160,7 @@ Draw in exam: a tree of the odontogenic flora (aerobic viridans streptococci; an
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the routes and factors influencing the spread of orofacial infection. Add a note on the anatomical considerations in dentoalveolar infections.
@@ -54347,7 +54353,7 @@ Draw in exam: a frontal section of the jaw showing alveolar bone, periosteum and
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the evaluation of a patient with an orofacial infection, including the clinical features and radiological investigations.
@@ -54576,7 +54582,7 @@ Draw in exam: a flow chart from quick assessment (toxic, CNS change, airway comp
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the principles of management of an acute extensive orofacial infection. Add a note on incision and drainage by Hilton's method.
@@ -54826,7 +54832,7 @@ Draw in exam: five boxes of Hilton's method (stab incision at fluctuation, sinus
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Classify the fascial spaces of the head and neck. Describe the organization of the cervical fascia and the spaces involved in odontogenic infection.
@@ -54994,7 +55000,7 @@ Draw in exam: a sagittal section of the neck showing the pretracheal space, the 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the surgical anatomy, clinical features and drainage of the canine space and the buccal space infections.
@@ -55226,7 +55232,7 @@ Draw in exam: a lateral face showing the canine fossa, buccal space and infratem
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the surgical anatomy, clinical features and surgical drainage of submandibular and sublingual space infections.
@@ -55413,7 +55419,7 @@ Draw in exam: a coronal section of the mandible with the mylohyoid sling, the su
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the surgical anatomy, clinical features and drainage of the submasseteric space abscess.
@@ -55579,7 +55585,7 @@ Draw in exam: a coronal section of the face at the ramus with the masseter later
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the surgical anatomy, clinical features and surgical drainage of the lateral pharyngeal space infection.
@@ -55802,7 +55808,7 @@ Draw in exam: an axial section at the oropharynx with the pterygomandibular spac
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define pericoronitis. Discuss its etiology, clinical features, spread and management.
@@ -55927,7 +55933,7 @@ Draw in exam: a lower third molar with its operculum, and arrows to the vestibul
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define Ludwig's angina. Discuss its etiology, clinical features, spread and management.
@@ -56101,7 +56107,7 @@ Draw in exam: a coronal section of the floor of the mouth with the bilateral sub
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the management of a patient with Ludwig's angina, with special reference to the airway.
@@ -56295,7 +56301,7 @@ Draw in exam: a flow chart of early diagnosis, airway assessment (awake fiberopt
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the life-threatening complications of orofacial infection, with special reference to the mediastinum and the cavernous sinus.
@@ -56483,7 +56489,7 @@ Draw in exam: the facial venous route (facial, angular, superior ophthalmic vein
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define osteomyelitis. Discuss the etiology, pathogenesis and microbiology of osteomyelitis of the jaws.
@@ -56661,7 +56667,7 @@ Draw in exam: a cross-section of the mandible showing the inferior alveolar arte
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Classify osteomyelitis of the jaws. Describe the staging system of Cierny and Vibhagool.
@@ -56796,7 +56802,7 @@ Draw in exam: a tree of acute versus chronic forms and the suppurative versus no
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the etiology, clinical features and laboratory findings of acute osteomyelitis of the jaws.
@@ -56935,7 +56941,7 @@ Draw in exam: a box of causes (odontogenic, trauma, peritonsillar abscess, furun
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the radiographic features of osteomyelitis of the mandible, with the role of advanced imaging.
@@ -57078,7 +57084,7 @@ Draw in exam: a timeline of the mandible from normal, through mottled (widened m
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the management of osteomyelitis of the jaws, with the antibiotic regimens and complications.
@@ -57252,7 +57258,7 @@ Draw in exam: a flow chart of Marx's eight steps (disrupt foci, debride, culture
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss hyperbaric oxygen therapy in osteomyelitis and osteoradionecrosis of the jaws.
@@ -57397,7 +57403,7 @@ Draw in exam: the five actions of HBO (leukocyte killing, free radical anaerobe 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the surgical management of chronic osteomyelitis of the mandible: sequestrectomy, saucerization, decortication and reconstruction.
@@ -57612,7 +57618,7 @@ Draw in exam: a ladder from drainage and extraction, debridement, sequestrectomy
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe infantile osteomyelitis of the maxilla: etiology, clinical features, differential diagnosis and treatment.
@@ -57788,7 +57794,7 @@ Draw in exam: an infant maxilla with orbital swelling and subperiosteal abscess,
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe cervicofacial actinomycosis: etiology, clinical features, diagnosis and treatment.
@@ -57932,7 +57938,7 @@ Draw in exam: an entry-to-skin pathway (periapical lesion, extraction socket, fr
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe tuberculous osteomyelitis of the jaw bones: etiopathogenesis, clinical presentation, diagnosis and management.
@@ -58097,7 +58103,7 @@ Draw in exam: a flow chart of aspiration, radiographs, scintigraphy, CT, Mantoux
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define osteoradionecrosis. Discuss its etiopathogenesis, clinical and radiological features.
@@ -58261,7 +58267,7 @@ Draw in exam: a flow chart from irradiation, endothelial death and obliterative 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the management and prevention of osteoradionecrosis of the mandible.
@@ -58441,7 +58447,7 @@ Draw in exam: Flowchart 43.1: ORN, Stage I (exposed bone, 30 HBO, examine the wo
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define trigeminal neuralgia and discuss its etiology, pathogenesis, clinical features and management.
@@ -58570,7 +58576,7 @@ Draw in exam: the trigeminal root entry zone at the pons crossed by a loop of th
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the clinical features and diagnosis of trigeminal neuralgia.
@@ -58705,7 +58711,7 @@ Draw in exam: a face showing the three trigeminal dermatomes with the common tri
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the diagnosis and differential diagnosis of trigeminal neuralgia.
@@ -58870,7 +58876,7 @@ Draw in exam: the Scrivani and Mathews flowchart: criteria, imaging, classical o
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the medical management of trigeminal neuralgia.
@@ -58962,7 +58968,7 @@ Co-administration of phenytoin or baclofen with carbamazepine is also advocated.
 | Topiramate (printed "Toprimate") | 50 mg QD | 200 mg BID |
 | Carbamazepine | 100 mg BID | 1,200-2,400 mg |
 
-The text and the table differ for carbamazepine (TDS in text, BID in table) and oxcarbazepine (1,200 mg/day in text, 1,200 mg BID in table). Both are kept as printed.
+The text and the table differ for carbamazepine (TDS in text, BID in table) and oxcarbazepine (1,200 mg/day in text, 1,200 mg BID in table). **Answer:** carbamazepine starts at 100 mg twice daily and rises to three or four doses a day; oxcarbazepine totals about 1,200 mg **a day**.
 
 
 #### 7. Multiple Drug Therapy
@@ -59033,7 +59039,7 @@ Draw in exam: the stepwise drug ladder: single AED, titrate, add second AED, re-
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the surgical management of trigeminal neuralgia.
@@ -59253,7 +59259,7 @@ Draw in exam: the Dr Ginwalla inverted Y incision on the anterior border of the 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the percutaneous gasserian ganglion procedures for trigeminal neuralgia.
@@ -59437,7 +59443,7 @@ Draw in exam: Hartel's three points on the face with the plane of elevation and 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the intracranial surgical procedures for trigeminal neuralgia.
@@ -59571,7 +59577,7 @@ Draw in exam: the sites of surgical control from cortex to periphery, with the p
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Classify nerve injuries of the trigeminal nerve and discuss their management.
@@ -59696,7 +59702,7 @@ Draw in exam: a cross section of a peripheral nerve showing axon, myelin, endone
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss Seddon's and Sunderland's classification of nerve injuries with their prognosis.
@@ -59873,7 +59879,7 @@ Draw in exam: five nerve cross sections showing Sunderland first to fifth degree
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe traumatic neuromas of the trigeminal nerve.
@@ -60001,7 +60007,7 @@ Draw in exam: the four neuroma types side by side: stump, central fusiform, late
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** How will you evaluate a patient with sensory disturbance following third molar surgery?
@@ -60134,7 +60140,7 @@ Draw in exam: a face with the area of anesthesia mapped as a grid over the lower
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the principles of microneurosurgical repair of trigeminal nerve injuries.
@@ -60305,7 +60311,7 @@ Draw in exam: the steps of nerve repair: neuroma excision, mobilization, epineur
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the course, branches and applied anatomy of the facial nerve.
@@ -60445,7 +60451,7 @@ Draw in exam: the facial nerve from pons to face: the three parts and genu in th
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Differentiate upper and lower motor neuron facial palsy and describe the clinical features.
@@ -60598,7 +60604,7 @@ Draw in exam: the upper motor neuron supply of upper and lower face, showing why
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Classify the causes of facial nerve palsy.
@@ -60731,7 +60737,7 @@ Draw in exam: a horizontal section of the pterygomandibular space showing a need
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** How will you evaluate a patient with facial palsy?
@@ -60882,7 +60888,7 @@ Draw in exam: the six House-Brackmann grades as a ladder with the key feature of
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the surgical management of facial nerve paralysis.
@@ -61045,7 +61051,7 @@ Draw in exam: cross-face sural nerve grafting from the normal buccal branch over
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define Bell's palsy. Discuss its etiology, clinical features and management.
@@ -61222,7 +61228,7 @@ Draw in exam: a face with right lower motor neuron palsy: smooth forehead, open 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Classify premalignant lesions and conditions of the oral cavity and describe one in detail.
@@ -61350,7 +61356,7 @@ Draw in exam: a two column chart of precancerous lesions and precancerous condit
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define leukoplakia. Discuss its etiology, clinical types, histopathology and management.
@@ -61508,7 +61514,7 @@ Draw in exam: the clinical types of leukoplakia side by side, and the three hist
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the management of oral leukoplakia.
@@ -61634,7 +61640,7 @@ Draw in exam: the management flowchart from habit cessation through subtype to o
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Write a note on erythroplakia.
@@ -61745,7 +61751,7 @@ Draw in exam: the high risk sites of erythroplakia on an open mouth: floor, vent
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define oral submucous fibrosis. Discuss its etiopathogenesis, clinical features, classification and management.
@@ -61895,7 +61901,7 @@ Draw in exam: the pathogenesis flowchart: arecoline, tannins and copper each lea
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Classify oral submucous fibrosis.
@@ -62012,7 +62018,7 @@ Draw in exam: a ladder of Khanna and Andrade groups with the interincisal distan
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the management of oral submucous fibrosis.
@@ -62131,7 +62137,7 @@ Draw in exam: the treatment ladder: habit cessation, intralesional drugs, band e
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the clinical features and management of oral lichen planus.
@@ -62294,7 +62300,7 @@ Draw in exam: the reticular pattern of Wickham striae on a buccal mucosa beside 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the etiology, clinical features, staging and management of oral cancer.
@@ -62430,7 +62436,7 @@ Draw in exam: the eight subsites of the oral cavity on an open mouth diagram. Vi
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the spread and clinical features of oral squamous cell carcinoma.
@@ -62561,7 +62567,7 @@ Draw in exam: the lymphatic pathways from each oral subsite to the submental, su
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the investigations and TNM staging of oral cancer.
@@ -62598,7 +62604,7 @@ Draw in exam: the lymphatic pathways from each oral subsite to the submental, su
 | Infratemporal fossa | CT |
 | Tongue lesions | MRI |
 
-The running text states that **CT is the modality of choice for soft tissue spread** [p1005], while Table 48.1 gives MRI. Both are kept.
+The running text states that **CT is the modality of choice for soft tissue spread** [p1005], while Table 48.1 gives MRI. **Answer: MRI for soft tissue, CT for bone.**
 
 
 #### 4. Accuracy Comparison (Table 48.2)
@@ -62730,7 +62736,7 @@ Draw in exam: the TNM grid of stages with T down the side and N across the top. 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the principles of management of early oral cancer.
@@ -62854,7 +62860,7 @@ Draw in exam: a flowchart of stage to treatment: single modality, combined modal
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the surgical management of oral cancer.
@@ -62990,7 +62996,7 @@ Draw in exam: horizontal, lingual plate and buccal plate marginal mandibulectomy
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss reconstruction after resection for oral cancer.
@@ -63090,7 +63096,7 @@ Draw in exam: a mandible showing anterior and lateral defects with the fibula co
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the management of the neck in oral cancer.
@@ -63223,7 +63229,7 @@ Draw in exam: a side view of the neck with levels I to VI marked against the ste
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Classify neck dissections.
@@ -63329,7 +63335,7 @@ Draw in exam: the MacFee, triradiate and Hayes Martin incisions on three side vi
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** What is the role of the dental surgeon in the management of oral cancer?
@@ -63443,7 +63449,7 @@ Draw in exam: the adjuvant flowchart for stage III and IV after surgery. View th
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define osseointegration and discuss the biology of the implant-bone interface.
@@ -63589,7 +63595,7 @@ Draw in exam: a tooth and an implant side by side showing the direction of gingi
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Classify dental implants and the available bone.
@@ -63714,7 +63720,7 @@ Draw in exam: epiosteal, endosteal and transosteal implants in cross sections of
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss bone density classification and loading protocols in implant dentistry.
@@ -63850,7 +63856,7 @@ Draw in exam: cross sections of D1 to D4 bone and the three segments of an edent
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Classify implant materials and discuss titanium.
@@ -63969,7 +63975,7 @@ Draw in exam: an implant showing the rough threaded body in bone and the polishe
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the components of a dental implant system.
@@ -64088,7 +64094,7 @@ Draw in exam: an exploded view of fixture, cover screw, healing abutment, abutme
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss patient selection for dental implants.
@@ -64232,7 +64238,7 @@ Draw in exam: an edentulous span with 2 mm clearance marked on each side of the 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss imaging for implant planning.
@@ -64363,7 +64369,7 @@ Draw in exam: the treatment order as a ten step flowchart. View the interactive 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the surgical principles of implant placement.
@@ -64491,7 +64497,7 @@ Draw in exam: the drill sequence from pilot drill to final diameter with saline 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the surgical placement of an implant from planning to flap closure.
@@ -64630,7 +64636,7 @@ Draw in exam: the midcrestal, papilla preservation and punch incisions on an occ
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the two stage implant procedure.
@@ -64761,7 +64767,7 @@ Draw in exam: the sequence: drill, insert, cover screw, suture, uncover, healing
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the complications of implant surgery and their management.
@@ -64907,7 +64913,7 @@ Draw in exam: an implant tip near the inferior alveolar canal with the mental ne
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define peri-implantitis and discuss its management and maintenance of implants.
@@ -65062,7 +65068,7 @@ Draw in exam: the three Spiekermann bone defects around an implant. View the int
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define hemorrhage. Classify it and describe the mechanism of hemostasis.
@@ -65232,7 +65238,7 @@ Draw in exam: a flowchart of the four steps of hemostasis: vasoconstriction, pla
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the mechanism of coagulation with a diagram of the coagulation cascade.
@@ -65369,7 +65375,7 @@ Draw in exam: the coagulation cascade: intrinsic and extrinsic arms meeting at f
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** How will you evaluate a patient with a bleeding tendency before oral surgery?
@@ -65511,7 +65517,7 @@ Draw in exam: a table-chart of the four screening tests with normal values: BT, 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the local methods of controlling hemorrhage in oral surgery.
@@ -65681,7 +65687,7 @@ Draw in exam: a ladder of local mechanical and thermal methods: pressure, packin
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Classify hemostatic agents and describe the chemical and systemic agents used in oral surgery.
@@ -65876,7 +65882,7 @@ Draw in exam: a tree of hemostatic agents: local (mechanical, thermal, chemical)
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the surgical ligation of the external carotid artery and its indications in maxillofacial hemorrhage.
@@ -66080,7 +66086,7 @@ Draw in exam: the external carotid with its eight branches, the two ligation sit
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the oral surgical management of a patient with hemophilia.
@@ -66261,7 +66267,7 @@ Draw in exam: a management flowchart: diagnose type and level, replace factor, a
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Classify von Willebrand disease and describe its management in an oral surgery patient.
@@ -66419,7 +66425,7 @@ Draw in exam: the three types of VWD with their treatment: desmopressin for resp
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** How will you manage a patient on oral anticoagulant therapy who needs extraction?
@@ -66549,7 +66555,7 @@ Draw in exam: a decision flowchart for extraction on warfarin: check INR, below 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define shock. Classify it and describe the pathophysiology, clinical features and management of hypovolemic shock.
@@ -66734,7 +66740,7 @@ Draw in exam: the vicious cycle of hypovolemic shock and the three grades by per
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the features and management of septic shock.
@@ -66896,7 +66902,7 @@ Draw in exam: a comparison chart of the four types of shock with the fault and f
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** How will you prepare a dental clinic and staff to handle medical emergencies?
@@ -67009,7 +67015,7 @@ Draw in exam: a prevention flowchart: history, vital signs, ASA grade, physician
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Enumerate the drugs in a dental emergency kit with their indications and doses.
@@ -67122,7 +67128,7 @@ Draw in exam: a two-column chart of essential and optional drugs, each with indi
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the emergency equipment a dental clinic should have.
@@ -67242,7 +67248,7 @@ Draw in exam: a labelled layout of the emergency trolley: AED, oxygen, masks and
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the drugs used in common dental emergencies with their doses and actions.
@@ -67408,7 +67414,7 @@ Draw in exam: a chart of oxygen devices with flow and concentration, and an adre
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Write about the antidotes and special drugs used in dental sedation emergencies.
@@ -67538,7 +67544,7 @@ Draw in exam: an antidote chart: opioid to naloxone, benzodiazepine to flumazeni
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe basic life support for a patient who collapses in the dental chair.
@@ -67659,7 +67665,7 @@ Draw in exam: the CPR flowchart from unresponsiveness to AED, with hand position
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define syncope. Describe its pathophysiology, clinical features and management.
@@ -67786,7 +67792,7 @@ Draw in exam: the hyperventilation vicious cycle, and the supine legs-raised pos
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define anaphylaxis. Describe the clinical features and management of anaphylactic reaction in the dental clinic.
@@ -67931,7 +67937,7 @@ Draw in exam: an anaphylaxis flowchart: stop allergen, call help, adrenaline 0.3
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the features and management of hypoglycemia in a diabetic dental patient.
@@ -68042,7 +68048,7 @@ Draw in exam: a decision chart: conscious versus unconscious hypoglycemia, and r
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** How will you manage a patient who develops chest pain in the dental chair?
@@ -68148,7 +68154,7 @@ Draw in exam: a chest pain algorithm: stop, oxygen, nitroglycerin, no relief mea
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the management of a generalized seizure and of local anesthetic toxicity in the dental clinic.
@@ -68275,7 +68281,7 @@ Draw in exam: a seizure management ladder, and the two phases of lidocaine toxic
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the management of foreign body aspiration in the dental clinic, including cricothyrotomy.
@@ -68397,7 +68403,7 @@ Draw in exam: the neck with thyroid cartilage, cricothyroid membrane and cricoid
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** How will you manage hypotension and hypertensive episodes in the dental clinic?
@@ -68511,7 +68517,7 @@ Draw in exam: a hypotension decision chart by pulse rate, and the rule for strok
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** How will you recognize and manage a stroke in the dental clinic?
@@ -68612,7 +68618,7 @@ Draw in exam: a recognition chart for stroke signs with the actions taken before
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Define cardiac arrest. Describe its etiology, diagnosis and the principles of cardiopulmonary resuscitation.
@@ -68758,7 +68764,7 @@ Draw in exam: a time line of brain injury after arrest, with the causes of arres
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the airway management in basic life support.
@@ -68890,7 +68896,7 @@ Draw in exam: side views of the airway: tongue blocking the pharynx, then reliev
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the methods of expired air resuscitation.
@@ -69013,7 +69019,7 @@ Draw in exam: the three expired air routes and the mask held with both hands. Vi
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the technique of external cardiac compression.
@@ -69049,7 +69055,7 @@ Draw in exam: the three expired air routes and the mask held with both hands. Vi
 | p1083 | 100-200 |
 | p1084 | 80-100 |
 
-**[WARNING] Source conflict (extra, not from the source):** neither is the current figure. AHA 2015 gives **100-120 per minute**. Answer 100-120.
+**[WARNING] Answer: 100-120 per minute**, the current AHA figure (extra, not from the source).
 
 
 #### 4. Hand Position and Posture
@@ -69149,7 +69155,7 @@ Draw in exam: the rescuer's posture over the chest with the hand position on the
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe advanced cardiac life support and the drugs used in cardiac arrest.
@@ -69289,7 +69295,7 @@ Draw in exam: the two ABCD surveys of ACLS as a ladder with the five drugs besid
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** What are the complications and outcome of cardiopulmonary resuscitation?
@@ -69405,7 +69411,7 @@ Draw in exam: a chart of complications of CPR by organ, with the 6 and 15 minute
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Write about the recent advances in imaging in oral and maxillofacial surgery.
@@ -69542,7 +69548,7 @@ Draw in exam: the PET principle: FDG trapped, positron emitted, annihilation, tw
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the applications of rapid prototyping and computer assisted planning in maxillofacial surgery.
@@ -69670,7 +69676,7 @@ Draw in exam: a workflow: CT or CBCT, DICOM, virtual plan, printed model or guid
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** What is image guided surgery? Describe intraoperative navigation and robotic surgery.
@@ -69774,7 +69780,7 @@ Draw in exam: the navigation loop: scan, virtual patient, fiducials, trackers on
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the role of endoscopes in oral and maxillofacial surgery.
@@ -69885,7 +69891,7 @@ Draw in exam: a list diagram of endoscopic applications from skull to salivary d
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** What is tissue engineering? Describe its components and applications in maxillofacial reconstruction.
@@ -70013,7 +70019,7 @@ Draw in exam: the tissue engineering triad of cells, scaffold and growth factors
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the recent advances in local anesthesia.
@@ -70130,7 +70136,7 @@ Draw in exam: a comparison chart of articaine and lidocaine, and the reversal st
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the recent advances in the management of temporomandibular joint disorders.
@@ -70233,7 +70239,7 @@ Draw in exam: the preauricular route with the buccal fat pad moved into the arth
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Discuss the recent advances in fixation of maxillofacial fractures, with emphasis on resorbable implants.
@@ -70383,7 +70389,7 @@ Draw in exam: the SonicWeld sequence: drill, pin, ultrasonic vibration, weld to 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the newer plating systems used in maxillofacial trauma.
@@ -70536,7 +70542,7 @@ Draw in exam: a condyle with tensile and compressive lines and the delta plate i
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Describe the newer topical hemostatic agents used in oral and maxillofacial surgery.
@@ -70691,7 +70697,7 @@ Draw in exam: a chart of agents by action: barrier, charge, thrombin, intrinsic 
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** What is atraumatic extraction? Describe the instruments and techniques used.
@@ -70828,7 +70834,7 @@ Draw in exam: the physics forceps as a class I lever with bumper, beak and tooth
 
 #### 1. Likely Exam Questions (Predicted)
 
-*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10-15 Marks)
 1. **[Predicted]** Write about the advances in tissue dissection and sterilization techniques.
