@@ -16269,7 +16269,7 @@ Draw in exam: a stomach with the lower esophageal sphincter and pylorus, marking
 (`OMS Reference` [p232])
 
 - Atropine or glycopyrrolate, plus **pethidine 50 mg and promethazine 25 mg**, 30 minutes before.
-- Alternatives to pethidine: pentazocine, buprenorphine (printed 3 to 6 mg/kg) or fentanyl.
+- Alternatives to pethidine: pentazocine, buprenorphine (printed 3 to 6 mg/kg; micrograms per kg are meant: extra) or fentanyl.
 - Promethazine: dries secretions, sedates, antiemetic, prevents histamine release after opioids.
 
 
@@ -57856,6 +57856,7 @@ Draw in exam: an infant maxilla with orbital swelling and subperiosteal abscess,
 - **Hospitalization** is required: antibiotics are given **parenterally, in high doses, for protracted periods;** there is temporary resolution and recurrence.
 - **Penicillin is the antibiotic of choice:** **10 to 20 million units daily for 3 to 4 months;** or **3 million units IV 4-hourly for 2 weeks or longer;** subsequently **0.5 g probenecid orally four times daily** (2 g/day raises penicillin blood concentration 2 to 3 times by inhibiting renal excretion).
 - **Penicillin allergy:** (a) **tetracycline, especially minocycline 250 mg four times daily for 8 to 16 weeks** (Martin 1985); (b) **erythromycin 500 mg four times daily for 6 months;** (c) **sequestrectomy and saucerization** may be necessary. High doses for extended periods are recommended because shorter courses give only temporary resolution.
+- **Extra (not from the source):** the minocycline figure is as printed; the usual adult dose is 100 mg twice daily. Check a formulary before prescribing.
 - **Follow-up:** radiographs periodically to monitor bone.
 
 

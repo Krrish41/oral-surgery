@@ -36,7 +36,7 @@ CHAPTERS_C = [
             ("Maxillofacial Surgery", """(`OMS Reference` [p232])
 
 - Atropine or glycopyrrolate, plus **pethidine 50 mg and promethazine 25 mg**, 30 minutes before.
-- Alternatives to pethidine: pentazocine, buprenorphine (printed 3 to 6 mg/kg) or fentanyl.
+- Alternatives to pethidine: pentazocine, buprenorphine (printed 3 to 6 mg/kg; micrograms per kg are meant: extra) or fentanyl.
 - Promethazine: dries secretions, sedates, antiemetic, prevents histamine release after opioids."""),
             ("Children", """(`OMS Reference` [p232])
 
