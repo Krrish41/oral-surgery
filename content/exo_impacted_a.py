@@ -10,7 +10,7 @@ Topics:
 4. Classification of Impacted Teeth: AAOMS, Winter, Pell and Gregory, Quek, Maxillary Third Molar & Canine Classes
 """
 
-_NOTE = "*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*"
+_NOTE = "*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*"
 
 TOPICS = [
     # ------------------------------------------------------------------ TOPIC 1

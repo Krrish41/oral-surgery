@@ -362,7 +362,7 @@ Co-administration of phenytoin or baclofen with carbamazepine is also advocated.
 | Topiramate (printed "Toprimate") | 50 mg QD | 200 mg BID |
 | Carbamazepine | 100 mg BID | 1,200-2,400 mg |
 
-The text and the table differ for carbamazepine (TDS in text, BID in table) and oxcarbazepine (1,200 mg/day in text, 1,200 mg BID in table). Both are kept as printed."""),
+The text and the table differ for carbamazepine (TDS in text, BID in table) and oxcarbazepine (1,200 mg/day in text, 1,200 mg BID in table). **Answer:** carbamazepine starts at 100 mg twice daily and rises to three or four doses a day; oxcarbazepine totals about 1,200 mg **a day**."""),
             ("Multiple Drug Therapy", """(`OMS Reference` [p948])
 
 - With only partial response at doses that cause side effects, adding a **second AED** may enhance the response.

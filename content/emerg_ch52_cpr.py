@@ -297,7 +297,7 @@ A quick, effective way to give oxygen from the rescuer's expired air.
 | p1083 | 100-200 |
 | p1084 | 80-100 |
 
-**[WARNING] Source conflict (extra, not from the source):** neither is the current figure. AHA 2015 gives **100-120 per minute**. Answer 100-120."""),
+**[WARNING] Answer: 100-120 per minute**, the current AHA figure (extra, not from the source)."""),
             ("Hand Position and Posture", """(`OMS Reference` [p1083-p1084])
 
 1. Victim supine on a firm surface.

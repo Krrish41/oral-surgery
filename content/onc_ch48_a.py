@@ -208,7 +208,7 @@ Squamous cell carcinoma spreads by **local infiltration** into:
 | Infratemporal fossa | CT |
 | Tongue lesions | MRI |
 
-The running text states that **CT is the modality of choice for soft tissue spread** [p1005], while Table 48.1 gives MRI. Both are kept."""),
+The running text states that **CT is the modality of choice for soft tissue spread** [p1005], while Table 48.1 gives MRI. **Answer: MRI for soft tissue, CT for bone.**"""),
             ("Accuracy Comparison (Table 48.2)", """(`OMS Reference` [p1005])
 
 | Technique | Number of reports | Specificity (mean) | Sensitivity (mean) |

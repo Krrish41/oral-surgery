@@ -273,34 +273,34 @@ SPOTTER_HOTSPOTS = [
 
 EXAM_RUBRIC_CRITERIA = [
     {
-        "section": "1. Definitions, Classification & Mechanism",
+        "section": "1. Definition & Classification",
         "weight": "3 Marks",
-        "criteria": "Verbatim definition of local anesthesia with page, ester versus amide, duration classes, specific receptor theory."
+        "criteria": "The textbook definition, then every class or type with its author."
     },
     {
-        "section": "2. Pharmacology & Doses",
+        "section": "2. Cause, Anatomy & Mechanism",
         "weight": "3 Marks",
-        "criteria": "Lignocaine properties, cartridge composition, epinephrine and felypressin, exact maximum doses in mg/kg and cartridges."
+        "criteria": "Aetiology, the surgical anatomy that matters, and how the condition or drug acts."
     },
     {
-        "section": "3. Anatomy & Technique",
-        "weight": "4 Marks",
-        "criteria": "Landmark then significance for each block; needle gauge, depth, volume and steps in order."
+        "section": "3. Clinical Features & Investigations",
+        "weight": "3 Marks",
+        "criteria": "Signs and symptoms, the imaging or tests to ask for, and what each one shows."
     },
     {
-        "section": "4. Complications & Management",
+        "section": "4. Management or Technique",
+        "weight": "3 Marks",
+        "criteria": "Steps in order with instruments, landmarks and exact drug doses."
+    },
+    {
+        "section": "5. Complications & Prevention",
         "weight": "2 Marks",
-        "criteria": "Cause, prevention and management for trismus, hematoma, paresthesia, facial nerve paralysis, needle breakage."
+        "criteria": "Each complication with its cause, prevention and management."
     },
     {
-        "section": "5. Comparisons & Viva Pearls",
+        "section": "6. Labelled Diagram",
         "weight": "1 Mark",
-        "criteria": "IANB versus Gow-Gates versus Vazirani-Akinosi; exact numbers."
-    },
-    {
-        "section": "6. Must-Draw Labelled Schematics",
-        "weight": "2 Marks",
-        "criteria": "Action potential with channel blockade, pterygomandibular space, three-position sequence, injection heights."
+        "criteria": "One neat, labelled drawing that supports the answer."
     }
 ]
 

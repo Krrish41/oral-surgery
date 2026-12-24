@@ -32,7 +32,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted)",
-                "content": """*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+                "content": """*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10–15 Marks)
 1. **[Predicted]** Define local anesthesia. Classify local anesthetic agents. Discuss the theories of mechanism of action, pharmacology, maximum recommended doses, and toxicity of lignocaine.
@@ -211,7 +211,7 @@ Four newer agents with improved efficacy and safety:
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted)",
-                "content": """*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+                "content": """*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10–15 Marks)
 1. **[Predicted]** Define local anesthesia. Classify local anesthetic agents. Discuss the theories of mechanism of action, pharmacology, maximum recommended doses, and toxicity of lignocaine.
@@ -607,7 +607,7 @@ Four newer agents with improved efficacy and safety:
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted)",
-                "content": """*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+                "content": """*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Short Notes (5 Marks)
 7. **[Predicted]** Armamentarium for local anesthesia (syringe types, needle gauge/length/bevel, parts of dental cartridge).
@@ -865,7 +865,7 @@ Four newer agents with improved efficacy and safety:
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted)",
-                "content": """*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+                "content": """*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Short Notes (5 Marks)
 2. **[Predicted]** Posterior superior alveolar (PSA) nerve block — landmarks, technique, and complications.
@@ -1017,7 +1017,7 @@ Four newer agents with improved efficacy and safety:
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted)",
-                "content": """*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+                "content": """*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10–15 Marks)
 3. **[Predicted]** Describe in detail the pterygomandibular (inferior alveolar) nerve block: nerves and areas anesthetized, anatomical landmarks with significance, direct and indirect techniques, signs and symptoms, causes of failure, and errors during injection.
@@ -1265,7 +1265,7 @@ Four newer agents with improved efficacy and safety:
         "sections": [
             {
                 "title": "1. Likely Exam Questions (Predicted)",
-                "content": """*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*
+                "content": """*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Long Essays (10–15 Marks)
 5. **[Predicted]** Classify the complications of local anesthesia (local and systemic). Discuss the etiology, prevention, and management of trismus, hematoma, persistent paresthesia, facial nerve paralysis, needle breakage, and tissue sloughing.

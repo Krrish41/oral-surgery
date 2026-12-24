@@ -499,7 +499,7 @@ Examples: fractures in the region of the **condyle, coronoid process, ascending 
 - **Condylar fractures.** (G)
 - **Dentoalveolar region.** (H) `[p583]`
 
-[NOTE] Source difference inside the chapter: the text list gives eight regions (symphysis, canine, body, angle, ramus, coronoid, condylar, dentoalveolar), while the Fig. 33.4 caption numbers seven: 1 coronoid process; 2 condylar process; 3 ramus region; 4 angle region; 5 body region; 6 alveolar process; 7 symphysis region. Both are kept; the canine region appears only in the text list."""
+[NOTE] Source difference inside the chapter: the text list gives eight regions (symphysis, canine, body, angle, ramus, coronoid, condylar, dentoalveolar), while the Fig. 33.4 caption numbers seven: 1 coronoid process; 2 condylar process; 3 ramus region; 4 angle region; 5 body region; 6 alveolar process; 7 symphysis region. **Answer: the eight regions of the text list**, which add the canine region."""
             },
             {
                 "title": "5. Other Classifications: Site of Injury, Completeness, Mechanism, Fragments, Integument, Shape",

@@ -10,7 +10,7 @@ Essay topics:
 4. Complications of Tooth Extraction & Post-Extraction Care (with Appendix 1 Management)
 """
 
-_NOTE = "*Note: No past university question papers are currently staged under `materials/Oral Surgery/question_papers/`. All wordings below are labelled **[Predicted]**.*"
+_NOTE = "*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*"
 
 CHAPTERS = [
     # ------------------------------------------------------------------ TOPIC 1

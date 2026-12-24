@@ -58,7 +58,7 @@ CHAPTERS_B = [
 - Dilates skin and muscle vessels
 - **Sensitizes the myocardium to catecholamines**, serious with adrenaline and hypercapnia; strong depressant and vagomimetic. Avoid hypoxemia, hypercapnia and adrenaline above 1 in 100,000
 - Reduces gut motility
-- Printed "severe postoperative nausea and vomiting", which contradicts the advantage above
+- Postoperative nausea and vomiting are **uncommon**, as the advantage above says (the page also prints "severe")
 - Shivering raises oxygen need and causes hypoxemia"""),
             ("Halothane Hepatitis", """(`OMS Reference` [p255])
 
