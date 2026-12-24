@@ -93,7 +93,7 @@ from content.emerg_ch51_emergencies import CHAPTERS as c_emerg51
 from content.emerg_ch52_cpr import CHAPTERS as c_emerg52
 from content.adv_ch53_advances import CHAPTERS as c_adv53
 from content.cheat_sheet import CHAPTERS as c_cheat
-from content.formatter import ICONS, FAVICON_SVG, clean_latex, parse_markdown_to_html
+from content.formatter import ICONS, clean_latex, parse_markdown_to_html
 from content.interactive_data import CLASSIFICATION_PRESETS, SPOTTER_HOTSPOTS, COMPARISON_PAIRS, EXAM_RUBRIC_CRITERIA
 from content.diagrams_data import generate_svg_schematic, LAYMAN_ANALOGIES, FLASHCARDS
 
@@ -472,10 +472,10 @@ def generate_interactive_dashboard(chapters):
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/svg+xml" href="favicon.svg?v=4">
-    <link rel="alternate icon" href="favicon.ico?v=3">
-    <link rel="apple-touch-icon" href="apple-touch-icon.png?v=4">
-    <link rel="manifest" href="manifest.json?v=4">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg?v={VAULT.icon_version()}">
+    <link rel="alternate icon" href="favicon.ico?v={VAULT.icon_version()}">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png?v={VAULT.icon_version()}">
+    <link rel="manifest" href="manifest.json?v={VAULT.icon_version()}">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="apple-mobile-web-app-title" content="Oral and Maxillofacial Surgery Pro">
