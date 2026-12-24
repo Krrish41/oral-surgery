@@ -389,9 +389,9 @@ The table lists organisms and conditions in columns; the pairing by row (for exa
 | Third | Cefdinir, cefditoren*, cefetamet pivoxil, cefixime, cefmenoxime, cefodizime, cefoperazone, cefotaxime, cetpimizole, cefpiramide, cefpodoxime, cefsulodin, ceftazidime, ceftibuten, ceftizoxime, ceftriaxone, latamoxef |
 | Fourth | Cefditoren*, cefepime, cefpirome |
 
-\\* Cefditoren has many characteristics of both third and fourth generations.
+(&ast;) Cefditoren has many characteristics of both third and fourth generations.
 
-\\*\\* Cephamycins: more resistant to Gram-negative beta-lactamases than true second generation drugs."""),
+(&ast;&ast;) Cephamycins: more resistant to Gram-negative beta-lactamases than true second generation drugs."""),
         ],
         [("First versus third generation", ["Feature", "First", "Third"],
           [["Gram-positive", "Good", "Less"], ["Enterobacteriaceae", "Limited", "More, including beta-lactamase producers"]])],

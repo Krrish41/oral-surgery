@@ -11574,9 +11574,9 @@ Draw in exam: the beta-lactam nucleus as two fused rings, with the site attacked
 | Third | Cefdinir, cefditoren*, cefetamet pivoxil, cefixime, cefmenoxime, cefodizime, cefoperazone, cefotaxime, cetpimizole, cefpiramide, cefpodoxime, cefsulodin, ceftazidime, ceftibuten, ceftizoxime, ceftriaxone, latamoxef |
 | Fourth | Cefditoren*, cefepime, cefpirome |
 
-\* Cefditoren has many characteristics of both third and fourth generations.
+(&ast;) Cefditoren has many characteristics of both third and fourth generations.
 
-\*\* Cephamycins: more resistant to Gram-negative beta-lactamases than true second generation drugs.
+(&ast;&ast;) Cephamycins: more resistant to Gram-negative beta-lactamases than true second generation drugs.
 
 
 #### Must-Draw Diagram
@@ -12909,7 +12909,7 @@ Etymology: Greek word `"an-"` means *without* and `"aisthesis"` means *sensation
 | **Medium-acting** | `90–150 min` | 4% prilocaine with 1:200,000 epinephrine; 2% lidocaine and 2% mepivacaine with a vasoconstrictor (pulpal anesthesia) |
 | **Long-acting** | `>= 180 min` | 0.5% bupivacaine with 1:200,000 epinephrine; 0.5% or 1.5% etidocaine with 1:200,000 epinephrine |
 
-*\*Printed in `OMS Reference` [p183] as `1:200,000 levonordefrin`; note [extra]: standard dental preparation is commonly 1:20,000 levonordefrin.* 
+*(&ast;) Printed in `OMS Reference` [p183] as `1:200,000 levonordefrin`; note [extra]: standard dental preparation is commonly 1:20,000 levonordefrin.* 
 *Summary line in text [p183]: Short-acting — articaine, lidocaine, mepivacaine, prilocaine, etc.; Long-acting — bupivacaine, etidocaine, bucricaine, etc.*
 
 ### D. Newer Local Anesthetic Agents (`OMS Reference` [p183])
@@ -13129,7 +13129,7 @@ Draw in exam: Plot resting potential `-70 to -90 mV`, threshold, rapid `Na+` inf
 | **Salt / isotonic agent** | **Ringer's solution** / **NaCl** (prevents burning on injection) | `0.29 mL` Ringer's; `6.0 mg` NaCl | *(blank in table)* |
 | **Vehicle** | Distilled water / water for injection | to make `1 mL` | to make `1 mL` |
 
-*\*Values reproduced verbatim from `OMS Reference` Table 9.4 [p186]. †Note: Standard 2% lignocaine = `20 mg/mL` free-base equivalent (`21.30 mg` HCl salt); `24.64 mg` appears as printed in Table 9.4.* 
+*(&ast;) Values reproduced verbatim from `OMS Reference` Table 9.4 [p186]. †Note: Standard 2% lignocaine = `20 mg/mL` free-base equivalent (`21.30 mg` HCl salt); `24.64 mg` appears as printed in Table 9.4.* 
 **Shelf life & oxidation**: Plain LA = **`~2 years`**; with vasoconstrictor = **`12–18 months`**. Oxidized epinephrine turns **pink to brown** -> **discard immediately**.
 
 
@@ -13223,7 +13223,7 @@ Draw in exam: Plot resting potential `-70 to -90 mV`, threshold, rapid `Na+` inf
 | 60 | 264 | 13.2 | 6.6 |
 | 70 | `300`* | `15.4` | `7.7` |
 
-*\*Printed as `300 mg` (ceiling cap) in Table 9.1 despite `70 × 4.4 = 308 mg`.*
+*(&ast;) Printed as `300 mg` (ceiling cap) in Table 9.1 despite `70 × 4.4 = 308 mg`.*
 
 
 #### 10. Epinephrine & Felypressin MRD
