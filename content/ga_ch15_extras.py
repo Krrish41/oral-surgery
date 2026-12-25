@@ -61,7 +61,7 @@ _add("ga_ch15_levels", _svg_levels(), [
     ("ASA grades for sedation", "I and II"),
     ("Airway in moderate sedation", "No intervention needed"),
     ("Arousal in deep sedation", "Repeated or painful stimulation"),
-], "Level Explorer", [
+], "Levels", [
     ("Minimal", "Calm", "Normal response", "Ventilation and circulation unaffected (p261)."),
     ("Moderate", "Drowsy", "Purposeful response", "Airway unaided (p261)."),
     ("Deep", "Asleep", "Painful stimulus", "Airway may need help (p261)."),
@@ -71,7 +71,7 @@ _add("ga_ch15_iv_sedation", _svg_iv(), [
     ("Midazolam sedation dose", "0.03 to 0.05 mg/kg"),
     ("Endpoint", "Delayed response and slurred speech"),
     ("Antagonist", "Flumazenil"),
-], "IV Explorer", [
+], "Intravenous Sedation Drugs", [
     ("Midazolam", "Current", "Short and potent", "No analgesia (p262)."),
     ("Diazepam", "Older", "Active metabolites", "Painful injection (p262)."),
     ("Methohexitone", "Older", "Ultralight anesthesia", "Cardiorespiratory risk (p262)."),
@@ -84,7 +84,7 @@ _add("ga_ch15_propofol_ketamine", _flow("Propofol and ketamine (OMS Reference p2
     ("Half life of ketamine", "2 to 3 hours"),
     ("Propofol orientation returns", "5 to 10 minutes"),
     ("Ketamine avoided in", "Hypertension and ischemic heart disease"),
-], "Sedative Explorer", [
+], "Sedatives", [
     ("Propofol", "Hypnotic", "Titratable", "p262."),
     ("Ketamine", "Dissociative", "Analgesic", "p262-p263."),
     ("Mixture", "Balanced", "Stable", "p263."),
@@ -96,7 +96,7 @@ _add("ga_ch15_drug_combinations", _flow("Sedative combinations (OMS Reference p2
     ("Innovar", "Droperidol and fentanyl"),
     ("Fentanyl duration", "30 to 45 minutes"),
     ("Abandoned mixture", "Pethidine with promethazine"),
-], "Combination Explorer", [
+], "Combination", [
     ("Fentanyl", "Current", "Short", "p263."),
     ("Innovar", "Discouraged", "Prolonged", "p263."),
     ("Pethidine mix", "Historical", "Slow recovery", "p263."),
@@ -105,7 +105,7 @@ _add("ga_ch15_inhalation_sedation", _svg_mask(), [
     ("Relative analgesia popularized by", "Langa, 1966"),
     ("Acceptable ambient nitrous oxide", "About 50 ppm"),
     ("Why unsafe in COPD", "Removes hypoxic drive"),
-], "Inhalation Explorer", [
+], "Inhalation", [
     ("Indication", "Mild anxiety", "Child of reasoning age", "p264."),
     ("Contraindication", "Airway", "Blocked nose, COPD", "p264."),
     ("Staff safety", "Scavenge", "Leak test", "p264."),
@@ -117,7 +117,7 @@ _add("ga_ch15_n2o_technique", _flow("Nitrous oxide titration (OMS Reference p264
     ("Starting oxygen flow", "5 L per minute"),
     ("Starting nitrous concentration", "10%"),
     ("Oxygen at the end", "At least 3 to 5 minutes"),
-], "Technique Explorer", [
+], "Techniques", [
     ("Start", "Oxygen", "5 L per minute", "p265."),
     ("Titrate", "Nitrous", "Sensory signs", "p265."),
     ("Finish", "Oxygen", "Prevent hypoxia", "p265."),
@@ -129,7 +129,7 @@ _add("ga_ch15_special_situations", _flow("Sedation in special situations (OMS Re
     ("Avoid in asthma", "Isoflurane and thiopentone"),
     ("Avoid in liver disease", "Halothane"),
     ("Benzodiazepine for epileptics", "Midazolam"),
-], "Situation Explorer", [
+], "Situation", [
     ("Cardiac", "Oxygen rich", "Less myocardial work", "p265."),
     ("Asthma", "Bronchodilator", "Ketamine ideal", "p265."),
     ("Epilepsy", "Anticonvulsant", "Midazolam", "p265."),
@@ -138,7 +138,7 @@ _add("ga_ch15_oversedation_discharge", _svg_score(), [
     ("Discharge score", "9 or more"),
     ("Aldrete items", "Activity, respiration, circulation, consciousness, saturation"),
     ("PADSS items", "Vitals, ambulation, nausea, pain, bleeding"),
-], "Score Explorer", [
+], "Scores", [
     ("Aldrete", "Recovery", "Five items", "p266."),
     ("PADSS", "Home readiness", "Five items", "p266."),
     ("Oversedation", "Warning", "Slurred, giddy, obstructed", "p265-p266."),

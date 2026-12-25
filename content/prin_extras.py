@@ -67,7 +67,7 @@ _add("prin_ch01_definition_scope", _svg_scope(), [
     ("Father of Dental Surgery (as printed)", "Andre Fouchard"),
     ("Postgraduate duration after BDS", "3 years"),
     ("Undergraduate minor procedures", "Apicoectomy, alveoloplasty"),
-], "Scope Explorer", [
+], "Scope", [
     ("Undergraduate", "BDS", "Simple exodontia | office emergencies", "Simple extractions, their complications, apicoectomy and alveoloplasty (p21)."),
     ("Postgraduate", "MDS, 3 years", "Outpatient and ward", "From complicated exodontia to face and jaw pathology (p22)."),
     ("Fellowships", "After MDS", "Subspecialty", "Head and neck oncology, cleft, cosmetic, craniofacial and pediatric, trauma (p22)."),
@@ -76,7 +76,7 @@ _add("prin_ch01_training_team", _svg_refer(), [
     ("Goal of undergraduate training", "Exodontia and minor oral surgery under LA"),
     ("Duty when not qualified", "Refer appropriately"),
     ("Distraction osteogenesis", "Bone elongation by gradual callus distraction"),
-], "Team Approach Explorer", [
+], "Team Approaches", [
     ("Cleft team", "Lip and palate", "Plastic, pediatric surgeon, orthodontist, pedodontist, speech therapist", "Primary and secondary closure and later deformity correction (p24)."),
     ("Craniofacial core group", "Crouzon, Goldenhar", "Neurosurgeon, plastic, ENT", "Syndromic craniofacial abnormalities (p24)."),
     ("Polytrauma unit", "Trauma", "Orthopedic, general, plastic", "Shared care of the injured patient (p24)."),
@@ -108,7 +108,7 @@ _add("prin_ch02_history", _flow("Diagnostic sequence (OMS Reference p25-p26)", [
     ("Levels of diagnosis", "History, examination, radiology, laboratory, final diagnosis"),
     ("Trauma additions to history", "Unconsciousness, vomiting, bleeding, amnesia"),
     ("Family history of importance", "Epilepsy, cardiac, diabetes, bleeding, tuberculosis"),
-], "History Explorer", [
+], "History", [
     ("Chief complaint", "Onset, duration, progress", "Patient's own words", "Principal reason for attending, with earlier treatment (p25)."),
     ("Medical history", "System review", "Drugs and allergy", "Any condition may alter anesthesia, surgery and healing (p26)."),
     ("Personal and family", "Habits", "Hereditary disease", "Tobacco, areca nut, alcohol; family disorders (p26)."),
@@ -131,7 +131,7 @@ def _svg_nodes():
 _add("prin_ch02_extraoral", _svg_nodes(), [
     ("Matted nontender nodes", "Tuberculosis"), ("Fixed node", "Squamous cell carcinoma"),
     ("Lingual expansion", "Ameloblastoma"), ("Equal expansion", "Ossifying or cementifying fibroma"),
-], "Swelling Explorer", [
+], "Swelling", [
     ("Infective", "Soft, warm, tender", "Fluctuant", "Acute infective swelling on palpation (p28)."),
     ("Cystic or neoplastic", "Firm to bony hard", "Cortical expansion", "Eggshell crackling where the buccal cortex is thin (p28)."),
     ("Vascular", "Bruit or thrill", "Auscultate", "Vascular lesions (p28)."),
@@ -205,7 +205,7 @@ _add("prin_ch02_mri_usg", _flow("MRI, CT and ultrasound: what to order (OMS Refe
     ("MRI cannot", "show cortical bone"), ("CT costs", "radiation and contrast"), ("USG cannot", "pass bone; operator dependent"),
 ]), [
     ("TMJ disk plane", "Sagittal MRI"), ("MRI blind spot", "Cortical bone"), ("USG principle", "Echo"),
-], "Modality Explorer", [
+], "Modality", [
     ("MRI", "No ionizing radiation", "Soft tissue", "Superseded CT for TMJ and soft tissue tumors (p39)."),
     ("Ultrasonography", "Bedside", "Fluid", "Solid versus cystic, guided biopsy (p41-p42)."),
 ])
@@ -254,7 +254,7 @@ _add("prin_ch02_biochemistry", _flow("Normal values to remember (OMS Reference p
     ("Mineral", "Ca 8.5-10.5; P 2.5-4.5"), ("Glucose", "fasting 65-110; after food 120-160"), ("Gases", "pH 7.35-7.45; PO2 80-95; PCO2 36-43"),
 ]), [
     ("Bence Jones protein", "Multiple myelomatosis"), ("HIV screening", "ELISA"), ("Hepatitis B carrier", "Australia antigen"),
-], "Test Explorer", [
+], "Tests", [
     ("Renal", "BUN, creatinine", "Creatinine more sensitive", "Glomerular filtration (p47)."),
     ("Specific", "ELISA, HBsAg", "Screening", "Two different positive tests confirm HIV (p48)."),
     ("Culture", "Swab, aspirate", "Disk diffusion or dilution", "Transport medium if delayed (p49)."),
@@ -349,7 +349,7 @@ def _svg_asa():
 
 _add("prin_ch03_asa", _svg_asa(), [
     ("ASA III", "Severe disease limiting activity"), ("Epinephrine limit", "0.04 mg"), ("Sedative", "Triazolam 0.125-0.25 mg"),
-], "ASA Explorer", [
+], "ASA", [
     ("ASA I and II", "Low risk", "Healthy or mild", "Routine care with ordinary precautions (p58)."),
     ("ASA III and IV", "High risk", "Severe", "Stress reduction and physician consultation (p58)."),
     ("ASA V", "Moribund", "24 hours", "Not expected to survive with or without surgery (p58)."),
@@ -359,7 +359,7 @@ _add("prin_ch03_anticoagulants", _flow("Anticoagulated patient: decision by PTR 
     ("Every case", "confirm on the day; antibiotic cover"), ("Bleeding", "atraumatic technique, local measures"), ("Antiplatelet", "Ivy BT 1-6 min; stop only if over 20 min"),
 ]), [
     ("Vitamin K factors", "II, VII, IX, X"), ("Delay surgery at INR", "Above 3.5"), ("Platelet life", "8-10 days"),
-], "Blood Thinner Explorer", [
+], "Blood Thinner", [
     ("Oral anticoagulant", "Warfarin, acenocoumarol", "Factors II, VII, IX, X", "Monitor PTR and INR (p59)."),
     ("Antiplatelet", "Aspirin, clopidogrel", "Cyclo-oxygenase", "Monitor PFA 100 or Ivy bleeding time (p60)."),
 ])
@@ -378,7 +378,7 @@ _add("prin_ch03_hypertension", _flow("Blood pressure and dental action (OMS Refe
     ("Stage II 160/100+", "noninvasive only; refer"), ("Crisis above 220/120", "no dental therapy"), ("Emergency limit", "stage II care only below 180/110"),
 ]), [
     ("Define hypertension", "Above 140/90"), ("MAOI patient", "No epinephrine"), ("Cartridges", "Up to 3"),
-], "BP Explorer", [
+], "Blood Pressure Stages", [
     ("Stage I", "140-159 / 90-99", "Regular care", "Physician consultation and stress reduction (p62)."),
     ("Stage II", "160 / 100+", "Noninvasive", "Recheck in 5 minutes and refer (p62)."),
     ("Crisis", "Above 220/120", "Hospital", "No dental therapy until corrected (p62)."),
@@ -388,7 +388,7 @@ _add("prin_ch03_respiratory_asthma", _flow("Before treating an asthmatic (OMS Re
     ("Timing", "late morning or late afternoon"), ("Ready", "bronchodilator and oxygen"), ("Triggers", "anxiety, dust, supine, cotton rolls"),
 ]), [
     ("Strongest factor", "Atopy"), ("Severe asthma", "No nitrous oxide"), ("Steroid user", "Replacement and antibiotic cover"),
-], "Asthma Explorer", [
+], "Asthma", [
     ("Mild to moderate", "N2O helps", "Stress reduction", "Conscious sedation prevents symptoms (p65)."),
     ("Severe", "N2O contraindicated", "Steroids", "Airway irritation; adrenal suppression possible (p64-p65)."),
 ])
@@ -397,7 +397,7 @@ _add("prin_ch03_renal_hepatic", _flow("Kidney and liver precautions (OMS Referen
     ("Liver tests", "enzymes, bilirubin, PT, HBsAg"), ("Liver care", "vitamin K, FFP, potassium"), ("Liver avoid", "halothane"),
 ]), [
     ("Gas avoided in liver disease", "Halothane"), ("Renal blood product", "Washed packed cells"),
-], "Organ Explorer", [
+], "Organ", [
     ("Renal", "Electrolytes", "Sepsis, anemia, hypertension", "Monitor fluid and acid base balance (p65)."),
     ("Hepatic", "Clotting", "Drug metabolism, infection risk", "Protect staff from hepatitis B and C (p66)."),
 ])
@@ -415,7 +415,7 @@ _add("prin_ch03_thyroid_adrenal", _flow("Endocrine crises (OMS Reference p67-p68
     ("Cushing", "excess: BP, sugar, poor healing"), ("Suppression", "steroids over 2 weeks in a year"), ("Prevent crisis", "IV corticosteroid cover"),
 ]), [
     ("Thyroid storm duration", "24-48 hours"), ("Steroid history", "Over 2 weeks in a year"),
-], "Endocrine Explorer", [
+], "Endocrine", [
     ("Thyroid", "Euthyroid is safe", "Postpone otherwise", "Elective surgery waits for euthyroid state (p67)."),
     ("Adrenal", "Excess or lack", "Steroid cover", "Watch sugar, sodium, potassium, pressure (p68)."),
 ])
@@ -444,7 +444,7 @@ _add("prin_ch03_hiv_testing_pep", _flow("Exposure to PEP (OMS Reference p72-p73)
     ("4 Start PEP", "within 2 h; not after 72 h"), ("5 Drugs 4 weeks", "zidovudine + lamivudine"), ("6 Test", "0, 6 and 12 weeks"),
 ]), [
     ("PEP start", "Within 2 hours"), ("Percutaneous risk", "0.3%"), ("Confirmatory test", "Western blot"),
-], "PEP Explorer", [
+], "PEP", [
     ("Basic", "4 weeks", "AZT 600 mg + 3TC 150 mg twice", "Standard regimen (p73)."),
     ("Expanded", "4 weeks", "Basic + protease inhibitor", "Indinavir 500 mg thrice a day (p73)."),
 ])
@@ -453,7 +453,7 @@ _add("prin_ch03_hiv_surgery", _flow("HIV positive patient in theatre (OMS Refere
     ("Autoclavable", "autoclave, wash, re-autoclave"), ("Others", "glutaraldehyde 2%: 1 h then 3 h"), ("Specimen", "biohazard label, double bag"),
 ]), [
     ("CD4 above 500", "Any treatment"), ("CD4 below 200", "Emergency surgery only"), ("Spill", "1% hypochlorite, 30 min"),
-], "CD4 Explorer", [
+], "CD4", [
     ("Above 500", "Asymptomatic", "Any treatment", "Includes implant surgery (p73)."),
     ("Below 200", "Symptomatic", "Emergency only", "Prophylaxis and physician consultation (p73)."),
     ("Below 50", "Terminal", "Palliative", "Treat emergencies in hospital (p74)."),
@@ -553,7 +553,7 @@ _add("prin_ch04_retractors", _flow("Retractors by job (OMS Reference p83-p85)", 
     ("Condyle", "protects medial tissue"), ("Weider", "tongue, heart shaped"), ("Seldin, malleable", "retract only; bendable strips"),
 ]), [
     ("Commonest", "Langenbeck"), ("Ramus", "Obwegeser"), ("Dull edge", "Seldin"),
-], "Retractor Explorer", [
+], "Retractors", [
     ("Cheek and flap", "Third molar", "Austin, Minnesota", "Retract both at once (p83-p84)."),
     ("Tongue", "Medial and forward", "Weider, depressor", "Avoid gagging (p84)."),
     ("Skin edges", "Fine", "Skin hook", "Prevents dog ear (p85)."),
@@ -573,7 +573,7 @@ _add("prin_ch04_hemostats_holding", _flow("Forceps by tissue (OMS Reference p86-
     ("Lane", "sharp teeth; skin, muscle"), ("Tongue", "towel clip type: one point"), ("Gland", "Kocher spikes; alligator for depth"),
 ]), [
     ("Mosquito", "Small hemostat"), ("Atraumatic", "Babcock"), ("Tough tissue", "Lane"),
-], "Forceps Explorer", [
+], "Forceps", [
     ("Hemostatic", "Vessels", "Three sizes", "Mosquito, Spencer Wells, Bailey (p86)."),
     ("Tissue", "Soft tissue", "Allis, Babcock, Lane", "Chosen by toughness (p87)."),
     ("Special", "Tongue and gland", "Kocher, alligator", "Traction and deep retrieval (p87-p88)."),
@@ -619,7 +619,7 @@ _add("prin_ch04_tracheostomy", _flow("Tracheostomy set in use (OMS Reference p97
     ("Outer cannula", "flange with ties"), ("Inner cannula", "removed to clean"), ("Obturator", "guides insertion"),
 ]), [
     ("Sharp hook site", "Below cricoid"), ("Metal tube limit", "48 hours as printed"),
-], "Tube Explorer", [
+], "Tubes", [
     ("Metal", "Reusable", "No cuff", "Not left beyond 48 hours as printed (p98)."),
     ("Portex", "Disposable", "Cuffed", "Watch for pressure necrosis (p98)."),
 ])
@@ -646,7 +646,7 @@ _add("prin_ch04_drains", _flow("Drain types (OMS Reference p103-p106)", [
     ("Foley", "balloon 5 mL"), ("Ryle's", "marks 40, 50, 60, 70 cm"), ("Hemovac", "closed suction, 800 mL"),
 ]), [
     ("Ryle's length", "105-110 cm"), ("Foley male size", "16"), ("Drain removal", "3-5 days"),
-], "Drain Explorer", [
+], "Drains", [
     ("Passive", "Gravity", "Penrose, corrugated", "Open drains (p104)."),
     ("Active", "Negative pressure", "Feeding tube, Hemovac", "Aspirated or self suction (p104-p106)."),
     ("Body tubes", "Bladder, stomach", "Foley, Ryle", "Long cases and feeding (p105)."),
@@ -741,7 +741,7 @@ _add("prin_ch05_classification", _flow("Classifying sutures (OMS Reference p109-
 _add("prin_ch05_table", _flow("Table 5.1 at a glance (OMS Reference p110-p111)", [
     ("Natural absorbable", "gut 70/90 days; collagen 56"), ("Synthetic absorbable", "Vicryl 60-90; PDS 210"), ("Natural non-abs.", "silk, linen, cotton, steel"),
     ("Synthetic non-abs.", "nylon, polypropylene"), ("Silk avoid", "cardiovascular surgery"), ("Steel caution", "another alloy prosthesis"),
-]), [("Plain gut", "70 days"), ("Chromic gut", "90 days"), ("PDS", "210 days")], "Material Explorer", [
+]), [("Plain gut", "70 days"), ("Chromic gut", "90 days"), ("PDS", "210 days")], "Materials", [
     ("Gut", "Natural", "Absorbable", "Usable with infection (p110)."),
     ("Vicryl", "Synthetic", "Absorbable", "60-90 days, mild reaction (p110)."),
     ("Nylon", "Synthetic", "Nonabsorbable", "Skin and microsurgery (p111)."),
@@ -756,7 +756,7 @@ _add("prin_ch05_selection", _flow("Which suture for which case (OMS Reference p1
 _add("prin_ch05_nonabsorbable", _flow("Nonabsorbable sutures (OMS Reference p113)", [
     ("Silk", "best handling; degummed, waxed"), ("Linen", "10% stronger wet"), ("Cotton", "weaker than linen"),
     ("Nylon", "memory: knots slip"), ("Polyester", "strength retained"), ("Prolene", "stretches 30%"),
-]), [("Silk sterilization", "Gamma irradiation"), ("Prolene stretch", "Up to 30%")], "Thread Explorer", [
+]), [("Silk sterilization", "Gamma irradiation"), ("Prolene stretch", "Up to 30%")], "Thread", [
     ("Silk", "Braided", "Dentistry favourite", "Encapsulated in 14-21 days (p113)."),
     ("Prolene", "Monofilament", "Inert", "Accommodates swelling (p113)."),
 ])
@@ -788,12 +788,12 @@ _add("prin_ch05_needles", _svg_needle(), [("Commonest needle", "Half circle"), (
 _add("prin_ch05_principles_knots", _flow("Knot throws in order (OMS Reference p117)", [
     ("Surgeon's 1", "two throws round holder"), ("Surgeon's 2", "one throw, opposite way"), ("Square", "four throws, ends long"),
     ("Granny 1", "one tie"), ("Granny 2", "same direction again"), ("Granny 3", "opposite: squares and locks"),
-]), [("Needle entry", "Perpendicular"), ("Knot position", "Off the incision")], "Knot Explorer", [
+]), [("Needle entry", "Perpendicular"), ("Knot position", "Off the incision")], "Knots", [
     ("Square", "Four throws", "Secure", "Standard reef knot (p117)."),
     ("Surgeon's", "Two then one", "Synthetics", "Resists untying (p117)."),
     ("Granny", "Slip", "Silk and gut", "Third tie squares it (p117)."),
 ])
-_add("prin_ch05_techniques", _svg_suture_patterns(), [("Bite distance", "3 mm"), ("Deep wounds", "Vertical mattress")], "Technique Explorer", [
+_add("prin_ch05_techniques", _svg_suture_patterns(), [("Bite distance", "3 mm"), ("Deep wounds", "Vertical mattress")], "Techniques", [
     ("Interrupted", "Commonest", "Independent", "Selective removal possible (p118)."),
     ("Continuous", "Rapid", "Even tension", "More watertight (p118)."),
     ("Mattress", "Everting", "Resists pull", "Grafts and implants (p118-p119)."),

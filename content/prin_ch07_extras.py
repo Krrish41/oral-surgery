@@ -95,7 +95,7 @@ _add("prin_ch07_cross_infection", _svg_chain(), [("Cross infection", "Transmissi
 _add("prin_ch07_bacterial_viral", _flow("Agents and barriers (OMS Reference p143-p145)", [
     ("TB", "BCG, gloves, masks, high-level disinfection"), ("Legionella", "flush water lines"), ("Herpes simplex", "gloves; whitlow; acyclovir"),
     ("VZV", "airborne; masks"), ("CMV / rubella", "women of child bearing age; MMR"), ("Coxsackie, influenza", "masks and gloves"),
-]), [("Commonest herpes to staff", "HSV"), ("HHV-6 disease", "Exanthema subitum")], "Agent Explorer", [
+]), [("Commonest herpes to staff", "HSV"), ("HHV-6 disease", "Exanthema subitum")], "Agents", [
     ("Tuberculosis", "Lipid coat", "Resistant", "Inhalation, ingestion, inoculation (p143-p144)."),
     ("Herpes simplex", "Latent", "Whitlow risk", "90% HSV-1 orolabial (p144)."),
     ("Rubella", "Droplet", "Fetal damage", "MMR for staff (p145)."),
@@ -103,7 +103,7 @@ _add("prin_ch07_bacterial_viral", _flow("Agents and barriers (OMS Reference p143
 _add("prin_ch07_hepatitis", _flow("Hepatitis B and C (OMS Reference p145-p146)", [
     ("HBV", "DNA; incubation 45-180 days"), ("HBsAg", "active infection"), ("HBeAg", "high infectivity"),
     ("HBV prevention", "vaccinate all staff"), ("HCV", "RNA; 80% carriers"), ("HCV late", "cirrhosis, carcinoma"),
-]), [("Incubation of HBV", "45 to 180 days"), ("Marker of infectivity", "HBeAg")], "Hepatitis Explorer", [
+]), [("Incubation of HBV", "45 to 180 days"), ("Marker of infectivity", "HBeAg")], "Hepatitis", [
     ("HBV", "DNA", "Vaccine", "Mean incubation 75 days (p145)."),
     ("HCV", "RNA", "No vaccine", "10% overt, 80% carriers (p145-p146)."),
 ])
@@ -117,19 +117,19 @@ _add("prin_ch07_hiv", _flow("Oral lesions of HIV (OMS Reference p146)", [
     ("Group III", "Possible", "Miscellaneous", "Facial palsy, osteomyelitis (p146)."),
 ])
 _add("prin_ch07_universal_precautions", _svg_ppe(), [("Universal precautions", "Treat all patients as infected"),
-     ("Mask limit", "1 hour"), ("Gloves in long surgery", "Change at least hourly")], "Barrier Explorer", [
+     ("Mask limit", "1 hour"), ("Gloves in long surgery", "Change at least hourly")], "Barriers", [
     ("Gown", "Daily change", "Clinic only", "High necked, long sleeves (p148)."),
     ("Mask", "1 hour", "Between patients", "Change when damp (p148)."),
     ("Gloves", "Sterile for surgery", "No reuse", "Latex or vinyl (p149)."),
 ])
 _add("prin_ch07_surfaces_equipment", _svg_zones_surgery(), [("Chlorine for surfaces", "500 to 800 ppm"), ("Water line limit", "200 CFU/mL"),
-     ("Final spray time", "10 minutes")], "Surface Explorer", [
+     ("Final spray time", "10 minutes")], "Surface", [
     ("Intermediate", "Tuberculocidal", "Soiled surfaces", "Phenolics, iodophors, chlorine (p150)."),
     ("Low level", "Quats", "Floors, walls", "Not for instruments (p150)."),
     ("Water lines", "Biofilm", "200 CFU/mL", "Antiretraction valves, filters, flushing (p152)."),
 ])
 _add("prin_ch07_needlestick_pep", _svg_needlestick(), [("HIV needlestick risk", "0.4%"), ("HBIg window", "48 hours"), ("PEP duration", "28 days")],
-     "Exposure Explorer", [
+     "Exposure", [
     ("HBV", "6-30%", "HBIg and vaccine", "Titer over 100 mU/mL protects (p153)."),
     ("HIV", "0.4%", "PEP 28 days", "Zidovudine plus lamivudine basic (p156)."),
     ("HCV", "No prophylaxis", "Monitor", "Liver function and anti-HCV (p153)."),
@@ -137,13 +137,13 @@ _add("prin_ch07_needlestick_pep", _svg_needlestick(), [("HIV needlestick risk", 
 _add("prin_ch07_hiv_theatre", _flow("Theater protocol for high risk patients (OMS Reference p153-p154)", [
     ("1 List", "last case; waterproof sheet"), ("2 Team", "double gloves, eyewear, gown"), ("3 Technique", "no touch; kidney tray for sharps"),
     ("4 Spill", "1% hypochlorite 30 min"), ("5 Instruments", "autoclave before washing; 2% glutaraldehyde"), ("6 Room", "1% hypochlorite; no fumigation"),
-]), [("Spill disinfectant", "1% hypochlorite, 30 min"), ("Specimen fixative", "10% formalin")], "Protocol Explorer", [
+]), [("Spill disinfectant", "1% hypochlorite, 30 min"), ("Specimen fixative", "10% formalin")], "Protocol", [
     ("Personnel", "Minimum", "No cuts on hands", "Double gloves (p154)."),
     ("Technique", "No touch", "Scissors or diathermy", "Good hemostasis (p154)."),
     ("Clean up", "1% hypochlorite", "Incinerate waste", "Theater not fumigated (p154)."),
 ])
 _add("prin_ch07_waste_disposal", _svg_waste(), [("Key to waste management", "Segregation"), ("Yellow bag", "Incineration or deep burial"),
-     ("Sharps solution", "1% sodium hypochlorite")], "Waste Explorer", [
+     ("Sharps solution", "1% sodium hypochlorite")], "Waste", [
     ("Yellow", "1,2,3,8", "Incinerate", "Deep burial also allowed (p157)."),
     ("Red", "3,6,7", "Autoclave", "Or microwave, chemical (p157)."),
     ("Black", "5,9,10", "Landfill", "Solid waste (p157)."),

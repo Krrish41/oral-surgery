@@ -89,7 +89,7 @@ Etymology: Greek word `"an-"` means *without* and `"aisthesis"` means *sensation
    - **Esters of benzoic acid**: cocaine, benzocaine, butacaine, hexylcaine, piperocaine, tetracaine.
    - **Esters of PABA**: procaine, chloroprocaine, propoxycaine.
 2. **Amides** (heat stable; very rarely cause allergic phenomena; now more commonly used than esters):
-   - **Mnemonic: `ABDE LMPR`** — **A**rticaine, **B**upivacaine, **D**ibucaine, **E**tidocaine, **L**idocaine, **M**epivacaine, **P**rilocaine, **R**opivacaine.
+   - **Mnemonic: `ABDE LMPR`**, **A**rticaine, **B**upivacaine, **D**ibucaine, **E**tidocaine, **L**idocaine, **M**epivacaine, **P**rilocaine, **R**opivacaine.
 3. **Quinoline**: e.g., *centbucridine*.
 
 ### C. On the Basis of Duration of Action
@@ -102,7 +102,7 @@ Etymology: Greek word `"an-"` means *without* and `"aisthesis"` means *sensation
 | **Long-acting** | `>= 180 min` | 0.5% bupivacaine with 1:200,000 epinephrine; 0.5% or 1.5% etidocaine with 1:200,000 epinephrine |
 
 *(&ast;) Printed in `OMS Reference` [p183] as `1:200,000 levonordefrin`; note [extra]: standard dental preparation is commonly 1:20,000 levonordefrin.*  
-*Summary line in text [p183]: Short-acting — articaine, lidocaine, mepivacaine, prilocaine, etc.; Long-acting — bupivacaine, etidocaine, bucricaine, etc.*
+*Summary line in text [p183]: Short-acting: articaine, lidocaine, mepivacaine, prilocaine, etc.; Long-acting: bupivacaine, etidocaine, bucricaine, etc.*
 
 ### D. Newer Local Anesthetic Agents (`OMS Reference` [p183])
 Four newer agents with improved efficacy and safety:
@@ -188,7 +188,7 @@ Four newer agents with improved efficacy and safety:
             "State the verbatim definition of Repolarization. (Answer: Repolarization: Following depolarization, the permeability of the nerve membrane is again decreased. Influx of sodium is restored to its original resting potential. [p181])",
             "State the verbatim definition of Specific Receptor Theory. (Answer: Local anesthetic agents act by binding to specific receptors on sodium channels in the nerve membrane. Once the receptor access is gained either on its external surface or on the internal axoplasmic surface, sodium ion permeability is decreased or eliminated, interrupting the nerve conduction. [p182, Box 9.1] Note: Most accepted theory today.)",
             "First IANB? (Answer: Halsted, 1884 [p181])",
-            "Amides mnemonic? (Answer: ABDE LMPR — Articaine, Bupivacaine, Dibucaine, Etidocaine, Lidocaine, Mepivacaine, Prilocaine, Ropivacaine [p182])",
+            "Amides mnemonic? (Answer: ABDE LMPR: Articaine, Bupivacaine, Dibucaine, Etidocaine, Lidocaine, Mepivacaine, Prilocaine, Ropivacaine [p182])",
             "Resting membrane potential? (Answer: -70 mV to -90 mV [p181])"
         ]
     },
@@ -219,7 +219,7 @@ Four newer agents with improved efficacy and safety:
 
 ### Short Notes (5 Marks)
 5. **[Predicted]** Rebound phenomenon and epinephrine reaction.
-6. **[Predicted]** Felypressin (Octapressin) — mode of action, indications, and contraindications.
+6. **[Predicted]** Felypressin (Octapressin): mode of action, indications, and contraindications.
 
 ### Brief Answers (2–3 Marks)
 3. **[Predicted]** Function of sodium metabisulfite, methylparaben, thymol, and nitrogen bubble in a cartridge.
@@ -230,7 +230,7 @@ Four newer agents with improved efficacy and safety:
                 "content": """- **I**: Non-**I**rritant and produces no local reaction to tissues.
 - **N**: **N**o permanent alteration of nerve structure.
 - **S**: No **S**ystemic toxicity or very low systemic toxicity.
-- **T**: **T**ime of onset — short (rapid) onset of action.
+- **T**: **T**ime of onset: short (rapid) onset of action.
 - **E**: **E**ffective for topical as well as when injected.
 - **D**: Sufficient **D**uration of action.
 - Plus: No allergic reaction; good potency without harmful concentrated solutions; stable in solution & readily biotransformed; should not interfere with tissue healing; compatible with vasoconstrictor; not expensive; reversible action; sterile or heat-sterilizable without deterioration."""
@@ -292,7 +292,7 @@ Four newer agents with improved efficacy and safety:
 - **Vasculature**: Direct smooth muscle relaxation -> vasodilatation -> hypotension & cardiovascular collapse in toxic doses.
 - **Respiratory system**:
   - *Small doses*: Mild bronchodilatation.
-  - *Large doses*: **Respiratory arrest (apnea)** — the **most common cause of death** from LA overdose; usually precedes cardiac arrest (preventable with artificial ventilation & BLS)."""
+  - *Large doses*: **Respiratory arrest (apnea)**, the **most common cause of death** from LA overdose; usually precedes cardiac arrest (preventable with artificial ventilation & BLS)."""
             },
             {
                 "title": "5. Components of a Commercially Prepared LA Cartridge",
@@ -312,10 +312,10 @@ Four newer agents with improved efficacy and safety:
             },
             {
                 "title": "6. Classification of Vasoconstrictors",
-                "content": """### Vasoconstrictors — By Mode of Action (`OMS Reference` [p187])
-1. **Direct acting drugs (catecholamines)**: Stimulate adrenergic receptors directly — *epinephrine* (natural), *norepinephrine* (natural), *dopamine* (natural), *levonordefrin* (synthetic), *isoproterenol* (synthetic).
-2. **Indirect acting drugs (non-catecholamines)**: Act by releasing norepinephrine from adrenergic nerve terminals — *tyramine*, *amphetamine*, *methamphetamine*, *hydroxyamphetamine*.
-3. **Mixed acting drugs**: Both direct and indirect actions — *metaraminol*, *ephedrine*.
+                "content": """### Vasoconstrictors: By Mode of Action (`OMS Reference` [p187])
+1. **Direct acting drugs (catecholamines)**: Stimulate adrenergic receptors directly: *epinephrine* (natural), *norepinephrine* (natural), *dopamine* (natural), *levonordefrin* (synthetic), *isoproterenol* (synthetic).
+2. **Indirect acting drugs (non-catecholamines)**: Act by releasing norepinephrine from adrenergic nerve terminals: *tyramine*, *amphetamine*, *methamphetamine*, *hydroxyamphetamine*.
+3. **Mixed acting drugs**: Both direct and indirect actions: *metaraminol*, *ephedrine*.
 4. **Vasopressin analog**: *Felypressin* (synthetic analog of vasopressin / ADH)."""
             },
             {
@@ -359,10 +359,10 @@ Four newer agents with improved efficacy and safety:
 - **Mode of action**: Direct vascular smooth muscle stimulation; little direct effect on heart or adrenergic nerves; **predominantly venous** rather than arteriolar action.
 - **Systemic**: No direct myocardial effect. Has **antidiuretic and oxytocic** actions -> **contraindicated in pregnancy**.
 - **Max dose (cardiac patients)**: **`0.27 IU`** (`9 mL` of `0.03 IU/mL` = **`4.5 cartridges`**).
-- **Indications**: Patients where epinephrine is contraindicated — mild/moderate CVD/hypertension, hyperthyroidism, patients on **TCA/tetracyclic antidepressants or MAOIs**.
+- **Indications**: Patients where epinephrine is contraindicated: mild/moderate CVD/hypertension, hyperthyroidism, patients on **TCA/tetracyclic antidepressants or MAOIs**.
 - **Contraindications**: (1) When surgical hemostasis is required (venous action); (2) **Pregnancy** (oxytocic action).
 
-### Vasoconstrictor Contraindications — Box 9.3 (`OMS Reference` [p189])
+### Vasoconstrictor Contraindications: Box 9.3 (`OMS Reference` [p189])
 1. Significant cardiovascular disease: (a) ischemic heart disease, (b) hypertension, (c) cerebral strokes.
 2. Uncontrolled non-cardiovascular diseases: thyrotoxicosis/hyperthyroid states, diabetes mellitus.
 3. Patients receiving **nonspecific beta-blockers, MAOIs, tricyclic antidepressants, and phenothiazines**.
@@ -385,7 +385,7 @@ Four newer agents with improved efficacy and safety:
 - **Manufacturer (without vasoconstrictor)**: **`4.4 mg/kg`**, max **`300 mg`** (`15 mL` = **`7.5` Indian 2 mL cartridges**).
 - **ADA Council on Dental Therapeutics / USP Convention**: **`4.4 mg/kg`** with OR without vasoconstrictor (max `300 mg`).
 
-### Table 9.1 — MRD for Body Weights (`4.4 mg/kg`, `OMS Reference` [p185])
+### Table 9.1: MRD for Body Weights (`4.4 mg/kg`, `OMS Reference` [p185])
 
 | Body Weight (kg) | Dose (`wt × 4.4`, mg) | MRD (mL of 2%) | MRD (2 mL cartridges, approx) |
 |---|---|---|---|
@@ -441,9 +441,9 @@ Four newer agents with improved efficacy and safety:
             {
                 "title": "High-Yield Viva Pearls: Examiner Q&A",
                 "content": """* **Who synthesized lignocaine, and what is its pKa and half-life?** **Nils Löfgren (1943)**, marketed **1948**; `pKa = 7.85`, half-life = **`1.6 hours`**, melting point **`69 deg C`** (`OMS Reference` [p184]).
-* **Why is lignocaine the agent of choice in plasma cholinesterase deficiency?** It is metabolized in the **liver** by microsomal fixed function oxidases — NOT affected by plasma cholinesterase (`OMS Reference` [p184]).
+* **Why is lignocaine the agent of choice in plasma cholinesterase deficiency?** It is metabolized in the **liver** by microsomal fixed function oxidases, NOT affected by plasma cholinesterase (`OMS Reference` [p184]).
 * **How many mg of lignocaine are in one 2 mL cartridge of 2% solution?** **`40 mg`** (`2%` = `20 mg/mL` × `2 mL`). Max per manufacturer with epi: `500 mg` (`12.5` cartridges); without epi: `300 mg` (`7.5` cartridges) (`OMS Reference` [p184-p185]).
-* **What is the most common cause of death from local anesthetic overdose?** **Respiratory arrest (apnea)** — usually precedes cardiac arrest (`OMS Reference` [p186]).
+* **What is the most common cause of death from local anesthetic overdose?** **Respiratory arrest (apnea)**, usually precedes cardiac arrest (`OMS Reference` [p186]).
 * **Why does a plain LA solution cause less burning and faster onset than one with epinephrine?** Plain solution is less acidic (`pH 5.5–6.0`) than vasoconstrictor solution (`pH 3.3–4.0`) (`OMS Reference` [p186]).
 * **What color does oxidized epinephrine turn, and which chemical prevents it?** **Pink to brown** (discard!). Prevented by **sodium metabisulfite** (oxidizes to sodium bisulfate, lowering pH) (`OMS Reference` [p186-p187]).
 * **What is the rebound phenomenon with epinephrine?** Early high local conc. -> `alpha` vasoconstriction (hemostasis). Later low conc. -> `beta-2` vasodilatation predominates -> **post-op bleeding** hours later (`OMS Reference` [p188]).
@@ -539,9 +539,9 @@ Four newer agents with improved efficacy and safety:
         "must_draw": "Chart of maximum vasoconstrictor doses per appointment: epinephrine 0.2 mg (healthy), 0.04 mg (cardiac) and felypressin 0.27 IU, with cartridge equivalents for 1:80,000, 1:100,000 and 1:200,000.",
         "viva_questions": [
             "Who synthesized lignocaine, and what is its pKa and half-life? (Answer: Nils Löfgren (1943), marketed 1948; pKa = 7.85, half-life = 1.6 hours, melting point 69 deg C (OMS Reference [p184]).)",
-            "Why is lignocaine the agent of choice in plasma cholinesterase deficiency? (Answer: It is metabolized in the liver by microsomal fixed function oxidases — NOT affected by plasma cholinesterase (OMS Reference [p184]).)",
+            "Why is lignocaine the agent of choice in plasma cholinesterase deficiency? (Answer: It is metabolized in the liver by microsomal fixed function oxidases, NOT affected by plasma cholinesterase (OMS Reference [p184]).)",
             "How many mg of lignocaine are in one 2 mL cartridge of 2% solution? (Answer: 40 mg (2% = 20 mg/mL × 2 mL). Max per manufacturer with epi: 500 mg (12.5 cartridges); without epi: 300 mg (7.5 cartridges) (OMS Reference [p184-p185]).)",
-            "What is the most common cause of death from local anesthetic overdose? (Answer: Respiratory arrest (apnea) — usually precedes cardiac arrest (OMS Reference [p186]).)",
+            "What is the most common cause of death from local anesthetic overdose? (Answer: Respiratory arrest (apnea), usually precedes cardiac arrest (OMS Reference [p186]).)",
             "Why does a plain LA solution cause less burning and faster onset than one with epinephrine? (Answer: Plain solution is less acidic (pH 5.5–6.0) than vasoconstrictor solution (pH 3.3–4.0) (OMS Reference [p186]).)",
             "What color does oxidized epinephrine turn, and which chemical prevents it? (Answer: Pink to brown (discard!). Prevented by sodium metabisulfite (oxidizes to sodium bisulfate, lowering pH) (OMS Reference [p186-p187]).)",
             "What is the rebound phenomenon with epinephrine? (Answer: Early high local conc. -> alpha vasoconstriction (hemostasis). Later low conc. -> beta-2 vasodilatation predominates -> post-op bleeding hours later (OMS Reference [p188]).)",
@@ -575,7 +575,7 @@ Four newer agents with improved efficacy and safety:
             "State the verbatim definition of Vasoconstrictor. (Answer: Vasoconstrictors are the chemical agents added to local anesthetic solutions (1) to oppose vasodilatation caused by the local anesthetic agents and (2) to achieve hemostasis. (Constrict the blood vessels and control tissue perfusion.) [p186])",
             "Lignocaine synthesized / marketed? (Answer: Nils Löfgren, 1943 / 1948 [p184])",
             "NYHA epinephrine limit year? (Answer: 1954 (0.2 mg healthy) [p187])",
-            "Ideal LA mnemonic? (Answer: INSTEAD — Non-Irritant, No nerve change, low Systemic toxicity, short Time of onset, Effective topical+injected, sufficient Duration [p183])",
+            "Ideal LA mnemonic? (Answer: INSTEAD: Non-Irritant, No nerve change, low Systemic toxicity, short Time of onset, Effective topical+injected, sufficient Duration [p183])",
             "Lignocaine MP / pKa / t½? (Answer: 69 deg C / 7.85 / 1.6 hrs [p184])",
             "Lignocaine pH (plain / with epi)? (Answer: 5–5.5 (5.5–6.0) / 3–3.5 (3.3–4.0) [p184, p186])",
             "Lignocaine renal excretion? (Answer: < 10% unchanged; > 80% other [p184])",
@@ -684,7 +684,7 @@ Four newer agents with improved efficacy and safety:
             {
                 "title": "9. Topical / Surface Anesthesia",
                 "content": """- **Indications**: Pre-injection mucosal comfort, abscess drainage, suture removal, deciduous teeth/bony spicules, suppress gag reflex (impressions, intraoral radiographs), stomatitis/oral ulcers/denture sores.
-- **Agents**: Cocaine `4%`; lidocaine `2%, 4%, 5%, 10%, 15%` (water-soluble); tetracaine `1–2%`; **benzocaine `20%` w/v** *(printed `205 w/v` typo on p193; `20%` confirmed p193-194)* — most popular, poorly water-soluble.
+- **Agents**: Cocaine `4%`; lidocaine `2%, 4%, 5%, 10%, 15%` (water-soluble); tetracaine `1–2%`; **benzocaine `20%` w/v** *(printed `205 w/v` typo on p193; `20%` confirmed p193-194)*, most popular, poorly water-soluble.
 - **Forms**:
   - *Sprays* (flammable; protect eyes; metered cans deliver **`50 mg/spray`**): `10–15%` lignocaine; ethyl chloride (refrigeration-snow); **Cetacaine** (onset `30 sec`, lasts `30 min`); `20%` benzocaine spray.
   - *Ointments/creams*: `5%` lignocaine (onset `3–4 min`); `2.5%` prilocaine cream; **EMLA** (lidocaine + prilocaine); procaine/lidocaine `8%` + dibucaine `0.8%`; cinchocaine ointment.
@@ -721,7 +721,7 @@ Four newer agents with improved efficacy and safety:
 | **Infiltration** [p195] | Mucobuccal fold, crown, root contour | Intersection of vertical line along long axis of tooth & horizontal line along fold (or mucolingual sulcus) | Determines exact needle insertion point over target apex |"""
             },
             {
-                "title": "12. Quick Technique Matrix: Infiltration Techniques (Viva Sheet)",
+                "title": "12. Techniques in Short: Infiltration Techniques (Viva Sheet)",
                 "content": """| Technique | Needle | Entry / Direction | Depth | Volume | Onset / Wait |
 |---|---|---|---|---|---|
 | **Paraperiosteal (buccal)** `[p195]` | `25/27G` short | Mucobuccal fold apex, `45 deg` | Apex | `0.5 mL` / `20 s` | `2–3 min` |
@@ -868,10 +868,10 @@ Four newer agents with improved efficacy and safety:
                 "content": """*Note: No past university question papers were available for this topic. All wordings below are labelled **[Predicted]**.*
 
 ### Short Notes (5 Marks)
-2. **[Predicted]** Posterior superior alveolar (PSA) nerve block — landmarks, technique, and complications.
-3. **[Predicted]** Infraorbital nerve block — approaches, needle pathway, and areas anesthetized.
+2. **[Predicted]** Posterior superior alveolar (PSA) nerve block: landmarks, technique, and complications.
+3. **[Predicted]** Infraorbital nerve block: approaches, needle pathway, and areas anesthetized.
 4. **[Predicted]** Palatal anesthesia: Greater palatine and nasopalatine nerve blocks.
-9. **[Predicted]** Extraoral maxillary nerve block — landmarks, needle specs, and technique.
+9. **[Predicted]** Extraoral maxillary nerve block: landmarks, needle specs, and technique.
 
 ### Brief Answers (2–3 Marks)
 4. **[Predicted]** Why is the mesiobuccal root of the maxillary first molar not consistently anesthetized by PSA block?"""
@@ -949,7 +949,7 @@ Four newer agents with improved efficacy and safety:
 | **Lateral pterygoid plate** `[p203]` | Extraoral V2 | Deep infratemporal bony wall | Contacted first, then redirected slightly forward & upward |"""
             },
             {
-                "title": "9. Quick Technique Matrix: Maxillary Blocks (Viva Sheet)",
+                "title": "9. Techniques in Short: Maxillary Blocks (Viva Sheet)",
                 "content": """| Technique | Needle | Entry / Direction | Depth | Volume | Onset / Wait |
 |---|---|---|---|---|---|
 | **PSA block** `[p198-p199]` | `25G` short (`25 mm`) | Up, in, back (`45 deg`) | `16 mm` | 1 cartridge / `30–60 s` | `3–5 min` |
@@ -1047,7 +1047,7 @@ Four newer agents with improved efficacy and safety:
   - **2nd position** (same side, slightly advanced): **`0.5 mL`** -> **lingual nerve**.
   - **3rd position** (opposite side again, advanced further): **`1.0 mL`** -> **IAN**.
 - **Signs**: Warmth/tingling from corner of mouth -> midline of lower lip (mental), tingling tip/side of tongue (lingual); profound anesthesia in **`5–10 min`**.
-- **Failure causes**: Deposited below mandibular foramen; too far anteriorly on ramus; **accessory innervation** (`C2-C3` **cutaneous coli** — supplies **`20%`** of lower premolars; buccal; mylohyoid; contralateral incisive for central incisors); **bifid IAN** with lower 2nd foramen.
+- **Failure causes**: Deposited below mandibular foramen; too far anteriorly on ramus; **accessory innervation** (`C2-C3` **cutaneous coli**, supplies **`20%`** of lower premolars; buccal; mylohyoid; contralateral incisive for central incisors); **bifid IAN** with lower 2nd foramen.
 - **Injection errors**:
   - *Too high*: Auriculotemporal nerve (ear numbness); lateral pterygoid muscle (soreness, trismus).
   - *Too low / posterior*: Parotid gland (temporary facial nerve paralysis, parotitis); medial pterygoid muscle (pain, trismus); **posterior facial vein** (toxicity).
@@ -1060,13 +1060,13 @@ Four newer agents with improved efficacy and safety:
             },
             {
                 "title": "4. Gow-Gates Mandibular Nerve Block",
-                "content": """- **Nerves**: **Entire `V3`** — IAN (+ mental/incisive), lingual, **mylohyoid**, **auriculotemporal**, **long buccal**.
+                "content": """- **Nerves**: **Entire `V3`**: IAN (+ mental/incisive), lingual, **mylohyoid**, **auriculotemporal**, **long buccal**.
 - **Areas**: All mandibular teeth to midline; buccal & lingual mucoperiosteum; anterior 2/3 tongue; floor of mouth; body & inferior ramus; skin over zygoma, posterior cheek & temporal region.
 - **Indications**: Mandibular body/ramus surgery; full buccal soft tissue (3rd molar to midline); tongue/floor of mouth surgery; **failed conventional IANB**; multiple teeth.
 - **Contraindications**: Infection; lip/tongue biters; **restricted oral opening**.
 - **Specs**: Semi-supine; right = in front, left = side. **`25G`, `40 mm`** needle. Mouth **wide open** (moves condyle anteriorly) until done + **`2–3 min` after**.
 - **Steps**: Align barrel from **contralateral corner of mouth** to **ipsilateral intertragic notch** -> enter just distal to last maxillary molar at height of **mesiopalatal cusp of maxillary 2nd molar** (lateral to pterygotemporal depression, medial to temporalis tendon) -> advance **`~25 mm`** to bone contact at **lateral condylar neck below lateral pterygoid insertion** -> negative aspiration -> **`2 mL`** slowly over **`60–90 sec`**.
-- **Onset**: Slower — **`5–7 min`**.
+- **Onset**: Slower: **`5–7 min`**.
 - **Complications**: Hematoma, trismus, temporary paralysis of **CN II, IV and VI** *(as printed in `OMS Reference` [p210]; note [extra]: clinically CN **III**, IV, VI control extraocular motility)*.
 - **Failure**: Too little volume; anatomical difficulties."""
             },
@@ -1119,7 +1119,7 @@ Four newer agents with improved efficacy and safety:
 | **MGJ of max. molars** `[p211]` | Vazirani-Akinosi | Upper molar mucogingival junction | Closed-mouth entry height; parallel to occlusal & sagittal planes |"""
             },
             {
-                "title": "9. Quick Technique Matrix: Mandibular Blocks (Viva Sheet)",
+                "title": "9. Techniques in Short: Mandibular Blocks (Viva Sheet)",
                 "content": """| Technique | Needle | Entry / Direction | Depth | Volume | Onset / Wait |
 |---|---|---|---|---|---|
 | **IANB (Direct)** `[p205-p206]` | `25G` long | Opp. PM -> bone; back `1 mm` | ~½ AP ramus | `0.8–1 mL` + `0.5 mL` (LN) | `5–10 min` |
@@ -1163,7 +1163,7 @@ Four newer agents with improved efficacy and safety:
             },
             {
                 "title": "Must-Draw Diagram: Indirect (Three-Positional) Block Sequence",
-                "content": "Draw in exam: Dental arch with 3 numbered syringe positions — Position 1 (contralateral -> long buccal, 0.5 mL), Position 2 (ipsilateral -> lingual, 0.5 mL), Position 3 (contralateral -> IAN, 1.0 mL). View the interactive vector diagram in the **Diagrams & Spotters** tab."
+                "content": "Draw in exam: Dental arch with 3 numbered syringe positions: Position 1 (contralateral -> long buccal, 0.5 mL), Position 2 (ipsilateral -> lingual, 0.5 mL), Position 3 (contralateral -> IAN, 1.0 mL). View the interactive vector diagram in the **Diagrams & Spotters** tab."
             },
             {
                 "title": "Must-Draw Diagram: Comparative Injection Heights: Gow-Gates, Vazirani-Akinosi and IANB",
@@ -1275,10 +1275,10 @@ Four newer agents with improved efficacy and safety:
             },
             {
                 "title": "2. Classification of Complications of Local Anesthesia",
-                "content": """1. **Local complications** — 3 categories:
+                "content": """1. **Local complications**: 3 categories:
    - **A. Arising from drugs/chemicals**: (1) Soft tissue injury; (2) Sloughing of tissues (tissue necrosis).
    - **B. Arising from injection techniques**: (1) Breakage of anesthetic cartridge; (2) Breakage of needle; (3) Needle-stick injuries; (4) Hematoma; (5) Failure to obtain local anesthesia. *(Note: Appendix 2 [p1128] also groups Infection and Post-injection herpetic lesions under B.)*
-   - **C. Arising from both**: (1) Pain on injection; (2) Burning on injection; (3) Infection; (4) Trismus; (5) Edema; (6) Persistent paresthesia or anesthesia; (7) Persistent or prolonged pain; (8) Post-injection herpetic / postanesthetic intraoral lesions; (9) Neurological complications: (a) facial nerve paresis/paralysis, (b) visual disturbances — (i) diplopia, (ii) amaurosis (temporary blindness), (iii) permanent blindness. *(Appendix 2 [p1129] also includes Blanching of skin.)*
+   - **C. Arising from both**: (1) Pain on injection; (2) Burning on injection; (3) Infection; (4) Trismus; (5) Edema; (6) Persistent paresthesia or anesthesia; (7) Persistent or prolonged pain; (8) Post-injection herpetic / postanesthetic intraoral lesions; (9) Neurological complications: (a) facial nerve paresis/paralysis, (b) visual disturbances: (i) diplopia, (ii) amaurosis (temporary blindness), (iii) permanent blindness. *(Appendix 2 [p1129] also includes Blanching of skin.)*
 2. **Systemic complications**:
    - (1) Vasodepressor syncope.
    - (2) Adverse drug reactions: (a) allergic reactions, (b) anaphylactic reactions, (c) toxic reactions (overdose), (d) idiosyncratic reactions."""
@@ -1304,7 +1304,7 @@ Four newer agents with improved efficacy and safety:
 | **C2** | **Burning on injection** | Rapid injection; alcohol/cold-sterilizing solution contamination; high temp; altered pH | Slow injection; room-temp storage | Not required |
 | **C3** | **Trismus** | Muscle/vessel trauma (infratemporal/pterygomandibular); alcohol/cold-sterilizing contamination; mild LA myotoxicity; hemorrhage irritation; low-grade infection | Sharp disposable needles; avoid multiple pricks; minimum effective volume; aspirate | **Physiotherapy with Heister jaw stretcher**, heat therapy, warm saline rinse, analgesics, muscle relaxants, **brisement force under sedation** |
 | **C4** | **Edema** | Trauma, infection, allergy (**angioedema**), hemorrhage, irritating cold-sterilizing solution | Pre-op history; careful handling; atraumatic technique | Treat cause; allergy -> antihistamine; airway compromise -> **BLS (ABC)** + **epinephrine**, antihistamines, corticosteroids + refer to OMFS |
-| **C5** | **Blanching of skin** | Vessel trauma; intravascular/intra-arterial injection | Aspirate; avoid intra-arterial injection | Transient — **no treatment required** |
+| **C5** | **Blanching of skin** | Vessel trauma; intravascular/intra-arterial injection | Aspirate; avoid intra-arterial injection | Transient, **no treatment required** |
 | **C6** | **Persistent paresthesia / anesthesia** | Contaminated solution (cold-sterilizing); nerve sheath trauma; hemorrhage in/around sheath | Strict protocol; atraumatic technique; proper cartridge storage | Reassurance (**"tincture of time"**); **vitamin B1, B6, B12**; observe **`2 months`** (most resolve within **`8 weeks`**); refer to OMFS if no improvement |
 | **C7** | **Facial nerve paresis / paralysis** | Injection into parotid capsule/deep lobe; superficial injection into facial expression muscles | Good anatomy; follow standard depth/protocol | Explain & reassure (transient, lasts few hours). Cannot close eye -> **eye dressing**; **remove contact lenses** |
 | **C8** | **Persistent / prolonged pain** | Subperiosteal injection / periosteal tearing; barbed needle; ischemic necrosis (excess vasoconstrictor) | Paraperiosteal (not subperiosteal); avoid barbed needles; max dilution vasoconstrictor | Symptomatic |
@@ -1314,7 +1314,7 @@ Four newer agents with improved efficacy and safety:
                 "title": "5. Systemic Complications",
                 "content": """1. **Vasodepressor syncope** (most common chairside event).
 2. **Adverse drug reactions (ADRs)**: (a) Allergic reactions; (b) Anaphylactic reactions; (c) Toxic reactions (overdose); (d) Idiosyncratic reactions.
-*(Detailed chairside emergency protocols: `OMS Reference` Ch 51, p1065 — not duplicated here to stay within Ch 9 scope.)*"""
+*(Detailed chairside emergency protocols: `OMS Reference` Ch 51, p1065, not duplicated here to stay within Ch 9 scope.)*"""
             },
             {
                 "title": "6. Complications & Management Summary (Viva Sheet)",
@@ -1331,7 +1331,7 @@ Four newer agents with improved efficacy and safety:
 | **Pain / burning** | Blunt/barbed needle; cold-sterilizer; fast/cold/acidic | No rx; prevent via sharp needle, slow & room-temp injection |
 | **Trismus** | Muscle trauma; hemorrhage; alcohol; myotoxicity | **Heister jaw stretcher**, heat, saline rinse, analgesics, muscle relaxant, brisement force |
 | **Edema** | Trauma, infection, angioedema, hemorrhage | Allergy -> antihistamine; airway -> **BLS (ABC)** + **epinephrine**, steroids, antihistamine |
-| **Blanching of skin** | Intra-arterial injection / vessel trauma | Transient — **no treatment required** |
+| **Blanching of skin** | Intra-arterial injection / vessel trauma | Transient, **no treatment required** |
 | **Persistent paresthesia** | Contaminated LA; nerve sheath trauma/bleed | **"Tincture of time"**; **Vit B1, B6, B12**; observe `2 mos` (`8 wks` resolve); else OMFS |
 | **Facial nerve paralysis** | Injection into parotid gland / facial muscles | Transient (hours); **eye dressing**, **remove contact lenses** |
 | **Prolonged pain** | Subperiosteal tear; barbs; excess vasoconstrictor | Symptomatic; inject paraperiosteally |
@@ -1367,7 +1367,7 @@ Four newer agents with improved efficacy and safety:
             "Pain / burning: key cause and key management? (Answer: Cause: Blunt/barbed needle; cold-sterilizer; fast/cold/acidic. Management: No rx; prevent via sharp needle, slow & room-temp injection)",
             "Trismus: key cause and key management? (Answer: Cause: Muscle trauma; hemorrhage; alcohol; myotoxicity. Management: Heister jaw stretcher, heat, saline rinse, analgesics, muscle relaxant, brisement force)",
             "Edema: key cause and key management? (Answer: Cause: Trauma, infection, angioedema, hemorrhage. Management: Allergy -> antihistamine; airway -> BLS (ABC) + epinephrine, steroids, antihistamine)",
-            "Blanching of skin: key cause and key management? (Answer: Cause: Intra-arterial injection / vessel trauma. Management: Transient — no treatment required)",
+            "Blanching of skin: key cause and key management? (Answer: Cause: Intra-arterial injection / vessel trauma. Management: Transient, no treatment required)",
             "Persistent paresthesia: key cause and key management? (Answer: Cause: Contaminated LA; nerve sheath trauma/bleed. Management: \"Tincture of time\"; Vit B1, B6, B12; observe 2 mos (8 wks resolve); else OMFS)",
             "Facial nerve paralysis: key cause and key management? (Answer: Cause: Injection into parotid gland / facial muscles. Management: Transient (hours); eye dressing, remove contact lenses)",
             "Prolonged pain: key cause and key management? (Answer: Cause: Subperiosteal tear; barbs; excess vasoconstrictor. Management: Symptomatic; inject paraperiosteally)",

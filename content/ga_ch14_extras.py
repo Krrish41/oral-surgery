@@ -80,7 +80,7 @@ _add("ga_ch14_phases_ideal", _svg_phases(), [
     ("Three phases", "Induction, maintenance, recovery"),
     ("Recovery is also called", "Emergence"),
     ("Inhalation induction preferred in", "Small children and difficult IV access"),
-], "Phase Explorer", [
+], "Phases", [
     ("Induction", "Start", "Preoxygenate to intubate", "Ends at surgical anesthesia (p250)."),
     ("Maintenance", "Sustain", "N2O with halogenated agent", "p250."),
     ("Recovery", "End", "Agents stopped", "Emergence (p250)."),
@@ -89,7 +89,7 @@ _add("ga_ch14_inhalation_mac", _svg_mac(), [
     ("Define MAC", "Alveolar concentration with no response to skin incision in 50%"),
     ("MAC of halothane", "0.75"),
     ("Blood gas coefficient of N2O", "0.46"),
-], "Agent Explorer", [
+], "Agents", [
     ("Halothane", "Potent", "MAC 0.75", "Sensitizes heart to adrenaline (p252)."),
     ("Isoflurane", "Stable CVS", "MAC 1.17", "Pungent (p252)."),
     ("Sevoflurane", "Day cases", "MAC 1.8", "Smooth induction (p252)."),
@@ -98,7 +98,7 @@ _add("ga_ch14_stages", _svg_guedel(), [
     ("Stage II", "Excitement"),
     ("Plane for intubation", "Stage III plane 3"),
     ("Corneal reflex lost in", "Stage III plane 2"),
-], "Stage Explorer", [
+], "Stages", [
     ("I", "Analgesia", "No reflex lost", "Venipuncture possible (p253)."),
     ("II", "Excitement", "Irregular breathing", "Aspiration risk (p253)."),
     ("III", "Surgical", "Four planes", "p253."),
@@ -112,7 +112,7 @@ _add("ga_ch14_ether", _flow("Ether at a glance (OMS Reference p253)", [
     ("MAC of ether", "3.04"),
     ("Boiling point", "35 deg C"),
     ("Essential premedication", "Atropine"),
-], "Ether Explorer", [
+], "Ether", [
     ("Safety", "Wide margin", "Historic only", "p253."),
     ("Fire", "Explosive", "No cautery", "p253."),
     ("Elimination", "Lungs", "85 to 90%", "p253."),
@@ -125,7 +125,7 @@ _add("ga_ch14_halothane", _flow("Halothane cautions (OMS Reference p254-p255)", 
     ("MAC of halothane", "0.75%"),
     ("Stabilizer", "Thymol 0.01%"),
     ("Gap before repeat exposure", "3 months"),
-], "Halothane Explorer", [
+], "Halothane", [
     ("Type 1 hepatitis", "Mild", "Deranged tests", "p255."),
     ("Type 2 hepatitis", "Fulminant", "Necrosis", "Mortality 30 to 70% (p255)."),
     ("Adrenaline", "Limit", "1 in 100,000", "p255."),
@@ -137,7 +137,7 @@ _add("ga_ch14_isoflurane_sevoflurane", _flow("Isoflurane and sevoflurane (OMS Re
     ("Induction agent of choice by inhalation", "Sevoflurane"),
     ("Neurosurgery agent", "Isoflurane"),
     ("Ion released by sevoflurane", "Fluoride"),
-], "Volatile Explorer", [
+], "Volatile", [
     ("Isoflurane", "1.5 to 3%", "Induction dose", "Maintenance 1 to 2% (p256)."),
     ("Sevoflurane", "Fast", "Low blood solubility", "p256."),
     ("Both", "Depressant", "Respiration", "p256."),
@@ -146,7 +146,7 @@ _add("ga_ch14_nitrous_oxide", _svg_n2o(), [
     ("MAC of nitrous oxide", "105%"),
     ("Cause of diffusion hypoxia", "Rapid outflow of N2O into alveoli"),
     ("Vitamin inhibited", "B12"),
-], "Nitrous Explorer", [
+], "Nitrous", [
     ("Second gas effect", "Induction", "Concentrates other agents", "p257."),
     ("Diffusion hypoxia", "Recovery", "Dilutes oxygen", "p257."),
     ("Closed spaces", "Expansion", "20 times faster", "p257."),
@@ -158,7 +158,7 @@ _add("ga_ch14_nitrous_practice", _flow("Keeping nitrous oxide safe (OMS Referenc
     ("Premixed 50:50 gas", "Entonox or Nitronox"),
     ("Air exchange rate", "More than 10 per hour"),
     ("Zone 2", "Dissociative analgesia, 26 to 45%"),
-], "Safety Explorer", [
+], "Safety", [
     ("Ventilation", "Room", "Ceiling in, floor out", "p257."),
     ("Practice", "Operator", "Scavenging", "p257."),
     ("Premix", "Cylinder", "2000 psi maximum", "p257."),
@@ -170,7 +170,7 @@ _add("ga_ch14_iv_agents", _flow("Intravenous induction agents (OMS Reference p25
     ("Propofol dose", "1 to 2.5 mg/kg"),
     ("Thiopentone contraindication", "Porphyria"),
     ("Etomidate side effect", "Adrenocortical suppression"),
-], "IV Agent Explorer", [
+], "IV Agents", [
     ("Thiopentone", "Barbiturate", "BP falls", "Slow recovery (p258)."),
     ("Ketamine", "Phencyclidine", "BP rises", "Emergence delirium (p258)."),
     ("Propofol", "Phenol", "BP falls most", "Clear recovery (p258)."),
@@ -180,7 +180,7 @@ _add("ga_ch14_muscle_relaxants", _svg_nmj(), [
     ("Depolarizing relaxant", "Suxamethonium"),
     ("Hofmann elimination", "Atracurium"),
     ("Reversal of nondepolarizer", "Neostigmine with atropine"),
-], "Relaxant Explorer", [
+], "Relaxants", [
     ("Suxamethonium", "Depolarizing", "5 to 10 min", "Hyperkalemia (p259)."),
     ("Atracurium", "Nondepolarizing", "30 to 45 min", "Safe in liver and kidney disease (p259)."),
     ("Rocuronium", "Nondepolarizing", "35 to 75 min", "Fast onset (p259)."),
@@ -192,7 +192,7 @@ _add("ga_ch14_fluids_recovery", _flow("Emergence sequence (OMS Reference p260)",
     ("Fluid rule", "4, 2, 1 mL/kg/h"),
     ("Brief sedation propofol", "1 mg/kg IV"),
     ("Recovery unit", "PACU"),
-], "Recovery Explorer", [
+], "Recovery", [
     ("PACU", "Routine", "Oxygen, pain, PONV", "p260."),
     ("SICU", "Critical", "Ventilation", "p260."),
     ("Fluids", "Deficit", "4-2-1", "p259."),

@@ -7,9 +7,10 @@ Oral and Maxillofacial Surgery Pro: Rapid Revision Master Cheat Sheet
 CHAPTERS = [
     {
         "id": "chap_rapid_revision_cheat_sheet",
-        "title": "Rapid Revision Master Cheat Sheet: Local Anesthesia Numbers, Doses, Techniques & Complications",
-        "badge": "Rapid Revision Master Cheat Sheet",
-        "category": "Rapid Revision & Cheat Sheet",
+        "title": "Cheat sheet: Local Anesthesia Numbers, Doses, Techniques & Complications",
+        "address": "rapid-revision-master-cheat-sheet-local-anesthesia-numbers-doses-techniques-complications",
+        "badge": "Cheat sheet",
+        "category": "Cheat sheet",
         "reading_time": "15 min read",
         "key_points": [
             "Resting potential -70 to -90 mV; most accepted theory: specific receptor theory (OMS Reference, p181-p182).",
@@ -22,7 +23,7 @@ CHAPTERS = [
         "clinical_pearl": "Keep three number sets sharp: the nerve resting potential (-70 to -90 mV), the dose limits (4.4 or 7.0 mg/kg lignocaine; 0.2 or 0.04 mg epinephrine) and the injection depths (PSA 16 mm, Gow-Gates 25 mm, Vazirani-Akinosi 25-30 mm).",
         "sections": [
             {
-                "title": "1. Master Table of Numbers, Names & Mnemonics",
+                "title": "1. Numbers, Names & Mnemonics",
                 "content": """| Item | Exact Value / Fact (`OMS Reference`) |
 |---|---|
 | First IANB | **Halsted, 1884** `[p181]` |
@@ -30,8 +31,8 @@ CHAPTERS = [
 | Vazirani-Akinosi history | **Vazirani (1960)**, **Joseph Akinosi (1977)** `[p210]` |
 | Palatal ischemia citation | **Guinta (1975)** `[p1127]` |
 | NYHA epinephrine limit year | **1954** (`0.2 mg` healthy) `[p187]` |
-| Amides mnemonic | **`ABDE LMPR`** — Articaine, Bupivacaine, Dibucaine, Etidocaine, Lidocaine, Mepivacaine, Prilocaine, Ropivacaine `[p182]` |
-| Ideal LA mnemonic | **`INSTEAD`** — Non-Irritant, No nerve change, low Systemic toxicity, short Time of onset, Effective topical+injected, sufficient Duration `[p183]` |
+| Amides mnemonic | **`ABDE LMPR`**: Articaine, Bupivacaine, Dibucaine, Etidocaine, Lidocaine, Mepivacaine, Prilocaine, Ropivacaine `[p182]` |
+| Ideal LA mnemonic | **`INSTEAD`**: Non-Irritant, No nerve change, low Systemic toxicity, short Time of onset, Effective topical+injected, sufficient Duration `[p183]` |
 | Resting membrane potential | **`-70 mV to -90 mV`** `[p181]` |
 | Lignocaine MP / `pKa` / `t½` | **`69 deg C`** / **`7.85`** / **`1.6 hrs`** `[p184]` |
 | Lignocaine pH (plain / with epi) | **`5–5.5`** (`5.5–6.0`) / **`3–3.5`** (`3.3–4.0`) `[p184, p186]` |
@@ -56,7 +57,7 @@ CHAPTERS = [
 | Operator position (right / left) | **`8 o'clock` / `10 o'clock`** (PSA & IANB) `[p198-p199, p205]` |"""
             },
             {
-                "title": "2. Quick Technique Matrix (All Techniques)",
+                "title": "2. Techniques in Short (All Techniques)",
                 "content": """| Technique | Needle | Entry / Direction | Depth | Volume | Onset / Wait |
 |---|---|---|---|---|---|
 | **Paraperiosteal (buccal)** `[p195]` | `25/27G` short | Mucobuccal fold apex, `45 deg` | Apex | `0.5 mL` / `20 s` | `2–3 min` |
@@ -91,7 +92,7 @@ CHAPTERS = [
 | **Pain / burning** | Blunt/barbed needle; cold-sterilizer; fast/cold/acidic | No rx; prevent via sharp needle, slow & room-temp injection |
 | **Trismus** | Muscle trauma; hemorrhage; alcohol; myotoxicity | **Heister jaw stretcher**, heat, saline rinse, analgesics, muscle relaxant, brisement force |
 | **Edema** | Trauma, infection, angioedema, hemorrhage | Allergy -> antihistamine; airway -> **BLS (ABC)** + **epinephrine**, steroids, antihistamine |
-| **Blanching of skin** | Intra-arterial injection / vessel trauma | Transient — **no treatment required** |
+| **Blanching of skin** | Intra-arterial injection / vessel trauma | Transient, **no treatment required** |
 | **Persistent paresthesia** | Contaminated LA; nerve sheath trauma/bleed | **"Tincture of time"**; **Vit B1, B6, B12**; observe `2 mos` (`8 wks` resolve); else OMFS |
 | **Facial nerve paralysis** | Injection into parotid gland / facial muscles | Transient (hours); **eye dressing**, **remove contact lenses** |
 | **Prolonged pain** | Subperiosteal tear; barbs; excess vasoconstrictor | Symptomatic; inject paraperiosteally |

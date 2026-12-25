@@ -49,7 +49,7 @@ _add(
         ("Which line decides the space involved?", "The mylohyoid line relative to the root apices (OMS Reference [p853])."),
         ("Pulp in periapical versus periodontal abscess?", "Necrotic and infected versus vital (OMS Reference [p854])."),
     ],
-    "Odontogenic Infection Explorer",
+    "Odontogenic Infections",
     [
         ("Abscess", "Table 42.1", "Staphylococci | Anaerobic", "Fluctuant, small, localized, chronic phase, pus present (p852)."),
         ("Cellulitis", "Table 42.1", "Streptococci | Aerobic", "Doughy to indurated, diffuse borders, large, acute phase, no pus (p852)."),
@@ -76,7 +76,7 @@ _add(
         ("What supplements penicillin?", "Metronidazole, since beta-lactamase producing Bacteroides are insensitive (OMS Reference [p856])."),
         ("Avoid in immunocompromised patients?", "Macrolides and tetracyclines (OMS Reference [p864])."),
     ],
-    "Odontogenic Microbiology Explorer",
+    "Odontogenic Microbiology",
     [
         ("Aerobes", "80%", "Viridans streptococci", "S. milleri, S. sanguis, S. salivarius, S. mutans (p855)."),
         ("Bacteroides", "Two groups", "Oropharyngeal | Enteric", "Porphyromonas and Prevotella are oral; B. fragilis group is enteric (p855)."),
@@ -103,7 +103,7 @@ _add(
         ("What is focal osteomyelitis?", "Chronic periapical infection with a well demarcated corticated radiolucency (OMS Reference [p858])."),
         ("Why is palatal spread of a molar infection uncommon?", "The palatal roots are long (OMS Reference [p859])."),
     ],
-    "Spread of Infection Explorer",
+    "Spread of Infections",
     [
         ("Routes", "Three", "Continuity | Lymph | Blood", "Cavernous sinus via emissary veins is rare (p857)."),
         ("General factors", "Host and bug", "Humoral | Cellular | Virulence", "Necrotizing fasciitis with beta-hemolytic streptococci spreads fast (p858)."),
@@ -130,7 +130,7 @@ _add(
         ("Gold standard imaging?", "CT (OMS Reference [p861])."),
         ("Normal submandibular node size on CT?", "Not more than 1.5 cm, homogeneous and nonenhancing (OMS Reference [p862])."),
     ],
-    "Infection Evaluation Explorer",
+    "Infection Evaluation",
     [
         ("Toxicity", "Signs", "Pallor | Rapid pulse | Diaphoresis", "Fever, shivering, lethargy (p861)."),
         ("CNS changes", "Meningeal", "Headache | Stiff neck | Vomiting", "Decreased consciousness; eyelid edema (p861)."),
@@ -157,7 +157,7 @@ _add(
         ("Trismus cut-off for difficult intubation?", "Below 30 mm (OMS Reference [p864])."),
         ("Fluid need in fever?", "Plus 300 mL per degree per day; calories plus 5-8% per degree (OMS Reference [p866])."),
     ],
-    "Infection Management Explorer",
+    "Infection Management",
     [
         ("Hilton's method", "Steps", "Stab | Forceps | Drain", "Does not damage nearby vessels or nerves (p856-p857)."),
         ("Airway", "Seven options", "Tracheotomy | Fiberoptic | Jet ventilation", "Secure the airway first (p864)."),
@@ -184,7 +184,7 @@ _add(
         ("Level of spread from retropharyngeal to danger space?", "C6 to T4 (OMS Reference [p868])."),
         ("Space of Burns?", "The suprasternal space (OMS Reference [p868])."),
     ],
-    "Fascial Space Explorer",
+    "Fascial Space",
     [
         ("Grodinsky and Holyoke", "1938", "Spaces 1, 2, 3, 3A, 4", "Potential spaces of the neck (p867-p868)."),
         ("Danger space", "Space 4", "Alar | Prevertebral", "Direct route to the posterior mediastinum (p868)."),
@@ -211,7 +211,7 @@ _add(
         ("Another name for the infratemporal space?", "Retrozygomatic space (Sicher) (OMS Reference [p872])."),
         ("If trismus persists after infratemporal infection?", "Temporalis myotomy or excision of the coronoid process (OMS Reference [p876])."),
     ],
-    "Maxillary Space Explorer",
+    "Maxillary Space",
     [
         ("Canine space", "Infraorbital", "Nasolabial fold | Eyelid", "Mosquito forceps above caninus (p870)."),
         ("Palatal", "Circumscribed", "AP incision", "Avoid greater palatine vessels (p871)."),
@@ -238,7 +238,7 @@ _add(
         ("What lies medial to the plica?", "Wharton's duct, sublingual vessels and the lingual nerve (OMS Reference [p880])."),
         ("Which muscle separates sublingual and submental spaces?", "Mylohyoid, a complete diaphragm (OMS Reference [p880])."),
     ],
-    "Mandibular Space Explorer",
+    "Mandibular Space",
     [
         ("Submental", "Anterior teeth", "Taut skin", "Drain through a transverse incision below the symphysis (p877)."),
         ("Submandibular", "Molars", "Below mylohyoid", "Extraoral drainage lingual to the mandible below the mylohyoid (p878)."),
@@ -265,7 +265,7 @@ _add(
         ("Source of submasseteric abscess?", "Lower third molar pericoronitis or distal subperiosteal periapical spread (OMS Reference [p885])."),
         ("Late bone change?", "Low-grade osteomyelitis with sequestrum (OMS Reference [p886])."),
     ],
-    "Secondary Space Explorer",
+    "Secondary Space",
     [
         ("Temporal", "Two pouches", "Superficial | Deep", "Pain and trismus (p882)."),
         ("Parotid", "Fascia bound", "Ear lobe lifted", "Pus from Stenson's duct (p884)."),
@@ -292,7 +292,7 @@ _add(
         ("Retropharyngeal continuation?", "Retroesophageal space to the sixth thoracic vertebra (OMS Reference [p889])."),
         ("Quinsy voice?", "Muffled hot potato in mouth (OMS Reference [p890])."),
     ],
-    "Pharyngeal Space Explorer",
+    "Pharyngeal Space",
     [
         ("Pterygomandibular", "Extreme trismus", "Little external swelling", "Intraoral drainage at the anterior ramus (p886-p887)."),
         ("Lateral pharyngeal", "Moderate trismus", "No external swelling", "Carotid sheath relation; upward to skull base (p887-p889)."),
@@ -318,7 +318,7 @@ _add(
         ("Classical ulcerative pericoronitis is due to?", "Vincent's infection (OMS Reference [p891])."),
         ("Stages?", "Acute, subacute, chronic (OMS Reference [p891])."),
     ],
-    "Pericoronitis Explorer",
+    "Pericoronitis",
     [
         ("Acute", "Pyrexia", "Trismus | Pus | Fetor", "Tender submandibular nodes (p891)."),
         ("Subacute", "Dull pain", "Gum pad | Pus", "Difficulty in oral opening (p891)."),
@@ -345,7 +345,7 @@ _add(
         ("Three Fs?", "To be feared, rarely fluctuant, often fatal (OMS Reference [p891])."),
         ("Mortality now versus before?", "About 4% from almost 75% (OMS Reference [p895])."),
     ],
-    "Ludwig's Angina Explorer",
+    "Ludwig's Angina",
     [
         ("Spaces", "Bilateral", "Submandibular | Sublingual | Submental", "Only this pattern is classical (p891)."),
         ("Etiology", "Odontogenic 90%", "Mandibular molars", "Apices below the mylohyoid (p892)."),
@@ -372,7 +372,7 @@ _add(
         ("Key to successful surgery?", "Bilateral and complete decompression (OMS Reference [p897])."),
         ("First line antibiotic?", "Aqueous penicillin G 2-4 million units IV 4-6 hourly (OMS Reference [p897])."),
     ],
-    "Ludwig's Angina Treatment Explorer",
+    "Ludwig's Angina Treatment",
     [
         ("Airway", "Awake", "Fiberoptic | Nasoendotracheal", "Cricothyroidotomy preferred over tracheostomy (p895-p896)."),
         ("Decompression", "Surgical", "Submandibular | Submental", "Divide the mylohyoid (p897)."),
@@ -399,7 +399,7 @@ _add(
         ("Two venous routes to the cavernous sinus?", "External via facial and angular veins; internal via the pterygoid plexus (OMS Reference [p901])."),
         ("Heparin dose?", "20,000 units in 1,500 mL of 5% dextrose (OMS Reference [p903])."),
     ],
-    "Infection Complication Explorer",
+    "Infection Complications",
     [
         ("Carotid sheath", "Herald bleeds", "IX | X | XII | Horner", "Control the carotid first (p898-p899)."),
         ("Meningitis", "Kernig", "Brudzinski", "Cloudy CSF, high protein, low glucose (p899)."),
@@ -497,7 +497,7 @@ _add(
         ("What is a cloaca?", "A channel through the involucrum through which pus escapes (OMS Reference [p906])."),
         ("Second leading cause of jaw osteomyelitis?", "Trauma: compound fracture and iatrogenic surgery (OMS Reference [p905])."),
     ],
-    "Osteomyelitis Pathogenesis Explorer",
+    "Osteomyelitis Pathogenesis",
     [
         ("Predisposing", "Three", "Host | Vascular | Virulence", "Hudson 1993 adds noncompliance and inaccessibility (p904)."),
         ("Blood supply", "Mandible", "Inferior alveolar | Periosteal", "Coronoid from temporalis vessels (p905-p906)."),
@@ -523,7 +523,7 @@ _add(
         ("Host class C?", "Treatment is worse than the disease (OMS Reference [p908])."),
         ("CROML?", "Chronic refractory osteomyelitis (OMS Reference [p907])."),
     ],
-    "Osteomyelitis Classification Explorer",
+    "Osteomyelitis Classification",
     [
         ("Hudson acute", "Three", "Contiguous | Progressive | Hematogenous", "Table 43.2 (p907)."),
         ("Hudson chronic", "Four", "Recurrent multifocal | Garre's | Suppurative | Diffuse sclerosing", "Table 43.2 (p907)."),
@@ -549,7 +549,7 @@ _add(
         ("Rare jaw site?", "The condyle (OMS Reference [p908])."),
         ("Radiographs in early OML?", "Changes absent initially (OMS Reference [p909])."),
     ],
-    "Acute Osteomyelitis Explorer",
+    "Acute Osteomyelitis",
     [
         ("Early", "Constitutional", "Fever | Pain | Paresthesia", "Teeth tender and loose, trismus (p908)."),
         ("Established", "Sinuses", "Intraoral | Extraoral", "Fetid odor, lymphadenopathy (p909)."),
@@ -575,7 +575,7 @@ _add(
         ("Involucrum sign?", "Laminated onion skin, fingerprint or orange-peel; marked in children, absent in adults (OMS Reference [p911])."),
         ("Earliest imaging?", "PET, within 3 days (OMS Reference [p913])."),
     ],
-    "Osteomyelitis Radiology Explorer",
+    "Osteomyelitis Radiology",
     [
         ("Mottled", "Early", "Marrow spaces | Volkmann's canals", "Widened and enlarged (p910)."),
         ("Moth-eaten", "Established", "Granulation tissue", "Irregular radiolucent zones (p911)."),
@@ -601,7 +601,7 @@ _add(
         ("Why is clindamycin not first choice?", "It is bacteriostatic and causes pseudomembranous colitis (OMS Reference [p914])."),
         ("Malignant change rate?", "0.2-1.5% squamous cell carcinoma (OMS Reference [p914])."),
     ],
-    "Osteomyelitis Antibiotic Explorer",
+    "Osteomyelitis Antibiotics",
     [
         ("Regimen I", "First choice", "Penicillin | Oxacillin", "2-4 weeks oral dicloxacillin and penicillin V (p914)."),
         ("Regimen II", "Culture", "Penicillinase-resistant", "Oxacillin, cloxacillin, dicloxacillin, flucloxacillin (p914)."),
@@ -627,7 +627,7 @@ _add(
         ("Antioxidant drugs?", "Allopurinol and tocopherol (OMS Reference [p916])."),
         ("Fracture, fistula, border resorption in ORN?", "30 dives before resection (OMS Reference [p916])."),
     ],
-    "HBO Explorer",
+    "HBO",
     [
         ("Mechanism", "Five actions", "Leukocytes | Radicals | Exotoxins | Hypoxia | Angiogenesis", "Raises dissolved plasma oxygen (p915)."),
         ("Hart and Mainous", "60 sessions", "2 ATA", "ORN second course at 6 months (p916)."),
@@ -653,7 +653,7 @@ _add(
         ("What is saucerization?", "Excision of necrotic bone margins, reducing the buccal cortex to unattached mucosa (OMS Reference [p919])."),
         ("Hudson antibiotic duration in the acute healthy host?", "3-4 weeks; compromised host 6-12 weeks (OMS Reference [p924])."),
     ],
-    "Osteomyelitis Surgery Explorer",
+    "Osteomyelitis Surgery",
     [
         ("Drainage", "Four methods", "Pulp chamber | Fenestration | Crestal window | Angle incision", "Drain early (p918)."),
         ("Decortication", "Chisel", "One piece", "Primary closure with pressure bandage (p918)."),
@@ -679,7 +679,7 @@ _add(
         ("Garre's synonyms?", "Chronic nonsuppurative sclerosing OML, proliferative periostitis, periostitis ossificans (OMS Reference [p925])."),
         ("Treatment of focal sclerosing OML?", "Endodontic therapy and/or extraction (OMS Reference [p926])."),
     ],
-    "Infantile and Sclerosing Osteomyelitis Explorer",
+    "Infantile and Sclerosing Osteomyelitis",
     [
         ("Infantile", "Maxilla", "Orbit | Fluctuation", "Conservative sequestrectomy (p922-p925)."),
         ("Garre's", "Periostitis", "Onion skin", "Mild irritation; mandible (p925)."),
@@ -705,7 +705,7 @@ _add(
         ("Sulfur granules are?", "Yellowish colonies of bacteria in the drainage (OMS Reference [p927])."),
         ("Penicillin dose?", "10-20 million units daily for 3-4 months, or 3 million units IV 4-hourly for 2 weeks or more (OMS Reference [p927])."),
     ],
-    "Actinomycosis Explorer",
+    "Actinomycosis",
     [
         ("Cervicofacial", "Two-thirds", "Mandible | Parotid | Tongue", "Spreads without regard to fascial planes (p926)."),
         ("Species", "Three", "A. israelii | A. bovis | A. baudetti", "Human, cattle, cats and dogs (p926)."),
@@ -731,7 +731,7 @@ _add(
         ("Mantoux dose?", "5 TU in 0.1 mL PPD, 27-G needle, read at 48 hours (OMS Reference [p929])."),
         ("Why no surgery first in open lesions?", "To prevent miliary spread through the blood (OMS Reference [p931])."),
     ],
-    "Tuberculous Osteomyelitis Explorer",
+    "Tuberculous Osteomyelitis",
     [
         ("Closed", "Lumpy jaw", "Central | No sinus", "Mimics parotid swelling or submasseteric abscess (p928)."),
         ("Open", "Sinuses", "Extraoral | Intraoral", "Mucopurulent discharge (p928)."),
@@ -757,7 +757,7 @@ _add(
         ("Commonest trigger?", "Tooth extraction, 60-89% (OMS Reference [p932])."),
         ("Why the mandible and not the maxilla?", "The mandible depends on the inferior alveolar artery; the maxilla has multiple supply (OMS Reference [p933])."),
     ],
-    "Osteoradionecrosis Explorer",
+    "Osteoradionecrosis",
     [
         ("Three H", "Marx 1983", "Cells | Vessels | Oxygen", "Chronic nonhealing wound (p933)."),
         ("Incidence", "2-3%", "Extraction 60-89%", "Latency mean 7.5 years (p932)."),
@@ -783,7 +783,7 @@ _add(
         ("Dentures after irradiation?", "Avoid for 1 year (OMS Reference [p938])."),
         ("When is the ORN risk highest?", "First 4-12 months after RT, but it persists for life (OMS Reference [p938])."),
     ],
-    "ORN Treatment Explorer",
+    "ORN Treatment",
     [
         ("Stage I", "30 HBO", "Review", "10 more if responding (p937)."),
         ("Stage II", "Debridement", "10 HBO", "Induce fresh bleeding (p937)."),

@@ -85,7 +85,7 @@ _add("ga_ch11_objectives_history", _svg_mnemonic(), [
     ("A in preanesthetic mnemonic", "Affirmative history, airway examination"),
     ("G in preanesthetic mnemonic", "Give physical status grade, get consent"),
     ("Inherited anesthetic disorder", "Malignant hyperthermia"),
-], "Assessment Explorer", [
+], "Assessment", [
     ("History", "Interview and records", "Disease, drugs, allergy, habits", "Include herbal and over the counter drugs (p220-p221)."),
     ("Social history", "Habits", "Tobacco, alcohol, drug abuse", "Note frequency, quantity and duration (p221)."),
     ("Family history", "Inherited", "Malignant hyperthermia", "High mortality (p221)."),
@@ -94,7 +94,7 @@ _add("ga_ch11_examination_airway", _svg_airway(), [
     ("Micrognathia as printed", "Short distance between chin and hyoid bone"),
     ("Trismus not relieved by induction", "TMJ ankylosis"),
     ("Syndromes with airway anomalies", "Down, Pierre Robin, Treacher Collins, Marfan"),
-], "Airway Explorer", [
+], "Airway", [
     ("Congenital", "Syndromes", "Small mouth, large tongue", "Cleft palate may be present (p222)."),
     ("Infective trismus", "Spasm", "Masseter and medial pterygoid", "Usually relaxed by anesthetics (p222)."),
     ("Ankylosis", "Fixed", "Immobile mandible", "Not relieved by relaxants (p222)."),
@@ -103,7 +103,7 @@ _add("ga_ch11_airway_tests", _svg_mallampati(), [
     ("Mallampati class III", "Soft palate and base of uvula"),
     ("Mallampati class IV", "Only hard palate"),
     ("Critical thyromental distance", "6.5 cm"),
-], "Mallampati Explorer", [
+], "Mallampati", [
     ("Class I", "Full view", "Pillars, uvula, fauces, soft palate", "Easiest view (p223)."),
     ("Class II", "Partial", "Uvula, fauces, soft palate", "Pillars hidden (p223)."),
     ("Class III", "Limited", "Soft palate and base of uvula", "p223."),
@@ -113,7 +113,7 @@ _add("ga_ch11_systemic_risk", _svg_risk(), [
     ("Diastolic pressure with ischemia risk", "Above 110 mm Hg"),
     ("Disease behind many valve defects", "Rheumatic fever"),
     ("Petechiae suggest", "Blood dyscrasia, trauma, bacterial endocarditis"),
-], "Risk Explorer", [
+], "Risk", [
     ("Coronary disease", "Pain", "Angina, dyspnea", "Substernal or precordial pain (p223)."),
     ("Heart failure", "Congestion", "Neck veins, cough, ankle edema", "Dyspnea on mild exertion (p223)."),
     ("Hypertension", "Symptom", "Hypertrophy from strain", "Look for the underlying disease (p223)."),
@@ -122,7 +122,7 @@ _add("ga_ch11_labs_asa", _svg_asa(), [
     ("ASA III", "Severe systemic disease, not fully incapacitating"),
     ("ASA IV", "Severe disease, constant threat to life"),
     ("Extra tests above 40 years", "ECG, chest X-ray, sugar, electrolytes, creatinine, BUN"),
-], "ASA Explorer", [
+], "ASA", [
     ("ASA I", "Healthy", "No disease", "p224."),
     ("ASA II", "Mild to moderate", "Systemic disease", "p224."),
     ("ASA V", "Moribund", "Not expected to survive 24 hours", "p224."),

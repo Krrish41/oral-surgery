@@ -5,7 +5,7 @@ Interactive data presets, comparison pairs, spotters, and 15-mark exam rubric fo
 
 CLASSIFICATION_PRESETS = {
     "la_ch09_definitions_classification_mechanism": {
-        "title": "Local Anesthetic Classification Explorer: Ester, Amide & Duration",
+        "title": "Local Anesthetic Classification: Ester, Amide & Duration",
         "types": [
             {
                 "name": "Esters",
@@ -34,7 +34,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "la_ch09_pharmacology_lignocaine_vasoconstrictors_doses": {
-        "title": "Vasoconstrictor Explorer: Epinephrine versus Felypressin",
+        "title": "Vasoconstrictor: Epinephrine versus Felypressin",
         "types": [
             {
                 "name": "Epinephrine (adrenaline)",
@@ -57,7 +57,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "la_ch09_maxillary_nerve_blocks": {
-        "title": "Maxillary Block Explorer",
+        "title": "Maxillary Blocks",
         "types": [
             {
                 "name": "PSA block",
@@ -86,7 +86,7 @@ CLASSIFICATION_PRESETS = {
         ]
     },
     "la_ch09_mandibular_nerve_blocks_ianb_gow_gates_akinosi": {
-        "title": "Mandibular Block Explorer: IANB, Gow-Gates, Vazirani-Akinosi",
+        "title": "Mandibular Blocks: IANB, Gow-Gates, Vazirani-Akinosi",
         "types": [
             {
                 "name": "Conventional IANB",

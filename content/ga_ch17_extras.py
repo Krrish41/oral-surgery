@@ -68,7 +68,7 @@ _add("ga_ch17_overview", _flow("Why intubate (OMS Reference p273)", [
     ("Definition of intubation", "Placement of a specially fabricated tube into the trachea"),
     ("Definition of extubation", "Removal of the tube once ventilator help is not needed"),
     ("Jobs of the cuff", "Secure, seal and prevent aspiration"),
-], "Intubation Indication Explorer", [
+], "Intubation Indications", [
     ("Multiple extractions", "One sitting", "Shared airway", "p273."),
     ("Child", "Pediatric", "Airway protection", "p273."),
     ("Major surgery", "Long", "All extensive cases", "p273."),
@@ -80,7 +80,7 @@ _add("ga_ch17_armamentarium", _flow("Ready before laryngoscopy (OMS Reference p2
     ("Laryngoscope blade sizes", "Four"),
     ("Tube size range", "No. 0 to 11"),
     ("Oxygen before laryngoscopy", "100% by mask and reservoir bag"),
-], "Armamentarium Explorer", [
+], "Armamentarium", [
     ("Armored tube", "Flexo-metallic", "Fig. 17.1A", "p274."),
     ("North pole", "Nasal cuffed", "Fig. 17.1B", "p274."),
     ("South pole", "Oral plain", "Fig. 17.1C", "p274."),
@@ -89,7 +89,7 @@ _add("ga_ch17_procedure", _svg_tube(), [
     ("Atlanto-occipital extension", "15 degrees"),
     ("Tube ID for most women and men", "7.0 mm and 8.0 mm"),
     ("Longest attempt", "30 seconds"),
-], "Intubation Step Explorer", [
+], "Intubation Steps", [
     ("Preoxygenate", "3 minutes", "Apnea reserve", "p274."),
     ("Position", "35 and 15 degrees", "Axis of vision", "p274."),
     ("Confirm", "Auscultation", "Equal air entry", "p275."),
@@ -98,7 +98,7 @@ _add("ga_ch17_submental", _svg_submental(), [
     ("Submental incision length", "1.5 to 2 cm"),
     ("Preferred side", "Right"),
     ("Time needed", "5 to 10 minutes"),
-], "Submental Explorer", [
+], "Submental", [
     ("Indication", "Trauma", "Occlusion and nose free", "p275."),
     ("Tube", "Flexometallic", "Resists kinking", "p276."),
     ("Closure", "Vicryl 3-0 or 4-0", "Intraoral", "p277."),
@@ -107,7 +107,7 @@ _add("ga_ch17_retromolar", _svg_retromolar(), [
     ("Retromolar space", "Behind the last erupted molars"),
     ("Tube fixation", "Figure of eight to first or second molar"),
     ("May replace", "Tracheostomy and submental intubation"),
-], "Retromolar Explorer", [
+], "Retromolar", [
     ("Children", "Space present", "Suitable", "p277."),
     ("Adults", "Selected", "Third molar removal", "p277."),
     ("Fixation", "Wires", "Occlusion possible", "p277."),
@@ -119,7 +119,7 @@ _add("ga_ch17_awake", _flow("Preparing for awake intubation (OMS Reference p277)
     ("Topical lignocaine strength", "4 to 10%"),
     ("Antisialagogues", "Atropine or glycopyrrolate"),
     ("Nerve blocks", "Maxillary, glossopharyngeal, superior laryngeal"),
-], "Awake Intubation Explorer", [
+], "Awake Intubation", [
     ("TMJ ankylosis", "No mouth opening", "Awake route", "p277."),
     ("Large tumor", "Larynx hidden", "Awake route", "p277."),
     ("Small mandible", "Hypoplasia", "Awake route", "p277."),
@@ -131,7 +131,7 @@ _add("ga_ch17_blind_fiberoptic", _flow("Fiberoptic steps (OMS Reference p278)", 
     ("Gold standard of awake intubation", "Fiberoptic"),
     ("Key guide in blind nasal", "Breath sounds"),
     ("Access needed for retrograde", "Cricothyroid membrane"),
-], "Awake Technique Explorer", [
+], "Awake Techniques", [
     ("Blind nasal", "Breath sounds", "Bleeding risk", "p278."),
     ("Retrograde", "Cricothyroid", "Catheter or wire", "p278."),
     ("Fiberoptic", "Under vision", "Gold standard", "p278."),
@@ -143,7 +143,7 @@ _add("ga_ch17_injuries", _flow("Severity ladder, Table 17.1 (OMS Reference p281)
     ("Dental complication incidence", "1 in 1000"),
     ("Unrecognised esophageal intubation", "Death from cerebral and cardiac anoxia"),
     ("Pyriform fossa tear", "Surgical emphysema"),
-], "Injury Explorer", [
+], "Injuries", [
     ("Teeth", "Chip or luxation", "1 in 1000", "p281."),
     ("Nose", "Epistaxis", "Suction, pack", "p280."),
     ("Eye", "Corneal rub", "Ointment, tape", "p281."),
@@ -152,7 +152,7 @@ _add("ga_ch17_timing", _svg_timeline(), [
     ("Early recovery window", "0 to 24 hours"),
     ("Intermediate phase problem", "Infection"),
     ("Commonest benign sequel", "Sore throat"),
-], "Phase Explorer", [
+], "Phases", [
     ("Early", "0 to 24 h", "Laryngospasm", "p279."),
     ("Intermediate", "24 to 72 h", "Infection", "p279."),
     ("Late", "Beyond 72 h", "Stenosis", "p280."),

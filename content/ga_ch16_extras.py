@@ -53,7 +53,7 @@ _add("ga_ch16_indications", _flow("Reaching general anesthesia (OMS Reference p2
     ("Mortality of dental anesthesia", "1 in 260,000"),
     ("Exception among infections", "Ludwig's angina"),
     ("Preservative causing allergy", "Methylparaben"),
-], "Indication Explorer", [
+], "Indications", [
     ("Child", "Age", "Multiple extractions", "p267."),
     ("Infection", "Low pH", "LA fails", "p267."),
     ("Failure", "LA or sedation", "GA indicated", "p268."),
@@ -65,7 +65,7 @@ _add("ga_ch16_daystay", _flow("Day stay checklist (OMS Reference p268-p269)", [
     ("ASA grades for day stay", "I and II"),
     ("Surgical duration limit", "1 hour"),
     ("Chloral hydrate dose", "50 to 100 mg/kg"),
-], "Day Stay Explorer", [
+], "Day Stay", [
     ("Monitoring", "Minimum", "SpO2, ECG, NIBP, capnography", "p268."),
     ("Equipment", "Ready", "Two laryngoscopes", "p268."),
     ("Premedication", "Selective", "Children", "p269."),
@@ -74,7 +74,7 @@ _add("ga_ch16_position_pack", _svg_position(), [
     ("Position commonly adopted", "Semisupine"),
     ("Who warned about fainting", "Bourne, 1957"),
     ("Ribbon gauze size", "8 cm by 120 cm"),
-], "Position Explorer", [
+], "Positions", [
     ("Upright", "Traditional", "Unnoticed faint", "p269."),
     ("Supine", "Bourne", "Obstruction and soiling", "p269."),
     ("Semisupine", "Usual", "Best balance", "p269."),
@@ -86,7 +86,7 @@ _add("ga_ch16_induction_maintenance", _flow("Sevoflurane induction in a child (O
     ("Maximum sevoflurane at induction", "8%"),
     ("Propofol induction dose", "2 to 3 mg/kg"),
     ("Minimum oxygen", "30%"),
-], "Induction Explorer", [
+], "Induction", [
     ("Sevoflurane", "Young child", "Quick and smooth", "p270."),
     ("Propofol", "Intravenous", "Clear recovery", "p270."),
     ("LMA", "Airway", "Fewer hypoxic episodes", "p270."),
@@ -98,7 +98,7 @@ _add("ga_ch16_endotracheal_recovery", _flow("From intubation to home (OMS Refere
     ("Recovery position", "Lateral"),
     ("Minimum recovery stay", "2 hours"),
     ("Rectal paracetamol", "10 to 15 mg/kg"),
-], "Recovery Explorer", [
+], "Recovery", [
     ("Tube", "Nasal", "Access to both sides", "p270."),
     ("Relaxant", "Atracurium", "Avoid suxamethonium", "p270."),
     ("Analgesia", "Paracetamol", "Avoid opiates", "p271."),
@@ -107,7 +107,7 @@ _add("ga_ch16_airway_complications", _svg_laryngospasm(), [
     ("Suxamethonium for laryngospasm", "0.5 mg/kg"),
     ("Cause of laryngospasm", "Stimulus in light anesthesia, blood or saliva on cords"),
     ("CPAP level intended", "5 cm H2O"),
-], "Complication Explorer", [
+], "Complications", [
     ("Hypoxia", "Airway", "Jaw pressure, pack, tongue", "p271."),
     ("Laryngospasm", "Cords", "Deepen and ventilate", "p271."),
     ("Apnea", "Breathing", "Five causes", "p272."),
@@ -116,7 +116,7 @@ _add("ga_ch16_circulation_complications", _svg_faint(), [
     ("Dysrhythmia rate with halothane", "30%"),
     ("Fainting treatment", "Head low or legs raised"),
     ("Air changes per hour", "12 to 15"),
-], "Circulation Explorer", [
+], "Circulation", [
     ("Faint", "Vagal", "Bradycardia", "p272."),
     ("Hypotension", "Several", "Carotid sinus pressure", "p272."),
     ("Dysrhythmia", "Catecholamines", "LA without adrenaline", "p272."),

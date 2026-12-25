@@ -77,7 +77,7 @@ _add("orthog_ch28_phases", _svg_phases(), [
     ("Latency", "3 to 5 days"),
     ("Rate", "1 mm per day"),
     ("Consolidation", "6 to 12 weeks"),
-], "Phase Explorer", [
+], "Phases", [
     ("Latency", "3-5 d", "Callus", "p482."),
     ("Distraction", "1 mm/d", "2 to 4 increments", "p482."),
     ("Consolidation", "6-12 wk", "Mineralization", "p482."),
@@ -86,7 +86,7 @@ _add("orthog_ch28_types", _svg_types(), [
     ("Bifocal", "One transport disk"),
     ("Trifocal", "Two transport disks"),
     ("Monofocal", "Simple lengthening"),
-], "Type Explorer", [
+], "Types", [
     ("Monofocal", "Lengthening", "No disk", "p483."),
     ("Bifocal", "Defect", "One disk", "p483."),
     ("Trifocal", "Midline defect", "Two disks", "p483."),
@@ -95,7 +95,7 @@ _add("orthog_ch28_biology", _svg_regenerate(), [
     ("Ossification", "Membranous"),
     ("Blood flow", "8 to 10 times"),
     ("Nerve regeneration", "1 to 3 mm a day"),
-], "Biology Explorer", [
+], "Biology", [
     ("Front", "Mineralizing", "Next to cuts", "p483."),
     ("Interzone", "Fibrous", "Central", "p483."),
     ("Factors", "FGF, IGF, BMP, VEGF", "Tension stress", "p484."),
@@ -104,7 +104,7 @@ _add("orthog_ch28_devices", _svg_distractor(), [
     ("Mechanism", "Nut and bolt"),
     ("Vector change possible", "External"),
     ("Removal under GA", "Internal"),
-], "Device Explorer", [
+], "Devices", [
     ("External", "Visible", "Multivector", "p485."),
     ("Internal", "Semi-buried", "Fixed vector", "p485."),
     ("Tooth borne", "Hyrax", "Midsymphysis", "p484."),
@@ -117,7 +117,7 @@ _add("orthog_ch28_indications", _flow("Where distraction is used (OMS Reference 
     ("Mandible threshold", "10 mm"),
     ("Maxilla threshold", "8 mm"),
     ("Graft need", "None"),
-], "Indication Explorer", [
+], "Indications", [
     ("Mandible", ">10 mm", "BSSO unstable", "p486."),
     ("Maxilla", ">8 mm", "Relapse", "p486."),
     ("Alveolus", "Implant site", "Height and width", "p486."),
@@ -130,7 +130,7 @@ _add("orthog_ch28_mandibular", _flow("Mandibular distraction (OMS Reference p486
     ("Airway effect", "Pharyngeal space increases"),
     ("Cant correction level", "Le Fort I"),
     ("Recurrence cause", "Opposite condyle growth"),
-], "Mandibular Use Explorer", [
+], "Mandibular Use", [
     ("Asymmetry", "Unilateral", "With maxilla", "p487."),
     ("Airway", "Advance", "Infants", "p490."),
     ("Widening", "Midline", "Crowding", "p490."),
@@ -142,7 +142,7 @@ _add("orthog_ch28_maxillary", _flow("Midface distraction (OMS Reference p490)", 
     ("Work horse", "Rigid external distractor"),
     ("Threshold", "8 mm"),
     ("Syndromes", "Crouzon and Apert"),
-], "Midface Explorer", [
+], "Midface", [
     ("Le Fort I", "Maxilla", "Cleft", "p490."),
     ("Le Fort III", "Midface", "Crouzon", "p497."),
     ("Monoblock", "Forehead and face", "RED", "p495."),
@@ -154,7 +154,7 @@ _add("orthog_ch28_cranial", _flow("Cranial distraction (OMS Reference p501)", [
     ("Skull sign", "Copper beaten"),
     ("Herniation", "Arnold Chiari"),
     ("Cuts", "Parallel to sutures"),
-], "Cranial Explorer", [
+], "Cranial", [
     ("Frontal", "Coronal synostosis", "Forehead", "p501."),
     ("Posterior", "Vault", "Volume", "p501."),
     ("Monoblock", "Midface retruded", "Advance", "p501."),

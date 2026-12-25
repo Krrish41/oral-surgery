@@ -106,7 +106,7 @@ _add("prin_ch06_monitoring", _flow("Monitoring sterilization (OMS Reference p128
     ("Mechanical", "time, temperature, pressure gauges and printout"), ("Chemical", "Brown's ampoule red-amber-green; autoclave tape; Bowie-Dick 134 C 3.5 min"),
     ("Biological", "weekly spore test: G. stearothermophilus (autoclave), B. atrophaeus (dry heat)"),
 ]), [("Autoclave spore", "Geobacillus stearothermophilus"), ("Dry heat spore", "Bacillus atrophaeus"), ("Bowie-Dick", "134 C for 3.5 minutes")],
-    "Monitoring Explorer", [
+    "Monitoring", [
     ("Mechanical", "Every load", "Gauges", "Incorrect readings warn; correct ones do not prove sterility (p128)."),
     ("Chemical", "Every pack", "Color change", "Indicator inside every package (p124)."),
     ("Biological", "Weekly", "Spores", "Geobacillus or Bacillus atrophaeus (p128-p129)."),
@@ -133,7 +133,7 @@ _add("prin_ch06_disinfection", _flow("Chemical disinfectants (OMS Reference p132
     ("Chlorhexidine", "not spores, fungi, viruses"), ("Hypochlorite 1:10", "fresh; surfaces; kills HBV"),
     ("Alcohol 70%", "low level; no spores"), ("Phenolics", "intermediate; residual activity"),
     ("Quats", "narrow; Pseudomonas risk"), ("Mechanisms", "protein coagulation, wall change, SH binding, substrate competition"),
-]), [("Cidex", "2% glutaraldehyde"), ("Sporicidal time", "6 to 10 hours"), ("Alcohol strength", "70%")], "Disinfectant Explorer", [
+]), [("Cidex", "2% glutaraldehyde"), ("Sporicidal time", "6 to 10 hours"), ("Alcohol strength", "70%")], "Disinfectants", [
     ("Glutaraldehyde", "High level", "2%", "Heat sensitive instruments (p133)."),
     ("Hypochlorite", "Surface", "1:10 fresh", "Inactivated by blood and pus (p133)."),
     ("Phenolics", "Intermediate", "Not sporicidal", "Walls, floors, furniture (p134)."),
@@ -142,25 +142,25 @@ _add("prin_ch06_antiseptics", _flow("Antiseptics (OMS Reference p134-p135)", [
     ("Ethanol 70%", "needle site; poor sporicidal"), ("Isopropyl 60-70%", "degreasing; twice as toxic"),
     ("Benzalkonium", "Gram-positive mainly"), ("Hexachlorophene", "Gram-positive; dry skin; iodine sensitive"),
     ("Iodophor", "widest: bacteria, spores, viruses, fungi; 5-10 min"), ("Hypochlorite 1:9", "3 min surface"),
-]), [("Iodine carrier", "Polyvinylpyrrolidone"), ("Iodophor time", "5 to 10 minutes")], "Antiseptic Explorer", [
+]), [("Iodine carrier", "Polyvinylpyrrolidone"), ("Iodophor time", "5 to 10 minutes")], "Antiseptics", [
     ("Iodophor", "Broad", "Residual", "Most effective antiseptic (p135)."),
     ("Hexachlorophene", "Gram-positive", "Cumulative", "For iodine sensitive patients (p134-p135)."),
     ("Alcohol", "Cleansing", "Evaporates", "Not for instrument sterilization (p134)."),
 ])
 _add("prin_ch06_operating_room", _svg_zones(), [("Fumigation chemical", "40% formalin, 30 min"), ("Humidity", "Over 70%"),
-     ("Four zones", "Outer, clean, restricted, aseptic")], "Theater Explorer", [
+     ("Four zones", "Outer, clean, restricted, aseptic")], "Theater", [
     ("Dress", "Scrub suit, cap, mask", "Shoes antistatic", "Restricted access (p135)."),
     ("Fumigation", "40% formalin", "30-40 C, 5 ppm", "Humidity over 70% (p136)."),
     ("Airflow", "Conventional or unidirectional", "Filtered in", "Air does not return (p138)."),
 ])
 _add("prin_ch06_hand_scrub_gloving", _svg_scrub(), [("Scrub limit", "2 inches above elbow"), ("Scrub time", "About 10 minutes"),
-     ("Gloves punctured", "20 to 30%"), ("Residual soap", "About 3 hours")], "Scrub and Glove Explorer", [
+     ("Gloves punctured", "20 to 30%"), ("Residual soap", "About 3 hours")], "Scrub and Glove", [
     ("Hibiscrub", "4% chlorhexidine", "Scrub", "Also Phisomed (p138)."),
     ("Betadine", "7.5% povidone-iodine", "Scrub", "Surgical hand wash (p138)."),
     ("Gloves", "Latex or brown milled", "Double gloving", "Extra protection, less dexterity (p139)."),
 ])
 _add("prin_ch06_site_preparation", _svg_site(), [("Scrub direction", "Center outward"), ("Preop rinse", "0.2% chlorhexidine"),
-     ("Puncture site", "Chlorhexidine 0.5% or povidone-iodine")], "Preparation Explorer", [
+     ("Puncture site", "Chlorhexidine 0.5% or povidone-iodine")], "Preparation", [
     ("Extraoral", "Skin", "Cetavlon and betadine", "Presurgical scrub (p140)."),
     ("Intraoral", "Circumoral first", "0.2% chlorhexidine", "Stops skin flora entering (p140)."),
     ("At risk", "Heart valves, shunts, immunosuppressed", "Bacteremia matters", "Antiseptic mouth preparation (p140)."),

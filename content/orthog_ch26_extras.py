@@ -89,7 +89,7 @@ _add("orthog_ch26_principles", _flow("Three phases (OMS Reference p440)", [
     ("Reversed orthodontics", "Presurgical orthodontics"),
     ("Malocclusion before surgery", "Deliberately worsened"),
     ("Presurgical duration", "3 to 12 months"),
-], "Treatment Phase Explorer", [
+], "Treatment Phases", [
     ("Phase 1", "Orthodontics", "Decompensation", "p440."),
     ("Phase 2", "Surgery", "Reposition jaws", "p440."),
     ("Phase 3", "Detailing", "Settle occlusion", "p447."),
@@ -98,7 +98,7 @@ _add("orthog_ch26_extractions", _svg_extractions(), [
     ("Surgical class II", "Lower first premolars, upper second or none"),
     ("Surgical class III", "Upper first, lower second premolars"),
     ("Extraction threshold", "Over 6 mm deficiency"),
-], "Extraction Pattern Explorer", [
+], "Extraction Patterns", [
     ("Class II", "Upper 5 or none", "Lower 4", "p440-p441."),
     ("Class III", "Upper 4", "Lower 5", "p441."),
 ])
@@ -106,7 +106,7 @@ _add("orthog_ch26_ap_transverse", _svg_decompensation(), [
     ("Class II elastics for decompensation", "Class III elastics"),
     ("Expansion limit per side", "2 to 3 mm"),
     ("Isolated skeletal narrowness", "SARPE"),
-], "Decompensation Explorer", [
+], "Decompensation", [
     ("Class II", "Maximize overjet", "Advance mandible", "p442."),
     ("Class III", "Maximize reverse overjet", "Set back mandible", "p442."),
     ("Transverse", "Relative or absolute", "Casts decide", "p444."),
@@ -115,7 +115,7 @@ _add("orthog_ch26_vertical", _svg_openbite(), [
     ("Step behind maxillary canine", "VME with open bite"),
     ("Short face deep bite", "Do not level lower curve of Spee"),
     ("Stabilizing wire", "At least 3 weeks before surgery"),
-], "Vertical Problem Explorer", [
+], "Vertical Problems", [
     ("Open bite", "Do not close", "Segmental levelling", "p444."),
     ("Short face deep bite", "Level upper only", "Extrude later", "p445."),
     ("Long face deep bite", "Level by intrusion", "Before surgery", "p445."),
@@ -127,7 +127,7 @@ _add("orthog_ch26_postsurgical", _flow("After surgery (OMS Reference p447)", [
     ("Rest period", "4 to 6 weeks"),
     ("Elastic pattern", "Box or rectangular"),
     ("Last phase", "Retention"),
-], "Postsurgical Explorer", [
+], "Postsurgical", [
     ("Healing", "4-6 weeks", "No movement", "p447."),
     ("Settling", "Light wires", "Elastics", "p447."),
     ("Retention", "Muscles", "Stability", "p447."),
@@ -136,7 +136,7 @@ _add("orthog_ch26_model_surgery", _svg_model(), [
     ("Base line at canine", "35 mm"),
     ("Base line at first molar", "25 mm"),
     ("Splint", "Acrylic wafer 2 to 3 mm"),
-], "Model Surgery Explorer", [
+], "Model Surgery", [
     ("Hand articulation", "Plan", "Find segments", "p447."),
     ("Mock cuts", "Simulate", "Avoid roots", "p448."),
     ("Wafer splint", "Guide", "Class I mounting", "p448."),

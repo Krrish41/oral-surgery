@@ -54,7 +54,7 @@ _add("ga_ch10_definitions", _svg_components(), [
     ("Greek roots of anesthesiology", "an (not), aisthesis (perception), logia (study)"),
     ("Arousability under GA (ASA)", "Not arousable, even by painful stimulation"),
     ("Balanced anesthesia", "Multidrug approach in smaller quantities"),
-], "Component Explorer", [
+], "Components", [
     ("Analgesia", "Pain", "Premedication and intraoperative drugs", "Part of the state of GA (p217)."),
     ("Amnesia and unconsciousness", "Brain", "IV and inhaled agents", "With loss of autonomic reflexes (p217)."),
     ("Muscle relaxation", "Skeletal muscle", "Neuromuscular blockers", "Used intraoperatively in balanced anesthesia (p217)."),
@@ -63,7 +63,7 @@ _add("ga_ch10_history_choice", _svg_depth(), [
     ("First dental GA", "Horace Wells"),
     ("Ether for extraction, 1846", "William Morton"),
     ("Repopularized nitrous oxide, 1860", "Colton"),
-], "Depth Explorer", [
+], "Depth", [
     ("Light sedation", "Conscious", "Mood change, anxiolysis, drowsiness", "Sometimes analgesia (p218)."),
     ("Deep sedation", "Arousable", "Sleep", "Greater CNS depression (p218)."),
     ("Light GA", "Not arousable", "Consciousness lost", "Deepened by more drug (p218)."),
@@ -72,7 +72,7 @@ _add("ga_ch10_dental_chair", _svg_chair(), [
     ("Why a throat pack?", "Airway contaminated with blood"),
     ("Sitting position risk", "Air embolism, severe vasovagal reaction"),
     ("Dysrhythmia trigger", "Fifth cranial nerve stimulation"),
-], "Hazard Explorer", [
+], "Hazards", [
     ("Airway", "Shared", "Aspiration, laryngospasm", "Needles and dentures can obstruct it (p218)."),
     ("Circulation", "Sitting", "Vasovagal, air embolism", "Cardiac arrest may be missed (p218)."),
     ("Discharge", "Ambulatory", "Rapid recovery", "A responsible adult must accompany (p219)."),

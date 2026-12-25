@@ -176,7 +176,7 @@ _add("orthog_ch27_history", _svg_pedicles(), [
     ("Splitting bone", "Osteotomy"),
     ("Removing bone", "Ostectomy"),
     ("Biological basis by", "Bell"),
-], "Milestone Explorer", [
+], "Milestones", [
     ("1849", "Hullihen", "Anterior mandibular osteotomy", "p449."),
     ("1897", "Blair", "St Louis operation", "p449."),
     ("1955", "Obwegeser", "Sagittal split", "p449."),
@@ -189,7 +189,7 @@ _add("orthog_ch27_protocol", _flow("Three families of osteotomy, Table 27.2 (OMS
     ("Distance from apices", "4 to 5 mm"),
     ("Irrigant", "Normal saline"),
     ("Risdon's incision", "Submandibular"),
-], "Incision Explorer", [
+], "Incisions", [
     ("Degloving", "Intraoral", "Body and chin", "p450."),
     ("Risdon", "Submandibular", "Ramus", "p451."),
     ("Hind", "Postramal", "Cosmetic", "p451."),
@@ -198,7 +198,7 @@ _add("orthog_ch27_body", _svg_body(), [
     ("Anterior body", "Anterior to mental foramen"),
     ("Posterior body", "Posterior to mental foramen"),
     ("Midsymphysis", "Changes arch width"),
-], "Body Osteotomy Explorer", [
+], "Body Osteotomy", [
     ("Anterior", "Prognathism", "Premolar site", "p453."),
     ("Posterior", "Uncommon", "Spare bundle", "p453."),
     ("Midsymphysis", "Width", "Between incisors", "p454."),
@@ -207,7 +207,7 @@ _add("orthog_ch27_subapical", _svg_subapical(), [
     ("Horizontal cut", "About 5 mm below apices"),
     ("Nerve stretch tolerated", "3 to 6 mm"),
     ("Popular type", "Anterior subapical"),
-], "Subapical Explorer", [
+], "Subapical", [
     ("Anterior", "Popular", "Proclination, curve of Spee", "p454."),
     ("Posterior", "Rare", "Uprighting", "p455."),
     ("Total", "Below canal", "Whole segment", "p456."),
@@ -216,7 +216,7 @@ _add("orthog_ch27_genioplasty", _svg_genio(), [
     ("Cut below canine apices", "4 to 5 mm"),
     ("Possible advancement", "8 to 12 mm"),
     ("Pedicle", "Geniohyoid"),
-], "Genioplasty Explorer", [
+], "Genioplasty", [
     ("Augment", "Slide or graft", "More projection", "p457."),
     ("Reduce", "Wedge", "Less height or projection", "p458."),
     ("Straighten", "Shift", "Asymmetry", "p461."),
@@ -226,7 +226,7 @@ _add("orthog_ch27_subsigmoid", _svg_subsigmoid(), [
     ("Behrman's bump", "Over lingula and foramen"),
     ("Set back limit", "More than 10 mm"),
     ("Contraindication", "Keloid tendency"),
-], "Ramus Cut Explorer", [
+], "Ramus Cuts", [
     ("Vertical", "Caldwell-Letterman", "1954", "p461."),
     ("Oblique", "Robinson and Hinds", "Posterior border", "p462."),
     ("C-shaped", "Arching", "Anterior border", "p463."),
@@ -235,7 +235,7 @@ _add("orthog_ch27_ivro", _svg_ivro(), [
     ("Described by", "Winstanley 1968"),
     ("Saw", "120 degree bevelled reciprocating"),
     ("Proximal segment", "Lateral"),
-], "IVRO Explorer", [
+], "IVRO", [
     ("Indication", "Set back", "Mandibular excess", "p464."),
     ("Advantage", "Nerve", "Less injury", "p464."),
     ("Fixation", "Wire and IMF", "Splint", "p464."),
@@ -244,7 +244,7 @@ _add("orthog_ch27_bsso", _svg_bsso(), [
     ("Medial cut height", "About 2 mm above bundle"),
     ("Buccal cut added by", "Dal Pont"),
     ("Medial cut shortened by", "Hunsuck"),
-], "BSSO Modification Explorer", [
+], "BSSO Modifications", [
     ("Dal Pont", "1961", "Buccal vertical cut", "p465."),
     ("Hunsuck", "1968", "Short medial cut", "p465."),
     ("Epker", "1977", "Less stripping", "p465."),
@@ -253,7 +253,7 @@ _add("orthog_ch27_segmental", _svg_posterior_max(), [
     ("Described posterior maxillary", "Schuchardt"),
     ("Horizontal cut", "5 mm above apices"),
     ("Single tooth criterion", "Root space"),
-], "Segmental Explorer", [
+], "Segmental", [
     ("Single tooth", "Ankylosis", "Malposition", "p467."),
     ("Interdental", "Diastema", "Kole", "p467."),
     ("Posterior", "Open bite", "Supraeruption", "p473."),
@@ -262,7 +262,7 @@ _add("orthog_ch27_anterior_maxillary", _svg_anterior_max(), [
     ("First set back", "Cohn Stock 1921"),
     ("Cut above canine apex", "5 mm"),
     ("Splint duration", "3 to 4 weeks"),
-], "Anterior Maxillary Explorer", [
+], "Anterior Maxillary", [
     ("Wassmund", "1935", "Palatal tunnelling", "p469."),
     ("Wunderer", "1962", "Transverse palatal", "p469."),
     ("Epker", "1980", "Vestibular premolar to premolar", "p470."),
@@ -275,7 +275,7 @@ _add("orthog_ch27_lefort_indications", _flow("Le Fort I movements (OMS Reference
     ("Unique feature", "Three plane correction"),
     ("Graft needed", "Inferior positioning"),
     ("Adult levelling", "Move mandible too"),
-], "Movement Explorer", [
+], "Movements", [
     ("Advancement", "AP", "Forward", "p474."),
     ("Inferior", "Vertical", "Graft", "p474."),
     ("Levelling", "Cant", "Two jaw", "p475."),
@@ -284,7 +284,7 @@ _add("orthog_ch27_lefort_technique", _svg_lefort(), [
     ("External reference", "K wire at nasal bridge"),
     ("Fixation sites", "Piriform and buttress"),
     ("Entire maxilla limit", "Under 5 mm"),
-], "Le Fort I Step Explorer", [
+], "Le Fort I Steps", [
     ("Incision", "Circumvestibular", "Buttress to buttress", "p477."),
     ("Dysjunction", "Curved osteotome", "Behind tuberosity", "p479."),
     ("Fixation", "Wire or plates", "Piriform, buttress", "p481."),
@@ -293,7 +293,7 @@ _add("orthog_ch27_horseshoe", _svg_horseshoe(), [
     ("Movement range", "5 to 15 mm"),
     ("Spared", "Nasal floor"),
     ("Transantral cut ends", "First molar"),
-], "VME Planning Explorer", [
+], "VME Planning", [
     ("Total impaction", "No mandible surgery", "Autorotation", "p481."),
     ("Plus advancement", "Ramus osteotomy", "Class II", "p481."),
     ("Adjunct", "Genioplasty", "Chin", "p481."),

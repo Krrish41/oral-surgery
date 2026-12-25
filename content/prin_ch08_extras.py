@@ -52,7 +52,7 @@ def _svg_betalactam():
 
 
 _add("prin_ch08_terms_classification", _svg_targets(), [("Antibiotic", "Made by a microorganism"), ("Chemotherapeutic agent", "Wholly synthetic"),
-     ("Cell wall inhibitors", "Penicillins, cephalosporins, bacitracin, vancomycin")], "Mechanism Explorer", [
+     ("Cell wall inhibitors", "Penicillins, cephalosporins, bacitracin, vancomycin")], "Mechanisms", [
     ("Cell wall", "Cidal", "Penicillins", "Act on growing bacteria (p160)."),
     ("Protein synthesis", "Mostly static", "Tetracycline, macrolide", "Aminoglycosides are cidal (p160, p171)."),
     ("Antimetabolite", "Static", "Sulfonamides", "Trimethoprim too (p160)."),
@@ -60,18 +60,18 @@ _add("prin_ch08_terms_classification", _svg_targets(), [("Antibiotic", "Made by 
 _add("prin_ch08_selection", _flow("Choosing an antibiotic (OMS Reference p160)", [
     ("1 Diagnosis", "susceptible infection; not an antipyretic"), ("2 Culture", "pus, saliva, blood, urine"), ("3 Patient", "age, pregnancy, severity, allergy"),
     ("4 Organs", "renal or non-renal clearance"), ("5 Drug", "cidal if endocarditis or immunocompromised"), ("6 Practical", "narrow spectrum, cost"),
-]), [("Avoid in infants", "Chloramphenicol"), ("Essential cidal drug", "Endocarditis, immunocompromise")], "Selection Explorer", [
+]), [("Avoid in infants", "Chloramphenicol"), ("Essential cidal drug", "Endocarditis, immunocompromise")], "Selection", [
     ("Pregnancy", "Safe list", "Penicillin, cephalosporin, erythromycin", "Not estolate (p160)."),
     ("Renal failure", "Reduce", "Aminoglycosides", "Hepatically cleared drugs usually normal (p160, p162)."),
 ])
 _add("prin_ch08_combinations_dosing", _svg_course(), [("Minimum course", "4 to 5 days"), ("Reassess at", "48 to 72 hours"),
-     ("After resolution", "48 to 72 hours")], "Course Explorer", [
+     ("After resolution", "48 to 72 hours")], "Course", [
     ("Antagonism", "Static + cidal", "Penicillin + chlortetracycline", "When bacteria are very sensitive to the cidal drug (p161)."),
     ("Synergy", "Cidal + cidal", "Penicillin + aminoglycoside", "Penicillin helps entry (p161)."),
     ("Prophylaxis", "Short", "Defined indications", "Not routine for minor surgery (p161)."),
 ])
 _add("prin_ch08_penicillins", _svg_betalactam(), [("Discovery", "1929, Penicillium notatum"), ("Observe after injection", "30 minutes"),
-     ("250 mg", "About 400,000 IU")], "Penicillin Explorer", [
+     ("250 mg", "About 400,000 IU")], "Penicillins", [
     ("Natural", "G and V", "G not given orally", "Penicillin V acid stable (p163)."),
     ("Semisynthetic", "Ampicillin, amoxicillin", "With clavulanate", "Wider spectrum (p163)."),
     ("Long acting", "Procaine, benzathine", "24 hour levels", "Procaine gives sustained release (p163)."),
@@ -79,35 +79,35 @@ _add("prin_ch08_penicillins", _svg_betalactam(), [("Discovery", "1929, Penicilli
 _add("prin_ch08_cephalosporins", _flow("Cephalosporin generations (OMS Reference p165)", [
     ("1st", "cefazolin, cephalexin, cefadroxil"), ("2nd", "cefuroxime, cefaclor, cefoxitin"), ("3rd", "ceftriaxone, cefotaxime, ceftazidime"),
     ("4th", "cefepime, cefpirome"),
-], cols=4), [("Effect", "Bactericidal"), ("Third generation", "More Gram-negative cover")], "Generation Explorer", [
+], cols=4), [("Effect", "Bactericidal"), ("Third generation", "More Gram-negative cover")], "Generation", [
     ("First", "Gram-positive", "Cephalexin", "Cocci except enterococci (p164)."),
     ("Third", "Enterobacteriaceae", "Ceftriaxone", "Less Gram-positive activity (p164)."),
 ])
 _add("prin_ch08_tetracyclines", _flow("Tetracycline at a glance (OMS Reference p166-p168)", [
     ("Action", "30S subunit: aminoacyl tRNA blocked"), ("Resistance", "efflux, protection, modification"), ("Chelators", "Ca, Mg, Fe, Al, Zn: no milk or antacid"),
     ("Teeth, bone", "yellow stain, hypoplasia"), ("Superinfection", "commonest cause"), ("Avoid", "pregnancy, lactation, children"),
-]), [("Binding site", "30S"), ("Food independent", "Doxycycline, minocycline")], "Tetracycline Explorer", [
+]), [("Binding site", "30S"), ("Food independent", "Doxycycline, minocycline")], "Tetracyclines", [
     ("Group I", "Older", "Tetracycline", "Also chlortetracycline, oxytetracycline (p166)."),
     ("Group III", "Lipid soluble", "Doxycycline", "Also minocycline (p166)."),
 ])
 _add("prin_ch08_erythromycin", _flow("Erythromycin interactions (OMS Reference p168-p169)", [
     ("Astemizole", "serious arrhythmia"), ("Terfenadine", "QT prolongation"), ("Theophylline", "toxicity"),
     ("Carbamazepine", "toxicity"), ("Warfarin", "bleeding"), ("Midazolam", "longer half-life"),
-]), [("Hepatotoxic salt", "Estolate"), ("IV salt", "Lactobionate")], "Macrolide Explorer", [
+]), [("Hepatotoxic salt", "Estolate"), ("IV salt", "Lactobionate")], "Macrolides", [
     ("Stearate", "Oral", "Acid labile", "Give before meals (p168)."),
     ("Estolate", "Oral", "Well absorbed", "Cholestatic hepatitis in adults (p168)."),
 ])
 _add("prin_ch08_sulfonamides_quinolones", _flow("Folate block (OMS Reference p169-p170)", [
     ("1 PABA", "raw material"), ("2 Sulfonamide block", "folic acid not made"), ("3 Folic acid", ""),
     ("4 Trimethoprim pair", "folinic acid not made"), ("5 DNA, RNA", "not made"), ("Result", "two static drugs: cidal co-trimoxazole"),
-]), [("Sulfadiazine loading", "3 g"), ("Co-trimoxazole adult", "Two 80/400 tablets 12 hourly")], "Drug Explorer", [
+]), [("Sulfadiazine loading", "3 g"), ("Co-trimoxazole adult", "Two 80/400 tablets 12 hourly")], "Drugs", [
     ("Sulfadiazine", "CSF", "Meningitis prophylaxis", "Drink 2 L a day (p169)."),
     ("Ciprofloxacin", "Cidal", "Systemic", "Fluoroquinolone (p170)."),
     ("Norfloxacin", "Low serum", "Urine and gut", "Not for systemic infection (p170)."),
 ])
 _add("prin_ch08_antivirals", _flow("Treating herpes (OMS Reference p171)", [
     ("Prodrome", "start acyclovir now"), ("Early lesion", "200 mg 5 times a day, 7 days"), ("Immunocompromised", "treat at any stage"),
-]), [("Analogue", "Guanosine"), ("Bioavailability", "15 to 30%")], "Antiviral Explorer", [
+]), [("Analogue", "Guanosine"), ("Bioavailability", "15 to 30%")], "Antivirals", [
     ("Acyclovir", "HSV, VZV", "Oral, IV, topical", "Low toxicity (p171)."),
     ("Ganciclovir", "CMV", "IV", "Marrow and gonadal toxicity (p171)."),
 ])
@@ -121,28 +121,28 @@ _add("prin_ch08_aminoglycosides_vancomycin", _flow("Ear and kidney watch (OMS Re
 _add("prin_ch08_polyenes", _flow("Polyene antifungals (OMS Reference p172-p173)", [
     ("Target", "ergosterol in the fungal membrane"), ("Amphotericin B", "IV 0.25 mg/kg/day; kidney, K loss"), ("Nystatin", "500,000 IU tablet; 100,000 IU/mL suspension"),
     ("Pastille", "denture stomatitis; sucrose"), ("Ointment", "angular cheilitis"), ("Slow release", "sugar free, up to a week"),
-]), [("Polyene target", "Ergosterol"), ("Amphotericin toxicity", "Nephrotoxicity")], "Polyene Explorer", [
+]), [("Polyene target", "Ergosterol"), ("Amphotericin toxicity", "Nephrotoxicity")], "Polyenes", [
     ("Amphotericin B", "Broad", "IV or topical", "Poorly absorbed orally (p172)."),
     ("Nystatin", "Topical", "Pastille or suspension", "Contact time matters (p173)."),
 ])
 _add("prin_ch08_azoles", _flow("Azoles and their doses (OMS Reference p173-p174)", [
     ("Clotrimazole", "1% cream tds; 10 mg lozenge 5x"), ("Miconazole", "gel; lacquer 50 mg/g"), ("Ketoconazole", "200-400 mg daily; 2% cream"),
     ("Fluconazole", "50 mg daily 7-14 days; HIV 200 mg weekly"), ("Itraconazole", "100 mg daily 15 days"), ("All", "fungistatic; liver"),
-]), [("HIV drug of choice", "Fluconazole"), ("Fluconazole resistance", "Itraconazole")], "Azole Explorer", [
+]), [("HIV drug of choice", "Fluconazole"), ("Fluconazole resistance", "Itraconazole")], "Azoles", [
     ("Imidazole", "Local mostly", "Clotrimazole, miconazole, ketoconazole", "Ketoconazole also systemic (p173)."),
     ("Triazole", "Systemic", "Fluconazole, itraconazole", "Fewer interactions for fluconazole (p174)."),
 ])
 _add("prin_ch08_metronidazole_clindamycin", _flow("Anaerobic cover (OMS Reference p174-p175)", [
     ("Metronidazole", "ANUG; with amoxicillin"), ("Watch", "blood if over 10 days; not with phenytoin"), ("Warfarin", "effect enhanced"),
     ("Clindamycin", "static; reaches bone"), ("Watch", "blood if over 6 days"), ("Stop if", "pseudomembranous colitis"),
-]), [("Metronidazole contraindicated with", "Phenytoin"), ("Lincosamide colitis", "Stop the drug")], "Anaerobe Explorer", [
+]), [("Metronidazole contraindicated with", "Phenytoin"), ("Lincosamide colitis", "Stop the drug")], "Anaerobe", [
     ("Metronidazole", "Anaerobes", "Red-brown urine", "CNS caution (p175)."),
     ("Clindamycin", "Bone", "Second line osteomyelitis", "No CSF penetration (p175)."),
 ])
 _add("prin_ch08_endocarditis_prophylaxis", _flow("Prophylaxis decision (OMS Reference p175-p176)", [
     ("1 Cardiac risk", "high or moderate: yes; negligible: no"), ("2 Procedure", "extraction, periodontal, implant, beyond apex"), ("3 Standard", "amoxicillin 2 g, 1 h before"),
     ("No oral route", "ampicillin 2 g IM/IV"), ("Allergy", "clindamycin 600 mg or azithromycin 500 mg"), ("Children", "amoxicillin 50 mg/kg"),
-]), [("Standard adult", "Amoxicillin 2 g"), ("Allergy", "Clindamycin 600 mg")], "Regimen Explorer", [
+]), [("Standard adult", "Amoxicillin 2 g"), ("Allergy", "Clindamycin 600 mg")], "Regimens", [
     ("Standard", "Oral", "Amoxicillin 2 g", "1 hour before (p176)."),
     ("No oral", "Parenteral", "Ampicillin 2 g", "30 to 60 minutes before (p176)."),
     ("Allergic", "Oral", "Clindamycin 600 mg", "Or cephalexin 2 g, azithromycin 500 mg (p176)."),

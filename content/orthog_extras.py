@@ -173,7 +173,7 @@ _add("orthog_ch25_deformity", _flow("Options for skeletal deformity (OMS Referen
     ("Population affected", "20%, severe skeletal in 5%"),
     ("Camouflage is for", "Borderline skeletal deformities"),
     ("Objective of surgery", "Best function, esthetics and stability"),
-], "Treatment Option Explorer", [
+], "Treatment Options", [
     ("Growth modification", "Child", "Few millimetres", "p425."),
     ("Camouflage", "Borderline", "Dental compensation", "p425."),
     ("Surgery", "Severe", "After growth", "p425."),
@@ -182,7 +182,7 @@ _add("orthog_ch25_mandible_types", _svg_mandible_profiles(), [
     ("Profile in prognathism", "Concave"),
     ("Profile in retrognathism", "Convex"),
     ("Extreme deficiency", "Bird face deformity"),
-], "Mandibular Deformity Explorer", [
+], "Mandibular Deformity", [
     ("Excess", "Class III", "Concave, obtuse gonial angle", "p418."),
     ("Deficiency", "Class II", "Convex, acute gonial angle", "p418."),
 ])
@@ -190,7 +190,7 @@ _add("orthog_ch25_maxilla_types", _svg_vme_vmd(), [
     ("Long face syndrome", "Vertical maxillary excess"),
     ("Gap in VME", "More than 4 mm"),
     ("VMD bite", "Deep overbite"),
-], "Maxillary Vertical Explorer", [
+], "Maxillary Vertical", [
     ("VME with open bite", "Two-thirds", "Posterior vertical growth", "p418."),
     ("VME without open bite", "Compensated", "Incisor over eruption", "p418."),
     ("VMD", "Short face", "Overclosure", "p420."),
@@ -203,7 +203,7 @@ _add("orthog_ch25_combination", _flow("Combination deformities (OMS Reference p4
     ("Pseudoprognathism", "Mandible only appears prognathic"),
     ("Habit in bimaxillary protrusion", "Tongue thrusting"),
     ("Cross bites in hypoplasia", "Anterior and posterior"),
-], "Combination Explorer", [
+], "Combination", [
     ("Bimaxillary", "Convex", "Incisor protrusion", "p420."),
     ("With prognathism", "Sunken", "Cross bites", "p421."),
     ("With cleft", "Class III", "Pseudoprognathism", "p421."),
@@ -212,7 +212,7 @@ _add("orthog_ch25_asymmetry", _svg_asymmetry(), [
     ("Chin in elongation", "Moves to the unaffected side"),
     ("Hyperplasia ends at", "The symphysis"),
     ("Active growth test", "Scintigraphy"),
-], "Condylar Hyperplasia Explorer", [
+], "Condylar Hyperplasia", [
     ("Elongation", "Neck and ramus", "Chin deviates away", "p423."),
     ("Hyperplasia", "Three dimensional", "Bowed lower border", "p423."),
 ])
@@ -225,7 +225,7 @@ _add("orthog_ch25_planning", _flow("Phases of planning, Table 25.9 (OMS Referenc
     ("Best timing", "After growth is over"),
     ("Definitive plan in", "Phase II"),
     ("Last phase", "Maintenance"),
-], "Planning Phase Explorer", [
+], "Planning Phases", [
     ("Phase I", "Data", "Problem list", "p426."),
     ("Phase II", "Plan", "Conference", "p426."),
     ("Phase III", "Treat", "Monitor", "p426."),
@@ -235,7 +235,7 @@ _add("orthog_ch25_esthetics", _svg_thirds(), [
     ("Intercanthal distance", "32 +/- 3 mm"),
     ("Interpupillary distance", "65 +/- 3 mm"),
     ("Incisor show at rest", "2.5 +/- 1.5 mm"),
-], "Esthetic Norm Explorer", [
+], "Esthetic Norms", [
     ("Facial contour angle", "8 to 11 deg", "Convexity", "p427."),
     ("Nasolabial", "100-120 deg", "Sex dependent", "p428."),
     ("Chin to throat", "51 +/- 6 mm", "Long in prognathism", "p428."),
@@ -244,7 +244,7 @@ _add("orthog_ch25_cephalometry", _svg_soft_landmarks(), [
     ("Most prominent forehead point", "Glabella"),
     ("Lower facial contour plane", "Subnasale to soft tissue pogonion"),
     ("PA cephalogram use", "Asymmetry"),
-], "Cephalogram Explorer", [
+], "Cephalogram", [
     ("Lateral", "2D", "Profile and relations", "p428."),
     ("Posteroanterior", "Symmetry", "Midline and verticals", "p430."),
     ("NHP", "1 to 2 deg", "Mirror gaze", "p433."),
@@ -253,7 +253,7 @@ _add("orthog_ch25_quickceph", _svg_tracing(), [
     ("ANB -5", "True mandibular prognathism"),
     ("Jarabak ratio norm", "65%"),
     ("Wit's in males", "-1 mm"),
-], "Quick Ceph Explorer", [
+], "Quick Ceph", [
     ("Skeletal", "1 to 7", "SNA to chin angle", "p431."),
     ("Soft tissue", "8", "Nasolabial angle", "p431."),
     ("Dental", "9 and 10", "IMPA, SN, interincisal", "p431."),
@@ -262,7 +262,7 @@ _add("orthog_ch25_case", _svg_case(), [
     ("Maxilla in the case", "Le Fort I up and forward"),
     ("Mandible in the case", "Sagittal split set-back"),
     ("Genioplasty", "Not needed"),
-], "Case Plan Explorer", [
+], "Case Plan", [
     ("Phase I", "Orthodontics", "Decompensate incisors", "p434."),
     ("Phase II", "Surgery", "Bimaxillary", "p435."),
     ("Phase III", "Detailing", "Retention", "p435."),
@@ -274,7 +274,7 @@ _add("orthog_ch25_vsp", _flow("Virtual surgical planning (OMS Reference p435-p43
     ("Imaging for VSP", "CBCT"),
     ("Software example", "Dolphin Imaging"),
     ("Splint method", "Stereolithographic CAD/CAM"),
-], "VSP Step Explorer", [
+], "VSP Steps", [
     ("Acquire", "CBCT and photo", "Fusion", "p435."),
     ("Plan", "Software", "Virtual cuts", "p436."),
     ("Make", "3D printer", "Splint", "p436."),

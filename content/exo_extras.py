@@ -233,7 +233,7 @@ EXO_FLASHCARDS = {
 # ---------------------------------------------------------------- Classification presets
 EXO_PRESETS = {
     "exo_ch18_techniques_indications_contraindications": {
-        "title": "Extraction Techniques and Contraindication Explorer",
+        "title": "Extraction Techniques and Contraindications",
         "types": [
             {"name": "Intra-alveolar (closed)", "badge": "Simple extraction", "hemodynamics": "Forceps + elevators | No bone removal",
              "summary": "Traditional method with forceps and elevators; not for root deformities, hypercementosis, grossly decayed or brittle or endodontically treated teeth (p287)."},
@@ -246,7 +246,7 @@ EXO_PRESETS = {
         ],
     },
     "exo_ch18_forceps_elevators_mechanical_principles": {
-        "title": "Forceps, Elevators and Principles Explorer",
+        "title": "Forceps, Elevators and Principles",
         "types": [
             {"name": "Maxillary forceps", "badge": "180 degrees", "hemodynamics": "Beaks above CEJ | Right and left molar pairs",
              "summary": "Straight line handles and beaks: anterior, premolar, molar (rounded + pointed beak), cowhorn, root, bayonet, third molar forceps (p290-p291)."},
@@ -259,7 +259,7 @@ EXO_PRESETS = {
         ],
     },
     "exo_ch18_simple_extraction_procedure": {
-        "title": "Simple Extraction Step Explorer",
+        "title": "Simple Extraction Steps",
         "types": [
             {"name": "Steps 1 and 2", "badge": "Prepare and luxate", "hemodynamics": "Moon's probe | Straight elevator",
              "summary": "Sever soft-tissue attachment with a probe or desmotome; optional elevator luxation in the interdental space (p299)."},
@@ -272,7 +272,7 @@ EXO_PRESETS = {
         ],
     },
     "exo_ch18_complications_post_extraction_care": {
-        "title": "Extraction Complications Explorer",
+        "title": "Extraction Complications",
         "types": [
             {"name": "Hemorrhage", "badge": "Primary, reactionary, secondary", "hemodynamics": "Pressure | Suture | Bone wax | Gelfoam",
              "summary": "Primary at surgery; reactionary within hours; secondary up to 14 days (infection). Control by pressure, cautery, suturing, hemostatic sponges, bone wax (p1120-p1122)."},
@@ -489,7 +489,7 @@ EXO_FLASHCARDS.update({
 
 EXO_PRESETS.update({
     "exo_ch19_principles_surgical_diagnosis_necessities": {
-        "title": "Principles of Oral Surgery Explorer",
+        "title": "Principles of Oral Surgery",
         "types": [
             {"name": "Purpose and definition", "badge": "30 minutes", "hemodynamics": "Primum Non Nocere",
              "summary": "Minor oral surgery is completed by a dentist in not more than 30 minutes; purposes are eliminating or preventing disease, removing tissue, improving function and esthetics (p302)."},
@@ -502,7 +502,7 @@ EXO_PRESETS.update({
         ],
     },
     "exo_ch19_transalveolar_extraction_assessment_postage_stamp": {
-        "title": "Transalveolar Extraction Explorer",
+        "title": "Transalveolar Extraction",
         "types": [
             {"name": "Indications", "badge": "Ten groups", "hemodynamics": "Resistant | Retained roots | Brittle | Impacted",
              "summary": "Resistant teeth, retained roots, failed extraction, root-filled brittle teeth, hypercementosis/ankylosis, geminated/dilacerated teeth, sclerosis, pathology, impacted teeth (p303)."},
@@ -515,7 +515,7 @@ EXO_PRESETS.update({
         ],
     },
     "exo_ch19_incisions_flap_design": {
-        "title": "Flap Design Explorer",
+        "title": "Flap Design",
         "types": [
             {"name": "Envelope flap", "badge": "Most common", "hemodynamics": "Gingival margin | Apical one-third",
              "summary": "Incision along the free gingival margin including papillae; raised to the apical one-third of the tooth (p308)."},
@@ -528,7 +528,7 @@ EXO_PRESETS.update({
         ],
     },
     "exo_ch19_tissue_handling_hemostasis_dead_space_debridement": {
-        "title": "Hemostasis and Dead Space Explorer",
+        "title": "Hemostasis and Dead Space",
         "types": [
             {"name": "Pressure and cautery", "badge": "Hemostasis", "hemodynamics": "20-30 s | 5-10 min",
              "summary": "Intermittent pressure for tiny vessels 20-30 seconds, large vessels 5-10 minutes; electrocautery on a dried field (p309)."},
@@ -775,7 +775,7 @@ EXO_FLASHCARDS.update({
 
 EXO_PRESETS.update({
     "exo_ch20_impaction_definitions_etiology": {
-        "title": "Impaction Etiology Explorer",
+        "title": "Impaction Etiology",
         "types": [
             {"name": "Definitions", "badge": "WHO, Durbeck, Archer", "hemodynamics": "Blocked eruption | Eruption potential lost",
              "summary": "Impaction (Latin impactus, wedged) means failure to erupt in normal position by the expected age because of a barrier (p311)."},
@@ -788,7 +788,7 @@ EXO_PRESETS.update({
         ],
     },
     "exo_ch20_supernumerary_teeth_frequency": {
-        "title": "Supernumerary Teeth Explorer",
+        "title": "Supernumerary Teeth",
         "types": [
             {"name": "Mesiodens", "badge": "Premaxilla", "hemodynamics": "Between central incisors",
              "summary": "Most frequent impacted supernumerary; often between or just posterior to the central incisors (p312)."},
@@ -801,7 +801,7 @@ EXO_PRESETS.update({
         ],
     },
     "exo_ch20_indications_pericoronitis_risk_benefit": {
-        "title": "Third Molar Removal and Pericoronitis Explorer",
+        "title": "Third Molar Removal and Pericoronitis",
         "types": [
             {"name": "Pericoronitis", "badge": "27-34%", "hemodynamics": "Operculum | Food entrapment",
              "summary": "Acute infection of the gingiva over a partially erupted third molar; Peptostreptococcus, Fusobacterium, Bacteroides (p316)."},
@@ -814,7 +814,7 @@ EXO_PRESETS.update({
         ],
     },
     "exo_ch20_classification_impacted_teeth": {
-        "title": "Impaction Classification Explorer",
+        "title": "Impaction Classification",
         "types": [
             {"name": "Winter", "badge": "1926", "hemodynamics": "Angulation | Depth A, B, C",
              "summary": "Six angulations (mesioangular, horizontal, vertical, distoangular, transverse, inverted) and depth positions A to C (p317-p318)."},
@@ -827,7 +827,7 @@ EXO_PRESETS.update({
         ],
     },
     "exo_ch20_radiology_difficulty_indices": {
-        "title": "Surgical Difficulty Explorer",
+        "title": "Surgical Difficulty",
         "types": [
             {"name": "Winter's lines", "badge": "White, amber, red", "hemodynamics": "Red over 5 mm",
              "summary": "White occlusal plane, amber bone level, red perpendicular to the elevator point; over 5 mm difficult, each mm three times harder (p328)."},
@@ -840,7 +840,7 @@ EXO_PRESETS.update({
         ],
     },
     "exo_ch20_surgical_removal_technique": {
-        "title": "Surgical Removal Technique Explorer",
+        "title": "Surgical Removal Techniques",
         "types": [
             {"name": "Flap", "badge": "No 15 blade", "hemodynamics": "Anterior release | Sulcular | Distal release",
              "summary": "Distal incision over the external oblique ridge, never lingual; avoid very high extension (p330-p331)."},
@@ -853,7 +853,7 @@ EXO_PRESETS.update({
         ],
     },
     "exo_ch20_germectomy_coronectomy_complications": {
-        "title": "Germectomy, Coronectomy and Complications Explorer",
+        "title": "Germectomy, Coronectomy and Complications",
         "types": [
             {"name": "Germectomy", "badge": "9-16 years", "hemodynamics": "Under one-third root | S-shaped incision",
              "summary": "Bowdler Henry lateral trephination of the wisdom tooth crypt with a round bur (p337-p338)."},
@@ -998,7 +998,7 @@ EXO_FLASHCARDS.update({
 
 EXO_PRESETS.update({
     "exo_ch21_surgical_endodontics_indications_contraindications": {
-        "title": "Surgical Endodontics Explorer",
+        "title": "Surgical Endodontics",
         "types": [
             {"name": "Definition and objective", "badge": "Apical seal", "hemodynamics": "Pathologic tissue removal | Retain the tooth",
              "summary": "Removal of pathologic tissues other than the canal contents to retain a tooth; objective is a proper seal between periodontium and root canal foramina (p343)."},
@@ -1011,7 +1011,7 @@ EXO_PRESETS.update({
         ],
     },
     "exo_ch21_apicoectomy_technique_retrograde_filling": {
-        "title": "Apicoectomy Explorer",
+        "title": "Apicoectomy",
         "types": [
             {"name": "Flaps", "badge": "Semilunar, submarginal", "hemodynamics": "Ochsenbein-Luebke | Envelope",
              "summary": "Envelope flap extended one tooth on either side; Ochsenbein-Luebke scalloped submarginal incision for esthetic margins (p345)."},

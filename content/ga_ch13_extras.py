@@ -120,7 +120,7 @@ _add("ga_ch13_machine", _svg_machine(), [
     ("Most dangerous machine hazard", "Delivery of a hypoxic gas mixture"),
     ("Continuous flow machine example", "Boyle"),
     ("Sets liquid agent concentration", "Vaporizer"),
-], "Machine Explorer", [
+], "Machine", [
     ("Flow meter", "Gas", "Sets flow", "Gas specific (p235)."),
     ("Vaporizer", "Liquid agent", "Sets concentration", "Agent specific (p235)."),
     ("Oxygen flush", "Safety", "High flow oxygen", "For leak or emergency (p235)."),
@@ -129,7 +129,7 @@ _add("ga_ch13_breathing_system", _svg_circle(), [
     ("Reservoir bag capacity", "1.5 to 2 L"),
     ("Coaxial system", "Bain"),
     ("System removing CO2", "Closed circle absorber"),
-], "Circuit Explorer", [
+], "Circuit", [
     ("Magill", "Single tube", "Valve dependent", "p237."),
     ("Bain", "Coaxial", "Partial rebreathing", "p237."),
     ("Closed", "Two tubes", "CO2 absorbed", "Economical, little pollution (p237)."),
@@ -138,7 +138,7 @@ _add("ga_ch13_mask_laryngoscope", _svg_blades(), [
     ("Most popular blade", "Curved MacIntosh"),
     ("Intubation position", "Sniffing the morning air"),
     ("Handle batteries", "Two of 1.5 volt"),
-], "Blade Explorer", [
+], "Blade", [
     ("Curved", "Indirect lift", "Tip at tongue base", "Adults mostly (p238)."),
     ("Straight", "Direct lift", "Tip behind epiglottis", "Neonates, small children (p238-p239)."),
     ("Nasal mask", "Nose only", "Small", "Conservative dentistry (p237)."),
@@ -147,7 +147,7 @@ _add("ga_ch13_endotracheal_tube", _svg_ett(), [
     ("Tube for cleft palate surgery", "Oxford (L shaped)"),
     ("S shaped nasal tube", "Tehran"),
     ("Nonkinkable tube", "Armoured (flexometallic)"),
-], "Tube Explorer", [
+], "Tubes", [
     ("RAE", "Precurved", "Circuit led away", "Oral south pole, nasal north pole (p241)."),
     ("Armoured", "Spiral reinforced", "Nonkinkable", "Stylet for oral route (p241)."),
     ("Laser resistant", "Special", "Laser surgery", "p241."),
@@ -156,7 +156,7 @@ _add("ga_ch13_airways", _svg_airways(), [
     ("Oral airway sizes", "1 to 4"),
     ("Nasal airway adult male", "7.0 or 7.5"),
     ("Nasal airway contraindication", "Skull base fracture or coagulopathy"),
-], "Airway Explorer", [
+], "Airway", [
     ("Oral", "Reflexes depressed", "Flange, bite portion", "No cervical movement (p241)."),
     ("Nasal", "Better tolerated", "Flange on tube", "Useful with loose teeth or trismus (p242)."),
     ("Wrong size", "Hazard", "Obstruction", "Too small or too large (p241)."),
@@ -165,7 +165,7 @@ _add("ga_ch13_lma_accessories", _svg_lma(), [
     ("LMA disadvantage", "Does not prevent aspiration"),
     ("Magill forceps shape", "L shaped with no catch"),
     ("Parts of resuscitation bag", "Self inflating bag, nonrebreathing valve, mask"),
-], "Accessory Explorer", [
+], "Accessories", [
     ("LMA", "Supraglottic", "Low pressure seal", "Sizes 1 to 5 (p243)."),
     ("Mouth prop", "Between molars", "Stops tube biting", "p243."),
     ("Resuscitation bag", "Self inflating", "Room air ventilation", "p244."),
@@ -174,7 +174,7 @@ _add("ga_ch13_monitoring", _svg_monitor(), [
     ("Detects esophageal intubation", "Capnometer"),
     ("Pulse oximeter sites", "Finger, toe, ear lobe"),
     ("ECG leads range", "3 to 12"),
-], "Monitor Explorer", [
+], "Monitors", [
     ("Cardioscope", "Electrical", "Rhythm and ST", "Warns of arrest (p244-p245)."),
     ("Pulse oximeter", "Saturation", "Heart rate too", "p245."),
     ("Capnograph", "CO2", "Waveform", "Disconnection and misplacement (p245-p246)."),
@@ -183,7 +183,7 @@ _add("ga_ch13_oxygen_delivery", _svg_oxygen(), [
     ("Maximum with poly mask", "35%"),
     ("Venti mask principle", "Venturi"),
     ("Oxygen cylinder colour", "Black with white shoulder"),
-], "Device Explorer", [
+], "Devices", [
     ("Nasal prongs", "Low flow", "24 to 28%", "p247."),
     ("Venti mask", "Fixed concentration", "Entrains air", "p247."),
     ("Reservoir mask", "High flow", "Up to 90% with valves", "p247."),
@@ -196,7 +196,7 @@ _add("ga_ch13_iv_equipment", _flow("Setting up an infusion (OMS Reference p247-p
     ("Drops per mL ordinary set", "15"),
     ("Crystalloid examples", "5% dextrose, normal saline, Ringer lactate"),
     ("Colloid examples", "Haemaccel, hetastarch"),
-], "Infusion Explorer", [
+], "Infusion", [
     ("Cannula", "Plastic", "Stays in vein", "Less counter puncture (p247)."),
     ("Scalp needle", "Steel", "Flange and tube", "p247."),
     ("Colloid", "Volume", "Blood loss", "When blood unavailable (p248)."),
@@ -210,7 +210,7 @@ _add("ga_ch13_video_laryngoscopes", _flow("Newer airway devices (OMS Reference p
     ("First commercial video laryngoscope", "Glide Scope"),
     ("Disposable optical laryngoscope", "Airtraq"),
     ("Sensor in video laryngoscopes", "CMOS active pixel sensor"),
-], "Scope Explorer", [
+], "Scope", [
     ("Flexible", "Awake", "Difficult airway", "p249."),
     ("Video", "Screen", "Glottic view", "p249."),
     ("Optical", "Disposable", "Airtraq", "p249."),

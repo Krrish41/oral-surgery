@@ -178,7 +178,7 @@ _SCHEMATICS = {
 </svg>
 <svg viewBox="0 0 560 180" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:520px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
   <rect x="0" y="0" width="560" height="180" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-  <text x="155" y="20" font-size="11" fill="#0b3a5b" font-weight="bold">Three-Positional (Indirect) IANB — One Needle Prick</text>
+  <text x="155" y="20" font-size="11" fill="#0b3a5b" font-weight="bold">Three-Positional (Indirect) IANB: One Needle Prick</text>
   <!-- Box 1 -->
   <rect x="20" y="42" width="160" height="110" fill="#e0f2fe" stroke="#0284c7" rx="5"/>
   <text x="32" y="62" font-size="10" fill="#0369a1" font-weight="bold">1st Position</text>
@@ -304,7 +304,6 @@ def generate_svg_schematic(ch_id, title=""):
     return _SCHEMATICS.get(ch_id, "")
 
 
-LAYMAN_ANALOGIES = {}
 
 FLASHCARDS = {
     "la_ch09_definitions_classification_mechanism": [
@@ -356,7 +355,7 @@ FLASHCARDS = {
         },
         {
             "q": "Why is lignocaine the agent of choice in plasma cholinesterase deficiency?",
-            "a": "It is metabolized in the liver by microsomal fixed function oxidases — NOT affected by plasma cholinesterase (OMS Reference [p184])."
+            "a": "It is metabolized in the liver by microsomal fixed function oxidases, NOT affected by plasma cholinesterase (OMS Reference [p184])."
         },
         {
             "q": "How many mg of lignocaine are in one 2 mL cartridge of 2% solution?",
@@ -364,7 +363,7 @@ FLASHCARDS = {
         },
         {
             "q": "What is the most common cause of death from local anesthetic overdose?",
-            "a": "Respiratory arrest (apnea) — usually precedes cardiac arrest (OMS Reference [p186])."
+            "a": "Respiratory arrest (apnea), usually precedes cardiac arrest (OMS Reference [p186])."
         },
         {
             "q": "Why does a plain LA solution cause less burning and faster onset than one with epinephrine?",

@@ -133,7 +133,7 @@ _add("ga_ch12_preparation_consent", _svg_skin_test(), [
     ("Positive skin test", "Wheal above 1 cm with erythema"),
     ("First test dilution", "1:100 additive free solution"),
     ("Consent for a minor", "Parent or guardian"),
-], "Preparation Explorer", [
+], "Preparation", [
     ("Counselling", "Psychological", "Risks, benefits, alternatives", "Often as effective as drugs (p226)."),
     ("Skin test", "Allergy screen", "1:100, 1:10, undiluted", "At least 2 to 3 hours before (p226)."),
     ("Consent", "Legal", "Written, informed, valid", "Special consent for tracheostomy (p227)."),
@@ -142,7 +142,7 @@ _add("ga_ch12_premed_goals", _svg_ten_a(), [
     ("Define premedication", "Preliminary medication given before surgery with specific goals"),
     ("Number of objectives", "10 A's"),
     ("Amnesia type", "Anterograde"),
-], "Objective Explorer", [
+], "Objectives", [
     ("Anxiolysis", "Calm", "Relief of apprehension", "First of the 10 A's (p227)."),
     ("Antisialagogue", "Dry", "Saliva and bronchial secretion", "p227."),
     ("Antacid", "Stomach", "Acidity and volume", "p227."),
@@ -151,7 +151,7 @@ _add("ga_ch12_routes", _svg_routes(), [
     ("Commonest route", "Oral"),
     ("Routes avoiding first pass", "Sublingual and intranasal"),
     ("Drugs given rectally", "Midazolam, ketamine"),
-], "Route Explorer", [
+], "Routes", [
     ("Oral", "Enteral", "Slow, erratic", "Cheapest and safest (p227)."),
     ("Intranasal", "Mucosal", "Rapid", "Midazolam, ketamine, fentanyl (p228)."),
     ("Intramuscular", "Injection", "Rapid and reliable", "Needle phobia (p228)."),
@@ -160,7 +160,7 @@ _add("ga_ch12_benzodiazepines", _svg_bzd(), [
     ("Midazolam IV dose", "0.03 to 0.05 mg/kg"),
     ("Flumazenil dose", "0.1 to 0.5 mg"),
     ("Barbiturates avoided in", "Porphyria"),
-], "Sedative Explorer", [
+], "Sedatives", [
     ("Midazolam", "Short acting", "Water soluble", "IM 0.07 to 0.15 mg/kg (p228)."),
     ("Diazepam", "Long acting", "Organic solvent", "Oral 0.2 to 0.5 mg/kg (p229)."),
     ("Barbiturate", "No analgesia", "Antianalgesic in pain", "Largely replaced (p229)."),
@@ -169,7 +169,7 @@ _add("ga_ch12_other_sedatives", _svg_ketamine(), [
     ("Ketamine IM dose", "4 to 5 mg/kg"),
     ("Droperidol dose", "2.5 to 7.5 mg IV or IM"),
     ("Lytic cocktail", "Pethidine 50, promethazine 25, chlorpromazine 10 mg"),
-], "Agent Explorer", [
+], "Agents", [
     ("Ketamine", "Analgesic", "Raises HR and BP", "Popular in children (p229)."),
     ("Promethazine", "Phenothiazine", "Antisialagogue, antiemetic", "10 to 25 mg (p229)."),
     ("Diphenhydramine", "Antihistamine", "Sedative", "Known allergies, shivering (p229)."),
@@ -178,7 +178,7 @@ _add("ga_ch12_opioids", _svg_opioid(), [
     ("Fentanyl potency", "50 to 125 times morphine"),
     ("Opioid antagonist", "Naloxone"),
     ("Biliary effect", "Sphincter of Oddi spasm"),
-], "Opioid Explorer", [
+], "Opioids", [
     ("Morphine", "IM", "Onset 15-30 min", "Analgesia 4 hours (p230)."),
     ("Fentanyl", "Potent", "Onset 30-60 s", "Rigidity and apnea in overdose (p230)."),
     ("Pethidine", "50-100 mg", "Raises heart rate", "Lasts 2 to 4 hours (p230)."),
@@ -187,7 +187,7 @@ _add("ga_ch12_anticholinergics", _svg_anticholinergic(), [
     ("Does not cross blood brain barrier", "Glycopyrrolate"),
     ("Best amnesic", "Scopolamine"),
     ("Time to dry secretions", "20 to 30 minutes"),
-], "Anticholinergic Explorer", [
+], "Anticholinergics", [
     ("Atropine", "Heart rate", "Most effective", "Preferred in children (p230-p231)."),
     ("Glycopyrrolate", "Drying", "Long acting", "Preferred in elderly and heart disease (p230-p231)."),
     ("Scopolamine", "Central", "Amnesia", "Not freely available (p230)."),
@@ -196,7 +196,7 @@ _add("ga_ch12_aspiration_antiemetics", _svg_aspiration(), [
     ("Target gastric pH", "Above 2.5"),
     ("Metoclopramide class", "Dopamine antagonist"),
     ("Commonest antiemetic", "Prochlorperazine"),
-], "Prophylaxis Explorer", [
+], "Prophylaxis", [
     ("H2 blocker", "pH", "No effect on volume", "Start the night before (p231)."),
     ("Metoclopramide", "Emptying", "Raises sphincter tone", "10 mg orally (p231)."),
     ("Ondansetron", "5-HT blocker", "4 to 8 mg", "Lasts 4 to 8 hours (p232)."),
@@ -205,7 +205,7 @@ _add("ga_ch12_protocols_fasting", _svg_fasting(), [
     ("Clear fluid fasting", "2 hours"),
     ("Heavy meal fasting", "8 hours"),
     ("Children's oral or nasal midazolam", "0.6 mg/kg"),
-], "Protocol Explorer", [
+], "Protocol", [
     ("Day surgery", "Simple", "Anticholinergic plus diazepam", "0.25 mg/kg the night before (p232)."),
     ("Maxillofacial", "Major", "Pethidine and promethazine", "50 mg and 25 mg (p232)."),
     ("Children", "Vagal", "Anticholinergic mandatory", "Sedate first, then inject (p232)."),
@@ -214,7 +214,7 @@ _add("ga_ch12_concurrent_drugs", _svg_drug_timeline(), [
     ("Lithium omitted", "48 to 72 hours before"),
     ("Levodopa omitted", "24 hours before"),
     ("Antihypertensive stopped", "MAO inhibitor"),
-], "Drug Therapy Explorer", [
+], "Drug Therapy", [
     ("Continue", "Cardiac", "Antihypertensives, angina drugs", "Sip of water (p232)."),
     ("Stop", "Psychiatric", "Lithium, MAOI", "With the psychiatrist (p233)."),
     ("Modify", "Endocrine", "Insulin, steroids", "Sliding scale and cover (p233)."),
@@ -227,7 +227,7 @@ _add("ga_ch12_other_instructions", _flow("Before going to theatre (OMS Reference
     ("Estrogen pill", "Stop 4 weeks before major elective surgery"),
     ("Ideal smoking cessation", "4 to 6 weeks"),
     ("Aid kept in place", "Hearing aid"),
-], "Instruction Explorer", [
+], "Instructions", [
     ("Dentures", "Remove", "Airway obstruction", "p234."),
     ("Artificial limb", "Remove", "Electrical burns", "p234."),
     ("Nail varnish", "Avoid", "Hides cyanosis", "p234."),

@@ -156,7 +156,7 @@ TRAUMA_FLASHCARDS.update({
 
 TRAUMA_PRESETS.update({
     "trauma_ch29_general_care_principles_abc": {
-        "title": "General Care and Priorities Explorer",
+        "title": "General Care and Priorities",
         "types": [
             {"name": "Principles", "badge": "Three", "hemodynamics": "Life | Function | Appearance",
              "summary": "Preservation of life, maintenance of function, restoration of esthetics; assess promptly, treat life threats first, involve specialities (p505)."},
@@ -169,7 +169,7 @@ TRAUMA_PRESETS.update({
         ],
     },
     "trauma_ch29_airway_maintenance_tracheostomy": {
-        "title": "Airway Maintenance Explorer",
+        "title": "Airway Maintenance",
         "types": [
             {"name": "Causes of obstruction", "badge": "Three", "hemodynamics": "Inhalation | Tongue | Soft palate",
              "summary": "Inhaled debris, tongue fall after bilateral parasymphysis fracture, soft palate against oropharynx after maxillary retroposition (p506)."},
@@ -182,7 +182,7 @@ TRAUMA_PRESETS.update({
         ],
     },
     "trauma_ch29_soft_tissue_injuries_wound_management": {
-        "title": "Soft Tissue Injury Explorer",
+        "title": "Soft Tissue Injuries",
         "types": [
             {"name": "Wound cleansing", "badge": "Prerequisite", "hemodynamics": "Betadine | Saline | No eyebrow shaving",
              "summary": "Betadine gauze, warm saline, dilute cetavlon or peroxide, foreign body removal, saline irrigation, conservative debridement (p509)."},
@@ -396,7 +396,7 @@ TRAUMA_FLASHCARDS.update({
 
 TRAUMA_PRESETS.update({
     "trauma_ch30_etiology_preliminary_examination_history": {
-        "title": "Etiology and History Explorer",
+        "title": "Etiology and History",
         "types": [
             {"name": "Facial thirds", "badge": "Three", "hemodynamics": "Frontal | Middle | Mandible",
              "summary": "Upper third frontal bone, middle third to the upper teeth or alveolus, lower third mandible (p513)."},
@@ -409,7 +409,7 @@ TRAUMA_PRESETS.update({
         ],
     },
     "trauma_ch30_clinical_examination_radiology": {
-        "title": "Clinical Examination Explorer",
+        "title": "Clinical Examination",
         "types": [
             {"name": "Extraoral inspection and palpation", "badge": "Sequential", "hemodynamics": "Battle's sign | Step deformity",
              "summary": "Edema, ecchymosis, CSF or blood, cranial nerves II to VII, bilateral palpation from the back of the head to the zygomatic arch (p515)."},
@@ -422,7 +422,7 @@ TRAUMA_PRESETS.update({
         ],
     },
     "trauma_ch30_fracture_signs_principles_of_treatment": {
-        "title": "Fracture Principles Explorer",
+        "title": "Fracture Principles",
         "types": [
             {"name": "Signs", "badge": "Classical", "hemodynamics": "Pain | Mobility | Crepitus",
              "summary": "History, pain, abnormal mobility, bleeding, crepitus, deformity, ecchymosis, loss of function, X-ray (p517-p518)."},
@@ -435,7 +435,7 @@ TRAUMA_PRESETS.update({
         ],
     },
     "trauma_ch30_dental_wiring_arch_bars": {
-        "title": "Wiring and Arch Bar Explorer",
+        "title": "Wiring and Arch Bar",
         "types": [
             {"name": "Essig and Gilmer", "badge": "Wiring", "hemodynamics": "40 cm | 20 cm",
              "summary": "Essig: base wires three teeth from the fracture; Gilmer: direct IMF around single teeth (p521-p522)."},
@@ -448,7 +448,7 @@ TRAUMA_PRESETS.update({
         ],
     },
     "trauma_ch30_splints_peralveolar_circumferential_wiring": {
-        "title": "Splint Explorer",
+        "title": "Splints",
         "types": [
             {"name": "Indications", "badge": "Custom splint", "hemodynamics": "Edentulous | Mixed dentition",
              "summary": "Inadequate wiring, horizontal splinting, edentulous jaws, children, pregnant or mentally challenged patients (p525)."},
@@ -461,7 +461,7 @@ TRAUMA_PRESETS.update({
         ],
     },
     "trauma_ch30_methods_of_fixation_external_internal_suspension": {
-        "title": "Fixation Methods Explorer",
+        "title": "Fixation Methods",
         "types": [
             {"name": "No fixation and intraoral", "badge": "Simple", "hemodynamics": "Green stick | Dentoalveolar",
              "summary": "No fixation for minimal displacement; intraoral fixation for dentoalveolar, unilateral maxilla and body fractures (p528-p529)."},
@@ -474,7 +474,7 @@ TRAUMA_PRESETS.update({
         ],
     },
     "trauma_ch30_bone_plate_osteosynthesis_miniplates": {
-        "title": "Osteosynthesis Explorer",
+        "title": "Osteosynthesis",
         "types": [
             {"name": "Indications and precautions", "badge": "Rigid fixation", "hemodynamics": "No IMF | Two screws per side",
              "summary": "Where IMF is contraindicated or early function is needed; same metal, perpendicular drill, asepsis (p536)."},
@@ -689,7 +689,7 @@ TRAUMA_FLASHCARDS.update({
 
 TRAUMA_PRESETS.update({
     "trauma_ch31_midface_applied_surgical_anatomy": {
-        "title": "Midface Anatomy Explorer",
+        "title": "Midface Anatomy",
         "types": [
             {"name": "Boundaries and bones", "badge": "10 bones", "hemodynamics": "Eight paired | Two unpaired",
              "summary": "Bounded by the zygomaticofrontal sutures above, the occlusal plane below and the sphenoethmoidal junction behind (p542)."},
@@ -702,7 +702,7 @@ TRAUMA_PRESETS.update({
         ],
     },
     "trauma_ch31_classification_of_midface_fractures": {
-        "title": "Midface Classification Explorer",
+        "title": "Midface Classification",
         "types": [
             {"name": "LeFort and Erich", "badge": "1901, 1942", "hemodynamics": "I II III | Horizontal Pyramidal Transverse",
              "summary": "Cadaver-based three groups; Erich by direction, zygomatic relation and level (p547)."},
@@ -715,7 +715,7 @@ TRAUMA_PRESETS.update({
         ],
     },
     "trauma_ch31_lefort_fractures_signs": {
-        "title": "LeFort Fracture Explorer",
+        "title": "LeFort Fractures",
         "types": [
             {"name": "LeFort I", "badge": "Floating", "hemodynamics": "Mobile tooth segment | Cracked cup",
              "summary": "Dentoalveolar segment fractured above the apices; slight edema, vestibular ecchymosis, open bite (p548)."},
@@ -728,7 +728,7 @@ TRAUMA_PRESETS.update({
         ],
     },
     "trauma_ch31_zygomatic_complex_fractures": {
-        "title": "Zygomatic Complex Explorer",
+        "title": "Zygomatic Complex",
         "types": [
             {"name": "Anatomy and axes", "badge": "Tetrapod", "hemodynamics": "Four sutures | Two axes",
              "summary": "Four-pointed star articulating with frontal, sphenoid, maxillary and temporal bones; Rowe's vertical and longitudinal axes (p551-p552)."},
@@ -741,7 +741,7 @@ TRAUMA_PRESETS.update({
         ],
     },
     "trauma_ch31_diplopia_forced_duction_hess": {
-        "title": "Diplopia Explorer",
+        "title": "Diplopia",
         "types": [
             {"name": "Types", "badge": "Mono, binocular", "hemodynamics": "10-40% binocular",
              "summary": "Monocular: detached lens or globe injury; binocular: muscle, fat, orbital shape or nerve causes (p556)."},
@@ -754,7 +754,7 @@ TRAUMA_PRESETS.update({
         ],
     },
     "trauma_ch31_enophthalmos_blindness_retrobulbar_hemorrhage": {
-        "title": "Enophthalmos and Blindness Explorer",
+        "title": "Enophthalmos and Blindness",
         "types": [
             {"name": "Enophthalmos causes", "badge": "Five", "hemodynamics": "Volume | Ligament | Fibrosis",
              "summary": "Loss of orbital contents, enlarged bony orbit, lost ligament support, fibrosis and fat atrophy (p558)."},
@@ -937,7 +937,7 @@ TRAUMA_FLASHCARDS.update({
 
 TRAUMA_PRESETS.update({
     "trauma_ch32_principles_methods_of_reduction_midface": {
-        "title": "Midface Reduction Explorer",
+        "title": "Midface Reduction",
         "types": [
             {"name": "Principles", "badge": "Reduce, fix", "hemodynamics": "Occlusion | 6-8 weeks | IMF 3-4",
              "summary": "Reduce and fix to each other and the skull, restoring occlusion and buttresses (p561)."},
@@ -950,7 +950,7 @@ TRAUMA_PRESETS.update({
         ],
     },
     "trauma_ch32_conservative_open_treatment_midface": {
-        "title": "Midface Treatment Explorer",
+        "title": "Midface Treatment",
         "types": [
             {"name": "Conservative", "badge": "Selected", "hemodynamics": "Healing | Mono-maxillary | IMF",
              "summary": "Supervised healing, monomaxillary fixation 6 weeks, IMF 3-4 weeks, wire suspension (p562)."},
@@ -963,7 +963,7 @@ TRAUMA_PRESETS.update({
         ],
     },
     "trauma_ch32_blowout_orbital_floor_fracture": {
-        "title": "Blow-out Fracture Explorer",
+        "title": "Blow-out Fractures",
         "types": [
             {"name": "Mechanism", "badge": "Hydraulic", "hemodynamics": "Cricket ball | Intact rim",
              "summary": "Object larger than the globe; orbital pressure rise breaks the floor (p564)."},
@@ -976,7 +976,7 @@ TRAUMA_PRESETS.update({
         ],
     },
     "trauma_ch32_zygomatic_fracture_treatment_approaches": {
-        "title": "Zygomatic Treatment Explorer",
+        "title": "Zygomatic Treatment",
         "types": [
             {"name": "Timing and stability", "badge": "Early", "hemodynamics": "3-5 days | 2 weeks",
              "summary": "Stable fractures need elevation only; unstable need wires or plates (p564)."},
@@ -989,7 +989,7 @@ TRAUMA_PRESETS.update({
         ],
     },
     "trauma_ch32_nasal_bone_fractures_treatment": {
-        "title": "Nasal Fracture Explorer",
+        "title": "Nasal Fractures",
         "types": [
             {"name": "Types", "badge": "Anterior, lateral", "hemodynamics": "Smash | Open book",
              "summary": "Anterior smash fractures with telecanthus; lateral open book fracture (p574-p575)."},
@@ -1146,7 +1146,7 @@ TRAUMA_FLASHCARDS.update({
 
 TRAUMA_PRESETS.update({
     "trauma_ch33_applied_anatomy_mandible": {
-        "title": "Mandibular Anatomy Explorer",
+        "title": "Mandibular Anatomy",
         "types": [
             {"name": "Structure", "badge": "Archery bow", "hemodynamics": "110-140 degrees | 44.6-74.4 kg/m",
              "summary": "Horseshoe body, cortical plates and spongiosa trajectories; strongest at the center (p578)."},
@@ -1159,7 +1159,7 @@ TRAUMA_PRESETS.update({
         ],
     },
     "trauma_ch33_muscle_action_displacement_mandibular_fractures": {
-        "title": "Muscle Displacement Explorer",
+        "title": "Muscle Displacement",
         "types": [
             {"name": "Muscle action", "badge": "Centripetal", "hemodynamics": "Mylohyoid | Geniohyoid | Genioglossus | Digastric",
              "summary": "Fragments collapse posteriorly or medially; lateral pterygoid moves the condylar head (p580)."},
@@ -1172,7 +1172,7 @@ TRAUMA_PRESETS.update({
         ],
     },
     "trauma_ch33_incidence_etiology_kruger_anatomical_classification": {
-        "title": "Mandibular Fracture Classification Explorer",
+        "title": "Mandibular Fracture Classification",
         "types": [
             {"name": "Incidence", "badge": "6:2:1", "hemodynamics": "70% | 3:1 | 20-30 years",
              "summary": "Mandibular fractures about two-thirds of facial fractures (p581)."},
@@ -1185,7 +1185,7 @@ TRAUMA_PRESETS.update({
         ],
     },
     "trauma_ch33_favorability_kazanjian_ao_classification": {
-        "title": "Favorability and AO Explorer",
+        "title": "Favorability and AO",
         "types": [
             {"name": "Horizontal", "badge": "Lateral view", "hemodynamics": "Favorable | Unfavorable",
              "summary": "Downward and forward is favorable; downward and backward is unfavorable (p583-p584)."},
@@ -1454,7 +1454,7 @@ TRAUMA_FLASHCARDS.update({
 
 TRAUMA_PRESETS.update({
     "trauma_ch34_mandibular_fractures_in_children": {
-        "title": "Child Mandibular Fracture Explorer",
+        "title": "Child Mandibular Fractures",
         "types": [
             {"name": "Why fewer", "badge": "Under 2%", "hemodynamics": "Soft bone | Taut periosteum",
              "summary": "Sheltered, small facial mass, pliable bone (p586)."},
@@ -1467,7 +1467,7 @@ TRAUMA_PRESETS.update({
         ],
     },
     "trauma_ch34_closed_reduction_and_open_reduction_indications": {
-        "title": "Closed and Open Reduction Explorer",
+        "title": "Closed and Open Reduction",
         "types": [
             {"name": "Closed", "badge": "6 weeks", "hemodynamics": "Arch bars | IMF | Gunning",
              "summary": "Simple, low cost, noninvasive (p586-p587)."},
@@ -1480,7 +1480,7 @@ TRAUMA_PRESETS.update({
         ],
     },
     "trauma_ch34_surgical_approaches_to_the_mandible": {
-        "title": "Mandibular Approaches Explorer",
+        "title": "Mandibular Approaches",
         "types": [
             {"name": "Anterior vestibular", "badge": "Degloving", "hemodynamics": "Symphysis | Mentalis | Mental nerves",
              "summary": "Curvilinear vestibular incision with a mentalis cuff (p588-p590)."},
@@ -1493,7 +1493,7 @@ TRAUMA_PRESETS.update({
         ],
     },
     "trauma_ch34_transosseous_wiring_upper_and_lower_border": {
-        "title": "Transosseous Wiring Explorer",
+        "title": "Transosseous Wiring",
         "types": [
             {"name": "Principle", "badge": "26-G", "hemodynamics": "Holes | Twist | Tuck",
              "summary": "Wire across the fracture, reduced with teeth in occlusion (p591)."},
@@ -1506,7 +1506,7 @@ TRAUMA_PRESETS.update({
         ],
     },
     "trauma_ch34_teeth_in_the_line_of_fracture": {
-        "title": "Tooth in the Fracture Line Explorer",
+        "title": "Tooth in the Fracture Line",
         "types": [
             {"name": "Old concept", "badge": "Extract", "hemodynamics": "Preantibiotic",
              "summary": "All teeth in the line were removed (p595)."},
@@ -1519,7 +1519,7 @@ TRAUMA_PRESETS.update({
         ],
     },
     "trauma_ch34_bone_plating_miniplate_osteosynthesis": {
-        "title": "Miniplate Explorer",
+        "title": "Miniplates",
         "types": [
             {"name": "Advantages", "badge": "Rigid", "hemodynamics": "No IMF | Early work",
              "summary": "Soft diet, oral hygiene, airway maintained (p595-p596)."},
@@ -1532,7 +1532,7 @@ TRAUMA_PRESETS.update({
         ],
     },
     "trauma_ch34_compression_and_reconstruction_plates": {
-        "title": "Compression and Reconstruction Plate Explorer",
+        "title": "Compression and Reconstruction Plates",
         "types": [
             {"name": "Problem", "badge": "Lower border", "hemodynamics": "Upper border opens",
              "summary": "Plate on the convex surface distorts occlusion (p600-p601)."},
@@ -1545,7 +1545,7 @@ TRAUMA_PRESETS.update({
         ],
     },
     "trauma_ch34_multiple_facial_fractures_and_edentulous_mandible": {
-        "title": "Edentulous Fracture Explorer",
+        "title": "Edentulous Fractures",
         "types": [
             {"name": "Sequence", "badge": "Bottom up", "hemodynamics": "Inside out | Mandible first",
              "summary": "Mandible restores facial height and arch continuity (p602)."},
@@ -1558,7 +1558,7 @@ TRAUMA_PRESETS.update({
         ],
     },
     "trauma_ch34_complications_of_mandibular_fracture_management": {
-        "title": "Mandibular Fracture Complications Explorer",
+        "title": "Mandibular Fracture Complications",
         "types": [
             {"name": "Early", "badge": "Five", "hemodynamics": "Infection | IAN | Foreign body",
              "summary": "Lower lip anesthesia is commonest (p605)."},
@@ -1759,7 +1759,7 @@ TRAUMA_FLASHCARDS.update({
 
 TRAUMA_PRESETS.update({
     "trauma_ch35_incidence_and_classification_of_condylar_fractures": {
-        "title": "Condylar Fracture Classification Explorer",
+        "title": "Condylar Fracture Classification",
         "types": [
             {"name": "Incidence", "badge": "5-8%", "hemodynamics": "Direct | Indirect",
              "summary": "Condylar fractures among all mandibular fractures (p606)."},
@@ -1772,7 +1772,7 @@ TRAUMA_PRESETS.update({
         ],
     },
     "trauma_ch35_lindhal_thoma_spiessel_classifications": {
-        "title": "Lindhal, Thoma and Spiessel Explorer",
+        "title": "Lindhal, Thoma and Spiessel",
         "types": [
             {"name": "Lindhal", "badge": "1977", "hemodynamics": "Level | Fragment | Head-fossa",
              "summary": "Two-plane radiographs (p607-p608)."},
@@ -1785,7 +1785,7 @@ TRAUMA_PRESETS.update({
         ],
     },
     "trauma_ch35_etiology_and_mechanism_of_condylar_fractures": {
-        "title": "Condylar Fracture Mechanism Explorer",
+        "title": "Condylar Fracture Mechanisms",
         "types": [
             {"name": "Causes", "badge": "Two groups", "hemodynamics": "Intentional | Unintentional",
              "summary": "Violence versus vehicles, falls, sports, industry (p609)."},
@@ -1798,7 +1798,7 @@ TRAUMA_PRESETS.update({
         ],
     },
     "trauma_ch35_diagnostic_findings_of_condylar_fractures": {
-        "title": "Condylar Fracture Signs Explorer",
+        "title": "Condylar Fracture Signs",
         "types": [
             {"name": "Unilateral", "badge": "Deviation", "hemodynamics": "Involved side | Open bite opposite",
              "summary": "Ipsilateral shift, possible cross bite (p611)."},
@@ -1811,7 +1811,7 @@ TRAUMA_PRESETS.update({
         ],
     },
     "trauma_ch35_nonsurgical_management_of_condylar_fractures": {
-        "title": "Condylar Nonsurgical Management Explorer",
+        "title": "Condylar Nonsurgical Management",
         "types": [
             {"name": "Minimal displacement", "badge": "10-15 days", "hemodynamics": "Soft diet | Restrict",
              "summary": "No active treatment; then active movement (p612)."},
@@ -1824,7 +1824,7 @@ TRAUMA_PRESETS.update({
         ],
     },
     "trauma_ch35_surgical_correction_of_condylar_fractures": {
-        "title": "Condylar Open Reduction Explorer",
+        "title": "Condylar Open Reduction",
         "types": [
             {"name": "Absolute", "badge": "Three", "hemodynamics": "Auditory canal | Anterior | LeFort III",
              "summary": "Fracture dislocations, anterior dislocation, bilateral with LeFort III (p612)."},
@@ -1837,7 +1837,7 @@ TRAUMA_PRESETS.update({
         ],
     },
     "trauma_ch35_malunion_dysarthrosis_meta_arthrosis_pseudoarthrosis": {
-        "title": "Condylar Sequelae Explorer",
+        "title": "Condylar Sequelae",
         "types": [
             {"name": "Dysarthrosis", "badge": "Painful", "hemodynamics": "Deformed | Nonarticulating",
              "summary": "Unreduced fracture dislocation (p616)."},
