@@ -603,7 +603,7 @@ def _svg_supernumerary():
 
 def _svg_pericoronitis():
     body = _t(14, 18, "Pericoronitis around a partially erupted lower third molar", 11, "#0f172a", weight="bold")
-    body += '<rect x="30" y="120" width="300" height="60" fill="#fde68a" stroke="#b45309"/>'
+    body += '<rect data-keep="" x="30" y="120" width="300" height="60" fill="#fde68a" stroke="#b45309"/>'
     body += '<rect x="120" y="70" width="46" height="60" rx="10" fill="#fff" stroke="#475569" stroke-width="2"/>'
     body += '<g transform="translate(205,98) rotate(-25)"><rect x="-22" y="-28" width="44" height="56" rx="10" fill="#fff" stroke="#475569" stroke-width="2"/></g>'
     body += '<path d="M170,86 Q215,60 240,94 L232,112 Z" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.5"/>'
@@ -646,7 +646,7 @@ def _svg_winter_lines():
     body += '<g transform="translate(205,120) rotate(-30)"><rect x="-22" y="-30" width="44" height="60" rx="9" fill="#fde68a" stroke="#b45309" stroke-width="2"/></g>'
     body += '<rect x="30" y="140" width="320" height="50" fill="#e2e8f0" stroke="#94a3b8"/>'
     body += '<line x1="30" y1="68" x2="250" y2="68" stroke="#64748b" stroke-width="3"/>' + _t(256, 72, "White: occlusal plane", 9, "#334155")
-    body += '<line x1="96" y1="142" x2="250" y2="142" stroke="#d97706" stroke-width="3"/>' + _t(256, 146, "Amber: bone level", 9, "#b45309", weight="bold")
+    body += '<line x1="96" y1="142" x2="250" y2="142" stroke="#d97706" stroke-width="3"/>' + _t(256, 136, "Amber: bone level", 9, "#b45309", weight="bold")
     body += '<line x1="205" y1="142" x2="205" y2="108" stroke="#dc2626" stroke-width="3"/>' + _t(212, 166, "Red: perpendicular to the", 9, "#b91c1c", weight="bold") + _t(212, 178, "point of elevator application", 9, "#b91c1c")
     body += _t(400, 70, "Red line over 5 mm: difficult", 9.5, "#92400e", weight="bold")
     body += _t(400, 86, "Each extra mm: 3 times harder", 9) + _t(400, 100, "Over 9 mm: below apices of 2nd molar", 9)
@@ -659,7 +659,7 @@ def _svg_winter_lines():
 
 def _svg_flap_bone():
     body = _t(14, 18, "Flap, collar and sectioning: lower third molar", 11, "#0f172a", weight="bold")
-    body += '<rect x="30" y="40" width="330" height="120" rx="8" fill="#fef9c3" stroke="#b45309"/>'
+    body += '<rect data-keep="" x="30" y="40" width="330" height="120" rx="8" fill="#fef9c3" stroke="#b45309"/>'
     for k in range(3):
         body += f'<rect x="{50+k*34}" y="70" width="26" height="40" rx="7" fill="#fff" stroke="#475569"/>'
     body += '<rect x="160" y="66" width="34" height="46" rx="8" fill="#fde68a" stroke="#b45309" stroke-width="2"/>'

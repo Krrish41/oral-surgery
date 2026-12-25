@@ -211,7 +211,7 @@ def _svg_stages():
 
 def _svg_nerve():
     body = _title("Protecting the mental nerve (OMS Reference p1043)")
-    body += _rect(40, 60, 560, 160, _BONE, _BONE_E, 16)
+    body += _rect(40, 60, 560, 160, _BONE, _BONE_E, 16).replace("<rect ", '<rect data-keep="" ', 1)
     body += _p("M600 180 Q440 195 300 170 Q240 160 230 130 Q232 108 258 108 Q268 85 262 60", stroke="#ca8a04", width=7)
     body += _fixture(150, 62, 110, 32) + _fixture(420, 62, 80, 32)
     body += _p("M420 142 L420 180", stroke="#b91c1c", width=2, dash=True)
