@@ -311,7 +311,7 @@ def _svg_course():
     body += _p("M257 160 L215 180", stroke=_NRV, width=3) + _lab(211, 184, "n. to stapedius", "end")
     body += _p("M260 190 L215 210", stroke=_NRV, width=3) + _lab(211, 214, "chorda tympani", "end")
     body += _lead(264, 217, 275, 250) + _lab(278, 262, "stylomastoid foramen", "middle", bold=True)
-    body += _lab(340, 178, "in parotid", "middle")
+    body += _lab(324, 182, "in parotid", "end")
     body += _lab(14, 285, "At exit also: posterior auricular, posterior belly of digastric, stylohyoid.")
     return _svg(640, 296, body)
 

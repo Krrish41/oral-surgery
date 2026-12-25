@@ -9,12 +9,11 @@ from content.ga_extras import (
 
 def _svg_components():
     body = _title("Components of general anesthesia (OMS Reference p217)")
-    body += _b(230, 100, 180, 56, ["GENERAL", "ANESTHESIA", "reversible"], _SLT, 10)
     for x, y, head, sub, pal in ((20, 36, "Analgesia", "no pain", _GRN), (440, 36, "Amnesia", "no memory", _BLU),
                                  (20, 180, "Unconsciousness", "and loss of autonomic reflexes", _AMB),
                                  (440, 180, "Muscle relaxation", "skeletal muscle", _RED)):
+        body += _line(320, 128, x + 90, y + 20, arrow=False, color="#94a3b8")  # first the line, then the boxes over its ends
         body += _b(x, y, 180, 40, [head, sub], pal, 9.5)
-        body += _line(320, 128, x + 90, y + 20, arrow=False, color="#94a3b8")
     body += _b(230, 100, 180, 56, ["GENERAL", "ANESTHESIA", "reversible"], _SLT, 10)
     body += _b(110, 240, 420, 34, ["Balanced anesthesia: several drugs, each in smaller quantity"], _GRN, 10)
     return _svg(640, 288, body)

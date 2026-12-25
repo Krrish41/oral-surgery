@@ -10,7 +10,7 @@ from content.prin_extras import (
 def _svg_autoclave_cycle():
     body = _title("Autoclave cycle: three phases (OMS Reference p126-p127)")
     body += _line(60, 230, 610, 230) + _line(60, 230, 60, 36)
-    body += _t(590, 248, "time", 10) + _t(16, 34, "temp.", 10)
+    body += _t(613, 233, "time", 10) + _t(16, 34, "temp.", 10)
     body += ('<path d="M60 220 L85 180 L100 200 L125 150 L140 172 L165 115 L180 135 L215 80 '
              'L425 80 L470 150 L530 185 L600 215" fill="none" stroke="#b91c1c" stroke-width="2.5"/>')
     for x in (215, 425):
@@ -18,7 +18,7 @@ def _svg_autoclave_cycle():
     body += _b(68, 244, 140, 40, ["1 Pretreatment", "3 or more vacuum pulses"], _BLU, 9)
     body += _b(240, 244, 160, 40, ["2 Sterilizing (holding)", "121 C, 15 psi, 15 min"], _AMB, 9)
     body += _b(440, 244, 160, 40, ["3 Post-treatment", "vacuum drying"], _GRN, 9)
-    body += _t(232, 72, "plateau: starts when the whole load is at temperature", 9.5)
+    body += _t(236, 58, "plateau: starts when the", 9.5) + _t(236, 71, "whole load is at temperature", 9.5)
     return _svg(640, 296, body)
 
 

@@ -137,7 +137,7 @@ def _side(x, cx, cy, label):
     out = _p(f"M{x},96 C{x+40},100 {x+50},146 {x+76},146 C{x+104},146 {x+118},66 {x+160},70 C{x+196},74 {x+206},100 {x+212},118 L{x+212},40 L{x},40 Z", _BONE)
     out += _c(cx, cy, 22, _BONE)
     out += _p(f"M{cx-10},{cy+20} L{cx-2},{cy+78} L{cx+28},{cy+78} L{cx+13},{cy+19} Z", _BONE)
-    out += _lab(x + 106, 222, label, "middle", bold=True)
+    out += _lab(x + 106, 243, label, "middle", bold=True)
     return out
 
 
@@ -151,8 +151,8 @@ def _svg_dislocation():
     body += _b(526, 70, 104, 40, ["1 Down", "thumbs on molars"], _RED, 9)
     body += _b(526, 118, 104, 40, ["2 Back", "clear eminence"], _AMB, 9)
     body += _b(526, 166, 104, 40, ["3 Up into fossa", "chin lifted"], _GRN, 9)
-    body += _lab(320, 244, "Then barrel bandage 10-14 days, semisolid diet, analgesics 3-5 days", "middle")
-    return _svg(640, 256, body, 640)
+    body += _lab(320, 261, "Then barrel bandage 10-14 days, semisolid diet, analgesics 3-5 days", "middle")
+    return _svg(640, 272, body, 640)
 
 
 def _emin(x, title, note):

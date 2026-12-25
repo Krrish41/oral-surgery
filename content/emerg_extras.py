@@ -61,7 +61,7 @@ def _svg_carotid():
     body += _lab(314, 320, "Common carotid")
     body += _lab(314, 334, "divides at upper border of thyroid cartilage")
     body += _lab(256, 62, "Internal: no branches", "end", bold=True)
-    body += _lab(346, 46, "External carotid", bold=True)
+    body += _lab(366, 57, "External carotid", bold=True)
     for y, name in ((224, "Superior thyroid (anterior)"), (190, "Lingual (anterior)"), (158, "Facial (anterior)")):
         body += _p(f"M330 {y} L392 {y - 8}", stroke="#b91c1c", width=4)
         body += _lab(398, y - 5, name)
@@ -511,7 +511,7 @@ def _svg_pet():
     for x in (60, 530):
         body += _p(f"M{x} 135 L{x + 40} 135 L{x + 40} 205 L{x} 205 Z", "#e2e8f0", "#475569", 2)
     body += _lab(80, 224, "Detector", "middle") + _lab(550, 224, "Detector", "middle")
-    body += _lab(320, 160, "two gamma photons, 180 degrees apart", "middle")
+    body += _lab(206, 160, "two gamma photons, 180 degrees apart", "middle")
     body += _lab(14, 248, "Malignant cells use more glucose; CT fused on the same device supplies the anatomy.")
     return _svg(640, 258, body)
 

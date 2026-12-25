@@ -185,7 +185,7 @@ def _svg_margins():
     body += _mandible(40, 40)
     body += _ell(214, 134, 34, 26)
     body += _ell(214, 134, 60, 46, "none", "#0369a1", 1.8, True)
-    body += _line(214, 134, 156, 134, color="#0369a1") + _lab(178, 128, "about 2 cm", color="#0369a1", bold=True)
+    body += _line(214, 134, 156, 134, color="#0369a1") + _lab(125, 137, "about 2 cm", color="#0369a1", bold=True)
     body += _note(356, 46, ["Never curettage", "recurrence 55-100% multicystic,", "18-25% unicystic"])
     body += _note(356, 98, ["Solid or multicystic", "en bloc / marginal or segmental resection;", "periosteum too if cortex breached"])
     body += _note(356, 150, ["Keep at least 1 cm of lower border", "otherwise resect; margins uncertain:", "delay reconstruction 6 months"])

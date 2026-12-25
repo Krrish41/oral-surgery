@@ -243,7 +243,7 @@ def _svg_distraction():
     body = _title("Vertical alveolar distraction and ridge split (OMS Reference p649-p652)")
     body += _p("M20,150 L20,100 L90,100 L90,130 L190,130 L190,100 L260,100 L260,150 Z", _BONE)
     body += _p("M94,62 L186,62 L186,104 L94,104 Z", _BONE, _CUT)
-    body += _line(140, 130, 140, 108, color=_CUT)
+    body += _line(178, 130, 178, 108, color=_CUT)
     body += _p("M112,70 L112,142 M168,70 L168,142", stroke=_INK, width=3)
     body += _lab(140, 54, "transport segment")
     body += _lab(140, 120, "new bone")

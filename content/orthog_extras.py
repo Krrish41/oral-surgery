@@ -143,7 +143,8 @@ def _svg_tracing():
     body += _path("M252 140 L336 146 Q326 158 332 166 Q340 182 344 192", "#334155", 1.6)
     body += _path("M340 202 Q316 214 316 226 Q316 244 322 262 Q318 280 302 280", "#334155", 1.6)
     for name, (x, y) in pts.items():
-        body += _dot(x, y) + _t(x + 8, y - 4, name, 11, "#0f172a", weight="bold")
+        dx, dy = {"Me": (-22, 14), "B": (-16, 5)}.get(name, (8, -4))  # beside the lines, not on them
+        body += _dot(x, y) + _t(x + dx, y + dy, name, 11, "#0f172a", weight="bold")
     body += _t(356, 200, "OP", 10) + _t(206, 274, "MP", 10) + _t(234, 54, "SN plane", 10)
     body += _b(420, 56, 200, 40, ["SNA 81.5, SNB 79", "ANB 2.5 (Indian)"], _BLU, 9.5)
     body += _b(420, 106, 200, 40, ["SN/MP 31.3 degrees"], _GRN, 9.5)

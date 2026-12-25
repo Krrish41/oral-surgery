@@ -73,14 +73,14 @@ def _svg_parotid():
     body += _lab(428, 142, "stylomastoid foramen")
     body += _lab(296, 40, "temporal branch", color=_NERVE)
     body += _lab(232, 68, "zygomatic", "end", _NERVE)
-    body += _lab(186, 128, "buccal", "end", _NERVE)
-    body += _lab(218, 232, "marginal mandibular", "end", _NERVE)
+    body += _lab(203, 139, "buccal", "end", _NERVE)
+    body += _lab(218, 241, "marginal mandibular", "end", _NERVE)
     body += _lab(250, 254, "cervical branch (at apex)", "middle", _NERVE)
     body += _lab(20, 80, "Stensen duct: 4-6 cm, 1-5 mm", color=_DUCT, bold=True) + _line(150, 84, 216, 108, False)
     body += _lab(20, 94, "1.5 cm below zygomatic arch")
     body += _lab(20, 150, "opens opposite") + _lab(20, 161, "max. 2nd molar") + _line(92, 158, 126, 168, False)
-    body += _lab(146, 214, "pierces buccinator", "middle")
-    body += _lab(264, 196, "masseter", "middle")
+    body += _lab(131, 214, "pierces buccinator", "middle")
+    body += _lab(262, 166, "masseter", "middle")
     body += _lab(428, 190, "parotid (serous, 15-30 g)", bold=True) + _line(426, 188, 390, 172, False)
     body += _lab(428, 204, "80% on masseter and mandible")
     body += _lab(428, 216, "20% retromandibular")
@@ -103,7 +103,7 @@ def _svg_submandibular():
     body = _title("Submandibular and sublingual glands, seen from the lingual side (OMS Reference p759-p760)")
     # mylohyoid
     body += _p("M80,120 L360,112 L372,130 L84,140 Z", _MUS)
-    body += _lab(200, 130, "mylohyoid", "middle")
+    body += _lab(138, 132, "mylohyoid", "middle")
     # superficial part below, deep part above, wrapping the posterior border
     body += _p("M300,142 C350,132 430,130 440,170 C448,212 380,228 330,212 C296,200 280,156 300,142 Z", _GLAND, "#b45309", 1.8)
     body += _p("M352,140 C352,100 372,88 372,100 C374,116 410,104 416,134", _GLAND, "#b45309", 1.8)
@@ -308,7 +308,7 @@ def _svg_mucocele_ranula():
     body += _p("M310,190 C308,160 260,150 260,116 C262,80 358,80 360,116 C360,150 314,160 312,190 Z", "#bfdbfe", _DUCT, 2.6)
     body += '<ellipse cx="311" cy="96" rx="10" ry="7" fill="#fef08a" stroke="#854d0e" stroke-width="1.5"/>'
     body += _p("M278,200 C268,180 340,172 342,196 C338,218 284,220 278,200 Z", _GLAND, "#b45309")
-    body += _lab(326, 98, "block")
+    body += _lab(359, 98, "block")
     body += _lab(310, 236, "Retention: blocked duct,", "middle", bold=True)
     body += _lab(310, 250, "ductal epithelium lining", "middle")
     # plunging ranula, coronal floor of mouth

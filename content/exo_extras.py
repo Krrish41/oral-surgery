@@ -593,7 +593,7 @@ def _svg_supernumerary():
     body += '<circle cx="320" cy="76" r="8" fill="#fbbf24" stroke="#b45309" stroke-width="2"/>'
     body += _t(320, 100, "Mesiodens", 9.5, "#92400e", "middle", "bold") + _t(320, 112, "between / behind central incisors", 8.5, "#334155", "middle")
     body += '<circle cx="118" cy="132" r="8" fill="#bfdbfe" stroke="#0369a1" stroke-width="2"/>'
-    body += _t(132, 140, "Paramolar", 9.5, "#0369a1", "start", "bold") + _t(60, 164, "buccal / palatal to molars", 8.5)
+    body += _t(132, 140, "Paramolar", 9.5, "#0369a1", "start", "bold") + _t(132, 152, "buccal / palatal to molars", 8.5)
     body += '<circle cx="540" cy="146" r="8" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/>'
     body += _t(548, 172, "Distomolar", 9.5, "#15803d", "end", "bold") + _t(548, 184, "distal to third molars", 8.5, "#334155", "end")
     body += _t(14, 204, "Order of frequency: mesiodens, upper central incisors, premolars, upper lateral incisors, fourth molars", 9)

@@ -17,8 +17,8 @@ _SCHEMATICS = {
   <path d="M 65 145 L 135 145 Q 160 144 175 115 L 210 32 Q 225 18 240 42 L 295 148 Q 315 162 345 146 L 520 145" fill="none" stroke="#0284c7" stroke-width="2.5"/>
   <path d="M 65 145 L 135 145 Q 175 143 210 130 Q 250 138 300 145 L 520 145" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="6,4"/>
   <text x="115" y="160" font-size="10" fill="#334155">Resting (Na+ pump)</text>
-  <text x="148" y="65" font-size="10" fill="#0369a1" font-weight="bold">Depolarization</text>
-  <text x="148" y="77" font-size="9" fill="#0369a1">(Rapid Na+ influx)</text>
+  <text x="100" y="65" font-size="10" fill="#0369a1" font-weight="bold">Depolarization</text>
+  <text x="100" y="77" font-size="9" fill="#0369a1">(Rapid Na+ influx)</text>
   <text x="242" y="35" font-size="10" fill="#0b3a5b" font-weight="bold">Reverse Polarity</text>
   <text x="275" y="95" font-size="10" fill="#0369a1">Repolarization (K+)</text>
   <text x="345" y="128" font-size="10" fill="#dc2626" font-weight="bold">With LA: Na+ channel blocked</text>
@@ -164,13 +164,13 @@ _SCHEMATICS = {
   <line x1="239" y1="126" x2="310" y2="142" stroke="#0284c7" stroke-width="1" stroke-dasharray="3,2"/>
   <!-- Lingual nerve -->
   <circle cx="242" cy="82" r="6" fill="#0d9488"/>
-  <text x="315" y="80" font-size="9" fill="#0f766e" font-weight="bold">Lingual nerve (medial/anterior)</text>
-  <line x1="248" y1="82" x2="310" y2="78" stroke="#0d9488" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="358" y="86" font-size="9" fill="#0f766e" font-weight="bold">Lingual nerve (medial/anterior)</text>
+  <line x1="248" y1="82" x2="354" y2="83" stroke="#0d9488" stroke-width="1" stroke-dasharray="3,2"/>
   <!-- Needle from contralateral premolars -->
   <line x1="415" y1="45" x2="215" y2="118" stroke="#1e293b" stroke-width="2.5"/>
   <circle cx="215" cy="118" r="3.5" fill="#f59e0b" stroke="#78350f"/>
-  <text x="370" y="40" font-size="9" fill="#1e293b" font-weight="bold">From contralateral</text>
-  <text x="385" y="51" font-size="9" fill="#1e293b">premolars</text>
+  <text x="422" y="42" font-size="9" fill="#1e293b" font-weight="bold">From contralateral</text>
+  <text x="422" y="53" font-size="9" fill="#1e293b">premolars</text>
   <!-- Labels -->
   <text x="30" y="50" font-size="9" fill="#475569">ANTERIOR</text>
   <text x="30" y="200" font-size="9" fill="#475569">POSTERIOR</text>

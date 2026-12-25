@@ -43,7 +43,7 @@ def _svg_zones_surgery():
     body += '<rect x="14" y="30" width="370" height="250" rx="8" fill="#e2e8f0" stroke="#475569"/>'
     body += _t(24, 48, "Zone B: rest of clinic (low contamination)", 10, "#0f172a", weight="bold")
     body += '<circle cx="190" cy="170" r="98" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" stroke-dasharray="6 4"/>'
-    body += _t(190, 96, "Zone A: high contamination", 10, "#b91c1c", "middle", "bold")
+    body += _t(190, 112, "Zone A: high contamination", 10, "#b91c1c", "middle", "bold")
     body += _b(140, 140, 100, 56, ["Patient", "and chair"], _AMB, 10)
     body += _b(108, 208, 80, 30, ["Unit, instruments"], _SLT, 8.5) + _b(196, 208, 76, 30, ["Waste bag"], _SLT, 8.5)
     for i, (head, sub) in enumerate((("1 Spray", "clean the surface"), ("2 Wipe", "paper towel, discard"),

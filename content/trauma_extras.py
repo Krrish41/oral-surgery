@@ -89,7 +89,7 @@ def _svg_airway():
     body += f'<path d="M60,150 Q110,196 160,150" fill="#fecaca" stroke="#b91c1c"/>'
     body += _t(110, 214, "Head, lateral view (schematic)", 8.5, "#334155", "middle")
     body += _t(110, 100, "Soft palate pushed back", 8.5, "#b91c1c", "middle")
-    body += _t(110, 176, "Tongue falls back", 8.5, "#b91c1c", "middle")
+    body += _t(110, 190, "Tongue falls back", 8.5, "#b91c1c", "middle")
     rows = [("Blood, vomit, saliva, teeth, dentures", "Position, toilet, suction", _AMB),
             ("Bilateral parasymphysis fracture", "Tongue suture or towel clip; wire teeth", _BLU),
             ("Retroposed fractured maxilla", "Disimpaction; nasopharyngeal tubes", _GRN),
@@ -232,7 +232,7 @@ def _svg_facial_thirds():
     body = _t(14, 18, "Facial thirds, causes of injury and the Glasgow coma scale (OMS Reference p513-p514)", 11, "#0f172a", weight="bold")
     body += '<ellipse cx="90" cy="130" rx="60" ry="90" fill="#fff" stroke="#475569" stroke-width="1.5"/>'
     body += '<line x1="30" y1="88" x2="150" y2="88" stroke="#b45309" stroke-dasharray="4,3"/><line x1="30" y1="150" x2="150" y2="150" stroke="#b45309" stroke-dasharray="4,3"/>'
-    body += _t(90, 72, "Upper third: frontal bone", 8.5, "#334155", "middle") + _t(90, 122, "Middle third", 8.5, "#334155", "middle") + _t(90, 190, "Lower third: mandible", 8.5, "#334155", "middle")
+    body += _t(90, 81, "Upper third: frontal bone", 8.5, "#334155", "middle") + _t(90, 122, "Middle third", 8.5, "#334155", "middle") + _t(90, 190, "Lower third: mandible", 8.5, "#334155", "middle")
     body += _b(190, 30, 200, 54, ["Direct violence", "fights, blows, fall, RTA, occupation,", "iatrogenic"], _AMB, 8.5)
     body += _b(190, 94, 200, 54, ["Indirect violence", "fall from height, counter coup,", "muscle contraction (coronoid)"], _BLU, 8.5)
     body += _b(190, 158, 200, 54, ["Predisposing", "cysts, osteomyelitis, tumors, third molars,", "systemic bone disease"], _SLT, 8.5)
@@ -286,7 +286,7 @@ def _svg_gunning():
     body = _t(14, 18, "Gunning splint and its wiring (OMS Reference p526-p528)", 11, "#0f172a", weight="bold")
     body += f'<path d="M60,70 Q160,20 260,70" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>'
     body += f'<path d="M60,150 Q160,200 260,150" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>'
-    body += _t(160, 54, "Upper splint: peralveolar wires (canine grooves)", 8.5, "#0f172a", "middle")
+    body += _t(160, 43, "Upper splint: peralveolar wires (canine grooves)", 8.5, "#0f172a", "middle")
     body += _t(160, 196, "Lower splint: circumferential wires (canine grooves)", 8.5, "#0f172a", "middle")
     body += f'<rect x="60" y="86" width="40" height="46" fill="#fef3c7" stroke="#b45309"/><rect x="220" y="86" width="40" height="46" fill="#fef3c7" stroke="#b45309"/>'
     body += _t(80, 112, "bite", 8, "#334155", "middle") + _t(240, 112, "bite", 8, "#334155", "middle")
@@ -319,7 +319,7 @@ def _svg_miniplates():
     body += _t(215, 78, "subapical miniplate (tension line)", 8.5, "#b45309", "middle")
     body += _t(215, 130, "second plate 4.5 mm below (torsion, anterior only)", 8.5, "#b45309", "middle")
     body += '<circle cx="330" cy="125" r="6" fill="#fecaca" stroke="#b91c1c"/>' + _t(330, 112, "mental foramen", 8.5, "#b91c1c", "middle")
-    body += '<rect x="410" y="72" width="40" height="8" fill="#b45309"/>' + _t(430, 66, "angle: external oblique line, high", 8, "#b45309", "middle")
+    body += '<rect x="410" y="72" width="40" height="8" fill="#b45309"/>' + _t(430, 54, "angle: external oblique line, high", 8, "#b45309", "middle")
     for j, s in enumerate(["Miniplate 2 cm x 0.9 mm x 6 mm", "Thread 10/10; three turns in 3.3 mm cortex", "Forces: 60 DaN molar, 100 DaN incisor", "Complications 5% to 15%"]):
         body += _t(14, 196 + j * 14, s, 8.5)
     return _svg(640, 256, body, 640)
@@ -555,8 +555,8 @@ def _svg_pillars():
     for j, s in enumerate(["Anterior: canine alveolus to frontal bone", "Middle: first molar via zygomatic crest to frontal", "Posterior: pterygoid process with palatine pyramid"]):
         body += _t(374, 82 + j * 15, s, 8.5)
     body += _b(370, 136, 256, 30, ["Horizontal pillars"], _RED, 10)
-    body += _t(374, 184, "Supraorbital rims with frontal bone, infraorbital rims, alveolar process", 8.5)
-    body += _t(374, 200, "Frontal bone and sphenoid body slope about 45 degrees to the occlusal plane", 8.5)
+    body += _t(374, 180, "Supraorbital rims with frontal bone, infraorbital rims,", 8.5) + _t(374, 191, "alveolar process", 8.5)
+    body += _t(374, 206, "Frontal bone and sphenoid body slope about 45 degrees", 8.5) + _t(374, 217, "to the occlusal plane", 8.5)
     return _svg(640, 226, body, 640)
 
 
@@ -590,7 +590,7 @@ def _svg_zygoma():
     body += _t(130, 36, "Frontal process (zygomaticofrontal suture)", 8, "#334155", "middle") + _t(246, 124, "Temporal process", 8, "#334155")
     body += _t(130, 214, "Buttress (zygomaticomaxillary)", 8, "#334155", "middle") + _t(14, 114, "Orbital rim", 8, "#334155")
     body += '<line x1="130" y1="40" x2="130" y2="200" stroke="#b91c1c" stroke-dasharray="4,3"/><line x1="20" y1="120" x2="240" y2="120" stroke="#0369a1" stroke-dasharray="4,3"/>'
-    body += _t(134, 70, "vertical axis", 8, "#b91c1c") + _t(180, 116, "longitudinal axis", 8, "#0369a1")
+    body += _t(134, 107, "vertical axis", 8, "#b91c1c") + _t(144, 130, "longitudinal axis", 8, "#0369a1")
     body += _b(330, 30, 296, 30, ["Manson (1990)"], _SLT, 10)
     for j, (a, b) in enumerate((("Low-energy 18%", "incomplete, no reduction"), ("Medium-energy 77%", "ORIF, eyelid and intraoral incisions"), ("High-energy 5%", "comminuted, coronal exposure"))):
         body += _t(334, 82 + j * 18, a + ": " + b, 9)
@@ -603,8 +603,8 @@ def _svg_ocular_level():
     body = _t(14, 18, "Ocular level, Lockwood's ligament and diplopia tests (OMS Reference p546, p557-p558)", 11, "#0f172a", weight="bold")
     body += '<circle cx="130" cy="110" r="70" fill="#fff" stroke="#475569" stroke-width="1.6"/><circle cx="130" cy="110" r="24" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6"/>'
     body += '<line x1="60" y1="110" x2="200" y2="110" stroke="#b45309" stroke-width="2.5"/>'
-    body += _t(40, 112, "lacrimal bone", 8, "#334155", "end") + _t(204, 112, "Whitnall's tubercle", 8, "#334155")
-    body += _t(130, 54, "Fracture above the tubercle: eye level altered, diplopia, hooding", 8.5, "#b91c1c", "middle")
+    body += _t(54, 108, "lacrimal", 8, "#334155", "end") + _t(54, 118, "bone", 8, "#334155", "end") + _t(204, 112, "Whitnall's tubercle", 8, "#334155")
+    body += _t(130, 34, "Fracture above the tubercle: eye level altered, diplopia, hooding", 8.5, "#b91c1c", "middle")
     body += _t(130, 196, "Fracture below the tubercle: zygoma down, eye level unchanged", 8.5, "#15803d", "middle")
     body += _b(330, 30, 296, 40, ["Monocular", "one eye: detached lens or globe injury"], _RED, 9)
     body += _b(330, 80, 296, 40, ["Binocular (10-40%)", "edema, entrapment, fat herniation, nerve injury"], _AMB, 9)
@@ -854,7 +854,7 @@ def _svg_blowout():
     body += '<line x1="60" y1="130" x2="260" y2="130" stroke="#b91c1c" stroke-width="3" stroke-dasharray="8,4"/>'
     body += '<path d="M130,134 Q160,185 190,134" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>'
     body += _t(160, 176, "fat and inferior rectus prolapse (hanging drop)", 8.5, "#b45309", "middle") + _t(160, 200, "maxillary sinus", 8.5, "#334155", "middle")
-    body += '<circle cx="40" cy="70" r="18" fill="#fecaca" stroke="#b91c1c"/>' + _t(40, 100, "object larger", 8, "#b91c1c", "middle") + _t(40, 110, "than the globe", 8, "#b91c1c", "middle")
+    body += '<circle cx="40" cy="70" r="18" fill="#fecaca" stroke="#b91c1c"/>' + _t(31, 100, "object larger", 8, "#b91c1c", "middle") + _t(31, 110, "than the globe", 8, "#b91c1c", "middle")
     body += _b(300, 30, 326, 30, ["Rim intact; floor gives way"], _AMB, 9.5)
     for j, s in enumerate(["Hydraulic pressure rise within the orbit", "Enophthalmos, restricted movement, diplopia", "Forced duction test", "Hanging drop on the Waters view; CT", "Silastic sheet or bone graft; balloon or gauze pack"]):
         body += _t(304, 84 + j * 18, s, 9)
@@ -865,8 +865,8 @@ def _svg_gillies():
     body = _t(14, 18, "Gillies temporal approach and Keen intraoral approach (OMS Reference p567-p568)", 11, "#0f172a", weight="bold")
     body += '<path d="M40,60 Q160,20 280,60 L280,120 Q160,100 40,120 Z" fill="#fff" stroke="#475569" stroke-width="1.5"/>'
     body += '<line x1="60" y1="84" x2="260" y2="84" stroke="#0369a1" stroke-width="3"/><line x1="60" y1="98" x2="260" y2="98" stroke="#b91c1c" stroke-width="3"/>'
-    body += _t(160, 80, "temporal fascia", 8.5, "#0369a1", "middle") + _t(160, 114, "temporalis muscle", 8.5, "#b91c1c", "middle")
-    body += '<path d="M60,91 L240,91" stroke="#15803d" stroke-width="5"/>' + _t(160, 142, "Bristow's elevator between fascia and muscle", 8.5, "#15803d", "middle")
+    body += _t(160, 80, "temporal fascia", 8.5, "#0369a1", "middle") + _t(160, 126, "temporalis muscle", 8.5, "#b91c1c", "middle")
+    body += '<path d="M60,91 L240,91" stroke="#15803d" stroke-width="5"/>' + _t(123, 142, "Bristow's elevator between fascia and muscle", 8.5, "#15803d", "middle")
     body += '<path d="M210,130 Q240,150 262,170 L262,190 L210,160 Z" fill="#fde68a" stroke="#b45309"/>' + _t(236, 204, "depressed zygoma", 8, "#334155", "middle")
     for j, s in enumerate(["Gillies 1927: shave, plug the ear, 2-2.5 cm incision at 45 degrees", "to the arch, avoid superficial temporal vessels", "Gauze pad protects the skull; lift upward, forward, outward", "Snap on reduction; no pressure 5-7 days", "Keen 1909: intraoral incision behind the buttress,", "Monks' curved elevator, upward, forward, outward"]):
         body += _t(330, 40 + j * 20, s, 9)
@@ -1049,9 +1049,9 @@ def _svg_mandible_weakness():
     # schematic lateral mandible
     body += '<path d="M40,48 L70,48 L84,150 Q110,176 150,176 L260,176 Q300,176 312,150 L312,128 L150,128 L120,48" fill="#fff" stroke="#475569" stroke-width="1.6"/>'
     body += '<path d="M60,60 Q120,150 250,150" fill="none" stroke="#0369a1" stroke-width="2" stroke-dasharray="6,3"/>'
-    body += _t(190, 120, "trajectories to the condyles", 8, "#0369a1")
+    body += _t(140, 84, "trajectories to the condyles", 8, "#0369a1") + '<line x1="137" y1="82" x2="84" y2="90" stroke="#0369a1" stroke-width="0.8"/>'
     body += '<circle cx="55" cy="54" r="7" fill="#fecaca" stroke="#b91c1c"/>' + '<circle cx="84" cy="150" r="7" fill="#fecaca" stroke="#b91c1c"/>' + '<circle cx="300" cy="148" r="7" fill="#fecaca" stroke="#b91c1c"/>' + '<circle cx="222" cy="168" r="7" fill="#fecaca" stroke="#b91c1c"/>' + '<circle cx="150" cy="128" r="7" fill="#fecaca" stroke="#b91c1c"/>'
-    body += _t(46, 38, "condylar neck", 8.5, "#b91c1c") + _t(14, 168, "angle", 8.5, "#b91c1c") + _t(262, 196, "symphysis", 8.5, "#b91c1c") + _t(170, 196, "parasymphysis", 8.5, "#b91c1c") + _t(132, 118, "alveolar-basal junction", 8, "#b91c1c")
+    body += _t(46, 38, "condylar neck", 8.5, "#b91c1c") + _t(14, 168, "angle", 8.5, "#b91c1c") + _t(262, 196, "symphysis", 8.5, "#b91c1c") + _t(170, 196, "parasymphysis", 8.5, "#b91c1c") + _t(162, 120, "alveolar-basal junction", 8, "#b91c1c")
     rows = [("Alveolar-basal junction", "line of weakness"), ("Symphysis", "union of halves in 1st year"), ("Parasymphysis", "incisive fossa, mental foramen"), ("Angle", "thick body meets thin ramus"), ("Teeth", "impacted third molar, long canine root"), ("Condylar neck", "slender: protects middle cranial fossa")]
     for j, (a, b) in enumerate(rows):
         body += _t(340, 40 + j * 24, a + ": " + b, 9)

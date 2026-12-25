@@ -91,7 +91,7 @@ def _svg_embryo():
     body += _p("M40,128 C60,108 100,130 112,156 C90,178 45,168 40,128 Z", "#fecaca")
     body += _p("M280,128 C260,108 220,130 208,156 C230,178 275,168 280,128 Z", "#fecaca")
     body += _p("M62,188 C110,226 210,226 258,188 C262,230 58,230 62,188 Z", "#e2e8f0")
-    body += _lab(160, 152, "MNP", "middle", bold=True) + _lab(92, 122, "LNP", "middle") + _lab(228, 122, "LNP", "middle")
+    body += _lab(160, 152, "MNP", "middle", bold=True) + _lab(100, 122, "LNP", "middle", size=8) + _lab(220, 122, "LNP", "middle", size=8)
     body += _lab(68, 152, "MXP", "middle", bold=True) + _lab(252, 152, "MXP", "middle", bold=True)
     body += _lab(160, 208, "mandibular arch", "middle")
     # palate from below
@@ -102,8 +102,8 @@ def _svg_embryo():
     body += _lab(480, 66, "primary palate", "middle", bold=True)
     body += _lab(430, 150, "palatine", "middle") + _lab(430, 161, "shelf", "middle")
     body += _lab(530, 150, "palatine", "middle") + _lab(530, 161, "shelf", "middle")
-    body += _lab(596, 108, "incisive", "end") + _line(556, 106, 488, 112, False)
-    body += _lab(596, 120, "foramen", "end")
+    body += _lab(590, 108, "incisive") + _line(586, 106, 488, 112, False)
+    body += _lab(590, 120, "foramen")
     body += _lab(14, 252, "Shelves appear week 6, turn horizontal and fuse week 7; primary and secondary palate join weeks 7-10.", bold=True)
     return _svg(640, 264, body, 640)
 
@@ -244,7 +244,7 @@ def _svg_graft():
     for x in (114, 156, 198, 240, 282, 328, 376, 462, 506):
         body += _p(f"M{x},146 h30 v34 h-30 Z", "#ffffff")
     body += '<ellipse cx="478" cy="100" rx="12" ry="26" fill="#ffffff" stroke="#b91c1c" stroke-width="2" transform="rotate(16 478 100)"/>'
-    body += _lab(498, 100, "unerupted canine,", color=_CUT, bold=True) + _lab(498, 112, "root 1/3 to 1/2")
+    body += _lab(496, 94, "unerupted", color=_CUT, bold=True) + _lab(496, 106, "canine, root") + _lab(496, 118, "1/3 to 1/2")
     body += _lab(320, 104, "iliac crest graft", "middle", "#15803d", 10, True) + _line(366, 104, 424, 104)
     body += _lab(14, 208, "Age 9-12 years. Expansion done 6 months before; extractions 6 weeks before.", bold=True)
     body += _lab(14, 224, "Review 15 days, 1 month, 3 months; orthodontics from 6 weeks; retain 6-12 months.")
@@ -276,7 +276,7 @@ def _svg_millard():
     body += _p("M194,149 C206,120 204,96 176,82", stroke=_CUT, width=2.4)
     body += _p("M300,156 C296,126 294,104 306,86 C318,74 340,70 352,78", stroke=_CUT, width=2.4)
     for x, y, lab, dx, dy in ((142, 162, "2", -10, -4), (168, 152, "1", -2, -8), (194, 149, "3", 8, -6),
-                              (176, 82, "4", -12, -2), (300, 156, "3'", -14, -4), (306, 86, "4'", 10, 4), (352, 78, "5'", 8, 4)):
+                              (176, 82, "4", -12, -2), (300, 156, "3'", -17, -4), (306, 86, "4'", 10, 4), (352, 78, "5'", 8, 4)):
         body += _dot(x, y)
         body += _lab(x + dx, y + dy, lab, "middle", "#0f172a", 11, True)
     body += _lab(208, 92, "C", "middle", "#1d4ed8", 14, True)

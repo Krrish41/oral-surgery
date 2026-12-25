@@ -226,7 +226,7 @@ def _svg_palatal():
     body += '<circle cx="420" cy="262" r="5" fill="#1d4ed8"/>'
     body += ('<path d="M405 66 Q500 80 484 192" fill="none" stroke="#0f172a" stroke-width="1.5" '
              'marker-end="url(#trArr)"/>')
-    body += _lead(420, 262, 260, 268) + _lab(256, 271, "greater palatine vessels", "end", _BLUE)
+    body += _lead(420, 262, 260, 268) + _lab(261, 271, "greater palatine vessels", "end", _BLUE)
     body += _lead(336, 130, 260, 120) + _lab(256, 118, "flap outline", "end", _CUT)
     body += _lead(478, 215, 530, 215) + _lab(533, 212, "fistula, excised") + _lab(533, 223, "2 mm from edge")
     body += _lab(508, 115, "rotate to buccal bone")
@@ -238,15 +238,15 @@ def _svg_caldwell():
     body = _title("Caldwell-Luc: incision and window (OMS Reference p844)")
     body += _p("M120 45 Q320 30 520 45 L540 215 L100 215 Z", _BONE, width=2)
     body += '<circle cx="270" cy="75" r="8" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>'
-    body += _lead(262, 73, 180, 62) + _lab(176, 60, "infraorbital foramen", "end")
+    body += _lead(262, 73, 116, 60) + _lab(112, 60, "infraorbital foramen", "end")
     body += '<ellipse cx="330" cy="130" rx="42" ry="30" fill="#7f1d1d" stroke="#b91c1c" stroke-width="2"/>'
-    body += _lead(372, 122, 440, 100) + _lab(444, 98, "window: size of index finger")
+    body += _lead(372, 122, 530, 98) + _lab(534, 96, "window: size of") + _lab(534, 107, "index finger")
     for i, x in enumerate((150, 196, 242, 288, 334, 380, 426)):
         body += _p(f"M{x + 6} 232 L{x + 19} 186 L{x + 32} 232", stroke="#94a3b8", dash=True)
         body += _p(f"M{x} 232 Q{x - 2} 252 {x + 19} 248 Q{x + 40} 252 {x + 38} 232 Z", "#ffffff")
     body += _p("M110 216 L530 216 L532 232 L108 232 Z", _GUM, width=1.2)
     body += _p("M200 192 Q310 222 428 192", stroke="#1d4ed8", width=3)
-    body += _lead(428, 192, 480, 182) + _lab(484, 180, "semilunar incision,", color=_BLUE) + _lab(484, 191, "canine to 2nd molar", color=_BLUE)
+    body += _lead(428, 192, 540, 180) + _lab(544, 178, "semilunar incision,", color=_BLUE) + _lab(544, 189, "canine to 2nd molar", color=_BLUE)
     body += _lab(215, 260, "canine", "middle") + _lab(399, 260, "2nd molar", "middle")
     body += _lab(320, 280, "Keep the window clear of root apices; protect the infraorbital nerve; close with 3-0 silk.", "middle", bold=True)
     return _svg(640, 290, body)
