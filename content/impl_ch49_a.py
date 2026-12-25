@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral and Maxillofacial Surgery Pro: Section 16, Implantology
+Oral and Maxillofacial Surgery: Section 16, Implantology
 Chapter 49: Dental Implants, An Overview (OMS Reference, PDF pages 1019-1045), part A
 
 1. History, definitions and osseointegration

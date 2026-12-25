@@ -1,4 +1,4 @@
-# Oral and Maxillofacial Surgery Pro: Master Notes
+# Oral and Maxillofacial Surgery: Master Notes
 
 All subjects and their PDFs: [BDS Clinical Vault](https://krrish41.github.io/bds-vault/)
 
@@ -6,7 +6,7 @@ All subjects and their PDFs: [BDS Clinical Vault](https://krrish41.github.io/bds
 
 **Books behind these notes**
 
-- **OMS** = Textbook of Oral and Maxillofacial Surgery, 4th edition (2016) (Neelima Anil Malik). Printed page = page shown minus 18.
+- **Textbook of Oral and Maxillofacial Surgery, 4th edition (2016)** (OMS), Neelima Anil Malik. Printed page = page shown minus 18.
 
 ## Contents
 

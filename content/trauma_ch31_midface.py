@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral and Maxillofacial Surgery Pro: Section 7, Maxillofacial Trauma
+Oral and Maxillofacial Surgery: Section 7, Maxillofacial Trauma
 Chapter 31: Fractures of the Middle-third of the Facial Skeleton (OMS Reference, PDF pages 542-560; p560 ends with Points to Remember and bibliography)
 
 Essay topics:

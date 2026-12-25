@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral and Maxillofacial Surgery Pro: Section 14, Facial Neuropathology
+Oral and Maxillofacial Surgery: Section 14, Facial Neuropathology
 Chapter 45: Sensory Disturbances of Face and Jaws (OMS Reference, PDF pages 959-970), part A
 
 1. Terminology, etiology and incidence

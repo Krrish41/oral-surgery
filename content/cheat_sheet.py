@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral and Maxillofacial Surgery Pro: Rapid Revision Master Cheat Sheet
+Oral and Maxillofacial Surgery: Rapid Revision Master Cheat Sheet
 (Current coverage: Chapter 9 Local Anesthesia pilot)
 """
 

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral and Maxillofacial Surgery Pro: Section 5, Temporomandibular Joint
+Oral and Maxillofacial Surgery: Section 5, Temporomandibular Joint
 Chapter 24: Myofascial Pain Dysfunction Syndrome (OMS Reference, PDF pages 394-413), all topics in textbook order.
 """
 import os as _os

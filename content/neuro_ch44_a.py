@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral and Maxillofacial Surgery Pro: Section 14, Facial Neuropathology
+Oral and Maxillofacial Surgery: Section 14, Facial Neuropathology
 Chapter 44: Trigeminal Neuralgia and its Management (OMS Reference, PDF pages 943-958), part A
 
 1. Definition, history, etiology and pathogenesis

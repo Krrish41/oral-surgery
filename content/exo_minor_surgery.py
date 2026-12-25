@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral and Maxillofacial Surgery Pro: Section 4, Exodontia and Minor Oral Surgical Procedures
+Oral and Maxillofacial Surgery: Section 4, Exodontia and Minor Oral Surgical Procedures
 Chapter 19: Principles of Minor Oral Surgical Procedures and Transalveolar Extractions (OMS Reference, PDF pages 302-310)
 
 Essay topics:

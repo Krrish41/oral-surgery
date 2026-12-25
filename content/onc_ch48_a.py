@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral and Maxillofacial Surgery Pro: Section 15, Oral Malignancies
+Oral and Maxillofacial Surgery: Section 15, Oral Malignancies
 Chapter 48: Oral Cancer (OMS Reference, PDF pages 1001-1016), part A
 
 1. Incidence, subsites and etiology

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral and Maxillofacial Surgery Pro: Section 12, Maxillary Sinus
+Oral and Maxillofacial Surgery: Section 12, Maxillary Sinus
 Chapter 41: Management of Maxillary Sinus Afflictions (OMS Reference, PDF pages 825-847), part A
 
 1. Anatomy, blood supply, nerve supply, growth, physiology and functions

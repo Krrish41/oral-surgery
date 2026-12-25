@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral and Maxillofacial Surgery Pro: Section 11, Orofacial Clefts
+Oral and Maxillofacial Surgery: Section 11, Orofacial Clefts
 Chapter 40: Cleft Lip and Cleft Palate Management (OMS Reference, PDF pages 799-821).
 Merges the two part modules in textbook order.
 """

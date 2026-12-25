@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral and Maxillofacial Surgery Pro: Section 7, Maxillofacial Trauma
+Oral and Maxillofacial Surgery: Section 7, Maxillofacial Trauma
 Chapter 29: Basic Principles for the Management of Maxillofacial Injuries (OMS Reference, PDF pages 505-512)
 
 Essay topics:

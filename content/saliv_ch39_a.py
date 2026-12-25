@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral and Maxillofacial Surgery Pro: Section 10, Salivary Gland Disorders
+Oral and Maxillofacial Surgery: Section 10, Salivary Gland Disorders
 Chapter 39: Diseases of the Salivary Glands (OMS Reference, PDF pages 755-796), part A
 
 1. Parotid gland: surgical anatomy, duct and clinical considerations

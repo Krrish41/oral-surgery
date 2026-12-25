@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral and Maxillofacial Surgery Pro: Section 4, Exodontia and Minor Oral Surgical Procedures
+Oral and Maxillofacial Surgery: Section 4, Exodontia and Minor Oral Surgical Procedures
 Chapter 20: Surgical Management of Impacted Teeth (OMS Reference, PDF pages 311-342)
 
 Seven essay topics, written in two part files:

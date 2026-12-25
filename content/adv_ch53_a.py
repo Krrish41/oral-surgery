@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral and Maxillofacial Surgery Pro: Section 18, Recent Advances
+Oral and Maxillofacial Surgery: Section 18, Recent Advances
 Chapter 53: Recent Advances in Oral and Maxillofacial Surgery
 (OMS Reference, PDF pages 1089-1109), part A
 

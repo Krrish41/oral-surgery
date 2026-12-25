@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral and Maxillofacial Surgery Pro: Chapter 20 (part A): Surgical Management of Impacted Teeth
+Oral and Maxillofacial Surgery: Chapter 20 (part A): Surgical Management of Impacted Teeth
 OMS Reference, PDF pages 311-322 (definitions, etiology, supernumerary teeth, indications, classifications)
 
 Topics:

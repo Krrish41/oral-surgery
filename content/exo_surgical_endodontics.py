@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral and Maxillofacial Surgery Pro: Section 4, Exodontia and Minor Oral Surgical Procedures
+Oral and Maxillofacial Surgery: Section 4, Exodontia and Minor Oral Surgical Procedures
 Chapter 21: Surgical Endodontics (OMS Reference, PDF pages 343-349; pages 348-349 are a blank page and the Section 5 divider)
 
 Essay topics:

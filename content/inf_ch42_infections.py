@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral and Maxillofacial Surgery Pro: Section 13, Orofacial Infections
+Oral and Maxillofacial Surgery: Section 13, Orofacial Infections
 Chapter 42: Orofacial and Neck Infections and their Management (OMS Reference, PDF pages 851-903; p903 holds Points to Remember and the bibliography)
 
 Essay topics (merged from inf_ch42_a.py, inf_ch42_b.py and inf_ch42_c.py):

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral and Maxillofacial Surgery Pro: Section 7, Maxillofacial Trauma
+Oral and Maxillofacial Surgery: Section 7, Maxillofacial Trauma
 Chapter 32: Principles of Treatment of Midfacial Fractures (OMS Reference, PDF pages 561-577; p577 ends with Points to Remember and the bibliography)
 
 Essay topics:

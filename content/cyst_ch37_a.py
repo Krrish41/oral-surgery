@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral and Maxillofacial Surgery Pro: Section 9, Cysts and Tumors
+Oral and Maxillofacial Surgery: Section 9, Cysts and Tumors
 Chapter 37: Cysts of the Jaws and Oral/Facial Soft Tissues (OMS Reference, PDF pages 657-690), part A
 
 Essay topics in this file:

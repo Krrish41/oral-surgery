@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral and Maxillofacial Surgery Pro: Section 14, Facial Neuropathology
+Oral and Maxillofacial Surgery: Section 14, Facial Neuropathology
 Chapter 46: Facial Nerve and Motor Disturbances of Face and Jaws (OMS Reference, PDF pages 971-984), part A
 
 1. Facial nerve anatomy, branches and ganglia

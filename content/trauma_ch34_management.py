@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral and Maxillofacial Surgery Pro: Section 7, Maxillofacial Trauma
+Oral and Maxillofacial Surgery: Section 7, Maxillofacial Trauma
 Chapter 34: Management of Mandibular Fractures (OMS Reference, PDF pages 586-605; p605 holds Points to Remember and the bibliography)
 
 Essay topics:

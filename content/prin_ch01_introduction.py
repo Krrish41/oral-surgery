@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral and Maxillofacial Surgery Pro: Section 1, Principles of Oral and Maxillofacial Surgery
+Oral and Maxillofacial Surgery: Section 1, Principles of Oral and Maxillofacial Surgery
 Chapter 1: Introduction to Oral and Maxillofacial Surgery (OMS Reference, PDF pages 21-24)
 
 1. Definition, history and scope

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral and Maxillofacial Surgery Pro: Section 5, Temporomandibular Joint
+Oral and Maxillofacial Surgery: Section 5, Temporomandibular Joint
 Chapter 23: Ankylosis of the TMJ and its Management (OMS Reference, PDF pages 376-393)
 
 Essay topics in this file:

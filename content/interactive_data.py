@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Interactive data presets, comparison pairs, spotters, and 15-mark exam rubric for Oral and Maxillofacial Surgery Pro.
+Interactive data presets, comparison pairs, spotters, and 15-mark exam rubric for Oral and Maxillofacial Surgery.
 """
 
 CLASSIFICATION_PRESETS = {

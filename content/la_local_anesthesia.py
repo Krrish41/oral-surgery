@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral and Maxillofacial Surgery Pro: Section 2, Local Anesthesia
+Oral and Maxillofacial Surgery: Section 2, Local Anesthesia
 Chapter 9: Local Anesthesia (OMS Reference, PDF pages 181-216; Appendix 2, pages 1127-1130)
 
 Essay topics:

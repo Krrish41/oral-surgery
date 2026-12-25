@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral and Maxillofacial Surgery Pro: Section 17, Management of Medical Emergencies
+Oral and Maxillofacial Surgery: Section 17, Management of Medical Emergencies
 Chapter 52: Cardiopulmonary Resuscitation (OMS Reference, PDF pages 1080-1086)
 
 1. Cardiac arrest and CPR: definition, pathophysiology, causes and diagnosis

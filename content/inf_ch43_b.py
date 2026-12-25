@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral and Maxillofacial Surgery Pro: Section 13, Orofacial Infections
+Oral and Maxillofacial Surgery: Section 13, Orofacial Infections
 Chapter 43: Osteomyelitis and Osteoradionecrosis of the Jaw Bones (OMS Reference, PDF pages 904-939), part B
 
 Essay topics in this file:

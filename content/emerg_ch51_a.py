@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral and Maxillofacial Surgery Pro: Section 17, Management of Medical Emergencies
+Oral and Maxillofacial Surgery: Section 17, Management of Medical Emergencies
 Chapter 51: Management of Medical Emergencies in Dental Clinic
 (OMS Reference, PDF pages 1065-1079), part A
 

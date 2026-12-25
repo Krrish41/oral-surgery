@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Original inline SVG schematics, analogies, and active-recall flashcards for Oral and Maxillofacial Surgery Pro.
+Original inline SVG schematics, analogies, and active-recall flashcards for Oral and Maxillofacial Surgery.
 Zero textbook images or Unicode emojis. Schematics are original and labelled.
 """
 

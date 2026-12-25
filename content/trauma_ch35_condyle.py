@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral and Maxillofacial Surgery Pro: Section 7, Maxillofacial Trauma
+Oral and Maxillofacial Surgery: Section 7, Maxillofacial Trauma
 Chapter 35: Fractures of the Condylar Process of Mandible and its Management (OMS Reference, PDF pages 606-617; p617 ends with the bibliography, p618 is blank and p619 is the Section 8 divider)
 
 Essay topics:

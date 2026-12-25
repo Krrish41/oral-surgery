@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral and Maxillofacial Surgery Pro: Section 5, Temporomandibular Joint
+Oral and Maxillofacial Surgery: Section 5, Temporomandibular Joint
 Chapter 22: Temporomandibular Joint, Afflictions and Management (OMS Reference, PDF pages 351-375), part A
 
 Essay topics in this file:

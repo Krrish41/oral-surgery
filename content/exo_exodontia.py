@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral and Maxillofacial Surgery Pro: Section 4, Exodontia and Minor Oral Surgical Procedures
+Oral and Maxillofacial Surgery: Section 4, Exodontia and Minor Oral Surgical Procedures
 Chapter 18: Exodontia (OMS Reference, PDF pages 287-301; Appendix 1 complications, pages 1111-1126)
 
 Essay topics:

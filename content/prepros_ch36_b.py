@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral and Maxillofacial Surgery Pro: Section 8, Preprosthetic Surgery
+Oral and Maxillofacial Surgery: Section 8, Preprosthetic Surgery
 Chapter 36: Preprosthetic Surgery (OMS Reference, PDF pages 637-654), part B
 
 Essay topics in this file:

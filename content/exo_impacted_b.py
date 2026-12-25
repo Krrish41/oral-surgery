@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral and Maxillofacial Surgery Pro: Chapter 20 (part B): Surgical Management of Impacted Teeth
+Oral and Maxillofacial Surgery: Chapter 20 (part B): Surgical Management of Impacted Teeth
 OMS Reference, PDF pages 322-342 (radiology, difficulty indices, surgical removal, coronectomy, complications)
 
 Topics:

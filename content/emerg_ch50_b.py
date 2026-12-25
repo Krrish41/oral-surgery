@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral and Maxillofacial Surgery Pro: Section 17, Management of Medical Emergencies
+Oral and Maxillofacial Surgery: Section 17, Management of Medical Emergencies
 Chapter 50: Hemorrhage and Shock (OMS Reference, PDF pages 1049-1064), part B
 
 7. Hemophilia A and B

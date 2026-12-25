@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Oral and Maxillofacial Surgery Pro: Section 9, Cysts and Tumors
+Oral and Maxillofacial Surgery: Section 9, Cysts and Tumors
 Chapter 38: Benign Tumors of the Jaw Bones (OMS Reference, PDF pages 692-752), part A
 
 Essay topics in this file:
