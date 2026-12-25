@@ -13,10 +13,10 @@ CHAPTERS = [
         "category": "Cheat sheet",
         "reading_time": "15 min read",
         "key_points": [
-            "Resting potential -70 to -90 mV; most accepted theory: specific receptor theory (OMS Reference, p181-p182).",
+            "Nerve physiology: resting potential -70 to -90 mV; most accepted theory: specific receptor theory (OMS Reference, p181-p182).",
             "Lignocaine: pKa 7.85, half-life 1.6 h, 2% = 20 mg/mL, 40 mg per Indian 2 mL cartridge; MRD 7.0 mg/kg (max 500 mg) with vasoconstrictor, 4.4 mg/kg (max 300 mg) plain (p184-p185).",
             "Epinephrine: 0.2 mg healthy, 0.04 mg cardiac (1.6, 2 and 4 cartridges of 1:80,000, 1:100,000 and 1:200,000); felypressin 0.03 IU/mL, maximum 0.27 IU (p188-p189).",
-            "IANB 6-10 mm above the molar occlusal plane; Gow-Gates blocks entire V3; Vazirani-Akinosi is closed mouth and spares the long buccal nerve (p205-p211).",
+            "Mandibular blocks: IANB 6-10 mm above the molar occlusal plane; Gow-Gates blocks entire V3; Vazirani-Akinosi is closed mouth and spares the long buccal nerve (p205-p211).",
             "PSA: 16 mm, up, in, back; 28% need a second infiltration for the mesiobuccal root of the first molar (p198).",
             "Persistent paresthesia: vitamin B1, B6, B12, observe 2 months; trismus: Heister jaw stretcher (p1129)."
         ],
