@@ -36,7 +36,7 @@ CHAPTERS = [
         [
             ("Definition and Signs", """(`OMS Reference` [p832])
 
-> "Acute maxillary sinusitis may be suppurative or nonsuppurative (Catarrhal) inflammation of the antral mucosa."
+> **Acute maxillary sinusitis:** "Acute maxillary sinusitis may be suppurative or nonsuppurative (Catarrhal) inflammation of the antral mucosa."
 
 **Extraoral**
 
@@ -88,7 +88,7 @@ CHAPTERS = [
 
 - They shrink swollen mucosa and reduce discharge; the ostium may open and allow free ciliary drainage.
 
-> Note: the management section for oroantral fistula later gives ephedrine drops 0.5% every 2-3 hours (p839). Both figures are from the source."""),
+Note: the management section for oroantral fistula later gives ephedrine drops 0.5% every 2-3 hours (p839). Both figures are from the source."""),
             ("Mucolytics, Steam Inhalation and Analgesics", """(`OMS Reference` [p833])
 
 - **Mucolytic agents** lower viscosity: volatile oil preparations, benzoin tincture, camphor, menthol, chlorbutol, or simple steam inhalation every **8 hourly**.
@@ -227,9 +227,9 @@ If the antrum is full of pus before surgery:
         [
             ("Definitions", """(`OMS Reference` [p834])
 
-> "An oroantral perforation is an unnatural communication between the oral cavity and maxillary sinus."
+> **Oroantral perforation:** "An oroantral perforation is an unnatural communication between the oral cavity and maxillary sinus."
 
-> "An oroantral fistula is an epithelialized, pathological, unnatural communication between these two cavities."
+> **Oroantral fistula:** "An oroantral fistula is an epithelialized, pathological, unnatural communication between these two cavities."
 
 - The proximity of the maxillary **second premolar and first molar** to the antrum is of great importance.
 - The antral cavity may dip between the roots of the molars, leaving **no bone** between roots and lining."""),
@@ -472,7 +472,7 @@ Signs are divided into (1) those immediately after formation and (2) those of an
 2. Paracetamol 500 mg three times daily.
 3. Ibuprofen 400 mg three times daily.
 
-> **[Extra, not from the source]** 3 tablets of 500 mg aspirin four times daily is 6 g a day, above the usual adult maximum of about 4 g. Quote the book in an exam, but check a current formulary before prescribing."""),
+**Extra, not from the source:** 3 tablets of 500 mg aspirin four times daily is 6 g a day, above the usual adult maximum of about 4 g. Quote the book in an exam, but check a current formulary before prescribing."""),
             ("Temporary Measures before Closure", """(`OMS Reference` [p839])
 
 **Why immediate repair with supportive measures is ideal:** (1) success is more likely, (2) infection unlikely, (3) easier to recover a displaced tooth or root.

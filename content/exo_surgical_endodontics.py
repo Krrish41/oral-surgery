@@ -46,12 +46,12 @@ CHAPTERS = [
 3. **[Predicted]** What is the objective of surgical endodontics?"""
             },
             {
-                "title": "2. Definition and Objectives (Verbatim)",
-                "content": """> Surgical endodontics is defined as "removal of pathologic tissues, other than the contents of root canal to retain a tooth, with pulpal/periapical involvement". (`OMS Reference` [p343])
+                "title": "2. Definition and Objectives",
+                "content": """> **Surgical endodontics:** "removal of pathologic tissues, other than the contents of root canal to retain a tooth, with pulpal/periapical involvement". (`OMS Reference` [p343])
 
-> Apicoectomy, apical surgery, endodontic surgery, root resection, root amputation, periradicular surgery are the terms which are used for surgery involving the root apex to treat the apical infection. It is the cutting off of the apical portion of the root and curettage of periapical necrotic, granulomatous, inflammatory or cystic lesions. (`OMS Reference` [p343])
+> **Apicoectomy:** "Apicoectomy, apical surgery, endodontic surgery, root resection, root amputation, periradicular surgery are the terms which are used for surgery involving the root apex to treat the apical infection. It is the cutting off of the apical portion of the root and curettage of periapical necrotic, granulomatous, inflammatory or cystic lesions." (`OMS Reference` [p343])
 
-> In spite of good endodontic treatment, if periapical lesions are not resolved, then apical surgery is undertaken. Objectives of surgical endodontics are to ensure the placement of a proper seal between the periodontium and the root canal foramina. (`OMS Reference` [p343])"""
+> **Objectives of surgical endodontics:** "In spite of good endodontic treatment, if periapical lesions are not resolved, then apical surgery is undertaken. Objectives of surgical endodontics are to ensure the placement of a proper seal between the periodontium and the root canal foramina." (`OMS Reference` [p343])"""
             },
             {
                 "title": "3. Indications",
@@ -223,7 +223,7 @@ Clinical figures in the source: Fig 21.3 persistent sinus tract after root canal
 ### Points to remember (`OMS Reference` [p346])
 Objectives and indications for surgical endodontics; contraindications; procedure and steps of apicoectomy; complications.
 
-Note [extra]: the chapter's bibliography (for Chapters 18 to 21, `OMS Reference` [p346-p347]) lists the references cited in Chapters 18 to 21 (for example Akadiri 2009, Archer 1975, Dodson 2012, Howe 1960, MacGregor 1985, Pell and Gregory 1933, Pogrel 2004/2007/2012, Renton 2001, Santamaria 1997, Ward 1956, Yuasa 2002); pages 348 and 349 are a blank page and the Section 5 divider."""
+Note [extra]: the chapter's bibliography (for Chapters 18 to 21, `OMS Reference` [p346-p347]) lists the references cited in Chapters 18 to 21 (for example Akadiri 2009, Archer 1975, Dodson 2012, Howe 1960, MacGregor 1985, Pell and Gregory 1933, Pogrel 2004/2007/2012, Renton 2001, Santamaria 1997, Ward 1956, Yuasa 2002)."""
             },
             {
                 "title": "High-Yield Viva Pearls: Examiner Q&A",

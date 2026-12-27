@@ -593,7 +593,9 @@ Deep impacted tooth with much bone coverage; large bulbous crown locked under th
                 "title": "3. Coronectomy (Intentional Partial Odontectomy)",
                 "content": """(`OMS Reference` [p338], Figs 20.35A to C)
 
-**Definition and purpose:** the alternative surgical option for impacted mandibular third molars in **significantly close proximity to the IAN,** avoiding injury to the IAN. It involves **removal of the crown of a mandibular healthy impacted third molar from the roots, in healthy patients (40 years and above);** also termed **intentional partial odontectomy.**
+> **Coronectomy (intentional partial odontectomy):** "It involves removal of a crown of mandibular healthy impacted third molar from the roots, in healthy patients (40 years and above). It is also termed as intentional partial odontectomy." (`OMS Reference` [p338])
+
+It is the alternative surgical option for impacted mandibular third molars in **significantly close proximity to the IAN,** avoiding injury to the IAN.
 
 **Basis:** it is common practice for broken root fragments that are difficult to remove to be left in situ, and most heal uneventfully.
 

@@ -38,7 +38,7 @@ CHAPTERS_A = [
 4. Intravenous infusion equipment"""),
             ("Anesthesia Machine", """(`OMS Reference` [p235])
 
-**Word for word:** "Anesthesia machine is an equipment, by which the operator can deliver a desired concentration of a mixture of anesthetic agents (gases as well as liquids) in an inhalational (gaseous) form with oxygen and/or air, which serves as a vehicle to carry this mixture to its outlet (Figs 13.1A and B)."
+> **Anesthesia machine:** "Anesthesia machine is an equipment, by which the operator can deliver a desired concentration of a mixture of anesthetic agents (gases as well as liquids) in an inhalational (gaseous) form with oxygen and/or air, which serves as a vehicle to carry this mixture to its outlet (Figs 13.1A and B)."
 
 **Simplest form:** a metal frame taking central pipelines and cylinders (oxygen, nitrous oxide, air), flow meters, vaporizers, an **oxygen flush** (emergency oxygen knob), a working platform and a top tray for monitors.
 
@@ -93,7 +93,7 @@ Computer based integrated systems with controls, displays and alarms, incorporat
         [
             ("Definition and Components", """(`OMS Reference` [p236])
 
-**Word for word:** "Breathing system is an assembly of equipment that not only carries anesthetic mixture from the outlet of anesthesia machine to the patient, but also allows to monitor and control patient's breathing (Fig. 13.1A)."
+> **Breathing system:** "Breathing system is an assembly of equipment that not only carries anesthetic mixture from the outlet of anesthesia machine to the patient, but also allows to monitor and control patient's breathing (Fig. 13.1A)."
 
 1. Bag mount with a **reservoir bag** (1.5 to 2 L)
 2. Long (**1 metre**) corrugated rubber or plastic breathing tube or tubes

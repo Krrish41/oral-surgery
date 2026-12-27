@@ -37,17 +37,17 @@ Printed: "As for general anesthesia, only patients who satisfy The American Soci
 Early work: **Langa** (nitrous oxide) and **Jorgensen** (intravenous agents)."""),
             ("Conscious and Minimal Sedation", """(`OMS Reference` [p261])
 
-**Conscious sedation:** "It basically consists of a minimally depressed level of consciousness that retains the patient's ability to independently and continuously maintain an airway and respond appropriately to physical stimulation or verbal command and that is produced by a pharmacological or non-pharmacological method or a combination of both."
+> **Conscious sedation:** "It basically consists of a minimally depressed level of consciousness that retains the patient's ability to independently and continuously maintain an airway and respond appropriately to physical stimulation or verbal command and that is produced by a pharmacological or non-pharmacological method or a combination of both."
 
-**Minimal sedation:** "It comprises of a minimally depressed level of consciousness produced by a pharmacological method that retains the patient's ability to independently and continuously maintain an airway and respond normally to tactile stimulation and verbal command. Although cognitive function and coordination may be modestly impaired, ventilatory and cardiovascular functions are unaffected." """),
+> **Minimal sedation:** "It comprises of a minimally depressed level of consciousness produced by a pharmacological method that retains the patient's ability to independently and continuously maintain an airway and respond normally to tactile stimulation and verbal command. Although cognitive function and coordination may be modestly impaired, ventilatory and cardiovascular functions are unaffected." """),
             ("Moderate and Deep Sedation", """(`OMS Reference` [p261])
 
-**Moderate sedation:** "It is a drug-induced depression of consciousness during which patients respond purposefully to verbal commands either alone or accompanied by light tactile stimulation. No interventions are required to maintain a patent airway, and spontaneous ventilation is adequate. Hemodynamic stability is usually maintained."
+> **Moderate sedation:** "It is a drug-induced depression of consciousness during which patients respond purposefully to verbal commands either alone or accompanied by light tactile stimulation. No interventions are required to maintain a patent airway, and spontaneous ventilation is adequate. Hemodynamic stability is usually maintained."
 
-**Deep sedation:** "Deep sedation is a drug-induced depression of consciousness during which patients cannot be easily aroused but respond purposefully following repeated or painful stimulation. The ability to independently maintain ventilatory function may be impaired. Patients may require assistance in maintaining a patent airway, and spontaneous ventilation may be inadequate. Hemodynamic stability is usually maintained." """),
+> **Deep sedation:** "Deep sedation is a drug-induced depression of consciousness during which patients cannot be easily aroused but respond purposefully following repeated or painful stimulation. The ability to independently maintain ventilatory function may be impaired. Patients may require assistance in maintaining a patent airway, and spontaneous ventilation may be inadequate. Hemodynamic stability is usually maintained." """),
             ("General Anesthesia", """(`OMS Reference` [p261])
 
-"General anesthesia is a drug-induced loss of consciousness during which patients are not arousable even by painful stimulation. The ability to independently maintain ventilator function is often impaired. Patients require assistance in maintaining a patent airway, and positive pressure ventilation may be required because of depressed spontaneous ventilation or drug-induced depression of neuromuscular function. Cardiovascular function may be impaired." """),
+> **General anesthesia:** "General anesthesia is a drug-induced loss of consciousness during which patients are not arousable even by painful stimulation. The ability to independently maintain ventilator function is often impaired. Patients require assistance in maintaining a patent airway, and positive pressure ventilation may be required because of depressed spontaneous ventilation or drug-induced depression of neuromuscular function. Cardiovascular function may be impaired." """),
         ],
         [("The continuum", ["Level", "Response", "Airway", "Ventilation", "Circulation"],
           [["Minimal", "Normal to voice and touch", "Unaffected", "Unaffected", "Unaffected"],
@@ -235,7 +235,7 @@ Early work: **Langa** (nitrous oxide) and **Jorgensen** (intravenous agents)."""
 - Sedation: **1 to 2 micrograms/kg IV** with midazolam, methohexitone or propofol."""),
             ("Neurolept Analgesia", """(`OMS Reference` [p263])
 
-**Definition:** "The term describes a state of indifference and immobilization where patient becomes pain free (analgesic), deeply sedated and partially or wholly amnesic, but yet remains capable of obeying commands and answering simple questions."
+> **Neurolept analgesia:** "The term describes a state of indifference and immobilization where patient becomes pain free (analgesic), deeply sedated and partially or wholly amnesic, but yet remains capable of obeying commands and answering simple questions."
 
 - Produced by **Innovar** (droperidol and fentanyl).
 - Droperidol: tranquilizer and powerful antiemetic, up to 6 hours; fentanyl at most 45 minutes.

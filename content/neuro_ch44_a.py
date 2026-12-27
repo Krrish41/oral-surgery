@@ -35,7 +35,7 @@ CHAPTERS = [
         [
             ("Definition and History", """(`OMS Reference` [p943])
 
-> "Trigeminal neuralgia (TN) is defined as sudden, usually unilateral, severe, brief, stabbing, lancinating, paroxysmal, recurring pain in the distribution of one or more branches of 5th cranial nerve."
+> **Trigeminal neuralgia (TN):** "Trigeminal neuralgia (TN) is defined as sudden, usually unilateral, severe, brief, stabbing, lancinating, paroxysmal, recurring pain in the distribution of one or more branches of 5th cranial nerve."
 
 - It is a truly agonizing condition: the patient may clutch the hand over the face, with spasmodic contractions of the facial muscles during attacks. This led to the archaic name **Tic Douloureux** (painful jerking).
 

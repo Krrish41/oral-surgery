@@ -27,7 +27,7 @@ CHAPTERS = [
         [
             ("Definition and Epidemiology", """(`OMS Reference` [p417])
 
-**Dentofacial deformity**, word for word: "the deviation from normal facial proportions and dental relationships that are severe enough to bring about esthetic and functional as well as psychological problems".
+> **Dentofacial deformity:** "the deviation from normal facial proportions and dental relationships that are severe enough to bring about esthetic and functional as well as psychological problems".
 
 - Variations in facial proportions within normal limits make a face interesting; the harmony and symmetry of each segment contribute to total beauty.
 - Deviation from normal facial development brings an unpleasant appearance with disturbance of **esthetics and function**.
@@ -91,10 +91,9 @@ A biologically acceptable **dental compensation** built in to mask the skeletal 
 Undertake it only after careful patient selection and examination for final facial esthetics and occlusal stability. A satisfactory occlusion bought at the expense of undesirable facial esthetics is of little value and **should not be attempted**."""),
             ("Orthognathic Surgery", """(`OMS Reference` [p425])
 
-"Orthognathic surgery includes surgical repositioning of the jaw and/or dentoalveolar segments." It is used to correct a **severe skeletal discrepancy after growth has ceased**.
+> **Orthognathic surgery:** "Orthognathic surgery is the art and science of diagnosis, treatment planning and execution of treatment by combining orthodontics and oral and maxillofacial surgery to correct musculoskeletal, dento-osseous, and soft tissue deformities of the jaws and associated structures."
 
-"Orthognathic surgery is the art and science of diagnosis, treatment planning and execution of treatment by combining orthodontics and oral and maxillofacial surgery to correct musculoskeletal, dento-osseous, and soft tissue deformities of the jaws and associated structures."
-
+- "Orthognathic surgery includes surgical repositioning of the jaw and/or dentoalveolar segments." It is used to correct a **severe skeletal discrepancy after growth has ceased**.
 - In severe deformities **orthodontics alone** may compromise esthetics and stability.
 - **Surgery alone** may compromise function and stability.
 - **Objective:** best function, best esthetics and best stability, so enhancing personality, lifestyle and self-esteem."""),

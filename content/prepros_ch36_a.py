@@ -71,7 +71,7 @@ Since the end of World War II, better materials, more accurate processing and a 
 
 The principles of **form and function** guide prosthodontics towards the most natural cosmetic and functional result. A significant number of patients can never use dentures effectively because of **bone atrophy, soft tissue hypertrophy or localized soft and hard tissue problems** (or all of them) that have progressed beyond prosthetic accommodation. Frenal attachments, exostoses and tori cause no trouble while teeth are present, but after tooth loss they hinder denture stability and reduce masticatory function.
 
-> **Preprosthetic surgery** "is carried out to reform/redesign soft/hard tissues, by eliminating biological hinderances to receive comfortable and stable prosthesis." (`OMS Reference` [p621])
+> **Preprosthetic surgery:** "is carried out to reform/redesign soft/hard tissues, by eliminating biological hinderances to receive comfortable and stable prosthesis." (`OMS Reference` [p621])
 
 It reforms the denture bearing area to create an oral environment that supports a functional and esthetically acceptable appliance, and modifies ridge anatomy to aid retention of conventional dentures. Since intraosseous implants became available, additional procedures are also done to receive implants."""),
             ("Objective and Aims", """(`OMS Reference` [p621])
@@ -421,7 +421,7 @@ Usually a concavity lies just below the crest with a prominent mylohyoid ridge b
 6. Return the flap, check the whole lingual vestibule with digital pressure for sharp areas, suture."""),
             ("Tori: Definition, Sites, Incidence and Indications for Removal", """(`OMS Reference` [p630])
 
-> **Torus** "is exostosis/overgrowth of cortical/cortico-cancellous bone, which is localized to particular area, usually benign and asymptomatic and slow growing. Origin is unknown." (`OMS Reference` [p630])
+> **Torus:** "is exostosis/overgrowth of cortical/cortico-cancellous bone, which is localized to particular area, usually benign and asymptomatic and slow growing. Origin is unknown." (`OMS Reference` [p630])
 
 | Feature | Maxillary (palatal) torus | Mandibular torus |
 |---|---|---|
@@ -570,7 +570,7 @@ Seen on the palate, at the vestibular depth (obliterating the sulcus) or lingual
         [
             ("Definition and Indications", """(`OMS Reference` [p635])
 
-> **Frenal attachment** "is a thin band of fibrous tissue and a few muscle fibers covered by mucous membrane." (`OMS Reference` [p635])
+> **Frenal attachment:** "is a thin band of fibrous tissue and a few muscle fibers covered by mucous membrane." (`OMS Reference` [p635])
 
 The **maxillary midline frenum** is most common; lingual frenum in some patients; maxillary and mandibular frena also in premolar-molar areas.
 

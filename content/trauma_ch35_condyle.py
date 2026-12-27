@@ -205,7 +205,7 @@ CHAPTERS = [
                 "title": "2. Lindhal's Comprehensive Classification (1977)",
                 "content": """(`OMS Reference` [p607-p608])
 
-> Comprehensive classification: Proposed by Lindhal (1977), this required radiographs in two planes at right angles to each other. (`OMS Reference` [p607])
+> **Comprehensive classification:** "Proposed by Lindhal (1977), this required radiographs in two planes at right angles to each other." (`OMS Reference` [p607])
 
 To describe a condylar fracture under this system, the following details must be noted:
 
@@ -858,11 +858,11 @@ Many times **ankylosis, malocclusion, continued pain and dysfunction** are resid
                 "title": "2. Malunion (Dysarthrosis or Meta-arthrosis) and Pseudoarthrosis",
                 "content": """(`OMS Reference` [p616])
 
-> **Dysarthrosis:** Here morphological change is seen in unreduced fracture dislocation producing nonarticulating deformed condyle. The malunion results in disturbance in anatomy as well as in function. Patient will have pain and limitation of movements of lower jaw (Figs 35.23A to E). (`OMS Reference` [p616])
+> **Dysarthrosis:** "Here morphological change is seen in unreduced fracture dislocation producing nonarticulating deformed condyle. The malunion results in disturbance in anatomy as well as in function. Patient will have pain and limitation of movements of lower jaw (Figs 35.23A to E)." (`OMS Reference` [p616])
 
-> **Meta-arthrosis:** It is result of healed fracture in malposition, but it produces no symptoms. These are the type of joints with altered anatomy, but functionally acceptable (anatomically altered, transformed, modified joints) (Figs 35.24A to C). (`OMS Reference` [p616])
+> **Meta-arthrosis:** "It is result of healed fracture in malposition, but it produces no symptoms. These are the type of joints with altered anatomy, but functionally acceptable (anatomically altered, transformed, modified joints) (Figs 35.24A to C)." (`OMS Reference` [p616])
 
-> **Pseudoarthrosis:** False joint, very painful during normal excursions. Condylectomy may be required. (`OMS Reference` [p616])
+> **Pseudoarthrosis:** "False joint, very painful during normal excursions. Condylectomy may be required." (`OMS Reference` [p616])
 
 **Points to Remember (chapter end):** classification and etiological factors of condylar fractures; diagnostic findings of condylar fractures; treatment of condylar fractures `[p616]`."""
             },

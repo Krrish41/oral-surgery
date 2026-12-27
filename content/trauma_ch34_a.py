@@ -355,7 +355,7 @@ Open reduction was previously **reserved for displaced fractures in the angle an
                 "title": "2. Intraoral Approach: Symphysis and Parasymphysis Region",
                 "content": """(`OMS Reference` [p588-p590])
 
-> Adequate exposure of a fracture site allows anatomic reduction of the fragments and proper placement of the hardware. Proper incision design allows adequate access to the fractured mandible with minimum morbidity. In some instances, lacerations provide direct access to the fractured mandible (Figs 34.3 to 34.13). (`OMS Reference` [p588])
+> "Adequate exposure of a fracture site allows anatomic reduction of the fragments and proper placement of the hardware. Proper incision design allows adequate access to the fractured mandible with minimum morbidity. In some instances, lacerations provide direct access to the fractured mandible (Figs 34.3 to 34.13)." (`OMS Reference` [p588])
 
 **Anterior vestibular approach, termed the "degloving incision"** `[p588]`
 
@@ -541,7 +541,7 @@ Open reduction was previously **reserved for displaced fractures in the angle an
 - **Temporary IMF is removed before extubation** if done under GA. In the **immediate postoperative period no IMF should be given**; **next day IMF can be done**. **Sutures are removed on the 5th-7th day.**
 - The **stainless steel wires remain within the bone permanently** and removal is not necessary, since it is **inert** and does not cause inflammation or irritation unless sepsis has been introduced.
 
-(Text note: the passage says "IML"; read as IMF.)"""
+(The passage prints "IML"; IMF is meant.)"""
             },
             {
                 "title": "5. Detached Fragments of Bone",
@@ -691,7 +691,18 @@ As per the **old concepts**, teeth in the line of fracture were considered a **p
 - **Advanced caries**
 - **Root stumps.**
 
-(Only a fragment of one figure caption is legible, "a tooth should be extracted prior to fracture reduction", without its context; the captions of Figs 34.14 to 34.17 are not readable in the text layer and were not used.)"""
+**What the figures show** (Figs 34.14 to 34.17) `[p594-p596]`
+
+| Tooth in the fracture line | What is done |
+| :--- | :--- |
+| Completely enclosed in bone, near the line | **Can be retained** |
+| Root fractured and exposed in the line | **Extracted** |
+| Root exposed, without bone around it | Extracted, or **preserved after root canal treatment** |
+| Parasymphysis fracture: broken root tip of the first lower premolar, second line near the second premolar | **Endodontic treatment** of both teeth after reduction and plate fixation |
+| Impacted lower third molar in an angle fracture | Removed **at the time of reduction** |
+| Lower third molar with a fractured root | Extracted **before the reduction** |
+| Line between the roots of the third molar | Removed **before reduction and bone plating** |
+| Line behind the third molar | Reduction and fixation, the third molar is **retained** |"""
             },
             {
                 "title": "High-Yield Viva Pearls: Examiner Q&A",

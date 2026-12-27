@@ -48,7 +48,7 @@ CHAPTERS = [
         [
             ("Definition", """(`OMS Reference` [p657])
 
-> "A cyst is a pathologic cavity or sac within the hard or soft tissues that may contain fluid, semifluid/semisolid or gas and not always lined by epithelium (It may be lined by epithelium, fibrous tissue or occasionally even by neoplastic tissue.)." (`OMS Reference` [p657])
+> **Cyst:** "A cyst is a pathologic cavity or sac within the hard or soft tissues that may contain fluid, semifluid/semisolid or gas and not always lined by epithelium (It may be lined by epithelium, fibrous tissue or occasionally even by neoplastic tissue.)." (`OMS Reference` [p657])
 
 It is a space occupying lesion with an outer wall of definite fibrous connective tissue around a central cavity, the **cyst lumen**; on the inner aspect there is an epithelial lining, most commonly **stratified squamous.**
 
@@ -296,7 +296,7 @@ Assess each case individually and review over a long follow up."""),
         [
             ("Definition, Incidence and Site", """(`OMS Reference` [p662])
 
-> "A dentigerous cyst is one that results because of the enlargement of the follicular space of the whole or part of the crown of an impacted or unerupted tooth and it encloses the crown of an unerupted/impacted tooth at the cementoenamel junction." (`OMS Reference` [p662])
+> **Dentigerous cyst:** "A dentigerous cyst is one that results because of the enlargement of the follicular space of the whole or part of the crown of an impacted or unerupted tooth and it encloses the crown of an unerupted/impacted tooth at the cementoenamel junction." (`OMS Reference` [p662])
 
 **Paget (1863)** coined the term. Teeth of the adult dentition or occasionally supernumeraries.
 
@@ -516,7 +516,7 @@ Unique and pathognomonic. Odontogenic stratified squamous lining **6 to 8 cells*
         [
             ("Definition, Incidence and Site", """(`OMS Reference` [p667]; Fig. 37.8)
 
-> "The radicular cyst is an inflammatory cyst which results due to infection extending from the pulp into surrounding periapical tissues." (`OMS Reference` [p667])
+> **Radicular cyst:** "The radicular cyst is an inflammatory cyst which results due to infection extending from the pulp into surrounding periapical tissues." (`OMS Reference` [p667])
 
 Apical: **periapical radicular cyst**; on the side of the root of a pulpless tooth: **lateral radicular cyst** (distinguish from the developmental lateral periodontal cyst of a vital tooth).
 

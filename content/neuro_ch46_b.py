@@ -221,7 +221,7 @@ For long-standing palsy, where muscle atrophy makes micronerve reconstruction un
         [
             ("Definition and Epidemiology", """(`OMS Reference` [p982])
 
-> "It is defined as an idiopathic paresis or paralysis of the facial nerve of sudden onset (unilateral lower motor neuron paralysis of sudden onset, not related to any other disease elsewhere in the body)."
+> **Bell's palsy:** "It is defined as an idiopathic paresis or paralysis of the facial nerve of sudden onset (unilateral lower motor neuron paralysis of sudden onset, not related to any other disease elsewhere in the body)."
 
 - Named after **Sir Charles Bell**, who in **1821** demonstrated the separation of motor and sensory innervation of the face.
 

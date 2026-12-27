@@ -230,7 +230,7 @@ A dreaded complication with:
 | No nausea or vomiting | Inhibits vitamin B12 metabolism |
 | Nontoxic to liver, kidney, brain | Chronic exposure toxic to staff and abusers |
 
-**Word for word:** "Long-term (chronic) exposure to nitrous oxide in sufficient concentrations can produce irreversible, toxic changes, and should be a concern for dental personnel working in environments in which nitrous oxide is administered to patients." """),
+> **Chronic exposure:** "Long-term (chronic) exposure to nitrous oxide in sufficient concentrations can produce irreversible, toxic changes, and should be a concern for dental personnel working in environments in which nitrous oxide is administered to patients." """),
         ],
         [("Analgesia versus anesthesia with nitrous oxide", ["Property", "Strength"],
           [["Analgesia", "Potent"], ["Anesthesia", "Weak"], ["Relaxation", "None adequate"]])],

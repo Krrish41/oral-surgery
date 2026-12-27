@@ -26,7 +26,7 @@ CHAPTERS = [
         [
             ("Definition and Indications", """(`OMS Reference` [p449])
 
-"Orthognathic surgery is the surgical procedure carried out to to correct the dentofacial deformities, which are not amenable to orthodontic treatment." (the doubled "to" is in the source)
+> **Orthognathic surgery:** "Orthognathic surgery is the surgical procedure carried out to to correct the dentofacial deformities, which are not amenable to orthodontic treatment." (the doubled "to" is in the source)
 
 It is used to improve or correct:
 
@@ -35,7 +35,8 @@ It is used to improve or correct:
 3. Facial skeletal discrepancies associated with documented temporomandibular joint pathology."""),
             ("Osteotomy and Ostectomy", """(`OMS Reference` [p449-p450])
 
-- "Simple splitting of the bone is known as osteotomy and removal of part of the bone is known as ostectomy."
+> **Osteotomy and ostectomy:** "Simple splitting of the bone is known as osteotomy and removal of part of the bone is known as ostectomy."
+
 - In orthognathic surgery the jaw bones are intentionally sectioned at various sites and repositioned at the desired position."""),
             ("History", """(`OMS Reference` [p449], with Table 27.1)
 

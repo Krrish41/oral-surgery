@@ -664,7 +664,7 @@ This horizontal wiring offers **strong fixation** (Fig. 30.6)."""
             },
             {
                 "title": "2. Bone Plate Osteosynthesis: Rationale, Indications, Contraindications, Advantages",
-                "content": """> Rigid internal fixation of these fragments provides three-dimensional stability and eliminates the risk of relapse and promotes better osteosynthesis. (`OMS Reference` [p536])
+                "content": """> "Rigid internal fixation of these fragments provides three-dimensional stability and eliminates the risk of relapse and promotes better osteosynthesis." (`OMS Reference` [p536])
 
 Bone plate osteosynthesis **totally eliminates the need for IMF or minimizes its period**; firm fixation is an ideal requirement for uneventful healing `[p536]`.
 

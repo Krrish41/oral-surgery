@@ -36,7 +36,7 @@ CHAPTERS = [
         [
             ("Definition and Principle", """(`OMS Reference` [p809])
 
-> "Presurgical nasoalveolar molding protocol (NAM) was introduced by Grayson et al. in 1993. NAM is basically used to carry out active molding and repositioning of the nasal cartilages and alveolar processes and also lengthening of the deficient columella."
+> **Nasoalveolar molding (NAM):** "Presurgical nasoalveolar molding protocol (NAM) was introduced by Grayson et al. in 1993. NAM is basically used to carry out active molding and repositioning of the nasal cartilages and alveolar processes and also lengthening of the deficient columella."
 
 - Nasal changes come from **nasal stents** rising from the labial vestibular flange of the intraoral plate.
 - Neonatal cartilage is very plastic and little elastic because of high **hyaluronic acid**, a component of the proteoglycan matrix.

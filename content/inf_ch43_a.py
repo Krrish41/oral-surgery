@@ -57,7 +57,7 @@ CHAPTERS = [
 
 **Word origin:** "osseus" (Latin) bony; "osteon" (Greek) bone; "myelos" marrow; "itis" inflammation. **In 1834, Nelaton first coined the word "osteomyelitis."**
 
-> **Definition:** "By definition osteomyelitis (OML) is an inflammation of medullary portion of bone or bone marrow or cancellous bone. However, the process is rarely confined to medulla. It involves cortical bone and periosteum as well. Therefore, OML may be defined as an inflammatory condition of bone that begins as an infection of medullary cavity and haversian systems of the cortex and extends to involve the periosteum of the affected area." (`OMS Reference` [p904])
+> **Osteomyelitis:** "By definition osteomyelitis (OML) is an inflammation of medullary portion of bone or bone marrow or cancellous bone. However, the process is rarely confined to medulla. It involves cortical bone and periosteum as well. Therefore, OML may be defined as an inflammatory condition of bone that begins as an infection of medullary cavity and haversian systems of the cortex and extends to involve the periosteum of the affected area." (`OMS Reference` [p904])
 
 The inflammation may be **acute, subacute or chronic; localized or involving a larger portion of bone; suppurative or nonsuppurative.** Once a common and dreaded disease (prolonged therapy, disfigurement and dysfunction from loss of jaw bone), its incidence is now less because of **newer antimicrobials, better awareness and better dental health care.** Cases still occur because of (1) **strains of organisms resistant to certain antibiotics** and (2) **more medically handicapped individuals.** It is **an opportunistic disease, as presented by the host to the pathogenic microbe.**
 
@@ -237,7 +237,7 @@ Most cases are caused by **aerobic streptococci (beta-hemolytic streptococci, St
             },
             {
                 "title": "3. Table 43.4: Cierny and Vibhagool Classification and Staging",
-                "content": """(`OMS Reference` [p908]; read from the page image)
+                "content": """(`OMS Reference` [p908])
 
 | Category | Description |
 |---|---|
@@ -738,7 +738,9 @@ Dose and duration depend on the severity and response; with **disruption of the 
                 "title": "2. Principle and Mechanism",
                 "content": """(`OMS Reference` [p915-p916]; Fig. 43.12)
 
-**Definition:** HBO therapy involves **intermittent, usually daily, inhalation of 100% humidified oxygen under pressure greater than one atmosphere absolute pressure (ATA).** The patient is placed in a chamber; oxygen is given by mask or hood. **Each "dive" is 90 minutes;** treatment is given **5 days/week for 30, 60 or more dives in a monoplace chamber at 2.4 ATA for 90 minutes while breathing 100% oxygen twice daily** `[p915]`.
+> **Hyperbaric oxygen (HBO) therapy:** "Hyperbaric oxygen therapy involves the **intermittent, usually daily, inhalation of 100% humidified oxygen under pressure,** greater than one atmospheric absolute pressure (ATA)." `[p915]`
+
+The patient is placed in a chamber; oxygen is given by mask or hood. **Each "dive" is 90 minutes;** treatment is given **5 days/week for 30, 60 or more dives in a monoplace chamber at 2.4 ATA for 90 minutes while breathing 100% oxygen twice daily** `[p915]`.
 
 HBO has emerged as (i) **a potent alternative to surgical reperfusion** and (ii) **an adjunctive enhancement to the host immune response,** used in OML and **osteoradionecrosis (ORN).** It **increases the dose of oxygen dissolved in plasma and delivered to tissues,** reduces hypoxia in affected tissue and **stimulates angiogenesis** in hypovascular tissue; regular periodic elevation of oxygen **enhances the phagocytic ability of leukocytes, stimulates fibroblast growth, increases collagen formation and promotes new capillaries.**
 

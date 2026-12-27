@@ -50,12 +50,10 @@ CHAPTERS = [
 3. **[Predicted]** Three basic principles of transalveolar extraction."""
             },
             {
-                "title": "2. Definitions and Basic Purpose (Verbatim)",
-                "content": """### First dictum (`OMS Reference` [p302])
-> The first dictum of medicine and surgery is "Primum Non Nocere: first do no harm".
+                "title": "2. Definitions and Basic Purpose",
+                "content": """> **First dictum:** The first dictum of medicine and surgery is "Primum Non Nocere: first do no harm". (`OMS Reference` [p302])
 
-### Minor oral surgery (`OMS Reference` [p302])
-> Minor oral surgery comprises of those surgical procedures, which can be comfortably completed by a dentist in not more than 30 minutes. Minor surgical procedures will include carrying out complicated surgical extractions (combination of tooth sectioning, mucoperiosteal flap reflection, bone removal prior to the use of a forceps or elevators), elimination of small lesions in the oral cavity, which are in the hard or soft tissues.
+> **Minor oral surgery:** "Minor oral surgery comprises of those surgical procedures, which can be comfortably completed by a dentist in not more than 30 minutes. Minor surgical procedures will include carrying out complicated surgical extractions (combination of tooth sectioning, mucoperiosteal flap reflection, bone removal prior to the use of a forceps or elevators), elimination of small lesions in the oral cavity, which are in the hard or soft tissues." (`OMS Reference` [p302])
 
 ### Basic purpose of any surgery (`OMS Reference` [p302])
 1. Elimination of disease.
@@ -218,9 +216,9 @@ Comfortable patient; adequate oral opening; adequate flap design to expose the f
 3. **[Predicted]** Why is a properly planned surgical extraction less traumatic?"""
             },
             {
-                "title": "2. Definition and Indications (Verbatim)",
+                "title": "2. Definition and Indications",
                 "content": """### Transalveolar extraction (open or surgical extraction) (`OMS Reference` [p303])
-> Transalveolar extraction is the method used for recovering the roots that are fractured during routine extraction of teeth (routine closed extraction method) for a variety of reasons. It consists of removal of some amount of the bone investing the roots, if required, and using the forceps or elevators to deliver a tooth/root.
+> "Transalveolar extraction is the method used for recovering the roots that are fractured during routine extraction of teeth (routine closed extraction method) for a variety of reasons. It consists of removal of some amount of the bone investing the roots, if required, and using the forceps or elevators to deliver a tooth/root." (`OMS Reference` [p303])
 
 ### Indications for transalveolar surgical extraction (`OMS Reference` [p303])
 1. Any tooth that offers a lot of **resistance** for the elevation technique.
@@ -416,15 +414,12 @@ The maxillary sequence is done first, then the mandibular sequence as listed in 
 3. **[Predicted]** Langer's lines."""
             },
             {
-                "title": "2. Definitions (Verbatim)",
-                "content": """### Incision (`OMS Reference` [p306])
-> The incision is defined as "a cut or a wound deliberately made by an operator in the skin or mucosa using a sharp instrument, such as a surgical blade, cautery, etc. so that the underlying structures can be exposed adequately for surgical access".
+                "title": "2. Definitions",
+                "content": """> **Incision:** The incision is defined as "a cut or a wound deliberately made by an operator in the skin or mucosa using a sharp instrument, such as a surgical blade, cautery, etc. so that the underlying structures can be exposed adequately for surgical access". (`OMS Reference` [p306])
 
-### Flap purpose (`OMS Reference` [p308])
-> Intraoral surgical flaps are made to gain surgical access to the area to be operated or to move tissues from one place to another.
+> **Flap purpose:** "Intraoral surgical flaps are made to gain surgical access to the area to be operated or to move tissues from one place to another." (`OMS Reference` [p308])
 
-### Flap dehiscence (`OMS Reference` [p308])
-> This is seen in the immediate postoperative phase after suturing is done. This means separation of the flap margins or gaping of a wound.
+> **Flap dehiscence:** "This is seen in the immediate postoperative phase after suturing is done. This means separation of the flap margins or gaping of a wound." (`OMS Reference` [p308])
 
 ### Dead space (see topic 4)
 Defined in `OMS Reference` [p309] under Dead Space Elimination."""
@@ -605,15 +600,12 @@ A. Full thickness mucoperiosteal flap (partial thickness also described); B. Env
 3. **[Predicted]** Why is saline irrigation used during bone cutting?"""
             },
             {
-                "title": "2. Definitions (Verbatim)",
-                "content": """### Tissue handling (`OMS Reference` [p309])
-> Respect the tissue and the tissue will respect you (remember this adage).
+                "title": "2. Definitions",
+                "content": """> **Tissue handling:** "Respect the tissue and the tissue will respect you (remember this adage)." (`OMS Reference` [p309])
 
-### Hematoma (`OMS Reference` [p309])
-> Hematoma decreases the vascularity, increases the wound tension, acts as a culture media and makes it susceptible for the development of postoperative wound infection.
+> **Hematoma:** "Hematoma decreases the vascularity, increases the wound tension, acts as a culture media and makes it susceptible for the development of postoperative wound infection." (`OMS Reference` [p309])
 
-### Dead space (`OMS Reference` [p309])
-> Dead space is the area that remains devoid of tissue after closure of the wound. It is created as a result of removal of tissue in the depths of a wound or by not suturing in multiple layers (single layer approximation). Dead space is usually filled with hematoma."""
+> **Dead space:** "Dead space is the area that remains devoid of tissue after closure of the wound. It is created as a result of removal of tissue in the depths of a wound or by not suturing in multiple layers (single layer approximation). Dead space is usually filled with hematoma." (`OMS Reference` [p309])"""
             },
             {
                 "title": "3. Tissue Handling",

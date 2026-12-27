@@ -49,11 +49,11 @@ One of the most significant tumors, with a long history of recognition and contr
 | 1885 | Malassez | Used the term "Adamantinoma" |
 | 1934 | Ivy and Churchill | Coined "ameloblastoma" |
 
-> **Robinson:** "usually unicentric, nonfunctional, intermittent in growth, anatomically benign and clinically persistent." (`OMS Reference` [p707])
+> **Ameloblastoma (Robinson):** "usually unicentric, nonfunctional, intermittent in growth, anatomically benign and clinically persistent." (`OMS Reference` [p707])
 
-> **WHO:** "it is a true neoplasm of enamel organ type tissue, which does not undergo differentiation to a point of enamel formation." (`OMS Reference` [p707])
+> **Ameloblastoma (WHO):** "it is a true neoplasm of enamel organ type tissue, which does not undergo differentiation to a point of enamel formation." (`OMS Reference` [p707])
 
-> **WHO 1992:** "a benign, but locally invasive epithelial odontogenic neoplasm, with strong tendency to recur." (`OMS Reference` [p707])"""),
+> **Ameloblastoma (WHO, 1992):** "a benign, but locally invasive epithelial odontogenic neoplasm, with strong tendency to recur." (`OMS Reference` [p707])"""),
             ("Pathogenesis (Origin)", """(`OMS Reference` [p707])
 
 According to Thoma and Williams, the tumor may be derived from:

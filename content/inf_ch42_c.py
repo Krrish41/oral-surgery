@@ -268,7 +268,7 @@ The masseter has **three layers, fused anteriorly but easily separated posterior
                 "title": "5. Retropharyngeal Space (Prevertebral Space)",
                 "content": """(`OMS Reference` [p889-p890])
 
-**Definition:** a **potential midline space between the pharyngobasilar fascia (attaching the pharyngeal constrictors to the skull base) and the prevertebral fascia.**
+> **Retropharyngeal space:** "It is a **potential midline space between the pharyngobasilar fascia,** which attaches the pharyngeal constrictors to the base of skull, **and prevertebral fascia.**" (`OMS Reference` [p889])
 
 **Involvement:** extension of infection **from the lateral pharyngeal space.**
 
@@ -285,7 +285,7 @@ The masseter has **three layers, fused anteriorly but easily separated posterior
                 "title": "6. Peritonsillar Abscess (Quinsy)",
                 "content": """(`OMS Reference` [p890]; see Fig. 42.39)
 
-**Definition:** a **localized infection in the connective tissue bed between the tonsil and the superior constrictor muscle, between the anterior and posterior pillars of fauces.**
+> **Peritonsillar abscess (quinsy):** "It is a **localized infection in the connective tissue bed between the tonsil and the superior constrictor muscle,** between the anterior and posterior pillars of fauces." (`OMS Reference` [p890])
 
 **Involvement:** infection from the **depth of the tonsillar crypt or supratonsillar fossa;** as a **complication of acute pericoronal abscess,** in which case the abscess points **near the lower pole of the tonsil.**
 
@@ -406,7 +406,7 @@ The masseter has **three layers, fused anteriorly but easily separated posterior
 
 **Word meaning:** "peri" means surrounding, "coronos" pertaining to the crown, "itis" inflammation: **inflammation of the surrounding tissues of the tooth.**
 
-> **Definition:** "an inflammatory process involving the soft tissue covering of the crown of partially erupted or unerupted teeth." (`OMS Reference` [p890])
+> **Pericoronitis:** "an inflammatory process involving the soft tissue covering of the crown of partially erupted or unerupted teeth." (`OMS Reference` [p890])
 
 **Etiology:** usually in teeth **prevented from eruption for a prolonged time,** such as **malpositioned or impacted teeth, mostly mandibular third molars** `[p890]`. **Bilateral concurrent pericoronitis predisposes infectious mononucleosis or Vincent's infection.** **Trauma to the overlying gingiva from the cusps of an opposing tooth is the most common etiology** associated with inflammation due to bacterial invasion `[p891]`.
 

@@ -126,7 +126,7 @@ CHAPTERS_A = [
 **Extra (not from the source):** low solubility speeds onset; potency is measured by MAC, not solubility."""),
             ("Minimum Alveolar Concentration", """(`OMS Reference` [p251])
 
-**Word for word:** "The MAC of an anesthetic agent is \u201cminimum alveolar concentration\u201d in the alveoli (this in fact reflects the concentration in the brain), which produces lack of reflex response to skin incision in 50% of patients."
+> **Minimum alveolar concentration (MAC):** "The MAC of an anesthetic agent is \u201cminimum alveolar concentration\u201d in the alveoli (this in fact reflects the concentration in the brain), which produces lack of reflex response to skin incision in 50% of patients."
 
 **Pathway (Fig. 14.1, Flowchart 14.3):** oxygen bubbled through volatile agent, vapour mixture, anesthetic machine, lungs, diffusion across the alveolar capillary membrane, blood, brain."""),
             ("Table 14.1: Physical Values", """(`OMS Reference` [p252])

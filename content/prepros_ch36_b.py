@@ -40,7 +40,7 @@ CHAPTERS = [
 
 Deepening of the vestibule is considered when vestibular depth is inadequate (mandibular atrophy, high muscle and soft tissue attachments), to increase retention and stability. **Sufficient alveolar bone height must exist**; in extreme atrophy with basal bone resorption it is out of consideration.
 
-> "Deepening of the vestibule without any addition of the bone is termed as "vestibuloplasty" or "sulcoplasty" or "sulcus deepening procedure". Vestibuloplasty is a procedure to increase the depth by uncovering the existing basal bone of the jaws surgically and by repositioning the overlying mucosa, muscle attachments to a lower position in the mandible/superior position in the maxilla." (`OMS Reference` [p637])
+> **Vestibuloplasty:** "Deepening of the vestibule without any addition of the bone is termed as "vestibuloplasty" or "sulcoplasty" or "sulcus deepening procedure". Vestibuloplasty is a procedure to increase the depth by uncovering the existing basal bone of the jaws surgically and by repositioning the overlying mucosa, muscle attachments to a lower position in the mandible/superior position in the maxilla." (`OMS Reference` [p637])
 
 - It can be done in maxilla, mandible or both.
 - **Secondary epithelization vestibuloplasty** is the procedure of choice for extensive scarring, epulis etc.: supraperiosteal dissection raises a flap, which is repositioned superiorly (maxilla) or inferiorly (mandible) and sutured to periosteum; the exposed periosteum heals secondarily. About **50% relapse** of depth follows.
@@ -397,7 +397,7 @@ An unreplaced lost tooth allows **supraeruption** of the opposing tooth and loss
 
 Distraction osteogenesis uses the body's own reparative mechanisms for hard and soft tissue reconstruction; an alternative to bone grafting in selected patients, planned accurately on 3D models.
 
-> "Distraction osteogenesis is a biological process of new bone formation along with its soft tissue, in which slow and controlled distraction of bony segments with preservation of periosteal and medullary blood supply, results in elongation of bone." (`OMS Reference` [p649])
+> **Distraction osteogenesis:** "Distraction osteogenesis is a biological process of new bone formation along with its soft tissue, in which slow and controlled distraction of bony segments with preservation of periosteal and medullary blood supply, results in elongation of bone." (`OMS Reference` [p649])
 
 Tension stimulates new bone (with simultaneous soft tissue expansion) **parallel to the vector of distraction**; miniaturized devices allow small segment DO. **Block et al. and Chin and Toth (1996)** first used it for ridge augmentation before implants; **success 90.4%.**
 
@@ -421,7 +421,7 @@ Tension stimulates new bone (with simultaneous soft tissue expansion) **parallel
 | Consolidation | **3 to 4 months** |"""),
             ("Horizontal Distraction", """(`OMS Reference` [p650-p651]; Figs 36.37)
 
-With a **Class III** residual ridge relationship, horizontal distraction after Le Fort I osteotomy of the edentulous maxilla can be used. The book reports the first such case in the world in 2006, with intraoral distractors and 10 mm advancement (the caption text is partly unreadable)."""),
+With a **Class III** residual ridge relationship, horizontal distraction after Le Fort I osteotomy of the edentulous maxilla can be used. The book reports the first such case in the world in 2006: a 45-year-old woman with a Class III arch relationship, Le Fort I osteotomy and intraoral distractors on both sides, dentures fixed with peralveolar and circummandibular wiring, distraction after a **latency period of 5 days**, **10 mm** of horizontal advancement, and a stable result after 3 years `[p651]`."""),
             ("Piezosurgical Ridge Expansion (Ridge Split) with Immediate Implant", """(`OMS Reference` [p651-p652]; Figs 36.38)
 
 Long-standing edentulism leaves a thin ridge. Alternatives: guided bone regeneration with or without particulate bone and barriers, symphysis/ramus onlay grafts, interpositional osteoplasty. Ridge expansion increases available bone volume and leaves an ideal regenerative space.

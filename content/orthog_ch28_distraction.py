@@ -27,7 +27,7 @@ CHAPTERS = [
         [
             ("Definition", """(`OMS Reference` [p482])
 
-"Distraction osteogenesis (DO) is the technique of bone lengthening in which osteotomized bone is moved apart and there is neo bone regenerate between the two separated bony ends."
+> **Distraction osteogenesis (DO):** "Distraction osteogenesis (DO) is the technique of bone lengthening in which osteotomized bone is moved apart and there is neo bone regenerate between the two separated bony ends."
 
 - As defined by **Ilizarov**, osteodistraction uses the body's **own repair mechanism** to generate new bone.
 - Soft tissues also regenerate (skin, mucosa, muscle, neurovascular tissue), so it is sometimes called **distraction histogenesis**."""),

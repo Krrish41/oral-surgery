@@ -350,7 +350,7 @@ Because of these extra-articular factors, the function of the TMJ may be hampere
 
 It is brought about by extra-articular causes and is also labelled **false ankylosis**.
 
-> Trismus "is also defined as a condition in which muscle spasm or contracture prevents opening of the mouth (due to infection or other conditions which alter muscle structure)." (`OMS Reference` [p357])"""),
+> **Trismus:** "is also defined as a condition in which muscle spasm or contracture prevents opening of the mouth (due to infection or other conditions which alter muscle structure)." (`OMS Reference` [p357])"""),
             ("Causes of Trismus", """(`OMS Reference` [p357-p358])
 
 | Cause | Details |

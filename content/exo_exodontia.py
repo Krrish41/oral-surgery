@@ -51,29 +51,22 @@ CHAPTERS = [
 3. **[Predicted]** Why are the upper third molars extracted before a LeFort I osteotomy?"""
             },
             {
-                "title": "2. Definitions (Verbatim)",
-                "content": """### Exodontia (`OMS Reference` [p287])
-> Exodontia is a branch of dentistry that deals with the extraction/removal of teeth.
+                "title": "2. Definitions",
+                "content": """> **Exodontia:** "Exodontia is a branch of dentistry that deals with the extraction/removal of teeth." (`OMS Reference` [p287])
 
-### Ideal extraction, Howe (`OMS Reference` [p287])
-> Howe had described an ideal extraction as "the painless removal of the whole tooth/root with minimum trauma to the investing tissues (hard and soft), so that the wound heals uneventfully".
+> **Ideal extraction (Howe):** "the painless removal of the whole tooth/root with minimum trauma to the investing tissues (hard and soft), so that the wound heals uneventfully". (`OMS Reference` [p287])
 
-### Principle of force (`OMS Reference` [p287])
-> Removal of a tooth does not require large amount of force, but fine and controlled force, so that the tooth is gently lifted from alveolar process and not pulled out.
+> **Principle of force:** "Removal of a tooth does not require large amount of force, but fine and controlled force, so that the tooth is gently lifted from alveolar process and not pulled out." (`OMS Reference` [p287])
 
-### Intra-alveolar extraction (`OMS Reference` [p287])
-> Intra-alveolar extraction/traditional/conventional extraction: Removal of a tooth/root by using specially designed dental forceps and elevators. It is also known as closed method of extraction. This method cannot be used in root deformities, hypercementosis, grossly decayed crown/root, brittle tooth/root, endodontically treated tooth/root. The procedure is also termed as simple extraction.
+> **Intra-alveolar extraction/traditional/conventional extraction:** "Removal of a tooth/root by using specially designed dental forceps and elevators. It is also known as closed method of extraction. This method cannot be used in root deformities, hypercementosis, grossly decayed crown/root, brittle tooth/root, endodontically treated tooth/root. The procedure is also termed as simple extraction." (`OMS Reference` [p287])
 
-### Transalveolar extraction (`OMS Reference` [p287])
-> Transalveolar extraction: Carried out by planning surgical flap technique with alveolar bone removal and tooth sectioning of a tooth/root. It is known as open method for extraction or complex/complicated extraction procedure.
+> **Transalveolar extraction:** "Carried out by planning surgical flap technique with alveolar bone removal and tooth sectioning of a tooth/root. It is known as open method for extraction or complex/complicated extraction procedure." (`OMS Reference` [p287])
 
-### Stobie technique (`OMS Reference` [p287])
-> Stobie technique: Extractions of multiple mandibular anterior teeth using dental elevator for teeth extractions.
+> **Stobie technique:** "Extractions of multiple mandibular anterior teeth using dental elevator for teeth extractions." (`OMS Reference` [p287])
 
-### Relative and absolute contraindications (`OMS Reference` [p288])
-> Relative contraindications suggest that the systemic or local conditions of the patient can be modified/improved by proper medication and following certain treatment protocols suggested by the physician, so that uneventful extraction procedure with proper healing is achieved.
+> **Relative contraindications:** "Relative contraindications suggest that the systemic or local conditions of the patient can be modified/improved by proper medication and following certain treatment protocols suggested by the physician, so that uneventful extraction procedure with proper healing is achieved." (`OMS Reference` [p288])
 
-> Absolute contraindications if ignored, then simple extraction may turn into fatal or life-threatening event for the patient."""
+> **Absolute contraindications:** "Absolute contraindications if ignored, then simple extraction may turn into fatal or life-threatening event for the patient." (`OMS Reference` [p288])"""
             },
             {
                 "title": "3. Classification: Techniques of Extraction",
@@ -590,7 +583,9 @@ Seated comfortably with the head rest adjusted; **head, neck and trunk in one li
 - Protection of other teeth and soft tissue.
 - Stabilization of the patient's head, supporting/stabilizing the mandible and alveolar bone.
 - Gaining tactile sensation/information during the procedure.
-- Further listed in the source (text of this bulleted list is partly garbled in the extraction): delivering the whole tooth/root if dislodged, repositioning the uncooperative patient, and compressing the extraction socket.
+- Delivery of the whole tooth, a root or a dislodged filling.
+- Repositioning of the uncooperative patient.
+- Compression of the extraction socket.
 
 | Tooth | Left thumb | Index finger | Other fingers |
 |---|---|---|---|

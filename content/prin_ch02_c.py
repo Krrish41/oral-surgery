@@ -29,7 +29,7 @@ CHAPTERS_C = [
         [
             ("Definition and History", """(`OMS Reference` [p49])
 
-> "The term biopsy most often indicates the removal of suitably representative tissue from a living subject for histological microscopic evaluation and analysis to obtain diagnosis."
+> **Biopsy:** "The term biopsy most often indicates the removal of suitably representative tissue from a living subject for histological microscopic evaluation and analysis to obtain diagnosis."
 
 - Greek: **bios** = life, **opsy** = to look.
 - As printed: "Ruge and Johamvert in 1870, in Berlin, first introduced a concept of biopsy. In 1889, Emarch emphasized on the confirmation of the diagnosis via biopsy." (**Extra:** Emarch is usually spelled Esmarch.)
@@ -138,7 +138,7 @@ Adjuncts, **not a substitute for surgical biopsy**:
 - Light based detection: VELscope, ViziLite Plus, Microlux DL"""),
             ("Exfoliative Cytology", """(`OMS Reference` [p50-p51])
 
-> "Cytology is a branch of pathology dealing with diagnosis at cellular level."
+> **Cytology:** "Cytology is a branch of pathology dealing with diagnosis at cellular level."
 
 - Examination of cells removed physically and their architecture. Introduced by **Papanicolaou and Traunt** (special stain; "Pap smear") to monitor large areas for dysplasia.
 - Most used to screen oral malignancy; helpful in monitoring postradiation change, herpes and pemphigus. For epithelial surface lesions.

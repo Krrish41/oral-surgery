@@ -54,9 +54,9 @@ CHAPTERS = [
             },
             {
                 "title": "2. Introduction, Boundaries and Bones",
-                "content": """> Fractures of the middle-third of the face are seen less frequently than the fractures of the mandible. However, the incidence is increasing due to high-speed transportation accidents. (`OMS Reference` [p542])
+                "content": """> **Incidence:** "Fractures of the middle-third of the face are seen less frequently than the fractures of the mandible. However, the incidence is increasing due to high-speed transportation accidents." (`OMS Reference` [p542])
 
-> Middle-third of the facial skeleton is defined as an area bounded superiorly by a line drawn across the skull from the zygomaticofrontal suture of one side, across the frontonasal and frontomaxillary sutures to the zygomaticofrontal suture on the opposite side, and inferiorly by the occlusal plane of the upper teeth, or if the patient is edentulous, by the upper alveolar ridge. Posteriorly, the region is demarcated by the sphenoethmoidal junction, but includes the free margin of the pterygoid laminae of the sphenoid bone inferiorly. (`OMS Reference` [p542])
+> **Middle-third of the facial skeleton:** "Middle-third of the facial skeleton is defined as an area bounded superiorly by a line drawn across the skull from the zygomaticofrontal suture of one side, across the frontonasal and frontomaxillary sutures to the zygomaticofrontal suture on the opposite side, and inferiorly by the occlusal plane of the upper teeth, or if the patient is edentulous, by the upper alveolar ridge. Posteriorly, the region is demarcated by the sphenoethmoidal junction, but includes the free margin of the pterygoid laminae of the sphenoid bone inferiorly." (`OMS Reference` [p542])
 
 **Bones constituting the middle third (eight paired and two unpaired)** `[p542]`: two maxillae; two palatine bones; two zygomatic bones and their temporal processes; two zygomatic processes of temporal bones; two nasal bones; two lacrimal bones; the **ethmoid bone and its attached conchae (unpaired)**; two inferior conchae; two pterygoid plates of the sphenoid; the **vomer (unpaired)** (Fig. 31.1)."""
             },
@@ -215,7 +215,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. LeFort and Erich Classifications",
-                "content": """> Classification is mainly helpful for communication purpose. The present precise knowledge of the lines of fracture in the middle-third of the facial skeleton, which are produced following injury, is largely due to the experimental studies carried out by a French surgeon, Rene LeFort in 1901 in Paris. (`OMS Reference` [p547])
+                "content": """> "Classification is mainly helpful for communication purpose. The present precise knowledge of the lines of fracture in the middle-third of the facial skeleton, which are produced following injury, is largely due to the experimental studies carried out by a French surgeon, Rene LeFort in 1901 in Paris." (`OMS Reference` [p547])
 
 Following experimental trauma to the **cadaver head with soft tissues removed**, LeFort found that complex fracture patterns could be broadly subdivided into **three groups: LeFort I, II and III** (Fig. 31.9) `[p547]`.
 
@@ -227,7 +227,7 @@ By level `[p547]`: **low-level, mid-level, high-level** fractures.
 
 The general classification of fractures (see mandibular fractures) can also be applied `[p547]`.
 
-> The most universally used classification is LeFort's classification. Clinically, the identical solitary lines may not be seen, but the direction and description of the lines may help in planning the reduction and fixation. (`OMS Reference` [p548])
+> "The most universally used classification is LeFort's classification. Clinically, the identical solitary lines may not be seen, but the direction and description of the lines may help in planning the reduction and fixation." (`OMS Reference` [p548])
 
 Fig. 31.11 `[p547]`: **1 horizontal or Guerin or LeFort I; 2 pyramidal or LeFort II; 3 craniofacial disjunction: transverse or LeFort III**."""
             },
@@ -524,7 +524,7 @@ Fig. 31.11 `[p547]`: **1 horizontal or Guerin or LeFort I; 2 pyramidal or LeFort
             },
             {
                 "title": "2. Zygomatic Complex: Definition and Terminology",
-                "content": """> The zygomaticomaxillary complex plays a key role in the structure, function and esthetics of the facial region. It provides normal cheek contour and separates the orbital contents from the temporal fossa and the maxillary sinus. (`OMS Reference` [p551])
+                "content": """> **Zygomaticomaxillary complex:** "The zygomaticomaxillary complex plays a key role in the structure, function and esthetics of the facial region. It provides normal cheek contour and separates the orbital contents from the temporal fossa and the maxillary sinus." (`OMS Reference` [p551])
 
 As the zygomatic bone is closely associated with the maxilla, frontal and temporal bones, these fractures are called **"zygomatic complex fractures", "zygomaticomaxillary complex fractures" or "tripod fractures"** (some authors describe the zygomaticomaxillary and zygomaticosphenoid sutures as a single unit). **"Tetrapod fracture"** is now considered more accurate because **four suture lines are disrupted**: (1) **zygomaticotemporal**, (2) **zygomaticomaxillary**, (3) **frontozygomatic**, (4) **zygomaticosphenoid** `[p551]`.
 
@@ -722,7 +722,7 @@ In **1985** Rowe changed this classification to stable and unstable varieties, s
             },
             {
                 "title": "2. Diplopia: Definition, Monocular and Binocular",
-                "content": """> Diplopia is a relatively common complication following fractures of the zygomatic complex. It is a blurred, double vision experienced by the patient. Diplopia can be of temporary or permanent nature following injury. (`OMS Reference` [p556])
+                "content": """> **Diplopia:** "Diplopia is a relatively common complication following fractures of the zygomatic complex. It is a blurred, double vision experienced by the patient. Diplopia can be of temporary or permanent nature following injury." (`OMS Reference` [p556])
 
 | Type | Features |
 |---|---|
@@ -875,7 +875,7 @@ Diplopia is common early, mainly from **edema and hemorrhage** around the extrao
             },
             {
                 "title": "2. Enophthalmos: Definition, Causes and Features",
-                "content": """> In simple words, enophthalmos is the inward sinking of the eye. It is a troublesome sequel to the fractures of the zygomatic complex. (`OMS Reference` [p558])
+                "content": """> **Enophthalmos:** "In simple words, enophthalmos is the inward sinking of the eye. It is a troublesome sequel to the fractures of the zygomatic complex." (`OMS Reference` [p558])
 
 **Causes** `[p558]`:
 

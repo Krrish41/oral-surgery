@@ -26,7 +26,7 @@ CHAPTERS = [
         [
             ("Definition and Rationale", """(`OMS Reference` [p439])
 
-**Proffit and White**, word for word, describe severe dentofacial skeletal deformity as "severe problems of jaw function and facial esthetics that require combined orthodontics and surgical treatment."
+> **Severe dentofacial skeletal deformity (Proffit and White):** "severe problems of jaw function and facial esthetics that require combined orthodontics and surgical treatment."
 
 - **Main objective of orthognathic surgery:** a harmonious occlusion and facial appearance by normalizing the position of the teeth and the jaw bones.
 - **Camouflage** (nongrowing patient) places teeth correctly on their bases and coordinates the arches, hiding the skeletal discrepancy.

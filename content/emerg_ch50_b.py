@@ -36,7 +36,7 @@ CHAPTERS = [
         [
             ("Definition and Types", """(`OMS Reference` [p1057])
 
-> "Hemophilias are inherited disorders caused by a decreased activity or absence of coagulation factor VIII or IX."
+> **Hemophilias:** "Hemophilias are inherited disorders caused by a decreased activity or absence of coagulation factor VIII or IX."
 
 - **90%** of inherited hemostatic disorders are hemophilia A, hemophilia B and von Willebrand disease.
 - **Hemophilia A:** factor VIII deficiency; most common; **70-80%** of persons with hereditary coagulopathies.
@@ -153,7 +153,7 @@ Most patients with hemophilia A have factor VIII below 5%."""),
         [
             ("Von Willebrand Disease: Definition and Factor", """(`OMS Reference` [p1059])
 
-> "Von Willebrand disease is an autosomal dominant inherited disorder of coagulation, that results from a quantitative or qualitative abnormality of the plasma protein, i.e. VWF."
+> **Von Willebrand disease:** "Von Willebrand disease is an autosomal dominant inherited disorder of coagulation, that results from a quantitative or qualitative abnormality of the plasma protein, i.e. VWF."
 
 VWF is a glycosylated protein synthesized in **endothelial cells** and **megakaryocytes**.
 
@@ -276,7 +276,7 @@ VWF is a glycosylated protein synthesized in **endothelial cells** and **megakar
 - **Prothrombin ratio (PTR)** = patient's PT / control PT; therapeutic range **2 to 2.5**.
 - PT is not precise and varies between laboratories, because thromboplastins come from different sources and instruments differ; the WHO therefore recommends **INR**.
 
-> "INR is the PTR that would have been obtained if a standard thromboplastin reagent had been used."
+> **INR:** "INR is the PTR that would have been obtained if a standard thromboplastin reagent had been used."
 
 **INR = (patient's PT / control PT)^ISI**
 
@@ -339,7 +339,7 @@ Overall intensity ranges from 2.0 to 4.5."""),
         [
             ("Definition", """(`OMS Reference` [p1061])
 
-> "Shock is a pathophysiologic condition, clinically recognized as a state of inadequate perfusion."
+> **Shock:** "Shock is a pathophysiologic condition, clinically recognized as a state of inadequate perfusion."
 
 - Inadequate blood flow means inadequate delivery of nutrients and inadequate removal of cellular waste, disrupting vital organ function.
 - In late stages the cardiovascular system itself deteriorates and shock becomes progressively worse.
@@ -353,7 +353,7 @@ Based on pathophysiology and hemodynamic changes:
 3. **Septic shock**
 4. **Neurogenic shock**
 
-> "Hypovolemic shock results from a decrease in the circulating or effective intravascular volume."
+> **Hypovolemic shock:** "Hypovolemic shock results from a decrease in the circulating or effective intravascular volume."
 
 It is the **most common type in maxillofacial trauma** and is hemorrhagic or nonhemorrhagic.
 
@@ -484,7 +484,7 @@ Hemorrhage lowers mean systemic filling pressure, venous return and therefore ca
 4. Norepinephrine and dobutamine can also be used."""),
             ("Septic Shock: Definition and Pathophysiology", """(`OMS Reference` [p1062-p1063])
 
-> "Septic shock describes the clinical syndrome corresponding to acute circulatory failure resulting from serious infection."
+> **Septic shock:** "Septic shock describes the clinical syndrome corresponding to acute circulatory failure resulting from serious infection."
 
 - Mostly provoked by **Gram-negative bacteria**; also fungi, viruses, parasites.
 - Arterial hypotension (**systolic below 90 mm Hg or mean below 60 mm Hg**) with altered mental status, changes in organ perfusion, signs of organ failure, reduced urine output and **raised blood lactate (above 2 mEq/L)**.
@@ -517,7 +517,7 @@ Hemorrhage lowers mean systemic filling pressure, venous return and therefore ca
 **Extra (not from the source):** current Surviving Sepsis guidance recommends noradrenaline, not dopamine, as the first-line vasopressor in septic shock."""),
             ("Neurogenic Shock and Vasovagal Syncope", """(`OMS Reference` [p1063])
 
-> "Occasionally shock results without any loss of blood volume whatsoever. Instead, the vascular capacity increases so much that even the normal amount of blood becomes incapable of adequately filling the circulatory system."
+> **Neurogenic shock:** "Occasionally shock results without any loss of blood volume whatsoever. Instead, the vascular capacity increases so much that even the normal amount of blood becomes incapable of adequately filling the circulatory system."
 
 - A major cause is loss of vasomotor tone with massive venous dilatation.
 

@@ -186,7 +186,7 @@ A diverse group characterized by replacement of normal bone by a **fibrous tissu
 
 First described by **von Recklinghausen (1891)**; term "fibrous dysplasia" by **Lichtenstein (1938)**. Pathogenesis not fully understood (trauma, endocrine disturbance; more recently a molecular basis).
 
-> "It is a self-limiting condition, in which normal medullary bone is gradually replaced by an abnormal fibrous connective tissue proliferation." (`OMS Reference` [p731])
+> **Fibrous dysplasia:** "It is a self-limiting condition, in which normal medullary bone is gradually replaced by an abnormal fibrous connective tissue proliferation." (`OMS Reference` [p731])
 
 The mesenchymal tissue contains variable osseous matrix arising by metaplasia, only **woven bone**.
 

@@ -147,7 +147,7 @@ Valuable for differential diagnosis and to separate cyst from tumor; under local
 2. **Enucleation:** with packing; with primary closure; with primary closure and reconstruction/bone grafting."""),
             ("Principle and Indications", """(`OMS Reference` [p684])
 
-> "Marsupialization (Partsch) or decompression refers to creating a surgical window in the wall of the cyst, and evacuation of the cystic contents." (`OMS Reference` [p684])
+> **Marsupialization (Partsch) or decompression:** "Marsupialization (Partsch) or decompression refers to creating a surgical window in the wall of the cyst, and evacuation of the cystic contents." (`OMS Reference` [p684])
 
 It lowers intracystic pressure and promotes shrinkage and bone fill; only the window piece is removed.
 

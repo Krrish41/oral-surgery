@@ -37,7 +37,7 @@ CHAPTERS = [
 - The most common premalignant condition of the oral cavity: chronic and debilitating, with generalized submucosal inflammation and fibrosis causing progressive inability to open the mouth.
 - First described by **Joshi et al. in 1950**, in a woman of Indian origin from Africa.
 
-> "An insidious, chronic mucosal condition affecting any part of oral cavity and sometimes pharynx, associated with fibroelastic transformation of juxtaepithelial connective tissue layer and epithelial atrophy leading to progressive stiffness of the oral mucosa causing trismus and inability to eat." """),
+> **Oral submucous fibrosis:** "An insidious, chronic mucosal condition affecting any part of oral cavity and sometimes pharynx, associated with fibroelastic transformation of juxtaepithelial connective tissue layer and epithelial atrophy leading to progressive stiffness of the oral mucosa causing trismus and inability to eat." """),
             ("Etiological Factors (Box 47.2)", """(`OMS Reference` [p993])
 
 - Areca nut chewing, for example "mawa" and "paan masala" (most probable cause).

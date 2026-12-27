@@ -53,7 +53,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Principles of Treatment",
-                "content": """> The principles of treatment of midfacial fracture consist of the reduction and fixation of the fractured bones to one another and to the skull. Restoration of the occlusion is a must for the correct reduction of the dentulous jaw segments. (`OMS Reference` [p561])
+                "content": """> "The principles of treatment of midfacial fracture consist of the reduction and fixation of the fractured bones to one another and to the skull. Restoration of the occlusion is a must for the correct reduction of the dentulous jaw segments." (`OMS Reference` [p561])
 
 - The **bony framework and buttresses** of the midface must also be repositioned or restored and fixed; **restoration of form restores function**.
 - Reduction and fixation by **conservative or operative methods**, **as early as possible**: the sooner, the greater the prospect of normalcy.
@@ -171,7 +171,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Conservative Treatment",
-                "content": """> Reduction and fixation of the fractured midface is indicated in cases, where surgery is not possible on account of poor general condition of the patient or where there is extensive comminution with tissue loss, making internal skeletal fixation impossible. It may be used also as a supplementary measure with the surgical treatment of midfacial fracture. (`OMS Reference` [p562])
+                "content": """> "Reduction and fixation of the fractured midface is indicated in cases, where surgery is not possible on account of poor general condition of the patient or where there is extensive comminution with tissue loss, making internal skeletal fixation impossible. It may be used also as a supplementary measure with the surgical treatment of midfacial fracture." (`OMS Reference` [p562])
 
 | Method | Detail `[p562]` |
 |---|---|
@@ -311,7 +311,7 @@ Abbreviations: IMF, intermaxillary fixation; ORIF, open reduction and internal f
             },
             {
                 "title": "2. Blow-out Fracture",
-                "content": """> True blow-out fracture occurs as a result of direct trauma to the orbit with an object larger than the globe size (cricket ball injury) (Fig. 32.8). (`OMS Reference` [p564])
+                "content": """> "True blow-out fracture occurs as a result of direct trauma to the orbit with an object larger than the globe size (cricket ball injury) (Fig. 32.8)." (`OMS Reference` [p564])
 
 **Mechanism** `[p564]`: primarily an **increase in hydraulic pressure within the orbit** from compression of the orbital contents; in addition, **forces acting on the bone** play a part. The fractured **orbital floor gives way into the maxillary sinus**; **orbital fatty tissue and sometimes muscles (inferior rectus and inferior oblique) prolapse into the sinus like a hernia**.
 

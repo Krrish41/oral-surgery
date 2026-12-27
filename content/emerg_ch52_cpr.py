@@ -130,7 +130,7 @@ CHAPTERS = [
         [
             ("Aim and Sequence", """(`OMS Reference` [p1081])
 
-> "The major objective of BLS is to maintain oxygenation in lungs, brain and heart with rescue breathing and cardiac compression by which oxygen is transported to tissues before the ACLS."
+> **Objective of BLS:** "The major objective of BLS is to maintain oxygenation in lungs, brain and heart with rescue breathing and cardiac compression by which oxygen is transported to tissues before the ACLS."
 
 - This chapter gives the sequence **airway, breathing, circulation (ABC)**; each part begins with an assessment of response, pulse and respiration.
 
@@ -297,7 +297,7 @@ A quick, effective way to give oxygen from the rescuer's expired air.
 | p1083 | 100-200 |
 | p1084 | 80-100 |
 
-**[WARNING] Answer: 100-120 per minute**, the current AHA figure (extra, not from the source)."""),
+**Answer: 100-120 per minute**, the current AHA figure (extra, not from the source)."""),
             ("Hand Position and Posture", """(`OMS Reference` [p1083-p1084])
 
 1. Victim supine on a firm surface.
@@ -328,7 +328,7 @@ A quick, effective way to give oxygen from the rescuer's expired air.
 
 **Two rescuers:** ratio of compression to ventilation **5:1**.
 
-**[WARNING] Outdated (extra, not from the source):** current adult BLS uses **30:2** for one and two rescuers, as Chapter 51 states (p1072)."""),
+**Outdated (extra, not from the source):** current adult BLS uses **30:2** for one and two rescuers, as Chapter 51 states (p1072)."""),
         ],
         [("Ratios printed in the book", ["Chapter", "One rescuer", "Two rescuers"],
           [["Ch 51 (p1072)", "30:2", "Not stated separately"], ["Ch 52 (p1084)", "18:2", "5:1"]])],
@@ -394,7 +394,7 @@ Continue the ABC of BLS and **defibrillate first**.
 - **Indications:** asystole; bradycardia with hypotension.
 - **Dose as printed:** adults 0.5 mg IV every 3-5 minutes up to a total of **0.4 mg per kg**; children 0.2 mg per kg, minimum 0.1 mg per kg to a maximum of 0.5 mg per kg.
 
-**[WARNING] Source error (extra, not from the source):** the standard adult total is **0.04 mg/kg (about 3 mg)**, and the standard paediatric dose is **0.02 mg/kg, minimum 0.1 mg, maximum 0.5 mg** per dose. Atropine is no longer used for asystole."""),
+**Source error (extra, not from the source):** the standard adult total is **0.04 mg/kg (about 3 mg)**, and the standard paediatric dose is **0.02 mg/kg, minimum 0.1 mg, maximum 0.5 mg** per dose. Atropine is no longer used for asystole."""),
             ("Lignocaine, Calcium and Sodium Bicarbonate", """(`OMS Reference` [p1085-p1086])
 
 **Lignocaine (Xylocaine)**
@@ -469,7 +469,7 @@ Continue the ABC of BLS and **defibrillate first**.
 
 The page prints no time unit; infusions of these drugs are ordinarily per minute.
 
-**[WARNING] Source errors (extra, not from the source):** calcium chloride is dosed in **mg/kg** (not microgram), the amrinone loading dose is **0.75 mg/kg**, and the usual phenylephrine bolus is 50-200 microgram **in total**, not per kg."""),
+**Source errors (extra, not from the source):** calcium chloride is dosed in **mg/kg** (not microgram), the amrinone loading dose is **0.75 mg/kg**, and the usual phenylephrine bolus is 50-200 microgram **in total**, not per kg."""),
             ("Complications", """(`OMS Reference` [p1086])
 
 **Complications of CPR**

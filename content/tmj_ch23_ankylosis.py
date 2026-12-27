@@ -291,7 +291,7 @@ The treatment is **always surgical**; early correction is highly desirable for s
 
 **Why:** in extensive bony ankylosis a broad thick mass obliterates joint, sigmoid notch and coronoid; old structures cannot be identified (the fossa roof, which is the floor of the middle cranial fossa), so mobilisation at joint level is difficult or impossible.
 
-**Definition:** the level of section is **below the previous joint space** and **no substance is interposed** between the cut surfaces.
+> **Gap arthroplasty:** "The term gap arthroplasty is therefore used to describe the operation, in which the level of section is **below that of the previous joint space** and in which, **no substance is interposed** between the two cut bony surfaces." (`OMS Reference` [p384])
 
 1. Two horizontal osteotomy cuts.
 2. Remove the bony wedge between them, creating a gap between fossa roof and ramus.

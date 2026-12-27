@@ -404,7 +404,7 @@ The facial skeleton is the most complex region, in number of parts and their geo
 |---|---|
 | Invasive or interventional | Diagnostic, therapeutic, curative: embolization, delivery of cytotoxic drugs, calculus destruction, angiography, angioplasty |
 | Noninvasive | Plain radiography, CT, MRI, radionuclide (bone scan), ultrasonography |"""),
-            ("Table 2.3 X-ray versus Nuclear Medicine", """(`OMS Reference` [p32], read from the page image)
+            ("Table 2.3 X-ray versus Nuclear Medicine", """(`OMS Reference` [p32])
 
 | X-ray imaging | Nuclear medicine imaging |
 |---|---|

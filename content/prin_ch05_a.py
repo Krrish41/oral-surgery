@@ -29,9 +29,9 @@ CHAPTERS_A = [
 
 Any surgical procedure creates a wound, closed by reapproximating and securing the flaps by suturing for optimum healing.
 
-> "A suture is a strand or thread of material used to approximate tissues and also to ligate blood vessels."
+> **Suture:** "A suture is a strand or thread of material used to approximate tissues and also to ligate blood vessels."
 
-> "To suture is the act of sewing or bringing tissues or flaps edges together and holding them in apposition until normal healing takes place."
+> **To suture:** "To suture is the act of sewing or bringing tissues or flaps edges together and holding them in apposition until normal healing takes place."
 
 Sutures also help the wound withstand functional stresses and resist reopening."""),
             ("Historical Background", """(`OMS Reference` [p109])

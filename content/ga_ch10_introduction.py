@@ -33,11 +33,11 @@ CHAPTERS = [
 - In dentistry it is required in certain cases: to eliminate dental anxiety, relieve pain and immobilize the patient so the dentist can work faster and for longer, reducing multiple visits."""),
             ("Definitions", """(`OMS Reference` [p217])
 
-**American Society of Anesthesiologists (ASA), word for word:** "GA as a drug-induced reversible state of unconsciousness, during which patients are not arousable, even by painful physical stimulation. The ability to independently maintain ventilatory function is often impaired. Patients often require assistance in maintaining a patent airway, and positive pressure ventilation may be required, because of depressed spontaneous ventilation or drug-induced depression of neuromuscular function. Cardiovascular function may be impaired (partial or complete loss of protective reflexes)."
+> **General anesthesia:** "GA as a drug-induced reversible state of unconsciousness, during which patients are not arousable, even by painful physical stimulation. The ability to independently maintain ventilatory function is often impaired. Patients often require assistance in maintaining a patent airway, and positive pressure ventilation may be required, because of depressed spontaneous ventilation or drug-induced depression of neuromuscular function. Cardiovascular function may be impaired (partial or complete loss of protective reflexes)." (American Society of Anesthesiologists, ASA)
 
-**General anesthetic agents:** "General anesthetics agents are drugs, which produce reversible loss of all sensations and consciousness. It usually involves a loss of memory and awareness with insensitivity to painful stimuli, during a surgical procedure."
+> **General anesthesia:** "an artificial state of unresponsiveness, followed by amnesia, maintained by the continuing presence of chemical agents in the brain."
 
-**Also described as:** "an artificial state of unresponsiveness, followed by amnesia, maintained by the continuing presence of chemical agents in the brain." """),
+> **General anesthetic agents:** "General anesthetics agents are drugs, which produce reversible loss of all sensations and consciousness. It usually involves a loss of memory and awareness with insensitivity to painful stimuli, during a surgical procedure." """),
             ("Components", """(`OMS Reference` [p217])
 
 The state of general anesthesia usually includes:
@@ -50,7 +50,7 @@ The state of general anesthesia usually includes:
 No single anesthetic drug used alone can achieve all of these without some disadvantages, so modern practice uses a **combination of drugs**."""),
             ("Balanced Anesthesia", """(`OMS Reference` [p217])
 
-"It is a term used to describe the multidrug approach (in smaller quantities) to managing the patient needs."
+> **Balanced anesthesia:** "It is a term used to describe the multidrug approach (in smaller quantities) to managing the patient needs."
 
 It includes:
 

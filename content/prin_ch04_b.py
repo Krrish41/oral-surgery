@@ -273,7 +273,7 @@ Osteotomies are intentional sectioning of jaw bones and are fixed like fractures
         [
             ("Definition, Need, Indications", """(`OMS Reference` [p103-p104])
 
-> "Surgical drainage is the provision of removal of unwanted harmful contents—pus, blood or other fluids of body organs, cavities or tissues by mechanical means."
+> **Surgical drainage:** "Surgical drainage is the provision of removal of unwanted harmful contents—pus, blood or other fluids of body organs, cavities or tissues by mechanical means."
 
 **Need:** obliterate dead space; remove foreign or harmful material; evacuate fluid, blood or urine.
 

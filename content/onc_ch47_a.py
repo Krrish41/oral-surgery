@@ -43,9 +43,9 @@ CHAPTERS = [
 
 The WHO classified oral precancerous or potentially malignant disorders into two groups in 1972.
 
-> A premalignant lesion is "a morphologically altered tissue in which oral cancer is more likely to occur than its apparently normal counterpart".
+> **Premalignant lesion:** "a morphologically altered tissue in which oral cancer is more likely to occur than its apparently normal counterpart".
 
-> A premalignant condition is "a generalized state associated with significantly increased risk of cancer"."""),
+> **Premalignant condition:** "a generalized state associated with significantly increased risk of cancer"."""),
             ("Classification (Table 47.1)", """(`OMS Reference` [p987])
 
 | Precancerous lesion | Precancerous condition |
@@ -112,7 +112,7 @@ Premalignant lesions are those in which carcinoma may develop. Premalignant cond
 
 The term literally means a "white patch". It is widely regarded as one of the most common precancerous lesions of the oral cavity and cannot be rubbed, dislodged or scraped off easily.
 
-> WHO: a "white patch or plaque that cannot be characterized clinically or pathologically as any other disease, and which is not associated with any physical or chemical agent except the use of tobacco"."""),
+> **Leukoplakia (WHO):** a "white patch or plaque that cannot be characterized clinically or pathologically as any other disease, and which is not associated with any physical or chemical agent except the use of tobacco"."""),
             ("Etiology", """(`OMS Reference` [p987-p988])
 
 - **Tobacco abuse** is the most common factor. Smoking causes more cases than chewing, but transformation is more frequent in chewing related leukoplakia (reported **3-6%**).
@@ -282,7 +282,7 @@ Long term behaviour may be:
 
 The term means a red patch.
 
-> "Bright red velvety plaque or patch that cannot be characterized clinically or pathologically as any other disease".
+> **Erythroplakia:** "Bright red velvety plaque or patch that cannot be characterized clinically or pathologically as any other disease".
 
 - **Tobacco** is the single most common causative factor."""),
             ("Clinical Features", """(`OMS Reference` [p992])

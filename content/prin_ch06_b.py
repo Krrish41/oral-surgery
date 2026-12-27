@@ -220,7 +220,7 @@ Heated air transfers heat to the instruments. It is an alternative method, **par
         [
             ("Definition and Heat Methods", """(`OMS Reference` [p132])
 
-> "Disinfection (high-level disinfection) is the term used for destruction of all pathogenic organisms, such as vegetative forms of bacteria, mycobacteria, fungi and viruses, but not bacterial endospores, from inanimate surfaces such as walls, furnishings and equipment; and antisepsis is the term applicable to living tissues such as skin and mucous membrane."
+> **Disinfection:** "Disinfection (high-level disinfection) is the term used for destruction of all pathogenic organisms, such as vegetative forms of bacteria, mycobacteria, fungi and viruses, but not bacterial endospores, from inanimate surfaces such as walls, furnishings and equipment; and antisepsis is the term applicable to living tissues such as skin and mucous membrane."
 
 | Method | Detail |
 |---|---|
@@ -339,7 +339,7 @@ Classified by property as **bactericidal, sporicidal, viricidal, fungicidal**; u
         [
             ("Definition and List", """(`OMS Reference` [p134])
 
-> "An antiseptic is a chemical disinfectant (usually bacteriostatic in the concentration it is used) that can be diluted sufficiently to be safe for application to living tissues (intact skin, mucous membranes and wounds) while still retaining its antimicrobial property."
+> **Antiseptic:** "An antiseptic is a chemical disinfectant (usually bacteriostatic in the concentration it is used) that can be diluted sufficiently to be safe for application to living tissues (intact skin, mucous membranes and wounds) while still retaining its antimicrobial property."
 
 - Less toxic than disinfectants or sterilizing agents.
 - Notable agents: alcohols, aqueous quaternary ammonium compounds, hexachlorophene, iodophors."""),

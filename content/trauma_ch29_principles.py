@@ -59,11 +59,11 @@ CHAPTERS = [
             },
             {
                 "title": "2. Introduction and Aims of Treatment",
-                "content": """> In view of the large and ever increasing number of facial injuries, it is mandatory for each clinician to have at least some knowledge regarding the primary care and proper referral. Each person subjected to the ordinary risk of everyday life, is a potential candidate for trauma to the face. (`OMS Reference` [p505])
+                "content": """> "In view of the large and ever increasing number of facial injuries, it is mandatory for each clinician to have at least some knowledge regarding the primary care and proper referral. Each person subjected to the ordinary risk of everyday life, is a potential candidate for trauma to the face." (`OMS Reference` [p505])
 
 Various methods for handling maxillofacial trauma evolved after the mass casualties that resulted from the world wars `[p505]`.
 
-> No fixed protocol can govern the treatment of an injured individual, but fundamental principles of treatment with sound surgical basis should be always followed. (`OMS Reference` [p505])
+> "No fixed protocol can govern the treatment of an injured individual, but fundamental principles of treatment with sound surgical basis should be always followed." (`OMS Reference` [p505])
 
 1. Prompt and thorough assessment of the injured patient.
 2. Life-threatening situations should be quickly recognised and treated.
@@ -252,7 +252,7 @@ Airway (A) is covered in the next topic."""
             },
             {
                 "title": "2. A: Maintenance of Patency of Airway",
-                "content": """> Maintenance of patency of airway must be given priority consideration, since adequate oxygenation is vital to life. (`OMS Reference` [p506])
+                "content": """> "Maintenance of patency of airway must be given priority consideration, since adequate oxygenation is vital to life." (`OMS Reference` [p506])
 
 **Maintenance of the airway depends on** `[p506]`:
 
@@ -422,7 +422,7 @@ Airway (A) is covered in the next topic."""
             },
             {
                 "title": "2. Principles and Timing of Repair",
-                "content": """> Thorough wound cleaning, gentle tissue handling, meticulous repair: will result into excellent healing of facial injury. (`OMS Reference` [p508])
+                "content": """> "Thorough wound cleaning, gentle tissue handling, meticulous repair: will result into excellent healing of facial injury." (`OMS Reference` [p508])
 
 - Facial lacerations should be repaired **at the earliest time as soon as the general condition allows**. Early repair lessens edema and prevents granulation tissue formation and infection, leading to **minimum scar formation** `[p508]`.
 - Preferably repair facial wounds **within 6-8 hours**. Because of the **excellent blood supply** to the face, safe primary repair can be done **even after 1 or 2 days** if necessary `[p508-p509]`."""

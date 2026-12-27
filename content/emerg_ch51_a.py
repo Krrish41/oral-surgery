@@ -38,7 +38,7 @@ CHAPTERS = [
         [
             ("Definition", """(`OMS Reference` [p1065])
 
-> "Medical emergency is defined as a sudden unexpected condition demanding urgent attention and treatment."
+> **Medical emergency:** "Medical emergency is defined as a sudden unexpected condition demanding urgent attention and treatment."
 
 - Can occur during treatment, or by chance while a patient or accompanying person is in the waiting area.
 - If not recognized and managed appropriately it can cause significant morbidity and mortality.
@@ -450,14 +450,14 @@ For a person who is **unresponsive and not breathing normally**:
 7. Pinch the nose, seal the mouth, give **two 1-second breaths**, watching the chest rise.
 8. Continue **30 compressions to 2 breaths** until help arrives; do not interrupt compressions for more than **10 seconds** to ventilate.
 
-**[WARNING] Source error (extra, not from the source):** the 2015 AHA rate is **100-120** compressions per minute, not 100-200. Answer 100-120."""),
+**Source error (extra, not from the source):** the 2015 AHA rate is **100-120** compressions per minute, not 100-200. Answer 100-120."""),
             ("Ventilation Devices", """(`OMS Reference` [p1072-p1073])
 
 - Mouth to mouth can be replaced by **mouth to mask** or a **bag-valve-mask (Ambu bag)**: two breaths of 1 second each while watching for chest rise.
 - A person with advanced training can secure the airway with orotracheal intubation or supraglottic devices such as the laryngeal mask."""),
             ("Automatic External Defibrillator", """(`OMS Reference` [p1073])
 
-> "Defibrillation is the term used to describe a controlled electric shock administered to fibrillating heart, which may restore an organized rhythm enabling it to contract effectively."
+> **Defibrillation:** "Defibrillation is the term used to describe a controlled electric shock administered to fibrillating heart, which may restore an organized rhythm enabling it to contract effectively."
 
 - A computerized device that analyses rhythm, decides whether a shock is needed and delivers it.
 - **Ventricular fibrillation is the commonest cause of adult cardiac arrest** and can be defibrillated.

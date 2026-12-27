@@ -53,7 +53,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Introduction and General Anatomy",
-                "content": """> The mandible is the largest, heaviest and strongest bone of the face. (`OMS Reference` [p578])
+                "content": """> "The mandible is the largest, heaviest and strongest bone of the face." (`OMS Reference` [p578])
 
 - The **normal mandible provides a normal airway and proper facial contour**. A **solid movable mandible allows normal chewing, swallowing and speech**.
 - Even though it is a very strong structure, it is **prone to injury because of its prominent position** in the facial skeleton: it is a **common site of election for receiving intentional or unintentional violence** `[p578]`.
@@ -84,7 +84,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Trajectories and Areas of Weakness",
-                "content": """> The bony trajectories transmit and disperse the forces of mastication towards the condyles from the body, thus preventing injury to middle cranial fossa (Fig. 33.2). (`OMS Reference` [p579])
+                "content": """> "The bony trajectories transmit and disperse the forces of mastication towards the condyles from the body, thus preventing injury to middle cranial fossa (Fig. 33.2)." (`OMS Reference` [p579])
 
 Figure 33.2 caption: the mandible is strengthened by the development of **massive compacta**, as well as by the **trajectories of the spongiosa**, in response to the forces of the muscles of mastication `[p579]`.
 
@@ -421,7 +421,7 @@ Explanations given in the text:
 | Dentoalveolar fractures | 3% |
 | Coronoid fractures | 1% |
 
-[NOTE] The table prints symphysis 16% and rest of the body 22% beside body fractures 38%; 16% plus 22% equals 38%, so these read as the parts of the body figure. This is a reading of the table layout, not a statement in the text.
+The table prints symphysis 16% and rest of the body 22% beside body fractures 38%; 16% plus 22% equals 38%, so these read as the parts of the body figure. This is a reading of the table layout, not a statement in the text.
 
 | Table 33.2: Etiology of mandibular fractures | Percent |
 |---|---|
@@ -450,21 +450,21 @@ Explanations given in the text:
                 "title": "3. Kruger's General Classification (Figs 33.3A to E)",
                 "content": """(`OMS Reference` [p582]; Fig. 33.3: A simple fracture; B greenstick fracture, straight line fractured cortex, dotted line bent cortex; C compound comminuted fracture; D compound fracture, arrow exposed bone; E simple comminuted fracture)
 
-> **Simple or closed:** The linear fracture, which does not have communication with the exterior or the interior. Such a fracture does not produce a wound open to the external environment either through the skin, mucosa or periodontal membrane. It may or may not be displaced. (`OMS Reference` [p582])
+> **Simple or closed:** "The linear fracture, which does not have communication with the exterior or the interior. Such a fracture does not produce a wound open to the external environment either through the skin, mucosa or periodontal membrane. It may or may not be displaced." (`OMS Reference` [p582])
 
 Examples: fractures in the region of the **condyle, coronoid process, ascending ramus**, etc.
 
-> **Compound or open:** This fracture has communication with the external environment through skin or with the internal environment through mucosa or periodontal membrane. All the fractures involving the tooth bearing area of the mandible or where an external or intraoral wound is present involving the fracture line. (`OMS Reference` [p582])
+> **Compound or open:** "This fracture has communication with the external environment through skin or with the internal environment through mucosa or periodontal membrane. All the fractures involving the tooth bearing area of the mandible or where an external or intraoral wound is present involving the fracture line." (`OMS Reference` [p582])
 
-> **Comminuted:** A fracture in which the bone is splintered or crushed into multiple pieces. These types are generally due to a greater degree of violence or high velocity impact. Gunshot wounds, where missiles are traveling at a high velocity can produce these fractures. (`OMS Reference` [p582])
+> **Comminuted:** "A fracture in which the bone is splintered or crushed into multiple pieces. These types are generally due to a greater degree of violence or high velocity impact. Gunshot wounds, where missiles are traveling at a high velocity can produce these fractures." (`OMS Reference` [p582])
 
-> **Complicated or complex:** Fractures associated with the damage to the important vital structures complicating the treatment as well as prognosis, for example fractures with injury to the inferior alveolar vessels or nerve, facial nerve or its branches, facial vessels, condylar fractures with associated injuries to middle cranial fossa, etc. (`OMS Reference` [p582])
+> **Complicated or complex:** "Fractures associated with the damage to the important vital structures complicating the treatment as well as prognosis, for example fractures with injury to the inferior alveolar vessels or nerve, facial nerve or its branches, facial vessels, condylar fractures with associated injuries to middle cranial fossa, etc." (`OMS Reference` [p582])
 
-> **Impacted:** It is rarely seen in mandibular fractures and more commonly seen in maxilla. This is a fracture in which one fragment is firmly driven into the other fragment and clinical movement is not appreciable. (`OMS Reference` [p582])
+> **Impacted:** "It is rarely seen in mandibular fractures and more commonly seen in maxilla. This is a fracture in which one fragment is firmly driven into the other fragment and clinical movement is not appreciable." (`OMS Reference` [p582])
 
-> **Greenstick:** A fracture in which one cortex of the bone is broken with the other cortex being bent. It is an incomplete fracture seen in young children because of inherent resilience of the growing bone. (`OMS Reference` [p582])
+> **Greenstick:** "A fracture in which one cortex of the bone is broken with the other cortex being bent. It is an incomplete fracture seen in young children because of inherent resilience of the growing bone." (`OMS Reference` [p582])
 
-> **Pathological:** Spontaneous fracture of the mandible occurring from mild injury or as a result of a normal degree of muscular contraction. This is because of weakness caused due to the pre-existing bone pathological processes. (`OMS Reference` [p582])
+> **Pathological:** "Spontaneous fracture of the mandible occurring from mild injury or as a result of a normal degree of muscular contraction. This is because of weakness caused due to the pre-existing bone pathological processes." (`OMS Reference` [p582])
 
 **Areas of structural weakness may result from** `[p582]`
 
@@ -499,7 +499,7 @@ Examples: fractures in the region of the **condyle, coronoid process, ascending 
 - **Condylar fractures.** (G)
 - **Dentoalveolar region.** (H) `[p583]`
 
-[NOTE] Source difference inside the chapter: the text list gives eight regions (symphysis, canine, body, angle, ramus, coronoid, condylar, dentoalveolar), while the Fig. 33.4 caption numbers seven: 1 coronoid process; 2 condylar process; 3 ramus region; 4 angle region; 5 body region; 6 alveolar process; 7 symphysis region. **Answer: the eight regions of the text list**, which add the canine region."""
+Source difference inside the chapter: the text list gives eight regions (symphysis, canine, body, angle, ramus, coronoid, condylar, dentoalveolar), while the Fig. 33.4 caption numbers seven: 1 coronoid process; 2 condylar process; 3 ramus region; 4 angle region; 5 body region; 6 alveolar process; 7 symphysis region. **Answer: the eight regions of the text list**, which add the canine region."""
             },
             {
                 "title": "5. Other Classifications: Site of Injury, Completeness, Mechanism, Fragments, Integument, Shape",
@@ -733,7 +733,7 @@ Such a classification helps in: **patient selection and treatment planning; eval
 - The page prints a form with **Right hemimandible** and **Left hemimandible** and columns: **fracture category, localization, occlusion, soft tissue, associated fractures** (the example heading reads "FLO").
 - **Example given:** **F0, L1, O0, S0, A0** = **incomplete fracture, precanine, normal occlusion, closed, none**.
 
-[NOTE] The example is printed "FO" with the letter O in the source text; it corresponds to F0 (incomplete fracture) in the category list above.
+The example is printed "FO" with the letter O in the source text; it corresponds to F0 (incomplete fracture) in the category list above.
 
 **Grades of severity: I-V** `[p585]`
 

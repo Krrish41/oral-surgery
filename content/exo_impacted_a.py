@@ -51,25 +51,20 @@ TOPICS = [
 3. **[Predicted]** Age at eruption of mandibular third molar."""
             },
             {
-                "title": "2. Definitions (Verbatim)",
-                "content": """### Impaction: origin and prevalence (`OMS Reference` [p311])
-> The term "impaction" originates from a Latin word "impactus" (wedged).
+                "title": "2. Definitions",
+                "content": """> **Impaction, origin:** The term "impaction" originates from a Latin word "impactus" (wedged). (`OMS Reference` [p311])
 
-> The third molar is the most frequently impacted tooth, with a frequency of occurrence generally reported to be from 16.7% to 68.6% (Queck et al. 2003). The incidence of impacted teeth, excluding third molars, has been reported to vary between 5.6% and 18.8% (Grover et al. 1985). Impacted teeth do not fully erupt in the oral cavity. They are retained for the patient's lifetime, unless surgically removed or exposed and brought into alignment by orthodontics.
+> **Impaction, prevalence:** "The third molar is the most frequently impacted tooth, with a frequency of occurrence generally reported to be from 16.7% to 68.6% (Queck et al. 2003). The incidence of impacted teeth, excluding third molars, has been reported to vary between 5.6% and 18.8% (Grover et al. 1985). Impacted teeth do not fully erupt in the oral cavity. They are retained for the patient's lifetime, unless surgically removed or exposed and brought into alignment by orthodontics." (`OMS Reference` [p311])
 
-### WHO definition (`OMS Reference` [p311])
-> According to World Health Organization (WHO), an impacted tooth is the one that is unable to fully erupt in its normal functional occlusion/location by its expected age of eruption, because it is blocked by overlying soft tissue or bone or another tooth.
+> **Impacted tooth (WHO):** "According to World Health Organization (WHO), an impacted tooth is the one that is unable to fully erupt in its normal functional occlusion/location by its expected age of eruption, because it is blocked by overlying soft tissue or bone or another tooth." (`OMS Reference` [p311])
 
-### Durbeck (1943) (`OMS Reference` [p311])
-> Durbeck WE (1943) defined impaction of a tooth as a cessation of its eruption caused by a physical barrier (detectable by a clinical or radiological examination) in the eruption path or by an ectopic position of a tooth. A physical barrier can be neighboring tooth, dense bone, fibrous tissue or any other pathology or lack of space, or abnormal eruption path.
+> **Impaction (Durbeck, 1943):** "Durbeck WE (1943) defined impaction of a tooth as a cessation of its eruption caused by a physical barrier (detectable by a clinical or radiological examination) in the eruption path or by an ectopic position of a tooth. A physical barrier can be neighboring tooth, dense bone, fibrous tissue or any other pathology or lack of space, or abnormal eruption path." (`OMS Reference` [p311])
 
-### Archer (1975) (`OMS Reference` [p311])
-> Archer (1975) proposed that an impacted tooth or an embedded tooth is the tooth that has failed to erupt completely to its correct normal position in the dental arch, and its eruption potential has been lost.
+> **Impacted tooth (Archer, 1975):** "Archer (1975) proposed that an impacted tooth or an embedded tooth is the tooth that has failed to erupt completely to its correct normal position in the dental arch, and its eruption potential has been lost." (`OMS Reference` [p311])
 
-### Fully and partially impacted (`OMS Reference` [p311])
-> Fully impacted tooth is completely encased in the jaw bone.
+> **Fully impacted tooth:** "Fully impacted tooth is completely encased in the jaw bone." (`OMS Reference` [p311])
 
-> Partially impacted tooth is the one, which is not completely encased in the jaw bone and has communication in the oral cavity."""
+> **Partially impacted tooth:** "Partially impacted tooth is the one, which is not completely encased in the jaw bone and has communication in the oral cavity." (`OMS Reference` [p311])"""
             },
             {
                 "title": "3. Commonly Used Terminologies",
@@ -231,12 +226,12 @@ The causes are not clearly understood and appear **multifactorial.** Currently *
 3. **[Predicted]** Most accepted theory for supernumerary teeth."""
             },
             {
-                "title": "2. Definitions and Features (Verbatim)",
-                "content": """> A supernumerary tooth: It is an extratooth in addition to the normal permanent or deciduous teeth series. (`OMS Reference` [p312])
+                "title": "2. Definitions and Features",
+                "content": """> **Supernumerary tooth:** "It is an extratooth in addition to the normal permanent or deciduous teeth series." (`OMS Reference` [p312])
 
-> Hyperdontia: It is a condition of having supernumerary teeth, which appear in addition to regular number of teeth. They appear in any area of the dental arch and can affect any dental organ. (`OMS Reference` [p312])
+> **Hyperdontia:** "It is a condition of having supernumerary teeth, which appear in addition to regular number of teeth. They appear in any area of the dental arch and can affect any dental organ." (`OMS Reference` [p312])
 
-> Prenatal teeth: Extrateeth seen in infants. (`OMS Reference` [p312])
+> **Prenatal teeth:** "Extrateeth seen in infants." (`OMS Reference` [p312])
 
 ### Features (`OMS Reference` [p312])
 They may be erupted or unerupted or assume an abnormal path of eruption and either resemble or are unlike the other teeth in the group to which they belong; single or multiple, unilateral or bilateral. Those with **normal morphology (eumorphic)** are known as **supplementary teeth;** those that are **rudimentary/smaller** with different morphology are **dysmorphic** (Figs 20.2A to D: inverted mesiodens with cystic lesion on CBCT)."""
@@ -395,10 +390,10 @@ Fifth, sixth and seventh molars are also mentioned in the literature but are rar
 3. **[Predicted]** Name two major risks of intervention."""
             },
             {
-                "title": "2. Definition of Pericoronitis (Verbatim)",
-                "content": """> Pericoronitis is the inflammation/infection of the gingiva surrounding a crown of a partially erupted tooth. (`OMS Reference` [p314])
+                "title": "2. Definition of Pericoronitis",
+                "content": """> **Pericoronitis:** "Pericoronitis is the inflammation/infection of the gingiva surrounding a crown of a partially erupted tooth." (`OMS Reference` [p314])
 
-> It is an acute infection with associated inflammation of gingival and contiguous soft tissue, covering the crown of the partially erupted impacted mandibular third molar and its associated follicle (the gingival tissue covering is also called as operculum). (`OMS Reference` [p316])"""
+> **Pericoronitis:** "It is an acute infection with associated inflammation of gingival and contiguous soft tissue, covering the crown of the partially erupted impacted mandibular third molar and its associated follicle (the gingival tissue covering is also called as operculum)." (`OMS Reference` [p316])"""
             },
             {
                 "title": "3. Indications for Removal of Impacted Third Molars",

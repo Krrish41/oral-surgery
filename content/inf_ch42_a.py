@@ -93,7 +93,7 @@ The **progress of the periapical infection varies** with: (i) **the number and v
 **Types of infection:** **acute** and **chronic.** In the acute stage, infection spreading in the soft tissues takes the forms of **abscess, cellulitis and fulminating infections.**"""
             },
             {
-                "title": "4. Abscess, Cellulitis and Fulminating Infection (Verbatim and Table 42.1)",
+                "title": "4. Abscess, Cellulitis and Fulminating Infection (Table 42.1)",
                 "content": """> **Abscess:** "It is a circumscribed collection of pus in a pathological tissue space. A true abscess is a thick-walled cavity containing pus." (`OMS Reference` [p852])
 
 The suppurative infections are **characteristic of staphylococci, often with anaerobes such as bacteroides,** and are usually associated with a **large accumulation of pus, which requires immediate drainage.** These microorganisms produce **coagulase,** an enzyme that may cause fibrin deposition in citrated or oxalated blood `[p852]`.
@@ -492,7 +492,7 @@ Microorganisms from the infected pulp invade periapical tissues, usually through
             },
             {
                 "title": "3. Lymph Nodes of the Face and Neck and Areas Drained (Table 42.3)",
-                "content": """(`OMS Reference` [p857]; read from the page image)
+                "content": """(`OMS Reference` [p857])
 
 | S.No. | Lymph nodes | Areas drained |
 |---|---|---|

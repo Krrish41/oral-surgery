@@ -131,7 +131,7 @@ Some authors advocate **drainage of all spaces involved by cellulitis or abscess
 
 The abscess is drained surgically **and dental treatment is instituted simultaneously** for quick resolution. It involves **blunt exploration of the entire anatomic space or abscess cavity, opening up all tissue planes within it.** The cavity is **irrigated with betadine and saline solution.** A **drain** is inserted into the depth of the space: through a single incision, or as a **through-and-through drain** (intra- to extraoral); it is **secured to one margin of the incision with a suture** (or to itself in a through-and-through drain) and left **in situ,** in the same fascial space or through another.
 
-> "The method of opening an abscess ensures that no blood vessel or nerve in the vicinity is damaged and is called Hilton's method." (`OMS Reference` [p856])
+> **Hilton's method:** "The method of opening an abscess ensures that no blood vessel or nerve in the vicinity is damaged and is called Hilton's method." (`OMS Reference` [p856])
 
 **Steps of Hilton's method** `[p856-p857]`
 
@@ -285,7 +285,7 @@ The abscess is drained surgically **and dental treatment is instituted simultane
 
 Odontogenic infections can often be managed by **tooth extraction, endodontic therapy and surgical treatment including drainage with adequate antibiotic coverage,** but they may spread through the fascial planes of the head and neck to compromise vital structures or involve distant structures: reports exist of **intracranial, orbital and mediastinal** involvement. The **more commonly involved region is the airway,** at presentation or secondary to **postsurgical edema.** New antibiotics and diagnostic techniques have reduced morbidity and mortality dramatically; in an acute life-threatening condition, adhere to sound surgical principles and protocols.
 
-> **Shapiro** defined fascial spaces as "potential spaces between the layers of fascia. These spaces are normally filled with loose connective tissues and various anatomical structures like veins, arteries, glands, lymph nodes, etc. (The word 'space' is a misnomer. There are no voids in the tissues in actual reality)." (`OMS Reference` [p867])
+> **Fascial spaces (Shapiro):** "potential spaces between the layers of fascia. These spaces are normally filled with loose connective tissues and various anatomical structures like veins, arteries, glands, lymph nodes, etc. (The word 'space' is a misnomer. There are no voids in the tissues in actual reality)." (`OMS Reference` [p867])
 
 **Organization of the cervical fascia** `[p867]`
 
@@ -497,7 +497,7 @@ Infections of the upper lip, incisor and canine area may give **orbital cellulit
                 "title": "5. Buccal Space Infection",
                 "content": """(`OMS Reference` [p871-p872]; Figs 42.16 to 42.18)
 
-**Definition:** the potential space **between the buccinator and the masseter muscle.**
+> **Buccal space:** "Buccal space is the potential space **between buccinator and masseter muscle.**" (`OMS Reference` [p871])
 
 **Boundaries:** anteromedially, **buccinator;** posteromedially, **masseter overlying the anterior border of the ramus;** laterally, **forward extension of deep fascia from the parotid capsule and platysma;** inferiorly, **attachment of the deep fascia to the mandible and depressor anguli oris;** superiorly, the **zygomatic process of the maxilla and zygomaticus major and minor.**
 
@@ -663,7 +663,9 @@ Infections of the upper lip, incisor and canine area may give **orbital cellulit
                 "title": "3. Submandibular Space",
                 "content": """(`OMS Reference` [p877-p879]; Figs 42.24 to 42.27)
 
-**Definition:** the space lies **between the anterior and posterior bellies of digastric.** Its upper part lies beneath the inferior border of the mandible and its lower part deep to the investing layer of deep cervical fascia. The submandibular spaces are considered **anterior extensions of the parapharyngeal space.**
+> **Submandibular space:** "The space lies **between the anterior and posterior bellies of digastric muscles.**" (`OMS Reference` [p877])
+
+Its upper part lies beneath the inferior border of the mandible and its lower part deep to the investing layer of deep cervical fascia. The submandibular spaces are considered **anterior extensions of the parapharyngeal space.**
 
 **Involvement:** most frequently from **mandibular molars;** pus **perforates the lingual cortical plate inferior to the mylohyoid attachment** and passes directly into the space. Also: infection of the **submandibular salivary gland** via lymphatics to the submandibular nodes; extension from the **submental space** or submental nodes; the **posterior part of the sublingual space;** the **middle third of the tongue, posterior floor of the mouth, maxillary teeth, cheek, maxillary sinus and palate.**
 
@@ -696,7 +698,7 @@ Infections of the upper lip, incisor and canine area may give **orbital cellulit
                 "title": "4. Sublingual Space",
                 "content": """(`OMS Reference` [p879-p881]; Figs 42.28 to 42.30)
 
-**Definition:** a **V-shaped trough lying lateral to the muscles of the tongue,** including hyoglossus, genioglossus and geniohyoid.
+> **Sublingual space:** "This space is a **V-shaped trough lying lateral to muscles of tongue,** including hyoglossus, genioglossus and geniohyoid." (`OMS Reference` [p879])
 
 **Involvement:** **mandibular incisors, canines, premolars and sometimes first molars;** their apices are **superior to the mylohyoid.** The infection perforates the lingual cortical plate **below the level of the mucosa of the floor of the mouth** into the sublingual space. It is a **paired space; the two sides communicate anteriorly;** it communicates with the submandibular space around the posterior border of mylohyoid.
 

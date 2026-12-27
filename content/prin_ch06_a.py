@@ -71,7 +71,7 @@ Examples: scrubbing up and preparation of operative sites.
 
 A second wording is given under methods of sterilization (p124):
 
-> "Sterilization can be defined as the use of a physical or chemical procedure to destroy all forms of microorganisms including bacteria, spores, fungi and viruses." """),
+> **Sterilization:** "Sterilization can be defined as the use of a physical or chemical procedure to destroy all forms of microorganisms including bacteria, spores, fungi and viruses." """),
             ("Classification of Instruments", """(`OMS Reference` [p121-p122])
 
 | Class | Definition | Examples | Processing |

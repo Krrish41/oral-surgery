@@ -27,7 +27,7 @@ CHAPTERS_B = [
         [
             ("Laryngeal Mask Airway", """(`OMS Reference` [p242-p243])
 
-**Word for word:** "Laryngeal mask airway (LMA) is a device which is midway between mask and ETT. Just as mask makes an airtight seal around the face, LMA makes an airtight low-pressure seal around laryngeal inlet after inflation of the cuff (Fig. 13.11)."
+> **Laryngeal mask airway:** "Laryngeal mask airway (LMA) is a device which is midway between mask and ETT. Just as mask makes an airtight seal around the face, LMA makes an airtight low-pressure seal around laryngeal inlet after inflation of the cuff (Fig. 13.11)."
 
 - **Parts:** mask, tube at 30 degrees, black line on the tube (to face the upper incisors), pilot balloon.
 - **Versions:** plain, reinforced, intubating, ProSeal. **Sizes:** 1, 1.5, 2, 2.5, 3, 4, 5.

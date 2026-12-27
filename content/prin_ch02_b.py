@@ -80,7 +80,7 @@ Two categories: **conventional** and **computed**.
 
 **Coronal** sections are better, matching the clinical angle of vision, but need more scan time and dose. **Sagittal** sections are taken when indicated.
 
-**Fig. 2.5 legend (masticator or MIF region), read from the page image [p35]**
+**Fig. 2.5 legend (masticator or MIF region) [p35]**
 
 - Structures: hyoid, mylohyoid, mandible, medial pterygoid, masseter, lateral pterygoid, temporalis, parotid gland.
 - Regions and spaces: masseteric, medial pterygoid, superficial temporal, deep temporal, parotid space, parapharyngeal, sublingual, submandibular, adipose tissue lateral to masseter."""),
@@ -427,7 +427,7 @@ ECG records changes in electrical potential with contraction of the heart. It de
         [
             ("Hemoglobin and CBC", """(`OMS Reference` [p46])
 
-> "Hemoglobin (Hb) indicates the oxygen-carrying capacity of blood."
+> **Hemoglobin (Hb):** "Hemoglobin (Hb) indicates the oxygen-carrying capacity of blood."
 
 - **Normal:** females 12-16 g%; males 14-18 g%.
 - Below 12 g% in adults: anemia. Commonest cause is **iron deficiency** from decreased intake of essential compounds (vitamins B1, B6, B12, iron, vitamin C). Also decreased absorption of iron and B6 (sprue, pernicious anemia), marrow depression, blood loss (bleeding piles, gastric or duodenal ulcer, heavy menstrual flow, hemoptysis, postpartum bleeding).

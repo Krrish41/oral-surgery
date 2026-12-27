@@ -113,9 +113,9 @@ Reactions may be **allergy, anaphylaxis, toxicity or idiosyncrasy**. Allergy and
         [
             ("Definition", """(`OMS Reference` [p227])
 
-**Word for word:** "Premedication can be defined as \u201cpreliminary medication\u201d, drugs with specific pharmacological actions, administered preoperatively from a couple of hours to a couple of minutes before the onset of surgery with specific goals to achieve (Table 12.1)."
+> **Premedication:** "Premedication can be defined as \u201cpreliminary medication\u201d, drugs with specific pharmacological actions, administered preoperatively from a couple of hours to a couple of minutes before the onset of surgery with specific goals to achieve (Table 12.1)."
 
-"It is also the term applied to the use of drugs prior to the administration of an anesthetic agent to make anesthesia safer and more agreeable to the patient." """),
+> **Premedication:** "It is also the term applied to the use of drugs prior to the administration of an anesthetic agent to make anesthesia safer and more agreeable to the patient." """),
             ("Objectives: the 10 A's (Table 12.1)", """(`OMS Reference` [p227])
 
 | No. | A | Objective |

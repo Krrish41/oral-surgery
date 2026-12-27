@@ -119,9 +119,11 @@ Branches appearing to arise from it: orbital; palatine (greater and lesser); nas
         [
             ("Definitions", """(`OMS Reference` [p976])
 
-- **Paresis:** weakness (partial dysfunction) of the facial muscles to perform motor functions.
-- **Facial paralysis:** total flaccidity of the facial muscles to perform motor functions.
-- Either is a dreaded functional and esthetic complication.
+> **Paresis:** "Weakness of facial muscles to perform motor functions is called paresis (partial dysfunction)." *(OMS p976)*
+
+> **Facial paralysis:** "Total flaccidity of facial muscles to perform motor functions is called facial paralysis." *(OMS p976)*
+
+Either is a dreaded functional and esthetic complication.
 
 **Problems caused**
 

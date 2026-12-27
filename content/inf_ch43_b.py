@@ -121,7 +121,7 @@ It should be done in the **subacute or chronic stage,** on the principle that **
             },
             {
                 "title": "7. Hudson (2000) Osteomyelitis Treatment Plan (Table 43.6)",
-                "content": """(`OMS Reference` [p924]; read from the page image)
+                "content": """(`OMS Reference` [p924])
 
 | Step | **Acute osteomyelitis, healthy host** | **Acute osteomyelitis, compromised host** |
 |---|---|---|
@@ -408,7 +408,7 @@ Treatment should be **prompt and aggressive.**
                 "title": "2. Definition, Types, Organism and Pathogenesis",
                 "content": """(`OMS Reference` [p926])
 
-> **Definition:** "It is a chronic infection manifesting both granulomatous and suppurative features; and usually involves soft tissues and occasionally bone." (`OMS Reference` [p926])
+> **Actinomycotic osteomyelitis:** "It is a chronic infection manifesting both granulomatous and suppurative features; and usually involves soft tissues and occasionally bone." (`OMS Reference` [p926])
 
 **Types:** (1) **cervicofacial** (about two-thirds of cases; involves the mandible, overlying soft tissues, parotid gland, tongue and maxillary sinuses; secondary spread to other head areas may occur), (2) **thoracic,** (3) **abdominal.**
 
@@ -583,7 +583,7 @@ Tuberculous OML of the jaws, once considered rare, is **rising with isolated pre
     - **ii. Aspirate negative for AFB:** **no incisional biopsy;** a **complete excisional biopsy and debridement** is done and the tissue sent for histopathology; if positive, start Antikoch's therapy.
 - **b. Open lesions:** **biopsy of the sinus tract and deeper tissue;** if positive start Antikoch's and **no surgery immediately, to prevent dissemination (miliary spread by the hematogenous route).** After **6 to 8 weeks** reassess clinically and radiographically for surgery.
 
-**9. Antikoch's treatment** `[p931]`: depends on severity and body weight; usually a **6 month regimen with four drugs.** **Intensive phase: first 4 months, all four drugs: isoniazid, rifampicin, ethambutol and pyrazinamide** (note: the source calls this a 6 month regimen yet gives 4 months for each phase; recorded as unsure, not corrected). **Continuation phase: isoniazid and rifampicin for the next 4 months.** **Ciprofloxacin may be added** (extremely effective in bone tuberculosis). **High protein and carbohydrate diet;** drugs are **hepatotoxic:** monitor for hepatotoxicity with **liver function tests every 6 weeks.**
+**9. Antikoch's treatment** `[p931]`: depends on severity and body weight; usually a **6 month regimen with four drugs.** **Intensive phase: first 4 months, all four drugs: isoniazid, rifampicin, ethambutol and pyrazinamide** (note: the source calls this a 6 month regimen yet gives 4 months for each phase; uncertain, not corrected). **Continuation phase: isoniazid and rifampicin for the next 4 months.** **Ciprofloxacin may be added** (extremely effective in bone tuberculosis). **High protein and carbohydrate diet;** drugs are **hepatotoxic:** monitor for hepatotoxicity with **liver function tests every 6 weeks.**
 
 **10. Long-term follow-up** `[p931-p932]`: ensure **patient compliance;** periodic clinical and radiographic monitoring; **adjustments in the Antikoch's regimen** accordingly; follow for **recurrence.**"""
             },
@@ -684,7 +684,7 @@ Tuberculous OML of the jaws, once considered rare, is **rising with isolated pre
                 "title": "2. Radiation Effects on the Tissues",
                 "content": """(`OMS Reference` [p932])
 
-**Osteoradionecrosis (ORN)** is also known as **radiation OML;** **the most serious late complication of therapeutic radiotherapy (RT) for head and neck cancer,** producing considerable morbidity. It depends on the **technique of RT, particularly the radiation dose to the bone:** a **total dosage of approximately 6,500-7,000 (printed uGy) or greater, particularly to the floor of the mouth and mandible,** significantly elevates the incidence of mandibular ORN; **dose rates in excess of 0.55 (printed uGy/hour)** also elevate risk. Higher doses and rates are used for **T2, T3 and T4** lesions; **radioactive implants within a tumor** also give a higher incidence. (The source prints the units as "uGy"; this is likely a printing error for cGy and is recorded here as unsure.)
+**Osteoradionecrosis (ORN)** is also known as **radiation OML;** **the most serious late complication of therapeutic radiotherapy (RT) for head and neck cancer,** producing considerable morbidity. It depends on the **technique of RT, particularly the radiation dose to the bone:** a **total dosage of approximately 6,500-7,000 (printed uGy) or greater, particularly to the floor of the mouth and mandible,** significantly elevates the incidence of mandibular ORN; **dose rates in excess of 0.55 (printed uGy/hour)** also elevate risk. Higher doses and rates are used for **T2, T3 and T4** lesions; **radioactive implants within a tumor** also give a higher incidence. (The source prints the units as "uGy"; this is likely a printing error for cGy.)
 
 **Ionizing radiation** destroys malignant neoplasms by **damaging the chromosomes** so that cell division is impaired; it induces **inflammatory soft tissue response with erythema, desquamation and pigmentation of the skin.** Radiation injuries affect hard and soft tissues through damage to tissue cells and the vascular system; these are **progressive** and may gradually devitalize bone, leading to **bone and/or soft tissue necrosis in a small percent of patients.**
 
@@ -696,7 +696,7 @@ Tuberculous OML of the jaws, once considered rare, is **rising with isolated pre
                 "title": "3. Definition and Incidence",
                 "content": """(`OMS Reference` [p932])
 
-> **Definition:** "Osteoradionecrosis is an exposure of nonviable, nonhealing, nonseptic lesion in the irradiated bone, which fails to heal without intervention. It is a sequelae of irradiation-induced tissue injury, in which hypocellularity, hypovascularity and hypoxia are the underlying causes." (`OMS Reference` [p932])
+> **Osteoradionecrosis:** "Osteoradionecrosis is an exposure of nonviable, nonhealing, nonseptic lesion in the irradiated bone, which fails to heal without intervention. It is a sequelae of irradiation-induced tissue injury, in which hypocellularity, hypovascularity and hypoxia are the underlying causes." (`OMS Reference` [p932])
 
 Clinically ORN may appear as a **sequestrum or dead bone, osteopenic and fibrotic.** Although lesions may be infected, this is a **secondary event** that gives the bacteria a host medium; **microorganisms are not the causative factor but complicate the process and the extent of treatment.** **Exposed bone is not necessarily radiation compromised or dead;** it may be due to soft tissue envelope insult and may heal conservatively, **generally when the total dose is below 500 (printed uGy).** **Glabrous skin is a reliable sign of at least radiation-induced soft tissue injury** and should raise suspicion of underlying bony sequestrum.
 
@@ -781,7 +781,7 @@ Clinically ORN may appear as a **sequestrum or dead bone, osteopenic and fibroti
         "must_draw": "Draw the pathogenesis of ORN from radiation to Marx's Three H and the nonhealing wound.",
         "viva_questions": [
             "Define osteoradionecrosis. (Answer: An exposure of nonviable, nonhealing, nonseptic lesion in irradiated bone that fails to heal without intervention, from hypocellularity, hypovascularity and hypoxia. [p932])",
-            "What increases the risk of ORN? (Answer: A total dose of about 6,500-7,000 (printed uGy) or more to the floor of mouth and mandible, dose rates above 0.55 (printed uGy/hour), T2-T4 treatment doses, and radioactive implants; the unit is recorded as unsure in the source. [p932])",
+            "What increases the risk of ORN? (Answer: A total dose of about 6,500-7,000 (printed uGy) or more to the floor of mouth and mandible, dose rates above 0.55 (printed uGy/hour), T2-T4 treatment doses, and radioactive implants; the unit is uncertain in the source. [p932])",
             "Describe the effects of radiation on salivary glands, periodontium and teeth. (Answer: Scanty sticky saliva with 83% or more reduction and xerostomia; periodontal atrophy and recession without pocketing; widespread smooth-surface radiation caries. [p932])",
             "State the incidence and the commonest trigger. (Answer: Mandible 2-3%; extraction triggers 60-89%; maxilla extremely rare; mean latency 7.5 years up to 20. [p932])",
             "What is Marx's Three H principle? (Answer: Hypocellularity, hypovascularity and hypoxia of all elements of irradiated bone, marrow, periosteum and soft tissue. [p933])",
@@ -856,7 +856,7 @@ Clinically ORN may appear as a **sequestrum or dead bone, osteopenic and fibroti
             },
             {
                 "title": "3. Staging and Treatment Algorithm (Flowchart 43.1)",
-                "content": """(`OMS Reference` [p937-p938]; flowchart read from the page image)
+                "content": """(`OMS Reference` [p937-p938])
 
 A **dynamic process,** with staging and treatment decisions on **clinical response grounds;** the number of HBO treatments is a **recommended minimum** and more are given if the response is slow (**Royal Adelaide Hospital, Australia, modification of the Marx protocol**). Staging proposed by **Vudiniabola, Goss et al.** (as printed) on clinical presentation and progression, or on presentation plus response to HBO with or without surgery.
 

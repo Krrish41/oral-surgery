@@ -37,7 +37,7 @@ CHAPTERS = [
         [
             ("Definition", """(`OMS Reference` [p1049])
 
-> "Hemorrhage (Hemo + rrhage) denotes the escape of blood from a blood vessel. The word hemorrhage is synonymous with bleeding."
+> **Hemorrhage:** "Hemorrhage (Hemo + rrhage) denotes the escape of blood from a blood vessel. The word hemorrhage is synonymous with bleeding."
 
 - Any damage to the vasculature leads to outflow of blood.
 - Blood carries oxygen and nutrients to the tissues and is vital for body functions.
@@ -198,7 +198,7 @@ The chapter heading also names **reactionary bleeding**, but the chapter text do
 | XI | Hageman factor | 48-52 hours | Liver | No |
 | XII | Fibrin-stabilizing factor | 4.5-12 days | Liver, megakaryocytes | No |
 
-**[WARNING] Source error (extra, not from the source):** the names from VI onwards are shifted by one row. Standard nomenclature is: VII proconvertin (stable factor), VIII antihemophilic factor, IX Christmas factor, X Stuart-Prower factor, XI plasma thromboplastin antecedent, XII Hageman factor, XIII fibrin-stabilizing factor; there is no factor VI. The chapter's own text agrees: it names factor VIII deficiency as hemophilia A and factor IX deficiency as Christmas disease (p1057), and gives factors II, VII, IX and X as vitamin K dependent (p1059). In the exam and viva, use the standard names."""),
+**Source error (extra, not from the source):** the names from VI onwards are shifted by one row. Standard nomenclature is: VII proconvertin (stable factor), VIII antihemophilic factor, IX Christmas factor, X Stuart-Prower factor, XI plasma thromboplastin antecedent, XII Hageman factor, XIII fibrin-stabilizing factor; there is no factor VI. The chapter's own text agrees: it names factor VIII deficiency as hemophilia A and factor IX deficiency as Christmas disease (p1057), and gives factors II, VII, IX and X as vitamin K dependent (p1059). In the exam and viva, use the standard names."""),
         ],
         [("Intrinsic versus extrinsic pathway", ["Feature", "Intrinsic", "Extrinsic"],
           [["Trigger", "Contact with negatively charged surface", "Tissue thromboplastin from injured tissue"], ["Main factors", "VIII, IX, XI, XII", "VII"], ["Test", "PTT", "PT"]])],

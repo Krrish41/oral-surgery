@@ -45,31 +45,31 @@ CHAPTERS = [
 2. **[Predicted]** Properties of an ideal local anesthetic agent (`INSTEAD`)."""
             },
             {
-                "title": "2. Definitions: Pain, Local Anesthesia & Nerve Conduction (Verbatim)",
+                "title": "2. Definitions: Pain, Local Anesthesia & Nerve Conduction",
                 "content": """Pain control is an integral aspect of modern dentistry, progressing from the first inferior alveolar nerve block by **Halsted in 1884** to current techniques aimed at painless dentistry (`OMS Reference` [p181]).
 
 ### Pain (`OMS Reference` [p181])
-> Pain is defined as an unpleasant sensational experience initiated by noxious stimulus and transmitted over a specialized neural network to central nervous system (CNS), where it is interpreted as unpleasant pain sensation.
+> "Pain is defined as an unpleasant sensational experience initiated by noxious stimulus and transmitted over a specialized neural network to central nervous system (CNS), where it is interpreted as unpleasant pain sensation." (`OMS Reference` [p181])
 
 ### Local Anesthesia (`OMS Reference` [p181-p182])
 Etymology: Greek word `"an-"` means *without* and `"aisthesis"` means *sensation*; anesthesia means *without sensation*.
 
-> Local anesthesia is defined as transient reversible loss of sensation in a circumscribed area of the body caused by either a depression of excitation in nerve endings, or an inhibition of conduction process in the peripheral nerves, without loss of consciousness.
+> **Local anesthesia:** "Local anesthesia is defined as transient reversible loss of sensation in a circumscribed area of the body caused by either a depression of excitation in nerve endings, or an inhibition of conduction process in the peripheral nerves, without loss of consciousness." (`OMS Reference` [p181])
 
-> The sensory or the efferent nerves are blocked at the periphery or at any point between the operative field and the center in the brain. It may be defined as a transient loss of sensation in a particular area to a painful or potentially painful stimulus, resulting from a reversible interruption of peripheral conduction along a specific neural pathway to its central integration and perception in the brain.
+> **Local anesthesia:** "The sensory or the efferent nerves are blocked at the periphery or at any point between the operative field and the center in the brain. It may be defined as a transient loss of sensation in a particular area to a painful or potentially painful stimulus, resulting from a reversible interruption of peripheral conduction along a specific neural pathway to its central integration and perception in the brain." (`OMS Reference` [p181])
 
-> Local anesthetic drug causes reversible local anesthesia and a loss of nociception, when it is used on specific nerve pathways (nerve block), effects such as analgesia (loss of pain sensation) and paralysis (loss of muscle power) can be achieved.
+> **Local anesthetic drug:** "Local anesthetic drug causes reversible local anesthesia and a loss of nociception, when it is used on specific nerve pathways (nerve block), effects such as analgesia (loss of pain sensation) and paralysis (loss of muscle power) can be achieved." (`OMS Reference` [p181])
 
 ### Nerve Conduction Terms (`OMS Reference` [p181])
-> Nerve conduction is the self-propagated passage of an electrical current along nerve fibers.
+> **Nerve conduction:** "Nerve conduction is the self-propagated passage of an electrical current along nerve fibers." (`OMS Reference` [p181])
 
-> Polarization: This active mechanism is known as "sodium pump". The pumping action controls the concentration of sodium ions of both sides of the membrane, and thus maintains it in a polarized state.
+> **Polarization:** "This active mechanism is known as "sodium pump". The pumping action controls the concentration of sodium ions of both sides of the membrane, and thus maintains it in a polarized state." (`OMS Reference` [p181])
 
-> Depolarization: When a stimulus of sufficient intensity to create an impulse is applied to the nerve, it gets depolarized.
+> **Depolarization:** "When a stimulus of sufficient intensity to create an impulse is applied to the nerve, it gets depolarized." (`OMS Reference` [p181])
 
-> Reverse polarity: Outside becomes negative relative to inside the nerve cell.
+> **Reverse polarity:** "Outside becomes negative relative to inside the nerve cell." (`OMS Reference` [p181])
 
-> Repolarization: Following depolarization, the permeability of the nerve membrane is again decreased. Influx of sodium is restored to its original resting potential."""
+> **Repolarization:** "Following depolarization, the permeability of the nerve membrane is again decreased. Influx of sodium is restored to its original resting potential." (`OMS Reference` [p181])"""
             },
             {
                 "title": "3. Classification of Local Anesthetic Agents",
@@ -480,7 +480,7 @@ Four newer agents with improved efficacy and safety:
             },
             {
                 "title": "Must-Draw Diagram: Maximum Vasoconstrictor Dose Chart",
-                "content": "Draw a three-column chart of the maximum epinephrine dose for a healthy adult (0.2 mg), a cardiac patient (0.04 mg) and the felypressin limit (0.27 IU), with the matching number of cartridges for each dilution (Tables in section 10). View the interactive vector diagram in the **Diagrams & Spotters** tab."
+                "content": "Draw a three-column chart of the maximum epinephrine dose for a healthy adult (0.2 mg), a cardiac patient (0.04 mg) and the felypressin limit (0.27 IU), with the matching number of cartridges for each dilution (tables under Epinephrine & Felypressin MRD). View the interactive vector diagram in the **Diagrams & Spotters** tab."
             }
         ],
         "comparisons": [
@@ -618,26 +618,26 @@ Four newer agents with improved efficacy and safety:
 7. **[Predicted]** Modified Mendel Nevin's method."""
             },
             {
-                "title": "2. Armamentarium & Technique Definitions (Verbatim)",
-                "content": """> Vasoconstrictors are the chemical agents added to local anesthetic solutions (1) to oppose vasodilatation caused by the local anesthetic agents and (2) to achieve hemostasis. (Constrict the blood vessels and control tissue perfusion.)
+                "title": "2. Armamentarium & Technique Definitions",
+                "content": """> **Vasoconstrictors:** "Vasoconstrictors are the chemical agents added to local anesthetic solutions (1) to oppose vasodilatation caused by the local anesthetic agents and (2) to achieve hemostasis. (Constrict the blood vessels and control tissue perfusion.)" (`OMS Reference` [p186])
 
-> Syringe: It is an instrument whereby the contents of the cartridge or local anesthetic solution drawn from a vial are delivered through the needle to the tissues of the patient.
+> **Syringe:** "It is an instrument whereby the contents of the cartridge or local anesthetic solution drawn from a vial are delivered through the needle to the tissues of the patient." (`OMS Reference` [p190])
 
-> Jet Injector: It is a needleless injection. It is primarily used to obtain topical anesthesia prior to insertion of a needle.
+> **Jet Injector:** "It is a needleless injection. It is primarily used to obtain topical anesthesia prior to insertion of a needle." (`OMS Reference` [p191])
 
-> Needle: The needle permits the local anesthetic solution to travel from the syringe into the soft tissues.
+> **Needle:** "The needle permits the local anesthetic solution to travel from the syringe into the soft tissues." (`OMS Reference` [p191])
 
-> Gauge: It refers to the diameter of the lumen of the needle. The greater the diameter of the needle, the smaller is the number.
+> **Gauge:** "It refers to the diameter of the lumen of the needle. The greater the diameter of the needle, the smaller is the number." (`OMS Reference` [p192])
 
-> Dental Cartridge: It is a presterilized glass cylinder containing the local anesthetic drug.
+> **Dental Cartridge:** "It is a presterilized glass cylinder containing the local anesthetic drug." (`OMS Reference` [p192])
 
-> Local infiltration: Small terminal nerve endings in the area of dental treatment are flooded with local anesthetic solution.
+> **Local infiltration:** "Small terminal nerve endings in the area of dental treatment are flooded with local anesthetic solution." (`OMS Reference` [p194])
 
-> Field block: The local anesthetic solution is deposited near the larger terminal nerve branches so that the anesthetized area will be circumscribed.
+> **Field block:** "The local anesthetic solution is deposited near the larger terminal nerve branches so that the anesthetized area will be circumscribed." (`OMS Reference` [p194])
 
-> Nerve block: The local anesthetic agent is deposited close to a main nerve trunk, before the nerve trunk divides into terminal branches, usually at a distance from the site of operative intervention.
+> **Nerve block:** "The local anesthetic agent is deposited close to a main nerve trunk, before the nerve trunk divides into terminal branches, usually at a distance from the site of operative intervention." (`OMS Reference` [p194])
 
-> Nerve Blocks or Conduction Anesthesia: A nerve trunk supplying maxillary or mandibular area is blocked by local anesthetic at some point between the periphery and brain, thereby abolishing the sensation distal to the point where nerve is blocked."""
+> **Nerve Blocks or Conduction Anesthesia:** "A nerve trunk supplying maxillary or mandibular area is blocked by local anesthetic at some point between the periphery and brain, thereby abolishing the sensation distal to the point where nerve is blocked." (`OMS Reference` [p198])"""
             },
             {
                 "title": "3. Injection Techniques (Classification)",

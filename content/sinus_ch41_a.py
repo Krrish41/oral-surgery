@@ -367,7 +367,7 @@ In early stages the sinus is **high in the maxilla**; it later grows downward by
         [
             ("Definition", """(`OMS Reference` [p831])
 
-> "Odontogenic sinusitis is the inflammation of mucosa of any of the paranasal sinuses. Inflammation of most or all of the paranasal air sinuses simultaneously is known as pansinusitis."
+> **Odontogenic sinusitis:** "Odontogenic sinusitis is the inflammation of mucosa of any of the paranasal sinuses. Inflammation of most or all of the paranasal air sinuses simultaneously is known as pansinusitis."
 
 - Maxillary sinusitis is usually **odontogenic** because of its close proximity to the maxillary teeth.
 - Untreated, it may spread to involve other sinuses."""),

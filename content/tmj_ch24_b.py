@@ -167,7 +167,7 @@ There is no universal agreement on treatment.
 | Methocarbamol | 500 mg, 2 to 3 times a day |
 | Amitriptyline | 10 to 25 mg, 3 times a day or at bedtime |
 
-> **Extra, not from the source:** the printed piroxicam frequency does not agree with standard prescribing, in which piroxicam is a long-acting drug given once a day with a usual maximum of 20 mg daily. Check a current formulary before quoting or prescribing it.
+**Extra, not from the source:** the printed piroxicam frequency does not agree with standard prescribing, in which piroxicam is a long-acting drug given once a day with a usual maximum of 20 mg daily. Check a current formulary before quoting or prescribing it.
 
 - **NSAIDs:** reduce inflammation and pain in muscles and joints, for **14 to 21 days**.
 - **Muscle relaxants:** only for short duration, as they cause sedation and addiction: diazepam **2 to 5 mg** or cyclobenzaprine **10 mg** at bedtime for **10 days**, or meprobamate **400 mg TDS for 7 days**.

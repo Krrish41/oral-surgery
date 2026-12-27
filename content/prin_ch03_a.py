@@ -326,7 +326,7 @@ Avoid ultrasonic scaler (cavitron) and electrocautery with a pacemaker."""),
         [
             ("Definition and Effects", """(`OMS Reference` [p61-p62])
 
-> "Hypertension is considered to be the elevation of the blood pressure greater than 140/90 mm of mercury."
+> **Hypertension:** "Hypertension is considered to be the elevation of the blood pressure greater than 140/90 mm of mercury."
 
 Uncontrolled hypertension:
 
@@ -442,7 +442,7 @@ Control pressure before surgery; morning dose with sips of water.
 **Intra and postoperative:** monitor arterial blood gases; avoid fluid overload; replace blood loss with whole blood or packed cells."""),
             ("Asthma: Definition, Risk, Oral Changes", """(`OMS Reference` [p64])
 
-> "It is described as a chronic inflammatory disorder involving many cell types, manifesting with episodes of chest tightness, coughing, laboured breathing and wheezing, all of which are related to bronchiole inflammation."
+> **Asthma:** "It is described as a chronic inflammatory disorder involving many cell types, manifesting with episodes of chest tightness, coughing, laboured breathing and wheezing, all of which are related to bronchiole inflammation."
 
 - Lasts moments or days; obstruction from inflammation and spasm, mostly reversible.
 - **Atopy** is the strongest identifiable factor; family history of allergy.
@@ -597,7 +597,7 @@ Renal failure, acute glomerulonephritis and nephrotic syndrome carry significant
         [
             ("Basics", """(`OMS Reference` [p66])
 
-> "Diabetes mellitus is caused by an absolute or relative deficiency of insulin in the body."
+> **Diabetes mellitus:** "Diabetes mellitus is caused by an absolute or relative deficiency of insulin in the body."
 
 - **Type 1** (insulin dependent) more in the young; **type 2** (noninsulin dependent) in adults.
 - The book classes a patient as diabetic when fasting glucose is constantly above **140 mg/dL**.

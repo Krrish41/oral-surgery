@@ -56,7 +56,7 @@ CHAPTERS = [
 - MRI DICOM data can also produce stereolithographic models."""),
             ("PET: Principle", """(`OMS Reference` [p1089-p1090])
 
-> "The PET is used to study in vivo metabolic processes by using physiologically active compounds labeled with short-acting positron emitting isotopes."
+> **PET:** "The PET is used to study in vivo metabolic processes by using physiologically active compounds labeled with short-acting positron emitting isotopes."
 
 - Tracers: **oxygen-15, nitrogen-13, fluorine-18** bound to metabolic molecules.
 - **Fluorodeoxyglucose (FDG)** is the most widely used.
@@ -335,7 +335,7 @@ Also used in neurosurgery, endoscopic sinus surgery and some orthopedic procedur
 
 - Missing tissue after ablative surgery, trauma or congenital defects; autogenous bone, regional and free flaps are the mainstay but cause donor and recipient morbidity.
 
-> "Tissue engineering is an interdisciplinary field comprising of cell biologists, biochemists, material scientists, engineers, and clinicians, and an understanding of the complex role of the various components with the aim to create limitless and readily available supply of off-the-shelf tissue regenerates."
+> **Tissue engineering:** "Tissue engineering is an interdisciplinary field comprising of cell biologists, biochemists, material scientists, engineers, and clinicians, and an understanding of the complex role of the various components with the aim to create limitless and readily available supply of off-the-shelf tissue regenerates."
 
 - Three components: **stem cells, resorbable scaffolds, bioactive molecules** (growth factors).
 - Scaffold plus cells is a **construct**, which may be made ex vivo and implanted."""),
@@ -421,7 +421,7 @@ Also used in neurosurgery, endoscopic sinus surgery and some orthopedic procedur
 - **Maximum 7 mg/kg.**
 - 4% articaine is as efficient as 2% lidocaine.
 
-**[WARNING] Source error (extra, not from the source):** the ring is **thiophene**, not thiopentone."""),
+**Source error (extra, not from the source):** the ring is **thiophene**, not thiopentone."""),
             ("Reversal of Soft Tissue Anesthesia", """(`OMS Reference` [p1096])
 
 - Lingering numbness for hours may be undesirable, especially in children.

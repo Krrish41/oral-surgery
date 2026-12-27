@@ -47,7 +47,7 @@ Groups: **anemias** (iron deficiency, thalassemia, sickle cell), **leukocyte dis
 
 **Coagulation factors listed:** fibrinogen, prothrombin, thromboplastin, calcium ions, proaccelerin, proconvertin, antihemophilic factor, Christmas factor (plasma thromboplastin component), Stuart factor, plasma thromboplastin antecedent, Hageman factor, fibrin stabilizing factor.
 
-**Flowchart 3.1 (read from the page image)**
+**Flowchart 3.1**
 
 | Pathway | Sequence |
 |---|---|
@@ -289,7 +289,7 @@ Report to the authority and treat as emergency. **Start PEP within 2 hours**; in
 - Mucosal exposure: **0.09%**
 - Intact skin: no documented case
 - Patient to professional risk is greater than professional to patient
-- **Fig. 3.1 risk groups (read from the page image):** nurses 42.1%, laboratory workers 33.3%, physicians 10.5%, others 7.0%, surgical technicians 3.5%, housekeeping and maintenance 3.5%"""),
+- **Fig. 3.1 risk groups:** nurses 42.1%, laboratory workers 33.3%, physicians 10.5%, others 7.0%, surgical technicians 3.5%, housekeeping and maintenance 3.5%"""),
         ],
         [("Basic versus expanded PEP", ["Feature", "Basic", "Expanded"],
           [["Drugs", "Zidovudine and lamivudine", "Plus indinavir or a protease inhibitor"], ["Duration", "4 weeks", "4 weeks"]])],
@@ -535,7 +535,7 @@ Immunosuppressant drugs cause **leukocytopenia**: do all procedures under antibi
 | C | Animal studies show adverse effect, no controlled human studies; benefit may make use acceptable |
 | D | Evidence of human risk; use may be acceptable in some circumstances |
 | X | Risk clearly outweighs benefit |"""),
-            ("Table 3.6 Analgesics and Antibiotics", """(`OMS Reference` [p77-p78], read from the page images)
+            ("Table 3.6 Analgesics and Antibiotics", """(`OMS Reference` [p77-p78])
 
 | Drug | FDA | Pregnancy | Nursing | Possible effect |
 |---|---|---|---|---|

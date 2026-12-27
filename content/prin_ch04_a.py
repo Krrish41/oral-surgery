@@ -28,7 +28,7 @@ CHAPTERS_A = [
             ["Which solutions damage instruments?", "Two types of towel clip."],
         ),
         [
-            ("Introduction and Handling (Table 4.1)", """(`OMS Reference` [p80], table read from the page image)
+            ("Introduction and Handling (Table 4.1)", """(`OMS Reference` [p80])
 
 A sound knowledge of instruments and their use is essential; quality, handling and storage are also important.
 
@@ -114,7 +114,7 @@ Pointed curved tips overlap, penetrate the drapes and lock. Do not pinch the ski
         [
             ("Scalpel and Handles", """(`OMS Reference` [p81-p82])
 
-> "The instrument used for making an incision is called a scalpel."
+> **Scalpel:** "The instrument used for making an incision is called a scalpel."
 
 Two parts: **blade** and **handle**.
 

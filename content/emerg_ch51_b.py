@@ -40,7 +40,7 @@ CHAPTERS = [
         [
             ("Syncope: Definition and Mechanism", """(`OMS Reference` [p1073])
 
-> "Syncope is defined as sudden, transient loss of consciousness with spontaneous recovery."
+> **Syncope:** "Syncope is defined as sudden, transient loss of consciousness with spontaneous recovery."
 
 - The **most common medical emergency** in dental practice.
 - Predisposing factors: extreme anxiety, fear, pain.
@@ -59,7 +59,7 @@ CHAPTERS = [
 5. Nonresolving hypotension is treated as hypotension."""),
             ("Hyperventilation: Mechanism", """(`OMS Reference` [p1074])
 
-> "Some patients because of extreme anxiety and fear may start to breathe rapidly and deeply. This conscious overdrive of ventilation is known as hyperventilation."
+> **Hyperventilation:** "Some patients because of extreme anxiety and fear may start to breathe rapidly and deeply. This conscious overdrive of ventilation is known as hyperventilation."
 
 1. Excess washout of CO2: **PaCO2 below 35 mm Hg**.
 2. Hypocapnea constricts cerebral vessels: light headedness and dizziness.
@@ -114,7 +114,7 @@ CHAPTERS = [
         [
             ("Asthma: Features and Prevention", """(`OMS Reference` [p1074])
 
-> "Asthma is characterized by increased contractile response of smooth muscles of small airways."
+> **Asthma:** "Asthma is characterized by increased contractile response of smooth muscles of small airways."
 
 - **Extrinsic** (allergic) or **intrinsic** (nonallergic).
 - Dental triggers: anxiety, aerosolized particulate matter, drugs such as **aspirin and NSAIDs**.
@@ -133,7 +133,7 @@ CHAPTERS = [
 **Seek medical help:** nonresolving wheeze, cyanosis, bradycardia, slow respiratory rate, deteriorating mental state."""),
             ("Allergic Reaction and Anaphylaxis: Definition and Features", """(`OMS Reference` [p1075])
 
-> "An allergic reaction is antigen and antibody reaction to a substance (allergen) to which the patient has been previously sensitized."
+> **Allergic reaction:** "An allergic reaction is antigen and antibody reaction to a substance (allergen) to which the patient has been previously sensitized."
 
 - Ranges from life-threatening **type I (anaphylaxis)** to **type IV** (delayed hypersensitivity).
 - Common allergens here: antibiotics, local anesthetics, latex; penicillins can cause true anaphylaxis.
@@ -273,9 +273,9 @@ A glucometer confirms the diagnosis."""),
         [
             ("Definitions and Features", """(`OMS Reference` [p1076])
 
-> "Angina is feeling of chest pain due to inadequate blood supply to heart."
+> **Angina:** "Angina is feeling of chest pain due to inadequate blood supply to heart."
 
-> "Acute myocardial infarction is due to development of clot in one of the coronary arteries. There is lack of blood supply to the heart muscle with permanent damage."
+> **Acute myocardial infarction:** "Acute myocardial infarction is due to development of clot in one of the coronary arteries. There is lack of blood supply to the heart muscle with permanent damage."
 
 - Angina is from narrowing or spasm of a coronary artery; directly related to stress, anxiety or exercise; settles within **5 minutes**.
 - In both: chest pain, heaviness, shortness of breath, nausea, vomiting; radiation to **shoulders, arm, neck, jaw, upper abdomen**."""),
@@ -333,7 +333,7 @@ A glucometer confirms the diagnosis."""),
         [
             ("Seizure: Definition and Features", """(`OMS Reference` [p1076])
 
-> "Seizure or convulsions is an abnormal electrical activity of brain, resulting in attack involving changes in consciousness, motor activity or altered sensory phenomenon."
+> **Seizure or convulsions:** "Seizure or convulsions is an abnormal electrical activity of brain, resulting in attack involving changes in consciousness, motor activity or altered sensory phenomenon."
 
 - Most patients have **epilepsy**; also hypoglycemia, hypoxia, local anesthetic overdose.
 - Tonic-clonic: muscles contract, consciousness lost, apnea, cyanosis, tongue biting; clonic phase with waves of contraction and relaxation; injury risk.
@@ -553,7 +553,7 @@ The source spells the last drug "Phenylnephrine"."""),
         [
             ("Definition and Risk", """(`OMS Reference` [p1079])
 
-> "Cerebrovascular accident (stroke) and transient ischemic attack (TIA) is caused by interruption of blood supply to brain."
+> **Cerebrovascular accident and transient ischemic attack:** "Cerebrovascular accident (stroke) and transient ischemic attack (TIA) is caused by interruption of blood supply to brain."
 
 - Usually elderly with uncontrolled hypertension, diabetes, atherosclerosis.
 - The event may be **ischemic or hemorrhagic**."""),

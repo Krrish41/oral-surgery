@@ -52,19 +52,19 @@ CHAPTERS = [
 Branemark coined "osseointegration", probably from Latin "os" (bone) and integration. It has also been called "ankylotic bond"; the source says osteointegration would be a more logical name."""),
             ("Definitions", """(`OMS Reference` [p1019-p1020])
 
-**Implantation:** "insertion of any object or material, which is alloplastic in nature, either partially or completely into the body for therapeutic, experimental, diagnostic or prosthetic purpose."
+> **Implantation:** "insertion of any object or material, which is alloplastic in nature, either partially or completely into the body for therapeutic, experimental, diagnostic or prosthetic purpose."
 
-**Dental implant (GPT, 8th edition):** "It is a prosthetic device of alloplastic material(s) implanted into oral tissues beneath the mucosal and/or periosteal layer, and a substance that is placed into and/or upon the jaw bone to provide retention and support for a fixed or removable prosthesis."
+> **Dental implant (GPT, 8th edition):** "It is a prosthetic device of alloplastic material(s) implanted into oral tissues beneath the mucosal and/or periosteal layer, and a substance that is placed into and/or upon the jaw bone to provide retention and support for a fixed or removable prosthesis."
+
+> **Osseointegration:** "total integration of an implant in bone" (Branemark and co-workers, 1989).
+
+> **Osseointegration:** "the formation of a direct interface between an implant and bone, without intervening soft tissue".
+
+> **Osseous integration (GPT 8, 1993):** "the apparent direct attachment or connection of osseous tissue to an inert, alloplastic material without intervening connective tissue."
+
+> **Osseointegrated implant:** "an endosteal implant containing pores into which osteoblasts and supporting connective tissue can migrate".
 
 - Implants may be classified by silhouette (fin, screw, cylinder, blade, basket, root form) and by anchorage to bone: **epiosteal, endosteal, transosteal**.
-
-**Osseointegration (Branemark and co-workers, 1989):** "total integration of an implant in bone".
-
-**Osseous integration (GPT 8, 1993):** "the apparent direct attachment or connection of osseous tissue to an inert, alloplastic material without intervening connective tissue."
-
-Also given: "the formation of a direct interface between an implant and bone, without intervening soft tissue".
-
-**Osseointegrated implant:** "an endosteal implant containing pores into which osteoblasts and supporting connective tissue can migrate".
 
 In oral implantology: bone grown right up to the implant surface with no scar tissue, cartilage or ligament fibres between; the contact can be verified microscopically."""),
             ("Theories of Integration", """(`OMS Reference` [p1020])

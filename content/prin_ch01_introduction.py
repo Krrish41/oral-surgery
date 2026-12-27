@@ -39,7 +39,7 @@ CHAPTERS = [
 
 > "It deals with the art of diagnosis and treatment of various diseases, injuries and defects involving the orofacial region."
 
-**Other accepted international definition**
+**Oral and maxillofacial surgery (international definition)**
 
 > "Oral and maxillofacial surgery is a surgical specialty, which involves the diagnosis, surgery and an adjunctive treatment of diseases, injuries and deformities/defects (congenital/acquired), involving both the functional and esthetic aspects of the hard and soft tissues of the oral (mouth) and maxillofacial (jaws, face and associated structures) region. This specialty is often seen as the bridge between medicine and dentistry."
 """),

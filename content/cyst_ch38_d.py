@@ -50,7 +50,7 @@ CHAPTERS = [
 Called keratocyst because the epithelium produces much keratin that fills the lumen; flattened basement membrane and palisaded basal cells are characteristic."""),
             ("Definition and the Case for a Tumor", """(`OMS Reference` [p739-p740])
 
-> **Definition:** "Benign uni or multicystic intraosseous tumor of odontogenic origin with characteristic lining of parakeratinized stratified squamous epithelium and potential for aggressive infiltrative behavior." (`OMS Reference` [p740])
+> **Keratocystic odontogenic tumor:** "Benign uni or multicystic intraosseous tumor of odontogenic origin with characteristic lining of parakeratinized stratified squamous epithelium and potential for aggressive infiltrative behavior." (`OMS Reference` [p740])
 
 WHO recommends KCOT over OKC as it reflects the neoplastic nature.
 
@@ -153,7 +153,7 @@ Thin walled, lined by regular **keratinized stratified squamous epithelium 5 to 
 **Key features:** thin, collapsed, folded wall; uniform parakeratinized epithelium; narrow corrugated parakeratin; hyperchromatic palisaded basal cells with reversed polarity (**picket fence / tombstone**); no rete ridges; weak epithelial-connective tissue interface; daughter cysts."""),
             ("WHO Criteria and Pindborg-Hansen Features (Tables 38.9 and 38.10)", """(`OMS Reference` [p743])
 
-> **WHO (2001):** "The lesion is characterized by a thin fibrous capsule and a lining of keratinized stratified squamous epithelium, usually about 5-8 cells layer in thickness and generally without rete pegs." (`OMS Reference` [p743])
+> **KCOT (WHO, 2001):** "The lesion is characterized by a thin fibrous capsule and a lining of keratinized stratified squamous epithelium, usually about 5-8 cells layer in thickness and generally without rete pegs." (`OMS Reference` [p743])
 
 **Pindborg and Hansen (1963): basic histological features**
 

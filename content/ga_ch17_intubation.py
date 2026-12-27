@@ -27,7 +27,8 @@ CHAPTERS = [
         [
             ("Definition and Purpose", """(`OMS Reference` [p273])
 
-- "Tracheal intubation, usually referred as intubation, is the placement of a specially fabricated tube into the trachea."
+> **Tracheal intubation:** "Tracheal intubation, usually referred as intubation, is the placement of a specially fabricated tube into the trachea."
+
 - **Materials:** originally latex rubber; now **polyvinyl chloride** or **silicone rubber**, also **wire-reinforced silicone rubber** or **stainless steel**. These are **endotracheal tubes**.
 - **Purpose:** a conduit through which a patent airway is maintained, anesthetic drugs, agents or gases are given and ventilation is facilitated; it also prevents asphyxiation or airway obstruction.
 - **Best method** of airway management under a wide variety of circumstances: most reliable oxygenation and ventilation, greatest protection against regurgitation and pulmonary aspiration.
@@ -223,11 +224,13 @@ CHAPTERS = [
         [
             ("Why It Is Needed", """(`OMS Reference` [p275])
 
-- "Submento-oroendotracheal intubation is an alternate technique of airway management in patients with craniofacial maxillary trauma" (Fig. 17.4B).
+> **Submental intubation:** "Submental intubation is a procedure in which endotracheal tube is passed through a surgically created opening in submental region."
+>
+> **Submento-oroendotracheal intubation:** "Submento-oroendotracheal intubation is an alternate technique of airway management in patients with craniofacial maxillary trauma" (Fig. 17.4B).
+
 - Surgeon and anesthesiologist share the same limited space.
 - Intraoperative assessment of **occlusion** and **maxillomandibular fixation** is often needed for exact reduction of facial fractures; conventional oral intubation does not allow it.
 - Most oral surgery is done with a nasotracheal tube; where both nose and mouth are needed, the tube would have to be shifted from nose to mouth or back during surgery.
-- **Definition:** "Submental intubation is a procedure in which endotracheal tube is passed through a surgically created opening in submental region."
 - **Advantage:** free access to the dental occlusion and nasal pyramid, so all facial fractures are treated together without tube interference or switching."""),
             ("Technique", """(`OMS Reference` [p276])
 
@@ -287,9 +290,10 @@ Usually takes **5 to 10 minutes** with minimal blood loss. No additional problem
         [
             ("Indication and Space", """(`OMS Reference` [p277])
 
+> **Retromolar space:** "The retromolar space is the space behind the last erupted upper and lower molar teeth" (source wording in parentheses).
+
 - Used in selected cases to avoid the invasive nature and complications of submental intubation.
 - A modified way of stabilising the **orotracheal** tube when **nasoendotracheal intubation is contraindicated** and the teeth must be brought into occlusion for **temporary intermaxillary fixation with wires** perioperatively.
-- "The retromolar space is the space behind the last erupted upper and lower molar teeth" (source wording in parentheses).
 - It was first demonstrated that there is sufficient space in the retromolar region for the tube in **children and certain adults**."""),
             ("Technique and Value", """(`OMS Reference` [p277])
 

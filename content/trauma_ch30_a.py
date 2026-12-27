@@ -45,7 +45,7 @@ TOPICS = [
             },
             {
                 "title": "2. Introduction and Divisions of the Facial Skeleton",
-                "content": """> Because of the complex bony structure of the maxillofacial region, any treatment for the extensive injury is quite challenging. Proper attention should be paid towards the restoration of function as well as esthetics. (`OMS Reference` [p513])
+                "content": """> "Because of the complex bony structure of the maxillofacial region, any treatment for the extensive injury is quite challenging. Proper attention should be paid towards the restoration of function as well as esthetics." (`OMS Reference` [p513])
 
 **The facial skeleton is divided into three parts** `[p513]`:
 
@@ -53,7 +53,7 @@ TOPICS = [
 2. **Middle third**: from the frontal bone to the level of the upper teeth, or the upper alveolus if the patient is edentulous.
 3. **Lower third**: the mandible.
 
-> Fractures of the middle-third of the facial skeleton and/or the mandible are known as "maxillofacial skeletal injuries" and they can be associated with varying degrees of injuries of the soft tissues. (`OMS Reference` [p513])
+> **Maxillofacial skeletal injuries:** Fractures of the middle-third of the facial skeleton and/or the mandible are known as "maxillofacial skeletal injuries" and they can be associated with varying degrees of injuries of the soft tissues. (`OMS Reference` [p513])
 
 Injuries vary from a **simple crack to major fractures of the entire facial skeleton**. Incidence is ever increasing due to the fast pace of life, increased violence and rapid modes of transportation `[p513]`."""
             },
@@ -96,7 +96,9 @@ Injuries vary from a **simple crack to major fractures of the entire facial skel
 
 The degree and duration of loss of consciousness is an important indication of the severity of the cerebral damage.
 
-> Retrograde amnesia: It is an inability to recall events leading up to the accident. Anterograde amnesia: It is the failure to remember events immediately following the accident. (`OMS Reference` [p514])
+> **Retrograde amnesia:** "It is an inability to recall events leading up to the accident." (`OMS Reference` [p514])
+
+> **Anterograde amnesia:** "It is the failure to remember events immediately following the accident." (`OMS Reference` [p514])
 
 **Unconsciousness may not be due to head injury** `[p514]`: sudden loss of consciousness may follow **epileptic fits or cerebral and cardiovascular disasters**; the level may also be influenced by **alcohol or other drugs, hypoglycemia or hyperglycemia**. Check the **eyes, spine, limbs, abdomen and chest**; seek **neurologist, ophthalmologist and general surgeon** consultation in extensive injuries."""
             },
@@ -269,7 +271,7 @@ Also ask `[p515]`: drug allergy, bleeding disorders, pre-existing systemic bone 
                 "title": "4. Cerebrospinal Fluid Rhinorrhea",
                 "content": """(`OMS Reference` [p516])
 
-> The cerebrospinal fluid rhinorrhea can be seen in LeFort II and III maxillary fractures (fracture of the ethmoid, sphenoid, frontal bones with dural tear). Here the escape of CSF into the nose is the result of a dural tear associated with the fracture of the cribriform plate of the ethmoid bone.
+> "The cerebrospinal fluid rhinorrhea can be seen in LeFort II and III maxillary fractures (fracture of the ethmoid, sphenoid, frontal bones with dural tear). Here the escape of CSF into the nose is the result of a dural tear associated with the fracture of the cribriform plate of the ethmoid bone." (`OMS Reference` [p516])
 
 | Aspect | Detail |
 |---|---|
@@ -408,7 +410,7 @@ The **occlusal view** for mandible or maxilla and **intraoral periapical views**
             },
             {
                 "title": "2. Definition and Factors in Fracture",
-                "content": """> A fracture may be defined as a sudden break in the continuity of bone and it may be complete or incomplete. (`OMS Reference` [p517])
+                "content": """> **Fracture:** "A fracture may be defined as a sudden break in the continuity of bone and it may be complete or incomplete." (`OMS Reference` [p517])
 
 **Principal factors** `[p517]`:
 
@@ -439,7 +441,7 @@ The general classification discussed under mandibular fractures applies to any j
 
 **Aims** `[p518]`: satisfactory facial form; satisfactory functional occlusion; satisfactory post-treatment range of jaw movements; **no second surgery** for facial recontouring or malocclusion; **no bone grafting**.
 
-> Reduction: Restoration of the fractured fragments to their original anatomical position. (`OMS Reference` [p518])"""
+> **Reduction:** "Restoration of the fractured fragments to their original anatomical position." (`OMS Reference` [p518])"""
             },
             {
                 "title": "5. Closed Reduction (Manipulation and Traction)",
@@ -476,7 +478,7 @@ The general classification discussed under mandibular fractures applies to any j
             },
             {
                 "title": "6. Open Reduction and Rigid Internal Fixation (Table 30.4)",
-                "content": """> Surgical reduction allows visual identification of fractured fragments (Table 30.4). (`OMS Reference` [p519])
+                "content": """> "Surgical reduction allows visual identification of fractured fragments (Table 30.4)." (`OMS Reference` [p519])
 
 **Table 30.4: Advantages and disadvantages of open reduction with rigid internal fixation** `[p520]`
 

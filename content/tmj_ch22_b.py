@@ -219,7 +219,7 @@ The procedure is the same whatever the anesthesia.
 
 The term is reserved for repeated dislocation with **abnormal anterior excursion of the condyles beyond the articular eminence**, where the patient can manipulate it back; the condylar head moves unassisted, forward and backward over the eminence.
 
-> "This recurrent, incomplete, self-reducing, habitual dislocation is termed as hypermobility or chronic subluxation of the TMJ." (`OMS Reference` [p363])
+> **Hypermobility or chronic subluxation of the TMJ:** "This recurrent, incomplete, self-reducing, habitual dislocation is termed as hypermobility or chronic subluxation of the TMJ." (`OMS Reference` [p363])
 
 - **Genesis (triad):** ligamentous and capsular flaccidity; eminential erosion and flattening; trauma.
 - **Precipitated** by yawning, vomiting and laughing. Also seen in severe epilepsy, dystrophia myotonica and Ehlers-Danlos syndrome, and in teachers, speakers and musicians; it is embarrassing in public.

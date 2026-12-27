@@ -275,7 +275,7 @@ Originally described by **Von Rehrmann in 1936**; the most satisfactory method, 
         [
             ("Purpose and Historical Background", """(`OMS Reference` [p844-p845])
 
-> "The purpose of functional endoscopic sinus surgery (FESS) is to restore normal paranasal air sinuses mucociliary function."
+> **Functional endoscopic sinus surgery (FESS):** "The purpose of functional endoscopic sinus surgery (FESS) is to restore normal paranasal air sinuses mucociliary function."
 
 | Person | Year | Contribution |
 |---|---|---|
@@ -339,7 +339,7 @@ Based on extent of sinus disease before surgery and the underlying medical condi
 - **4% cocaine** pledgets in the middle meatus and along the middle turbinate.
 - **1% lignocaine with 1:1000 epinephrine** (as printed) to the greater palatine foramen, and further injection around the middle meatus (uncinate, middle turbinate).
 
-> **[Extra, not from the source]** 1:1000 is a hundred times stronger than the usual 1:100,000 in local anaesthetic; treat the printed figure with caution.
+**Extra, not from the source:** 1:1000 is a hundred times stronger than the usual 1:100,000 in local anaesthetic; treat the printed figure with caution.
 
 1. Maxillary endoscopy via canine fossa or maxillary antrostomy; biopsy or remove polyps and cysts.
 2. **Reflect the middle turbinate medially** as the initial step.

@@ -284,7 +284,7 @@ Resorbable plates give initial strength for direct bone healing and then disappe
         [
             ("Principle", """(`OMS Reference` [p1103-p1104])
 
-> "Hemostatic agents provide control of bleeding by enhancing or accelerating the natural clotting process."
+> **Hemostatic agents:** "Hemostatic agents provide control of bleeding by enhancing or accelerating the natural clotting process."
 
 - Pressure, ligation and electrocautery remain the main techniques; agents are secondary but important in some cases.
 - Act by enzymatic reactions with host factors, mechanical compression or both; sealants and bioadhesives polymerize with each other and tissue."""),
