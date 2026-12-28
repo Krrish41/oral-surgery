@@ -12,10 +12,10 @@ CHAPTERS = [
         "Segmental Maxillary Surgery: Single Tooth, Interdental and Posterior Osteotomies",
         "13 min read",
         [
-            "Single tooth osteotomy corrects malposition, ankylosis or closes a diastema (OMS Reference, p467).",
+            "Single tooth osteotomy corrects malposition, ankylosis or closes a diastema (OMS p467).",
             "Sufficient space between roots is the basic criterion (p467).",
             "Posterior maxillary osteotomy: Schuchardt, originally two stage, now single stage (p472).",
-            "Horizontal cut at least 5 mm above posterior apices; segment pedicled on palatal mucosa (p473-p474).",
+            "Horizontal cut at least 5 mm above posterior apices; segment pedicled on palatal mucosa (p473-474).",
         ],
         "Keep a finger on the palate whenever the bur or osteotome is working towards it.",
         (
@@ -45,14 +45,14 @@ Segmental surgery is used where only a **portion** of the maxillary arch needs r
 7. Mobilize, seat the splint and suture.
 
 With multiple large (**4 to 6 mm**) diastemas use multiple vertical soft tissue incisions: the labial pedicle moves freely and stays attached to each segment."""),
-            ("Posterior Maxillary Osteotomy: Uses", """(`OMS Reference` [p472-p473])
+            ("Posterior Maxillary Osteotomy: Uses", """(`OMS Reference` [p472-473])
 
 Described by **Schuchardt (1959)** as a two stage operation; now single stage, unilateral or bilateral.
 
 - Correct cross bite.
 - Superiorly reposition a supraerupted posterior segment.
 - Close posterior open bite by moving it inferiorly."""),
-            ("Posterior Maxillary Osteotomy: Technique", """(`OMS Reference` [p473-p474])
+            ("Posterior Maxillary Osteotomy: Technique", """(`OMS Reference` [p473-474])
 
 1. Horizontal buccal vestibular incision from canine to first molar; tunnel to expose the lateral wall and the region behind the pterygoid plates.
 2. Mark the horizontal cut at least **5 mm above** the posterior apices.
@@ -86,7 +86,7 @@ Described by **Schuchardt (1959)** as a two stage operation; now single stage, u
         "Anterior Maxillary Osteotomy",
         "16 min read",
         [
-            "Most popular technique for anterior maxillary dentoalveolar protrusion (OMS Reference, p469).",
+            "Most popular technique for anterior maxillary dentoalveolar protrusion (OMS p469).",
             "Cohn Stock 1921; Wassmund 1935; Wunderer 1962 (p469).",
             "Upper first premolars are usually extracted (p470).",
             "Horizontal cut 5 mm above the canine apex (p471).",
@@ -99,7 +99,7 @@ Described by **Schuchardt (1959)** as a two stage operation; now single stage, u
             ["Who did the first anterior maxillary set back?", "Which teeth are usually removed?", "How long is the splint kept?"],
         ),
         [
-            ("Indications and Variants", """(`OMS Reference` [p469-p470])
+            ("Indications and Variants", """(`OMS Reference` [p469-470])
 
 The most popular technique for **dentoalveolar protrusion** of the anterior maxilla, with or without a midline split. The segment can move superiorly, inferiorly and posteriorly; combined with mandibular subapical osteotomy for **bimaxillary protrusion**.
 
@@ -110,7 +110,7 @@ The most popular technique for **dentoalveolar protrusion** of the anterior maxi
 | 1962 | Wunderer | Transverse palatal incision anterior to the planned cut; segment pedicled on the **labial** mucosa |
 | 1959, 1963, 1972 | Kole, Heiss, Steinhauser | Midline splitting of the maxilla |
 | 1980 | Epker | Horizontal vestibular incision premolar to premolar |"""),
-            ("Planning and Incisions", """(`OMS Reference` [p470-p471])
+            ("Planning and Incisions", """(`OMS Reference` [p470-471])
 
 - Usually **upper first premolars** are extracted; in extreme bimaxillary protrusion first and second premolars.
 - If diastemas were closed presurgically leaving space behind the canines, that space is used; carious, unsalvageable first molar space can take the vertical cuts.
@@ -126,7 +126,7 @@ The most popular technique for **dentoalveolar protrusion** of the anterior maxi
 7. Trim a prominent anterior nasal spine with rongeurs.
 8. **Nasal septal osteotome**, angled slightly down, separates the septum only as far as the transverse palatal cut.
 9. Final mobilization with a **transpalatal** osteotome from the vertical cuts downward and forward; **downfracture** with finger pressure; if resistance, check the cuts."""),
-            ("Repositioning and Fixation", """(`OMS Reference` [p471-p472])
+            ("Repositioning and Fixation", """(`OMS Reference` [p471-472])
 
 1. Remove the nasal crest with a large round bur to prevent septal deviation; groove the nasal floor further for superior movement.
 2. Seat the segment in the splint; remove interferences selectively under vision.
@@ -166,7 +166,7 @@ The most popular technique for **dentoalveolar protrusion** of the anterior maxi
         "Le Fort I Osteotomy: Principles, Indications and Movements",
         "13 min read",
         [
-            "Versatile, dependable, predictable with low complication rate (OMS Reference, p474).",
+            "Versatile, dependable, predictable with low complication rate (OMS p474).",
             "Allows simultaneous correction of vertical, AP and transverse deformity (p476).",
             "Advancement: post-trauma, cleft, nasomaxillary hypoplasia, severe prognathism (p474).",
             "Inferior positioning (VMD, cleft palate) needs bone grafts (p474).",
@@ -197,7 +197,7 @@ May be combined with expansion or narrowing by an additional **midpalatal split*
             ("Inferior Positioning", """(`OMS Reference` [p474])
 
 **Indications:** vertically deficient maxilla (VMD), cleft palate. **Bone grafting is necessary** after downfracture; grafts are secured with circumferential wiring or plates."""),
-            ("Levelling", """(`OMS Reference` [p474-p475])
+            ("Levelling", """(`OMS Reference` [p474-475])
 
 Vertical maxillary asymmetry may be idiopathic or associated with **hemifacial microsomia, Romberg's disease, unilateral condylar hyperplasia, TMJ ankylosis**. The occlusal plane is canted from lack of growth on one side or excess on the other.
 
@@ -234,7 +234,7 @@ The amount is decided by clinical evaluation and posterior, anterior and lateral
         "Superior Repositioning by Le Fort I Osteotomy: Operative Technique",
         "17 min read",
         [
-            "For VME with gummy smile and overexposed anterior teeth (OMS Reference, p475).",
+            "For VME with gummy smile and overexposed anterior teeth (OMS p475).",
             "Entire maxilla Le Fort I for superior movement under 5 mm (p476).",
             "External reference: Kirschner wire in the nasal bridge (p477).",
             "Pterygomaxillary dysjunction with a curved osteotome behind the tuberosity (p479).",
@@ -247,7 +247,7 @@ The amount is decided by clinical evaluation and posterior, anterior and lateral
             ["Where is the external reference pin?", "Where is the final fixation?", "How is septal deviation prevented?"],
         ),
         [
-            ("Indications", """(`OMS Reference` [p475-p476])
+            ("Indications", """(`OMS Reference` [p475-476])
 
 **Vertical maxillary excess** with typical "gummy smile" and overexposure of anterior teeth needs superior repositioning; VME often coexists with AP (class II), transverse (posterior cross bite) and vertical (open bite) faults.
 
@@ -264,7 +264,7 @@ The amount is decided by clinical evaluation and posterior, anterior and lateral
 4. Expose lateral walls superiorly and posteriorly and tunnel to the tuberosity; **nothing is elevated below** the incision.
 5. Elevate nasal mucoperiosteum from the lateral nasal wall from the aperture **10 to 15 mm** posteriorly.
 6. Score **vertical reference points** at the piriform, canine and buttress regions; with calipers mark a point about **4 mm above the canine and first molar apices** to set the first osteotomy line. For superior movement draw a second line above it by the planned distance."""),
-            ("Osteotomy and Dysjunction", """(`OMS Reference` [p478-p479])
+            ("Osteotomy and Dysjunction", """(`OMS Reference` [p478-479])
 
 1. Elevator submucosally at the piriform aperture; start the cut at the lateral nasal wall, across the lateral maxilla to the buttress, descending posteriorly to the pterygomaxillary fissure; cut buccal to palatal.
 2. After the lower cut make an identical upper cut at the planned level and remove the intervening bone.
@@ -272,7 +272,7 @@ The amount is decided by clinical evaluation and posterior, anterior and lateral
 4. **Pterygomaxillary dysjunction:** curved osteotome behind the tuberosity, directed downward, light tapping, palpating finger guiding to avoid palatal laceration.
 5. **Nasal septum osteotome** separates the septum; straight osteotome cuts the lateral nasal wall posteriorly.
 6. **Downfracture** manually or with mobilization forceps."""),
-            ("Repositioning and Fixation", """(`OMS Reference` [p479-p481])
+            ("Repositioning and Fixation", """(`OMS Reference` [p479-481])
 
 1. Groove the midline with a round bur to take the septum, or resect its lower part, to avoid deviation.
 2. Trim interferences at the lateral nasal wall and tuberosity with rongeurs; check the superior position.
@@ -305,7 +305,7 @@ The amount is decided by clinical evaluation and posterior, anterior and lateral
         "Horseshoe Osteotomy and Surgical Planning for Vertical Maxillary Excess",
         "11 min read",
         [
-            "Horseshoe-shaped osteotomy spares the nasal floor (OMS Reference, p477, p481).",
+            "Horseshoe-shaped osteotomy spares the nasal floor (OMS p477, p481).",
             "For superior movement of 5-15 mm, reduced airway or 3-4 segments (p477).",
             "More than 5-6 mm superior movement would shrink the nose and flare the alar bases (p481).",
             "Transantral cut stops at the first molar to protect the greater palatine bundle (p481).",

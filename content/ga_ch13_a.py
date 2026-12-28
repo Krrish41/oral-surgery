@@ -12,10 +12,10 @@ CHAPTERS_A = [
         "Anesthetic Equipment Groups and the Anesthesia Machine",
         "10 min read",
         [
-            "Four groups: anesthetic and resuscitation, monitoring, oxygen delivery, IV infusion equipment (OMS Reference, p235).",
+            "Four groups: anesthetic and resuscitation, monitoring, oxygen delivery, IV infusion equipment (OMS p235).",
             "The machine delivers a set mixture of gases and vapours with oxygen or air (p235).",
             "Flow meters and vaporizers are gas or agent specific (p235).",
-            "The most dangerous hazard is delivery of a hypoxic gas mixture (p235-p236).",
+            "The most dangerous hazard is delivery of a hypoxic gas mixture (p235-236).",
             "Anyone working under local anesthesia should know this equipment because it is also used for resuscitation (p235).",
         ],
         "An empty oxygen cylinder with the other gases still flowing is the classic route to hypoxic brain damage.",
@@ -45,7 +45,7 @@ CHAPTERS_A = [
 - Newer machines are **continuous flow** (for example the Boyle machine) with a flow meter for each gas.
 - **Vaporizers** set the output concentration of liquid agents such as halothane and isoflurane (ether and Trilene in older models).
 - Flow meters and vaporizers are **specific** to one gas or agent; they are the most precise and expensive parts."""),
-            ("Hypoxic Mixture Hazard", """(`OMS Reference` [p235-p236])
+            ("Hypoxic Mixture Hazard", """(`OMS Reference` [p235-236])
 
 - "Most dangerous hazard", fortunately rare: a gas mixture with **less oxygen than air**, for example when the oxygen cylinder is running out.
 - Leads to hypoxic brain damage, coma, cardiac arrest and death.
@@ -78,7 +78,7 @@ Computer based integrated systems with controls, displays and alarms, incorporat
         "Breathing Systems (Circuits) and Valves",
         "10 min read",
         [
-            "A breathing system carries the mixture to the patient and allows breathing to be watched and controlled (OMS Reference, p236).",
+            "A breathing system carries the mixture to the patient and allows breathing to be watched and controlled (OMS p236).",
             "Essentials: reservoir bag of 1.5 to 2 L, 1 m corrugated tube, expiratory valve (p236).",
             "Magill has single tubing, Bain is coaxial, the closed circuit has two tubes (p237).",
             "Closed systems are economical, conserve heat and moisture and cause almost no pollution (p237).",
@@ -148,7 +148,7 @@ Systems may also be reusable or disposable."""),
         "Anesthetic Masks, Laryngoscope and Direct Laryngoscopy",
         "13 min read",
         [
-            "Mask gives gases without any invasive apparatus; nasal masks are used for conservative dentistry in the dental chair (OMS Reference, p237).",
+            "Mask gives gases without any invasive apparatus; nasal masks are used for conservative dentistry in the dental chair (OMS p237).",
             "Mask parts: connector, body, edge or seal; sizes 1 to 5 (p237).",
             "Laryngoscope: handle with two 1.5 volt batteries and detachable blade (p237).",
             "Curved MacIntosh blade is most popular; straight Magill blade suits neonates and small children (p238).",
@@ -173,7 +173,7 @@ Systems may also be reusable or disposable."""),
 | Edge or seal | Anatomically shaped, air filled cuff or flap for a snug fit |
 
 **Sizes:** 1, 2, 3, 4, 5; keep a variety ready."""),
-            ("Laryngoscope", """(`OMS Reference` [p237-p238])
+            ("Laryngoscope", """(`OMS Reference` [p237-238])
 
 **Function:** direct laryngoscopy (viewing the vocal cords) and passing an endotracheal tube under vision.
 
@@ -190,7 +190,7 @@ Systems may also be reusable or disposable."""),
 | Web | Connects flange and tongue plate |
 | Tip | Blunt and thick to avoid trauma; lifts the epiglottis directly (straight) or indirectly (curved) |
 | Bulb socket | Takes the bulb; connected to a hook on the base; circuit completes when locked at 90 degrees |"""),
-            ("Method of Insertion", """(`OMS Reference` [p238-p239])
+            ("Method of Insertion", """(`OMS Reference` [p238-239])
 
 1. Patient **supine**, lower cervical spine **flexed**, head **extended** at the atlanto-occipital joint, on a small pillow or ring ("sniffing the morning air"). This makes the path from incisors to larynx straight.
 2. Open the mouth with the right hand.
@@ -223,7 +223,7 @@ Systems may also be reusable or disposable."""),
         "Endotracheal Tubes",
         "11 min read",
         [
-            "A tube with one straight end and a bevelled end that enters the trachea (OMS Reference, p239).",
+            "A tube with one straight end and a bevelled end that enters the trachea (OMS p239).",
             "Used when a mask is not feasible, for long procedures, blood or secretions in the mouth, or muscle relaxants (p239).",
             "Sizes 2 to 10.5 mm internal diameter (p239).",
             "Plain or cuffed; PVC, red rubber or latex; oral or nasal (p241).",
@@ -290,7 +290,7 @@ It is passed under vision by direct laryngoscopy after anesthetizing the patient
         "Oropharyngeal and Nasopharyngeal Airways",
         "12 min read",
         [
-            "An airway lifts tongue and epiglottis off the posterior pharyngeal wall (OMS Reference, p241).",
+            "An airway lifts tongue and epiglottis off the posterior pharyngeal wall (OMS p241).",
             "Oral airway parts: flange, bite portion, air or suction channel; sizes 1 to 4 (p241).",
             "Depress reflexes before an oral airway, to avoid coughing or laryngospasm (p241).",
             "Nasal airway: 7.0/7.5 adult male, 6.5/7.0 adult female (p241).",
@@ -321,7 +321,7 @@ To lift the tongue and epiglottis from the posterior pharyngeal wall and keep th
 - Unlike chin lift, jaw thrust and intubation, it does **not move the cervical spine**.
 - **Too small:** tongue kinks against the palate and obstructs. **Too large:** displaces the epiglottis back and may traumatize the larynx.
 - **Size estimate:** beside the mouth, tip cephalad to the angle of the mandible; a correct size lets you feel the expiratory blast."""),
-            ("Nasopharyngeal Airway", """(`OMS Reference` [p241-p242])
+            ("Nasopharyngeal Airway", """(`OMS Reference` [p241-242])
 
 - **Parts:** flange or movable disc on a tube (like a shortened endotracheal tube).
 

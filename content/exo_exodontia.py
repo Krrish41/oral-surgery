@@ -21,7 +21,7 @@ CHAPTERS = [
         "category": "Exodontia and Minor Oral Surgery",
         "reading_time": "14 min read",
         "key_points": [
-            "Howe's ideal extraction: the painless removal of the whole tooth/root with minimum trauma to the investing tissues (hard and soft), so that the wound heals uneventfully (OMS Reference, p287).",
+            "Howe's ideal extraction: the painless removal of the whole tooth/root with minimum trauma to the investing tissues (hard and soft), so that the wound heals uneventfully (OMS p287).",
             "Three techniques: intra-alveolar (closed/simple), transalveolar (open/complex, flap with bone removal and sectioning) and Stobie technique (multiple mandibular anterior teeth with an elevator) (p287).",
             "Indications by frequency: severe caries 49% of cases, severe periodontal disease 41% of cases (p287).",
             "Absolute contraindications: recent irradiated area (6 months to 1 year), within 6 months of myocardial infarction, central hemangioma/AV malformation/aneurysm, pregnancy first and last trimester, site of malignant tumor (p289).",
@@ -101,7 +101,7 @@ CHAPTERS = [
 - Acute/chronic pulpitis or pulpal necrosis due to trauma/infection.
 - Teeth with necrosed pulp and periapical lesion not treatable by endodontic treatment.
 
-**Other indications (`OMS Reference` [p287-p288]):**
+**Other indications (`OMS Reference` [p287-288]):**
 - **Over-retained deciduous teeth** blocking eruption of the permanent tooth (in missing permanent tooth the deciduous tooth is often retained in the arch).
 - **Supernumerary teeth.**
 - **Malposed teeth:** constant trauma to soft tissues, prone to caries because they are not cleansed.
@@ -195,7 +195,7 @@ Proper medical/dental history before extraction is a must to avoid unforeseen co
                     ["Other names", "Traditional, conventional", "Complex/complicated extraction"],
                     ["Bone removal", "None; socket expanded by wedging", "Yes"],
                     ["Not suitable for", "Root deformities, hypercementosis, grossly decayed crown/root, brittle or endodontically treated tooth/root", "Used for these situations"],
-                    ["Source", "OMS Reference [p287]", "OMS Reference [p287]"]
+                    ["Source", "OMS p287", "OMS p287"]
                 ]
             },
             {
@@ -205,7 +205,7 @@ Proper medical/dental history before extraction is a must to avoid unforeseen co
                     ["Meaning", "Systemic or local condition can be modified or improved with medication and physician protocols", "If ignored, a simple extraction may become fatal or life-threatening"],
                     ["Examples", "Uncontrolled diabetes or hypertension, anemia, leukemia, hemophilia, anticoagulants, asthma, epilepsy, ANUG, acute abscess, pericoronitis", "Irradiated area within 6 months to 1 year, MI within 6 months, central hemangioma/AV malformation/aneurysm, 1st and last trimester, malignant tumor site"],
                     ["In high-risk patients", "May be treated as absolute until controlled", "Remain absolute"],
-                    ["Source", "OMS Reference [p288-p289]", "OMS Reference [p289]"]
+                    ["Source", "OMS p288-289", "OMS p289"]
                 ]
             }
         ],
@@ -236,11 +236,11 @@ Proper medical/dental history before extraction is a must to avoid unforeseen co
         "category": "Exodontia and Minor Oral Surgery",
         "reading_time": "18 min read",
         "key_points": [
-            "Forceps: two handles, a hinge joint and two beaks; American pattern hinge horizontal with the handles, English pattern hinge vertical (OMS Reference, p289).",
-            "Maxillary forceps: handles and beaks at 180 degrees (straight line); mandibular forceps: handles and beaks at right angle (p290-p291).",
-            "Maxillary molar forceps have one rounded and one pointed beak; if the pointed beak is to the left of the operator it is a right-sided forceps (p290-p291).",
+            "Forceps: two handles, a hinge joint and two beaks; American pattern hinge horizontal with the handles, English pattern hinge vertical (OMS p289).",
+            "Maxillary forceps: handles and beaks at 180 degrees (straight line); mandibular forceps: handles and beaks at right angle (p290-291).",
+            "Maxillary molar forceps have one rounded and one pointed beak; if the pointed beak is to the left of the operator it is a right-sided forceps (p290-291).",
             "Elevator = handle, shank, blade; it has no joint, needs a fulcrum and is wedged between interdental bone and tooth (p292).",
-            "Three principles: lever (elevator is a first-order lever), wedge (mechanical advantage 2.5) and wheel and axle (mechanical advantage 4.6) (p293-p295).",
+            "Three principles: lever (elevator is a first-order lever), wedge (mechanical advantage 2.5) and wheel and axle (mechanical advantage 4.6) (p293-295).",
             "Never use the adjacent tooth or the buccal/lingual plate as a fulcrum; always elevate from the mesial side; use finger guards (p296).",
             "Cryer's elevator works on lever and wedge; Winter's crossbar on wheel and axle; Winter Cryer's on wheel and axle and wedge (p293)."
         ],
@@ -339,7 +339,7 @@ No joint; needs a **fulcrum**; wedged between interdental bone and tooth; availa
 ### Choice of elevator
 Depends on the condition of the tooth and its mobility, how much tooth structure remains, availability and position of a solid fulcrum, direction of movement required and space available for elevation.
 
-### Commonly used elevators (`OMS Reference` [p292-p293])
+### Commonly used elevators (`OMS Reference` [p292-293])
 | Elevator | Description | Principle / uses |
 |---|---|---|
 | **Straight (Coupland, London Hospital pattern; Miller, Pott)** | Most common for luxation; blade has a concave surface facing the tooth; may be angled to the shank to reach posteriorly | Luxation of teeth |
@@ -351,7 +351,7 @@ Depends on the condition of the tooth and its mobility, how much tooth structure
             },
             {
                 "title": "6. Mechanical Principles: Lever, Wedge, Wheel and Axle",
-                "content": """Three work principles apply to elevators (and forceps) (`OMS Reference` [p293-p295]).
+                "content": """Three work principles apply to elevators (and forceps) (`OMS Reference` [p293-295]).
 
 ### 1. Lever principle (the most commonly used)
 - A lever lifts heavy objects with a small force. **The elevator is a lever of the first order:** the fulcrum is located between the input effort and the output load/resistance. For mechanical advantage the **effort arm must be longer than the resistance arm.**
@@ -401,11 +401,11 @@ Depends on the condition of the tooth and its mobility, how much tooth structure
             {
                 "title": "High-Yield Viva Pearls: Examiner Q&A",
                 "content": """* **Difference between American and English pattern forceps?** American: hinge horizontal with the handles; English: hinge vertical to the handles `[p289]`.
-* **Angle between handles and beaks in maxillary and mandibular forceps?** Maxillary 180 degrees (straight line); mandibular a right angle `[p290-p291]`.
-* **How do you tell a right maxillary molar forceps?** Pointed beak to the left of the operator = right-sided forceps `[p290-p291]`.
+* **Angle between handles and beaks in maxillary and mandibular forceps?** Maxillary 180 degrees (straight line); mandibular a right angle `[p290-291]`.
+* **How do you tell a right maxillary molar forceps?** Pointed beak to the left of the operator = right-sided forceps `[p290-291]`.
 * **Which forceps has a rivet joint?** Mandibular anterior forceps (most have a box joint) `[p291]`.
 * **Class of lever for an elevator, and its mechanical advantage rule?** First order; effort arm longer than resistance arm `[p293]`.
-* **Mechanical advantage of wedge and of wheel and axle?** 2.5 and 4.6 `[p294-p295]`.
+* **Mechanical advantage of wedge and of wheel and axle?** 2.5 and 4.6 `[p294-295]`.
 * **Which elevator is a crossbar and on which principle?** Winter's; wheel and axle `[p293]`."""
             },
             {
@@ -438,7 +438,7 @@ Depends on the condition of the tooth and its mobility, how much tooth structure
                     ["Beak position vs CEJ", "Above the CEJ", "Below the CEJ"],
                     ["Molar forceps", "Non-identical beaks, one rounded and one pointed; right/left pairs", "Identical broad stout open beaks with pointed tips; same forceps for both sides"],
                     ["Cowhorn", "Non-identical beaks; single tip and bifid tip; for intact trifurcation", "Identical short pointed beaks into the bifurcation; for carious molars"],
-                    ["Source", "OMS Reference [p289-p291]", "OMS Reference [p289-p292]"]
+                    ["Source", "OMS p289-291", "OMS p289-292"]
                 ]
             },
             {
@@ -448,7 +448,7 @@ Depends on the condition of the tooth and its mobility, how much tooth structure
                     ["Type", "Straight, triangular blade", "Crossbar", "Crossbar with triangular blade"],
                     ["Principle", "Lever and wedge", "Wheel and axle", "Wheel and axle and wedge"],
                     ["Use", "Mandibular molar root stump when one root is removed or bifurcation intact", "Luxate mandibular molars", "Like Cryer's"],
-                    ["Source", "OMS Reference [p293]", "OMS Reference [p293]", "OMS Reference [p293]"]
+                    ["Source", "OMS p293", "OMS p293", "OMS p293"]
                 ]
             },
             {
@@ -471,13 +471,13 @@ Depends on the condition of the tooth and its mobility, how much tooth structure
             "How are the forceps held? (Answer: Right hand, thumb at or below the joint, handles in the palm, little finger inside the handle on application and on the handle during extraction; beaks point up for maxillary and down for mandibular. [p290])",
             "Give the basic forces for maxillary central incisor, lateral incisor and canine. (Answer: Central: labial movement and mesial rotation; lateral and canine: labiopalatal movements, removal in labial direction. [p290])",
             "Give the basic forces for maxillary molars. (Answer: First and second molars: buccopalatal movements, removal in buccal direction; third molar: buccal movements and distal rotation. [p291])",
-            "How is a right-sided maxillary molar forceps identified? (Answer: The pointed beak lies to the left of the operator. [p290-p291])",
+            "How is a right-sided maxillary molar forceps identified? (Answer: The pointed beak lies to the left of the operator. [p290-291])",
             "Describe the maxillary cowhorn forceps. (Answer: Non-identical beaks, a single pointed tip for the buccal furcation and a bifid tip for the palatal root, curved toward the operator; for teeth with extensive crown destruction but intact trifurcation. [p291])",
             "Give the basic forces for mandibular teeth. (Answer: Incisors: labiolingual and mesiodistal, removal labially; cuspid: labiolingual, removal labially; premolars: buccolingual and mesiodistal; molars: buccolingual, removal buccally. [p291])",
             "Describe the mandibular cowhorn forceps. (Answer: Identical short pointed beaks gripping the bifurcation; using the buccal and lingual plates as fulcrum, closing the beaks squeezes the tooth out; for grossly carious molars. [p291])",
             "What are the three parts and the classification of dental elevators? (Answer: Handle, shank, blade; by tip (straight/gouge, triangular, pick), by use, and by form (straight, curved, angulated, crossbar, pick). [p292])",
             "Which principles do Cryer's, Winter's and Winter Cryer's elevators use? (Answer: Cryer's: lever and wedge; Winter's: wheel and axle; Winter Cryer's: wheel and axle and wedge. [p293])",
-            "State the mechanical advantage of the wedge and of wheel and axle. (Answer: Wedge 2.5 (slope length divided by width); wheel and axle 4.6. [p294-p295])",
+            "State the mechanical advantage of the wedge and of wheel and axle. (Answer: Wedge 2.5 (slope length divided by width); wheel and axle 4.6. [p294-295])",
             "List the rules while using elevators. (Answer: Palm grip; never use the adjacent tooth or the buccal/lingual plate as fulcrum; finger guards; index finger on the shank; elevate from the mesial side; concave/flat surface toward the tooth. [p296])",
             "List the dangers of elevators. (Answer: Loosening the adjacent tooth, fracture of alveolar process or mandible, root into the maxillary sinus, soft-tissue injury by slipping, root forced into the lingual pouch. [p296])"
         ]
@@ -490,10 +490,10 @@ Depends on the condition of the tooth and its mobility, how much tooth structure
         "category": "Exodontia and Minor Oral Surgery",
         "reading_time": "15 min read",
         "key_points": [
-            "Chair for maxillary teeth: tilted back, maxillary occlusal plane 45-60 degrees to the floor; for mandibular teeth: chair straight, occlusal plane parallel to the floor or 10 degrees (OMS Reference, p297).",
+            "Chair for maxillary teeth: tilted back, maxillary occlusal plane 45-60 degrees to the floor; for mandibular teeth: chair straight, occlusal plane parallel to the floor or 10 degrees (OMS p297).",
             "Chair height: maxillary occlusal level 8 cm (3 inches) below the operator's shoulder; mandibular 16 cm (6 inches) below the elbow (p297).",
             "Operator stands in front and right for all teeth except the right mandibular molars (behind, 11 o'clock); mandibular anteriors can be done from the 8 o'clock position (p297).",
-            "Six steps: sever soft-tissue attachment, luxate with elevator (optional), adapt forceps, major movements (apical, buccal/labial, lingual/palatal, rotation), removal by traction, compression of the socket (p299-p300).",
+            "Six steps: sever soft-tissue attachment, luxate with elevator (optional), adapt forceps, major movements (apical, buccal/labial, lingual/palatal, rotation), removal by traction, compression of the socket (p299-300).",
             "Major force goes to the thinnest/weakest bone: buccal for the maxilla and all mandibular teeth except lower molars (p300).",
             "Figure of 8 rotation is used for single/conical roots (wheel and axle) (p300).",
             "Reasons for breakage: wrong forceps, faulty grip, jerky or inadequate movements, gripping the crown instead of the root, uncooperative patient (p300)."
@@ -564,7 +564,7 @@ Height of the patient's mouth is at or slightly below the operator's elbow, with
 ### Position of the patient (`OMS Reference` [p297])
 Seated comfortably with the head rest adjusted; **head, neck and trunk in one line.** For right or left quadrant extractions (maxillary and mandibular) the head is **turned toward the operator**; for maxillary and mandibular **anterior** extractions the patient **looks straight.**
 
-### Position of the operator (`OMS Reference` [p297-p298])
+### Position of the operator (`OMS Reference` [p297-298])
 - Generally stands on the **right side** of the patient, erect with equal weight on both feet, arms close to the body (support and stability, straight wrist). **Force is delivered with the arm and shoulder, not with wrist or hand pressure.**
 - Stands **in front and slightly right** for all teeth except the right mandibular molars; **behind the patient at the 11 o'clock position** for right mandibular molar extraction (for right-handed operators; reverse for left-handed).
 - Mandibular anterior extractions: operator in front at the **8 o'clock** position. Some approach the mandible from behind, the left hand going around the head to support the lower jaw.
@@ -606,12 +606,12 @@ Reverse the order for a left-handed person.
                 "content": """### Clinical procedure for intra-alveolar/simple extraction (`OMS Reference` [p298])
 Positioning of the patient; administration of local anesthesia; separation of soft-tissue attachments from the tooth; adaptation of forceps to the tooth; luxation of the tooth by elevator or forceps; removal or extraction of the tooth.
 
-### Common technique with forceps and elevators (`OMS Reference` [p298-p299])
+### Common technique with forceps and elevators (`OMS Reference` [p298-299])
 - Apply a displacing force to the tooth: **direct** application of a forceps (alveolar purchase) or **indirect via a fulcrum** (elevators).
 - **Expansion of the socket** by wedging with the forceps beaks, held **parallel to the long axis of the root, below the CEJ.**
 - **Traction toward the least resistance:** consider the thickness of the buccal/lingual cortical plates.
 
-### The steps (`OMS Reference` [p299-p300])
+### The steps (`OMS Reference` [p299-300])
 **Step 1. Severing/loosening the soft-tissue attachment.** Separate the tooth from the alveolar bone along with the crestal and principal periodontal fibers and gingival papilla using a **Moon's probe or a specially designed straight or curved desmotome or periosteal elevator.** It also helps assess the depth of local anesthesia and lets the forceps be placed more apically without impinging on the gingiva. The pointed end is used in a prying motion to elevate the dental papillae or attached gingiva.
 
 **Step 2. Luxation with a dental elevator (optional).** Usually a straight elevator, inserted perpendicular to the tooth into the interdental space after reflection of the interdental papilla. Slow, strong, forceful turning with the inferior portion of the blade resting on alveolar bone and the superior portion turned toward the tooth: some alveolar expansion and tearing of the periodontal ligament, and the tooth moves posteriorly.
@@ -643,7 +643,7 @@ Positioning of the patient; administration of local anesthesia; separation of so
             },
             {
                 "title": "High-Yield Viva Pearls: Examiner Q&A",
-                "content": """* **First movement of forceps?** Apical pressure, which moves the center of rotation apically and reduces the chance of apical root fracture `[p299-p300]`.
+                "content": """* **First movement of forceps?** Apical pressure, which moves the center of rotation apically and reduces the chance of apical root fracture `[p299-300]`.
 * **Which beak goes in first?** The lingual beak, then the buccal beak `[p299]`.
 * **Where is the major force directed?** Toward the thinnest/weakest bone: buccal in the maxilla and in all mandibular teeth except lower molars `[p300]`.
 * **When is the figure of 8 movement used?** For single/conical-rooted teeth, by the wheel and axle principle `[p300]`.
@@ -680,7 +680,7 @@ Positioning of the patient; administration of local anesthesia; separation of so
                     ["Patient's head", "Turned toward the operator (quadrant); straight for anteriors", "Turned toward the operator (quadrant); straight for anteriors"],
                     ["Operator", "Front and right", "Front and right; behind at 11 o'clock for right molars; 8 o'clock for anteriors"],
                     ["Major force", "Buccal (thinnest bone)", "Buccal, except lower molars (buccolingual)"],
-                    ["Source", "OMS Reference [p297-p298, p300]", "OMS Reference [p297-p298, p300]"]
+                    ["Source", "OMS p297-298, p300", "OMS p297-298, p300"]
                 ]
             }
         ],
@@ -690,13 +690,13 @@ Positioning of the patient; administration of local anesthesia; separation of so
             "List the basic requirements for dental extraction. (Answer: Good radiograph, adequate anesthesia, instruments, illumination, assistance, suction, chair, patient and operator position, correct forceps/elevators and movements. [p297])",
             "Give the chair angulation and height for maxillary and mandibular extraction. (Answer: Maxillary: tilted back, plane 45-60 degrees, occlusal level 8 cm below the shoulder; mandibular: straight, plane parallel or 10 degrees, 16 cm below the elbow. [p297])",
             "How should the patient be positioned? (Answer: Comfortable, head, neck and trunk in one line; head turned toward the operator for quadrant extractions, straight for anteriors. [p297])",
-            "Where does the operator stand? (Answer: Front and right for all but right mandibular molars (behind at 11 o'clock); anterior mandibular at 8 o'clock; reversed for left-handed. [p297-p298])",
+            "Where does the operator stand? (Answer: Front and right for all but right mandibular molars (behind at 11 o'clock); anterior mandibular at 8 o'clock; reversed for left-handed. [p297-298])",
             "What are the roles of the non-dominant hand? (Answer: Retract cheek, lip and tongue, protect other teeth, stabilize the head and mandible, give tactile information. [p298])",
             "State the role of the assistant. (Answer: Retract and give access, suction blood and saliva, support the head/mandible. [p298])",
-            "List the six steps of simple extraction. (Answer: Sever attachment; elevator luxation (optional); forceps adaptation; major movements; removal by traction; compression of the socket. [p299-p300])",
+            "List the six steps of simple extraction. (Answer: Sever attachment; elevator luxation (optional); forceps adaptation; major movements; removal by traction; compression of the socket. [p299-300])",
             "How is the soft-tissue attachment severed and why? (Answer: With Moon's probe, desmotome or periosteal elevator; separates crestal and principal fibers and papilla, tests anesthesia and lets the forceps go more apically. [p299])",
             "State the rules of forceps adaptation. (Answer: Proper forceps; parallel to the long axis; lingual beak first then buccal; as far apically as possible; firm grip; handles at ends; wrist locked, force from shoulder and arm. [p299])",
-            "What are the major movements and why is apical pressure first? (Answer: Apical, buccal/labial, lingual/palatal, rotational; apical pressure moves the center of rotation apically and decreases the chance of apical fracture. [p299-p300])",
+            "What are the major movements and why is apical pressure first? (Answer: Apical, buccal/labial, lingual/palatal, rotational; apical pressure moves the center of rotation apically and decreases the chance of apical fracture. [p299-300])",
             "Where is the major force directed and what is the figure of 8 for? (Answer: Toward the thinnest bone; figure of 8 rotation for single/conical roots by wheel and axle. [p300])",
             "Give the reasons for breakage of a tooth. (Answer: Wrong forceps, faulty grip, jerky or inadequate movements, gripping the crown, uncooperative patient. [p300])",
             "What patient preparation is done before extraction? (Answer: Sterile drape, oral hygiene instructions, gross scaling if indicated, antiseptic mouthwash rinses. [p298])"
@@ -710,13 +710,13 @@ Positioning of the patient; administration of local anesthesia; separation of so
         "category": "Exodontia and Minor Oral Surgery",
         "reading_time": "20 min read",
         "key_points": [
-            "Complications: intraoperative (immediate), postoperative (delayed), late and systemic (OMS Reference, p300-p301).",
+            "Complications: intraoperative (immediate), postoperative (delayed), late and systemic (OMS p300-301).",
             "Hemorrhage types: primary (at surgery), reactionary (within a few hours, when vasoconstriction ceases), secondary (up to 14 days, due to infection) (Appendix 1, p1120).",
             "Dry socket (fibrinolytic alveolitis): acute pain, socket walls denuded of clot; trauma plus infection liberate tissue activators converting plasminogen to plasmin; metronidazole prophylaxis for 3-4 days (p1123).",
-            "Oroantral communication: defect under 2 mm organizes with clot; over 2 mm needs hemostatic agent and suture, then flap; sinus regimen: no nose blowing for 10-14 days, antibiotics 7 days (p1115-p1116, p1120).",
+            "Oroantral communication: defect under 2 mm organizes with clot; over 2 mm needs hemostatic agent and suture, then flap; sinus regimen: no nose blowing for 10-14 days, antibiotics 7 days (p1115-1116, p1120).",
             "Root fragments under the apical third or 5 mm with vital pulp in a healthy patient can be left; over 5 mm with necrotic pulp or periapical radiolucency should be removed (p1114).",
             "Post-extraction: pressure pack 30 minutes, no spitting/gargling/smoking, avoid hot food/alcohol 24 hours, soft diet (p301).",
-            "Appendix 1 gives management of every complication (OMS Reference, p1111-p1126)."
+            "Appendix 1 gives management of every complication (OMS p1111-1126)."
         ],
         "clinical_pearl": "Most extraction complications trace back to uncontrolled force, a missed radiograph or poor support of the alveolus and mandible; before surgery assess root morphology, sinus and nerve proximity, warn the patient of known risks, and record what was left behind.",
         "sections": [
@@ -742,7 +742,7 @@ Positioning of the patient; administration of local anesthesia; separation of so
             },
             {
                 "title": "2. Classification of Complications of Tooth Extraction",
-                "content": """(`OMS Reference` [p300-p301])
+                "content": """(`OMS Reference` [p300-301])
 
 | Group | Complications |
 |---|---|
@@ -751,11 +751,11 @@ Positioning of the patient; administration of local anesthesia; separation of so
 | **Late** | Chronic osteomyelitis/osteoradionecrosis; nerve damage (anesthesia/paresthesia); chronic pain |
 | **Systemic** | Syncope, fits, respiratory obstruction, hyperventilation, myocardial infarction, etc. |
 
-**Appendix 1 (`OMS Reference` [p1111-p1126])** is titled "Complications following minor oral surgical procedures" and sets out each complication's causes, prevention and management; the chapter refers to it for management. Appendix 1 is organized as: A. Intraoperative (a. soft-tissue injuries; b. hard-tissue injuries: teeth, adjacent teeth, fractures; D. other: instruments, TMJ, sinus, hemorrhage, supine hypotension); E. Postoperative (hemorrhage, dry socket, nerve injuries, TMJ, osteomyelitis, infection, failure to complete)."""
+**Appendix 1 (`OMS Reference` [p1111-1126])** is titled "Complications following minor oral surgical procedures" and sets out each complication's causes, prevention and management; the chapter refers to it for management. Appendix 1 is organized as: A. Intraoperative (a. soft-tissue injuries; b. hard-tissue injuries: teeth, adjacent teeth, fractures; D. other: instruments, TMJ, sinus, hemorrhage, supine hypotension); E. Postoperative (hemorrhage, dry socket, nerve injuries, TMJ, osteomyelitis, infection, failure to complete)."""
             },
             {
                 "title": "3. Soft-Tissue Injuries (Appendix 1)",
-                "content": """(`OMS Reference` [p1113-p1114])
+                "content": """(`OMS Reference` [p1113-1114])
 
 | Injury | Causes | Prevention | Management |
 |---|---|---|---|
@@ -776,7 +776,7 @@ Positioning of the patient; administration of local anesthesia; separation of so
 - **Prevention:** preoperative assessment of root morphology and caries; planned surgical removal; good technique (proper instrument selection and use, proper elevators and forceps, controlled force).
 - **Management:** ideally all roots are removed; some apical fragments are difficult or hazardous (proximity to the inferior alveolar nerve or antral floor) and are best left in situ. Removal depends on vitality, root length, infection, luxation and immune status. **Fragments less than the apical third, or 5 mm, with a vital pulp in a healthy patient can be left; those greater than 5 mm, with necrotic pulps and periapical radiolucent areas should be removed** unless risks outweigh gain. Record both the retention of the root apex and the information given to the patient.
 
-### Displacement of teeth/roots (`OMS Reference` [p1115-p1116])
+### Displacement of teeth/roots (`OMS Reference` [p1115-1116])
 - **In soft tissue:** under the mucoperiosteal flap, in the lingual pouch, or through the lingual cortex into the submandibular space. Causes: thin cortical plate, uncontrolled force, fenestration (thin lingual plate at the mandibular third molar; fenestration is unpreventable; breaking of lingual cortex due to fusion). Prevention: controlled force; support the lingual cortical plate with one finger. Management: exploration and removal (radiographs sometimes), try pushing the root back into its socket, antibiotics and analgesics, refer if unsuccessful.
 - **In the pterygopalatine fossa:** highly placed, unerupted maxillary third molars with conical fused roots; inadequate access; careless technique; take radiographs, refer.
 - **Into the maxillary sinus:** posterior maxillary teeth near the antral floor (second premolars and molars with conical roots, partially erupted third molars; palatal root of the first molar); large antrum; pneumatization with age; solitary molar in an atrophic maxilla. Prevention: assess radiographs; controlled force; support alveolus; leave the apical third of maxillary molar palatal roots unless removal is indicated; warn the patient.
@@ -788,7 +788,7 @@ Positioning of the patient; administration of local anesthesia; separation of so
 - **Fracture of cusps, incisal edges, restorations, crowns:** large carious lesions, poorly condensed amalgam, poor retention, excess force. Prevention: preoperative assessment, avoid levering against fillings, warn the patient. Management: temporary filling then permanent restoration; do not let filling material fall into the socket (foreign body reaction).
 - **Extraction of a wrong tooth:** carelessness, improper communication (referred patients, especially from orthodontists). Prevention: careful extraction, check charts, confirm with the referring specialist, mark the tooth with indelible pencil. Management: replace the tooth as soon as possible and stabilize with wire/splint/arch bar; plan endodontic treatment; inform the orthodontist and revise the treatment plan; inform the patient.
 
-### Fractures (`OMS Reference` [p1117-p1118])
+### Fractures (`OMS Reference` [p1117-1118])
 - **Maxillary alveolus:** improper instrument placement, uncontrolled force, inadequate support, fusion of alveolar bone with the tooth (maxillary second and third molar regions), thin cortical bone. Prevention: assess sinus and tuberosity, controlled force, support the alveolus, remove tooth surgically. Management: completely detached bone cannot be replaced (often removed with the tooth); reposition the flap and obtain complete closure; separate mucoperiosteum from bone with a periosteal elevator or Mitchell's trimmer, or detach the fragment with a fine fissure bur or Coupland's chisel; bone attached to periosteum is retained with complete closure.
 - **Maxillary tuberosity:** isolated overerupted maxillary second and third molars, large antrum, excessive force, splayed roots, fused unerupted third molar. Small fragment: separate periosteum and remove bone with the tooth, or section the tooth leaving bone attached to periosteum. Large fragment: stop/abandon, equilibrate the tooth; if partly extracted remove surgically leaving the bone on periosteum, or section the crown leaving roots in situ (remove after about 6-8 weeks when the tuberosity is stable); splint if necessary; if the sinus is involved (oroantral communication risk) antibiotics, analgesics, sinus regimen with nasal drops and decongestants, refer.
 - **Mandible:** vertically impacted third molar, atrophic mandible; poor technique and excessive elevator force; pathological fractures (large cysts, tumors, osteoporosis, Paget's disease, osteogenesis imperfecta, hyperparathyroidism, osteomyelitis, previous irradiation). Prevention: preoperative assessment, splints constructed in advance, careful elevation, controlled force. Management: stop the procedure, take radiographs, explain to patient and relatives, antibiotics and analgesics, liquid diet, reduction and fixation, refer."""
@@ -798,14 +798,14 @@ Positioning of the patient; administration of local anesthesia; separation of so
                 "content": """### Breakage of instruments (elevator tips, burs) (`OMS Reference` [p1119])
 Causes: excessive force (straight elevators, inadequate torque), manufacturing fault, old overused instruments. Prevention: controlled force, good-quality instruments. Management: debridement, attempt to remove the piece, radiographs, refer if failure.
 
-### TM joint injury (`OMS Reference` [p1119-p1120])
+### TM joint injury (`OMS Reference` [p1119-1120])
 - **Trauma to the capsule:** stretching of the capsule; forceps forces transmitted to the joint; postoperative pain and limitation of movement. Prevention: stability to the joint, manual support of the lower jaw, support the alveolus, resort to surgical extraction. Management: rest, soft diet, hot water fomentation, analgesics, restriction of mouth opening.
 - **Dislocation of condyles:** excessive force; failure to support the mandible; more likely under GA with relaxed muscles or injudicious use of a mouth prop/gag; history of previous dislocation. Prevention: controlled force, support the jaw, the patient biting on mouth props. **Management:** correct immediately, standing in front of or behind the patient; thumbs wrapped in gauze on the occlusal surfaces of mandibular posterior teeth, fingers under the mandible; push the mandible **downwards, backwards, rotating the chin upwards** so the condyles move down and back over the articular eminences, then upwards into the fossa. Warn the patient not to open wide or yawn for a few days; extraoral bandage support until tenderness subsides. If reduction fails: **5-10 mg IV/IM diazepam (Valium);** or inject LA high in the buccal sulcus bilaterally near the maxillary third molar (as for a PSA block) to paralyze the lateral pterygoids; easier under GA. Check the occlusion at the end of any extraction.
 
-### Oroantral communication/fistula (`OMS Reference` [p1115-p1116, p1120])
+### Oroantral communication/fistula (`OMS Reference` [p1115-1116, p1120])
 Maxillary sinus close to the roots; confirm by inspection and the nose-blowing test. The ideal is **immediate closure** before saliva passes through the defect and causes sinusitis. **Defect less than 2 mm:** blood clot organizes; surgical closure not necessary. **More than 2 mm:** hemostatic agents in the socket and suture; if that fails, surgical closure: raise a three-sided buccal mucoperiosteal flap and advance it over the socket; release the periosteum at the base well beyond the reflection of the sulcus; complete closure; reduce the height of the socket wall; refer for sinus exploration and root retrieval; inform the patient; record details. **Sinus regimen:** avoid blowing the nose for **10-14 days**, broad-spectrum antibiotics for **seven days**, regular nasal drops and decongestants (keep the nasal cavity and ostium patent and encourage drainage). Established fistula: refer to an oral and maxillofacial surgeon.
 
-### Hemorrhage (`OMS Reference` [p1120-p1122])
+### Hemorrhage (`OMS Reference` [p1120-1122])
 | Type | Definition |
 |---|---|
 | **Primary** | At the time of surgery |
@@ -823,7 +823,7 @@ Usually late pregnancy (10% in American literature); patient complains of faints
             },
             {
                 "title": "6. Dry Socket, Nerve Injuries and Other Postoperative Complications (Appendix 1)",
-                "content": """### Fibrinolytic alveolitis: dry socket (`OMS Reference` [p1123-p1124])
+                "content": """### Fibrinolytic alveolitis: dry socket (`OMS Reference` [p1123-1124])
 - **Synonyms:** dry socket, alveolar osteitis, localized osteitis, alveolalgia, alveolar osteomyelitis. It involves part or whole of the socket walls or lamina dura. **Geoffrey Howe** defined it as a **well recognized, but ill understood complication of extraction of teeth.**
 - **Characteristics:** acute pain; bony walls of the socket are denuded of blood clot.
 - **Etiology (not clear):** trauma and infection together cause inflammation of the marrow spaces, liberating **tissue activators that convert plasminogen in the clot to plasmin;** plasmin dissolves the clot and releases kinins from kininogen: dissolution of the clot and severe pain.
@@ -831,14 +831,14 @@ Usually late pregnancy (10% in American literature); patient complains of faints
 - **Prevention:** scaling of teeth and treatment of gingival inflammation before extraction; minimum LA solution for analgesia; least traumatic removal; **prophylactic antibiotics, especially metronidazole, from the day of extraction for 3-4 days** (reduces incidence significantly; large doses for 5 days give prompt pain relief); wound debridement; nerve blocks preferred to LA infiltration.
 - **Management:** not a progressive disease; aim is relief of pain and speed of resolution. (a) Irrigate with warm normal saline, remove degenerating clots; excise sharp bone margins with rongeur forceps or smoothen with a bone file or drill. (b) Medicated dressing: iodoform gauze or zinc oxide eugenol on cotton wool packed loosely (not tightly: it may set hard); dressing composition: eugenol, balsam of Peru, chlorobutanol and benzocaine; change at first 24 hours, then every alternate day, then every 3-4 days for more than 2 weeks. (c) Broad-spectrum antibiotics. (d) Analgesics and hot saline mouth baths; regular follow-up. If pain persists, chemical cauterization of exposed bare painful bone: isolate and dry the socket, apply a small quantity of carbolized resin to the bony walls, insert a zinc oxide eugenol cotton wool dressing over the caustic and leave it for 3 days (relieves pain but delays healing); alternatively **Whitehead's varnish** on ribbon gauze left 2-3 weeks (not very effective for pain); the socket is seen granulating on removal.
 
-### Nerve injuries (`OMS Reference` [p1124-p1125])
+### Nerve injuries (`OMS Reference` [p1124-1125])
 - **Without significance:** nasopalatine and buccal nerves. **Posing problems:** inferior alveolar, mental and lingual nerves.
 - Anesthesia/paresthesia lasts from a few days to many months; see the patient at regular intervals until sensation returns; elicit and record the nature and extent of sensory loss at each visit.
 - **Inferior alveolar nerve:** close proximity of third molar roots; careless technique (movements of roots curved around or grooved by the canal). Prevention: preoperative radiographs (roots grooved, notched or perforated by the bundle); careful cutting of teeth and use of burs/curettes. Management: replace severed portions within the canal and allow regeneration (usually **2-6 months**, sometimes years); decompression for impingement/entrapment; microvascular surgery for anastomosis and grafting; refer; warn the patient.
 - **Lingual nerve:** close to the third molar roots; risk during incision, lingual periosteal elevation and flap manipulation; direct trauma from burs or chisels; injection injury rare. Prevention: knowledge of anatomy; correct incision, careful bone removal and retraction, less manipulation of the lingual flap. Management: refer; warn preoperatively.
 - **Mental nerve:** surgery in the area, overextended relieving incision in the premolar mucobuccal fold, bone removal near the mental foramen, careless flap retraction, incision and drainage of premolar abscesses. Prevention: anatomy, planned incision, careful reflection, **Hilton's method** for abscess drainage, protection with a retractor. Management: assurance; refer.
 
-### Other postoperative complications (`OMS Reference` [p1125-p1126])
+### Other postoperative complications (`OMS Reference` [p1125-1126])
 - **TMJ injury (postoperative traumatic arthritis):** difficult extractions, prolonged procedures on an unsupported mandible; prevention: surgical extraction for difficult cases, support the mandible; management: rest to the joint, analgesics and anti-inflammatory agents.
 - **Acute osteomyelitis:** traumatic extraction of lower molars under LA in the presence of acute gingivitis, periodontitis or pericoronitis; prophylactic scaling and treatment of acute conditions first; see the chapter on osteomyelitis.
 - **Infection/suppuration:** lack of aseptic technique; use aseptic and atraumatic technique; antibiotics, possibly incision and drainage.
@@ -862,7 +862,7 @@ Usually late pregnancy (10% in American literature); patient complains of faints
 - Avoid **hot food and alcohol** for at least **24 hours.**
 - **Liquid/semisolid/soft diet.**
 
-### Points to remember (chapter summary, `OMS Reference` [p301])
+### Points to remember (chapter summary, OMS p301)
 Techniques of dental extractions; indications and contraindications; armamentarium used for exodontia; mechanical work principles for the use of forceps and elevators; procedure for dental extraction; complications."""
             },
             {
@@ -905,7 +905,7 @@ Techniques of dental extractions; indications and contraindications; armamentari
                     ["Primary", "At the time of surgery", "Bleeding vessel, granulation tissue, crush injury, systemic bleeding disorders"],
                     ["Reactionary", "Within a few hours", "Vasoconstriction of damaged vessels has ceased (also after vasoconstrictor-containing LA)"],
                     ["Secondary", "Up to 14 days postoperatively", "Infection"],
-                    ["Source", "OMS Reference [p1120]", "OMS Reference [p1120]"]
+                    ["Source", "OMS p1120", "OMS p1120"]
                 ]
             },
             {
@@ -915,13 +915,13 @@ Techniques of dental extractions; indications and contraindications; armamentari
                     ["Management", "Blood clot organizes and is retained; no surgical closure", "Hemostatic agent in socket and suture; if it fails, three-sided buccal mucoperiosteal flap advanced over the socket"],
                     ["Sinus regimen", "Nasal drops and decongestants, antibiotics", "No nose blowing 10-14 days; broad-spectrum antibiotics 7 days; nasal drops and decongestants"],
                     ["Established fistula", "n/a", "Refer to an oral and maxillofacial surgeon"],
-                    ["Source", "OMS Reference [p1116, p1120]", "OMS Reference [p1116, p1120]"]
+                    ["Source", "OMS p1116, p1120", "OMS p1116, p1120"]
                 ]
             }
         ],
         "must_draw": "Draw the classification of complications of extraction (intraoperative, postoperative, late, systemic) with a side box for primary, reactionary and secondary hemorrhage.",
         "viva_questions": [
-            "Classify the complications of tooth extraction. (Answer: Intraoperative (immediate), postoperative (delayed), late and systemic. [p300-p301])",
+            "Classify the complications of tooth extraction. (Answer: Intraoperative (immediate), postoperative (delayed), late and systemic. [p300-301])",
             "List the intraoperative complications. (Answer: Failure to luxate/remove the tooth, fractures (tooth, alveolus, mandible, tuberosity), mucosal lacerations, adjacent tooth luxation, displacement of root (facial space, sinus, lingual pouch), aspiration, nerve injury, primary hemorrhage, TMJ dislocation. [p300])",
             "List the postoperative complications. (Answer: Reactionary and secondary hemorrhage, pain, dry socket, edema, hematoma/ecchymosis, infection, trismus. [p301])",
             "What are the late complications? (Answer: Chronic osteomyelitis/osteoradionecrosis, nerve damage (anesthesia/paresthesia), chronic pain. [p301])",
@@ -929,12 +929,12 @@ Techniques of dental extractions; indications and contraindications; armamentari
             "How is hemorrhage from bone controlled? (Answer: Gauze packing under pressure, crushing/burnishing, hemostatic sponges (Gelfoam, fibrin foam), bone wax, impression compound block or acrylic splint. [p1121])",
             "What is dry socket and its mechanism? (Answer: Fibrinolytic alveolitis with acute pain and denuded socket walls; trauma and infection liberate tissue activators converting plasminogen to plasmin, dissolving the clot and releasing kinins. [p1123])",
             "How is dry socket prevented? (Answer: Scaling, minimal LA, atraumatic removal, metronidazole for 3-4 days, debridement, nerve blocks preferred. [p1123])",
-            "How is dry socket managed? (Answer: Irrigation and debridement, loosely packed medicated dressing (eugenol, balsam of Peru, chlorobutanol, benzocaine; zinc oxide eugenol; iodoform gauze), antibiotics, analgesics, hot saline baths, follow-up; chemical cautery if pain persists. [p1123-p1124])",
-            "How is an oroantral communication diagnosed and managed? (Answer: Inspection and gentle nose-blowing test; under 2 mm clot organizes; over 2 mm hemostatic agent and suture, then buccal flap; sinus regimen. [p1115-p1116, p1120])",
+            "How is dry socket managed? (Answer: Irrigation and debridement, loosely packed medicated dressing (eugenol, balsam of Peru, chlorobutanol, benzocaine; zinc oxide eugenol; iodoform gauze), antibiotics, analgesics, hot saline baths, follow-up; chemical cautery if pain persists. [p1123-1124])",
+            "How is an oroantral communication diagnosed and managed? (Answer: Inspection and gentle nose-blowing test; under 2 mm clot organizes; over 2 mm hemostatic agent and suture, then buccal flap; sinus regimen. [p1115-1116, p1120])",
             "When can a root fragment be left in situ? (Answer: Less than the apical third or 5 mm with vital pulp in a healthy patient, or when removal risks the inferior alveolar nerve or antral floor; record it and inform the patient. [p1114])",
-            "How is a dislocated TMJ reduced? (Answer: Gauze-wrapped thumbs on the lower molar occlusal surfaces, push the mandible downwards and backwards while rotating the chin upwards; diazepam 5-10 mg IV/IM or LA to the lateral pterygoid if resistant. [p1119-p1120])",
+            "How is a dislocated TMJ reduced? (Answer: Gauze-wrapped thumbs on the lower molar occlusal surfaces, push the mandible downwards and backwards while rotating the chin upwards; diazepam 5-10 mg IV/IM or LA to the lateral pterygoid if resistant. [p1119-1120])",
             "How do you manage a fracture of the maxillary tuberosity? (Answer: Small fragment removed with the tooth or tooth sectioned; large fragment: abandon extraction, equilibrate, section crown, leave roots for 6-8 weeks, splint, sinus regimen, refer. [p1118])",
-            "Which nerves are injured in extraction and how are they managed? (Answer: Inferior alveolar, mental and lingual; follow-up, record sensation, vitamin therapy and referral; regeneration 2-6 months. [p1124-p1125])",
+            "Which nerves are injured in extraction and how are they managed? (Answer: Inferior alveolar, mental and lingual; follow-up, record sensation, vitamin therapy and referral; regeneration 2-6 months. [p1124-1125])",
             "What post-extraction instructions are given? (Answer: Moist pressure pack at least 30 minutes, no spitting/gargling/smoking, avoid hot food and alcohol 24 hours, liquid/semisolid/soft diet. [p301])",
             "What is the post-extraction care of the socket? (Answer: Remove debris, irrigate with saline, compress the bone, curette granulation tissue, smooth sharp edges with a bone file, ensure hemostasis, suture if required, antibiotics and analgesics. [p301])"
         ]

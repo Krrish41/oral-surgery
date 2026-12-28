@@ -25,10 +25,10 @@ CHAPTERS = [
         "Ameloblastoma: Definition, Origin, Classification, Clinical and Radiological Features",
         "13 min read",
         [
-            "Robinson: usually unicentric, nonfunctional, intermittent in growth, anatomically benign and clinically persistent (OMS Reference, p707).",
-            "About 1% of oral tumors and 18% of odontogenic tumors; average age 36; no sex predilection; mandible to maxilla 5:1; molar-ramus 60% (p707-p708).",
+            "Robinson: usually unicentric, nonfunctional, intermittent in growth, anatomically benign and clinically persistent (OMS p707).",
+            "About 1% of oral tumors and 18% of odontogenic tumors; average age 36; no sex predilection; mandible to maxilla 5:1; molar-ramus 60% (p707-708).",
             "Central 99% (multicystic/solid 86%, unicystic 13%), peripheral 1% (p707).",
-            "Slow, painless, hard, non-tender ovoid swelling; egg-shell crackling later; not encapsulated, so it invades rather than pushes (p707-p708).",
+            "Slow, painless, hard, non-tender ovoid swelling; egg-shell crackling later; not encapsulated, so it invades rather than pushes (p707-708).",
             "Radiology: multilocular soap bubble or honeycomb radiolucency, root resorption 30%, buccolingual expansion 80%; suggestive, not pathognomonic (p708).",
         ],
         "A cyst pushes the tissues aside, an ameloblastoma replaces them: that single behavioural difference is why its margin is taken in normal-looking bone.",
@@ -63,7 +63,7 @@ According to Thoma and Williams, the tumor may be derived from:
 - **Basal cells** of the surface epithelium of the oral mucosa.
 - **Secondary developmental sources:** epithelium of odontogenic cysts (particularly primordial, lateral periodontal, dentigerous) and odontomas.
 - **Heterotropic epithelium** elsewhere in the body, especially the pituitary gland."""),
-            ("Incidence, Age, Site and Classification", """(`OMS Reference` [p707-p708])
+            ("Incidence, Age, Site and Classification", """(`OMS Reference` [p707-708])
 
 - **Incidence:** about **1%** of all oral tumors, **18%** of all odontogenic tumors.
 - **Age:** first to seventh decade; overall average **36 years**.
@@ -84,7 +84,7 @@ According to Thoma and Williams, the tumor may be derived from:
 
 - **Simple solid or multicystic** with histological variants: follicular, plexiform.
 - **Unicystic** with variants: (1) **luminal**, the epithelial lining changes to ameloblastic epithelium, confined to the luminal surface; (2) **intraluminal**, nodules of ameloblastoma proliferate and project into the cystic lining; (3) **mural**, the fibrous wall is infiltrated by ameloblastic masses."""),
-            ("Clinical Features", """(`OMS Reference` [p707-p708])
+            ("Clinical Features", """(`OMS Reference` [p707-708])
 
 Typically asymptomatic and seldom diagnosed early; found when it causes swelling, disturbed eruption or occlusion, or on a radiograph.
 
@@ -144,10 +144,10 @@ Benign and locally invasive, but in rare or late cases spreads to distant sites.
         "Ameloblastoma: Histopathology and Variants",
         "9 min read",
         [
-            "Nests, strands and cords of ameloblastic epithelium in scanty fibrous stroma, with outer nuclei polarized away from the basement membrane (OMS Reference, p708).",
+            "Nests, strands and cords of ameloblastic epithelium in scanty fibrous stroma, with outer nuclei polarized away from the basement membrane (OMS p708).",
             "Two main patterns: follicular (more common, cysts common) and plexiform (strands like dental lamina); both may coexist (p708).",
-            "Follicular variants: acanthomatous (squamous metaplasia, keratin pearls), basal cell, granular cell (more aggressive, recurs and may metastasize) (p709-p710).",
-            "Desmoplastic: dense collagen stroma, high recurrence; mural (unicystic) in children and young adults; peripheral in gingiva (p710-p711).",
+            "Follicular variants: acanthomatous (squamous metaplasia, keratin pearls), basal cell, granular cell (more aggressive, recurs and may metastasize) (p709-710).",
+            "Desmoplastic: dense collagen stroma, high recurrence; mural (unicystic) in children and young adults; peripheral in gingiva (p710-711).",
             "Malignant ameloblastoma: metastasis looks like the primary; ameloblastic carcinoma: obvious histological malignant change (p711).",
         ],
         "Name the two patterns first, then the variants: examiners usually follow with which one behaves worst, and the answer in this book is the granular cell type.",
@@ -157,7 +157,7 @@ Benign and locally invasive, but in rare or late cases spreads to distant sites.
             ["What is polarization of nuclei?", "Which variant is most aggressive?", "What is mural growth?"],
         ),
         [
-            ("Basic Histology and the Two Patterns", """(`OMS Reference` [p708-p709])
+            ("Basic Histology and the Two Patterns", """(`OMS Reference` [p708-709])
 
 Composed of **nests, strands and cords of ameloblastic epithelium** separated by relatively small amounts of fibrous stroma. Characteristic: the outer epithelial cell nuclei are positioned (**polarized**) away from the basement membrane.
 
@@ -167,12 +167,12 @@ Composed of **nests, strands and cords of ameloblastic epithelium** separated by
 | **Plexiform** | Interlacing strands of narrow or wide trabeculae resembling dental lamina |
 
 Both may be seen in the same tumor. Both have a **columnar or cuboidal outer layer** bordering the stroma and enclosing the inner cells."""),
-            ("Variants of Follicular Ameloblastoma", """(`OMS Reference` [p709-p710])
+            ("Variants of Follicular Ameloblastoma", """(`OMS Reference` [p709-710])
 
 1. **Acanthomatous:** stellate reticulum compressed into a squamoid mass with **squamous metaplasia**; sometimes keratin or epithelial pearls in the islands; usually follicular or peripheral ameloblastoma.
 2. **Basal cell:** resembles basal cell carcinoma of skin; inner and outer follicular cells may look basal throughout.
 3. **Granular cell:** stellate reticulum-like cells become cells with coarse granular eosinophilic cytoplasm; **more aggressive**, high chance of recurrence and metastasis."""),
-            ("Other Subtypes: Desmoplastic, Mural and Peripheral", """(`OMS Reference` [p710-p711])
+            ("Other Subtypes: Desmoplastic, Mural and Peripheral", """(`OMS Reference` [p710-711])
 
 4. **Desmoplastic:** variant of the connective tissue stroma in solid ameloblastoma; small islands and cords in densely collagenized stroma; some calcification or hyalinization; marked desmoplasia; **high recurrence**.
 5. **Mural** (another name for the unicystic lesion) in **children and young adults:** ameloblastic epithelium lines the luminal surface and may proliferate into the cyst (mural growth); budding aggregates of basal or follicular cells or plexiform strands extend into the cystic wall; microcysts and macrocysts enlarge the lumen or wall by resorbing bone.
@@ -213,7 +213,7 @@ These are rare, aggressive variants with metastasis and poor prognosis, at times
         "Ameloblastoma: Management, Margins, Maxillary Guidelines and Recurrence",
         "10 min read",
         [
-            "Curettage is never a treatment: recurrence 55 to 100% for intraosseous multicystic and 18 to 25% for unicystic lesions (OMS Reference, p711).",
+            "Curettage is never a treatment: recurrence 55 to 100% for intraosseous multicystic and 18 to 25% for unicystic lesions (OMS p711).",
             "Safe margin of uninvolved bone is about 2 cm for solid and multicystic lesions (p711).",
             "Solid/multicystic: en bloc or marginal resection, or segmental resection with continuity defect; include periosteum if cortex is perforated (p711).",
             "Under 1 cm of retained inferior border is not practical; support a thin border with a reconstruction plate (p711).",
@@ -234,7 +234,7 @@ Successful treatment gives an acceptable prognosis with minimal disfigurement an
 - **Reconstruction** of the defect.
 - **Curettage should never be considered**: recurrence after curettage is **55 to 100%** for intraosseous multicystic and **18 to 25%** for intraosseous unicystic lesions.
 - The tumor **microscopically infiltrates bone beyond the margin seen in imaging**: a safe margin of about **2 cm** of uninvolved bone for solid and multicystic lesions, so structures such as the inferior alveolar nerve may be resected en bloc."""),
-            ("Intraosseous Solid/Multicystic Ameloblastoma", """(`OMS Reference` [p711-p712])
+            ("Intraosseous Solid/Multicystic Ameloblastoma", """(`OMS Reference` [p711-712])
 
 - **En bloc resection or marginal (RsCD)**.
 - **Segmental resection with continuity defect (RcwCD)**:
@@ -280,11 +280,11 @@ The multicystic ameloblastoma has a recurrence of **up to 50% during the first 5
         "Calcifying Epithelial Odontogenic (Pindborg), Squamous and Clear Cell Odontogenic Tumors",
         "10 min read",
         [
-            "CEOT (Pindborg 1955): locally aggressive, polyhedral cells with amyloid and concentric calcifications, 1% of odontogenic tumors, mandibular molar region (OMS Reference, p714).",
+            "CEOT (Pindborg 1955): locally aggressive, polyhedral cells with amyloid and concentric calcifications, 1% of odontogenic tumors, mandibular molar region (OMS p714).",
             "CEOT radiology: driven snow flakes, honeycomb, often round an embedded tooth (50%) (p714).",
             "Liesegang rings are the concentric calcifications of CEOT; recurrence about 15% (p714).",
             "Squamous odontogenic tumor (Pullon 1975): from rests of Malassez, triangular or semicircular radiolucency beside a root, conservative excision (p714).",
-            "Clear cell odontogenic tumor (Waldron 1984): over 50 years, anterior mandible, ill-defined destructive lesion, treat radically (p714-p715).",
+            "Clear cell odontogenic tumor (Waldron 1984): over 50 years, anterior mandible, ill-defined destructive lesion, treat radically (p714-715).",
         ],
         "Snowflakes around an unerupted molar in a middle-aged mandible should bring the Pindborg tumor to mind before ameloblastoma.",
         (
@@ -334,7 +334,7 @@ First described by **Pindborg in 1955**. A locally aggressive tumor of sheets an
 - **Radiograph** (nondiagnostic): semicircular or triangular radiolucency with sclerotic borders, lateral to the cervical part of a root.
 - **Histology:** islands of mature squamous epithelium **without** peripheral palisaded columnar cells.
 - **Treatment:** conservative local excision."""),
-            ("Clear Cell Odontogenic Tumor (CCOT)", """(`OMS Reference` [p714-p715])
+            ("Clear Cell Odontogenic Tumor (CCOT)", """(`OMS Reference` [p714-715])
 
 - Rare, slow growing central tumor, first described by **Waldron in 1984**.
 - **Age** above 50; no sex predilection.
@@ -368,10 +368,10 @@ First described by **Pindborg in 1955**. A locally aggressive tumor of sheets an
         "Ameloblastic Fibroma, Fibro-odontoma, Fibrodentinoma and Adenomatoid Odontogenic Tumor",
         "12 min read",
         [
-            "Ameloblastic fibroma: soft tissue mixed tumor without calcified tooth structure, first two decades, mandibular third molar, enucleation, 20% recurrence (OMS Reference, p715).",
+            "Ameloblastic fibroma: soft tissue mixed tumor without calcified tooth structure, first two decades, mandibular third molar, enucleation, 20% recurrence (OMS p715).",
             "Ameloblastic fibro-odontoma adds enamel and dentin; children; males 3:1; mixed radiolucent-radiopaque; enucleation (p715).",
-            "Ameloblastic fibrodentinoma forms dentin only; considered a hamartoma; males 2:1 (p715-p716).",
-            "AOT (Philipsen and Birn 1969): 10 to 20 years, females 65%, anterior maxilla 65%, impacted canine in about 74% (p716-p717).",
+            "Ameloblastic fibrodentinoma forms dentin only; considered a hamartoma; males 2:1 (p715-716).",
+            "AOT (Philipsen and Birn 1969): 10 to 20 years, females 65%, anterior maxilla 65%, impacted canine in about 74% (p716-717).",
             "AOT has a thick capsule; enucleate; recurrence rare (p717).",
         ],
         "AOT is the two-thirds tumor: about two thirds female, two thirds maxillary, and mostly around an impacted canine in a teenager.",
@@ -411,7 +411,7 @@ First described by **Pindborg in 1955**. A locally aggressive tumor of sheets an
 - **Radiograph:** well-defined sclerotic border with central radiopacity (mixed); with unerupted or in place of absent teeth.
 - **Histology:** cords and strands of epithelium in cell-rich mesenchyme, areas forming dental papillae and enamel organ; bizarre enamel matrix and dentin; well surrounded by capsule.
 - **Treatment:** enucleation."""),
-            ("Ameloblastic Fibrodentinoma", """(`OMS Reference` [p715-p716])
+            ("Ameloblastic Fibrodentinoma", """(`OMS Reference` [p715-716])
 
 - Similar to ameloblastic fibroma with inductive changes that form **dentin**. Rare benign mixed tumor, considered a **hamartoma**.
 - **Site:** mandible to maxilla 3:1. **Sex:** males 2:1. **Age:** 4 to 60, mostly below 30.
@@ -420,7 +420,7 @@ First described by **Pindborg in 1955**. A locally aggressive tumor of sheets an
 - **Radiograph:** small or extensive uni- or multilocular, well defined, dispersed radiopacity; associated teeth often deeply placed.
 - **Histology:** ameloblastic fibroma format with stages of dentin induction: dentinoid, osteodentin, rarely tubular dentine, poorly mineralized.
 - **Treatment:** complete excision."""),
-            ("Adenomatoid Odontogenic Tumor: Clinical Features", """(`OMS Reference` [p716-p717])
+            ("Adenomatoid Odontogenic Tumor: Clinical Features", """(`OMS Reference` [p716-717])
 
 - First recognized as a separate entity by **Stafne**; term coined by **Philipsen and Birn, 1969**.
 - May be considered a **hamartoma**; inductive effect on ectomesenchyme with dentinoid often produced; **duct-like structures**.
@@ -469,8 +469,8 @@ First described by **Pindborg in 1955**. A locally aggressive tumor of sheets an
         "Odontoma: Compound and Complex Composite Odontoma",
         "10 min read",
         [
-            "Odontoma is a developmental, hamartomatous composite lesion with epithelial and ectomesenchymal differentiation; not a true neoplasm (OMS Reference, p717).",
-            "Compound: miniature tooth-like structures (bag of marbles), more in maxilla, anterior jaw, canine region 62% (p717-p718).",
+            "Odontoma is a developmental, hamartomatous composite lesion with epithelial and ectomesenchymal differentiation; not a true neoplasm (OMS p717).",
+            "Compound: miniature tooth-like structures (bag of marbles), more in maxilla, anterior jaw, canine region 62% (p717-718).",
             "Complex: disorderly conglomerate of enamel and dentin, posterior jaw, third molar region; 70% mandibular first and second molar region (p718).",
             "Completely calcified odontomas are biologically inert and may be left alone (p718, p720).",
             "Large complex odontomas may be fused to bone and are sectioned; force can fracture the jaw; no recurrence (p720).",
@@ -485,7 +485,7 @@ First described by **Pindborg in 1955**. A locally aggressive tumor of sheets an
             ("Definition and Types", """(`OMS Reference` [p717])
 
 The term refers to any tumor of odontogenic origin; a growth in which both epithelial and ectomesenchymal cells show complete or incomplete differentiation of tooth formation. It is considered more a **developmental anomaly, hamartomatous malformation** or composite lesion (more than one tissue). **It is not a true neoplasm.** Two forms radiographically and histologically: **compound** and **complex**."""),
-            ("Compound Composite Odontoma", """(`OMS Reference` [p717-p718])
+            ("Compound Composite Odontoma", """(`OMS Reference` [p717-718])
 
 **Compound:** formed calcified tooth-like structures or miniature dwarfed teeth.
 
@@ -494,7 +494,7 @@ The term refers to any tumor of odontogenic origin; a growth in which both epith
 - **Radiograph:** radiopaque mass of calcified structures resembling teeth, in a pocket with a narrow radiolucent zone; over or beside an unerupted tooth or between roots of a deciduous tooth; **"bag of marbles"**; **prevents eruption** of the permanent tooth.
 - **Histology:** connective tissue capsule; small well formed or distorted teeth with enamel, dentine, pulp and cementum.
 - **Management:** completely calcified lesion is **biologically inert** and can be left alone; excise if infected."""),
-            ("Complex Composite Odontoma", """(`OMS Reference` [p718-p720])
+            ("Complex Composite Odontoma", """(`OMS Reference` [p718-720])
 
 **Complex:** all dental tissues are present and individually well formed but in a **disorderly pattern**: a conglomerate of enamel and dentin with no resemblance to a tooth.
 
@@ -540,10 +540,10 @@ The term refers to any tumor of odontogenic origin; a growth in which both epith
         "Odontogenic Fibroma, Odontogenic Myxoma and Benign Cementoblastoma",
         "12 min read",
         [
-            "Central odontogenic fibroma: uncommon, mandible, males, mean age 37, not capsulated; enucleation and curettage (OMS Reference, p720).",
-            "Myxoma: 9.2% of odontogenic tumors, locally infiltrative, gelatinous, unencapsulated; soap bubble, honeycomb or tennis racket (p720-p722).",
+            "Central odontogenic fibroma: uncommon, mandible, males, mean age 37, not capsulated; enucleation and curettage (OMS p720).",
+            "Myxoma: 9.2% of odontogenic tumors, locally infiltrative, gelatinous, unencapsulated; soap bubble, honeycomb or tennis racket (p720-722).",
             "Extensive myxoma needs resection with a margin; the nerve is not sacrificed routinely; recurrence high (p722).",
-            "Cementoblastoma: true neoplasm of cementum fused to the root of a vital premolar or molar, 10 to 20 years; radiopaque with radiolucent rim (p722-p723).",
+            "Cementoblastoma: true neoplasm of cementum fused to the root of a vital premolar or molar, 10 to 20 years; radiopaque with radiolucent rim (p722-723).",
             "Cementoblastoma is enucleated with the attached tooth (p723).",
         ],
         "A radiopacity fused to the root of a tooth that still tests vital, with a dark rim round it, is a cementoblastoma; the tooth goes with the tumor.",
@@ -576,7 +576,7 @@ An uncommon, poorly understood central benign tumor with moderately cellular fib
 - **Size 1 to 3 cm**; on gingiva, pedunculated or sessile, normal gingival colour.
 - Equal sex; 1st to 8th decade.
 - **Treatment:** excision with a margin of uninvolved tissue."""),
-            ("Odontogenic Myxoma: Features and Pathogenesis", """(`OMS Reference` [p720-p721])
+            ("Odontogenic Myxoma: Features and Pathogenesis", """(`OMS Reference` [p720-721])
 
 Central benign, slowly growing, **locally infiltrative** tumor that expands bone and destroys cortex; **9.2%** of odontogenic tumors. Mostly in tooth-bearing areas; both jaws, slightly more in mandible.
 
@@ -589,7 +589,7 @@ Central benign, slowly growing, **locally infiltrative** tumor that expands bone
 - Females 1.5:1; range 11 months to 70 years, more at **20 to 40**; in children higher (not below 10 years of age, as printed).
 - **Pathogenesis:** from the mesenchymal portion of the tooth germ (dental papilla or follicle) or periodontal ligament; also associated with myxomatous change of an odontogenic fibroma or residual embryonic tissue.
 - **Odontogenic origin** is supported by resemblance to stellate reticulum, exclusive closeness to tooth-bearing jaw, occasional missing or unerupted tooth, presence of odontogenic epithelium and rarity elsewhere in the skeleton."""),
-            ("Odontogenic Myxoma: Radiology, Histology and Treatment", """(`OMS Reference` [p721-p722])
+            ("Odontogenic Myxoma: Radiology, Histology and Treatment", """(`OMS Reference` [p721-722])
 
 - **Radiograph:** multilocular, small or extensive; completely radiolucent or **soap bubble, honey comb or tennis racket** with irregular scalloped margins; teeth displaced or resorbed.
 - **Differential diagnosis:** ameloblastoma, hemangioma.
@@ -597,11 +597,11 @@ Central benign, slowly growing, **locally infiltrative** tumor that expands bone
 - **Three ultrastructural cell variants:** (1) well differentiated fibroblast (30 to 40%), spindle on longitudinal and stellate on cross section; (2) myxoblastic cell (10%), immature, many ribosomes, in amorphous matrix of acid mucopolysaccharides; (3) intermediate cell with features of both (40 to 50%).
 - **Gross:** gelatinous, shiny.
 - **Treatment:** infiltrative and unencapsulated, so recurrence is high (given as **25%**, and later in the same passage as **33%**). Extensive lesions: resection with or without continuity defect including a margin of tumor-free bone; **do not sacrifice the neurovascular bundle routinely**; immediate or delayed reconstruction depending on certainty of clearance; long-term follow-up."""),
-            ("Benign Cementoblastoma (True Cementoma)", """(`OMS Reference` [p722-p723])
+            ("Benign Cementoblastoma (True Cementoma)", """(`OMS Reference` [p722-723])
 
 A **true neoplasm of cemental origin**.
 
-> **True cementoma:** "It is defined by WHO as a neoplasm characterized by the formation of sheets of cementum-like tissue containing a large number of reversal lines and being unmineralized at the periphery of the mass or in the more active growth areas." (`OMS Reference` [p722-p723])
+> **True cementoma:** "It is defined by WHO as a neoplasm characterized by the formation of sheets of cementum-like tissue containing a large number of reversal lines and being unmineralized at the periphery of the mass or in the more active growth areas." (`OMS Reference` [p722-723])
 
 - Rare connective tissue tumor forming cementum-like calcification **fused to a tooth root**.
 - **Age 10 to 20**; no sex predilection; mandible and maxilla almost equal; **always premolar or molar**. Mandibular lesions attach to a single tooth, maxillary to two or more.

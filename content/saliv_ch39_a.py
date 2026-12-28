@@ -21,10 +21,10 @@ CHAPTERS = [
         "Parotid Gland: Surgical Anatomy, Stensen's Duct and Facial Nerve Relations",
         "13 min read",
         [
-            "Parotid is the largest salivary gland: serous, 15-30 g, 6 cm x 3 cm, preauricular, pyramidal (OMS Reference, p756).",
+            "Parotid is the largest salivary gland: serous, 15-30 g, 6 cm x 3 cm, preauricular, pyramidal (OMS p756).",
             "80% overlies masseter and mandible below the external auditory canal; 20% is retromandibular (p756).",
             "The facial nerve divides it into superficial and deep lobes joined by an isthmus (p756).",
-            "Stensen's duct: 4-6 cm long, 1-5 mm wide, 1.5 cm below the zygomatic arch, opens opposite the maxillary second molar (p757-p758).",
+            "Stensen's duct: 4-6 cm long, 1-5 mm wide, 1.5 cm below the zygomatic arch, opens opposite the maxillary second molar (p757-758).",
             "Parotid abscess: the skin incision can be vertical but the deeper incision through parotid fascia must be horizontal (p758).",
         ],
         "The fascia is tight, so parotid swellings are tense, hard and very painful; the facial nerve inside it rules every incision.",
@@ -83,7 +83,7 @@ Serous secretions are high in **alpha amylase** (digests starch). Mucous secreti
 - The fascia invests the whole gland and suspends it from the zygomatic arch.
 - **Superficial thick lamina:** adherent to the gland and sends septa into it.
 - **Deep thin lamina:** attached to the styloid process and tympanic plate; forms the **stylomandibular ligament**, which separates the parotid from the submandibular gland."""),
-            ("Parotid (Stensen's) Duct", """(`OMS Reference` [p756-p758])
+            ("Parotid (Stensen's) Duct", """(`OMS Reference` [p756-758])
 
 1. Arises from the anterior part of the gland, **1.5 cm inferior to the zygomatic arch**.
 2. Follows a line from the external auditory meatus to a point just above the commissure; lies inferior to the transverse facial artery.
@@ -142,7 +142,7 @@ Serous secretions are high in **alpha amylase** (digests starch). Mucous secreti
         "Submandibular, Sublingual and Minor Salivary Glands: Surgical Anatomy",
         "12 min read",
         [
-            "Submandibular gland: mixed, predominantly serous; 7-15 g; J-shaped around the posterior border of mylohyoid (OMS Reference, p758-p759).",
+            "Submandibular gland: mixed, predominantly serous; 7-15 g; J-shaped around the posterior border of mylohyoid (OMS p758-759).",
             "Wharton's duct: 2-4 mm wide, 5 cm long, opens at the sublingual papilla; the lingual nerve winds round it lateral, then inferior, then medial (p759).",
             "Sublingual gland: 3-4 g, predominantly mucous, no capsule; ducts of Rivinus (8-20) and Bartholin's duct (p760).",
             "800 to 1,000 or more minor glands, mostly at the hard and soft palate junction; Ebner's glands are serous (p760).",
@@ -155,7 +155,7 @@ Serous secretions are high in **alpha amylase** (digests starch). Mucous secreti
             ["Which nerve loops under Wharton's duct?", "What are the ducts of Rivinus?", "Name the serous minor glands."],
         ),
         [
-            ("Submandibular Gland: Position, Size and Parts", """(`OMS Reference` [p758-p759])
+            ("Submandibular Gland: Position, Size and Parts", """(`OMS Reference` [p758-759])
 
 - **Secretion:** both serous and mucous.
 - **Location:** submandibular space in the digastric (submandibular) triangle, formed by the anterior and posterior bellies of digastric and the inferior margin of the mandible; wedged between the body of the mandible, extending down to the digastric and up to the mylohyoid, back to the angle and forward to the middle of the body.
@@ -187,7 +187,7 @@ Four surfaces are described: inferior, medial, lateral and posterior.
 - **Lingual nerve:** winds round the duct, first **lateral**, then **inferior**, finally **medial**.
 - **Hypoglossal nerve:** runs inferior and parallel to the duct.
 - **Diameter** about 2-4 mm, **length** 5 cm (the sialography section gives 5-6 cm `[p785]`)."""),
-            ("Clinical Considerations: Submandibular", """(`OMS Reference` [p759-p760])
+            ("Clinical Considerations: Submandibular", """(`OMS Reference` [p759-760])
 
 - Gland and duct lie **lower than the oral cavity**, so they are prone to retrograde infection; the **constricted punctum** limits reflux of bacteria-laden fluid.
 - The duct is wider before the papilla (stagnation of saliva and organic matter).
@@ -243,7 +243,7 @@ Four surfaces are described: inferior, medial, lateral and posterior.
         "Salivary Physiology: Secretomotor Pathways, Composition and Functions of Saliva",
         "13 min read",
         [
-            "Secretion is under neural control, mainly parasympathetic (OMS Reference, p760-p761).",
+            "Secretion is under neural control, mainly parasympathetic (OMS p760-761).",
             "Parotid path: inferior salivary nucleus, IX, lesser petrosal nerve, otic ganglion, auriculotemporal nerve (p761).",
             "Submandibular and sublingual path: VII, chorda tympani, lingual nerve, submandibular ganglion (p761).",
             "Daily output 1-1.5 L (1 cc/min): parotid 45%, submandibular 45%, sublingual and minor 5% each; 98-99.5% water (p761).",
@@ -256,7 +256,7 @@ Four surfaces are described: inferior, medial, lateral and posterior.
             ["What is the daily salivary output?", "What is opiorphin?", "Why does injury to the spine of sphenoid cause dry mouth?"],
         ),
         [
-            ("Control and Stimuli", """(`OMS Reference` [p760-p761])
+            ("Control and Stimuli", """(`OMS Reference` [p760-761])
 
 Secretion is under neural control, mainly by parasympathetic signals from the **superior and inferior salivary nuclei**. The nuclei are excited by:
 
@@ -289,7 +289,7 @@ Arteries carrying these fibres, as printed `[p761]`: external carotid for the pa
 - **Chorda tympani** (secretomotor to submandibular and sublingual glands) lies **medial** to the spine of sphenoid.
 - **Auriculotemporal nerve** (secretomotor to parotid) is related to the **lateral** aspect.
 - Injury to the spine may involve both, with loss of secretion from all three major glands."""),
-            ("Production and Contents", """(`OMS Reference` [p755-p756, p761])
+            ("Production and Contents", """(`OMS Reference` [p755-756, p761])
 
 - Normal daily production **1-1.5 litres** (1 cc/min): **45%** parotid, **45%** submandibular, **5%** sublingual, **5%** minor glands.
 - Low basal rate through the day; flow rises **10-fold** during meals.
@@ -382,7 +382,7 @@ Its protective functions are cleansing, lubrication, maintaining mucosal integri
         "Classification of Salivary Gland Diseases, Sialorrhea and Xerostomia",
         "14 min read",
         [
-            "Two classifications are given: a simple one (Table 39.3) and a general plus etiological one (Table 39.2) (OMS Reference, p762-p764).",
+            "Two classifications are given: a simple one (Table 39.3) and a general plus etiological one (Table 39.2) (OMS p762-764).",
             "Sialorrhea is excessive salivation: rabies, heavy metals, lithium, cholinergic agonists, cerebral palsy (p764).",
             "Sialorrhea is treated conservatively; atropine; botulinum toxin A worked for only 2 months (p764).",
             "Xerostomia is a subjective sensation of dry mouth, commoner in women and the elderly (p764).",
@@ -395,7 +395,7 @@ Its protective functions are cleansing, lubrication, maintaining mucosal integri
             ["Define xerostomia.", "Drugs causing dry mouth?", "Dose of pilocarpine?"],
         ),
         [
-            ("Classification (Simple)", """(`OMS Reference` [p764], Table 39.3)
+            ("Classification (Simple)", """(OMS p764, Table 39.3)
 
 **A. Developmental and congenital:** aplasia (absence of the gland); atresia (absence of the duct); aberrancy (ectopic gland); hyperplasia; congenital fistula.
 
@@ -414,14 +414,14 @@ Its protective functions are cleansing, lubrication, maintaining mucosal integri
 **E. Necrotizing sialometaplasia.**
 
 **F. Salivary gland dysfunction:** xerostomia; sialorrhea."""),
-            ("General Classification, Groups 1 to 5", """(`OMS Reference` [p763], Table 39.2 A)
+            ("General Classification, Groups 1 to 5", """(OMS p763, Table 39.2 A)
 
 1. **Developmental anomalies:** aplasia or agenesis; atresia of ducts; hypoplasia; congenital fistula; aberrancy; accessory ducts and lobes.
 2. **Inflammatory (sialadenitis):** bacterial (acute, chronic, recurrent parotitis of childhood); specific infections; allergic; viral (mumps, salivary inclusion disease); post-irradiation; sialadenitis of minor glands.
 3. **Obstructive and traumatic:** papillary obstruction of duct; obstruction of duct lumen (e.g. sialolithiasis); obstruction from changes in and around the duct wall (strictures, stenosis, ductal atresia); salivary duct fistula; Frey's syndrome; mucocele (mucous extravasation cyst, mucous retention cyst, ranula: superficial, deep, plunging).
 4. **Changes in secretion and composition in disease:** functional disorders; factors influencing flow rate; xerostomia.
 5. **Ptyalism (sialorrhea):** acute inflammation (abscess, herpes, aphthae); tooth eruption; mental retardation; parkinsonism; schizophrenia; epilepsy; mercury poisoning; acrodynia; rabies; familial dysautonomia."""),
-            ("General Classification, Group 6: Tumours (Revised WHO)", """(`OMS Reference` [p763], Table 39.2)
+            ("General Classification, Group 6: Tumours (Revised WHO)", """(OMS p763, Table 39.2)
 
 **Benign adenomas:** pleomorphic adenoma; myoepithelioma (myoepithelial adenoma); basal cell adenoma; Warthin tumour (adenolymphoma); oncocytoma (oncocytic adenoma); canalicular adenoma; sebaceous adenoma; ductal papilloma (inverted ductal papilloma, intraductal papilloma, sialadenoma papilliferum); cystadenoma (papillary, mucinous).
 
@@ -511,7 +511,7 @@ Its protective functions are cleansing, lubrication, maintaining mucosal integri
         "Sialolithiasis: Etiopathogenesis, Clinical Features, Investigations and Complications",
         "14 min read",
         [
-            "Sialolithiasis: formation of salivary stones causing mechanical obstruction of flow; over 50% of major gland disease (OMS Reference, p765).",
+            "Sialolithiasis: formation of salivary stones causing mechanical obstruction of flow; over 50% of major gland disease (OMS p765).",
             "Sites: submandibular 80-94%, parotid 5-18%, sublingual 2% or less; males slightly more (4:3); 3rd to 5th decades (p765).",
             "Gout is the only systemic disease known to cause salivary calculi (uric acid) (p765).",
             "Meal time syndrome: pain and swelling during and after eating (p766).",
@@ -558,7 +558,7 @@ Stagnation builds an **organic nidus**, which calcifies. **Gout is the only syst
 - **Wider lumen** with a **smaller, tighter orifice**.
 - Long curved duct traps organic debris.
 - Secretion **higher in calcium and phosphate**."""),
-            ("The Sialolith", """(`OMS Reference` [p765-p766])
+            ("The Sialolith", """(`OMS Reference` [p765-766])
 
 - Calcified mass with **laminated** inorganic layers round a central nidus, from crystallisation of salivary solutes; inorganic at the periphery.
 - Minerals: forms of calcium phosphate such as **hydroxyapatite** and **octacalcium phosphate**.

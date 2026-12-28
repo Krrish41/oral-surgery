@@ -19,7 +19,7 @@ CHAPTERS = [
         "Sensory Disturbances: Terminology, Etiology and Incidence of Trigeminal Nerve Injury",
         "10 min read",
         [
-            "Paresthesia is an altered, unpleasant sensation; dysesthesia is an unpleasant painful abnormal sensation, spontaneous or evoked (OMS Reference, p959).",
+            "Paresthesia is an altered, unpleasant sensation; dysesthesia is an unpleasant painful abnormal sensation, spontaneous or evoked (OMS p959).",
             "Allodynia is pain from a stimulus that does not normally provoke pain (p959).",
             "Third molar surgery: inferior alveolar nerve injury 1.0-7.1%, lingual nerve 0.02-0.06% (AAOMS 1993, p960).",
             "Inferior alveolar, lingual and infraorbital nerves are each at risk from specific procedures (p960).",
@@ -94,10 +94,10 @@ American Association of Oral and Maxillofacial Surgeons, **1993**, for impacted 
         "Classification of Nerve Injuries: Seddon and Sunderland",
         "14 min read",
         [
-            "Seddon (1943): neuropraxia, axonotmesis, neurotmesis; Sunderland (1978): five degrees (OMS Reference, p961).",
+            "Seddon (1943): neuropraxia, axonotmesis, neurotmesis; Sunderland (1978): five degrees (OMS p961).",
             "Neuropraxia: conduction block without axonal degeneration, recovery within 4 weeks, no surgery (p961).",
-            "First degree has three types: anoxia (24 hours), intrafascicular oedema (about 1 week), segmental demyelination (1-2 months) (p961-p962).",
-            "Second degree keeps endoneurium; third breaches endoneurium; fourth breaches perineurium; fifth divides everything (p962-p963).",
+            "First degree has three types: anoxia (24 hours), intrafascicular oedema (about 1 week), segmental demyelination (1-2 months) (p961-962).",
+            "Second degree keeps endoneurium; third breaches endoneurium; fourth breaches perineurium; fifth divides everything (p962-963).",
             "Microreconstructive surgery is most strongly indicated for fifth degree injury (p963).",
         ],
         "Read the layers from inside out: each higher Sunderland degree adds one more torn layer, axon, endoneurium, perineurium, epineurium.",
@@ -107,7 +107,7 @@ American Association of Oral and Maxillofacial Surgeons, **1993**, for impacted 
             ["Which degree has no Wallerian degeneration?", "Which degree forms a neuroma in continuity?", "Is surgery needed for second degree injury?"],
         ),
         [
-            ("Purpose of Classification", """(`OMS Reference` [p960-p961])
+            ("Purpose of Classification", """(`OMS Reference` [p960-961])
 
 Classification helps the clinician to diagnose, plan management, decide the need and timing of surgery and estimate prognosis. Seddon (1943) and Sunderland (1978) proposed the most commonly used systems, applied to both motor and sensory nerves."""),
             ("Seddon's Classification (Table 45.1)", """(`OMS Reference` [p961])
@@ -130,7 +130,7 @@ Classification helps the clinician to diagnose, plan management, decide the need
 - Used earlier to indicate the start of nerve regeneration.
 - Elicited by percussion over the divided nerve, giving a tingling sensation in the part supplied by the peripheral section.
 - Now serial **electroneurography** diagnostic studies look for reinnervation."""),
-            ("Sunderland First Degree (Neuropraxia)", """(`OMS Reference` [p961-p962])
+            ("Sunderland First Degree (Neuropraxia)", """(`OMS Reference` [p961-962])
 
 Sunderland is based on pathophysiology and anatomy, incorporating Seddon's scheme with the amount of nerve tissue damaged and intact. First degree: conduction block, rapid and virtually complete return, no axonal degeneration.
 
@@ -149,7 +149,7 @@ The psychophysical response is paresthesia. **Surgery is not indicated** for fir
 - Response: initial anesthesia and Tinel's sign, then paresthesia as recovery begins.
 - Complete recovery may take **12 months**.
 - Microreconstructive surgery is not indicated unless an extraneurial irritant inhibits recovery."""),
-            ("Sunderland Third and Fourth Degree", """(`OMS Reference` [p962-p963])
+            ("Sunderland Third and Fourth Degree", """(`OMS Reference` [p962-963])
 
 **Third degree**
 
@@ -202,7 +202,7 @@ The psychophysical response is paresthesia. **Surgery is not indicated** for fir
         "Neuritis, Neuropathic Events and Traumatic Neuromas",
         "8 min read",
         [
-            "Neuritis follows tearing, pinching or laceration with infection, osteomyelitis, herpes zoster, arsenic, lead, mercury, alcohol and vitamin deficiency (OMS Reference, p963).",
+            "Neuritis follows tearing, pinching or laceration with infection, osteomyelitis, herpes zoster, arsenic, lead, mercury, alcohol and vitamin deficiency (OMS p963).",
             "Four neuropathic events: collateral macrosprouting, peripheral neuroma, cervical sympathetic pathosis, central pathosis (p964).",
             "Neuromas: amputation or stump, central (in continuity) and eccentric (lateral exophytic, stellate) (p964).",
             "Stump neuroma follows fifth degree injury (p964).",

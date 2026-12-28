@@ -12,7 +12,7 @@ CHAPTERS_C = [
         "Intravenous Induction Agents: Thiopentone, Ketamine, Propofol, Etomidate",
         "12 min read",
         [
-            "IV induction is smooth and rapid with no theatre pollution; infusion gives TIVA (OMS Reference, p258).",
+            "IV induction is smooth and rapid with no theatre pollution; infusion gives TIVA (OMS p258).",
             "Doses: thiopentone 3 to 5, ketamine 1 to 2, propofol 1 to 2.5, etomidate 0.2 to 0.5 mg/kg (p258).",
             "Ketamine raises BP, heart rate and intracranial pressure (p258).",
             "Thiopentone is contraindicated in porphyria; propofol in egg allergy (p258).",
@@ -87,10 +87,10 @@ The printed CNS block has two further rows of arrows with no row labels (down 2 
         "Muscle Relaxants and Reversal",
         "14 min read",
         [
-            "Relaxants aid intubation and surgery; they give paralysis only, not anesthesia (OMS Reference, p258).",
+            "Relaxants aid intubation and surgery; they give paralysis only, not anesthesia (OMS p258).",
             "Harold Griffith first used refined curare in 1942 (p258).",
             "Suxamethonium: depolarizing, 1.5 to 2 mg/kg, 5 to 10 minutes, no reversal agent (p259).",
-            "Nondepolarizers are competitive antagonists reversed by anticholinesterases (p259-p260).",
+            "Nondepolarizers are competitive antagonists reversed by anticholinesterases (p259-260).",
             "Neostigmine 0.05 to 0.07 mg/kg with atropine (p260).",
         ],
         "A paralysed patient may be fully awake: relaxants never replace anesthesia.",
@@ -100,7 +100,7 @@ The printed CNS block has two further rows of arrows with no row labels (down 2 
             ["Which relaxant is safe in liver and kidney disease?", "Why give atropine with neostigmine?", "Factors prolonging nondepolarizers?"],
         ),
         [
-            ("Role", """(`OMS Reference` [p258-p259])
+            ("Role", """(`OMS Reference` [p258-259])
 
 - Facilitate tracheal intubation and provide surgical relaxation.
 - **Harold Griffith, 1942**, used refined **curare** (South American arrow poison).
@@ -157,7 +157,7 @@ The printed CNS block has two further rows of arrows with no row labels (down 2 
         "Balanced Anesthesia, Fluids, Sedation Doses, Emergence and Recovery",
         "11 min read",
         [
-            "Balanced anesthesia involves monitoring and positioning: supine, lateral, prone, sitting (OMS Reference, p259).",
+            "Balanced anesthesia involves monitoring and positioning: supine, lateral, prone, sitting (OMS p259).",
             "Deficit replacement 4, 2 and 1 mL/kg/h by weight bands (p259).",
             "Table 14.6 gives initial sedation and analgesia doses (p260).",
             "Emergence: agents off, relaxant reversed, breathing, waking, stable (p260).",

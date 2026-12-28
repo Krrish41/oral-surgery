@@ -27,7 +27,7 @@ CHAPTERS = [
         "category": "Maxillofacial Trauma",
         "reading_time": "9 min read",
         "key_points": [
-            "Condylar fractures are reported in 5% to 8% of all mandibular fractures and may result from direct or indirect impact (OMS Reference, p606).",
+            "Condylar fractures are reported in 5% to 8% of all mandibular fractures and may result from direct or indirect impact (OMS p606).",
             "Classification 1: unilateral or bilateral; classification 2 (Rowe and Killey): simple, compound, and comminuted fracture associated with zygomatic arch fractures (p606).",
             "Rowe and Killey (1968): intracapsular (high) fractures, extracapsular (low or subcondylar) fractures, fractures with injury to capsule, ligaments and meniscus, and fractures involving adjacent bone such as the glenoid fossa roof or the tympanic plate (p606).",
             "MacLennan (1952): no displacement, deviation, displacement, dislocation; in dislocation the fragment is pulled anteriorly and medially by the lateral pterygoid (p606).",
@@ -137,7 +137,7 @@ CHAPTERS = [
                     ["III", "Fragments not in contact", "Head medial and forward by lateral pterygoid; outside the torn capsule; open reduction advocated"],
                     ["IV", "Head on or forward of the articular eminence", "Dislocated beyond the fossa"],
                     ["V", "Vertical or oblique through the head", "Rare"],
-                    ["Source", "OMS Reference [p607]", ""]
+                    ["Source", "OMS p607", ""]
                 ]
             },
             {
@@ -148,7 +148,7 @@ CHAPTERS = [
                     ["Deviation", "Simple angulation between condylar neck and ramus"],
                     ["Displacement", "Overlap between condylar process and ramus; fragment lateral to the ramus"],
                     ["Dislocation", "Disruption between head and glenoid fossa; fragment pulled anteriorly and medially by the lateral pterygoid"],
-                    ["Source", "OMS Reference [p606]"]
+                    ["Source", "OMS p606"]
                 ]
             }
         ],
@@ -176,8 +176,8 @@ CHAPTERS = [
         "category": "Maxillofacial Trauma",
         "reading_time": "8 min read",
         "key_points": [
-            "Lindhal (1977) comprehensive classification needs radiographs in two planes at right angles; it describes fracture level, relationship of the fragment to the mandible and relationship of the head to the fossa (OMS Reference, p607-p608).",
-            "Fracture level: condylar head (intracapsular: vertical, compression with mushroom expansion, comminuted), condylar neck (radioconstriction corresponding to the inferior capsule attachment), subcondylar (below the neck down to the sigmoid notch) (p607-p608).",
+            "Lindhal (1977) comprehensive classification needs radiographs in two planes at right angles; it describes fracture level, relationship of the fragment to the mandible and relationship of the head to the fossa (OMS p607-608).",
+            "Fracture level: condylar head (intracapsular: vertical, compression with mushroom expansion, comminuted), condylar neck (radioconstriction corresponding to the inferior capsule attachment), subcondylar (below the neck down to the sigmoid notch) (p607-608).",
             "Fragment relation: undisplaced, deviated, displaced with medial or lateral overlap, anteroposterior overlap (infrequent), without contact (p608).",
             "Head-fossa relation: no displacement, displacement with increased joint space (slight or moderate), and injury to the meniscus (torn, ruptured or herniated) (p608).",
             "Thoma (1945) classified by direction of displacement, including greenstick, intracapsular, extracapsular, lateral, medial, forward, backward, overriding, dislocation, and old fractures with pseudoarthrosis or ankylosis (p608).",
@@ -203,13 +203,13 @@ CHAPTERS = [
             },
             {
                 "title": "2. Lindhal's Comprehensive Classification (1977)",
-                "content": """(`OMS Reference` [p607-p608])
+                "content": """(`OMS Reference` [p607-608])
 
 > **Comprehensive classification:** "Proposed by Lindhal (1977), this required radiographs in two planes at right angles to each other." (`OMS Reference` [p607])
 
 To describe a condylar fracture under this system, the following details must be noted:
 
-**1. Fracture level** (Fig. 35.5) `[p607-p608]`
+**1. Fracture level** (Fig. 35.5) `[p607-608]`
 
 - **A. Condylar head fracture (intracapsular):** by definition a condylar head fracture is **within the capsule and therefore termed intracapsular**.
 
@@ -269,7 +269,7 @@ Thoma classified fractures in a simple way, **taking into consideration the dire
             {
                 "title": "High-Yield Viva Pearls: Examiner Q&A",
                 "content": """* **Lindhal year and requirement?** 1977; radiographs in two planes at right angles `[p607]`.
-* **Three details of Lindhal?** Fracture level, fragment relation to mandible, head relation to fossa `[p607-p608]`.
+* **Three details of Lindhal?** Fracture level, fragment relation to mandible, head relation to fossa `[p607-608]`.
 * **Head fracture subtypes?** Vertical, compression (mushroom), comminuted `[p607]`.
 * **Condylar neck corresponds to?** Inferior attachment of the joint capsule `[p607]`.
 * **Subcondylar region?** Below the neck down to the inferior sigmoid notch; posterior limit at the maximum concavity of the posterior border `[p608]`.
@@ -304,13 +304,13 @@ Thoma classified fractures in a simple way, **taking into consideration the dire
                     ["Lindhal (1977)", "Level, fragment-mandible relation, head-fossa relation; two-plane radiographs", "Head (vertical, compression, comminuted), neck, subcondylar; undisplaced, deviated, overlap, no contact; no displacement, displacement, meniscus injury"],
                     ["Thoma (1945)", "Direction of displacement", "Without or with displacement, overriding, dislocation (lateral, medial, forward), old fractures; subcondylar fractures"],
                     ["Spiessel and Schroll (1972)", "Neck level and displacement or dislocation", "Nondisplaced; low or high neck with displacement; low or high neck with dislocation; head fracture"],
-                    ["Source", "OMS Reference [p607-p608]", "OMS Reference [p608-p609]"]
+                    ["Source", "OMS p607-608", "OMS p608-609"]
                 ]
             }
         ],
         "must_draw": "Draw Lindhal's three descriptors and a table of Spiessel and Schroll's six groups.",
         "viva_questions": [
-            "State Lindhal's comprehensive classification. (Answer: 1977; requires radiographs in two planes at right angles; describes fracture level, relationship of the condylar fragment to the mandible and relationship of the head to the fossa. [p607-p608])",
+            "State Lindhal's comprehensive classification. (Answer: 1977; requires radiographs in two planes at right angles; describes fracture level, relationship of the condylar fragment to the mandible and relationship of the head to the fossa. [p607-608])",
             "What are the types of condylar head fracture in Lindhal's system? (Answer: Vertical (anteroposterior sagittal split), compression (mushroom expansion) and comminuted; a horizontal subdivision is difficult to separate from the neck. [p607])",
             "How is the condylar neck defined radiographically? (Answer: The radioconstriction representing the neck, which corresponds to the inferior attachment of the joint capsule. [p607])",
             "Define the subcondylar region. (Answer: Below the neck, extending down to the most inferior part of the sigmoid notch anteriorly, with the posterior limit at the point of maximum curvature of the natural concavity of the posterior mandibular border. [p608])",
@@ -332,7 +332,7 @@ Thoma classified fractures in a simple way, **taking into consideration the dire
         "category": "Maxillofacial Trauma",
         "reading_time": "6 min read",
         "key_points": [
-            "Etiology: intentional trauma (interpersonal violence, fist fight) and unintentional trauma (vehicular accidents, fall on the chin, sports, industrial mishaps) (OMS Reference, p609).",
+            "Etiology: intentional trauma (interpersonal violence, fist fight) and unintentional trauma (vehicular accidents, fall on the chin, sports, industrial mishaps) (OMS p609).",
             "A lateral facial blow: the zygomatic arch protects the condyle and coronoid, but may fracture and be associated with fracture or dislocation of the condyle (p610).",
             "Position of the fractured condyle depends on direction and degree of force, point of application, occlusion at impact, and dentate or edentulous state (p610).",
             "Little or no displacement when adequate natural or artificial molar support exists and teeth are in occlusion; variable displacement if teeth are separated or force is lateral; fracture dislocation if mouth wide open or inadequate molar support (p610).",
@@ -418,7 +418,7 @@ Thoma classified fractures in a simple way, **taking into consideration the dire
                     ["Teeth separated, or force from the side", "Variable displacement"],
                     ["Mouth wide open or inadequate molar support", "Full force to the condyles: fracture dislocation"],
                     ["Denture worn or posterior teeth in occlusion", "Upper-lower contact minimizes consequences"],
-                    ["Source", "OMS Reference [p610]"]
+                    ["Source", "OMS p610"]
                 ]
             }
         ],
@@ -446,7 +446,7 @@ Thoma classified fractures in a simple way, **taking into consideration the dire
         "category": "Maxillofacial Trauma",
         "reading_time": "8 min read",
         "key_points": [
-            "Findings: facial trauma over the mandible and symphysis, pain and swelling at the TMJ, limited opening, deviation on opening toward the involved side, posterior open bite on the contralateral side, ipsilateral occlusal shift with possible cross bite, blood in the external auditory canal, pain on palpation, lack of condylar movement, difficult lateral excursion and protrusion (OMS Reference, p611).",
+            "Findings: facial trauma over the mandible and symphysis, pain and swelling at the TMJ, limited opening, deviation on opening toward the involved side, posterior open bite on the contralateral side, ipsilateral occlusal shift with possible cross bite, blood in the external auditory canal, pain on palpation, lack of condylar movement, difficult lateral excursion and protrusion (OMS p611).",
             "Bilateral subcondylar fractures give an anterior open bite with posterior gagging of the occlusion (p611).",
             "Persistent CSF leak through the ear (otorrhea) indicates an associated middle cranial fossa fracture (p611).",
             "Diagnosis is usually clinical and confirmed radiographically (p611).",
@@ -538,7 +538,7 @@ The **diagnosis of fracture of the condyle is usually made on clinical examinati
                     ["Occlusion", "Premature contact on the involved side; posterior open bite on the contralateral side; ipsilateral shift, possible cross bite", "Anterior open bite with premature contact only on the posterior teeth (posterior gagging)"],
                     ["Mandibular movement", "Deviation toward the involved side on opening; cannot move laterally to the opposite side (below the pterygoid attachment)", "Cannot protrude (below the pterygoid attachment)"],
                     ["Mechanism", "Elevator pull: class I lever on the molars of the involved side", "Upward ramus displacement and lateral pterygoid telescoping"],
-                    ["Source", "OMS Reference [p611]", "OMS Reference [p611]"]
+                    ["Source", "OMS p611", "OMS p611"]
                 ]
             }
         ],
@@ -566,7 +566,7 @@ The **diagnosis of fracture of the condyle is usually made on clinical examinati
         "category": "Maxillofacial Trauma",
         "reading_time": "5 min read",
         "key_points": [
-            "Management is nonsurgical or surgical; because of the complexity of functional anatomy there is controversy and the decision varies with age, type of fracture, concomitant injuries and associated anatomical findings (OMS Reference, p611).",
+            "Management is nonsurgical or surgical; because of the complexity of functional anatomy there is controversy and the decision varies with age, type of fracture, concomitant injuries and associated anatomical findings (OMS p611).",
             "Most condylar fractures are best managed nonsurgically, avoiding the morbidity and complications of surgery (p612).",
             "Conservative treatment ranges from no fixation to various fixation devices (p612).",
             "No or minimal displacement without much occlusal disturbance and with functional range of motion: no active treatment; restrict movement and semisolid soft diet for 10-15 days, then active movements (p612).",
@@ -594,7 +594,7 @@ The **diagnosis of fracture of the condyle is usually made on clinical examinati
             },
             {
                 "title": "2. Principles of Treatment and Nonsurgical Management",
-                "content": """(`OMS Reference` [p611-p612])
+                "content": """(`OMS Reference` [p611-612])
 
 - The management of condylar fractures is divided into **(1) nonsurgical and (2) surgical treatment.** Because of the **complexity of the functional anatomy** of this region there is **a lot of controversy related to specific treatment modalities.** The decision varies with **the age of the patient, the type of fracture, concomitant injuries and associated anatomical findings** `[p611]`.
 - **Most cases of condylar fractures are best managed through nonsurgical means.** The obvious advantage is **avoidance of the morbidity and complications associated with surgery** `[p612]`.
@@ -637,7 +637,7 @@ The **diagnosis of fracture of the condyle is usually made on clinical examinati
                     ["Deviation on opening, little occlusal discrepancy", "Muscle training before a mirror; class II elastics on the involved side; vertical elastics on the normal side", "Not stated"],
                     ["Overriding with altered ramus height and malocclusion", "Elastic traction, then IMF", "IMF 2-3 weeks"],
                     ["Young children", "Early mobilization to avoid ankylosis", "Not stated"],
-                    ["Source", "OMS Reference [p612]", ""]
+                    ["Source", "OMS p612", ""]
                 ]
             }
         ],
@@ -665,12 +665,12 @@ The **diagnosis of fracture of the condyle is usually made on clinical examinati
         "category": "Maxillofacial Trauma",
         "reading_time": "10 min read",
         "key_points": [
-            "Residual difficulties with conservative management: ankylosis, malocclusion, continued pain, dysfunction (OMS Reference, p612).",
+            "Residual difficulties with conservative management: ankylosis, malocclusion, continued pain, dysfunction (OMS p612).",
             "Absolute indications: fracture dislocations into the auditory canal or middle cranial fossa (rare), anterior dislocation with restricted movement, bilateral condylar fractures with a comminuted LeFort III type craniofacial dysjunction (p612).",
             "Relative indications: subcondylar fracture with overriding and anterior open bite, anterior and medial displacement, delayed treatment with pain and dysfunction from malunion, fractures with loss of posterior teeth, and a fragment position interfering with function (p613).",
             "Approaches: modified preauricular incision for high fractures and postramal approach for subcondylar; the preauricular approach historically has a high facial nerve involvement, avoided through a subtemporal fascial-periosteal envelope (p613).",
             "Fixation: transosseous wiring or miniplating; threaded pins, Kirschner wire or lag screw from the inferior aspect into the head (p613).",
-            "Wiring: 26-G double wire, condylar retractor, hole through the outer cortex to the inner; IMF temporary; immobilization 15-20 days; miniplate: small four-hole or two-hole plate with monocortical self-tapping screws; condylectomy when replantation is not possible (p613-p616)."
+            "Wiring: 26-G double wire, condylar retractor, hole through the outer cortex to the inner; IMF temporary; immobilization 15-20 days; miniplate: small four-hole or two-hole plate with monocortical self-tapping screws; condylectomy when replantation is not possible (p613-616)."
         ],
         "clinical_pearl": "Reserve open treatment for the absolute indications (dislocation into the auditory canal or middle fossa, anterior dislocation with restricted movement, bilateral fractures with a comminuted LeFort III) and for relative indications where the fragment blocks function; put arch bars on beforehand to cut surgical time and remove temporary IMF before extubation.",
         "sections": [
@@ -692,7 +692,7 @@ The **diagnosis of fracture of the condyle is usually made on clinical examinati
             },
             {
                 "title": "2. Indications for Open Surgery",
-                "content": """(`OMS Reference` [p612-p613])
+                "content": """(`OMS Reference` [p612-613])
 
 Many times **ankylosis, malocclusion, continued pain and dysfunction** are residual difficulties associated with conservative management of condylar fractures `[p612]`.
 
@@ -733,7 +733,7 @@ Many times **ankylosis, malocclusion, continued pain and dysfunction** are resid
             },
             {
                 "title": "5. Operative Procedure: Transosseous Wiring",
-                "content": """(`OMS Reference` [p613-p615])
+                "content": """(`OMS Reference` [p613-615])
 
 1. **Blunt retractors** are inserted and the **zygomatic arch is located.** The **depression in the inferior border of the arch denotes the location of the mandibular joint.** The mandible at this point may be moved by the assistant, which may produce movement of the fragments and **helps in locating them.**
 2. As one proceeds, the **transverse facial artery and vein may be encountered, cut and tied.** An **inverted L-shaped incision** is taken **from the lower border of the zygomatic arch to the outer surface of the ramus.**
@@ -747,9 +747,9 @@ Many times **ankylosis, malocclusion, continued pain and dysfunction** are resid
             },
             {
                 "title": "6. Minibone Plating and Replantation or Condylectomy",
-                "content": """(`OMS Reference` [p615-p616])
+                "content": """(`OMS Reference` [p615-616])
 
-- **Minibone plating can be done instead of intraosseous wiring** (Figs 35.17 to 35.20). The fracture is reduced as described, then a **small four-hole or two-hole bone plate** is adapted to the **external cortex and fixed with monocortical self-tapping screws** `[p615-p616]`.
+- **Minibone plating can be done instead of intraosseous wiring** (Figs 35.17 to 35.20). The fracture is reduced as described, then a **small four-hole or two-hole bone plate** is adapted to the **external cortex and fixed with monocortical self-tapping screws** `[p615-616]`.
 - If a **high condylar fragment is displaced too anteromedially**, it is located by **depressing the ramal fragment and catching it with a hemostat.** If it can be **fixed back as a free graft to the ramal stump, the attempt should be done** (Figs 35.21 and 35.22). **But many times condylectomy is recommended, because replantation is not possible** `[p616]`."""
             },
             {
@@ -790,7 +790,7 @@ Many times **ankylosis, malocclusion, continued pain and dysfunction** are resid
                 "rows": [
                     ["Absolute", "Fracture dislocation in the auditory canal or middle cranial fossa (rare); anterior dislocation with restricted movement; bilateral fractures with a comminuted LeFort III and craniofacial dysjunction"],
                     ["Relative", "Subcondylar overriding with anterior open bite; anterior and medial displacement; delayed treatment with painful malunion; loss of posterior teeth; fragment interfering with function"],
-                    ["Source", "OMS Reference [p612-p613]"]
+                    ["Source", "OMS p612-613"]
                 ]
             },
             {
@@ -803,7 +803,7 @@ Many times **ankylosis, malocclusion, continued pain and dysfunction** are resid
                     ["Fixation", "Miniplate: four-hole or two-hole", "Monocortical self-tapping screws"],
                     ["Fixation", "Kirschner wire or lag screw", "From the inferior aspect into the head"],
                     ["Last resort", "Condylectomy", "When replantation of the high fragment is not possible"],
-                    ["Source", "OMS Reference [p613-p616]", ""]
+                    ["Source", "OMS p613-616", ""]
                 ]
             }
         ],
@@ -816,10 +816,10 @@ Many times **ankylosis, malocclusion, continued pain and dysfunction** are resid
             "What are the methods of fixation? (Answer: Transosseous wiring, miniplating, and threaded pins, Kirschner wire or lag screw from the inferior aspect into the head. [p613])",
             "How is the patient prepared and positioned? (Answer: Temporal region shaved, preauricular skin and ear prepared, head with the sagittal plane parallel to the table using a shoulder sandbag; arch bars or wiring placed beforehand to cut surgical time. [p613])",
             "Describe the incision and exposure. (Answer: Blunt retractors, zygomatic arch located, the depression in its lower border marks the joint, transverse facial vessels cut and tied, inverted L incision from the lower arch border to the outer ramus. [p613])",
-            "Describe wiring of a laterally displaced condyle. (Answer: Strip the neck periosteum, insert the condylar retractor from posterior to medial, drill through the outer to inner cortex, pass a 26-G double wire and grasp it medially, locate the mandibular fragment, drill the ramal hole, draw the wire through, reduce under direct vision with temporary IMF and twist the ends. [p614-p615])",
+            "Describe wiring of a laterally displaced condyle. (Answer: Strip the neck periosteum, insert the condylar retractor from posterior to medial, drill through the outer to inner cortex, pass a 26-G double wire and grasp it medially, locate the mandibular fragment, drill the ramal hole, draw the wire through, reduce under direct vision with temporary IMF and twist the ends. [p614-615])",
             "How is a medially displaced condyle handled? (Answer: The procedure is reversed: the mandibular fragment is located first by manipulation and the same steps repeated. [p615])",
             "What is done at the end of the operation? (Answer: Layered closure and dressing; temporary IMF removed for extubation and replaced next day; immobilization 15-20 days. [p615])",
-            "Describe miniplate fixation. (Answer: Reduce, adapt a small four-hole or two-hole plate to the external cortex and fix with monocortical self-tapping screws. [p615-p616])",
+            "Describe miniplate fixation. (Answer: Reduce, adapt a small four-hole or two-hole plate to the external cortex and fix with monocortical self-tapping screws. [p615-616])",
             "When is condylectomy recommended? (Answer: When a high anteromedially displaced fragment cannot be replanted as a free graft to the ramal stump. [p616])"
         ]
     },
@@ -831,7 +831,7 @@ Many times **ankylosis, malocclusion, continued pain and dysfunction** are resid
         "category": "Maxillofacial Trauma",
         "reading_time": "4 min read",
         "key_points": [
-            "Dysarthrosis: morphological change in an unreduced fracture dislocation producing a nonarticulating deformed condyle; the malunion disturbs anatomy and function with pain and limitation of movement (OMS Reference, p616).",
+            "Dysarthrosis: morphological change in an unreduced fracture dislocation producing a nonarticulating deformed condyle; the malunion disturbs anatomy and function with pain and limitation of movement (OMS p616).",
             "Meta-arthrosis: healed fracture in malposition producing no symptoms; anatomically altered, transformed, modified joints that are functionally acceptable (p616).",
             "Pseudoarthrosis: a false joint, very painful during normal excursions; condylectomy may be required (p616).",
             "Points to remember: classification and etiology, diagnostic findings, treatment of condylar fractures (p616)."
@@ -893,7 +893,7 @@ Many times **ankylosis, malocclusion, continued pain and dysfunction** are resid
                     ["Meaning", "Morphological change in an unreduced fracture dislocation: nonarticulating deformed condyle", "Healed fracture in malposition; anatomically altered, transformed joint", "False joint"],
                     ["Symptoms", "Pain and limitation of lower jaw movement", "None; functionally acceptable", "Very painful during normal excursions"],
                     ["Treatment", "Not stated in the text", "Not stated in the text", "Condylectomy may be required"],
-                    ["Source", "OMS Reference [p616]", "OMS Reference [p616]", "OMS Reference [p616]"]
+                    ["Source", "OMS p616", "OMS p616", "OMS p616"]
                 ]
             }
         ],

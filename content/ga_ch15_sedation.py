@@ -12,7 +12,7 @@ CHAPTERS = [
         "Indications and Levels of Sedation",
         "10 min read",
         [
-            "Sedation serves uncooperative children, phobic adults, medically compromised and gagging patients (OMS Reference, p261).",
+            "Sedation serves uncooperative children, phobic adults, medically compromised and gagging patients (OMS p261).",
             "Only ASA I and II patients should be considered for sedation, as for GA (p261).",
             "Levels: conscious, minimal, moderate, deep sedation, then general anesthesia (p261).",
             "Moderate sedation: purposeful response to verbal command, airway unaided (p261).",
@@ -76,7 +76,7 @@ Early work: **Langa** (nitrous oxide) and **Jorgensen** (intravenous agents)."""
         "Intravenous Sedation and Midazolam Titration",
         "12 min read",
         [
-            "Jorgensen's regime used dilute pentobarbitone, pethidine and hyoscine (OMS Reference, p261).",
+            "Jorgensen's regime used dilute pentobarbitone, pethidine and hyoscine (OMS p261).",
             "Midazolam replaced diazepam: more potent and short acting (p262).",
             "Endpoint: delayed response and slurred speech, verbal contact kept; usually 0.03 to 0.05 mg/kg for about 45 minutes (p262).",
             "Oxygen by nasal cannula 1 to 2 L per minute with pulse oximetry (p262).",
@@ -89,7 +89,7 @@ Early work: **Langa** (nitrous oxide) and **Jorgensen** (intravenous agents)."""
             ["Endpoint of midazolam titration?", "Antagonist available?", "Why was diazepam replaced?"],
         ),
         [
-            ("Evolution", """(`OMS Reference` [p261-p262])
+            ("Evolution", """(`OMS Reference` [p261-262])
 
 - First accepted regime: **Professor Jorgensen** of California; dilute **pentobarbitone, pethidine and hyoscine** slowly IV for mentally handicapped patients; effective but deep, slow recovery.
 - Then small increments of **methohexitone** (Brevital) after a loading dose, giving ultralight anesthesia; comfort at the expense of breathing and circulation.
@@ -148,9 +148,9 @@ Early work: **Langa** (nitrous oxide) and **Jorgensen** (intravenous agents)."""
         "Propofol and Ketamine for Sedation",
         "12 min read",
         [
-            "Propofol infusion is titratable with rapid recovery whatever its length (OMS Reference, p262).",
+            "Propofol infusion is titratable with rapid recovery whatever its length (OMS p262).",
             "Propofol is antiemetic at low dose; orientation in 5 to 10 minutes (p262).",
-            "Ketamine gives dissociative anesthesia with intense analgesia and keeps the airway open (p262-p263).",
+            "Ketamine gives dissociative anesthesia with intense analgesia and keeps the airway open (p262-263).",
             "Avoid ketamine in hypertension and ischemic heart disease; it raises intracranial and intraocular pressure (p263).",
             "Ketamine sedation: 0.1 to 0.5 mg/kg IV or 2 to 4 mg/kg IM (p263).",
         ],
@@ -171,7 +171,7 @@ Early work: **Langa** (nitrous oxide) and **Jorgensen** (intravenous agents)."""
 - Antiemetic at low dose, no hangover, orientation in **5 to 10 minutes**.
 
 **Extra (not from the source):** the printed rate is far above usual sedation rates (about 25 to 75 micrograms/kg/min)."""),
-            ("Ketamine: Properties", """(`OMS Reference` [p262-p263])
+            ("Ketamine: Properties", """(`OMS Reference` [p262-263])
 
 - Phencyclidine derivative, nonbarbiturate hypnotic, **dissociative anesthesia**: sedation, amnesia, intense analgesia.
 - Wide safety margin; no vein irritation.
@@ -215,7 +215,7 @@ Early work: **Langa** (nitrous oxide) and **Jorgensen** (intravenous agents)."""
         "Fentanyl, Neurolept Analgesia and Pethidine with Promethazine",
         "8 min read",
         [
-            "Fentanyl acts for 30 to 45 minutes and suits outpatients (OMS Reference, p263).",
+            "Fentanyl acts for 30 to 45 minutes and suits outpatients (OMS p263).",
             "Sedative dose 1 to 2 micrograms/kg IV with another hypnotic (p263).",
             "Neurolept analgesia: droperidol with fentanyl (Innovar) (p263).",
             "Neurolept analgesia is too long acting for dental outpatients and is discouraged (p263).",
@@ -270,7 +270,7 @@ Early work: **Langa** (nitrous oxide) and **Jorgensen** (intravenous agents)."""
         "Inhalational Sedation: Relative Analgesia",
         "12 min read",
         [
-            "Langa popularized the term relative analgesia in 1966 (OMS Reference, p264).",
+            "Langa popularized the term relative analgesia in 1966 (OMS p264).",
             "Three elements: low to moderate nitrous oxide (0 to 70%), reassuring suggestion, fail safe equipment (p264).",
             "Pain control should come from local anesthesia; nitrous oxide only supplements it (p264).",
             "Contraindicated in nasal obstruction, URTI, serious psychiatric disorder, COPD, first trimester (p264).",
@@ -350,7 +350,7 @@ Early work: **Langa** (nitrous oxide) and **Jorgensen** (intravenous agents)."""
         "Technique of Nitrous Oxide Oxygen Sedation",
         "9 min read",
         [
-            "Begin and end with 100% oxygen (OMS Reference, p264).",
+            "Begin and end with 100% oxygen (OMS p264).",
             "Start oxygen 5 L per minute with a fitting nasal mask (p265).",
             "Start nitrous oxide at 10% and raise slowly to sensory changes, then reduce slightly (p265).",
             "35 to 40% or less usually gives euphoria and tranquillity with local anesthesia (p265).",
@@ -406,7 +406,7 @@ Early work: **Langa** (nitrous oxide) and **Jorgensen** (intravenous agents)."""
         "Sedation in Cardiac Disease, Asthma, Epilepsy and Liver Disease",
         "11 min read",
         [
-            "Cardiac patients do well with inhalational sedation and its oxygen rich mixture (OMS Reference, p265).",
+            "Cardiac patients do well with inhalational sedation and its oxygen rich mixture (OMS p265).",
             "Asthma: halothane or sevoflurane, propofol or ketamine; avoid isoflurane and thiopentone (p265).",
             "Epilepsy: midazolam with thiopentone or propofol; nitrous oxide is safe if hypoxia is avoided (p265).",
             "Liver disease: nitrous oxide is safe, avoid halothane, titrate IV drugs (p265).",
@@ -467,7 +467,7 @@ Stress can trigger an attack, particularly with manipulation in light planes."""
         "Oversedation and Discharge Scores (Aldrete and PADSS)",
         "10 min read",
         [
-            "Oversedation shows as deep sedation or agitation, obstruction, sluggish or incoherent behaviour (OMS Reference, p265-p266).",
+            "Oversedation shows as deep sedation or agitation, obstruction, sluggish or incoherent behaviour (OMS p265-266).",
             "Modified Aldrete: activity, respiration, circulation, consciousness, oxygen saturation (p266).",
             "PADSS: vitals, ambulation, nausea and vomiting, pain, surgical bleeding (p266).",
             "Each item scores 0 to 2; a total of 9 or more allows discharge (p266).",
@@ -479,7 +479,7 @@ Stress can trigger an attack, particularly with manipulation in light planes."""
             ["Minimum score for discharge?", "Five items of Aldrete?", "Name two signs of oversedation."],
         ),
         [
-            ("Clinical Indicators of Oversedation", """(`OMS Reference` [p265-p266])
+            ("Clinical Indicators of Oversedation", """(`OMS Reference` [p265-266])
 
 - Too deeply sedated or agitated
 - Obstructed airway and breathing

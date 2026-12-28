@@ -12,7 +12,7 @@ CHAPTERS_B = [
         "Laryngeal Mask Airway, Magill Forceps, Mouth Prop and Resuscitation Bag",
         "12 min read",
         [
-            "LMA sits midway between mask and endotracheal tube, sealing around the laryngeal inlet (OMS Reference, p242).",
+            "LMA sits midway between mask and endotracheal tube, sealing around the laryngeal inlet (OMS p242).",
             "LMA needs no laryngoscopy but does not prevent aspiration (p243).",
             "Magill forceps guides a nasal tube, packs the throat and retrieves lost teeth (p243).",
             "A mouth prop between molars stops biting on the tube (p243).",
@@ -25,7 +25,7 @@ CHAPTERS_B = [
             ["Does LMA protect against aspiration?", "Uses of Magill forceps?", "Parts of a resuscitation bag?"],
         ),
         [
-            ("Laryngeal Mask Airway", """(`OMS Reference` [p242-p243])
+            ("Laryngeal Mask Airway", """(`OMS Reference` [p242-243])
 
 > **Laryngeal mask airway:** "Laryngeal mask airway (LMA) is a device which is midway between mask and ETT. Just as mask makes an airtight seal around the face, LMA makes an airtight low-pressure seal around laryngeal inlet after inflation of the cuff (Fig. 13.11)."
 
@@ -55,7 +55,7 @@ CHAPTERS_B = [
 - Does not reach the pharynx, so less irritating than an oral airway.
 - Some have a tube channel or a retrieval string; a shortened oral airway, a syringe barrel around the tube or a gauze roll are makeshifts.
 - Surgeons use it to hold or stretch open the relaxed jaw, to force open a clenched jaw (trismus), when blood or vomitus threatens the airway, to place an airway, or when the patient bites the tube."""),
-            ("Resuscitation Bag", """(`OMS Reference` [p243-p244])
+            ("Resuscitation Bag", """(`OMS Reference` [p243-244])
 
 - **Self inflating bag, nonrebreathing valve and face mask**; oxygen nipple with reservoir bag or corrugated tubing.
 - Reusable or disposable; sizes **infant, child, adult**.
@@ -87,7 +87,7 @@ CHAPTERS_B = [
         "Monitoring Equipment",
         "11 min read",
         [
-            "Most anesthetics are vasodilators or myocardial depressants, so blood pressure is monitored (OMS Reference, p244).",
+            "Most anesthetics are vasodilators or myocardial depressants, so blood pressure is monitored (OMS p244).",
             "Cardioscope shows rate, rhythm, arrhythmias and ST changes; 3 to 12 leads (p244).",
             "Pulse oximeter: continuous saturation and heart rate from finger, toe or ear lobe (p245).",
             "Capnometer records expired carbon dioxide and detects esophageal intubation and disconnection (p245).",
@@ -107,7 +107,7 @@ The anesthesiologist keeps vital parameters in the normal range, and diagnoses a
 
 - Forms: simple sphygmomanometer or aneroid dial; noninvasive automatic (**NIBP**); invasive direct arterial (**IABP**).
 - Usually on an upper arm; needed because most agents are vasodilators or myocardial depressants and cause hypotension."""),
-            ("Cardioscope", """(`OMS Reference` [p244-p245])
+            ("Cardioscope", """(`OMS Reference` [p244-245])
 
 - Monitors ECG, heart rate, rhythm, arrhythmias, **ST segment** changes (myocardial ischemia).
 - Minimum 3 and maximum 12 leads; generally 3 leads on the front of the chest: near the **right shoulder**, near the **left shoulder** and near the **lower sternum on the right**.
@@ -117,7 +117,7 @@ The anesthesiologist keeps vital parameters in the normal range, and diagnoses a
 
 - Noninvasive continuous **oxygen saturation** and heart rate; probe on finger, toe or ear lobe.
 - Catches hypoxia from a hypoxic mixture or an unnoticed circuit disconnection, which can lead to brain death, coma and arrest."""),
-            ("Capnometer and Capnograph", """(`OMS Reference` [p245-p246])
+            ("Capnometer and Capnograph", """(`OMS Reference` [p245-246])
 
 - Records expired **CO2 tension** (mm Hg or %); capnometer gives numbers, capnograph adds a graph. Known as end tidal CO2 (**ETCO2**) monitor. Probe on tube, mask or nasal catheter.
 
@@ -150,7 +150,7 @@ Measures content and concentration of inspired and expired gases (anesthetics, o
         "Oxygen Delivery Equipment",
         "11 min read",
         [
-            "Anesthetic mixtures contain at least 30% oxygen (OMS Reference, p246).",
+            "Anesthetic mixtures contain at least 30% oxygen (OMS p246).",
             "Oxygen cylinders are black with a white shoulder (p246).",
             "Usual flow 3 to 4 L per minute (p246).",
             "Poly mask at most 35%; reservoir bag up to 65%; with directional valves up to 90% (p247).",
@@ -168,7 +168,7 @@ Measures content and concentration of inspired and expired gases (anesthetics, o
 - Patients under GA and after it are prone to hypoxia.
 - Gas mixtures contain **at least 30% oxygen**.
 - Postoperatively: T piece if intubated; otherwise a mask or catheter. All need a cylinder and flow meter."""),
-            ("Cylinder and Flowmeter", """(`OMS Reference` [p246-p247])
+            ("Cylinder and Flowmeter", """(`OMS Reference` [p246-247])
 
 - Various sizes; **black with shoulder painted white**.
 - Anesthesia machine cylinders have a **flush valve** (printed "flushed valve"); ward cylinders a **bull nose** valve. A flush valve cylinder cannot be used in wards. Ward cylinders take a flowmeter and humidifier.
@@ -212,9 +212,9 @@ Measures content and concentration of inspired and expired gases (anesthetics, o
         "Intravenous Infusion Equipment and Fluids",
         "10 min read",
         [
-            "Cannulas and scalp needles run from 25 G (small) to 16 G (large) (OMS Reference, p247).",
+            "Cannulas and scalp needles run from 25 G (small) to 16 G (large) (OMS p247).",
             "A cannula prevents counter puncture better than a needle (p247).",
-            "A three way tap allows drugs with or instead of the infusion (p247-p248).",
+            "A three way tap allows drugs with or instead of the infusion (p247-248).",
             "Ordinary dropper 15 drops per mL; microdrip 50 as printed (p248).",
             "Crystalloids: 5% dextrose, normal saline, Ringer lactate; colloids for blood loss (p248).",
         ],
@@ -240,7 +240,7 @@ Cannulation devices (scalp needles and cannulae, **25 G small to 16 G big**), th
 4. Remove the stylet.
 
 It prevents counter puncture of the vein at insertion and when the patient moves."""),
-            ("Three Way and Infusion Set", """(`OMS Reference` [p247-p248])
+            ("Three Way and Infusion Set", """(`OMS Reference` [p247-248])
 
 - **Three way:** ports for the needle, the infusion set and a free third port for drugs or fluid, together or alone by turning the shaft.
 - **Infusion set:** tubing with a spike for the bottle and a hub end; **Murphy chamber** with dropper, kept half air and half fluid to show the rate.
@@ -279,7 +279,7 @@ It prevents counter puncture of the vein at insertion and when the patient moves
         "Fiberoptic and Video Laryngoscopes",
         "9 min read",
         [
-            "Fiberoptic bronchoscope or rhinoscope allows intubation with the patient conscious (OMS Reference, p249).",
+            "Fiberoptic bronchoscope or rhinoscope allows intubation with the patient conscious (OMS p249).",
             "Video laryngoscopes use digital sensors (CMOS APS) to show the glottis (p249).",
             "Glide Scope was the first commercial video laryngoscope (p249).",
             "C-Mac carries a camera in a reusable MacIntosh blade (p249).",

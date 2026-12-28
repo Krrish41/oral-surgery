@@ -43,7 +43,7 @@ def _lab(x, y, s, anchor="middle", color="#334155", size=9, bold=False):
 
 
 def _svg_overview():
-    body = _title("Preprosthetic surgery: plan of procedures (OMS Reference p623, p625)")
+    body = _title("Preprosthetic surgery: plan of procedures (OMS p623, p625)")
     body += _b(220, 28, 200, 28, ["Preprosthetic surgery"], _SLT, 10)
     for x, head, items, pal in (
         (14, "Ridge correction", ["alveolectomy, alveoloplasty", "tori, genial, mylohyoid", "tuberosity, frenum, epulis"], _AMB),
@@ -71,7 +71,7 @@ def _ridge(x, top, label, sub):
 
 
 def _svg_mercier():
-    body = _title("Mercier (1995) ridge types and direction of resorption (OMS Reference p622-p623)")
+    body = _title("Mercier (1995) ridge types and direction of resorption (OMS p622-623)")
     body += _ridge(14, "M40,130 L48,50 Q80,34 112,50 L120,130 Z", "Type I", "minor modelling")
     body += _ridge(166, "M192,130 L224,52 Q232,42 240,52 L272,130 Z", "Type II", "knife-edged")
     body += _ridge(318, "M344,130 L352,108 Q384,100 416,108 L424,130 Z", "Type III", "down to basal bone")
@@ -84,7 +84,7 @@ def _svg_mercier():
 
 
 def _svg_dean():
-    body = _title("Dean's intraseptal alveoloplasty, occlusal and side views (OMS Reference p626-p628)")
+    body = _title("Dean's intraseptal alveoloplasty, occlusal and side views (OMS p626-628)")
     body += _p("M40,190 C40,40 260,40 260,190", "#fde8e8")
     body += _p("M80,190 C80,86 220,86 220,190", "#ffffff")
     for x, y in ((62, 150), (74, 112), (100, 84), (134, 70), (168, 70), (202, 84), (228, 112), (240, 150)):
@@ -106,7 +106,7 @@ def _svg_dean():
 
 
 def _svg_tori():
-    body = _title("Removal of tori (OMS Reference p630-p633)")
+    body = _title("Removal of tori (OMS p630-633)")
     body += _p("M40,210 C30,40 250,40 240,210 Z", "#fde8e8")
     body += _p("M106,92 C90,120 100,168 140,168 C180,168 190,120 174,92 C160,76 120,76 106,92 Z", _BONE)
     body += _line(140, 70, 140, 188, False, _CUT)
@@ -127,7 +127,7 @@ def _svg_tori():
 
 
 def _svg_tuberosity():
-    body = _title("Tuberosity reduction: elliptical wedge (OMS Reference p633-p634)")
+    body = _title("Tuberosity reduction: elliptical wedge (OMS p633-634)")
     body += _p("M50,70 L250,70 C250,140 200,196 150,196 C100,196 50,140 50,70 Z", _MUC)
     body += _p("M92,70 L208,70 C206,120 180,150 150,150 C120,150 94,120 92,70 Z", _BONE)
     body += _p("M118,194 L148,154 L152,154 L182,194", "#ffffff", _CUT)
@@ -142,7 +142,7 @@ def _svg_tuberosity():
 
 
 def _svg_frenum():
-    body = _title("Frenectomy incisions and closure (OMS Reference p635-p637)")
+    body = _title("Frenectomy incisions and closure (OMS p635-637)")
     body += _p("M110,48 L150,110 L110,172 L70,110 Z", "#fde8e8", _CUT)
     body += _line(110, 48, 110, 172, False, _INK)
     body += _lab(110, 192, "Cross-diamond", bold=True)
@@ -167,7 +167,7 @@ def _sag(x, flap, raw, head, note):
 
 
 def _svg_vestibuloplasty():
-    body = _title("Sagittal section of the anterior mandible: lip switch flaps (OMS Reference p639-p640)")
+    body = _title("Sagittal section of the anterior mandible: lip switch flaps (OMS p639-640)")
     body += _sag(0, "M146,86 C116,100 104,150 118,180", "M112,62 C80,90 82,140 112,174",
                  "Kazanjian (1924)", "flap from lip; raw area on the LIP")
     body += _sag(320, "M432,66 C404,90 402,150 438,180", "M466,86 C436,100 428,146 440,176",
@@ -180,7 +180,7 @@ def _svg_vestibuloplasty():
 
 
 def _svg_lingual():
-    body = _title("Lingual sulcus deepening, coronal view (OMS Reference p640-p641)")
+    body = _title("Lingual sulcus deepening, coronal view (OMS p640-641)")
     body += _p("M230,60 Q270,40 300,66 L320,188 Q276,214 232,188 Z", _BONE)
     body += _p("M304,96 C360,100 420,106 470,112", stroke=_CUT, width=5, dash=True)
     body += _p("M312,150 C366,142 422,128 470,112", stroke=_CUT, width=5)
@@ -202,7 +202,7 @@ def _sec(x, y):
 
 
 def _svg_augmentation():
-    body = _title("Ridge augmentation, cross-sections; blue is graft (OMS Reference p641-p646)")
+    body = _title("Ridge augmentation, cross-sections; blue is graft (OMS p641-646)")
     body += _p(_sec(20, 60), _BONE) + _p("M20,58 Q60,20 100,58 Q60,48 20,58 Z", "#bae6fd")
     body += _lab(60, 160, "Superior border", bold=True) + _lab(60, 174, "height < 10 mm")
     body += _p(_sec(146, 40), _BONE) + _p("M146,122 L226,122 Q186,156 146,122 Z", "#bae6fd")
@@ -221,7 +221,7 @@ def _svg_augmentation():
 
 
 def _svg_sinus():
-    body = _title("Sinus lift: lateral window (OMS Reference p646-p647)")
+    body = _title("Sinus lift: lateral window (OMS p646-647)")
     body += _p("M60,60 L330,60 L340,170 Q300,196 250,188 Q190,176 130,190 Q80,196 56,170 Z", _BONE)
     body += _p("M110,86 Q200,66 290,88 L280,148 Q200,164 116,148 Z", "#ffffff", _CUT, 1.8)
     body += _p("M110,86 Q200,66 290,88", stroke=_CUT, dash=True)
@@ -240,7 +240,7 @@ def _svg_sinus():
 
 
 def _svg_distraction():
-    body = _title("Vertical alveolar distraction and ridge split (OMS Reference p649-p652)")
+    body = _title("Vertical alveolar distraction and ridge split (OMS p649-652)")
     body += _p("M20,150 L20,100 L90,100 L90,130 L190,130 L190,100 L260,100 L260,150 Z", _BONE)
     body += _p("M94,62 L186,62 L186,104 L94,104 Z", _BONE, _CUT)
     body += _line(178, 130, 178, 108, color=_CUT)
@@ -262,7 +262,7 @@ def _svg_distraction():
 
 
 def _svg_nerve():
-    body = _title("Mental nerve transposition and IAN repositioning (OMS Reference p652-p653)")
+    body = _title("Mental nerve transposition and IAN repositioning (OMS p652-653)")
     body += _p("M40,70 C160,58 300,60 380,74 L380,176 C300,196 140,196 40,166 Z", _BONE)
     body += _c(150, 92, 9, "#ffffff", _CUT)
     body += _p("M380,120 C300,124 200,128 150,94", stroke="#ca8a04", width=3, dash=True)
@@ -324,7 +324,7 @@ _add("genial_tubercle_mylohyoid_ridge_and_tori", _svg_tori(),
       ("Why section a palatal torus?", "Nasal floor perforation risk (OMS Reference [p631])."),
       ("Duct at risk lingually?", "Submandibular (OMS Reference [p632]).")],
      "Bony Prominence",
-     [("Palatal torus", "Midline", "GP and incisive blocks", "Sectioned, stented (p630-p632)."),
+     [("Palatal torus", "Midline", "GP and incisive blocks", "Sectioned, stented (p630-632)."),
       ("Mandibular torus", "Lingual premolar", "Osteotome in groove", "Watch duct and floor of mouth (p632)."),
       ("Genial tubercle", "Genioglossus", "Crestal incision canine to canine", "No labial reflection (p628)."),
       ("Mylohyoid ridge", "Posterior lingual", "Pterygomandibular block", "Protect the lingual nerve (p628).")])
@@ -335,7 +335,7 @@ _add("tuberosity_reduction_and_soft_tissue_surgery", _svg_tuberosity(),
       ("Cause of epulis fissurata?", "Overextended or ill-fitting denture (OMS Reference [p635])."),
       ("Organism in papillary hyperplasia?", "Candida (OMS Reference [p635]).")],
      "Soft Tissue Lesions",
-     [("Flabby ridge", "Crest", "Tuberosity | Retromolar pad", "Fibrous hyperplastic tissue, unstable base (p634-p635)."),
+     [("Flabby ridge", "Crest", "Tuberosity | Retromolar pad", "Fibrous hyperplastic tissue, unstable base (p634-635)."),
       ("Denture hyperplasia", "Palate or sulcus", "Submucosal resection", "Stop the ill-fitting denture (p635)."),
       ("Epulis fissurata", "Vestibule", "Excision", "Sharp, cautery, cryo or laser (p635)."),
       ("Papillary hyperplasia", "Palate", "Antifungal first", "Supraperiosteal electrocautery excision (p635).")])
@@ -346,7 +346,7 @@ _add("frenectomy_labial_and_lingual", _svg_frenum(),
       ("Block for lingual frenectomy?", "Bilateral lingual nerve (OMS Reference [p636])."),
       ("Intraoperative risks?", "Superior lingual vessels, Wharton's duct (OMS Reference [p637]).")],
      "Frenectomy",
-     [("Cross-diamond", "Labial or lingual", "Hemostat guided", "Ample tissue (p635-p636)."),
+     [("Cross-diamond", "Labial or lingual", "Hemostat guided", "Ample tissue (p635-636)."),
       ("Z-plasty", "Broad frenum", "Lengthens", "Also deepens vestibule (p636)."),
       ("V-Y", "Localized", "Lengthens", "Localized area (p636)."),
       ("Semilunar", "Premolar-molar", "Supraperiosteal", "Stent and secondary epithelialization (p636).")])
@@ -357,9 +357,9 @@ _add("vestibuloplasty_labial_buccal_techniques", _svg_vestibuloplasty(),
       ("Bone height for lip switch?", "15 mm or more (OMS Reference [p639])."),
       ("Who added a skin graft to Clark's method?", "Obwegeser, 1959 (OMS Reference [p640]).")],
      "Vestibuloplasty",
-     [("Submucosal", "1967", "Tunnel and stent", "Needs good bone and mucosa (p637-p638)."),
+     [("Submucosal", "1967", "Tunnel and stent", "Needs good bone and mucosa (p637-638)."),
       ("Kazanjian", "1924", "Raw lip", "Oldest; lip scarring (p639)."),
-      ("Godwin", "1947", "Longer lip flap", "Periosteum incised and sutured (p639-p640)."),
+      ("Godwin", "1947", "Longer lip flap", "Periosteum incised and sutured (p639-640)."),
       ("Clark", "Lip based", "Raw periosteum", "Better success (p640)."),
       ("Pocket inlay", "Maxilla", "Skin graft on flanges", "Wired for one week (p638).")])
 
@@ -370,7 +370,7 @@ _add("lingual_vestibuloplasty_floor_of_mouth_lowering", _svg_lingual(),
       ("Obwegeser combines?", "Buccal and lingual vestibuloplasty (OMS Reference [p641]).")],
      "Lingual Deepening",
      [("Trauner", "Posterior", "Supraperiosteal", "Mylohyoid detached and lowered (p640)."),
-      ("Caldwell", "Molar to molar", "Mucoperiosteal", "Bone reduced, tubing (p640-p641)."),
+      ("Caldwell", "Molar to molar", "Mucoperiosteal", "Bone reduced, tubing (p640-641)."),
       ("Obwegeser", "Whole ridge", "Flaps tied below mandible", "Skin graft and wired stent (p641).")])
 
 _add("ridge_augmentation_mandibular_and_maxillary", _svg_augmentation(),
@@ -379,11 +379,11 @@ _add("ridge_augmentation_mandibular_and_maxillary", _svg_augmentation(),
       ("Visor osteotomy by?", "Harle 1975 (OMS Reference [p644])."),
       ("Autograft resorption at 1 year?", "45% (OMS Reference [p648]).")],
      "Augmentation",
-     [("Superior border", "Davis 1970", "Two ribs", "Kerfed rib wired on top (p641-p642)."),
-      ("Inferior border", "Marx and Saunders", "Cadaver tray plus iliac graft", "Extraoral approach (p642-p643)."),
+     [("Superior border", "Davis 1970", "Two ribs", "Kerfed rib wired on top (p641-642)."),
+      ("Inferior border", "Marx and Saunders", "Cadaver tray plus iliac graft", "Extraoral approach (p642-643)."),
       ("Sandwich", "Danielson and Nemarich", "Horizontal osteotomy", "Anterior mandible (p643)."),
-      ("Onlay", "Width", "HA or block graft", "Perforate cortex, use membrane (p643-p644)."),
-      ("Modified visor", "1977", "Vertical and horizontal cuts", "80% height at 3-5 years (p644-p646).")])
+      ("Onlay", "Width", "HA or block graft", "Perforate cortex, use membrane (p643-644)."),
+      ("Modified visor", "1977", "Vertical and horizontal cuts", "80% height at 3-5 years (p644-646).")])
 
 _add("sinus_lift_orthognathic_augmentation_pmso", _svg_sinus(),
      [("Membrane lifted in sinus lift?", "Schneiderian (OMS Reference [p647])."),
@@ -391,9 +391,9 @@ _add("sinus_lift_orthognathic_augmentation_pmso", _svg_sinus(),
       ("Delay before implants?", "6 to 9 months (OMS Reference [p647])."),
       ("PMSO cut height?", "5 mm above apices (OMS Reference [p648]).")],
      "Posterior Maxilla",
-     [("Sinus lift", "Implants", "Trap door window", "Graft under the membrane (p646-p647)."),
+     [("Sinus lift", "Implants", "Trap door window", "Graft under the membrane (p646-647)."),
       ("Le Fort I with grafts", "Atrophy", "Interposition", "Implants may be placed at once (p648)."),
-      ("PMSO", "Clearance", "Miniplates", "Superior repositioning of the segment (p648-p649).")])
+      ("PMSO", "Clearance", "Miniplates", "Superior repositioning of the segment (p648-649).")])
 
 _add("distraction_osteogenesis_and_ridge_split", _svg_distraction(),
      [("Latency of alveolar DO?", "5 to 7 days (OMS Reference [p650])."),
@@ -401,9 +401,9 @@ _add("distraction_osteogenesis_and_ridge_split", _svg_distraction(),
       ("Consolidation?", "3 to 4 months (OMS Reference [p650])."),
       ("Ridge split instrument?", "Piezoelectric saw (OMS Reference [p652]).")],
      "Ridge Gain",
-     [("Vertical DO", "Height", "1 mm/day", "Transport segment on distractor (p649-p650)."),
+     [("Vertical DO", "Height", "1 mm/day", "Transport segment on distractor (p649-650)."),
       ("Horizontal DO", "Interarch", "After Le Fort I", "For Class III ridge relation (p650)."),
-      ("Ridge split", "Width", "Same stage implant", "Elastic expansion of cortices (p651-p652).")])
+      ("Ridge split", "Width", "Same stage implant", "Elastic expansion of cortices (p651-652).")])
 
 _add("mental_nerve_and_inferior_alveolar_nerve_repositioning", _svg_nerve(),
      [("Normal mental foramen position?", "1.5 cm from crest, 3 cm from midline (OMS Reference [p652])."),
@@ -411,7 +411,7 @@ _add("mental_nerve_and_inferior_alveolar_nerve_repositioning", _svg_nerve(),
       ("First IAN repositioning?", "Jensen and Nock 1987 (OMS Reference [p653])."),
       ("Neurosensory change rate?", "80% (Rosenquist) (OMS Reference [p654]).")],
      "Nerve Repositioning",
-     [("Mental transposition", "Pain relief", "Buccal window", "Nerve moved down and back (p652-p653)."),
+     [("Mental transposition", "Pain relief", "Buccal window", "Nerve moved down and back (p652-653)."),
       ("Lateralization", "Implants", "Incisive branch cut", "Bicortical fixation (p653)."),
       ("Fenestration", "Implants", "Vessel loop", "Membrane over implants (p653).")])
 
@@ -427,7 +427,7 @@ PREPROS_COMPARISONS.extend([
 ])
 
 PREPROS_CHEAT_KEY_POINTS.extend([
-    "Preprosthetic surgery (Ch 36): correct, extend or augment the ridge; EBL up to 1 mm/year, mandible 4 times maxilla; Dean's intraseptal alveoloplasty needs no flap; lip switch needs 15 mm bone; superior border graft under 10 mm, inferior under 5-8 mm; alveolar distraction 5-7 days latency, 1 mm/day, 3-4 months consolidation (OMS Reference, p621-p654).",
+    "Preprosthetic surgery (Ch 36): correct, extend or augment the ridge; EBL up to 1 mm/year, mandible 4 times maxilla; Dean's intraseptal alveoloplasty needs no flap; lip switch needs 15 mm bone; superior border graft under 10 mm, inferior under 5-8 mm; alveolar distraction 5-7 days latency, 1 mm/day, 3-4 months consolidation (OMS p621-654).",
 ])
 
 PREPROS_CHEAT_SECTIONS["ch36"] = {
@@ -437,16 +437,16 @@ PREPROS_CHEAT_SECTIONS["ch36"] = {
 | Edentulous bone loss | Up to **1 mm/year**; first year **10 times** later years; mandible **4 times** maxilla `[p622]` |
 | Ridge classification | **Mercier (1995)** Types I to IV `[p623]` |
 | Alveoloplasty in severe periodontitis | **4 to 6 weeks** after extractions `[p626]` |
-| Dean's alveoloplasty | Maxilla; no flap; greenstick labial cortex `[p626-p628]` |
+| Dean's alveoloplasty | Maxilla; no flap; greenstick labial cortex `[p626-628]` |
 | Tori incidence | Palatal **20% F, 10% M**; mandibular **8%**, bilateral **80%** `[p630]` |
 | Relapse, secondary epithelization | About **50%** `[p637]` |
 | Submucosal vestibuloplasty | MacIntosh and Obwegeser **1967** `[p637]` |
 | Lip switch bone height | **15 mm** or more; Kazanjian **1924**, Godwin **1947** `[p639]` |
 | Superior border graft | Height under **10 mm**; ribs **5th to 9th** `[p641]` |
-| Inferior border graft | Under **5-8 mm**; gain **11-17 mm**, **5%** resorption `[p642-p643]` |
+| Inferior border graft | Under **5-8 mm**; gain **11-17 mm**, **5%** resorption `[p642-643]` |
 | Autograft resorption | **28%** 6 months, **45%** 1 year, **78%** 2 years, **89%** 3-5 years `[p648]` |
-| Sinus lift | Cut **15-20 mm**, **3 mm** above floor; wait **6-9 months** `[p646-p647]` |
+| Sinus lift | Cut **15-20 mm**, **3 mm** above floor; wait **6-9 months** `[p646-647]` |
 | PMSO | **5 mm** above apices `[p648]` |
 | Distraction | Latency **5-7 days**, **1 mm/day**, consolidation **3-4 months** `[p650]` |
-| Mental nerve | Foramen **1.5 cm** from crest; move **8-10 mm** `[p652-p653]` |""",
+| Mental nerve | Foramen **1.5 cm** from crest; move **8-10 mm** `[p652-653]` |""",
 }

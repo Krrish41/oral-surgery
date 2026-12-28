@@ -12,11 +12,11 @@ CHAPTERS_B = [
         "Tetracyclines",
         "16 min read",
         [
-            "Broad spectrum, primarily bacteriostatic; bind the 30S ribosomal subunit (OMS Reference, p166).",
-            "Chelate calcium and stain developing teeth and bone (p166-p168).",
+            "Broad spectrum, primarily bacteriostatic; bind the 30S ribosomal subunit (OMS p166).",
+            "Chelate calcium and stain developing teeth and bone (p166-168).",
             "Inactivated by calcium (milk), aluminium, iron, zinc and antacids (p167).",
             "Commonest antibiotic cause of superinfection (p167).",
-            "Avoid in pregnancy, lactation and children (stated as under 8 and up to 12 years) (p167-p168).",
+            "Avoid in pregnancy, lactation and children (stated as under 8 and up to 12 years) (p167-168).",
         ],
         "Never give tetracycline with milk or antacids, and never to a child or pregnant woman.",
         (
@@ -25,7 +25,7 @@ CHAPTERS_B = [
             ["Ribosomal subunit blocked by tetracycline?", "Which tetracyclines are safe to take with food?", "Who first described tetracyclines?"],
         ),
         [
-            ("History and Classification", """(`OMS Reference` [p164-p166])
+            ("History and Classification", """(`OMS Reference` [p164-166])
 
 - Natural products discovered by **Benjamin Minge Duggar**; world's first tetracycline, aureomycin, discovered 1945, first described and introduced 1948 as **chlortetracycline** (golden colonies of *Streptomyces aureofaciens*); then oxytetracycline and tetracycline.
 - Unlike penicillin and streptomycin they were orally active and broad spectrum.
@@ -60,7 +60,7 @@ Practically all pathogens except fungi and viruses (as printed, although *C. alb
 - Widely distributed; concentrated in liver and spleen; bind connective tissue of bone and teeth and mitochondria; CSF level one quarter of plasma.
 - Mostly urinary excretion; reduce dose in renal failure **except doxycycline**.
 - Cross placenta and into milk."""),
-            ("Indications", """(`OMS Reference` [p166-p167])
+            ("Indications", """(`OMS Reference` [p166-167])
 
 - First line: Rocky Mountain spotted fever, Q fever, psittacosis, lymphogranuloma venereum, eradicating meningococcal nasal carriage.
 - Used in the 1992 plague outbreak in India; doxycycline for malaria chemoprophylaxis in travellers.
@@ -69,7 +69,7 @@ Practically all pathogens except fungi and viruses (as printed, although *C. alb
 
 - Bone growth marker: labeled bone fluoresces; growth over about 21 days; in **double labeling** a second dose 11 to 14 days after the first allows the bone formed between to be measured.
 - Wildlife bait biomarker; transcriptional activation in genetic engineering; ulcers from bacterial infection; regression of advanced leukemia in mice (Harvard)."""),
-            ("Cautions and Side Effects", """(`OMS Reference` [p167-p168])
+            ("Cautions and Side Effects", """(`OMS Reference` [p167-168])
 
 - Stain developing teeth, even when taken by the mother; permanent yellow-grey-brown discolouration when taken in infancy and childhood.
 - Inactivated by calcium (milk, yogurt, dairy), aluminium, iron, zinc (indigestion remedies), antacids and heartburn medicines.
@@ -84,7 +84,7 @@ Practically all pathogens except fungi and viruses (as printed, although *C. alb
 - IV: thrombosis or thrombophlebitis; may disturb coagulation (calcium chelation), especially with bleeding tendency.
 - FDA added tetracycline to the Adverse Event Reporting System in 2010 over possible Stevens-Johnson syndrome, toxic epidermal necrolysis and erythema multiforme.
 
-**Age limits as printed:** avoid during tooth development up to **8 years** (p166-p167) and avoid in infants and children up to **12 years** (p167-p168)."""),
+**Age limits as printed:** avoid during tooth development up to **8 years** (p166-167) and avoid in infants and children up to **12 years** (p167-168)."""),
             ("Administration and Preparations", """(`OMS Reference` [p167])
 
 - Capsules, half an hour before or 2 hours after food. Oral suspension and dry syrup are banned in India. Not for IM (very painful, poor absorption); slow IV only in severe cases.
@@ -123,11 +123,11 @@ Practically all pathogens except fungi and viruses (as printed, although *C. alb
         "Erythromycin and the Macrolides",
         "10 min read",
         [
-            "Principal macrolide; others are azithromycin and roxithromycin (OMS Reference, p168).",
+            "Principal macrolide; others are azithromycin and roxithromycin (OMS p168).",
             "Generally bacteriostatic protein synthesis inhibitor (p168).",
             "Estolate is linked to cholestatic hepatitis in adults (p168).",
             "Excreted in bile; about a quarter through the kidneys (p168).",
-            "Dangerous interactions: astemizole, terfenadine, theophylline, carbamazepine, warfarin, midazolam, triazolam (p168-p169).",
+            "Dangerous interactions: astemizole, terfenadine, theophylline, carbamazepine, warfarin, midazolam, triazolam (p168-169).",
         ],
         "Before prescribing erythromycin, check the drug chart for antihistamines and warfarin.",
         (
@@ -155,7 +155,7 @@ Practically all pathogens except fungi and viruses (as printed, although *C. alb
 - Allergy rare (rash and skin symptoms); anaphylaxis reported.
 - Nausea, vomiting, diarrhea.
 - Cholestatic hepatitis in adults only, almost always with estolate."""),
-            ("Interactions", """(`OMS Reference` [p168-p169])
+            ("Interactions", """(`OMS Reference` [p168-169])
 
 | Drug | Effect |
 |---|---|
@@ -197,7 +197,7 @@ Practically all pathogens except fungi and viruses (as printed, although *C. alb
         "Sulfonamides, Co-trimoxazole and Quinolones",
         "14 min read",
         [
-            "Sulfonamides (1935) are bacteriostatic, inhibit folate synthesis from PABA and are inactivated by pus (OMS Reference, p169).",
+            "Sulfonamides (1935) are bacteriostatic, inhibit folate synthesis from PABA and are inactivated by pus (OMS p169).",
             "Crystalluria is prevented by fluids and alkaline urine (p169).",
             "Co-trimoxazole: two bacteriostatic drugs make a bactericidal pair (p170).",
             "Sulfadiazine crosses the blood-brain barrier; used to prevent post-traumatic meningitis (p169).",
@@ -278,7 +278,7 @@ Practically all pathogens except fungi and viruses (as printed, although *C. alb
         "Antiviral Drugs",
         "9 min read",
         [
-            "DNA viruses include HSV, VZV, HBV, CMV; RNA viruses include rubella, measles, dengue, HIV (OMS Reference, p170).",
+            "DNA viruses include HSV, VZV, HBV, CMV; RNA viruses include rubella, measles, dengue, HIV (OMS p170).",
             "Acyclovir is a guanosine analogue for HSV and VZV (p171).",
             "Oral dose 200 mg five times a day for 7 days; bioavailability 15 to 30% (p171).",
             "Acyclovir does not reduce postherpetic neuralgia (p171).",
@@ -291,7 +291,7 @@ Practically all pathogens except fungi and viruses (as printed, although *C. alb
             ["Prodrug of acyclovir?", "Which antiviral is used for CMV?", "Adverse effects of IV acyclovir?"],
         ),
         [
-            ("Viruses and Antiviral Classification", """(`OMS Reference` [p170-p171])
+            ("Viruses and Antiviral Classification", """(`OMS Reference` [p170-171])
 
 | Type | Examples |
 |---|---|
@@ -350,7 +350,7 @@ Practically all pathogens except fungi and viruses (as printed, although *C. alb
         "Aminoglycosides and Vancomycin",
         "11 min read",
         [
-            "Bactericidal protein synthesis inhibitors effective against Gram-negatives; given parenterally (OMS Reference, p171).",
+            "Bactericidal protein synthesis inhibitors effective against Gram-negatives; given parenterally (OMS p171).",
             "Toxic to the VIII cranial nerve and kidneys (p171).",
             "Gentamycin adult dose 3 to 7 mg/kg/day in 2 to 3 doses (p171).",
             "Gentamycin is destroyed in solution with ampicillin (p171).",
@@ -371,7 +371,7 @@ Practically all pathogens except fungi and viruses (as printed, although *C. alb
 - Act by inhibiting protein synthesis.
 
 **Extra (not from the source):** vancomycin is usually classed as a glycopeptide acting on the cell wall (the book's Table 8.2 lists it as a cell wall inhibitor)."""),
-            ("Gentamycin", """(`OMS Reference` [p171-p172])
+            ("Gentamycin", """(`OMS Reference` [p171-172])
 
 - Preferably IM for better absorption control and no high serum peaks; IV by infusion.
 - Wide Gram-positive and Gram-negative spectrum including penicillinase resistant staphylococci; with ampicillin covers a wide range.

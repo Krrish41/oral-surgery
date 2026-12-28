@@ -8,7 +8,7 @@ from content.ga_extras import (
 
 
 def _svg_components():
-    body = _title("Components of general anesthesia (OMS Reference p217)")
+    body = _title("Components of general anesthesia (OMS p217)")
     for x, y, head, sub, pal in ((20, 36, "Analgesia", "no pain", _GRN), (440, 36, "Amnesia", "no memory", _BLU),
                                  (20, 180, "Unconsciousness", "and loss of autonomic reflexes", _AMB),
                                  (440, 180, "Muscle relaxation", "skeletal muscle", _RED)):
@@ -20,7 +20,7 @@ def _svg_components():
 
 
 def _svg_depth():
-    body = _title("Dose related continuum of CNS depression (OMS Reference p218)")
+    body = _title("Dose related continuum of CNS depression (OMS p218)")
     body += _line(30, 60, 610, 200)
     body += _t(40, 50, "dose rising", 10, "#475569")
     for x, y, head, sub, pal in ((30, 80, "Light sedation", "conscious, calm, drowsy", _GRN),
@@ -33,7 +33,7 @@ def _svg_depth():
 
 
 def _svg_chair():
-    body = _title("Shortfalls of general anesthesia in a dental chair (OMS Reference p218)")
+    body = _title("Shortfalls of general anesthesia in a dental chair (OMS p218)")
     body += '<circle cx="300" cy="80" r="26" fill="#fde68a" stroke="#b45309" stroke-width="2.5"/>'
     body += '<path d="M290 106 L280 190 L380 196 L390 258" fill="none" stroke="#1e3a8a" stroke-width="16" stroke-linecap="round"/>'
     body += '<path d="M262 100 L262 204 L372 212" fill="none" stroke="#64748b" stroke-width="6"/>'

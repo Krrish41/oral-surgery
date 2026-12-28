@@ -17,10 +17,10 @@ CHAPTERS = [
         "Evaluation of Trigeminal Nerve Injury and Clinical Neurosensory Testing",
         "11 min read",
         [
-            "Recovery within 4 weeks suggests neuropraxia, 1-3 months axonotmesis, none by 12 weeks or longer neurotmesis (OMS Reference, p964).",
+            "Recovery within 4 weeks suggests neuropraxia, 1-3 months axonotmesis, none by 12 weeks or longer neurotmesis (OMS p964).",
             "Four tests: static light touch, brush directional discrimination, two-point discrimination, pin pressure nociception (p964).",
             "Map the area first with a camel hair brush moving from normal skin towards the affected skin (p964).",
-            "Semmes-Weinstein filaments test static light touch (p964-p965).",
+            "Semmes-Weinstein filaments test static light touch (p964-965).",
             "Pin pressure with no response at 100 g means anesthesia (p966).",
         ],
         "If an effective nerve block fails to abolish the pain, the cause is central, sympathetic or psychological, and repairing the nerve will not help.",
@@ -52,14 +52,14 @@ First ascertain the main complaint: loss of sensation, pain, abnormal sensation 
 4. Mark a dot in the centre of each grid to assess localization.
 
 Repeat mapping shows recovery: after bilateral sagittal split ramus osteotomy, total anesthesia at one week was smaller in area at 8 weeks (Fig. 45.5)."""),
-            ("Static Light Touch Detection", """(`OMS Reference` [p964-p966])
+            ("Static Light Touch Detection", """(`OMS Reference` [p964-966])
 
 - **Semmes-Weinstein** filaments: nylon filaments of identical length but variable diameter in plastic handles, each calibrated so a known force is applied.
 - Patient closes the eyes, says "touch" and points to the exact spot.
 - Place the filament vertically, continue descent for 1-1.5 seconds until it bows without its side touching the skin, hold for 1 second, raise over 1-1.5 seconds.
 - Compare with the unaffected side.
 - The figure legend calls them Von Frey monofilaments, beginning with the **1.65** monofilament."""),
-            ("Brush Direction, Two-Point, Pin and Thermal Tests", """(`OMS Reference` [p965-p966])
+            ("Brush Direction, Two-Point, Pin and Thermal Tests", """(`OMS Reference` [p965-966])
 
 | Test | Instrument and method | Normal or cut off |
 |---|---|---|
@@ -96,8 +96,8 @@ Local anesthetic blocks are indicated for painful nerve injuries. Failure to rel
         "Management of Nerve Injuries: Microneurosurgery, Grafts and Nerve Guidance",
         "15 min read",
         [
-            "Indications: observed severance, total anesthesia beyond 3 months, dysesthesia beyond 4 months, severe hypoesthesia without improvement beyond 4 months (OMS Reference, p966).",
-            "Neurorrhaphy with 10-0 non-reactive epineurial sutures, without tension, after infection has subsided (p966-p967).",
+            "Indications: observed severance, total anesthesia beyond 3 months, dysesthesia beyond 4 months, severe hypoesthesia without improvement beyond 4 months (OMS p966).",
+            "Neurorrhaphy with 10-0 non-reactive epineurial sutures, without tension, after infection has subsided (p966-967).",
             "Gaps of 1-1.5 cm can be closed by mobilization in the lingual nerve only (p967).",
             "Donor nerves: great auricular, sural, medial antebrachial cutaneous (p967).",
             "Best results when an anesthetic nerve is operated within 3 months: 75-80% significant return by 4 months (p968).",
@@ -147,7 +147,7 @@ Local anesthetic blocks are indicated for painful nerve injuries. Failure to rel
 | Infraorbital | Intraoral maxillary labio-buccal vestibular approach, or extraoral subciliary or transconjunctival |
 
 Magnification is by surgical loupes and the operating microscope."""),
-            ("Operative Steps", """(`OMS Reference` [p966-p967])
+            ("Operative Steps", """(`OMS Reference` [p966-967])
 
 1. Expose the nerve; remove impinging scar, bone or foreign material (**external decompression**).
 2. Open the epineurium if needed to relieve interfascicular scarring (**internal neurolysis**).
@@ -162,13 +162,13 @@ Magnification is by surgical loupes and the operating microscope."""),
 - Donors: **great auricular** (neck) and **sural** (lower extremity); **medial antebrachial cutaneous** (forearm) also advocated.
 - Planned repositioning of the inferior alveolar or mental nerve prevents injury during implant placement, screw fixation and alloplastic augmentation.
 - **Guided nerve regeneration:** short gaps of **1-3 cm** can be repaired without graft; axonal growth is directed through a tube of alloplastic material (polytetrafluoroethylene, polyglycolic acid, collagen with laminin gel) or autogenous tissue such as vein graft, which prevents ingrowth of scar."""),
-            ("Bioabsorbable Nerve Conduits", """(`OMS Reference` [p967-p968])
+            ("Bioabsorbable Nerve Conduits", """(`OMS Reference` [p967-968])
 
 - Autologous grafts are up to **80%** successful but add trauma to the patient.
 - A bioabsorbable nerve guidance conduit is implanted and both stumps are sutured into it.
 - It gives a physical pathway and a reservoir that holds growth factors guiding the sprouting axons of the proximal stump.
 - Development involves synthesis of new biodegradable polymers, controlled release of drugs from them, and micropatterning polymer surfaces with extracellular matrix proteins or peptides to define cell adhesion, spreading and axonal outgrowth."""),
-            ("Postoperative Care and Prognosis", """(`OMS Reference` [p968-p969])
+            ("Postoperative Care and Prognosis", """(`OMS Reference` [p968-969])
 
 - Prepare the patient mentally for anesthesia in the operated nerve distribution.
 - Standard antibiotic, analgesic, fluid and discharge protocols.

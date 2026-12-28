@@ -8,7 +8,7 @@ from content.ga_extras import (
 
 
 def _svg_mnemonic():
-    body = _title("A to G preanesthetic assessment (OMS Reference p220, Table 11.1)")
+    body = _title("A to G preanesthetic assessment (OMS p220, Table 11.1)")
     rows = [("A", "Affirmative history, airway (oral opening, pharynx)"), ("B", "Blood, blood loss, blood group, breathing"),
             ("C", "Clinical examination, comorbidity"), ("D", "Drugs, previous anesthesia and surgery"),
             ("E", "Evaluate investigations, end point for surgery"), ("F", "Fluid status, food intake time, fasting"),
@@ -22,7 +22,7 @@ def _svg_mnemonic():
 
 
 def _svg_airway():
-    body = _title("Airway assessment points (OMS Reference p221-p222)")
+    body = _title("Airway assessment points (OMS p221-222)")
     body += ('<path d="M250 60 Q330 30 390 70 Q420 100 405 130 L425 150 L402 158 L408 178 L386 182 '
              'L396 196 Q392 220 362 218 L322 212 L318 268 L252 268 L258 200 Q220 150 250 60 Z" fill="#fde68a" stroke="#b45309" stroke-width="2.5"/>')
     body += '<path d="M330 182 Q362 170 386 184" fill="none" stroke="#b91c1c" stroke-width="7"/>'
@@ -36,7 +36,7 @@ def _svg_airway():
 
 
 def _svg_mallampati():
-    body = _title("Mallampati classes (OMS Reference p223)")
+    body = _title("Mallampati classes (OMS p223)")
     for i, (cls, text) in enumerate((("I", "palate, fauces, uvula, pillars"), ("II", "palate, fauces, uvula"),
                                      ("III", "palate, base of uvula"), ("IV", "hard palate only"))):
         cx = 85 + i * 157
@@ -59,7 +59,7 @@ def _svg_mallampati():
 
 
 def _svg_risk():
-    body = _title("Factors placing the patient at greater risk (OMS Reference p224, Table 11.3)")
+    body = _title("Factors placing the patient at greater risk (OMS p224, Table 11.3)")
     body += _b(220, 30, 200, 60, ["Difficult airway", "sleep apnea, obesity, short neck,", "small opening, large tongue"], _RED, 9)
     body += _b(30, 170, 220, 60, ["Aspiration", "nasal or upper GI bleeding, outlet", "obstruction, slow emptying, achalasia"], _AMB, 9)
     body += _b(390, 170, 220, 60, ["Poor sedative tolerance", "tobacco, alcohol, drug abuse,", "psychiatric disease, allergy"], _BLU, 9)
@@ -69,7 +69,7 @@ def _svg_risk():
 
 
 def _svg_asa():
-    body = _title("ASA physical status (OMS Reference p224, Table 11.4)")
+    body = _title("ASA physical status (OMS p224, Table 11.4)")
     for i, (cls, text, pal) in enumerate((("I", "healthy", _GRN), ("II", "mild to moderate disease", _GRN),
                                           ("III", "severe, limiting", _AMB), ("IV", "constant threat to life", _RED),
                                           ("V", "moribund, 24 h", _RED))):
@@ -86,7 +86,7 @@ _add("ga_ch11_objectives_history", _svg_mnemonic(), [
     ("G in preanesthetic mnemonic", "Give physical status grade, get consent"),
     ("Inherited anesthetic disorder", "Malignant hyperthermia"),
 ], "Assessment", [
-    ("History", "Interview and records", "Disease, drugs, allergy, habits", "Include herbal and over the counter drugs (p220-p221)."),
+    ("History", "Interview and records", "Disease, drugs, allergy, habits", "Include herbal and over the counter drugs (p220-221)."),
     ("Social history", "Habits", "Tobacco, alcohol, drug abuse", "Note frequency, quantity and duration (p221)."),
     ("Family history", "Inherited", "Malignant hyperthermia", "High mortality (p221)."),
 ])
@@ -131,7 +131,7 @@ _add("ga_ch11_labs_asa", _svg_asa(), [
 
 GA_COMPARISONS.append({"id": "comp_ga_trismus", "title": "Trismus: infection or trauma versus TMJ ankylosis",
                        "table": [["Mechanism", "Muscle spasm", "Joint immobility"], ["Under anesthesia", "Usually relaxes", "Fixed"]]})
-GA_CHEAT_KEY_POINTS.append("Preanesthetic evaluation: A to G, Mallampati I to IV, thyromental 6.5 cm, ASA I to VI with E (p220-p225).")
+GA_CHEAT_KEY_POINTS.append("Preanesthetic evaluation: A to G, Mallampati I to IV, thyromental 6.5 cm, ASA I to VI with E (p220-225).")
 GA_CHEAT_SECTIONS["ch11"] = {"title": "Ch 11: ASA and Mallampati", "content": """| Class | ASA | Mallampati view |
 |---|---|---|
 | I | Healthy | Palate, fauces, uvula, pillars |

@@ -12,7 +12,7 @@ CHAPTERS = [
         "Combined Surgical Orthodontics: Team, Timing and Treatment Planning",
         "11 min read",
         [
-            "Orthodontist and oral and maxillofacial surgeon are equal partners (OMS Reference, p426).",
+            "Orthodontist and oral and maxillofacial surgeon are equal partners (OMS p426).",
             "Best timing for surgery is after growth potential is over; severe psychosocial problems are the exception (p426).",
             "Goal of diagnosis: a concise problem list and a rational plan of maximum benefit (p426).",
             "Planning runs in four phases, ending with maintenance (p426).",
@@ -24,7 +24,7 @@ CHAPTERS = [
             ["Who are the team members?", "What is Phase IV?", "What data are collected?"],
         ),
         [
-            ("Team Approach and Timing", """(`OMS Reference` [p425-p426])
+            ("Team Approach and Timing", """(`OMS Reference` [p425-426])
 
 - Orthodontist and oral and maxillofacial surgeon are **equal partners**.
 - The treatment targets **adults**, so total treatment time matters and should be minimized.
@@ -93,7 +93,7 @@ CHAPTERS = [
         "Facial Esthetic Analysis: Frontal, Profile, Oral and Model Evaluation",
         "15 min read",
         [
-            "The face is divided into equal thirds: hairline to glabella, glabella to subnasale, subnasale to soft tissue menton (OMS Reference, p427).",
+            "The face is divided into equal thirds: hairline to glabella, glabella to subnasale, subnasale to soft tissue menton (OMS p427).",
             "Intercanthal 32 +/- 3 mm; interpupillary 65 +/- 3 mm (p427).",
             "Upper lip length 22 +/- 2 mm (male), 20 +/- 2 mm (female); incisor show at rest 2.5 +/- 1.5 mm (p427).",
             "Nasolabial angle 100-110 degrees in males and 110-120 in females (p428).",
@@ -106,7 +106,7 @@ CHAPTERS = [
             ["Normal intercanthal distance?", "Normal nasolabial angle?", "Normal upper lip length?"],
         ),
         [
-            ("Position of the Patient", """(`OMS Reference` [p426-p427])
+            ("Position of the Patient", """(`OMS Reference` [p426-427])
 
 The patient sits upright at the eye level of the clinician.
 
@@ -127,7 +127,7 @@ The patient sits upright at the eye level of the clinician.
 - The lower third divides again: subnasale to upper lip stomion **one-third**; lower lip stomion to soft tissue menton **two-thirds**.
 - Normal proportions are equal thirds, in frontal and profile views.
 - Most orthognathic surgery changes the **lower third**, so preoperative measurements are taken in both views."""),
-            ("Frontal View Analysis", """(`OMS Reference` [p427]; Larry Wolford and Fields recommend evaluating 14 anatomic relationships)
+            ("Frontal View Analysis", """(OMS p427; Larry Wolford and Fields recommend evaluating 14 anatomic relationships)
 
 - Forehead, eyes, orbits and nose: symmetry, size, deformity.
 - Intercanthal distance **32 +/- 3 mm**.
@@ -143,7 +143,7 @@ The patient sits upright at the eye level of the clinician.
 - Glabella to subnasale : subnasale to menton = **1:1**, if upper lip length is normal.
 - Upper lip length = one-third of the lower facial third.
 - Lower eyelid level with or slightly above the lowest part of the iris."""),
-            ("Profile Analysis", """(`OMS Reference` [p427-p428])
+            ("Profile Analysis", """(`OMS Reference` [p427-428])
 
 Helps to find vertical and anteroposterior problems. The profile is **straight, convex or concave**.
 
@@ -156,7 +156,7 @@ Helps to find vertical and anteroposterior problems. The profile is **straight, 
 | Chin to throat length | Angle of throat to soft tissue menton | 51 +/- 6 mm | Increased: mandibular prognathism, concave face, acute chin-throat angle |
 
 Other vertical proportions are as in the frontal analysis."""),
-            ("Five Esthetic Masses and Presurgical Data", """(`OMS Reference` [p428], Tables 25.10 and 25.11)
+            ("Five Esthetic Masses and Presurgical Data", """(OMS p428, Tables 25.10 and 25.11)
 
 | Mass | What is evaluated (norm as printed) |
 |---|---|
@@ -213,7 +213,7 @@ Clinical assessment, model evaluation and cephalometric analysis together establ
         "Cephalometric Analysis: Landmarks, Prediction Tracing, PA View and NHP",
         "13 min read",
         [
-            "Lateral cephalometry is a two-dimensional diagnostic aid (OMS Reference, p428).",
+            "Lateral cephalometry is a two-dimensional diagnostic aid (OMS p428).",
             "Film in natural head position, midsagittal plane parallel to the film, lips in repose, teeth in centric (p429).",
             "PA cephalogram mainly assesses facial asymmetry (p430).",
             "NHP cephalogram differs by at least one or two degrees from Frankfort positioning (p433).",
@@ -225,7 +225,7 @@ Clinical assessment, model evaluation and cephalometric analysis together establ
             ["Define soft tissue pogonion.", "Who proved the value of cephalometrics (1964)?", "Use of PA cephalogram?"],
         ),
         [
-            ("Value of Cephalometrics", """(`OMS Reference` [p428-p429]; Salzman, 1964)
+            ("Value of Cephalometrics", """(OMS p428-429; Salzman, 1964)
 
 1. Establishing two-dimensional relationships of craniofacial components.
 2. Classifying skeletal and dental abnormalities with respect to cranial base, skeletal pattern, inter and intra-arch relationships and soft tissue profile.
@@ -257,7 +257,7 @@ Clinical assessment, model evaluation and cephalometric analysis together establ
 - **Lower facial contour plane:** between subnasale and soft tissue pogonion.
 
 The "Use" column is a study aid drawn from the profile analysis."""),
-            ("Prediction Tracing", """(`OMS Reference` [p429-p430])
+            ("Prediction Tracing", """(`OMS Reference` [p429-430])
 
 - **Ricketts (1957)** stressed predicting the facial profile from facial growth and pattern.
 - **Fish and Epker (1980)** predicted the profile after surgical orthodontic correction by moving the maxilla and/or mandible with a single acetate sheet over the original pretreatment tracing.
@@ -316,7 +316,7 @@ Horizontal lines along the zygomatic, occlusal, infraorbital and lower mandibula
         "The Quick Ceph 10 Measurement Analysis: Points, Norms and Meaning",
         "16 min read",
         [
-            "Ten measurements: seven skeletal, one soft tissue, two dental (OMS Reference, p431-p432).",
+            "Ten measurements: seven skeletal, one soft tissue, two dental (OMS p431-432).",
             "Indian norms: SNA 81.5, SNB 79, ANB 2.5, SN/MP 31.3, nasolabial 103 degrees (p431).",
             "Jarabak ratio 65%: lower means clockwise, higher means anticlockwise rotation (p432).",
             "Wit's: 0 mm in females, -1 mm in males; more reliable than SNA and SNB (p432).",
@@ -367,7 +367,7 @@ Horizontal lines along the zygomatic, occlusal, infraorbital and lower mandibula
 | 8 | Nasolabial angle | 103 degrees | 110 degrees |
 | 9 | IMPA and upper incisor to SN | 100, 108 degrees | 95, 104 degrees |
 | 10 | Upper to lower incisor (interincisal) | 122 degrees | 131 degrees |"""),
-            ("Skeletal Interpretation", """(`OMS Reference` [p432], Table 25.14)
+            ("Skeletal Interpretation", """(OMS p432, Table 25.14)
 
 - **SNA (norm 82):** maxilla protrusive or retrusive, and whether in good vertical position.
 - **SNB (norm 80):** less than 80 retrusive mandible; more than 80 protrusive.
@@ -415,9 +415,9 @@ Dental values are brought to normal by orthodontic finishing.
         "Case Evaluation and Final Treatment Plan with the 10 Measurements",
         "10 min read",
         [
-            "Case: 30-year-old Indian man with a protrusive lower jaw and reverse bite (OMS Reference, p433).",
-            "ANB -5 degrees and Wit's -10 mm confirm true mandibular prognathism (p433-p434).",
-            "Plan: presurgical orthodontics, Le Fort I with sagittal split set-back, then postsurgical orthodontics and retention (p434-p435).",
+            "Case: 30-year-old Indian man with a protrusive lower jaw and reverse bite (OMS p433).",
+            "ANB -5 degrees and Wit's -10 mm confirm true mandibular prognathism (p433-434).",
+            "Plan: presurgical orthodontics, Le Fort I with sagittal split set-back, then postsurgical orthodontics and retention (p434-435).",
             "Chin angle 88.5 degrees is normal, so no genioplasty (p434).",
         ],
         "Work down the ten measurements in order and end each with a surgical or orthodontic decision.",
@@ -430,7 +430,7 @@ Dental values are brought to normal by orthodontic finishing.
             ("Presentation", """(`OMS Reference` [p433])
 
 A 30-year-old Indian male complains of a "protrusive lower jaw" and that his teeth and jaws bite in the "reverse way" compared with his family. A lateral cephalogram is taken in natural head position and analysed with Indian norms."""),
-            ("Measurements (Table 25.15)", """(`OMS Reference` [p433-p434])
+            ("Measurements (Table 25.15)", """(`OMS Reference` [p433-434])
 
 | Measurement | Norm | Patient | Interpretation |
 |---|---|---|---|
@@ -453,7 +453,7 @@ A 30-year-old Indian male complains of a "protrusive lower jaw" and that his tee
 | Interincisal | 131 | 123 | Incisor procumbency; correct to avoid relapse |
 
 Posterior lower facial height could be increased and posterior upper height decreased in balance by Le Fort I osteotomy with mandibular push-back and clockwise rotation."""),
-            ("Final Treatment Plan", """(`OMS Reference` [p434-p435])
+            ("Final Treatment Plan", """(`OMS Reference` [p434-435])
 
 1. **Phase I:** presurgical orthodontic correction of upper and lower incisor inclinations to their skeletal bases.
 2. **Phase II:** superior and forward repositioning of the maxilla by **Le Fort I osteotomy** with simultaneous mandibular push-back by **sagittal split osteotomy** and clockwise rotation of the mandible. Maxillary superior repositioning **8 to 10 mm**, anterior **4 mm**; mandibular push-back about **5 mm**.
@@ -485,7 +485,7 @@ Posterior lower facial height could be increased and posterior upper height decr
         "Virtual Surgical Planning and CAD/CAM Splints",
         "9 min read",
         [
-            "VSP is three-dimensional planning using CBCT and computer software (OMS Reference, p435).",
+            "VSP is three-dimensional planning using CBCT and computer software (OMS p435).",
             "Needs a 3D DICOM dataset, virtual models and optional facial photographs, with intraoral scan or electronic models (p435).",
             "Software shows bony interferences in millimetres and condylar rotation (p436).",
             "Stereolithographic splints replace mock surgery and laboratory splint making (p436).",
@@ -503,7 +503,7 @@ Posterior lower facial height could be increased and posterior upper height decr
 - A virtual environment visualizes craniofacial anatomy in 3D; simplified VSP is rapidly replacing traditional planning and model surgery.
 - Software provides **3D DICOM** (Digital Imaging and Communication in Medicine) data of the whole craniofacial complex, animates skeletal and facial changes in real time and outputs a precise surgical guide.
 - **Requirements:** 3D DICOM dataset, virtual models, optional facial photographs, combined with intraoral scan or electronic models for accurate virtual model surgery."""),
-            ("Steps", """(`OMS Reference` [p435-p437])
+            ("Steps", """(`OMS Reference` [p435-437])
 
 1. **Acquiring a 3D digital copy of the patient:** a 3D stereophotogrammetric camera photographs the face; image fusion registers it on the CBCT to give a photorealistic 3D dataset at relatively low radiation dose. CBCT data are exported as DICOM of skeletal and dental structures with textured skin, in natural head position.
 2. **Computer aided 3D planning software:** several are available; **Dolphin Imaging (USA)** is one of the most used. Images are enhanced and segmented, landmarks plotted on 3D skull models, 3D cephalometric analysis done, teeth and vital structures measured; the diagnosis is shared with patient, team and residents.

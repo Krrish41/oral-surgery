@@ -63,7 +63,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "PSA block",
                 "badge": "16 mm, up-in-back",
                 "hemodynamics": "25 G short | 30-60 s | wait 3-5 min",
-                "summary": "Pulps of maxillary third, second and first molars (mesiobuccal root of the first molar inconsistent, 28%); risk of hematoma (p198-p199)."
+                "summary": "Pulps of maxillary third, second and first molars (mesiobuccal root of the first molar inconsistent, 28%); risk of hematoma (p198-199)."
             },
             {
                 "name": "Infraorbital block",
@@ -75,7 +75,7 @@ CLASSIFICATION_PRESETS = {
                 "name": "Greater palatine and nasopalatine",
                 "badge": "0.25-0.5 mL",
                 "hemodynamics": "Palatal | slow deposition | blanching",
-                "summary": "Greater palatine covers the posterior hard palate to the first premolar; nasopalatine covers the anterior hard palate and is the most painful intraoral injection (p201-p202)."
+                "summary": "Greater palatine covers the posterior hard palate to the first premolar; nasopalatine covers the anterior hard palate and is the most painful intraoral injection (p201-202)."
             },
             {
                 "name": "Extraoral maxillary (V2)",
@@ -92,19 +92,19 @@ CLASSIFICATION_PRESETS = {
                 "name": "Conventional IANB",
                 "badge": "Lowest height",
                 "hemodynamics": "Mouth wide open | bone contact | 6-10 mm above molar plane",
-                "summary": "IAN and lingual nerve, long buccal separately; onset 5-10 min (p204-p207)."
+                "summary": "IAN and lingual nerve, long buccal separately; onset 5-10 min (p204-207)."
             },
             {
                 "name": "Gow-Gates",
                 "badge": "Highest, entire V3",
                 "hemodynamics": "Wide open | lateral condylar neck | 25 mm",
-                "summary": "Blocks IAN, lingual, mylohyoid, auriculotemporal and long buccal; onset 5-7 min; useful after failed IANB (p209-p210)."
+                "summary": "Blocks IAN, lingual, mylohyoid, auriculotemporal and long buccal; onset 5-7 min; useful after failed IANB (p209-210)."
             },
             {
                 "name": "Vazirani-Akinosi",
                 "badge": "Closed mouth",
                 "hemodynamics": "Bevel away from ramus | 25-30 mm | no bone contact",
-                "summary": "Useful in trismus and bifid IAN; does not block the long buccal nerve (p210-p211)."
+                "summary": "Useful in trismus and bifid IAN; does not block the long buccal nerve (p210-211)."
             }
         ]
     }
@@ -239,7 +239,7 @@ SPOTTER_HOTSPOTS = [
         "title": "Pink to Brown Cartridge",
         "clue": "A cartridge of local anesthetic with vasoconstrictor whose solution has turned pink to brown.",
         "diagnosis": "Oxidized epinephrine.",
-        "viva_pearl": "Discard immediately; sodium metabisulfite and the 1-2 mm nitrogen bubble are there to prevent oxidation (p186-p187, p192)."
+        "viva_pearl": "Discard immediately; sodium metabisulfite and the 1-2 mm nitrogen bubble are there to prevent oxidation (p186-187, p192)."
     },
     {
         "id": "spot_la_psa_hematoma",
@@ -253,7 +253,7 @@ SPOTTER_HOTSPOTS = [
         "title": "Vazirani-Akinosi Bevel Orientation",
         "clue": "Closed-mouth block, needle to 25-30 mm along the maxillary mucogingival junction.",
         "diagnosis": "Bevel faces away from the ramus, toward the midline.",
-        "viva_pearl": "No bone contact; spares the long buccal nerve; useful in trismus (p210-p211)."
+        "viva_pearl": "No bone contact; spares the long buccal nerve; useful in trismus (p210-211)."
     },
     {
         "id": "spot_la_cutaneous_coli",

@@ -22,7 +22,7 @@ CHAPTERS = [
         "Management of Sialolithiasis: Transoral Sialolithotomy, Lithotripsy and Sialoendoscopy",
         "14 min read",
         [
-            "Treatment depends on the number, size and location of the stone (OMS Reference, p766).",
+            "Treatment depends on the number, size and location of the stone (OMS p766).",
             "A small peripheral stone no further than 2 cm from the opening can be milked out with lacrimal probes or dilators (p766).",
             "Larger anterior stones: sialolithectomy through an intraoral ductotomy under LA; posterior stones under GA (p767).",
             "Multiple, very posterior or failed transoral cases need gland removal by an extraoral approach under GA (p767).",
@@ -57,7 +57,7 @@ CHAPTERS = [
 3. Secure the cannula to the adjoining mucosa with a suture and keep it for **2-4 weeks**.
 
 This keeps the anatomical continuity, prevents stenosis and restores function of the whole gland."""),
-            ("Transoral Sialolithotomy of the Submandibular Duct", """(`OMS Reference` [p767-p768])
+            ("Transoral Sialolithotomy of the Submandibular Duct", """(`OMS Reference` [p767-768])
 
 The best procedure to remove submandibular duct stones surgically; it can be done under **local anaesthesia**.
 
@@ -92,7 +92,7 @@ The best procedure to remove submandibular duct stones surgically; it can be don
 - Highly flexible **semirigid** cannula with a **nitinol** sheath; usually **80 mm long**, **1.1 mm** outer diameter. Semirigidity allows both visualisation and navigation.
 - **Katz (1991)** introduced a **0.8 mm** flexible endoscope for salivary pathology.
 - Under **LA** in the dental office or under **GA** in the operating room, depending on the obstruction."""),
-            ("Sialoendoscopy: Procedure", """(`OMS Reference` [p788-p789])
+            ("Sialoendoscopy: Procedure", """(`OMS Reference` [p788-789])
 
 1. Introduce the endoscope into the duct orifice after dilatation or through a small incision.
 2. Dilate the duct and its branches with **saline**.
@@ -131,7 +131,7 @@ The best procedure to remove submandibular duct stones surgically; it can be don
         "Sialadenitis: Mumps, Acute Bacterial and Chronic Bacterial Infection",
         "14 min read",
         [
-            "Sialadenitis is inflammation of the salivary glands, from retrograde contamination and stasis (OMS Reference, p768).",
+            "Sialadenitis is inflammation of the salivary glands, from retrograde contamination and stasis (OMS p768).",
             "Mumps: paramyxovirus, droplet spread, 75% bilateral parotid, incubation 2-3 weeks (p769).",
             "Mumps does not suppurate; serum amylase rises; complications include orchitis in 20% of young men (p769).",
             "Acute bacterial: Staphylococcus aureus and streptococci; unilateral tense tender gland with pus at Stensen's duct (p770).",
@@ -144,7 +144,7 @@ The best procedure to remove submandibular duct stones surgically; it can be don
             ["Causative virus of mumps?", "Why is sialography avoided in acute infection?", "Age of mumps vaccination?"],
         ),
         [
-            ("Definition and Pathogenesis", """(`OMS Reference` [p768-p769])
+            ("Definition and Pathogenesis", """(`OMS Reference` [p768-769])
 
 > **Sialadenitis:** "Inflammation of the salivary glands is known as sialadenitis."
 
@@ -189,7 +189,7 @@ Secondary infection leads to bacterial sialadenitis.
 **Management:** self-limiting; antipyretics; antibiotics to prevent secondary infection.
 
 **Prevention:** live attenuated vaccine (available **1967**), usually combined with measles and rubella, a single **subcutaneous** dose after **1 year** of age; booster at **4-6 years**."""),
-            ("Acute Bacterial Sialadenitis", """(`OMS Reference` [p769-p770])
+            ("Acute Bacterial Sialadenitis", """(`OMS Reference` [p769-770])
 
 - Bacterial sialadenitis affects the **parotid** more commonly; the submandibular rarely.
 - **Organisms:** Staphylococcus aureus, Streptococcus pyogenes, Streptococcus viridans, Pneumococcus, Actinomycetes.
@@ -251,10 +251,10 @@ Secondary infection leads to bacterial sialadenitis.
         "Mucocele and Ranula: Salivary Gland Cysts",
         "12 min read",
         [
-            "Salivary gland cysts are called mucoceles (muco: mucous; coele: cavity) (OMS Reference, p771).",
+            "Salivary gland cysts are called mucoceles (muco: mucous; coele: cavity) (OMS p771).",
             "Extravasation type (common): trauma lacerates a duct; wall of granulation tissue, no epithelial lining (p771).",
-            "Retention type: duct obstruction dilates the duct; may show ductal epithelium (p771-p772).",
-            "Ranula is a floor of mouth mucocele resembling the belly of a frog; plunging ranula herniates through mylohyoid (p774-p775).",
+            "Retention type: duct obstruction dilates the duct; may show ductal epithelium (p771-772).",
+            "Ranula is a floor of mouth mucocele resembling the belly of a frog; plunging ranula herniates through mylohyoid (p774-775).",
             "Remove the associated gland acini to reduce recurrence (p774).",
         ],
         "A firm well-demarcated lump of the upper lip is more likely a salivary neoplasm than a mucocele.",
@@ -269,7 +269,7 @@ Secondary infection leads to bacterial sialadenitis.
 > **Mucocele:** "This is a swelling due to the accumulation of saliva, as a result of obstruction or trauma to the salivary gland ducts."
 
 Two types, differing in pathogenesis: (1) **extravasation** type (the common one) and (2) **retention** type."""),
-            ("Pathogenesis", """(`OMS Reference` [p771-p772])
+            ("Pathogenesis", """(`OMS Reference` [p771-772])
 
 **Mucous extravasation cyst**
 
@@ -284,7 +284,7 @@ Two types, differing in pathogenesis: (1) **extravasation** type (the common one
 1. Obstruction of the duct, commonly by a sialolith, periductal scar or impinging tumour.
 2. Saliva accumulates and dilates the duct into a cyst-like lesion.
 3. **Ductal epithelium** may be present histologically."""),
-            ("Clinical Features", """(`OMS Reference` [p772-p773])
+            ("Clinical Features", """(`OMS Reference` [p772-773])
 
 - Painless swelling, may be recurrent; some patients notice an increase at meal time.
 - **Extravasation type:** lower lip and tongue (common sites of trauma); 2nd decade and children.
@@ -302,7 +302,7 @@ Two types, differing in pathogenesis: (1) **extravasation** type (the common one
 **Differential diagnosis:** salivary gland neoplasms, vascular malformation, neurofibroma, lipoma.
 
 **Treatment:** surgical excision. Recurrence is common; it is minimised by removing the **associated salivary gland acini** as well."""),
-            ("Ranula", """(`OMS Reference` [p774-p775])
+            ("Ranula", """(`OMS Reference` [p774-775])
 
 - A special mucocele of the **floor of the mouth**; the translucent bluish dome looks like the underbelly of a frog (**rana**).
 - Formed by **trauma to the submandibular or sublingual ducts**.
@@ -349,9 +349,9 @@ Two types, differing in pathogenesis: (1) **extravasation** type (the common one
         "Salivary Gland Tumors: Distribution, Pleomorphic Adenoma and Warthin's Tumor",
         "14 min read",
         [
-            "75% of salivary tumours are parotid and 80% of those are benign; 10% are sublingual or minor, of which 60-70% are malignant (OMS Reference, p775).",
+            "75% of salivary tumours are parotid and 80% of those are benign; 10% are sublingual or minor, of which 60-70% are malignant (OMS p775).",
             "Pleomorphic adenoma: over 50% of all salivary tumours and 90% of benign ones; 90% parotid (p775).",
-            "4th to 6th decades, females; painless, firm, encapsulated, mobile, does not ulcerate or paralyse (p775-p776).",
+            "4th to 6th decades, females; painless, firm, encapsulated, mobile, does not ulcerate or paralyse (p775-776).",
             "Excise with adequate margins, spare the facial nerve, do not spill; radioresistant (p776).",
             "Warthin's tumour: parotid, males in the 5th decade, linked to smoking (p776).",
         ],
@@ -377,7 +377,7 @@ Two types, differing in pathogenesis: (1) **extravasation** type (the common one
 - Major and minor glands; **90% parotid, 7% submandibular, 3% others**.
 - Histogenesis and management have been much debated. Most workers believe it arises from the **myoepithelial cell**.
 - Both epithelial and connective tissue elements are seen, giving the name **mixed tumour**."""),
-            ("Pleomorphic Adenoma: Clinical Features", """(`OMS Reference` [p775-p776])
+            ("Pleomorphic Adenoma: Clinical Features", """(`OMS Reference` [p775-776])
 
 - Parotid most commonly, then minor glands of palate and lip; less often submandibular.
 - **4th to 6th decades**, commoner in **females**.
@@ -437,7 +437,7 @@ Two types, differing in pathogenesis: (1) **extravasation** type (the common one
         "Malignant Salivary Tumors and Necrotizing Sialometaplasia",
         "13 min read",
         [
-            "Malignant tumours occur at 50-60 years, 10 years later than benign ones (OMS Reference, p776).",
+            "Malignant tumours occur at 50-60 years, 10 years later than benign ones (OMS p776).",
             "Mucoepidermoid carcinoma: low, intermediate and high grade; equal sex ratio; commonest in children (p776).",
             "Adenoid cystic carcinoma (cylindroma): perineural invasion; radical excision; radioresistant (p778).",
             "Necrotizing sialometaplasia: ischaemic inflammatory lesion of minor glands that mimics cancer (p778).",
@@ -455,7 +455,7 @@ Two types, differing in pathogenesis: (1) **extravasation** type (the common one
 - Common ones: **mucoepidermoid carcinoma, adenoid cystic carcinoma, malignant mixed tumour, acinic cell carcinoma**.
 - Major and minor glands; usually **50-60 years**, about 10 years older than for benign tumours.
 - Some occur younger, most often mucoepidermoid carcinoma, which can affect children."""),
-            ("Mucoepidermoid Carcinoma", """(`OMS Reference` [p776-p778])
+            ("Mucoepidermoid Carcinoma", """(`OMS Reference` [p776-778])
 
 - Famous for **varied biological behaviour**. Graded **low, intermediate and high**.
 - Low grade behaves almost like a benign tumour with very good prognosis; high grade is very aggressive.
@@ -479,7 +479,7 @@ Two types, differing in pathogenesis: (1) **extravasation** type (the common one
             ("Other Malignant Tumours", """(`OMS Reference` [p778])
 
 Basal cell carcinoma, papillary cystadenocarcinoma, serous cell adenocarcinoma, malignant oncocytoma and others. Biologically aggressive: treat **radically, followed by irradiation**."""),
-            ("Necrotizing Sialometaplasia: Nature and Features", """(`OMS Reference` [p778-p779])
+            ("Necrotizing Sialometaplasia: Nature and Features", """(`OMS Reference` [p778-779])
 
 - Inflammatory lesion of **unknown etiology** affecting **minor** salivary glands.
 - **Pathogenesis:** trauma causing ischaemia, acinar necrosis and squamous metaplasia of ductal epithelium.
@@ -521,7 +521,7 @@ Basal cell carcinoma, papillary cystadenocarcinoma, serous cell adenocarcinoma, 
         "Sialadenosis and Sjogren's Syndrome",
         "12 min read",
         [
-            "Sialadenosis: non-inflammatory, non-neoplastic, painless, usually bilateral parotid swelling, commoner in women (OMS Reference, p779).",
+            "Sialadenosis: non-inflammatory, non-neoplastic, painless, usually bilateral parotid swelling, commoner in women (OMS p779).",
             "Sjogren's: primary is dry eyes and dry mouth; secondary adds rheumatoid arthritis, SLE or polyarteritis nodosa (p779).",
             "Women over 40; female to male 10:1 (p780).",
             "Schirmer test: normal wets 15 mm in 5 minutes; Sjogren's under 5 mm (p781).",
@@ -550,7 +550,7 @@ Painless, usually **bilateral**, commoner in **women**, commonly the **parotid**
 - Anorexia nervosa.
 - Malnutrition.
 - HIV-associated salivary gland disorders."""),
-            ("Sjogren's Syndrome: Definition and Etiology", """(`OMS Reference` [p779-p780])
+            ("Sjogren's Syndrome: Definition and Etiology", """(`OMS Reference` [p779-780])
 
 - Originally described as a **triad: dry eyes, xerostomia and rheumatoid arthritis**.
 - **Primary:** dry eyes and xerostomia only.
@@ -563,7 +563,7 @@ Painless, usually **bilateral**, commoner in **women**, commonly the **parotid**
 - Nasal, bronchial, vaginal and other glands may also be hyposecretory.
 - **Rheumatoid arthritis** most often accompanies secondary disease.
 - **Primary** disease shows parotid enlargement, purpura and lymphadenopathy."""),
-            ("Laboratory Findings", """(`OMS Reference` [p780-p781])
+            ("Laboratory Findings", """(`OMS Reference` [p780-781])
 
 - Over **75%** have polyclonal hyperglobulinaemia; many develop cryoglobulins.
 - Organ and tissue specific antibodies: **antisalivary duct antibodies, rheumatoid factor, antinuclear antibodies**.
@@ -577,7 +577,7 @@ Painless, usually **bilateral**, commoner in **women**, commonly the **parotid**
 | **Tear break-up time (BUT)** | Slit lamp: interval between a complete blink and appearance of a dry spot on the cornea |
 
 **If two of the three tests are abnormal, the patient has dry eyes.**"""),
-            ("Salivary Tests and Sialography", """(`OMS Reference` [p781-p782])
+            ("Salivary Tests and Sialography", """(`OMS Reference` [p781-782])
 
 - Parotid flow rate, biopsy and salivary scintigraphy measure gland function.
 - **Sialochemistry:** raised IgA, K, Na.

@@ -23,9 +23,9 @@ CHAPTERS = [
         "category": "Orofacial Infections",
         "reading_time": "13 min read",
         "key_points": [
-            "Management of acute extensive infection: immediate hospitalization, aggressive medical treatment (supportive plus antibiotic) and aggressive surgical intervention including intubation and tracheostomy; surgical management is extraction of the offending tooth, incision and drainage, or both (OMS Reference, p863).",
+            "Management of acute extensive infection: immediate hospitalization, aggressive medical treatment (supportive plus antibiotic) and aggressive surgical intervention including intubation and tracheostomy; surgical management is extraction of the offending tooth, incision and drainage, or both (OMS p863).",
             "Incision and drainage removes toxic pus, decompresses edematous tissue, improves perfusion with antibiotic and defensive elements and increases oxygenation (p856).",
-            "Hilton's method: topical anesthesia with ethyl chloride spray, stab incision at the point of maximum fluctuation in the most dependent area along skin creases, sinus forceps pushed through deep fascia and opened parallel to vital structures, drain left at least 24 hours (p856-p857).",
+            "Hilton's method: topical anesthesia with ethyl chloride spray, stab incision at the point of maximum fluctuation in the most dependent area along skin creases, sinus forceps pushed through deep fascia and opened parallel to vital structures, drain left at least 24 hours (p856-857).",
             "Hospital admission criteria: fever over 101 degrees F, dehydration, impending airway compromise, threat to vital structures, deep cervical or masticator space infection, need for general anesthesia, need for inpatient control of systemic disease (p864).",
             "Trismus with an interincisal opening below 30 mm is associated with a significantly increased likelihood of difficult intubation; O2 saturation below 96% on room air in a patient without pulmonary disease signals a compromised airway (p864).",
             "Fever raises minimum daily fluid requirement by 300 mL per degree per day and caloric requirement by 5-8% per degree per day; IV infusion of 100 mL per hour is maintained (p866).",
@@ -83,7 +83,7 @@ The management of acute odontogenic or orofacial infection comprises:
             },
             {
                 "title": "4. Anesthetic Implications and Securing the Airway",
-                "content": """(`OMS Reference` [p864-p865])
+                "content": """(`OMS Reference` [p864-865])
 
 - **Trismus with interincisal opening below 30 mm** is associated with a **significant increase in the likelihood of difficult intubation** (Frerk 1991); use this when communicating with the anesthesiologist. Trismus due to infection **may relax under general anesthesia** (Loughman and Allen 1985). A **ratchet-type mouth prop** is very useful to open the mouth during intubation.
 - **Pulse oximeter:** in a patient with no pulmonary disease, an **O2 saturation below 96% on room air, which declines over time and rises again with oxygen,** indicates a compromised airway requiring immediate attention.
@@ -98,7 +98,7 @@ The management of acute odontogenic or orofacial infection comprises:
             },
             {
                 "title": "5. Surgical Drainage: Rationale, Incision Guidelines and CT-Guided Drainage",
-                "content": """(`OMS Reference` [p865-p866])
+                "content": """(`OMS Reference` [p865-866])
 
 Some authors advocate **drainage of all spaces involved by cellulitis or abscess of odontogenic origin as soon as possible after diagnosis.** The rationale for this more aggressive approach (final resolution needs further investigation):
 
@@ -121,11 +121,11 @@ Some authors advocate **drainage of all spaces involved by cellulitis or abscess
 
 **CT-guided percutaneous drainage:** a **CT-guided catheter** drains a **well localized abscess,** indicated for **deep neck abscesses.** It is introduced percutaneously into the abscess cavity. **Advantage:** precise location of the cavity **without extensive dissection, minimizing scarring;** performed in a radiology department. After drainage a specimen is taken for **Gram staining and culture,** and the catheter may be **left in situ as a drain.**
 
-**Extraction of a tooth in the presence of an acute abscess** `[p865-p866]`: a **controversial** subject. One school fears **potential spread of infection by manipulation** during extraction. The other holds that **early extraction leads to early resolution** by eliminating the source and **providing a portal of drainage.** Studies suggest that **immediate extraction does not cause dissemination and may give fewer postoperative complications than later extraction,** but they are not conclusive. It is worthwhile to give **antibiotics before extraction** of the offending tooth in the acute stage."""
+**Extraction of a tooth in the presence of an acute abscess** `[p865-866]`: a **controversial** subject. One school fears **potential spread of infection by manipulation** during extraction. The other holds that **early extraction leads to early resolution** by eliminating the source and **providing a portal of drainage.** Studies suggest that **immediate extraction does not cause dissemination and may give fewer postoperative complications than later extraction,** but they are not conclusive. It is worthwhile to give **antibiotics before extraction** of the offending tooth in the acute stage."""
             },
             {
                 "title": "6. Incision and Drainage of an Abscess: Aims, Technique and Hilton's Method",
-                "content": """(`OMS Reference` [p856-p857]; Figs 42.4A and B)
+                "content": """(OMS p856-857; Figs 42.4A and B)
 
 **Incision and drainage helps** to: (i) **get rid of toxic purulent material,** (ii) **decompress the edematous tissues,** (iii) **allow better perfusion of blood containing antibiotic and defensive elements,** (iv) **increase oxygenation of the infected area.**
 
@@ -133,7 +133,7 @@ The abscess is drained surgically **and dental treatment is instituted simultane
 
 > **Hilton's method:** "The method of opening an abscess ensures that no blood vessel or nerve in the vicinity is damaged and is called Hilton's method." (`OMS Reference` [p856])
 
-**Steps of Hilton's method** `[p856-p857]`
+**Steps of Hilton's method** `[p856-857]`
 
 1. **Topical anesthesia** with **ethyl chloride spray.**
 2. **Stab incision** over the **point of maximum fluctuation** in the **most dependent area along the skin creases,** through skin and subcutaneous tissue.
@@ -214,7 +214,7 @@ The abscess is drained surgically **and dental treatment is instituted simultane
                     ["Early", "Maintenance of airway, patency and extubation; local and systemic signs of recovery"],
                     ["Late", "Effectiveness of antibiotic therapy; wound care with frequent irrigation, dressing change and drain removal"],
                     ["No improvement at 48-72 hours", "Effectiveness of drainage; antibiotic therapy; search for an undetected source"],
-                    ["Source", "OMS Reference [p866]"]
+                    ["Source", "OMS p866"]
                 ]
             },
             {
@@ -224,7 +224,7 @@ The abscess is drained surgically **and dental treatment is instituted simultane
                     ["Reduces sudden discharge of pus into the airway", "Discomfort to the patient"],
                     ["Redirects pus intraorally or extraorally for suction", "Bleeding from the site of puncture"],
                     ["Allows immediate culture specimen", ""],
-                    ["Source: OMS Reference [p865]", ""]
+                    ["Source: OMS p865", ""]
                 ]
             }
         ],
@@ -233,7 +233,7 @@ The abscess is drained surgically **and dental treatment is instituted simultane
             "What are the general principles of therapy of acute extensive orofacial infection? (Answer: Immediate hospitalization, aggressive medical treatment with antibiotics and supportive care, aggressive surgical intervention including intubation and tracheostomy; surgery is extraction, incision and drainage or both. [p863])",
             "List the components of supportive therapy. (Answer: Antibiotics, IV hydration, high protein nutrition (Ryle's tube), analgesic, bed rest, moist heat and mouth rinses, opening the tooth for drainage. [p864])",
             "What are the aims of incision and drainage? (Answer: Remove toxic pus, decompress edematous tissue, allow better perfusion of antibiotic and defensive elements, increase oxygenation. [p856])",
-            "Describe Hilton's method. (Answer: Ethyl chloride topical anesthesia; stab incision at maximum fluctuation in a dependent skin crease; sinus forceps deepen; closed forceps through deep fascia then opened parallel to vital structures; explore loculi; drain secured; dressing without pressure. [p856-p857])",
+            "Describe Hilton's method. (Answer: Ethyl chloride topical anesthesia; stab incision at maximum fluctuation in a dependent skin crease; sinus forceps deepen; closed forceps through deep fascia then opened parallel to vital structures; explore loculi; drain secured; dressing without pressure. [p856-857])",
             "What is the purpose of a drain and when is it removed? (Answer: Keeps the wound patent for discharge and allows irrigation; removed when drainage nearly ceases, usually 2 to 7 days in infected wounds. [p857])",
             "Give the criteria for hospital admission. (Answer: Fever over 101 degrees F, dehydration, impending airway compromise, threat to vital structures, deep cervical or masticator space infection, need for general anesthesia, need for inpatient control of systemic disease. [p864])",
             "Which immune-compromising conditions should be recognized? (Answer: Diabetes mellitus, steroid therapy in the past 2 years, cancer chemotherapy in the past year, renal dialysis, HIV, primary immunodeficiencies. [p864])",
@@ -241,7 +241,7 @@ The abscess is drained surgically **and dental treatment is instituted simultane
             "What is the significance of trismus for the anesthetist? (Answer: Interincisal opening below 30 mm raises the likelihood of difficult intubation; trismus may relax under general anesthesia; a ratchet mouth prop helps. [p864])",
             "Describe needle decompression. (Answer: Aspiration or puncture of the abscess before intubation, especially pterygomandibular, peritonsillar or lateral pharyngeal; reduces sudden discharge of pus, allows culture; discomfort and bleeding are disadvantages. [p865])",
             "State the guidelines for placing incisions in infected cases. (Answer: Dependent area, parallel to skin creases, esthetically acceptable, supported by healthy dermis, not through the thin shiny skin over the abscess; intraorally avoid frena and run parallel to mental nerve fibers; remove the cause. [p865])",
-            "What is the argument about extraction in the presence of an acute abscess? (Answer: One school fears spread; the other holds early extraction removes the source and gives drainage; studies suggest immediate extraction does not disseminate infection; antibiotics before extraction are worthwhile. [p865-p866])",
+            "What is the argument about extraction in the presence of an acute abscess? (Answer: One school fears spread; the other holds early extraction removes the source and gives drainage; studies suggest immediate extraction does not disseminate infection; antibiotics before extraction are worthwhile. [p865-866])",
             "What is the fluid and caloric requirement in fever? (Answer: Fluid up by 300 mL per degree per day, calories up by 5-8% per degree; IV infusion of 100 mL per hour with hypotonic solutions. [p866])",
             "What are the criteria for changing antibiotics postoperatively? (Answer: Allergy or toxicity; deterioration after 48 hours despite repeat surgery or adequate drainage on CT; resistant organisms on culture or Gram stain; necrotizing fasciitis. [p866])",
             "When is the patient discharged? (Answer: Afebrile for 24 hours or more, taking an adequate liquid diet, drains removed; gentle physiotherapy for trismus. [p866])"
@@ -255,9 +255,9 @@ The abscess is drained surgically **and dental treatment is instituted simultane
         "category": "Orofacial Infections",
         "reading_time": "9 min read",
         "key_points": [
-            "Shapiro defined fascial spaces as potential spaces between layers of fascia, normally filled with loose connective tissue and structures; the word space is a misnomer, since none is a real space until pus forms (OMS Reference, p867).",
+            "Shapiro defined fascial spaces as potential spaces between layers of fascia, normally filled with loose connective tissue and structures; the word space is a misnomer, since none is a real space until pus forms (OMS p867).",
             "Cervical fascia: superficial fascia; deep fascia with a superficial (anterior) layer, pretracheal (middle) layer and prevertebral (posterior) layer (p867).",
-            "Grodinsky and Holyoke (1938): Space 1 superficial and deep to platysma; Space 2 behind the anterior layer of deep cervical fascia; Space 3 pretracheal (mediastinitis); Space 3A viscera-vascular (Lincoln's Highway); Space 4 danger space (p867-p868).",
+            "Grodinsky and Holyoke (1938): Space 1 superficial and deep to platysma; Space 2 behind the anterior layer of deep cervical fascia; Space 3 pretracheal (mediastinitis); Space 3A viscera-vascular (Lincoln's Highway); Space 4 danger space (p867-868).",
             "The danger space lies between the alar and prevertebral fascia and extends from the base of the skull to the posterior mediastinum, as far as the diaphragm (p868).",
             "Classification by mode of involvement: primary (maxillary and mandibular) spaces by direct involvement and secondary spaces by indirect involvement; and by clinical significance: face, suprahyoid, infrahyoid and spaces of the total neck (p869)."
         ],
@@ -281,7 +281,7 @@ The abscess is drained surgically **and dental treatment is instituted simultane
             },
             {
                 "title": "2. Potential Spaces and the Cervical Fascia",
-                "content": """(`OMS Reference` [p866-p867]; Fig. 42.9)
+                "content": """(OMS p866-867; Fig. 42.9)
 
 Odontogenic infections can often be managed by **tooth extraction, endodontic therapy and surgical treatment including drainage with adequate antibiotic coverage,** but they may spread through the fascial planes of the head and neck to compromise vital structures or involve distant structures: reports exist of **intracranial, orbital and mediastinal** involvement. The **more commonly involved region is the airway,** at presentation or secondary to **postsurgical edema.** New antibiotics and diagnostic techniques have reduced morbidity and mortality dramatically; in an acute life-threatening condition, adhere to sound surgical principles and protocols.
 
@@ -298,7 +298,7 @@ Odontogenic infections can often be managed by **tooth extraction, endodontic th
             },
             {
                 "title": "3. Grodinsky and Holyoke (1938): Potential Spaces of the Neck",
-                "content": """(`OMS Reference` [p867-p868]; Figs 42.10 and 42.11)
+                "content": """(OMS p867-868; Figs 42.10 and 42.11)
 
 | Space | Description |
 |---|---|
@@ -308,7 +308,7 @@ Odontogenic infections can often be managed by **tooth extraction, endodontic th
 | **Space 3A: viscera-vascular space** ("**Lincoln's Highway**", coined by Mosher) | The **carotid sheath** from the jugular foramen and carotid canal at the base of the skull to the pericardium or middle mediastinum. Infection is usually associated with **internal jugular vein thrombophlebitis or carotid artery erosion** |
 | **Space 4: danger space** | A potential space **between the alar and prevertebral fascia,** from the **base of the skull to the posterior mediastinum, as far as the diaphragm.** Oropharyngeal infection enters the posterior mediastinum via the **retropharyngeal space to the danger space,** continuous with the posterior mediastinum. Spread from the retropharyngeal space occurs mostly at the **fusion of the alar and visceral fascia between C6 and T4 by rupturing through the alar fascia** |
 
-**Space of Burns: suprasternal space** (Fig. 42.9) `[p868-p869]`: the **superficial fascia splits below the level of the hyoid bone** to form two spaces:
+**Space of Burns: suprasternal space** (Fig. 42.9) `[p868-869]`: the **superficial fascia splits below the level of the hyoid bone** to form two spaces:
 
 1. The lower part of the roof of the **posterior triangle:** the fascia splits into two layers, both attached to the **clavicle.**
 2. The lower part of the roof of the **anterior triangle:** the fascia splits to form the **suprasternal space or space of "Burns".** The layers are attached one to the **anterior,** the other to the **posterior border of the manubrium sterni.**
@@ -345,7 +345,7 @@ Between these layers: the **sternal head of the sternocleidomastoid muscle, the 
                 "title": "High-Yield Viva Pearls: Examiner Q&A",
                 "content": """* **Who defined fascial spaces?** Shapiro: potential spaces between layers of fascia `[p867]`.
 * **Layers of deep cervical fascia?** Superficial (anterior), pretracheal (middle), prevertebral (posterior) `[p867]`.
-* **Space 3 infection leads to?** Mediastinitis, empyema and pericardial effusion `[p867-p868]`.
+* **Space 3 infection leads to?** Mediastinitis, empyema and pericardial effusion `[p867-868]`.
 * **Lincoln's Highway?** The viscera-vascular space: carotid sheath, with internal jugular thrombophlebitis or carotid erosion `[p868]`.
 * **Danger space limits?** Between alar and prevertebral fascia, skull base to diaphragm `[p868]`.
 * **Level of spread from retropharyngeal to danger space?** C6 to T4 `[p868]`.
@@ -356,7 +356,7 @@ Between these layers: the **sternal head of the sternocleidomastoid muscle, the 
                 "content": """* **Grodinsky and Holyoke year?** *1938* `[p867]`.
 * **Space 1?** *Superficial and deep to the platysma* `[p867]`.
 * **Space 2?** *Behind the anterior layer of deep cervical fascia* `[p867]`.
-* **Space 3?** *Pretracheal; fuses with pericardium and parietal pleura* `[p867-p868]`.
+* **Space 3?** *Pretracheal; fuses with pericardium and parietal pleura* `[p867-868]`.
 * **Who coined Lincoln's Highway?** *Mosher* `[p868]`.
 * **Space of Burns contents?** *Sternal head of sternocleidomastoid, anterior jugular vein communication, lymph glands, interclavicular ligament* `[p869]`.
 * **Primary maxillary spaces?** *Canine, buccal, infratemporal* `[p869]`.
@@ -378,7 +378,7 @@ Between these layers: the **sternal head of the sternocleidomastoid muscle, the 
                     ["Primary maxillary (direct)", "Canine, buccal, infratemporal"],
                     ["Primary mandibular (direct)", "Submental, buccal, submandibular, sublingual"],
                     ["Secondary (indirect)", "Masseteric, pterygomandibular, superficial and deep temporal, lateral pharyngeal, retropharyngeal, prevertebral, parotid"],
-                    ["Source", "OMS Reference [p869]"]
+                    ["Source", "OMS p869"]
                 ]
             }
         ],
@@ -387,11 +387,11 @@ Between these layers: the **sternal head of the sternocleidomastoid muscle, the 
             "How did Shapiro define fascial spaces? (Answer: Potential spaces between layers of fascia, normally filled with loose connective tissue and structures; the word space is a misnomer. [p867])",
             "Describe the organization of the cervical fascia. (Answer: Superficial fascia and deep fascia, with superficial (anterior), pretracheal (middle) and prevertebral (posterior) layers. [p867])",
             "How does an abscess cavity form in a fascial space? (Answer: Pus destroys loose connective tissue and separates the anatomical boundaries as its volume increases, giving a cavity bounded by muscle, tissue and bone. [p867])",
-            "Name the potential spaces of Grodinsky and Holyoke. (Answer: Space 1 around platysma; Space 2 behind the anterior layer of deep cervical fascia; Space 3 pretracheal; Space 3A viscera-vascular; Space 4 danger space. [p867-p868])",
-            "Why does pretracheal space infection lead to mediastinitis with empyema? (Answer: The fascia fuses with the pericardium and parietal pleura. [p867-p868])",
+            "Name the potential spaces of Grodinsky and Holyoke. (Answer: Space 1 around platysma; Space 2 behind the anterior layer of deep cervical fascia; Space 3 pretracheal; Space 3A viscera-vascular; Space 4 danger space. [p867-868])",
+            "Why does pretracheal space infection lead to mediastinitis with empyema? (Answer: The fascia fuses with the pericardium and parietal pleura. [p867-868])",
             "What is the viscera-vascular space? (Answer: Lincoln's Highway: the carotid sheath from the jugular foramen and carotid canal to the pericardium; internal jugular thrombophlebitis or carotid erosion. [p868])",
             "Describe the danger space. (Answer: Between alar and prevertebral fascia, from the base of the skull to the posterior mediastinum as far as the diaphragm; infection passes from the retropharyngeal space through the alar fascia between C6 and T4. [p868])",
-            "Describe the space of Burns. (Answer: Suprasternal space formed by splitting of the superficial fascia in the anterior triangle, attached to the front and back of the manubrium; contains the sternal head of sternocleidomastoid, anterior jugular communication, lymph glands and interclavicular ligament. [p868-p869])",
+            "Describe the space of Burns. (Answer: Suprasternal space formed by splitting of the superficial fascia in the anterior triangle, attached to the front and back of the manubrium; contains the sternal head of sternocleidomastoid, anterior jugular communication, lymph glands and interclavicular ligament. [p868-869])",
             "Classify fascial spaces by mode of involvement. (Answer: Primary spaces by direct involvement (maxillary and mandibular) and secondary spaces by indirect involvement. [p869])",
             "List the primary spaces. (Answer: Maxillary: canine, buccal, infratemporal; mandibular: submental, buccal, submandibular, sublingual. [p869])",
             "List the secondary spaces. (Answer: Masseteric, pterygomandibular, superficial and deep temporal, lateral pharyngeal, retropharyngeal, prevertebral, parotid. [p869])",
@@ -406,11 +406,11 @@ Between these layers: the **sternal head of the sternocleidomastoid muscle, the 
         "category": "Orofacial Infections",
         "reading_time": "13 min read",
         "key_points": [
-            "Upper lip abscess from incisors or canines forms on the oral side of orbicularis oris (vestibular); infection can reach the cavernous sinus via the superior labial venous plexus, anterior facial vein and ophthalmic veins, which lack valves (OMS Reference, p869).",
-            "Canine fossa (infraorbital space): from maxillary canines, premolars and sometimes the mesiobuccal root of the first molar; nasolabial fold obliterated, lower eyelid edema; drainage through the buccal vestibule above the caninus attachment (p869-p870).",
+            "Upper lip abscess from incisors or canines forms on the oral side of orbicularis oris (vestibular); infection can reach the cavernous sinus via the superior labial venous plexus, anterior facial vein and ophthalmic veins, which lack valves (OMS p869).",
+            "Canine fossa (infraorbital space): from maxillary canines, premolars and sometimes the mesiobuccal root of the first molar; nasolabial fold obliterated, lower eyelid edema; drainage through the buccal vestibule above the caninus attachment (p869-870).",
             "Palatal abscess: well-defined fluctuant swelling to one side of the palate; AP incision down to bone keeping in mind the greater palatine nerve and vessels (p871).",
-            "Buccal space lies between buccinator and masseter; contents are the buccal pad of fat, Stenson's duct, facial artery and vein; gum boil if pus is medial to the muscle and extraoral swelling if lateral (p871-p872).",
-            "Infratemporal space (retrozygomatic space of Sicher): trismus, temporalis bulge, proptosis; extraoral incision at the upper posterior edge of temporalis within the hairline; risk of cavernous sinus spread via the pterygoid plexus (p872-p876)."
+            "Buccal space lies between buccinator and masseter; contents are the buccal pad of fat, Stenson's duct, facial artery and vein; gum boil if pus is medial to the muscle and extraoral swelling if lateral (p871-872).",
+            "Infratemporal space (retrozygomatic space of Sicher): trismus, temporalis bulge, proptosis; extraoral incision at the upper posterior edge of temporalis within the hairline; risk of cavernous sinus spread via the pterygoid plexus (p872-876)."
         ],
         "clinical_pearl": "Infection of the upper lip, incisor and canine region can reach the cavernous sinus because the superior labial, anterior facial and ophthalmic veins have no valves; an infratemporal space infection is likewise always a serious event because of the pterygoid plexus.",
         "sections": [
@@ -455,7 +455,7 @@ Infections of the upper lip, incisor and canine area may give **orbital cellulit
             },
             {
                 "title": "3. Canine Fossa (Infraorbital Space) Infection",
-                "content": """(`OMS Reference` [p869-p870]; Figs 42.12 to 42.14)
+                "content": """(OMS p869-870; Figs 42.12 to 42.14)
 
 **Causes:** odontogenic infections; nasal infections (less frequent). A periapical abscess of cuspids usually presents as **labial sulcus swelling,** less commonly as palatal swelling. A periapical abscess discharging buccally from an upper canine or first premolar may lead to pus in the **canine fossa, deep to the muscles of facial expression moving the upper lip.**
 
@@ -483,7 +483,7 @@ Infections of the upper lip, incisor and canine area may give **orbital cellulit
             },
             {
                 "title": "4. Palatal Abscess",
-                "content": """(`OMS Reference` [p871]; Figs 42.15A to D)
+                "content": """(OMS p871; Figs 42.15A to D)
 
 **Involvement:** **periodontal abscesses from palatal pockets** and **apical abscesses from the palatal roots of posterior teeth.** Occasionally the **lateral incisor** is the frequent cause, as infection can migrate **posteriorly as far as the soft palate** owing to the more palatal orientation of its roots.
 
@@ -495,7 +495,7 @@ Infections of the upper lip, incisor and canine area may give **orbital cellulit
             },
             {
                 "title": "5. Buccal Space Infection",
-                "content": """(`OMS Reference` [p871-p872]; Figs 42.16 to 42.18)
+                "content": """(OMS p871-872; Figs 42.16 to 42.18)
 
 > **Buccal space:** "Buccal space is the potential space **between buccinator and masseter muscle.**" (`OMS Reference` [p871])
 
@@ -519,7 +519,7 @@ Infections of the upper lip, incisor and canine area may give **orbital cellulit
             },
             {
                 "title": "6. Infratemporal Fossa Space Infection",
-                "content": """(`OMS Reference` [p872-p876]; Figs 42.19 and 42.20)
+                "content": """(OMS p872-876; Figs 42.19 and 42.20)
 
 **Other name:** **"retrozygomatic space"** (Sicher), partly situated behind the zygomatic bone. It is continuous with the upper part of the **pterygomandibular space** anteriorly but **separated from it by the lateral pterygoid muscle** posteriorly; it forms the **upper extremity of the pterygomandibular space.**
 
@@ -538,7 +538,7 @@ Infections of the upper lip, incisor and canine area may give **orbital cellulit
 
 **Clinical features** (Figs 42.20A to F) `[p874]`: **Extraoral:** (i) **trismus,** marked limitation of oral opening; (ii) **bulging of the temporalis muscle;** (iii) **marked swelling of the face on the affected side in front of the ear,** over the TMJ area, behind the zygomatic process; (iv) the **eye is often closed and proptosed.** **Intraoral:** swelling in the **tuberosity area;** temperature **up to 104 degrees F.**
 
-**Incision and drainage** `[p875-p876]`
+**Incision and drainage** `[p875-876]`
 
 - **Intraoral approach** (trismus not marked, fluctuation detected early): incision in the **buccal vestibule opposite the second and third molars;** explore **medial to the coronoid process and temporalis muscle, upwards and backwards,** with a sinus forceps or curved hemostat; a small **corrugated rubber drain** secured to the mucosa with a suture.
 - **Extraoral approach** (severe intractable infection; the only method): incision at the **upper and posterior edge of the temporalis muscle, within the hairline;** sinus forceps directed **upwards and medially;** drain secured to the skin; dressing.
@@ -588,7 +588,7 @@ Infections of the upper lip, incisor and canine area may give **orbital cellulit
                     ["Key features", "Obliterated nasolabial fold; lower eyelid edema; drooping of mouth angle", "Gum boil intraorally; swelling from mandibular border to infraorbital margin", "Trismus; temporalis bulge; proptosis; tuberosity swelling; temperature up to 104 degrees F"],
                     ["Drainage", "Buccal vestibule at lateral incisor and canine; mosquito forceps above caninus", "Horizontal mucosal incision in premolar-molar region; penetrate buccinator if lateral", "Intraoral opposite second and third molars, or extraoral above hairline at upper posterior temporalis"],
                     ["Serious spread", "Chronic fistula near medial canthus", "Pterygomandibular, infratemporal, submasseteric", "Temporal, pterygomandibular spaces; cavernous sinus via pterygoid plexus"],
-                    ["Source", "OMS Reference [p869-p870]", "OMS Reference [p871-p872]", "OMS Reference [p872-p876]"]
+                    ["Source", "OMS p869-870", "OMS p871-872", "OMS p872-876"]
                 ]
             }
         ],
@@ -597,16 +597,16 @@ Infections of the upper lip, incisor and canine area may give **orbital cellulit
             "Why does an upper lip abscess point in the vestibule? (Answer: It forms on the oral side of orbicularis oris, guided by the origin of the muscle beneath the anterior nasal spine, pointing towards the lateral incisor apex. [p869])",
             "Describe the route of spread from the upper lip to the cavernous sinus. (Answer: Superior labial venous plexus to anterior facial vein, then retrograde via ophthalmic veins; no valves in these veins. [p869])",
             "Give the differential diagnosis of upper lip swelling. (Answer: Trauma to the lip or incisor, allergic swelling, Melkersson-Rosenthal syndrome, nasopalatine or odontogenic cysts, nasolabial cyst, pleomorphic adenoma or mucoepidermoid carcinoma. [p869])",
-            "Which teeth cause canine space infection and what are its boundaries? (Answer: Canines, premolars and mesiobuccal root of first molars; boundaries: levator labii superioris alaeque nasi and others above, caninus below, orbicularis oris front, buccinator behind, maxilla medially. [p869-p870])",
+            "Which teeth cause canine space infection and what are its boundaries? (Answer: Canines, premolars and mesiobuccal root of first molars; boundaries: levator labii superioris alaeque nasi and others above, caninus below, orbicularis oris front, buccinator behind, maxilla medially. [p869-870])",
             "Describe the clinical features of canine fossa infection. (Answer: Swelling of cheek and upper lip, obliterated nasolabial fold, drooping of angle of mouth, lower eyelid edema, periorbital edema forcing eyelid closed in the late phase, tender mobile tooth. [p870])",
             "How is the canine space drained? (Answer: Through the buccal vestibule at the lateral incisor and canine with curved mosquito forceps passed superior to the caninus attachment; drain secured by suture. [p870])",
             "What causes a palatal abscess and how is it drained? (Answer: Palatal pockets and palatal roots, sometimes lateral incisor; AP incision to bone avoiding the greater palatine nerve and vessels, rubber drain. [p871])",
-            "Define the buccal space and list its boundaries and contents. (Answer: Between buccinator and masseter; bounded by buccinator, masseter, parotid fascia and platysma, depressor anguli oris and zygomaticus muscles; contains buccal pad of fat, Stenson's duct, facial artery and vein. [p871-p872])",
+            "Define the buccal space and list its boundaries and contents. (Answer: Between buccinator and masseter; bounded by buccinator, masseter, parotid fascia and platysma, depressor anguli oris and zygomaticus muscles; contains buccal pad of fat, Stenson's duct, facial artery and vein. [p871-872])",
             "What decides whether infection forms a gum boil or buccal space abscess? (Answer: The position of the root tip relative to the origin of buccinator. [p872])",
             "How is buccal space infection drained? (Answer: Horizontal incision through cheek mucosa in the premolar-molar region, penetrating buccinator with curved mosquito forceps if pus is lateral; drain secured. [p872])",
             "Give the differential diagnosis of buccal space infection. (Answer: Haemophilus influenzae cellulitis in children under 3, erysipelas with otitis media, Crohn's disease with recurrent buccal abscess. [p872])",
-            "What are the causes and boundaries of infratemporal space infection? (Answer: Buccal roots of maxillary second and third molars, contaminated tuberosity injections; bounded by ramus, temporalis, pterygoids, sphenoid greater wing, zygomatic arch, maxilla and parotid. [p872-p873])",
-            "Describe the clinical features and drainage of infratemporal space infection. (Answer: Trismus, bulging temporalis, swelling before the ear, proptosed closed eye, tuberosity swelling, fever to 104 degrees F; intraoral vestibular incision medial to coronoid or extraoral incision at the upper posterior temporalis within the hairline. [p874-p876])",
+            "What are the causes and boundaries of infratemporal space infection? (Answer: Buccal roots of maxillary second and third molars, contaminated tuberosity injections; bounded by ramus, temporalis, pterygoids, sphenoid greater wing, zygomatic arch, maxilla and parotid. [p872-873])",
+            "Describe the clinical features and drainage of infratemporal space infection. (Answer: Trismus, bulging temporalis, swelling before the ear, proptosed closed eye, tuberosity swelling, fever to 104 degrees F; intraoral vestibular incision medial to coronoid or extraoral incision at the upper posterior temporalis within the hairline. [p874-876])",
             "How may infratemporal infection reach the cavernous sinus? (Answer: Pterygoid plexus via deep facial veins or emissary veins through the sphenoidal emissary foramen, foramen lacerum, spinosum and ovale. [p876])",
             "What can be done if trismus persists after infratemporal infection? (Answer: Active physiotherapy; if it fails, temporalis myotomy and excision of the coronoid process. [p876])"
         ]
@@ -619,11 +619,11 @@ Infections of the upper lip, incisor and canine area may give **orbital cellulit
         "category": "Orofacial Infections",
         "reading_time": "11 min read",
         "key_points": [
-            "Submental space is involved most frequently from the six anterior mandibular teeth perforating below the mentalis origin labially and the mylohyoid lingually; board-like taut skin and midline swelling; transverse skin incision below the symphysis (OMS Reference, p876-p877).",
-            "Submandibular space lies between the anterior and posterior bellies of digastric, is involved most frequently from mandibular molars (pus through the lingual plate below the mylohyoid attachment); incision 1.5-2 cm long, 2 cm below the lower border of the mandible in skin creases (p877-p878).",
-            "Sublingual space is a V-shaped trough lateral to tongue muscles, involved by incisors, canines, premolars and sometimes first molars (apices above mylohyoid); raised floor of mouth and protrusion of the tongue affected (p879-p880).",
+            "Submental space is involved most frequently from the six anterior mandibular teeth perforating below the mentalis origin labially and the mylohyoid lingually; board-like taut skin and midline swelling; transverse skin incision below the symphysis (OMS p876-877).",
+            "Submandibular space lies between the anterior and posterior bellies of digastric, is involved most frequently from mandibular molars (pus through the lingual plate below the mylohyoid attachment); incision 1.5-2 cm long, 2 cm below the lower border of the mandible in skin creases (p877-878).",
+            "Sublingual space is a V-shaped trough lateral to tongue muscles, involved by incisors, canines, premolars and sometimes first molars (apices above mylohyoid); raised floor of mouth and protrusion of the tongue affected (p879-880).",
             "Sublingual intraoral incision is made close to the lingual plate lateral to the sublingual plica; Wharton's duct, sublingual vessels and the lingual nerve lie medial (p880).",
-            "Sublingual and submandibular infection crosses the midline and can reach the pterygomandibular and parapharyngeal spaces (p878-p880)."
+            "Sublingual and submandibular infection crosses the midline and can reach the pterygomandibular and parapharyngeal spaces (p878-880)."
         ],
         "clinical_pearl": "Teeth whose apices lie above the mylohyoid (incisors, canines, premolars, first molars) send pus to the sublingual space, and those below (molars) to the submandibular space; in sublingual drainage stay lateral to the sublingual plica, since the lingual nerve, Wharton's duct and the sublingual vessels lie medial.",
         "sections": [
@@ -645,7 +645,7 @@ Infections of the upper lip, incisor and canine area may give **orbital cellulit
             },
             {
                 "title": "2. Submental Space",
-                "content": """(`OMS Reference` [p876-p877]; Figs 42.21 to 42.23)
+                "content": """(OMS p876-877; Figs 42.21 to 42.23)
 
 **Involvement:** most frequently from infections of the **six anterior mandibular teeth,** perforating the cortical plate **below the origin of mentalis labially and of mylohyoid lingually.** The space can be involved secondarily through **submental lymph nodes** after lymphatic spread from **lower incisors, lower lip, skin over the chin, anterior floor of the mouth, tip of the tongue and sublingual tissues.**
 
@@ -661,7 +661,7 @@ Infections of the upper lip, incisor and canine area may give **orbital cellulit
             },
             {
                 "title": "3. Submandibular Space",
-                "content": """(`OMS Reference` [p877-p879]; Figs 42.24 to 42.27)
+                "content": """(OMS p877-879; Figs 42.24 to 42.27)
 
 > **Submandibular space:** "The space lies **between the anterior and posterior bellies of digastric muscles.**" (`OMS Reference` [p877])
 
@@ -684,7 +684,7 @@ Its upper part lies beneath the inferior border of the mandible and its lower pa
 
 **Incision and drainage** (Figs 42.26A and B): an incision **1.5 to 2 cm long, 2 cm below the lower border of the mandible, in the skin creases;** incise skin and subcutaneous tissues; a **sinus forceps** is inserted **superiorly and posteriorly on the lingual side of the mandible below the mylohyoid** to release pus; **corrugated rubber drain** secured with a suture and dressing. (Fig. 42.26B: an intraoral incision is also shown.)
 
-**Spread** `[p878-p879]`
+**Spread** `[p878-879]`
 
 - **No major anatomic barriers** between the two submandibular spaces and the submental space; infection extends into the submental space.
 - No barriers, so infection **crosses the midline** to the contralateral submandibular space.
@@ -696,7 +696,7 @@ Its upper part lies beneath the inferior border of the mandible and its lower pa
             },
             {
                 "title": "4. Sublingual Space",
-                "content": """(`OMS Reference` [p879-p881]; Figs 42.28 to 42.30)
+                "content": """(OMS p879-881; Figs 42.28 to 42.30)
 
 > **Sublingual space:** "This space is a **V-shaped trough lying lateral to muscles of tongue,** including hyoglossus, genioglossus and geniohyoid." (`OMS Reference` [p879])
 
@@ -714,7 +714,7 @@ Its upper part lies beneath the inferior border of the mandible and its lower pa
 - **Extraorally:** when both submental and sublingual spaces contain pus, drain via a **skin incision in the submental region,** pushing a **closed sinus forceps through the mylohyoid.** When the submandibular space is involved, a sublingual abscess is approached through an incision over the submandibular space, **via the submandibular space.**
 - Through-and-through intra- to extraoral drainage (Fig. 42.30).
 
-**Spread** `[p880-p881]`
+**Spread** `[p880-881]`
 
 - Infection **always crosses the midline** and can affect the opposite side.
 - From the **posteroinferior part,** it can spread around the **submandibular gland into the submandibular space,** and posteriorly via the **tunnel under the superior constrictor for the styloglossus** into the **pterygomandibular and parapharyngeal spaces.**
@@ -740,7 +740,7 @@ Its upper part lies beneath the inferior border of the mandible and its lower pa
 * **Submandibular as extension of?** *Parapharyngeal space (anterior extensions)* `[p877]`.
 * **Contents of the submandibular space?** *Superficial lobe of the gland, nodes, facial artery and vein* `[p878]`.
 * **Submandibular intraoral signs?** *Percussion sensitivity, mobility, dysphagia, moderate trismus* `[p878]`.
-* **Crosses the midline?** *Submandibular (no barriers) and sublingual (always)* `[p878-p880]`.
+* **Crosses the midline?** *Submandibular (no barriers) and sublingual (always)* `[p878-880]`.
 * **Sublingual contents?** *Deep submandibular gland and duct, sublingual gland, lingual and hypoglossal nerves* `[p880]`.
 * **Complete diaphragm of the floor of the mouth?** *Mylohyoid* `[p880]`.
 * **Tunnel to the pterygomandibular space?** *Under the superior constrictor for the styloglossus* `[p880]`.
@@ -760,7 +760,7 @@ Its upper part lies beneath the inferior border of the mandible and its lower pa
                     ["Extraoral", "Firm midline swelling; board-like taut skin", "Firm swelling below the mandibular border, redness, constitutional symptoms", "Little or no swelling; tender nodes"],
                     ["Intraoral", "Nonvital or fractured anterior teeth; discomfort on swallowing", "Percussion sensitive, mobile teeth; dysphagia; moderate trismus", "Raised floor of mouth; tongue pushed up; airway obstruction"],
                     ["Drainage", "Transverse incision below symphysis; Kelly or sinus forceps", "1.5-2 cm skin crease incision 2 cm below the border; forceps lingual to the mandible below mylohyoid", "Intraoral lateral to the sublingual plica; or through submental or submandibular route"],
-                    ["Source", "OMS Reference [p876-p877]", "OMS Reference [p877-p879]", "OMS Reference [p879-p881]"]
+                    ["Source", "OMS p876-877", "OMS p877-879", "OMS p879-881"]
                 ]
             }
         ],
@@ -769,18 +769,18 @@ Its upper part lies beneath the inferior border of the mandible and its lower pa
             "Which teeth involve the submental space and how? (Answer: The six anterior mandibular teeth, perforating below the origin of mentalis labially and mylohyoid lingually; also lymphatic spread to the submental nodes. [p876])",
             "Give the boundaries and contents of the submental space. (Answer: Lateral lower border of mandible and anterior bellies of digastric, superior mylohyoid, inferior investing fascia with platysma; contents submental nodes and anterior jugular veins. [p876])",
             "Describe the clinical features and drainage of the submental space abscess. (Answer: Firm midline swelling with taut board-like skin; transverse incision below the symphysis, blunt dissection with Kelly's forceps upward and backward, corrugated drain. [p877])",
-            "Define the submandibular space and list its boundaries. (Answer: Between the anterior and posterior bellies of digastric; mylohyoid and hyoglossus floor, medial mandible, digastric, stylohyoid, stylopharyngeus, platysma and skin. [p877-p878])",
-            "Which sources involve the submandibular space? (Answer: Mandibular molars, submandibular gland, submental space or nodes, posterior sublingual space, middle third of tongue, posterior floor of mouth, maxillary teeth, cheek, sinus and palate. [p877-p878])",
+            "Define the submandibular space and list its boundaries. (Answer: Between the anterior and posterior bellies of digastric; mylohyoid and hyoglossus floor, medial mandible, digastric, stylohyoid, stylopharyngeus, platysma and skin. [p877-878])",
+            "Which sources involve the submandibular space? (Answer: Mandibular molars, submandibular gland, submental space or nodes, posterior sublingual space, middle third of tongue, posterior floor of mouth, maxillary teeth, cheek, sinus and palate. [p877-878])",
             "Describe drainage of the submandibular space. (Answer: 1.5-2 cm skin crease incision 2 cm below the mandibular border, sinus forceps superiorly and posteriorly on the lingual side below the mylohyoid, corrugated drain. [p878])",
-            "How does submandibular space infection spread? (Answer: To the submental space, across the midline, to the sublingual space around the posterior mylohyoid, to the parapharyngeal spaces, and by direct continuity. [p878-p879])",
+            "How does submandibular space infection spread? (Answer: To the submental space, across the midline, to the sublingual space around the posterior mylohyoid, to the parapharyngeal spaces, and by direct continuity. [p878-879])",
             "Give the differential diagnosis of a submandibular swelling. (Answer: Secondary deposits of a malignant neoplasm, lymphoma, TB lymphadenitis; neoplastic infiltration gives less redness and tenderness; biopsy confirms. [p879])",
-            "Describe the sublingual space. (Answer: A V-shaped trough lateral to hyoglossus, genioglossus and geniohyoid, paired and communicating anteriorly, and with the submandibular space around the posterior mylohyoid. [p879-p880])",
+            "Describe the sublingual space. (Answer: A V-shaped trough lateral to hyoglossus, genioglossus and geniohyoid, paired and communicating anteriorly, and with the submandibular space around the posterior mylohyoid. [p879-880])",
             "Which teeth involve the sublingual space and why? (Answer: Incisors, canines, premolars and sometimes first molars, because the apices lie superior to the mylohyoid. [p879])",
             "List the contents of the sublingual space. (Answer: Geniohyoid, genioglossus, hyoglossus complex, deep part of submandibular gland and duct, sublingual gland, lingual nerve, hypoglossal nerve. [p880])",
             "Describe the clinical features of sublingual space infection. (Answer: Little extraoral swelling, tender nodes, painful deglutition, altered speech; raised floor of mouth, tongue pushed superiorly with airway obstruction, tongue protrusion beyond the upper lip affected. [p880])",
             "How is the sublingual space drained intraorally and why there? (Answer: Incision close to the lingual plate lateral to the sublingual plica; Wharton's duct, sublingual vessels and the lingual nerve lie medial. [p880])",
             "How is the sublingual space drained extraorally? (Answer: Through a submental skin incision pushing closed sinus forceps through the mylohyoid, or via the submandibular space. [p880])",
-            "How does sublingual infection spread? (Answer: Across the midline, around the submandibular gland to the submandibular space, through the tunnel under the superior constrictor to the pterygomandibular and parapharyngeal spaces, by lymphatics to submental or submandibular nodes, and to the submental space through the mylohyoid perforating artery apertures. [p880-p881])"
+            "How does sublingual infection spread? (Answer: Across the midline, around the submandibular gland to the submandibular space, through the tunnel under the superior constrictor to the pterygomandibular and parapharyngeal spaces, by lymphatics to submental or submandibular nodes, and to the submental space through the mylohyoid perforating artery apertures. [p880-881])"
         ]
     }
 ]

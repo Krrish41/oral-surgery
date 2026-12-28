@@ -8,7 +8,7 @@ from content.ga_extras import (
 
 
 def _svg_skin_test():
-    body = _title("Local anesthetic skin sensitivity test (OMS Reference p226-p227)")
+    body = _title("Local anesthetic skin sensitivity test (OMS p226-227)")
     body += '<path d="M30 150 Q200 112 420 128 Q520 134 610 120 L610 190 Q500 204 400 196 Q200 186 30 212 Z" fill="#fde68a" stroke="#b45309" stroke-width="2.5"/>'
     for x, r in ((130, 9), (290, 11), (450, 15)):
         body += f'<circle cx="{x}" cy="164" r="{r}" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>'
@@ -20,7 +20,7 @@ def _svg_skin_test():
 
 
 def _svg_ten_a():
-    body = _title("Objectives of premedication: 10 A's (OMS Reference p227, Table 12.1)")
+    body = _title("Objectives of premedication: 10 A's (OMS p227, Table 12.1)")
     names = ["Anxiolysis", "Analgesia", "Amnesia", "Antisialagogue", "Antiemetic",
              "Antacid", "Allergy prophylaxis", "Antiautonomic", "Anesthetic induction", "Antibiotic"]
     pals = [_GRN, _BLU, _AMB, _RED, _SLT]
@@ -36,7 +36,7 @@ def _svg_ten_a():
 
 
 def _svg_routes():
-    body = _title("Routes of premedication (OMS Reference p227, Table 12.2)")
+    body = _title("Routes of premedication (OMS p227, Table 12.2)")
     body += _b(250, 30, 140, 30, ["Premedication"], _SLT, 11)
     body += _line(290, 60, 160, 86) + _line(350, 60, 480, 86)
     body += _b(80, 86, 160, 30, ["Enteral"], _GRN, 11) + _b(400, 86, 160, 30, ["Parenteral"], _BLU, 11)
@@ -48,7 +48,7 @@ def _svg_routes():
 
 
 def _svg_bzd():
-    body = _title("Benzodiazepines: midazolam and diazepam (OMS Reference p228-p229)")
+    body = _title("Benzodiazepines: midazolam and diazepam (OMS p228-229)")
     body += _b(20, 40, 280, 80, ["Midazolam", "water soluble, no phlebitis", "3 to 5 times as potent", "IM onset 5-10 min, peak 30-60 min"], _GRN, 10)
     body += _b(340, 40, 280, 80, ["Diazepam (gold standard)", "organic solvent, painful injection", "active metabolites, long acting", "oral dose the night before"], _AMB, 10)
     body += _b(200, 160, 240, 40, ["Sedation, anxiolysis,", "anterograde amnesia; no analgesia"], _BLU, 10)
@@ -59,7 +59,7 @@ def _svg_bzd():
 
 
 def _svg_ketamine():
-    body = _title("Ketamine premedication (OMS Reference p229-p230)")
+    body = _title("Ketamine premedication (OMS p229-230)")
     body += _b(230, 110, 180, 50, ["KETAMINE", "phencyclidine derivative"], _SLT, 10)
     for x, y, head, sub in ((20, 40, "Oral", "8 to 10 mg/kg"), (440, 40, "Intramuscular", "4 to 5 mg/kg"),
                             (20, 110, "Intravenous", "0.5 to 1 mg/kg"), (440, 110, "Rectal", "1 to 1.5 mg/kg")):
@@ -71,7 +71,7 @@ def _svg_ketamine():
 
 
 def _svg_opioid():
-    body = _title("Opioid potency against morphine (OMS Reference p230)")
+    body = _title("Opioid potency against morphine (OMS p230)")
     for i, (name, text, w, pal) in enumerate((("Fentanyl", "50 to 125 times", 470, _RED), ("Morphine", "1", 180, _AMB),
                                               ("Pethidine", "1/10", 110, _BLU), ("Pentazocine", "1/30", 80, _GRN))):
         y = 36 + i * 40
@@ -83,7 +83,7 @@ def _svg_opioid():
 
 
 def _svg_anticholinergic():
-    body = _title("Anticholinergic premedicants (OMS Reference p230-p231)")
+    body = _title("Anticholinergic premedicants (OMS p230-231)")
     body += _b(20, 40, 190, 70, ["Atropine", "best for heart rate", "crosses blood brain barrier", "delirium in elderly"], _AMB, 9.5)
     body += _b(225, 40, 190, 70, ["Glycopyrrolate", "longer, stronger drying", "does not cross barrier", "4 to 8 micrograms per kg"], _GRN, 9.5)
     body += _b(430, 40, 190, 70, ["Scopolamine", "better drying than atropine", "amnesia and sedation", "not freely available"], _BLU, 9.5)
@@ -94,7 +94,7 @@ def _svg_anticholinergic():
 
 
 def _svg_aspiration():
-    body = _title("Aspiration prophylaxis (OMS Reference p231)")
+    body = _title("Aspiration prophylaxis (OMS p231)")
     body += '<path d="M290 40 L290 96 Q214 110 236 180 Q262 240 350 212 Q410 190 404 150 L456 160 L456 136 L390 122 Q362 92 318 96 L318 40 Z" fill="#fde68a" stroke="#b45309" stroke-width="2.5"/>'
     body += _b(20, 44, 200, 44, ["Lower esophageal sphincter", "metoclopramide raises tone"], _GRN, 9) + _line(220, 66, 288, 90)
     body += _b(20, 150, 180, 52, ["Acid secretion", "H2 blockers raise pH;", "volume unchanged"], _BLU, 9) + _line(200, 176, 244, 170)
@@ -104,7 +104,7 @@ def _svg_aspiration():
 
 
 def _svg_fasting():
-    body = _title("ASA preoperative fasting (OMS Reference p232, Table 12.4)")
+    body = _title("ASA preoperative fasting (OMS p232, Table 12.4)")
     for i, (hrs, head, sub, pal) in enumerate((("2 h", "Clear fluids", "water, black coffee", _GRN), ("4 h", "Breast milk", "", _BLU),
                                                ("6 h", "Light meal", "formula, other milk", _AMB), ("8 h", "Heavy meal", "fried, all Indian", _RED))):
         x = 20 + i * 152
@@ -116,7 +116,7 @@ def _svg_fasting():
 
 
 def _svg_drug_timeline():
-    body = _title("When to stop pre-existing drugs (OMS Reference p233)")
+    body = _title("When to stop pre-existing drugs (OMS p233)")
     body += _line(30, 140, 610, 140)
     for x, head, sub, pal, up in ((80, "2-3 weeks", "MAO inhibitor", _RED, True), (230, "48-72 hours", "lithium", _AMB, False),
                                   (370, "24 hours", "levodopa", _BLU, True), (500, "Day of surgery", "oral antidiabetic", _GRN, False)):
@@ -188,8 +188,8 @@ _add("ga_ch12_anticholinergics", _svg_anticholinergic(), [
     ("Best amnesic", "Scopolamine"),
     ("Time to dry secretions", "20 to 30 minutes"),
 ], "Anticholinergics", [
-    ("Atropine", "Heart rate", "Most effective", "Preferred in children (p230-p231)."),
-    ("Glycopyrrolate", "Drying", "Long acting", "Preferred in elderly and heart disease (p230-p231)."),
+    ("Atropine", "Heart rate", "Most effective", "Preferred in children (p230-231)."),
+    ("Glycopyrrolate", "Drying", "Long acting", "Preferred in elderly and heart disease (p230-231)."),
     ("Scopolamine", "Central", "Amnesia", "Not freely available (p230)."),
 ])
 _add("ga_ch12_aspiration_antiemetics", _svg_aspiration(), [
@@ -219,7 +219,7 @@ _add("ga_ch12_concurrent_drugs", _svg_drug_timeline(), [
     ("Stop", "Psychiatric", "Lithium, MAOI", "With the psychiatrist (p233)."),
     ("Modify", "Endocrine", "Insulin, steroids", "Sliding scale and cover (p233)."),
 ])
-_add("ga_ch12_other_instructions", _flow("Before going to theatre (OMS Reference p234)", [
+_add("ga_ch12_other_instructions", _flow("Before going to theatre (OMS p234)", [
     ("Hormones", "estrogen pill stop 4 weeks before major surgery"), ("Smoking", "stop 4 to 6 weeks before"),
     ("Remove", "dentures, lenses, artificial eyes and limbs"), ("Cosmetics", "no lipstick, varnish, mehendi"),
     ("Keep", "hearing aid"), ("Last", "empty bladder; responsible escort"),
@@ -237,7 +237,7 @@ GA_COMPARISONS.append({"id": "comp_ga_midazolam_diazepam", "title": "Midazolam v
                        "table": [["Solubility", "Water", "Organic solvent"], ["Injection", "No phlebitis", "Painful"], ["Duration", "Short", "Long"]]})
 GA_COMPARISONS.append({"id": "comp_ga_atropine_glyco", "title": "Atropine versus Glycopyrrolate",
                        "table": [["Blood brain barrier", "Crosses", "Does not cross"], ["Heart rate", "Raises more", "Raises less"], ["Drying", "Shorter", "Longer"]]})
-GA_CHEAT_KEY_POINTS.append("Premedication: 10 A's; fasting 2, 4, 6, 8 hours; lithium off 48-72 h, levodopa 24 h (p227-p233).")
+GA_CHEAT_KEY_POINTS.append("Premedication: 10 A's; fasting 2, 4, 6, 8 hours; lithium off 48-72 h, levodopa 24 h (p227-233).")
 GA_CHEAT_SECTIONS["ch12"] = {"title": "Ch 12: Premedication Doses", "content": """| Drug | Dose as given |
 |---|---|
 | Midazolam IM / IV | 0.07-0.15 / 0.03-0.05 mg/kg |

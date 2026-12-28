@@ -15,11 +15,11 @@ CHAPTERS_A = [
         "Diagnostic Sequence and History Taking",
         "10 min read",
         [
-            "Five levels of diagnosis: history, clinical examination, radiological analysis, laboratory investigations, interpretation and final diagnosis (OMS Reference, p25).",
+            "Five levels of diagnosis: history, clinical examination, radiological analysis, laboratory investigations, interpretation and final diagnosis (OMS p25).",
             "The first four give the clinical database; the fifth interprets it (p25).",
             "Preoperative assessment decides anesthesia, fitness for GA and surgery, health problems to correct, premedication and treatment plan (p25).",
-            "History: general information, chief complaint, medical history, personal and family history (p25-p26).",
-            "Trauma history adds unconsciousness, vomiting, bleeding from mouth, ear, nose or throat and amnesia (p25-p26).",
+            "History: general information, chief complaint, medical history, personal and family history (p25-26).",
+            "Trauma history adds unconsciousness, vomiting, bleeding from mouth, ear, nose or throat and amnesia (p25-26).",
         ],
         "Let the patient narrate in his or her own words and in order, then fill the gaps with gentle questions.",
         (
@@ -56,7 +56,7 @@ The first four steps give a clinical database, which the clinician interprets to
 - Help with a few gentle questions, for example "Is there a change in the swelling during the course of the day?" or "Does the pain spread to any adjoining area?"
 
 **General information:** name, age, sex, marital status, address, race and occupation."""),
-            ("Chief Complaints", """(`OMS Reference` [p25-p26])
+            ("Chief Complaints", """(`OMS Reference` [p25-26])
 
 The chief complaint is the principal reason why the patient seeks medical attention. Record:
 
@@ -125,7 +125,7 @@ Many common antibiotics interact with **oral contraceptives**, making them ineff
         "Extraoral Examination: Inspection, Palpation, Lymph Nodes and Auscultation",
         "14 min read",
         [
-            "Vital signs first: blood pressure, pulse, temperature, respiratory rate (OMS Reference, p27).",
+            "Vital signs first: blood pressure, pulse, temperature, respiratory rate (OMS p27).",
             "Four aspects: inspection, palpation, percussion, auscultation; percussion is least important in the face (p27).",
             "Infective swelling: soft, fluctuant, warm, tender; cystic or neoplastic: firm to bony hard with cortical expansion (p28).",
             "Lingual expansion suggests ameloblastoma; equal expansion in all directions suggests ossifying or cementifying fibroma (p28).",
@@ -226,7 +226,7 @@ Palpate gently. Begin at the frontal bone and go downwards, **bilaterally and si
 - **Parotid:** palpate preauricular, inferior auricular and postauricular regions.
 - **Submandibular:** bimanual, one finger in the submandibular region and one intraorally in the floor of the mouth.
 - **Eyes:** separate lids gently for injury and hemorrhage; if conscious, test vision on each side in all directions."""),
-            ("Lymph Nodes and Auscultation", """(`OMS Reference` [p29-p30])
+            ("Lymph Nodes and Auscultation", """(`OMS Reference` [p29-30])
 
 Palpate preauricular, submandibular, submental and cervical nodes for enlargement, tenderness, mobility and consistency. Submandibular nodes are best palpated **from behind**, head flexed forward and neck muscles relaxed. The figure legend also lists postauricular, jugulodigastric, jugulo-omohyoid and supraclavicular nodes.
 
@@ -273,8 +273,8 @@ Then measure **oral opening (maximal incisal opening)** before intraoral examina
         "Intraoral Examination and Provisional Diagnosis",
         "8 min read",
         [
-            "Examine mucosa, palate, floor of mouth and tongue, retromolar region, pharynx, salivary glands and orifices, dentition and occlusion (OMS Reference, p29).",
-            "Fetid odour indicates poor hygiene or infection (p29-p30).",
+            "Examine mucosa, palate, floor of mouth and tongue, retromolar region, pharynx, salivary glands and orifices, dentition and occlusion (OMS p29).",
+            "Fetid odour indicates poor hygiene or infection (p29-30).",
             "Raised floor of the mouth with abscess suggests Ludwig's angina; a hematoma there usually means fracture (p30).",
             "Vascular lesions may give a bruit or thrill on palpation (p30).",
             "After examination the tentative diagnosis is written as the provisional diagnosis, then supported by imaging and tests (p31).",
@@ -286,7 +286,7 @@ Then measure **oral opening (maximal incisal opening)** before intraoral examina
             ["What does a raised floor of the mouth indicate?", "Which teeth and relations are recorded?"],
         ),
         [
-            ("Structures and Inspection", """(`OMS Reference` [p29-p30])
+            ("Structures and Inspection", """(`OMS Reference` [p29-30])
 
 **Structures to examine**
 
@@ -311,7 +311,7 @@ Then measure **oral opening (maximal incisal opening)** before intraoral examina
 - **Occlusion:** deviation from normal canine and molar relation, posterior gagging, anterior open bite, deep bite, reverse overjet, overjet; also arch form and curve of Spee.
 - **Periodontium:** gingival colour and texture; recession, hyperplasia, infection.
 - **Edentulous ridges:** form, soft tissue abnormality, tori and bony protuberances, remnant root pieces."""),
-            ("Intraoral Palpation", """(`OMS Reference` [p30-p31])
+            ("Intraoral Palpation", """(`OMS Reference` [p30-31])
 
 - Similar to extraoral palpation. For an extra or intraosseous swelling record consistency and extent, **sessile or pedunculated**, breach of buccal or lingual cortex.
 - Vascular lesions: bruit or thrill.
@@ -355,7 +355,7 @@ Clinical examination gives the location, extent and clinical nature of the lesio
         "Principles of Diagnostic Imaging and Intraoral Radiographs",
         "12 min read",
         [
-            "Imaging identifies an abnormality (presence, site, size, nature) and gives information for treatment planning (OMS Reference, p31).",
+            "Imaging identifies an abnormality (presence, site, size, nature) and gives information for treatment planning (OMS p31).",
             "Exposure is kept as low as reasonably achievable (ALARA) (p31).",
             "Noninvasive modalities: plain radiography, CT, MRI, scintigraphy, ultrasonography (p31).",
             "Plain X-ray needs at least 30-50% change in mineral content; bone scan detects a 5-10% metabolic change within 48 hours (p32).",
@@ -441,7 +441,7 @@ Two parts: **conventional radiography** (intraoral and extraoral views) and **sp
 **Advantages:** excellent view of teeth and periapical region with minimal distortion.
 
 **Disadvantages:** cannot be used with reduced oral opening or for extensive lesions."""),
-            ("Occlusal View", """(`OMS Reference` [p32-p33])
+            ("Occlusal View", """(`OMS Reference` [p32-33])
 
 | Jaw | Areas best seen |
 |---|---|
@@ -484,7 +484,7 @@ Two parts: **conventional radiography** (intraoral and extraoral views) and **sp
         "Extraoral Radiographic Views and Shortfalls of Plain Films",
         "10 min read",
         [
-            "OPG shows TMJ, ramus, angle, body, inferior border, pterygomaxillary fissures, tuberosity, sinuses and teeth (OMS Reference, p33).",
+            "OPG shows TMJ, ramus, angle, body, inferior border, pterygomaxillary fissures, tuberosity, sinuses and teeth (OMS p33).",
             "Water's (occipitomental) view shows maxillary, frontal and ethmoid sinuses, frontozygomatic suture and orbital rims (p33).",
             "PA mandible cannot show the symphysis because of the vertebral shadow (p33).",
             "Transorbital view: condylar neck and subcondylar fractures; transcranial: glenoid fossa, eminence, condyle (p33).",

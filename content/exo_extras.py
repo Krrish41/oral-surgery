@@ -72,7 +72,7 @@ def _svg_contra():
     lo = ["Acute generalized periodontitis / ANUG,", "acute dentoalveolar abscess / cellulitis,", "acute pericoronitis"]
     for j, ln in enumerate(lo):
         body += _t(400, 172 + j * 11, ln, 8.5)
-    body += _t(10, 262, "Source: OMS Reference p288-p289", 8, "#64748b")
+    body += _t(10, 262, "Source: OMS p288-289", 8, "#64748b")
     return _svg(660, 270, body, 660)
 
 
@@ -96,7 +96,7 @@ def _svg_forceps():
     body += _b(350, 94, 150, 36, ["English pattern", "hinge vertical"], _BLU, 9.5)
     body += _t(350, 154, "Beaks: below CEJ (mandibular),", 9) + _t(350, 166, "above CEJ (maxillary);", 9)
     body += _t(350, 178, "concave, serrated, sharp, wedge-shaped", 9)
-    body += _t(14, 226, "Source: OMS Reference p289-p291", 8, "#64748b")
+    body += _t(14, 226, "Source: OMS p289-291", 8, "#64748b")
     return _svg(560, 236, body, 560)
 
 
@@ -123,7 +123,7 @@ def _svg_principles():
     body += _line(528, 95, 528, 125, True) + _t(536, 112, "Effort at rim", 9)
     body += _t(446, 152, "Axle = fulcrum", 9) + _t(430, 172, "Mechanical advantage 4.6", 9, "#92400e", weight="bold")
     body += _t(430, 184, "(crossbar, Cryer's elevators)", 8.5)
-    body += _t(14, 204, "Source: OMS Reference p293-p295", 8, "#64748b")
+    body += _t(14, 204, "Source: OMS p293-295", 8, "#64748b")
     return _svg(640, 214, body, 640)
 
 
@@ -147,7 +147,7 @@ def _svg_steps():
         if col < 2:
             body += _line(bx + 170, by + 29, bx + 198, by + 29)
     body += _t(14, 205, "Force from shoulder and upper arm, wrist locked. Major force toward thinnest bone.", 9)
-    body += _t(14, 220, "Source: OMS Reference p299-p300", 8, "#64748b")
+    body += _t(14, 220, "Source: OMS p299-300", 8, "#64748b")
     return _svg(610, 232, body, 610)
 
 
@@ -168,7 +168,7 @@ def _svg_compl():
         for j, s in enumerate(items):
             body += _t(x + 4, 102 + j * 12, s, 8.5)
     body += _b(330, 176, 300, 52, ["Hemorrhage types", "Primary: at surgery. Reactionary: within hours.", "Secondary: up to 14 days (infection)"], _AMB, 8.5)
-    body += _t(10, 244, "Source: OMS Reference p300-p301, p1120", 8, "#64748b")
+    body += _t(10, 244, "Source: OMS p300-301, p1120", 8, "#64748b")
     return _svg(640, 252, body, 640)
 
 
@@ -198,11 +198,11 @@ EXO_FLASHCARDS = {
     ]),
     "exo_ch18_forceps_elevators_mechanical_principles": _fc([
         ("American versus English pattern?", "American: hinge horizontal with the handles; English: hinge vertical to the handles (OMS Reference [p289])."),
-        ("Handle-beak angle in maxillary and mandibular forceps?", "Maxillary 180 degrees; mandibular a right angle (OMS Reference [p290-p291])."),
+        ("Handle-beak angle in maxillary and mandibular forceps?", "Maxillary 180 degrees; mandibular a right angle (OMS Reference [p290-291])."),
         ("Beak position relative to the CEJ?", "Below the CEJ in mandibular teeth, above the CEJ in maxillary teeth (OMS Reference [p289])."),
-        ("Right-sided maxillary molar forceps?", "Pointed beak to the left of the operator (OMS Reference [p290-p291])."),
+        ("Right-sided maxillary molar forceps?", "Pointed beak to the left of the operator (OMS Reference [p290-291])."),
         ("Parts of an elevator?", "Handle, shank, blade (OMS Reference [p292])."),
-        ("Mechanical advantage of wedge and wheel and axle?", "2.5 and 4.6 (OMS Reference [p294-p295])."),
+        ("Mechanical advantage of wedge and wheel and axle?", "2.5 and 4.6 (OMS Reference [p294-295])."),
         ("Cryer's, Winter's, Winter Cryer's principles?", "Lever and wedge; wheel and axle; wheel and axle and wedge (OMS Reference [p293])."),
         ("Never use as a fulcrum?", "The adjacent tooth (unless it is also to be extracted) or the buccal/lingual plate (OMS Reference [p296])."),
         ("Dangers of elevators?", "Adjacent tooth loosened, fracture of alveolar process/mandible, root into the sinus, soft-tissue injury, root into the lingual pouch (OMS Reference [p296])."),
@@ -211,9 +211,9 @@ EXO_FLASHCARDS = {
         ("Chair angle for maxillary and mandibular extraction?", "Maxillary occlusal plane 45-60 degrees; mandibular parallel to floor or 10 degrees (OMS Reference [p297])."),
         ("Chair height?", "Maxillary occlusal level 8 cm below the shoulder; mandibular 16 cm below the elbow (OMS Reference [p297])."),
         ("Operator position for right mandibular molars?", "Behind the patient at 11 o'clock (OMS Reference [p297])."),
-        ("Six steps of simple extraction?", "Sever attachment, elevator luxation (optional), adapt forceps, major movements, traction, compress socket (OMS Reference [p299-p300])."),
+        ("Six steps of simple extraction?", "Sever attachment, elevator luxation (optional), adapt forceps, major movements, traction, compress socket (OMS Reference [p299-300])."),
         ("Which beak first?", "Lingual beak first, then buccal (OMS Reference [p299])."),
-        ("Why apical pressure first?", "It moves the center of rotation apically and decreases the chance of apical root fracture (OMS Reference [p299-p300])."),
+        ("Why apical pressure first?", "It moves the center of rotation apically and decreases the chance of apical root fracture (OMS Reference [p299-300])."),
         ("When is the figure of 8 used?", "For single/conical roots, by the wheel and axle principle (OMS Reference [p300])."),
         ("Reasons for tooth breakage?", "Wrong forceps, faulty grip, jerky or inadequate movements, gripping the crown, uncooperative patient (OMS Reference [p300])."),
     ]),
@@ -225,7 +225,7 @@ EXO_FLASHCARDS = {
         ("Oroantral communication thresholds?", "Under 2 mm clot organizes; over 2 mm hemostatic agent and suture, then flap; sinus regimen (OMS Reference [p1116, p1120])."),
         ("Root fragment rule?", "Below the apical third or under 5 mm with vital pulp in a healthy patient may be left; over 5 mm with necrotic pulp or radiolucency should be removed (OMS Reference [p1114])."),
         ("Post-extraction instructions?", "Pressure pack 30 minutes, no spitting/gargling/smoking, avoid hot food and alcohol 24 hours, soft diet (OMS Reference [p301])."),
-        ("Reduction of a dislocated TMJ?", "Push the mandible downwards and backwards, rotating the chin upwards; diazepam 5-10 mg or LA to the lateral pterygoid if resistant (OMS Reference [p1119-p1120])."),
+        ("Reduction of a dislocated TMJ?", "Push the mandible downwards and backwards, rotating the chin upwards; diazepam 5-10 mg or LA to the lateral pterygoid if resistant (OMS Reference [p1119-1120])."),
     ]),
 }
 
@@ -242,20 +242,20 @@ EXO_PRESETS = {
             {"name": "Absolute contraindications", "badge": "Five groups", "hemodynamics": "Irradiated area | MI under 6 months | Hemangioma | Pregnancy | Malignancy",
              "summary": "Recent irradiated area (6 months to 1 year), within 6 months of MI, central hemangioma/AV malformation/aneurysm, pregnancy first and last trimester, site of malignant tumor (p289)."},
             {"name": "Relative contraindications", "badge": "Systemic and local", "hemodynamics": "Cardiac, blood, diabetes, BP | ANUG, abscess, pericoronitis",
-             "summary": "Systemic conditions modifiable by medication, physiologic states (pregnancy, menstruation, old age) and acute local infections (p288-p289)."},
+             "summary": "Systemic conditions modifiable by medication, physiologic states (pregnancy, menstruation, old age) and acute local infections (p288-289)."},
         ],
     },
     "exo_ch18_forceps_elevators_mechanical_principles": {
         "title": "Forceps, Elevators and Principles",
         "types": [
             {"name": "Maxillary forceps", "badge": "180 degrees", "hemodynamics": "Beaks above CEJ | Right and left molar pairs",
-             "summary": "Straight line handles and beaks: anterior, premolar, molar (rounded + pointed beak), cowhorn, root, bayonet, third molar forceps (p290-p291)."},
+             "summary": "Straight line handles and beaks: anterior, premolar, molar (rounded + pointed beak), cowhorn, root, bayonet, third molar forceps (p290-291)."},
             {"name": "Mandibular forceps", "badge": "Right angle", "hemodynamics": "Beaks below CEJ | Rivet joint anterior",
-             "summary": "Anterior, premolar, molar, cowhorn and root forceps with handles and beaks at right angles (p291-p292)."},
+             "summary": "Anterior, premolar, molar, cowhorn and root forceps with handles and beaks at right angles (p291-292)."},
             {"name": "Elevators", "badge": "Handle, shank, blade", "hemodynamics": "Straight | Cryer's | Apexo | Winter",
-             "summary": "Straight (Coupland, Miller, Pott), hockey stick, Apexo, Cryer's, Winter's crossbar and Winter Cryer's elevators (p292-p293)."},
+             "summary": "Straight (Coupland, Miller, Pott), hockey stick, Apexo, Cryer's, Winter's crossbar and Winter Cryer's elevators (p292-293)."},
             {"name": "Mechanical principles", "badge": "Lever, wedge, wheel and axle", "hemodynamics": "MA 2.5 wedge | MA 4.6 wheel and axle",
-             "summary": "First-order lever (effort arm longer), wedge (slope length divided by width), wheel and axle (larger wheel, greater advantage) (p293-p295)."},
+             "summary": "First-order lever (effort arm longer), wedge (slope length divided by width), wheel and axle (larger wheel, greater advantage) (p293-295)."},
         ],
     },
     "exo_ch18_simple_extraction_procedure": {
@@ -266,7 +266,7 @@ EXO_PRESETS = {
             {"name": "Step 3", "badge": "Adapt forceps", "hemodynamics": "Lingual beak first | Parallel to long axis",
              "summary": "Beaks below the CEJ as far apically as possible on the root, firm grip, handles held at the ends, wrist locked (p299)."},
             {"name": "Step 4", "badge": "Major movements", "hemodynamics": "Apical | Buccal | Lingual | Figure of 8",
-             "summary": "Apical pressure first, then buccal/labial and lingual/palatal pressure; rotation for conical roots; major force to the thinnest bone (p299-p300)."},
+             "summary": "Apical pressure first, then buccal/labial and lingual/palatal pressure; rotation for conical roots; major force to the thinnest bone (p299-300)."},
             {"name": "Steps 5 and 6", "badge": "Deliver and compress", "hemodynamics": "Traction last | Compress socket",
              "summary": "Gentle traction after sufficient expansion, then compression of the socket (p300)."},
         ],
@@ -275,13 +275,13 @@ EXO_PRESETS = {
         "title": "Extraction Complications",
         "types": [
             {"name": "Hemorrhage", "badge": "Primary, reactionary, secondary", "hemodynamics": "Pressure | Suture | Bone wax | Gelfoam",
-             "summary": "Primary at surgery; reactionary within hours; secondary up to 14 days (infection). Control by pressure, cautery, suturing, hemostatic sponges, bone wax (p1120-p1122)."},
+             "summary": "Primary at surgery; reactionary within hours; secondary up to 14 days (infection). Control by pressure, cautery, suturing, hemostatic sponges, bone wax (p1120-1122)."},
             {"name": "Dry socket", "badge": "Fibrinolytic alveolitis", "hemodynamics": "Plasminogen to plasmin | Metronidazole",
-             "summary": "Acute pain with denuded socket walls; irrigation, loose medicated dressing, antibiotics, analgesics (p1123-p1124)."},
+             "summary": "Acute pain with denuded socket walls; irrigation, loose medicated dressing, antibiotics, analgesics (p1123-1124)."},
             {"name": "Oroantral communication", "badge": "2 mm threshold", "hemodynamics": "Nose-blowing test | Sinus regimen",
              "summary": "Under 2 mm clot organizes; over 2 mm hemostatic agent and suture, then buccal flap; no nose blowing 10-14 days, antibiotics 7 days (p1116, p1120)."},
             {"name": "Nerve injuries", "badge": "IAN, lingual, mental", "hemodynamics": "Regeneration 2-6 months",
-             "summary": "Record sensory loss at each visit; decompression or microsurgery when needed; refer (p1124-p1125)."},
+             "summary": "Record sensory loss at each visit; decompression or microsurgery when needed; refer (p1124-1125)."},
         ],
     },
 }
@@ -320,9 +320,9 @@ EXO_COMPARISONS = [
 
 # ---------------------------------------------------------------- Cheat sheet rows
 EXO_CHEAT_KEY_POINTS = [
-    "Exodontia: Howe's ideal extraction, indications (caries 49%, periodontal 41%) and absolute contraindications (OMS Reference, p287-p289).",
-    "Forceps: maxillary 180 degrees, mandibular right angle; elevator wedge MA 2.5, wheel and axle MA 4.6; apical pressure first (p289-p300).",
-    "Extraction complications: hemorrhage types, dry socket (metronidazole 3-4 days), oroantral communication (2 mm threshold), pressure pack 30 minutes (p301, p1120-p1124).",
+    "Exodontia: Howe's ideal extraction, indications (caries 49%, periodontal 41%) and absolute contraindications (OMS p287-289).",
+    "Forceps: maxillary 180 degrees, mandibular right angle; elevator wedge MA 2.5, wheel and axle MA 4.6; apical pressure first (p289-300).",
+    "Extraction complications: hemorrhage types, dry socket (metronidazole 3-4 days), oroantral communication (2 mm threshold), pressure pack 30 minutes (p301, p1120-1124).",
 ]
 
 EXO_CHEAT_SECTIONS = {
@@ -332,13 +332,13 @@ EXO_CHEAT_SECTIONS = {
 |---|---|
 | Indications by frequency | **Severe caries 49%**, **severe periodontal disease 41%** `[p287]` |
 | Absolute contraindications | Irradiated area **6 months to 1 year**; **MI within 6 months**; central hemangioma/AV malformation/aneurysm; pregnancy 1st and last trimester; malignant tumor site `[p289]` |
-| Forceps geometry | Maxillary **180 degrees**; mandibular **right angle** `[p290-p291]` |
+| Forceps geometry | Maxillary **180 degrees**; mandibular **right angle** `[p290-291]` |
 | Beak position | Below CEJ (mandibular); above CEJ (maxillary) `[p289]` |
-| Mechanical advantage | Wedge **2.5**; wheel and axle **4.6** `[p294-p295]` |
+| Mechanical advantage | Wedge **2.5**; wheel and axle **4.6** `[p294-295]` |
 | Chair for maxillary teeth | Occlusal plane **45-60 degrees**; occlusal level **8 cm** below shoulder `[p297]` |
 | Chair for mandibular teeth | Plane parallel or **10 degrees**; **16 cm** below elbow; elbow angle **120 degrees** `[p297]` |
 | Operator position | Front and right; **11 o'clock** behind for right mandibular molars; **8 o'clock** for mandibular anteriors `[p297]` |
-| Simple extraction steps | Sever attachment, elevator luxation (optional), adapt forceps, major movements, traction, compress socket `[p299-p300]` |
+| Simple extraction steps | Sever attachment, elevator luxation (optional), adapt forceps, major movements, traction, compress socket `[p299-300]` |
 | Hemorrhage types | Primary at surgery; reactionary within hours; secondary up to **14 days** `[p1120]` |
 | Dry socket | Plasminogen to plasmin; metronidazole **3-4 days**; dressing changed 24 h, alternate days, then every 3-4 days `[p1123]` |
 | Oroantral communication | **2 mm** threshold; no nose blowing **10-14 days**; antibiotics **7 days** `[p1116]` |
@@ -351,7 +351,7 @@ EXO_CHEAT_SECTIONS = {
 
 # ================================================================ Chapter 19 (minor oral surgery principles)
 def _svg_principles_oral():
-    body = _t(14, 18, "Principles of oral surgery (OMS Reference p302)", 11, "#0f172a", weight="bold")
+    body = _t(14, 18, "Principles of oral surgery (OMS p302)", 11, "#0f172a", weight="bold")
     names = ["1 Surgical diagnosis", "2 Basic necessities", "3 Aseptic technique", "4 Incision planning", "5 Flap design",
              "6 Tissue handling", "7 Hemostasis", "8 Dead space", "9 Decontamination / debridement", "10 Suturing",
              "11 Edema control", "12 Infection control", "13 Nutrition, follow-up"]
@@ -390,7 +390,7 @@ def _svg_postage():
             body += _line(x + 56, 96, x + 56, 66)
         body += _t(x + 56, 158, lb, 8, "#334155", "middle")
     body += _t(14, 190, "Controlled bone removal, controlled sectioning, no uncontrolled fracture of the alveolar process", 9)
-    body += _t(14, 206, "Source: OMS Reference p305", 8, "#64748b")
+    body += _t(14, 206, "Source: OMS p305", 8, "#64748b")
     return _svg(640, 214, body, 640)
 
 
@@ -419,7 +419,7 @@ def _svg_flaps():
         if i == 1:
             body += _t(x + 74, 168, "one vertical release", 8, "#475569", "middle")
     body += _t(14, 200, "Flap length no more than twice the width of the base; sutures over solid healthy bone", 9)
-    body += _t(14, 214, "Source: OMS Reference p307-p309", 8, "#64748b")
+    body += _t(14, 214, "Source: OMS p307-309", 8, "#64748b")
     return _svg(640, 222, body, 640)
 
 
@@ -438,7 +438,7 @@ def _svg_hemostasis():
         body += f'<line x1="390" y1="{yy}" x2="590" y2="{yy}" stroke="#b91c1c" stroke-width="2" stroke-dasharray="6,3"/>'
         body += _t(396, yy - 4, lab, 8.5)
     body += _t(380, 160, "Also: pressure dressing 12-18 h,", 8.5) + _t(380, 172, "packing, suction / nonsuction drains", 8.5)
-    body += _t(14, 214, "Source: OMS Reference p309-p310", 8, "#64748b")
+    body += _t(14, 214, "Source: OMS p309-310", 8, "#64748b")
     return _svg(640, 224, body, 640)
 
 
@@ -454,7 +454,7 @@ EXO_FLASHCARDS.update({
         ("First dictum of medicine and surgery?", "Primum Non Nocere: first do no harm (OMS Reference [p302])."),
         ("Define minor oral surgery by time.", "Procedures a dentist can comfortably complete in not more than 30 minutes (OMS Reference [p302])."),
         ("Basic purpose of surgery?", "Elimination of disease, prevention of disease, removal of damaged or redundant tissue, improvement of function and esthetics (OMS Reference [p302])."),
-        ("Three basic principles of surgical extraction?", "Adequate access, unimpeded path of removal, controlled force (OMS Reference [p305-p306])."),
+        ("Three basic principles of surgical extraction?", "Adequate access, unimpeded path of removal, controlled force (OMS Reference [p305-306])."),
         ("Why call the oral cavity a barometer?", "It reflects general systemic health; oral abnormalities can manifest systemic disease (OMS Reference [p302])."),
         ("What does adequate visibility depend on?", "Access, light source and a clean field free from excessive bleeding (OMS Reference [p306])."),
         ("Surgeon and assistant precautions?", "Eye glasses, mask, surgical cap, gloves (OMS Reference [p306])."),
@@ -473,7 +473,7 @@ EXO_FLASHCARDS.update({
         ("Most common flap?", "Envelope flap, raised to the apical one-third of the tooth (OMS Reference [p308])."),
         ("Semilunar flap distance?", "At least 5 mm from the free gingival margin (OMS Reference [p307, p309])."),
         ("Flap length to base?", "Length no more than twice the width of the base (OMS Reference [p307])."),
-        ("Flap complications?", "Tearing, necrosis and dehiscence (OMS Reference [p307-p308])."),
+        ("Flap complications?", "Tearing, necrosis and dehiscence (OMS Reference [p307-308])."),
         ("Where to avoid incisions?", "Canine prominence, mental nerve region (vertical), palate near greater palatine vessels, incisive papilla, bony lesions, freni, lingual mandible vertical (OMS Reference [p307])."),
     ]),
     "exo_ch19_tissue_handling_hemostasis_dead_space_debridement": _fc([
@@ -494,9 +494,9 @@ EXO_PRESETS.update({
             {"name": "Purpose and definition", "badge": "30 minutes", "hemodynamics": "Primum Non Nocere",
              "summary": "Minor oral surgery is completed by a dentist in not more than 30 minutes; purposes are eliminating or preventing disease, removing tissue, improving function and esthetics (p302)."},
             {"name": "Surgical diagnosis", "badge": "History + lesion", "hemodynamics": "Clinical characteristics | Systemic link",
-             "summary": "Identify the problem, reason logically, relate the problems, gather examination, laboratory and imaging data and the history of the lesion (p302-p303)."},
+             "summary": "Identify the problem, reason logically, relate the problems, gather examination, laboratory and imaging data and the history of the lesion (p302-303)."},
             {"name": "Three basic principles", "badge": "Access, path, force", "hemodynamics": "Visibility | Light | Dry field",
-             "summary": "Adequate access, unimpeded path of removal and controlled force (p305-p306)."},
+             "summary": "Adequate access, unimpeded path of removal and controlled force (p305-306)."},
             {"name": "Preparation", "badge": "Patient, equipment, assistant", "hemodynamics": "Consent | Sterile kit | Four-handed",
              "summary": "Comfort and informed consent, sterilized kit, light and suction, skilled assistant, universal precautions (p306)."},
         ],
@@ -507,7 +507,7 @@ EXO_PRESETS.update({
             {"name": "Indications", "badge": "Ten groups", "hemodynamics": "Resistant | Retained roots | Brittle | Impacted",
              "summary": "Resistant teeth, retained roots, failed extraction, root-filled brittle teeth, hypercementosis/ankylosis, geminated/dilacerated teeth, sclerosis, pathology, impacted teeth (p303)."},
             {"name": "Radiographic assessment", "badge": "Vital structures, roots, bone", "hemodynamics": "Sinus | IAN | Mental nerve",
-             "summary": "Relation to sinus, inferior alveolar canal, mental nerve and adjacent roots; root number, width, curvature, length; bone density (p303-p304)."},
+             "summary": "Relation to sinus, inferior alveolar canal, mental nerve and adjacent roots; root number, width, curvature, length; bone density (p303-304)."},
             {"name": "Multiple extractions", "badge": "Fixed order", "hemodynamics": "Envelope flap | Alveoloplasty",
              "summary": "Posteriors except first molar, anteriors except canines, first molar, canine; maxilla then mandible (p304)."},
             {"name": "Postage stamp technique", "badge": "Controlled", "hemodynamics": "Bur holes | Window | Sectioning",
@@ -520,7 +520,7 @@ EXO_PRESETS.update({
             {"name": "Envelope flap", "badge": "Most common", "hemodynamics": "Gingival margin | Apical one-third",
              "summary": "Incision along the free gingival margin including papillae; raised to the apical one-third of the tooth (p308)."},
             {"name": "Two-sided triangular", "badge": "One release", "hemodynamics": "Obtuse angle | Interproximal",
-             "summary": "Envelope plus one vertical releasing incision, never directly on the facial aspect of the tooth (p308-p309)."},
+             "summary": "Envelope plus one vertical releasing incision, never directly on the facial aspect of the tooth (p308-309)."},
             {"name": "Three-sided rhomboid", "badge": "Two releases", "hemodynamics": "Base wider than apex",
              "summary": "Second vertical incision in the opposite direction to improve access (p309)."},
             {"name": "Semilunar", "badge": "5 mm", "hemodynamics": "Periapical surgery",
@@ -535,7 +535,7 @@ EXO_PRESETS.update({
             {"name": "Ligation and dressing", "badge": "Large vessels", "hemodynamics": "Linen | Tie-over 2-3 days",
              "summary": "Nonabsorbable linen ligature for a severed vessel; compression dressing with tie-over sutures for oozing (p309)."},
             {"name": "Dead space", "badge": "Hematoma", "hemodynamics": "Multilayer | 12-18 h pressure",
-             "summary": "Avoid by multilayer closure, pressure dressing, packing and drains (p309-p310)."},
+             "summary": "Avoid by multilayer closure, pressure dressing, packing and drains (p309-310)."},
             {"name": "Debridement", "badge": "Decontamination", "hemodynamics": "Irrigation | Antibiotic prophylaxis",
              "summary": "Irrigate during and at the end of surgery, remove necrotic tissue and foreign bodies, medicated mouthwash after meals (p310)."},
         ],
@@ -543,7 +543,7 @@ EXO_PRESETS.update({
 })
 
 EXO_CHEAT_KEY_POINTS.append(
-    "Minor surgery (Ch 19): 30-minute rule, order of multiple extractions, flap length no more than twice the base, semilunar flap 5 mm, hemostasis pressure 20-30 s and 5-10 min (OMS Reference, p302-p310)."
+    "Minor surgery (Ch 19): 30-minute rule, order of multiple extractions, flap length no more than twice the base, semilunar flap 5 mm, hemostasis pressure 20-30 s and 5-10 min (OMS p302-310)."
 )
 
 EXO_CHEAT_SECTIONS["ch19"] = {
@@ -552,7 +552,7 @@ EXO_CHEAT_SECTIONS["ch19"] = {
 |---|---|
 | First dictum | **Primum Non Nocere** `[p302]` |
 | Minor oral surgery | Completed in **not more than 30 minutes** `[p302]` |
-| Three basic principles | **Access, unimpeded path of removal, controlled force** `[p305-p306]` |
+| Three basic principles | **Access, unimpeded path of removal, controlled force** `[p305-306]` |
 | Order of multiple extractions | Max posteriors except first molar, anteriors except canines, first molar, canine; then mandible `[p304]` |
 | Extraoral incision lines | **Langer's lines** `[p306]` |
 | Grasps | **Pen grasp** intraoral; **table knife grasp** extraoral `[p306]` |
@@ -569,7 +569,7 @@ EXO_CHEAT_SECTIONS["ch19"] = {
 
 # ================================================================ Chapter 20 (impacted teeth)
 def _svg_causes():
-    body = _t(14, 18, "Causes of impaction (OMS Reference p313-p314)", 11, "#0f172a", weight="bold")
+    body = _t(14, 18, "Causes of impaction (OMS p313-314)", 11, "#0f172a", weight="bold")
     body += '<line x1="20" y1="120" x2="520" y2="120" stroke="#334155" stroke-width="3"/>'
     body += _b(520, 100, 110, 40, ["Impacted", "tooth"], _RED, 10)
     tops = [(100, "Local causes"), (250, "Systemic causes"), (400, "Theories")]
@@ -585,7 +585,7 @@ def _svg_causes():
 
 
 def _svg_supernumerary():
-    body = _t(14, 18, "Supernumerary teeth: positions (OMS Reference p312)", 11, "#0f172a", weight="bold")
+    body = _t(14, 18, "Supernumerary teeth: positions (OMS p312)", 11, "#0f172a", weight="bold")
     body += '<path d="M60,170 Q320,-10 580,170" fill="none" stroke="#94a3b8" stroke-width="22" stroke-linecap="round"/>'
     for i in range(7):
         x = 215 + i * 35
@@ -615,7 +615,7 @@ def _svg_pericoronitis():
     body += _t(350, 148, "Spread: abscess, cellulitis, Ludwig's angina", 8.5, "#b91c1c", weight="bold")
     body += _t(350, 164, "Treat: antibiotics, irrigation, chlorhexidine / H2O2,", 8.5) + _t(350, 176, "operculectomy, extraction if recurrent", 8.5)
     body += _t(14, 204, "Frequency by type: vertical 23%, mesioangular 15%, distoangular 8%, horizontal 3%", 9)
-    body += _t(14, 218, "Source: OMS Reference p316", 8, "#64748b")
+    body += _t(14, 218, "Source: OMS p316", 8, "#64748b")
     return _svg(640, 226, body, 640)
 
 
@@ -635,12 +635,12 @@ def _svg_winter_classes():
     body += _b(14, 158, 190, 40, ["Class I", "sufficient ramus space"], _GRN, 9)
     body += _b(224, 158, 190, 40, ["Class II", "space less than crown width"], _AMB, 9)
     body += _b(434, 158, 190, 40, ["Class III", "embedded in the ramus"], _RED, 9)
-    body += _t(14, 216, "Source: OMS Reference p317-p318 (Winter 1926; Pell and Gregory 1933)", 8, "#64748b")
+    body += _t(14, 216, "Source: OMS p317-318 (Winter 1926; Pell and Gregory 1933)", 8, "#64748b")
     return _svg(640, 224, body, 640)
 
 
 def _svg_winter_lines():
-    body = _t(14, 18, "Winter's lines (OMS Reference p328)", 11, "#0f172a", weight="bold")
+    body = _t(14, 18, "Winter's lines (OMS p328)", 11, "#0f172a", weight="bold")
     body += '<rect x="40" y="70" width="40" height="70" rx="8" fill="#fff" stroke="#475569" stroke-width="2"/>'
     body += '<rect x="100" y="70" width="40" height="70" rx="8" fill="#fff" stroke="#475569" stroke-width="2"/>'
     body += '<g transform="translate(205,120) rotate(-30)"><rect x="-22" y="-30" width="44" height="60" rx="9" fill="#fde68a" stroke="#b45309" stroke-width="2"/></g>'
@@ -672,7 +672,7 @@ def _svg_flap_bone():
     body += _t(380, 86, "Bur: no 7/8 round, 702/703 fissure,", 8.5) + _t(380, 98, "12,000-20,000 rpm, copious saline", 8.5)
     body += _t(380, 118, "Sectioning: 1/2 to 3/4 with bur, rest", 8.5) + _t(380, 130, "with elevator; top segment larger", 8.5)
     body += _t(380, 150, "Closure: 3-0 black silk, 7 days,", 8.5) + _t(380, 162, "suture distal to 2nd molar first", 8.5)
-    body += _t(14, 188, "Source: OMS Reference p330-p337", 8, "#64748b")
+    body += _t(14, 188, "Source: OMS p330-337", 8, "#64748b")
     return _svg(640, 196, body, 640)
 
 
@@ -694,7 +694,7 @@ def _svg_coronectomy():
             body += f'<path d="M{x+80},68 L{x+84},128 M{x+120},68 L{x+116},128" stroke="#475569" stroke-width="7" fill="none"/>'
         body += _t(x + 98, 170, ttl, 8.5, "#334155", "middle")
     body += _t(14, 204, "Healthy patients 40 years and above. Special consent: infection risk, root walkout, root migration (14-81%)", 9)
-    body += _t(14, 218, "Source: OMS Reference p338, p342 (blue = IAN canal)", 8, "#64748b")
+    body += _t(14, 218, "Source: OMS p338, p342 (blue = IAN canal)", 8, "#64748b")
     return _svg(640, 226, body, 640)
 
 
@@ -723,7 +723,7 @@ EXO_FLASHCARDS.update({
         ("Paramolar and distomolar?", "Buccal or palatal to molars; distal to third molars (OMS Reference [p312])."),
         ("Most accepted theory?", "Epithelial remnants of the dental lamina (OMS Reference [p312])."),
         ("Sex and site?", "Males 2:1; premaxilla 79.0-88.9% (OMS Reference [p312])."),
-        ("Order of impacted supernumeraries?", "Mesiodens, upper central incisors, premolars, upper lateral incisors, fourth molars (OMS Reference [p312-p313])."),
+        ("Order of impacted supernumeraries?", "Mesiodens, upper central incisors, premolars, upper lateral incisors, fourth molars (OMS Reference [p312-313])."),
         ("Incidence of impacted mandibular third molars and maxillary canines?", "17-32% and 3.58-8.80% (OMS Reference [p313])."),
     ]),
     "exo_ch20_indications_pericoronitis_risk_benefit": _fc([
@@ -741,7 +741,7 @@ EXO_FLASHCARDS.update({
         ("Pell and Gregory classes?", "I sufficient space; II less than crown width; III totally embedded in the ramus (OMS Reference [p318])."),
         ("Quek angulation ranges?", "Vertical 10 to -10; mesioangular 11-79; horizontal 80-100; distoangular -11 to -79; others 111 to -80 degrees (OMS Reference [p319])."),
         ("SA and NSA?", "Sinus approximation: no or thin bone; no sinus approximation: 2 mm or more bone (OMS Reference [p319])."),
-        ("Maxillary canine classes?", "I palatal, II labial, III both, IV between incisors and first premolar, V edentulous maxilla (OMS Reference [p319-p322])."),
+        ("Maxillary canine classes?", "I palatal, II labial, III both, IV between incisors and first premolar, V edentulous maxilla (OMS Reference [p319-322])."),
         ("Modified AAOMS classes?", "Soft-tissue, partial bony, complete bony, complete bony with unusual complication (OMS Reference [p317])."),
     ]),
     "exo_ch20_radiology_difficulty_indices": _fc([
@@ -750,17 +750,17 @@ EXO_FLASHCARDS.update({
         ("Difficulty index grades?", "7-10 very difficult; 5-7 moderately difficult; 3-4 minimally difficult (OMS Reference [p328])."),
         ("Which imaging shows the IAN exactly?", "CBCT (OMS Reference [p322])."),
         ("Signs of IAN risk?", "Darkening, narrowing, deflection of the root; loss of tram lines; hour-glass or diverted canal (OMS Reference [p324])."),
-        ("WHARFE and Parant?", "WHARFE: MacGregor 1985; Parant: levels I forceps only to IV complex with root section (OMS Reference [p328-p329])."),
+        ("WHARFE and Parant?", "WHARFE: MacGregor 1985; Parant: levels I forceps only to IV complex with root section (OMS Reference [p328-329])."),
         ("Factors making removal easier?", "Large follicular sac, fused conical roots, young pliable bone (OMS Reference [p322, p326])."),
     ]),
     "exo_ch20_surgical_removal_technique": _fc([
         ("Who first described surgical access?", "John Tomes, 1849 (OMS Reference [p330])."),
-        ("Why no lingual distal incision?", "The lingual nerve may lie at or above the crest in about 17% (OMS Reference [p330-p331])."),
+        ("Why no lingual distal incision?", "The lingual nerve may lie at or above the crest in about 17% (OMS Reference [p330-331])."),
         ("Burs and speed?", "No 7/8 round or 702/703 fissure carbide bur; 12,000-20,000 rpm with copious saline (OMS Reference [p332])."),
         ("Moore Gillbe collar?", "Buccal gutter in cancellous bone to the cervical level, distal aspect cleared, lingual plate not cut (OMS Reference [p333])."),
         ("Lingual split technique?", "Sir William Kelsey Fry 1933, popularized by Ward; saucerization reduces the blood clot (OMS Reference [p334])."),
         ("Sectioning rule?", "Bur one-half to three-fourths then elevator; top segment bigger than bottom; 1.5 mm fissure bur (OMS Reference [p335])."),
-        ("Closure?", "3-0 black silk, interrupted, 7 days; distal suture first and watertight (OMS Reference [p336-p337])."),
+        ("Closure?", "3-0 black silk, interrupted, 7 days; distal suture first and watertight (OMS Reference [p336-337])."),
         ("Most difficult impaction?", "Distoangular (OMS Reference [p336])."),
     ]),
     "exo_ch20_germectomy_coronectomy_complications": _fc([
@@ -806,7 +806,7 @@ EXO_PRESETS.update({
             {"name": "Pericoronitis", "badge": "27-34%", "hemodynamics": "Operculum | Food entrapment",
              "summary": "Acute infection of the gingiva over a partially erupted third molar; Peptostreptococcus, Fusobacterium, Bacteroides (p316)."},
             {"name": "Indications", "badge": "Recurrent infection, caries, resorption", "hemodynamics": "5 mm pocket | Cyst 1-5%",
-             "summary": "Pericoronitis, periodontal defect, caries 3-28%, resorption 7-24%, cysts and tumors, orthognathic and orthodontic planning (p314-p315)."},
+             "summary": "Pericoronitis, periodontal defect, caries 3-28%, resorption 7-24%, cysts and tumors, orthognathic and orthodontic planning (p314-315)."},
             {"name": "Risks of intervention", "badge": "Transient, permanent, major", "hemodynamics": "Nerve | Alveolitis | Fracture",
              "summary": "Sensory alteration, alveolitis, trismus; periodontal, adjacent tooth and TMJ injury; major nerve, infection, fracture (p316)."},
             {"name": "Treatment ladder", "badge": "Medical then surgical", "hemodynamics": "Antibiotics | Operculectomy | Extraction",
@@ -817,13 +817,13 @@ EXO_PRESETS.update({
         "title": "Impaction Classification",
         "types": [
             {"name": "Winter", "badge": "1926", "hemodynamics": "Angulation | Depth A, B, C",
-             "summary": "Six angulations (mesioangular, horizontal, vertical, distoangular, transverse, inverted) and depth positions A to C (p317-p318)."},
+             "summary": "Six angulations (mesioangular, horizontal, vertical, distoangular, transverse, inverted) and depth positions A to C (p317-318)."},
             {"name": "Pell and Gregory", "badge": "1933", "hemodynamics": "Class I, II, III",
              "summary": "Space between the ramus and the second molar: sufficient, less than crown width, absent (p318)."},
             {"name": "Quek", "badge": "2003", "hemodynamics": "Protractor degrees",
              "summary": "Vertical 10 to -10; mesioangular 11-79; horizontal 80-100; distoangular -11 to -79; others 111 to -80 (p319)."},
             {"name": "Canines and maxillary third molars", "badge": "Class I to V; SA/NSA", "hemodynamics": "Palatal | Labial | Sinus",
-             "summary": "Maxillary canine Class I palatal to Class V edentulous; third molar sinus approximation versus 2 mm or more bone (p319-p322)."},
+             "summary": "Maxillary canine Class I palatal to Class V edentulous; third molar sinus approximation versus 2 mm or more bone (p319-322)."},
         ],
     },
     "exo_ch20_radiology_difficulty_indices": {
@@ -834,7 +834,7 @@ EXO_PRESETS.update({
             {"name": "Difficulty index", "badge": "3-4, 5-7, 7-10", "hemodynamics": "Angulation + depth + ramus",
              "summary": "Distoangular 4 + Level B 2 + Class II 2 = 8, very difficult (p328)."},
             {"name": "Scales", "badge": "Pell, WHARFE, Pederson, Parant, Malik", "hemodynamics": "1933 | 1985 | 1988 | 1974 | 2016",
-             "summary": "Several scoring systems, each with limits; combine clinical and radiological data (p328-p330)."},
+             "summary": "Several scoring systems, each with limits; combine clinical and radiological data (p328-330)."},
             {"name": "IAN signs", "badge": "Table 20.4", "hemodynamics": "Root | Canal changes",
              "summary": "Root darkening, narrowing, deflection; loss of tram lines; hour-glass and diverted canal (p324)."},
         ],
@@ -843,20 +843,20 @@ EXO_PRESETS.update({
         "title": "Surgical Removal Techniques",
         "types": [
             {"name": "Flap", "badge": "No 15 blade", "hemodynamics": "Anterior release | Sulcular | Distal release",
-             "summary": "Distal incision over the external oblique ridge, never lingual; avoid very high extension (p330-p331)."},
+             "summary": "Distal incision over the external oblique ridge, never lingual; avoid very high extension (p330-331)."},
             {"name": "Bone removal", "badge": "Bur or chisel", "hemodynamics": "Moore Gillbe collar | Lingual split",
-             "summary": "No 7/8 round or 702/703 fissure bur with irrigation; buccal gutter; Fry's lingual split technique (p332-p334)."},
+             "summary": "No 7/8 round or 702/703 fissure bur with irrigation; buccal gutter; Fry's lingual split technique (p332-334)."},
             {"name": "Sectioning", "badge": "Odontectomy", "hemodynamics": "Top segment larger",
-             "summary": "Bur one-half to three-fourths then elevator; method differs by impaction type (p335-p336)."},
+             "summary": "Bur one-half to three-fourths then elevator; method differs by impaction type (p335-336)."},
             {"name": "Closure", "badge": "3-0 black silk", "hemodynamics": "7 days | Distal suture first",
-             "summary": "Interrupted sutures, watertight distal to the second molar, few sutures, papilla sutured for palatal canines (p336-p337)."},
+             "summary": "Interrupted sutures, watertight distal to the second molar, few sutures, papilla sutured for palatal canines (p336-337)."},
         ],
     },
     "exo_ch20_germectomy_coronectomy_complications": {
         "title": "Germectomy, Coronectomy and Complications",
         "types": [
             {"name": "Germectomy", "badge": "9-16 years", "hemodynamics": "Under one-third root | S-shaped incision",
-             "summary": "Bowdler Henry lateral trephination of the wisdom tooth crypt with a round bur (p337-p338)."},
+             "summary": "Bowdler Henry lateral trephination of the wisdom tooth crypt with a round bur (p337-338)."},
             {"name": "Coronectomy", "badge": "Age 40 and above", "hemodynamics": "45 degrees | 2-4 mm below crest",
              "summary": "Crown removed, vital roots left to avoid IAN injury; Ecuyer and Debien 1984 (p338)."},
             {"name": "Intraoperative complications", "badge": "By stage", "hemodynamics": "Incision | Bone | Elevation | Debridement",
@@ -888,7 +888,7 @@ EXO_COMPARISONS.extend([
 ])
 
 EXO_CHEAT_KEY_POINTS.append(
-    "Impacted teeth (Ch 20): WHO definition, Winter and Pell and Gregory classes, Winter's lines (red over 5 mm), index 7-10/5-7/3-4, coronectomy at 45 degrees (OMS Reference, p311-p342)."
+    "Impacted teeth (Ch 20): WHO definition, Winter and Pell and Gregory classes, Winter's lines (red over 5 mm), index 7-10/5-7/3-4, coronectomy at 45 degrees (OMS p311-342)."
 )
 
 EXO_CHEAT_SECTIONS["ch20"] = {
@@ -909,7 +909,7 @@ EXO_CHEAT_SECTIONS["ch20"] = {
 | Difficulty index | **7-10** very; **5-7** moderate; **3-4** minimal `[p328]` |
 | Painting solutions | Povidone-iodine **5%** skin, **1%** mucosa; chlorhexidine **7.5%** skin, **0.2%** rinse `[p330]` |
 | Flap blade | **No 15** `[p330]` |
-| Lingual nerve | Above crest in about **17%**; normally **2 mm** below crest, **0.5 mm** lingual `[p330-p331]` |
+| Lingual nerve | Above crest in about **17%**; normally **2 mm** below crest, **0.5 mm** lingual `[p330-331]` |
 | Bur and speed | No 7/8 round or **702/703** fissure; **12,000-20,000 rpm** `[p332]` |
 | Lingual split | **Kelsey Fry 1933**, popularized by Ward `[p334]` |
 | Sectioning | **1/2 to 3/4** with the bur; fissure bur **1.5 mm**, head at least **7 mm** `[p335]` |
@@ -922,7 +922,7 @@ EXO_CHEAT_SECTIONS["ch20"] = {
 
 # ================================================================ Chapter 21 (surgical endodontics)
 def _svg_endo_indications():
-    body = _t(14, 18, "Surgical endodontics: indications and contraindications (OMS Reference p343)", 11, "#0f172a", weight="bold")
+    body = _t(14, 18, "Surgical endodontics: indications and contraindications (OMS p343)", 11, "#0f172a", weight="bold")
     body += _b(230, 28, 180, 30, ["Surgical endodontics"], _SLT)
     heads = [(14, "Failed nonsurgical treatment", _AMB), (224, "Biopsy", _BLU), (434, "Corrective surgery", _GRN)]
     for x, h, pal in heads:
@@ -939,7 +939,7 @@ def _svg_endo_indications():
 
 
 def _svg_apico():
-    body = _t(14, 18, "Apicoectomy and retrograde filling (OMS Reference p344-p346)", 11, "#0f172a", weight="bold")
+    body = _t(14, 18, "Apicoectomy and retrograde filling (OMS p344-346)", 11, "#0f172a", weight="bold")
     labels = ["A. Semilunar incision", "B. Flap reflected", "C. Bur window", "D. Apex exposed", "E. Root tip cut (bevel 0-10 deg)", "F. Curettage", "G. Retrograde cavity", "H. Suturing"]
     for i, lb in enumerate(labels):
         col, row = i % 4, i // 4
@@ -1036,7 +1036,7 @@ EXO_COMPARISONS.append({
 })
 
 EXO_CHEAT_KEY_POINTS.append(
-    "Surgical endodontics (Ch 21): apicoectomy objective is an apical seal; root tip cut at 30-45 degrees (current bevel 0-10); Ochsenbein-Luebke flap; adrenaline pack 1:1,000 (OMS Reference, p343-p346)."
+    "Surgical endodontics (Ch 21): apicoectomy objective is an apical seal; root tip cut at 30-45 degrees (current bevel 0-10); Ochsenbein-Luebke flap; adrenaline pack 1:1,000 (OMS p343-346)."
 )
 
 EXO_CHEAT_SECTIONS["ch21"] = {

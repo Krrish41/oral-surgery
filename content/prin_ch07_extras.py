@@ -8,7 +8,7 @@ from content.prin_extras import (
 
 
 def _svg_chain():
-    body = _title("Chain of infection (OMS Reference p143)")
+    body = _title("Chain of infection (OMS p143)")
     for x, head, sub, pal in ((60, "Pathogen", "infectivity and dose", _RED), (240, "Portal of entry", "exposure", _AMB), (420, "Susceptible host", "", _BLU)):
         body += f'<ellipse cx="{x + 80}" cy="84" rx="96" ry="44" fill="{pal[0]}" stroke="{pal[1]}" stroke-width="2.2"/>'
         body += _t(x + 80, 82, head, 11, "#0f172a", "middle", "bold")
@@ -22,7 +22,7 @@ def _svg_chain():
 
 
 def _svg_ppe():
-    body = _title("Barrier protection of the dental operator (OMS Reference p148-p149)")
+    body = _title("Barrier protection of the dental operator (OMS p148-149)")
     body += '<circle cx="320" cy="92" r="42" fill="#fde68a" stroke="#92400e" stroke-width="1.6"/>'
     body += '<path d="M276 76 Q320 26 364 76 Z" fill="#bae6fd" stroke="#0369a1" stroke-width="1.6"/>'
     body += '<rect x="288" y="78" width="64" height="16" rx="6" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>'
@@ -39,7 +39,7 @@ def _svg_ppe():
 
 
 def _svg_zones_surgery():
-    body = _title("Surgery zones and surface decontamination (OMS Reference p150, p152)")
+    body = _title("Surgery zones and surface decontamination (OMS p150, p152)")
     body += '<rect x="14" y="30" width="370" height="250" rx="8" fill="#e2e8f0" stroke="#475569"/>'
     body += _t(24, 48, "Zone B: rest of clinic (low contamination)", 10, "#0f172a", weight="bold")
     body += '<circle cx="190" cy="170" r="98" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.6" stroke-dasharray="6 4"/>'
@@ -56,7 +56,7 @@ def _svg_zones_surgery():
 
 
 def _svg_needlestick():
-    body = _title("After a needlestick injury (OMS Reference p153-p156)")
+    body = _title("After a needlestick injury (OMS p153-156)")
     body += _b(190, 30, 260, 40, ["Remove gloves, wash with soap and water", "no scrubbing; encourage bleeding"], _RED, 9.5)
     body += _line(320, 70, 320, 86)
     body += _b(190, 86, 260, 34, ["Inform patient; test both for HBV and HIV"], _SLT, 9.5)
@@ -73,7 +73,7 @@ def _svg_needlestick():
 
 
 def _svg_waste():
-    body = _title("Colour coded containers, 1998 rules (OMS Reference p156-p157)")
+    body = _title("Colour coded containers, 1998 rules (OMS p156-157)")
     bins = (("#fde047", "Yellow", "Categories 1,2,3,8", "incineration or", "deep burial"),
             ("#f87171", "Red", "Categories 3,6,7", "autoclave, microwave", "or chemical"),
             ("#93c5fd", "Blue / white", "Categories 4,7", "treat, then destroy", "or shred"),
@@ -92,22 +92,22 @@ _add("prin_ch07_cross_infection", _svg_chain(), [("Cross infection", "Transmissi
     ("Asymptomatic carrier", "No history", "Hard to detect", "Organisms in saliva and blood (p143)."),
     ("Prodromal patient", "Looks well", "Infectious", "Measles, mumps, chickenpox (p143)."),
 ])
-_add("prin_ch07_bacterial_viral", _flow("Agents and barriers (OMS Reference p143-p145)", [
+_add("prin_ch07_bacterial_viral", _flow("Agents and barriers (OMS p143-145)", [
     ("TB", "BCG, gloves, masks, high-level disinfection"), ("Legionella", "flush water lines"), ("Herpes simplex", "gloves; whitlow; acyclovir"),
     ("VZV", "airborne; masks"), ("CMV / rubella", "women of child bearing age; MMR"), ("Coxsackie, influenza", "masks and gloves"),
 ]), [("Commonest herpes to staff", "HSV"), ("HHV-6 disease", "Exanthema subitum")], "Agents", [
-    ("Tuberculosis", "Lipid coat", "Resistant", "Inhalation, ingestion, inoculation (p143-p144)."),
+    ("Tuberculosis", "Lipid coat", "Resistant", "Inhalation, ingestion, inoculation (p143-144)."),
     ("Herpes simplex", "Latent", "Whitlow risk", "90% HSV-1 orolabial (p144)."),
     ("Rubella", "Droplet", "Fetal damage", "MMR for staff (p145)."),
 ])
-_add("prin_ch07_hepatitis", _flow("Hepatitis B and C (OMS Reference p145-p146)", [
+_add("prin_ch07_hepatitis", _flow("Hepatitis B and C (OMS p145-146)", [
     ("HBV", "DNA; incubation 45-180 days"), ("HBsAg", "active infection"), ("HBeAg", "high infectivity"),
     ("HBV prevention", "vaccinate all staff"), ("HCV", "RNA; 80% carriers"), ("HCV late", "cirrhosis, carcinoma"),
 ]), [("Incubation of HBV", "45 to 180 days"), ("Marker of infectivity", "HBeAg")], "Hepatitis", [
     ("HBV", "DNA", "Vaccine", "Mean incubation 75 days (p145)."),
-    ("HCV", "RNA", "No vaccine", "10% overt, 80% carriers (p145-p146)."),
+    ("HCV", "RNA", "No vaccine", "10% overt, 80% carriers (p145-146)."),
 ])
-_add("prin_ch07_hiv", _flow("Oral lesions of HIV (OMS Reference p146)", [
+_add("prin_ch07_hiv", _flow("Oral lesions of HIV (OMS p146)", [
     ("Group I strong", "candidiasis, hairy leukoplakia, HIV gingivitis, NUG, periodontitis, Kaposi, NHL"),
     ("Group II less common", "atypical ulcer, ITP, salivary disease, CMV, HSV, HPV, VZV"),
     ("Group III possible", "bacterial and fungal infections, facial palsy, sinusitis, SCC"),
@@ -134,7 +134,7 @@ _add("prin_ch07_needlestick_pep", _svg_needlestick(), [("HIV needlestick risk", 
     ("HIV", "0.4%", "PEP 28 days", "Zidovudine plus lamivudine basic (p156)."),
     ("HCV", "No prophylaxis", "Monitor", "Liver function and anti-HCV (p153)."),
 ])
-_add("prin_ch07_hiv_theatre", _flow("Theater protocol for high risk patients (OMS Reference p153-p154)", [
+_add("prin_ch07_hiv_theatre", _flow("Theater protocol for high risk patients (OMS p153-154)", [
     ("1 List", "last case; waterproof sheet"), ("2 Team", "double gloves, eyewear, gown"), ("3 Technique", "no touch; kidney tray for sharps"),
     ("4 Spill", "1% hypochlorite 30 min"), ("5 Instruments", "autoclave before washing; 2% glutaraldehyde"), ("6 Room", "1% hypochlorite; no fumigation"),
 ]), [("Spill disinfectant", "1% hypochlorite, 30 min"), ("Specimen fixative", "10% formalin")], "Protocol", [
@@ -154,7 +154,7 @@ PRIN_COMPARISONS.extend([
      "table": [["Genome", "DNA", "RNA"], ["Vaccine", "Yes", "None stated"], ["Carriers", "Occur", "About 80%"]]},
 ])
 PRIN_CHEAT_KEY_POINTS.append(
-    "Infection control (Ch 7): universal precautions for all; HIV needlestick 0.4%, HBV 6-30%; HBIg within 48 h; PEP 28 days; segregate waste by colour (OMS Reference, p147-p157).")
+    "Infection control (Ch 7): universal precautions for all; HIV needlestick 0.4%, HBV 6-30%; HBIg within 48 h; PEP 28 days; segregate waste by colour (OMS p147-157).")
 PRIN_CHEAT_SECTIONS["ch07"] = {
     "title": "Infection Control (Ch 7): Numbers",
     "content": """| Item | Exact Value (`OMS Reference`) |

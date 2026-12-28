@@ -54,7 +54,7 @@ def _add(tid, svg, cards, preset_title, types):
 
 # ================================================================ Chapter 22
 def _svg_anatomy():
-    body = _title("Sagittal section of the TMJ, anterior to the left (OMS Reference p351-p355)")
+    body = _title("Sagittal section of the TMJ, anterior to the left (OMS p351-355)")
     # temporal bone: eminence, fossa, postglenoid tubercle
     body += _p("M140,40 L470,40 L470,120 L420,128 C405,80 370,66 340,70 C300,76 285,130 250,132 C220,132 205,100 140,90 Z", _BONE)
     # external auditory meatus
@@ -101,7 +101,7 @@ def _position(x, cx, cy, label, note):
 
 
 def _svg_movements():
-    body = _title("Condyle and disk during opening (OMS Reference p356)")
+    body = _title("Condyle and disk during opening (OMS p356)")
     body += _position(14, 156, 90, "Closed", "condyle on intermediate zone")
     body += _position(224, 318, 128, "Early opening", "rotation, lower space")
     body += _position(434, 506, 140, "Full opening", "translation, upper space")
@@ -113,7 +113,7 @@ def _svg_movements():
 
 
 def _svg_classification():
-    body = _title("TMJ disorders (OMS Reference p357-p358)")
+    body = _title("TMJ disorders (OMS p357-358)")
     body += _b(235, 28, 170, 28, ["TMJ disorders"], _SLT, 10.5)
     body += _line(290, 56, 160, 76) + _line(350, 56, 480, 76)
     body += _b(30, 76, 260, 34, ["Extrinsic (extra-articular)"], _BLU, 10)
@@ -142,7 +142,7 @@ def _side(x, cx, cy, label):
 
 
 def _svg_dislocation():
-    body = _title("Anterior dislocation and bimanual reduction (OMS Reference p358, p362)")
+    body = _title("Anterior dislocation and bimanual reduction (OMS p358, p362)")
     body += _side(30, 186, 112, "Normal: condyle in fossa")
     body += _side(300, 332, 150, "Dislocated: in front of eminence")
     body += _line(332, 182, 332, 210, color=_CUT)
@@ -165,7 +165,7 @@ def _emin(x, title, note):
 
 
 def _svg_recurrent():
-    body = _title("Operations on the articular eminence (OMS Reference p365-p368)")
+    body = _title("Operations on the articular eminence (OMS p365-368)")
     body += _emin(14, "Dautry", "zygomatic arch cut and depressed")
     body += _p("M58,104 L96,152 L108,143 L76,100 Z", "#fde68a", _CUT)
     body += _emin(222, "Onlay graft (Mayor)", "raises height of eminence")
@@ -178,7 +178,7 @@ def _svg_recurrent():
 
 
 def _svg_approaches():
-    body = _title("Incisions to reach the TMJ, right side (OMS Reference p368-p375)")
+    body = _title("Incisions to reach the TMJ, right side (OMS p368-375)")
     # mandible
     body += _p("M300,108 C300,84 340,84 340,108 L346,236 C346,266 330,276 300,278 L130,268 L128,228 L250,222 C262,196 262,150 258,122 C270,112 290,120 300,108 Z", _BONE)
     # ear and canal
@@ -255,7 +255,7 @@ _add("tmj_ch22_acute_and_long_standing_dislocation", _svg_dislocation(),
      "Dislocation",
      [("Acute", "Complete luxation", "Manual reduction", "Anteromedial commonest (p358)."),
       ("Recurrent", "Subluxation", "Self-reducing", "Hypermobility (p363)."),
-      ("Long-standing", "Over 1 month", "GA, open reduction", "Eminectomy or condylectomy if it fails (p362-p363)."),
+      ("Long-standing", "Over 1 month", "GA, open reduction", "Eminectomy or condylectomy if it fails (p362-363)."),
       ("Superior", "Rare", "Blow on open mouth", "Fracture of fossa roof (p359).")])
 
 _add("tmj_ch22_recurrent_dislocation_and_eminectomy", _svg_recurrent(),
@@ -266,7 +266,7 @@ _add("tmj_ch22_recurrent_dislocation_and_eminectomy", _svg_recurrent(),
      "Recurrent Dislocation Procedures",
      [("Capsule tightening", "Category 1", "Capsulorrhaphy", "Short-lived effect (p365)."),
       ("Mechanical obstacle", "Category 2", "Lindemann, Mayor, Dautry, Findlay", "Poor long-term success (p365)."),
-      ("Direct restraint", "Category 3", "Fascia sling", "Questionable results (p365-p366)."),
+      ("Direct restraint", "Category 3", "Fascia sling", "Questionable results (p365-366)."),
       ("Muscle balance", "Category 4", "Temporalis scarification, pterygoid myotomy", "Restricts opening (p366)."),
       ("Remove obstacle", "Category 5", "Meniscectomy, high condylectomy, eminectomy", "Free movement (p366).")])
 
@@ -276,7 +276,7 @@ _add("tmj_ch22_surgical_approaches", _svg_approaches(),
       ("Facial nerve division point?", "1.5 to 2.8 cm below the canal (OMS Reference [p373])."),
       ("Safe distance for fascial incision?", "Not more than 0.8 cm in front of the canal (OMS Reference [p374]).")],
      "TMJ Approaches",
-     [("Preauricular", "Dingman 1951", "Capsule and disk", "Blair, Thoma and Al-Kayat modifications (p370-p373)."),
+     [("Preauricular", "Dingman 1951", "Capsule and disk", "Blair, Thoma and Al-Kayat modifications (p370-373)."),
       ("Endaural", "Cosmetic", "1 cm into meatus", "Risk of meatal stenosis (p368)."),
       ("Postauricular", "Cosmetic", "Poor access", "Pinna paresthesia and stenosis (p368)."),
       ("Risdon", "Submandibular", "Neck and sigmoid notch", "Cannot reach the head (p369)."),
@@ -291,7 +291,7 @@ TMJ_COMPARISONS.extend([
 ])
 
 TMJ_CHEAT_KEY_POINTS.append(
-    "TMJ (Ch 22): ginglymodiarthrodial joint; disk zones 2, 1, 3 mm; upper space 1.2 mL, lower 0.9 mL; dislocation reduced by downward then backward pressure, barrel bandage 10-14 days; eminence 1.5 cm in front of the meatus; incise temporal fascia within 0.8 cm of the canal (OMS Reference, p351-p375).")
+    "TMJ (Ch 22): ginglymodiarthrodial joint; disk zones 2, 1, 3 mm; upper space 1.2 mL, lower 0.9 mL; dislocation reduced by downward then backward pressure, barrel bandage 10-14 days; eminence 1.5 cm in front of the meatus; incise temporal fascia within 0.8 cm of the canal (OMS p351-375).")
 
 TMJ_CHEAT_SECTIONS["ch22"] = {
     "title": "Temporomandibular Joint (Ch 22): Numbers and Names",
@@ -305,14 +305,14 @@ TMJ_CHEAT_SECTIONS["ch22"] = {
 | Akinbami types | I below, II in front of, III high in front of the eminence `[p359]` |
 | After reduction | Barrel bandage **10-14 days**; analgesics **3-5 days** `[p362]` |
 | Long-standing | Longer than **one month** `[p362]` |
-| Eminectomy | Myrhaug **1951**; eminence **1.5 cm** from meatus; bur **10 degrees** down; dressing **48-72 h** `[p366-p368]` |
-| Facial nerve | Divides **1.5-2.8 cm** below the canal; temporal branch average **2 cm** (0.8-3.5) `[p373-p374]` |
+| Eminectomy | Myrhaug **1951**; eminence **1.5 cm** from meatus; bur **10 degrees** down; dressing **48-72 h** `[p366-368]` |
+| Facial nerve | Divides **1.5-2.8 cm** below the canal; temporal branch average **2 cm** (0.8-3.5) `[p373-374]` |
 | Fascial incision limit | **0.8 cm** in front of the canal `[p374]` |""",
 }
 
 # ================================================================ Chapter 23
 def _svg_pathogenesis():
-    return _flow("How ankylosis forms (OMS Reference p376-p378)", [
+    return _flow("How ankylosis forms (OMS p376-378)", [
         ("Trauma or infection", "condylar fracture, forceps delivery, otitis media"),
         ("Hemarthrosis", "blood in the joint space"),
         ("Prolonged immobility", "limit 3 weeks adult, 2 weeks child"),
@@ -331,7 +331,7 @@ def _sawhney(x, label, note, extra):
 
 
 def _svg_sawhney():
-    body = _title("Sawhney grading of TMJ ankylosis, 1986 (OMS Reference p382)")
+    body = _title("Sawhney grading of TMJ ankylosis, 1986 (OMS p382)")
     bands = "".join(_line(x, 88, x + 6, 96, False, _CUT) for x in (64, 76, 88, 100))
     body += _sawhney(12, "Type I", "fibrous adhesions", bands)
     body += _sawhney(170, "Type II", "bony fusion, notch free",
@@ -353,7 +353,7 @@ def _ramus(x, title, note):
 
 
 def _svg_arthroplasty():
-    body = _title("Operations for ankylosis (OMS Reference p383-p384)")
+    body = _title("Operations for ankylosis (OMS p383-384)")
     body += _ramus(10, "Condylectomy", "cut at the condylar neck")
     body += _p("M76,128 C76,72 144,72 144,128 Z", _BONE)
     body += _line(60, 118, 162, 118, False, _CUT, True)
@@ -366,7 +366,7 @@ def _svg_arthroplasty():
 
 
 def _svg_kaban():
-    return _flow("Kaban, Perrott and Fisher protocol, 1990 (OMS Reference p384-p388)", [
+    return _flow("Kaban, Perrott and Fisher protocol, 1990 (OMS p384-388)", [
         ("1 Early surgery", "do not wait"),
         ("2 Aggressive resection", "gap 1 to 1.5 cm, clear medially"),
         ("3 Same side", "coronoidectomy and temporalis myotomy"),
@@ -379,7 +379,7 @@ def _svg_kaban():
 
 
 def _svg_frey():
-    body = _title("Complications and recurrence (OMS Reference p391-p393)")
+    body = _title("Complications and recurrence (OMS p391-393)")
     body += _b(14, 30, 196, 62, ["Anesthesia", "awake blind intubation,", "aspiration, tongue fall"], _BLU, 9)
     body += _b(222, 30, 196, 62, ["Operative", "maxillary vessels, facial nerve,", "middle cranial fossa, parotid"], _RED, 9)
     body += _b(430, 30, 196, 62, ["Postoperative", "infection, open bite,", "reankylosis"], _AMB, 9)
@@ -398,7 +398,7 @@ _add("tmj_ch23_definition_classification_etiology", _svg_pathogenesis(),
      [("Intra-articular", "True", "Fibrous or bony", "Union between articular surfaces (p376)."),
       ("Extra-articular", "False", "Outside the joint", "Lesions of extra-articular structures (p376)."),
       ("Congenital", "Birth", "Forceps or intrauterine trauma", "Present from birth (p378)."),
-      ("Infective", "44-68%", "Direct or blood spread", "Otitis media, osteomyelitis (p376-p378).")])
+      ("Infective", "44-68%", "Direct or blood spread", "Otitis media, osteomyelitis (p376-378).")])
 
 _add("tmj_ch23_clinical_features_diagnosis_grading", _svg_sawhney(),
      [("Chin in unilateral ankylosis?", "Deviates to the affected side (OMS Reference [p378])."),
@@ -441,7 +441,7 @@ _add("tmj_ch23_complications_frey_syndrome_recurrence", _svg_frey(),
      "Complications",
      [("Anesthetic", "Airway", "Blind intubation", "Aspiration and tongue fall (p391)."),
       ("Operative", "Bleeding and nerve", "Maxillary vessels, facial nerve", "Cranial fossa entry (p391)."),
-      ("Frey's", "Late", "Auriculotemporal nerve", "Gustatory sweating (p392-p393)."),
+      ("Frey's", "Late", "Auriculotemporal nerve", "Gustatory sweating (p392-393)."),
       ("Reankylosis", "Late", "Technique and physiotherapy", "Commoner in children (p393).")])
 
 TMJ_COMPARISONS.extend([
@@ -452,7 +452,7 @@ TMJ_COMPARISONS.extend([
 ])
 
 TMJ_CHEAT_KEY_POINTS.append(
-    "TMJ ankylosis (Ch 23): trauma 26-75%, infection 44-68%; bird face when bilateral; Sawhney I-IV; gap at least 1 cm; Kaban resection 1-1.5 cm and coronoidectomy to 35 mm; costochondral 5th-7th rib (OMS Reference, p376-p393).")
+    "TMJ ankylosis (Ch 23): trauma 26-75%, infection 44-68%; bird face when bilateral; Sawhney I-IV; gap at least 1 cm; Kaban resection 1-1.5 cm and coronoidectomy to 35 mm; costochondral 5th-7th rib (OMS p376-393).")
 
 TMJ_CHEAT_SECTIONS["ch23"] = {
     "title": "TMJ Ankylosis (Ch 23): Numbers and Names",
@@ -471,7 +471,7 @@ TMJ_CHEAT_SECTIONS["ch23"] = {
 
 # ================================================================ Chapter 24
 def _svg_cycle():
-    body = _title("Vicious cycle of MPDS (OMS Reference p395)")
+    body = _title("Vicious cycle of MPDS (OMS p395)")
     body += _b(222, 28, 196, 46, ["Stress, habits, occlusal", "fault or trauma"], _SLT, 9.5)
     body += _b(428, 88, 196, 46, ["Muscle hyperactivity", "and spasm"], _AMB, 9.5)
     body += _b(428, 164, 196, 46, ["Fatigue: lactic acid,", "PGs, bradykinin, histamine"], _RED, 9.5)
@@ -491,7 +491,7 @@ def _rom(y, label, value, width, color):
 
 
 def _svg_range():
-    body = _title("Mandibular range of motion and opening path (OMS Reference p397)")
+    body = _title("Mandibular range of motion and opening path (OMS p397)")
     body += _rom(32, "Vertical opening", "40-50 mm", 250, "#fde68a")
     body += _rom(58, "Protrusion", "10 mm", 55, "#bfdbfe")
     body += _rom(84, "Lateral excursion", "about 10 mm each side", 55, "#bbf7d0")
@@ -508,7 +508,7 @@ def _svg_range():
 
 
 def _svg_imaging():
-    return _flow("What each investigation shows (OMS Reference p399-p401)", [
+    return _flow("What each investigation shows (OMS p399-401)", [
         ("Panoramic", "screens both joints, surfaces and spaces"),
         ("Tomogram", "no superimposition, clear detail"),
         ("Transcranial", "open and closed, condylar movement"),
@@ -530,7 +530,7 @@ def _disc(x, y, label, note, dx, dy):
 
 
 def _svg_derangement():
-    body = _title("Disk and condyle in internal derangement (OMS Reference p401-p403)")
+    body = _title("Disk and condyle in internal derangement (OMS p401-403)")
     body += _disc(20, 56, "Normal", "disk stays over condyle", 0, 6)
     body += _disc(240, 56, "With reduction", "disk forward; click on and click off", -30, 14)
     body += _disc(460, 56, "Without reduction", "closed lock, opening limited", -42, 24)
@@ -539,7 +539,7 @@ def _svg_derangement():
 
 
 def _svg_ladder():
-    return _flow("Treatment ladder for MPDS (OMS Reference p403-p413)", [
+    return _flow("Treatment ladder for MPDS (OMS p403-413)", [
         ("1 Counselling", "reassure, soft diet, habit control"),
         ("2 Drugs", "NSAIDs 14-21 days, short relaxant"),
         ("3 Physiotherapy", "heat, cold, ultrasound, TENS, exercise"),
@@ -552,7 +552,7 @@ def _svg_ladder():
 
 
 def _svg_arthrocentesis():
-    body = _title("Arthrocentesis of the upper joint space (OMS Reference p407)")
+    body = _title("Arthrocentesis of the upper joint space (OMS p407)")
     body += _p("M160,50 C220,56 230,150 280,150 C330,150 350,62 420,62 C462,64 474,86 480,102 L480,34 L160,34 Z", _BONE)
     body += _c(398, 140, 34, _BONE)
     body += _p("M356,118 C372,80 424,80 440,118 C420,100 376,100 356,118 Z", _DISK)
@@ -569,7 +569,7 @@ def _svg_arthrocentesis():
 
 
 def _svg_puncture():
-    body = _title("Arthroscopy puncture points (OMS Reference p410)")
+    body = _title("Arthroscopy puncture points (OMS p410)")
     body += _p("M120,50 C60,56 56,176 100,208 C120,224 146,212 144,192 C142,170 166,160 170,130 C178,76 158,46 120,50 Z", "#fde8e8")
     body += _p("M156,118 C140,112 134,132 148,142 C162,146 170,132 156,118 Z", "#e2e8f0")
     body += _line(150, 128, 560, 106, False, _INK, True)
@@ -602,7 +602,7 @@ _add("tmj_ch24_symptoms_history_examination", _svg_range(),
       ("Palpation duration?", "1 to 2 minutes (OMS Reference [p398])."),
       ("Three history components?", "Physical, psychologic, dental (OMS Reference [p396]).")],
      "Examination",
-     [("Articular", "Joint", "Range, palpation, click", "Index finger laterally and via meatus (p396-p397)."),
+     [("Articular", "Joint", "Range, palpation, click", "Index finger laterally and via meatus (p396-397)."),
       ("Muscular", "Palpation", "Trigger points", "Resistance and biting tests (p398)."),
       ("Dental", "Occlusion", "Open bite, wear, missing teeth", "Gross discrepancies (p398)."),
       ("Cervical", "Posture", "Neck and hyoid", "Related to TMJ function (p399).")])
@@ -613,11 +613,11 @@ _add("tmj_ch24_imaging_psychological_evaluation", _svg_imaging(),
       ("Scan isotope?", "99Tc (OMS Reference [p400])."),
       ("Arthrography contrast volume?", "0.3 to 0.6 mL (OMS Reference [p400]).")],
      "Imaging",
-     [("Panoramic", "Screening", "Both joints", "Surfaces and spaces (p399-p400)."),
+     [("Panoramic", "Screening", "Both joints", "Surfaces and spaces (p399-400)."),
       ("Transcranial", "Function", "Open and closed", "Internal pathology (p400)."),
       ("Arthrography", "Invasive", "Disk", "Contrast then air (p400)."),
       ("CT and MRI", "Noninvasive", "Bone and disk", "Detailed images (p400)."),
-      ("Scintigraphy", "Nuclear", "Active bone", "Early detection (p400-p401).")])
+      ("Scintigraphy", "Nuclear", "Active bone", "Early detection (p400-401).")])
 
 _add("tmj_ch24_internal_derangement", _svg_derangement(),
      [("Define internal derangement.", "Abnormal disk relation to condyle, fossa and eminence (OMS Reference [p401])."),
@@ -647,10 +647,10 @@ _add("tmj_ch24_injections_splints_arthrocentesis", _svg_arthrocentesis(),
       ("Lavage fluid?", "Ringer lactate (OMS Reference [p407])."),
       ("Success of arthrocentesis?", "80% improve (OMS Reference [p408]).")],
      "Procedures",
-     [("Intra-articular injection", "Steroid", "25 G, 2-3 cm", "Upper then lower cavity (p404-p405)."),
-      ("Stabilization splint", "Long term", "4-6 months", "Unloads retrodiscal area (p405-p406)."),
+     [("Intra-articular injection", "Steroid", "25 G, 2-3 cm", "Upper then lower cavity (p404-405)."),
+      ("Stabilization splint", "Long term", "4-6 months", "Unloads retrodiscal area (p405-406)."),
       ("Relaxation splint", "Short term", "Up to 4 weeks", "Anterior platform (p406)."),
-      ("Arthrocentesis", "Lavage", "Two needles", "Washes out mediators (p407-p408).")])
+      ("Arthrocentesis", "Lavage", "Two needles", "Washes out mediators (p407-408).")])
 
 _add("tmj_ch24_arthroscopy_surgical_treatment", _svg_puncture(),
      [("Who popularised arthroscopy?", "Ohnishi 1975 (OMS Reference [p408])."),
@@ -658,7 +658,7 @@ _add("tmj_ch24_arthroscopy_surgical_treatment", _svg_puncture(),
       ("Second puncture?", "20 mm anterior, 10 mm below (OMS Reference [p410])."),
       ("Surgery first introduced by?", "Humphrey 1956 (OMS Reference [p412]).")],
      "Arthroscopy and Surgery",
-     [("Single puncture", "Diagnostic", "One cannula", "Examination and lavage (p410-p411)."),
+     [("Single puncture", "Diagnostic", "One cannula", "Examination and lavage (p410-411)."),
       ("Double puncture", "Therapeutic", "Two entries", "Lysis, shaving, suturing (p411)."),
       ("Condylar shave", "Open", "Few millimetres", "Recontour surface (p413)."),
       ("Disk surgery", "Open", "Graft or alloplast", "Alloplasts may fragment (p413).")])
@@ -671,7 +671,7 @@ TMJ_COMPARISONS.extend([
 ])
 
 TMJ_CHEAT_KEY_POINTS.append(
-    "MPDS (Ch 24): 3:1 female, 15-40 years; trigger points and jump sign; opening 40-50 mm, protrusion and lateral 10 mm; no adrenaline in muscle injections; NSAIDs 14-21 days; stabilization splint 12-18 h; arthrocentesis with Ringer lactate to 200 mL; arthroscopy points 10/2 and 20/10 mm (OMS Reference, p394-p413).")
+    "MPDS (Ch 24): 3:1 female, 15-40 years; trigger points and jump sign; opening 40-50 mm, protrusion and lateral 10 mm; no adrenaline in muscle injections; NSAIDs 14-21 days; stabilization splint 12-18 h; arthrocentesis with Ringer lactate to 200 mL; arthroscopy points 10/2 and 20/10 mm (OMS p394-413).")
 
 TMJ_CHEAT_SECTIONS["ch24"] = {
     "title": "MPDS and Internal Derangement (Ch 24): Numbers and Names",
@@ -683,10 +683,10 @@ TMJ_CHEAT_SECTIONS["ch24"] = {
 | Auriculotemporal block | **27/26 G**, **1 cm**, **1.5 mL** `[p403]` |
 | NSAIDs | **14-21 days** `[p404]` |
 | Ultrasound | **0.7-1.0 W/cm2**, **10 min**, alternate days `[p404]` |
-| Splints | Stabilization **12-18 h**, **4-6 months**; relaxation up to **4 weeks** `[p405-p406]` |
-| Arthrocentesis | Up to **200 mL**; **80%** improve `[p407-p408]` |
+| Splints | Stabilization **12-18 h**, **4-6 months**; relaxation up to **4 weeks** `[p405-406]` |
+| Arthrocentesis | Up to **200 mL**; **80%** improve `[p407-408]` |
 | Arthroscopy | Ohnishi **1975**, **1.7 mm**; points **10/2 mm** and **20/10 mm** `[p408, p410]` |
-| Open surgery | Humphrey **1956**; success **70-80%** `[p412-p413]` |""",
+| Open surgery | Humphrey **1956**; success **70-80%** `[p412-413]` |""",
 }
 
 # == end of chapter entries ==

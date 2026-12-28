@@ -18,7 +18,7 @@ CHAPTERS = [
         "Oral and Maxillofacial Surgery: Definition, History and Scope",
         "8 min read",
         [
-            "A surgical branch correcting diseases, injuries and defects of the head, neck, face and jaws, hard and soft tissues (AOMSI) (OMS Reference, p21).",
+            "A surgical branch correcting diseases, injuries and defects of the head, neck, face and jaws, hard and soft tissues (AOMSI) (OMS p21).",
             "In India it is one of the nine specialties of dentistry, recognized by the Dental Council of India for postgraduate study (p21).",
             "Often seen as the bridge between medicine and dentistry (p21).",
             "Undergraduates handle simple exodontia, extraction complications, office emergencies, apicoectomy and alveoloplasty (p21).",
@@ -62,7 +62,7 @@ CHAPTERS = [
 - **USA, Canada, Australia:** recognized specialty of dentistry.
 - **UK and most of Europe:** specialty of both medicine and dentistry; a **dual degree** is compulsory for conditions needing both backgrounds: head and neck cancers, salivary gland diseases, facial disproportions, facial pain, TMJ disorders.
 - Other specialties of the cranio-oro-maxillofacial region: plastic surgery, neurosurgery, ENT surgery, ophthalmology. Overlap exists, but delineation has become definite; the surgeon has a special niche in the multidisciplinary approach."""),
-            ("Undergraduate and Postgraduate Scope", """(`OMS Reference` [p21-p22])
+            ("Undergraduate and Postgraduate Scope", """(`OMS Reference` [p21-22])
 
 Scope depends on the qualifications and capabilities of the dentist, with a definite distinction in case selection.
 
@@ -126,7 +126,7 @@ Scope depends on the qualifications and capabilities of the dentist, with a defi
         "Goals of Undergraduate Training, Team Approach and Newer Advances",
         "7 min read",
         [
-            "The undergraduate program trains competence in exodontia and minor oral surgery under local anesthesia (OMS Reference, p23).",
+            "The undergraduate program trains competence in exodontia and minor oral surgery under local anesthesia (OMS p23).",
             "Objectives are grouped as knowledge, skills, attitude, communication and research (p23).",
             "A dentist who accepts a patient for oral surgery assumes ethical and legal responsibility and must refer what is beyond ability (p23).",
             "The surgeon is a member of the cleft, craniofacial and polytrauma teams (p24).",
@@ -160,7 +160,7 @@ Scope depends on the qualifications and capabilities of the dentist, with a defi
 - Develop confidence in surgical skill and clinical judgment; encourage continued professional development (continuing education, postgraduate or graduate training for teaching or specialty practice).
 - Teach a standard pattern of intelligent **history taking, examination, critical analysis of findings and full use of diagnostic aids** toward a sound diagnosis.
 - The dentist assumes an **ethical and legal responsibility** on accepting a patient for oral surgery; when not qualified to treat, it is a professional responsibility to **refer appropriately**."""),
-            ("Clinical Procedures to be Trained", """(`OMS Reference` [p23-p24])
+            ("Clinical Procedures to be Trained", """(`OMS Reference` [p23-24])
 
 1. Use basic surgical instruments.
 2. Extract normally erupted teeth.

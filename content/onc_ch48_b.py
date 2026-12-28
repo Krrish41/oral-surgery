@@ -20,7 +20,7 @@ CHAPTERS = [
         "Surgical Resection: Margins, Approaches, Mandibulectomy and Composite Resection",
         "15 min read",
         [
-            "Margin at least 1 cm in all dimensions; under 0.5 cm is compromised (OMS Reference, p1007).",
+            "Margin at least 1 cm in all dimensions; under 0.5 cm is compromised (OMS p1007).",
             "Approaches: peroral, lip split, pull through, median or paramedian mandibulotomy (p1007).",
             "Marginal mandibulectomy: 0.5-1 cm bone margin, keep at least 1 cm of mandible (p1007).",
             "Contraindicated in edentulous or irradiated mandible and gross paramandibular spread (p1007).",
@@ -66,7 +66,7 @@ CHAPTERS = [
 | Inoperable IVB and IVC | Palliative chemotherapy or radiotherapy, palliative RT or CT, symptomatic care |
 
 **Criteria suggesting inoperability (Table 48.5):** fixed neck nodes; recent trismus (gross infratemporal fossa invasion); skull base involvement; extensive soft tissue involvement; distant metastasis."""),
-            ("Composite Resection", """(`OMS Reference` [p1011-p1012])
+            ("Composite Resection", """(`OMS Reference` [p1011-1012])
 
 - The procedure for most locally advanced oral cancers. Margin at least **1 cm** on mucosa, soft tissue and bone; under **0.5 cm** compromised.
 - Removes:
@@ -101,7 +101,7 @@ CHAPTERS = [
         "Reconstruction After Oral Cancer Surgery",
         "8 min read",
         [
-            "Reconstruct every excised tissue with similar tissue (OMS Reference, p1012).",
+            "Reconstruct every excised tissue with similar tissue (OMS p1012).",
             "Objectives: primary healing, oral competence, swallowing, no aspiration, speech (p1012, Table 48.6).",
             "Fibular osteocutaneous flap is the workhorse, used in over 90% of cases, up to 25 cm of bone (p1012).",
             "Anterior mandibular defects need free osteocutaneous flaps (p1012).",
@@ -155,8 +155,8 @@ Reconstruct all excised tissues with similar tissue (mucosa, skin, soft tissue, 
         "Neck Lymph Nodes: Examination, Levels and Management",
         "14 min read",
         [
-            "Palpate from behind, seated, starting at the base of the posterior triangle (OMS Reference, p1012).",
-            "Levels IA submental, IB submandibular, II to IV upper, middle, lower jugular, V posterior, VI central, VII upper mediastinal (p1013-p1014).",
+            "Palpate from behind, seated, starting at the base of the posterior triangle (OMS p1012).",
+            "Levels IA submental, IB submandibular, II to IV upper, middle, lower jugular, V posterior, VI central, VII upper mediastinal (p1013-1014).",
             "Oral cavity primaries spread early to levels I, II and III (p1014).",
             "Extracapsular spread: skin invasion, fixation, cranial nerve paralysis (p1013).",
             "Elective dissection when the primary predicts a significant risk of micrometastasis (p1014).",
@@ -168,7 +168,7 @@ Reconstruct all excised tissues with similar tissue (mucosa, skin, soft tissue, 
             ["Which nerve divides level II?", "What is the boundary between III and IV?", "When is elective dissection preferred?"],
         ),
         [
-            ("Clinical Examination", """(`OMS Reference` [p1012-p1013])
+            ("Clinical Examination", """(`OMS Reference` [p1012-1013])
 
 - Patient seated with head and shoulders at anatomical rest; palpate from behind.
 - Start at the base of the posterior triangles and move up to the superior nuchal line; then anterior triangles up to the lower border of the mandible.
@@ -179,7 +179,7 @@ Reconstruct all excised tissues with similar tissue (mucosa, skin, soft tissue, 
 **Signs of extracapsular spread:** invasion of overlying skin; fixation to deeper tissues; cranial nerve paralysis.
 
 **Assessment of the clinically negative neck:** ultrasound guided FNA, contrast CT, gadolinium MRI."""),
-            ("Lymph Node Levels (AJCC 1998)", """(`OMS Reference` [p1013-p1014])
+            ("Lymph Node Levels (AJCC 1998)", """(`OMS Reference` [p1013-1014])
 
 | Level | Nodes | Boundaries |
 |---|---|---|
@@ -202,7 +202,7 @@ Extra note on IIA and IIB: standard anatomy places IIA in front of and below the
 - Risk rises with T stage at any site.
 - Endophytic more than exophytic.
 - Poorly differentiated more than well differentiated."""),
-            ("Management of the Neck", """(`OMS Reference` [p1014-p1015])
+            ("Management of the Neck", """(`OMS Reference` [p1014-1015])
 
 Depends on neck stage, primary T size and type of treatment for the primary. Minimal or micrometastasis may be controlled by radiotherapy alone. Comprehensive surgical clearance of enlarged nodes gives accurate histology.
 
@@ -239,7 +239,7 @@ Depends on neck stage, primary T size and type of treatment for the primary. Min
         "Neck Dissection: Classification and Skin Incisions",
         "9 min read",
         [
-            "Radical: levels I-V with spinal accessory nerve, sternocleidomastoid and internal jugular vein sacrificed (OMS Reference, p1014).",
+            "Radical: levels I-V with spinal accessory nerve, sternocleidomastoid and internal jugular vein sacrificed (OMS p1014).",
             "Modified radical: levels I-V, one or more non-lymphatic structures; the preserved ones are named (p1014).",
             "Selective: preserves one or more node groups and SAN, IJV, SCM; SND (I-III) stages oral cancer (p1015).",
             "Extended: additional groups or structures such as external carotid artery or level VI (p1015).",
@@ -255,7 +255,7 @@ Depends on neck stage, primary T size and type of treatment for the primary. Min
             ("Radical Neck Dissection", """(`OMS Reference` [p1014])
 
 Removal of all cervical lymphatics and nodes of **levels I-V** with sacrifice of the **spinal accessory nerve, sternocleidomastoid muscle and internal jugular vein**."""),
-            ("Modified Radical Neck Dissection", """(`OMS Reference` [p1014-p1015])
+            ("Modified Radical Neck Dissection", """(`OMS Reference` [p1014-1015])
 
 - Removal of nodes of levels I-V with one or more of the non-lymphatic structures: spinal accessory nerve, internal jugular vein, sternocleidomastoid. In the source's nomenclature the structures **preserved** are named with the operation, for example "MRND (preserving the IJV and the SAN)". The printed sentence says "along with one or more of the non lymphatic structures mentioned", while its naming example refers to what is preserved.
 - The earlier names MND Type I, II and III are no longer used."""),
@@ -294,7 +294,7 @@ Removal of all cervical lymphatics and nodes of **levels I-V** with sacrifice of
         "Adjuvant Therapy, Survival and the Role of the Dental Practitioner",
         "10 min read",
         [
-            "High risk after surgery: T4, multiple nodes, perinodal extension, positive margins: concurrent chemoradiotherapy (OMS Reference, p1016).",
+            "High risk after surgery: T4, multiple nodes, perinodal extension, positive margins: concurrent chemoradiotherapy (OMS p1016).",
             "Cisplatin 100 mg/m2 every 3 weeks or 30-40 mg/m2 weekly; low risk: radiotherapy 57-60 Gy in 30 fractions over 6 weeks (p1016).",
             "Stage at presentation is the most important prognostic factor (p1016).",
             "Five year survival: stage I-II 31-100%, stage III-IV 7-41% by site (p1016).",
@@ -307,7 +307,7 @@ Removal of all cervical lymphatics and nodes of **levels I-V** with sacrifice of
             ["Which drug is given with radiotherapy?", "What determines prognosis most?", "What is dental oncology?"],
         ),
         [
-            ("Adjuvant Treatment (Flowchart 48.4)", """(`OMS Reference` [p1015-p1016])
+            ("Adjuvant Treatment (Flowchart 48.4)", """(`OMS Reference` [p1015-1016])
 
 Stage III and IV patients need adjuvant radiotherapy; high risk ones need radiotherapy with chemotherapy.
 

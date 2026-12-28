@@ -34,7 +34,7 @@ def _arrow(d, color="#475569", width=1.6):
 
 # ---------------------------------------------------------------- Chapter 50 schematics
 def _svg_cascade():
-    body = _title("Coagulation cascade (OMS Reference p1051)")
+    body = _title("Coagulation cascade (OMS p1051)")
     body += _t(150, 40, "INTRINSIC (PTT)", 10, "#0369a1", "middle", "bold")
     body += _t(490, 40, "EXTRINSIC (PT)", 10, "#b91c1c", "middle", "bold")
     body += _b(70, 48, 160, 26, ["XII to XIIa (contact)"], _BLU, 9)
@@ -54,7 +54,7 @@ def _svg_cascade():
 
 
 def _svg_carotid():
-    body = _title("External carotid artery and its ligation sites (OMS Reference p1056-p1057)")
+    body = _title("External carotid artery and its ligation sites (OMS p1056-1057)")
     body += _p("M300 340 L300 250", stroke="#b91c1c", width=14)
     body += _p("M300 250 Q270 210 265 60", stroke="#b91c1c", width=9)
     body += _p("M300 250 Q330 210 335 60", stroke="#b91c1c", width=9)
@@ -79,7 +79,7 @@ def _svg_carotid():
 
 
 def _svg_hemostasis():
-    return _flow("Four steps of hemostasis and the types of bleeding (OMS Reference p1049-p1050)", [
+    return _flow("Four steps of hemostasis and the types of bleeding (OMS p1049-1050)", [
         ("1 Vasoconstriction", "spasm of the vessel wall reduces flow"),
         ("2 Platelet plug", "primary hemostasis, within seconds"),
         ("3 Coagulation", "fibrin clot: secondary hemostasis, several minutes"),
@@ -90,7 +90,7 @@ def _svg_hemostasis():
 
 
 def _svg_screening():
-    return _flow("Screening tests for a bleeding patient (OMS Reference p1052)", [
+    return _flow("Screening tests for a bleeding patient (OMS p1052)", [
         ("Bleeding time", "platelet function; over 10 minutes is risk"),
         ("Platelet count", "150,000-450,000; surgery above 80,000-100,000"),
         ("Prothrombin time", "extrinsic; 12-14 seconds"),
@@ -99,7 +99,7 @@ def _svg_screening():
 
 
 def _svg_local():
-    return _flow("Local mechanical and thermal hemostasis (OMS Reference p1052-p1054)", [
+    return _flow("Local mechanical and thermal hemostasis (OMS p1052-1054)", [
         ("Pressure", "gauze for at least 5 minutes; Foley no. 20 for nasopharynx"),
         ("Hemostat and ligature", "3-0 silk large artery; 3-0 catgut small"),
         ("Embolization", "femoral route; coils, foam, spheres"),
@@ -113,7 +113,7 @@ def _svg_local():
 
 
 def _svg_agents():
-    return _flow("Chemical and systemic hemostatic agents (OMS Reference p1054-p1055)", [
+    return _flow("Chemical and systemic hemostatic agents (OMS p1054-1055)", [
         ("Styptics", "Monsel solution, tannic acid, Mann, silver nitrate, ferric chloride"),
         ("Bone wax", "plugs bony canals"),
         ("Thrombin, fibrin glue", "make fibrin directly"),
@@ -127,7 +127,7 @@ def _svg_agents():
 
 
 def _svg_hemophilia():
-    return _flow("Surgery in the hemophiliac (OMS Reference p1057-p1059)", [
+    return _flow("Surgery in the hemophiliac (OMS p1057-1059)", [
         ("1 Type and level", "A factor VIII, B factor IX; under 1% severe"),
         ("2 Admit and replace", "VIII 50-75% for major surgery; IX 30-50%"),
         ("3 Dose", "units = rise in % x kg / 2"),
@@ -138,7 +138,7 @@ def _svg_hemophilia():
 
 
 def _svg_vwd():
-    return _flow("Von Willebrand disease and acquired defects (OMS Reference p1059-p1060)", [
+    return _flow("Von Willebrand disease and acquired defects (OMS p1059-1060)", [
         ("Type I, about 70%", "low quantity: desmopressin"),
         ("Type II", "bad quality: IIA, IIB, IIM, IIN; IIB no desmopressin"),
         ("Type III", "severe lack: concentrate, FFP, cryoprecipitate"),
@@ -149,7 +149,7 @@ def _svg_vwd():
 
 
 def _svg_inr():
-    body = _title("Extraction in a patient on oral anticoagulant (OMS Reference p1060-p1061)")
+    body = _title("Extraction in a patient on oral anticoagulant (OMS p1060-1061)")
     body += _b(220, 30, 200, 36, ["Check INR", "consult physician"], _SLT, 10)
     body += _b(60, 110, 220, 40, ["INR below 3.5", "simple extraction, no change"], _GRN, 10)
     body += _b(360, 110, 220, 40, ["Higher or major surgery", "individual assessment"], _RED, 10)
@@ -161,7 +161,7 @@ def _svg_inr():
 
 
 def _svg_shock():
-    body = _title("Vicious cycle of hypovolemic shock (OMS Reference p1061)")
+    body = _title("Vicious cycle of hypovolemic shock (OMS p1061)")
     boxes = ((250, 30, "Blood or fluid loss"), (440, 90, "Low venous return, low output"),
              (440, 190, "Low arterial pressure"), (250, 250, "Myocardial and vasomotor depression"),
              (40, 190, "Sluggish flow, acidosis"), (40, 90, "Capillary leak, more volume lost"))
@@ -176,7 +176,7 @@ def _svg_shock():
 
 
 def _svg_shock_types():
-    return _flow("Types of shock: fault and first treatment (OMS Reference p1061-p1063)", [
+    return _flow("Types of shock: fault and first treatment (OMS p1061-1063)", [
         ("Hypovolemic", "volume lost: fluids and blood"),
         ("Cardiogenic", "pump failure: volume, dopamine 5-10"),
         ("Septic", "infection: fluids, vasopressor, antibiotic, drain"),
@@ -248,7 +248,7 @@ _setup50()
 
 EMERG_CHEAT_KEY_POINTS.append(
     "Hemorrhage and shock (Ch 50): press 5 minutes; platelets above 80,000-100,000 for minor surgery; "
-    "simple extraction with INR below 3.5; urine output above 40 mL/h in shock (OMS Reference, p1049-p1063).")
+    "simple extraction with INR below 3.5; urine output above 40 mL/h in shock (OMS p1049-1063).")
 
 EMERG_CHEAT_SECTIONS["ch50"] = {
     "title": "Hemorrhage and Shock (Ch 50): Numbers and Names",
@@ -267,7 +267,7 @@ EMERG_CHEAT_SECTIONS["ch50"] = {
 
 # ---------------------------------------------------------------- Chapter 51 schematics
 def _svg_cric():
-    body = _title("Cricothyrotomy landmarks (OMS Reference p1077-p1078)")
+    body = _title("Cricothyrotomy landmarks (OMS p1077-1078)")
     body += _p("M150 40 L190 80 L230 40 L250 130 Q190 150 130 130 Z", "#e2e8f0", "#475569", 2)
     body += _p("M140 150 Q190 165 240 150 L238 172 Q190 188 142 172 Z", "#fecaca", "#b91c1c", 2)
     body += _p("M138 196 Q190 214 242 196 L242 224 Q190 242 138 224 Z", "#e2e8f0", "#475569", 2)
@@ -285,7 +285,7 @@ def _svg_cric():
 
 
 def _svg_cpr():
-    return _flow("Basic life support in the dental clinic (OMS Reference p1071-p1073)", [
+    return _flow("Basic life support in the dental clinic (OMS p1071-1073)", [
         ("1 Unresponsive", "not breathing normally: shout, call, ask for AED"),
         ("2 Pulse", "carotid, 5 to 10 seconds"),
         ("3 Compressions", "centre of chest, 2 inches, 100-120 per minute"),
@@ -296,7 +296,7 @@ def _svg_cpr():
 
 
 def _setup51():
-    _add("emerg_ch51_preparedness", _flow("Preventing and preparing for emergencies (OMS Reference p1065)", [
+    _add("emerg_ch51_preparedness", _flow("Preventing and preparing for emergencies (OMS p1065)", [
         ("History", "medical, drug, allergy, by the dentist"), ("Vital signs", "pulse, pressure, breathing, temperature"),
         ("ASA grade", "III and IV: consult physician"), ("Anxiety", "stress reduction, sedation"),
         ("Kit", "crash cart, checked drugs"), ("Team", "BLS, ACLS, mock drills")]),
@@ -305,7 +305,7 @@ def _setup51():
          "Readiness",
          [("Recognize", "history", "ASA and vital signs", "Modify plan."), ("Equip", "kit", "Drugs and devices", "Ready."),
           ("Train", "team", "BLS and drills", "Know roles.")])
-    _add("emerg_ch51_drug_kit", _flow("Emergency kit: drug and indication (OMS Reference p1066)", [
+    _add("emerg_ch51_drug_kit", _flow("Emergency kit: drug and indication (OMS p1066)", [
         ("Adrenaline", "anaphylaxis, arrest"), ("Pheniramine", "allergy"), ("Nitroglycerin", "angina"),
         ("Ephedrine", "hypotension"), ("Atropine", "bradycardia"), ("Salbutamol", "bronchospasm"),
         ("Hydrocortisone", "allergy"), ("Glucose, dextrose, glucagon", "hypoglycemia"), ("Diazepam", "seizure"),
@@ -313,7 +313,7 @@ def _setup51():
          [("Allergy antihistamine?", "Pheniramine"), ("Angina drug?", "Nitroglycerin"), ("Bradycardia drug?", "Atropine"), ("Seizure drug?", "Diazepam")],
          "Essential and optional drugs",
          [("Essential", "every clinic", "Ten items", "Table 51.1."), ("Optional", "advanced training", "Eight items", "Table 51.2.")])
-    _add("emerg_ch51_equipment", _flow("Emergency equipment (OMS Reference p1066-p1069)", [
+    _add("emerg_ch51_equipment", _flow("Emergency equipment (OMS p1066-1069)", [
         ("AED", "ventricular fibrillation"), ("Oxygen", "E cylinder, 6 L/min about 2 hours"), ("Masks and Ambu bag", "positive pressure"),
         ("Oral and nasal airways", "keep patency"), ("Laryngoscope, tubes, Magill", "tube 7 or 8"), ("Laryngeal mask", "3 or 4, blind"),
         ("Oximeter, glucometer, monitor", "measure"), ("Suction, stethoscope, BP", "assess and clear"), ("IV set and cricothyrotomy", "access and airway")]),
@@ -321,14 +321,14 @@ def _setup51():
          "Equipment groups",
          [("Circulation", "heart", "AED, IV", "Shock and fluids."), ("Airway", "breathing", "Oxygen, bag, tubes", "Ventilate."),
           ("Monitoring", "measure", "Oximeter, glucometer", "Diagnose.")])
-    _add("emerg_ch51_drugs_first", _flow("Adrenaline and oxygen doses (OMS Reference p1069-p1070)", [
+    _add("emerg_ch51_drugs_first", _flow("Adrenaline and oxygen doses (OMS p1069-1070)", [
         ("Arrest", "1 mg IV every 3-5 min, flush 20 mL"), ("Low output", "2-10 microgram/min"), ("Asthma, allergy", "0.3 mg IM 1:1,000"),
         ("Nasal prongs", "25-40% at 1-4 L/min"), ("Face mask", "35-70% at 4-15 L/min"), ("Target", "saturation above 90%")]),
          [("Arrest adrenaline?", "1 mg IV"), ("Mask flow?", "4-15 L/min"), ("Atropinizing dose?", "3 mg"), ("Nitroglycerin dose?", "0.4 mg")],
          "Routes",
          [("IV", "fast", "Adrenaline, diazepam, atropine", "Titrate."), ("IM", "muscle", "Adrenaline, pheniramine", "Reliable."),
           ("Inhaled", "airway", "Salbutamol, oxygen", "Repeatable."), ("Sublingual", "mouth", "Nitroglycerin", "Not swallowed.")])
-    _add("emerg_ch51_drugs_second", _flow("Reversal and rescue drugs (OMS Reference p1071)", [
+    _add("emerg_ch51_drugs_second", _flow("Reversal and rescue drugs (OMS p1071)", [
         ("Opioid", "naloxone 0.4 mg"), ("Benzodiazepine", "flumazenil 0.2 mg, max 1 mg"), ("Low sugar", "dextrose 50% or glucagon 1 mg"),
         ("Infarction", "aspirin 150-300 mg chewed"), ("Syncope", "aromatic ammonia"), ("Tachycardia, high BP", "esmolol"),
         ]),
@@ -340,33 +340,33 @@ def _setup51():
          [("Sequence?", "C-A-B"), ("Ratio?", "30:2"), ("Adult depth?", "At least 2 inches"), ("Commonest arrest rhythm?", "Ventricular fibrillation")],
          "Life support levels",
          [("BLS", "all staff", "CPR and AED", "Start at once."), ("ACLS", "surgeon", "Drugs and airway", "Advanced.")])
-    _add("emerg_ch51_syncope", _flow("Syncope and hyperventilation (OMS Reference p1073-p1074)", [
+    _add("emerg_ch51_syncope", _flow("Syncope and hyperventilation (OMS p1073-1074)", [
         ("Syncope", "anxiety, vagal bradycardia, pale, faint"), ("Treat", "supine, legs up, ammonia, oxygen"),
         ("Overbreathing", "PaCO2 under 35, alkalosis"), ("Cycle", "catecholamines and anxiety"),
         ("Treat", "reassure, cupped hands, no oxygen"), ("Refractory", "diazepam or midazolam")]),
          [("Syncope pulse?", "Slow and feeble"), ("Position?", "Supine, legs raised"), ("PaCO2 limit?", "Below 35 mm Hg"), ("Oxygen in overbreathing?", "No")],
          "Fainting and overbreathing",
          [("Syncope", "vagal", "Bradycardia, hypotension", "Lay flat."), ("Hyperventilation", "anxiety", "Hypocapnea", "Raise CO2.")])
-    _add("emerg_ch51_asthma_anaphylaxis", _flow("Anaphylaxis: order of action (OMS Reference p1075)", [
+    _add("emerg_ch51_asthma_anaphylaxis", _flow("Anaphylaxis: order of action (OMS p1075)", [
         ("1 Adrenaline", "0.3 mg IM 1:1,000"), ("2 Airway and oxygen", "monitor"), ("3 Saline", "25-30 mL/kg"),
         ("4 Hydrocortisone", "100 mg once stable"), ("5 Obstructed", "cricothyrotomy"), ("6 After", "name the allergen")]),
          [("Anaphylaxis drug?", "Adrenaline"), ("Route?", "IM"), ("Asthma position?", "Upright"), ("Mild allergy drug?", "Pheniramine")],
          "Allergic emergencies",
          [("Mild", "skin", "Slow onset", "Antihistamine."), ("Anaphylaxis", "type I", "Hypotension, airway", "Adrenaline."),
           ("Asthma", "airway", "Wheeze", "Salbutamol.")])
-    _add("emerg_ch51_glycemic", _flow("Low or high sugar (OMS Reference p1075-p1076)", [
+    _add("emerg_ch51_glycemic", _flow("Low or high sugar (OMS p1075-1076)", [
         ("Hypoglycemia", "sudden; cold wet skin; confusion"), ("Conscious", "sugar by mouth"), ("Unconscious", "dextrose 25-50 mL IV or glucagon 1 mg IM"),
         ("Hyperglycemia", "slow; flushed dry skin; fruity breath"), ("Clinic", "supportive only"), ("Then", "shift to hospital")]),
          [("Commonest cause of low sugar?", "Missed meal"), ("Cold wet skin?", "Hypoglycemia"), ("Fruity breath?", "Ketoacidosis"), ("Glucagon dose?", "1 mg")],
          "Diabetic events",
          [("Hypoglycemia", "common", "Sudden, dangerous", "Give glucose."), ("Hyperglycemia", "rare here", "Days to weeks", "Refer.")])
-    _add("emerg_ch51_chest_pain", _flow("Chest pain in the chair (OMS Reference p1076)", [
+    _add("emerg_ch51_chest_pain", _flow("Chest pain in the chair (OMS p1076)", [
         ("Stop and oxygen", "reduce demand, raise supply"), ("Nitroglycerin", "0.4 mg, every 5 min, max 3 in 15"), ("No relief", "think infarction"),
         ("Aspirin", "150-325 mg chewed"), ("Transfer", "cardiologist early"), ("Arrest", "CPR and AED")]),
          [("Angina duration?", "Within 5 minutes"), ("Contraindication to nitrate?", "Hypotension"), ("Aspirin dose?", "150-325 mg"), ("Damage in infarction?", "Permanent")],
          "Cardiac pain",
          [("Angina", "reversible", "Brief, effort related", "Nitroglycerin."), ("Infarction", "clot", "Persistent, damaging", "Aspirin and transfer.")])
-    _add("emerg_ch51_seizure_overdose", _flow("Seizure and overdose (OMS Reference p1076-p1077)", [
+    _add("emerg_ch51_seizure_overdose", _flow("Seizure and overdose (OMS p1076-1077)", [
         ("Protect", "on side, pad head"), ("Never", "restrain, gag or ventilate in the fit"), ("Status", "diazepam 10 mg IV over 2 min"),
         ("Lidocaine early", "agitation, tinnitus, tremor"), ("Lidocaine late", "low pressure, slow heart, arrest"), ("Lidocaine care", "no antidote: support")]),
          [("Status drug?", "Diazepam"), ("Active seizure length?", "1-2 minutes"), ("Lidocaine antidote?", "None"), ("Opioid antidote?", "Naloxone")],
@@ -377,14 +377,14 @@ def _setup51():
          "Choking",
          [("Mild", "coughing", "Air moves", "Encourage cough."), ("Severe", "silent", "No speech or breath", "Thrusts."),
           ("Failed", "surgical", "Obstruction persists", "Cricothyrotomy.")])
-    _add("emerg_ch51_bp", _flow("Blood pressure emergencies (OMS Reference p1078-p1079)", [
+    _add("emerg_ch51_bp", _flow("Blood pressure emergencies (OMS p1078-1079)", [
         ("Low with slow pulse", "supine, atropine 0.5 mg to 3 mg"), ("Low, normal pulse", "saline, ephedrine 25 mg, phenylephrine"), ("Postural", "raise chair slowly"),
         ("High, no symptoms", "time out, usual drug"), ("High with symptoms", "esmolol 0.5 mg/kg"), ("Stroke signs", "do not lower pressure")]),
          [("Hypotension level?", "Systolic below 90"), ("Nifedipine sublingual?", "Not recommended"), ("Stroke and high BP?", "Do not lower"), ("Atropine maximum?", "3 mg")],
          "Pressure problems",
          [("Vasovagal", "slow pulse", "Atropine", "Supine first."), ("Hypovolemic", "fasting", "Fluids", "Saline."),
           ("Hypertensive", "symptoms", "Esmolol", "Titrate.")])
-    _add("emerg_ch51_stroke", _flow("Stroke and TIA (OMS Reference p1079)", [
+    _add("emerg_ch51_stroke", _flow("Stroke and TIA (OMS p1079)", [
         ("Who", "old, hypertensive, diabetic, atherosclerotic"), ("TIA", "slurred speech, weakness; gone within 24 h"), ("Stroke", "consciousness, speech, face, one side"),
         ("Act", "urgent hospital transfer"), ("Meanwhile", "position, suction, monitor, oxygen"), ("Avoid", "lowering blood pressure")]),
          [("TIA duration?", "Usually under 24 hours"), ("TIA referral?", "Neurologist at once"), ("Lower pressure?", "No"), ("Oxygen?", "Yes")],
@@ -396,7 +396,7 @@ _setup51()
 
 EMERG_CHEAT_KEY_POINTS.append(
     "Dental emergencies (Ch 51): adrenaline 0.3 mg IM for anaphylaxis; sugar for hypoglycemia; nitroglycerin 0.4 mg for angina; "
-    "diazepam 10 mg IV in status epilepticus; C-A-B and 30:2 for arrest (OMS Reference, p1065-p1079).")
+    "diazepam 10 mg IV in status epilepticus; C-A-B and 30:2 for arrest (OMS p1065-1079).")
 
 EMERG_CHEAT_SECTIONS["ch51"] = {
     "title": "Medical Emergencies in the Clinic (Ch 51): Drug Doses",
@@ -411,12 +411,12 @@ EMERG_CHEAT_SECTIONS["ch51"] = {
 | Status epilepticus | Diazepam **10 mg IV** `[p1076]` |
 | Opioid, benzodiazepine | Naloxone 0.4 mg; flumazenil 0.2 mg to 1 mg `[p1077]` |
 | Hypotension with bradycardia | Atropine 0.5 mg, up to 3 mg `[p1078]` |
-| Cardiac arrest | CPR 30:2, AED, adrenaline 1 mg IV `[p1069-p1073]` |""",
+| Cardiac arrest | CPR 30:2, AED, adrenaline 1 mg IV `[p1069-1073]` |""",
 }
 
 # ---------------------------------------------------------------- Chapter 52 schematics
 def _svg_compression():
-    body = _title("External cardiac compression: posture and hand site (OMS Reference p1083-p1084)")
+    body = _title("External cardiac compression: posture and hand site (OMS p1083-1084)")
     body += _p("M40 230 L420 230", stroke="#475569", width=3)
     body += _p("M60 228 Q60 190 100 190 L330 190 Q370 195 372 228 Z", "#e2e8f0", "#475569", 2)
     body += '<circle cx="398" cy="208" r="22" fill="#fde68a" stroke="#475569" stroke-width="2"/>'
@@ -435,7 +435,7 @@ def _svg_compression():
 
 
 def _setup52():
-    _add("emerg_ch52_arrest", _flow("Cardiac arrest: time and diagnosis (OMS Reference p1080-p1081)", [
+    _add("emerg_ch52_arrest", _flow("Cardiac arrest: time and diagnosis (OMS p1080-1081)", [
         ("Unresponsive", "no or abnormal breathing"), ("No central pulse", "carotid or femoral"), ("Other signs", "no heart sounds, dilated pupils, cyanosis"),
         ("4 minutes", "brain damage begins"), ("7 minutes", "irreversible damage"), ("3-5 minutes", "defibrillate VF")]),
          [("Define cardiac arrest.", "Inability of the heart to sustain effective output"), ("Irreversible damage?", "About 7 minutes"),
@@ -443,14 +443,14 @@ def _setup52():
          "Causes of arrest",
          [("Cardiac", "heart", "Coronary disease, blocks", "Commonest group."), ("Hypoxia", "airway", "Obstruction", "Ventilate."),
           ("Drugs and electrolytes", "chemical", "Adrenaline, potassium", "Correct.")])
-    _add("emerg_ch52_airway", _flow("Airway in basic life support (OMS Reference p1081-p1082)", [
+    _add("emerg_ch52_airway", _flow("Airway in basic life support (OMS p1081-1082)", [
         ("Position", "supine on a firm surface"), ("1 Open mouth", "clear vomitus, dentures"), ("2 Head tilt, chin lift", "tongue off pharynx"),
         ("3 Jaw thrust", "lift both mandibular angles"), ("Adjuncts", "Guedel, Safar, laryngeal mask"), ("Obstructed", "back blows, thrusts, finger sweep")]),
          [("Triple maneuver?", "Open, tilt and lift, jaw thrust"), ("What obstructs?", "Tongue and pharyngeal tissue"), ("Back blows?", "Four"), ("Heimlich thrusts?", "6-10")],
          "Airway methods",
          [("Head tilt-chin lift", "two hands", "Head back", "Simple."), ("Jaw thrust", "angles", "Mandible forward", "Both hands."),
           ("Adjunct", "device", "Oral airway, mask", "If available.")])
-    _add("emerg_ch52_breathing", _flow("Expired air resuscitation (OMS Reference p1082-p1083)", [
+    _add("emerg_ch52_breathing", _flow("Expired air resuscitation (OMS p1082-1083)", [
         ("Check", "listen, look, auscultate"), ("Mouth to mouth", "nose pinched, 2 slow breaths"), ("Mouth to nose", "mouth cannot be sealed"),
         ("Mouth to airway", "over an airway"), ("Barrier", "mask or face shield, one-way valve"), ("Mouth to mask", "both hands seal; oxygen port")]),
          [("Initial breaths?", "Two"), ("Mouth to nose when?", "Mouth cannot be sealed"), ("Valve purpose?", "Protect rescuer"), ("Slow breaths why?", "Less gastric distension")],
@@ -460,14 +460,14 @@ def _setup52():
          [("Site?", "Lower half of sternum"), ("Depth?", "2 to 2.4 inches"), ("Current rate (extra)?", "100-120"), ("Elbows?", "Locked")],
          "Compression points",
          [("Position", "firm", "Supine", "On chair is acceptable."), ("Hands", "heel", "Interlocked", "Lower sternum."), ("Force", "body weight", "Straight down", "Full release.")])
-    _add("emerg_ch52_acls", _flow("ACLS surveys and drugs (OMS Reference p1084-p1086)", [
+    _add("emerg_ch52_acls", _flow("ACLS surveys and drugs (OMS p1084-1086)", [
         ("First ABCD", "airway, breathing, circulation, defibrillation"), ("Second ABCD", "intubate, ventilate, IV and drugs, diagnose"), ("Adrenaline", "10 microgram/kg every 5 min"),
         ("Atropine", "bradycardia with low pressure"), ("Lignocaine", "VT: 1 then 0.5 mg/kg"), ("Calcium, bicarbonate", "specific indications")]),
          [("Drug of choice?", "Adrenaline"), ("Lignocaine maximum?", "3 mg/kg"), ("Calcium dose?", "10 mg/kg"), ("D of first survey?", "Defibrillation")],
          "Arrest drugs",
          [("Adrenaline", "pressor", "All arrests", "Coronary perfusion."), ("Atropine", "vagolytic", "Bradycardia", "0.5 mg."),
           ("Lignocaine", "antiarrhythmic", "VT", "Infusion."), ("Bicarbonate", "buffer", "Acidosis", "Side effects.")])
-    _add("emerg_ch52_outcome", _flow("Complications and outcome of CPR (OMS Reference p1086)", [
+    _add("emerg_ch52_outcome", _flow("Complications and outcome of CPR (OMS p1086)", [
         ("Chest", "rib fractures, pneumothorax"), ("Abdomen", "gastric and splenic rupture"), ("Ischemia", "kidney, brain, liver"),
         ("Good", "arrest under 6 min, CPR under 15 min"), ("Poor", "both exceeded: survival almost nil"), ("Recovery", "neurological 50%")]),
          [("Rib complication?", "Fracture"), ("Good arrest time?", "Under 6 minutes"), ("Good CPR time?", "Under 15 minutes"), ("Neuro recovery?", "50%")],
@@ -479,7 +479,7 @@ _setup52()
 
 EMERG_CHEAT_KEY_POINTS.append(
     "CPR (Ch 52): brain damage at 4 minutes, irreversible at 7; adult depth 2 to 2.4 inches; current rate 100-120 and ratio 30:2 "
-    "(the chapter prints older figures) (OMS Reference, p1080-p1086).")
+    "(the chapter prints older figures) (OMS p1080-1086).")
 
 EMERG_CHEAT_SECTIONS["ch52"] = {
     "title": "Cardiopulmonary Resuscitation (Ch 52): Numbers",
@@ -489,7 +489,7 @@ EMERG_CHEAT_SECTIONS["ch52"] = {
 | Defibrillation | Within **3-5 minutes** of VF `[p1080]` |
 | Back blows, thrusts | **4** and **6-10** `[p1082]` |
 | Depth | **2 to 2.4 inches** `[p1084]` |
-| Rate | Printed 100-200 and 80-100; current standard **100-120** `[p1083-p1084]` |
+| Rate | Printed 100-200 and 80-100; current standard **100-120** `[p1083-1084]` |
 | Adrenaline | **10 microgram/kg** every 5 minutes `[p1085]` |
 | Lignocaine | 1 then 0.5 mg/kg; maximum **3 mg/kg** `[p1085]` |
 | Outcome | Arrest under **6** and CPR under **15** minutes `[p1086]` |""",
@@ -499,7 +499,7 @@ EMERG_CHEAT_SECTIONS["ch52"] = {
 # Recent Advances (Section 18) registers into the same dictionaries so that one
 # import wires Sections 17 and 18.
 def _svg_pet():
-    body = _title("Principle of PET with FDG (OMS Reference p1089-p1090)")
+    body = _title("Principle of PET with FDG (OMS p1089-1090)")
     body += _b(20, 40, 150, 40, ["FDG injected", "into a vein"], _BLU, 9)
     body += _b(200, 40, 170, 40, ["Trapped in cells as", "2-deoxyglucose-6-phosphate"], _AMB, 9)
     body += _b(400, 40, 150, 40, ["F-18 emits", "a positron"], _RED, 9)
@@ -517,7 +517,7 @@ def _svg_pet():
 
 
 def _svg_delta():
-    body = _title("Condylar stress lines and delta plate (OMS Reference p1101)")
+    body = _title("Condylar stress lines and delta plate (OMS p1101)")
     body += _p("M250 300 L250 150 Q250 95 225 70 Q215 40 245 36 Q285 34 290 66 L300 100 Q325 130 345 75 L372 68 L380 300 Z", "#f5e6c8", "#92400e", 2)
     body += _p("M254 290 Q252 150 232 66", stroke="#2563eb", width=3, dash=True)
     body += _p("M376 290 L366 90 M290 92 Q320 140 356 100", stroke="#b91c1c", width=3, dash=True)
@@ -539,44 +539,44 @@ def _setup53():
          "Imaging modalities",
          [("CT", "bone", "3D, DICOM", "Models."), ("MRI", "soft tissue", "No radiation", "TMJ, tumor."),
           ("PET/CT", "metabolic", "FDG uptake", "Staging.")])
-    _add("adv_ch53_models_guides", _flow("Digital planning workflow (OMS Reference p1090-p1092)", [
+    _add("adv_ch53_models_guides", _flow("Digital planning workflow (OMS p1090-1092)", [
         ("1 Scan", "CT, CBCT or MRI: DICOM"), ("2 Virtual model", "add surface images"), ("3 Plan", "osteotomy, implant, mirror"),
         ("4 Print", "stereolithography and others"), ("5 Prepare", "prebent plate, guide, custom implant"), ("6 Operate", "shorter and exact")]),
          [("Commonest printing method?", "Stereolithography"), ("Surface accuracy?", "0.5 mm"), ("Plate use of model?", "Prebending"), ("Scan file type?", "DICOM")],
          "3D technologies",
          [("Surface imaging", "face", "Stereophotogrammetry, laser", "Soft tissue."), ("Prototyping", "model", "Layered build", "Rehearse."),
           ("Guides", "template", "From virtual plan", "Transfer.")])
-    _add("adv_ch53_navigation_robotics", _flow("Navigation and robotic surgery (OMS Reference p1092-p1093)", [
+    _add("adv_ch53_navigation_robotics", _flow("Navigation and robotic surgery (OMS p1092-1093)", [
         ("Virtual patient", "from preoperative scans"), ("Fiducial markers", "same points on both"), ("Trackers", "optical or electromagnetic"),
         ("Live position", "patient and instrument"), ("Robot", "surgeon controls the arm"), ("TORS", "less blood loss, scar and stay")]),
          [("Fiducials?", "Stable tracking landmarks"), ("Tracking sources?", "Optical, electromagnetic"), ("Robot?", "da Vinci"), ("TORS means?", "Transoral robotic system")],
          "Computer aided surgery",
          [("Navigation", "tracks", "Fiducial based", "Guides the hand."), ("Robotics", "moves", "Surgeon controlled", "Minimal access.")])
-    _add("adv_ch53_endoscopy", _flow("Uses of the endoscope (OMS Reference p1093-p1094)", [
+    _add("adv_ch53_endoscopy", _flow("Uses of the endoscope (OMS p1093-1094)", [
         ("Sinus", "functional endoscopic sinus surgery"), ("Skull and face", "synostosis, brow lift, frontal sinus"), ("Orbit", "decompression"),
         ("Condyle", "transoral fixation, no visible scar"), ("Salivary duct", "stones, strictures, plugs"), ("Airway and TMJ", "fiberoptic intubation, arthroscopy")]),
          [("First use?", "Sinus surgery"), ("Duct scope?", "Sialoendoscope"), ("Nerve spared?", "Facial"), ("Stricture therapy?", "Balloon dilation")],
          "Endoscopic fields",
          [("Sinus", "standard", "FESS", "First use."), ("Trauma", "condyle", "Transoral", "Hidden scar."), ("Gland", "duct", "Sialoendoscopy", "Gland saved.")])
-    _add("adv_ch53_tissue_engineering", _flow("Tissue engineering triad (OMS Reference p1094-p1096)", [
+    _add("adv_ch53_tissue_engineering", _flow("Tissue engineering triad (OMS p1094-1096)", [
         ("Stem cells", "marrow, fat, dental tissues"), ("Scaffold", "resorbable, CAD/CAM shaped"), ("Signals", "BMPs, TGF beta-1, VEGF"),
         ("Construct", "cells on scaffold, ex vivo"), ("Implant", "into the defect"), ("Limit", "blood supply")]),
          [("Triad?", "Cells, scaffold, signals"), ("Approved BMP?", "rhBMP-2"), ("Construct?", "Scaffold plus cells"), ("Main limit?", "Blood supply")],
          "Cell sources",
          [("Marrow and fat", "adult", "Autologous", "Clinical."), ("Dental", "adult", "Pulp, follicle", "Third molars."), ("Embryonic", "research", "Blastocyst", "Teratoma risk.")])
-    _add("adv_ch53_local_anesthesia", _flow("Advances in local anesthesia (OMS Reference p1096-p1097)", [
+    _add("adv_ch53_local_anesthesia", _flow("Advances in local anesthesia (OMS p1096-1097)", [
         ("Articaine", "4% amide, 7 mg/kg, ester side chain"), ("Better diffusion", "buccal infiltration reaches palate"), ("Reversal", "phentolamine mesylate, alpha blocker"),
         ("Limits", "not under 6 years or 15 kg"), ("Devices", "VibraJect, DentalVibe, Accupal"), ("Computer", "CompuDent")]),
          [("Articaine maximum?", "7 mg/kg"), ("Reversal agent?", "Phentolamine"), ("Metabolism?", "Plasma and liver"), ("Equals which lidocaine?", "2%")],
          "Newer options",
          [("Articaine", "drug", "4% with adrenaline", "Infiltration."), ("Phentolamine", "reversal", "Vasodilator", "Shorter numbness."), ("Vibration", "device", "Gate effect", "Less pain.")])
-    _add("adv_ch53_tmj", _flow("TMJ advances (OMS Reference p1097)", [
+    _add("adv_ch53_tmj", _flow("TMJ advances (OMS p1097)", [
         ("Arthroscopy", "two portals: scope and probe"), ("One point", "1.2 mm scope, 18 G size"), ("Laser", "cuts through the scope"),
         ("Gap arthroplasty", "leaves dead space"), ("Buccal fat pad", "preauricular route, fills space"), ("Result", "no clot, less reankylosis")]),
          [("One point scope?", "1.2 mm"), ("Portals?", "Two"), ("Interposed tissue?", "Buccal pad of fat"), ("Fat found?", "Anteromedial to coronoid")],
          "TMJ procedures",
          [("Arthrocentesis", "lavage", "Minimal", "Office."), ("Arthroscopy", "vision", "Two portals", "Lysis."), ("Fat flap", "open", "Fills gap", "Prevents reankylosis.")])
-    _add("adv_ch53_fixation_resorbable", _flow("Newer fixation: IMF and resorbable (OMS Reference p1098-p1100)", [
+    _add("adv_ch53_fixation_resorbable", _flow("Newer fixation: IMF and resorbable (OMS p1098-1100)", [
         ("IMF screws", "quick; avoid roots"), ("Rapid IMF", "bands and elastic chain, 3 weeks"), ("PLLA", "strong, slow"),
         ("PLDA", "weak, fast"), ("Resorption", "hydrolysis, 12-24 months"), ("SonicWeld", "ultrasonic pin welds to plate")]),
          [("Strongest polymer?", "PLLA"), ("Resorption time?", "12-24 months"), ("IMF screw risk?", "Root injury"), ("SonicWeld energy?", "Ultrasound")],
@@ -587,20 +587,20 @@ def _setup53():
          "Plate designs",
          [("Locking", "internal fixator", "Screw threads into plate", "No compression."), ("3D", "quadrangle", "Crossbars", "Shape gives stability."),
           ("Delta", "condyle", "Triangular", "High neck fractures."), ("Trapezoidal", "condyle", "Follows strain lines", "Stable.")])
-    _add("adv_ch53_hemostats", _flow("Newer topical hemostats (OMS Reference p1103-p1105)", [
+    _add("adv_ch53_hemostats", _flow("Newer topical hemostats (OMS p1103-1105)", [
         ("Ostene", "soluble bone hemostat, 48 h"), ("ActCel, Gelitacel", "cellulose gauzes"), ("Chitosan", "charge traps red cells"),
         ("HemoStase", "plant powder, 24-48 h"), ("QuikClot", "activates XI and XII"), ("Floseal", "thrombin and gelatin"),
         ("Fibrin sealant", "10-14 days, dry field"), ("Artiss", "premixed, skin grafts"), ("Feracrylum", "activates thrombin, antimicrobial")]),
          [("Bone wax substitute?", "Ostene"), ("Factor independent?", "Chitosan"), ("Floseal needs?", "Fibrinogen"), ("Gelitacel absorbed?", "96 hours")],
          "Hemostats by action",
          [("Mechanical", "barrier", "Ostene, gauzes", "Physical."), ("Charge", "cells", "Chitosan", "Factor free."), ("Biological", "fibrin", "Floseal, sealants", "Potent.")])
-    _add("adv_ch53_atraumatic", _flow("Atraumatic extraction tools (OMS Reference p1105-p1108)", [
+    _add("adv_ch53_atraumatic", _flow("Atraumatic extraction tools (OMS p1105-1108)", [
         ("Luxator", "thin blade, apical force"), ("Manual periotome", "2-3 mm taps, proximal"), ("Powered periotome", "10 settings, 2-4 mm"),
         ("Piezotome", "piezosurgery tip"), ("Easy X-TRAC", "screw and lever"), ("Physics forceps", "class I lever with bumper")]),
          [("Avoid which side?", "Buccal"), ("Physics forceps fulcrum?", "Bumper"), ("Periotome principle?", "Wedge"), ("Screw reuse?", "Three times")],
          "Tools",
          [("Cut ligament", "blade", "Luxator, periotomes, piezotome", "Sever."), ("Pull", "screw", "Easy X-TRAC", "Single roots."), ("Lever", "forceps", "Physics forceps", "Loosen.")])
-    _add("adv_ch53_dissection_sterilization", _flow("Dissection and sterilization (OMS Reference p1108-p1109)", [
+    _add("adv_ch53_dissection_sterilization", _flow("Dissection and sterilization (OMS p1108-1109)", [
         ("Harmonic scalpel", "25-55 kHz, less heat"), ("Plasma dissector", "bipolar, 40-70 degrees C"), ("Sterrad", "peroxide plasma, vacuum"),
         ("Conditions", "37-44 degrees C, 55-75 min"), ("By-products", "oxygen and water"), ("Not for", "cotton, linen, paper")]),
          [("Scalpel frequency?", "25-55 kHz"), ("Sterilizer temperature?", "37-44 degrees C"), ("Aeration needed?", "No"), ("Unsuitable?", "Paper and cloth")],
@@ -612,7 +612,7 @@ _setup53()
 
 EMERG_CHEAT_KEY_POINTS.append(
     "Recent advances (Ch 53): articaine 4% maximum 7 mg/kg; PLLA strongest resorbable polymer; one point scope 1.2 mm; "
-    "plasma sterilizer 37-44 degrees C (OMS Reference, p1089-p1109).")
+    "plasma sterilizer 37-44 degrees C (OMS p1089-1109).")
 
 EMERG_CHEAT_SECTIONS["ch53"] = {
     "title": "Recent Advances (Ch 53): Numbers and Names",
@@ -626,5 +626,5 @@ EMERG_CHEAT_SECTIONS["ch53"] = {
 | 3D plate | Farmand, **1992** `[p1101]` |
 | Porous polyethylene pores | **100-250 micrometres** `[p1103]` |
 | Harmonic scalpel | **25-55 kHz** `[p1108]` |
-| Plasma sterilizer | **37-44 degrees C**, 55-75 minutes `[p1108-p1109]` |""",
+| Plasma sterilizer | **37-44 degrees C**, 55-75 minutes `[p1108-1109]` |""",
 }

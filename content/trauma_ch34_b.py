@@ -24,7 +24,7 @@ TOPICS = [
         "category": "Maxillofacial Trauma",
         "reading_time": "10 min read",
         "key_points": [
-            "Advantages of bone plating: rigid or stable fixation, no need for immobilization of the mandible, early return to home and work, soft diet and oral hygiene possible, useful in mentally challenged and physically handicapped patients, airway maintained in multiple fractures (OMS Reference, p595-p596).",
+            "Advantages of bone plating: rigid or stable fixation, no need for immobilization of the mandible, early return to home and work, soft diet and oral hygiene possible, useful in mentally challenged and physically handicapped patients, airway maintained in multiple fractures (OMS p595-596).",
             "Champy's simple noncompression plates of stainless steel or titanium with self-tapping monocortical screws; preferably 2 mm diameter, 10 mm long screws with titanium plates (p596).",
             "Miniplate specifications: 4, 6, 8-16 hole plates and 4-6 hole plates with an intermediate bar; thickness 0.9 mm; minimum hole diameter 2.1 mm with a 30 degree bevel; self-tapping conical screws 5-15 mm; thread 2 mm; one turn equals 1 mm penetration; head 2.8 mm; drill 1.6 mm, 0.4 mm smaller than the screw (p597).",
             "Approach is always intraoral, even in externally compounded injuries; secure occlusion by interdental wiring first in multiple fractures; manual reduction suffices in edentulous jaws (p597).",
@@ -53,9 +53,9 @@ TOPICS = [
             },
             {
                 "title": "2. Advantages of Bone Plating and Champy's System",
-                "content": """(`OMS Reference` [p595-p596])
+                "content": """(`OMS Reference` [p595-596])
 
-**Advantages of bone plating** `[p595-p596]`
+**Advantages of bone plating** `[p595-596]`
 
 - **Rigid or stable fixation**
 - **Obviates the need for immobilization of the mandible**
@@ -95,14 +95,14 @@ TOPICS = [
             },
             {
                 "title": "4. Application of Miniplate Osteosynthesis (Fig. 34.22)",
-                "content": """(`OMS Reference` [p597-p598])
+                "content": """(`OMS Reference` [p597-598])
 
 - **Correct fracture fixation with miniplates** is ensured in **completely dentulous jaws as well as in edentulous jaws**.
 - **As a rule the approach is always intraoral, even in cases in which jaw injuries are compounded externally.**
 - In **multiple mandibular fractures**, precise reduction and establishing occlusion is more difficult, so it is advisable to **secure the occlusion by interdental wiring before the osteosynthesis**. In the **edentulous jaw, manual reduction is generally sufficient**.
 - After reduction, the **osteosynthesis lines** should be considered. Adapt the plate with **bending pliers**. The **adapted plate should lie passively on the contour of the external cortex, without any gap between the plate and the bone**.
 - The plate is adjusted so that a **minimum of two screws can be fixed on either side of the fracture line**. **Drilling is performed through the holes in the plate perpendicular to the bone surface**; the miniplate is then fixed with the screws.
-- **Angle fractures:** the plate should be located **on the posterior fragment, medial to the external oblique line**, so that it is bent over the surface and the **posterior screws are placed in a nearly sagittal direction**. With **simultaneous alveolar process fractures or impacted wisdom teeth**, the plate may be fixed to the outer surface of the mandible corresponding in position to the **course of the line of tension** `[p597-p598]`.
+- **Angle fractures:** the plate should be located **on the posterior fragment, medial to the external oblique line**, so that it is bent over the surface and the **posterior screws are placed in a nearly sagittal direction**. With **simultaneous alveolar process fractures or impacted wisdom teeth**, the plate may be fixed to the outer surface of the mandible corresponding in position to the **course of the line of tension** `[p597-598]`.
 - **Fractures between canine and premolars:** the **mental nerve may be damaged** by the plate; place the **concave section of the plate between the screw holes precisely over the exit point of the nerve**. In exceptional cases **transposition of the nerve to a lower level** may be indicated `[p598]`.
 - **Symphysis between the mental foramina:** to neutralize **torsional forces**, use **two parallel plates** with a **gap of 4-5 mm**. **The lower plate is fixed first and the subapical plate later** `[p598]`.
 - **Comminuted fractures or detached triangular pieces of bone:** use **longer plates with six or more screws** `[p598]`.
@@ -110,7 +110,7 @@ TOPICS = [
             },
             {
                 "title": "5. Complications of Miniplate Osteosynthesis and Their Management",
-                "content": """(`OMS Reference` [p598-p600])
+                "content": """(`OMS Reference` [p598-600])
 
 **Suture dehiscence** `[p598, p600]`
 
@@ -171,7 +171,7 @@ TOPICS = [
                     ["Screw", "5-15 mm long; thread 2 mm; head 2.8 mm", "Self-tapping, conical; one turn equals 1 mm"],
                     ["Drill", "1.6 mm", "0.4 mm smaller than the screw: firm anchorage"],
                     ["Preferred (Champy)", "2 mm by 10 mm screws with titanium plates", "Monocortical, self-tapping"],
-                    ["Source", "OMS Reference [p596-p597]", ""]
+                    ["Source", "OMS p596-597", ""]
                 ]
             },
             {
@@ -183,19 +183,19 @@ TOPICS = [
                     ["Symphysis between mental foramina", "Two parallel plates 4-5 mm apart, lower first", "Neutralize torsional forces"],
                     ["Comminution or detached triangular bone", "Longer plates, six or more screws", "Bridge the comminuted area"],
                     ["Multiple body fractures", "Temporary IMF; tooth-bearing section first; midline first", "Avoid malocclusion"],
-                    ["Source", "OMS Reference [p597-p598]", ""]
+                    ["Source", "OMS p597-598", ""]
                 ]
             }
         ],
         "must_draw": "Draw plate positions for angle, canine-premolar and symphysis fractures with screw dimensions and the mental nerve exit.",
         "viva_questions": [
-            "List the advantages of bone plating. (Answer: Rigid fixation, no need for mandibular immobilization, early return to home and work, soft diet, oral hygiene, useful in mentally challenged and handicapped patients, and airway maintenance in multiple fractures. [p595-p596])",
+            "List the advantages of bone plating. (Answer: Rigid fixation, no need for mandibular immobilization, early return to home and work, soft diet, oral hygiene, useful in mentally challenged and handicapped patients, and airway maintenance in multiple fractures. [p595-596])",
             "Describe Champy's simple noncompression plates. (Answer: Stainless steel or titanium plates with self-tapping monocortical screws, preferably 2 mm diameter and 10 mm length with titanium plates for rigidity. [p596])",
             "Give the specifications of the miniplate and screws. (Answer: Plates 4, 6, 8-16 hole and bar plates, 0.9 mm thick, minimum hole 2.1 mm with 30 degree bevel; self-tapping conical screws 5-15 mm, thread 2 mm, head 2.8 mm, one turn 1 mm; drill 1.6 mm. [p597])",
             "Why is the drill 0.4 mm smaller than the screw? (Answer: To ensure firm anchorage of the self-tapping screws. [p597])",
             "List the instruments for miniplate osteosynthesis. (Answer: Plate bending pliers and lever, side cutting shears, spring lock screwdriver with screw rack, a second small screwdriver for final tightening. [p597])",
             "Describe the technique of miniplate application. (Answer: Intraoral approach; secure occlusion with interdental wiring in multiple fractures; reduce; adapt the plate passively on the external cortex with no gap; at least two screws each side; drill perpendicular to the bone. [p597])",
-            "Where is the plate placed in an angle fracture? (Answer: On the posterior fragment medial to the external oblique line, with posterior screws near sagittal, or on the outer surface along the line of tension when the alveolar process is also fractured or a wisdom tooth is impacted. [p597-p598])",
+            "Where is the plate placed in an angle fracture? (Answer: On the posterior fragment medial to the external oblique line, with posterior screws near sagittal, or on the outer surface along the line of tension when the alveolar process is also fractured or a wisdom tooth is impacted. [p597-598])",
             "How is the mental nerve protected in canine-premolar fractures? (Answer: Place the concave section between the screw holes over the nerve exit; in exceptional cases transpose the nerve lower. [p598])",
             "How are symphysis fractures between the mental foramina fixed? (Answer: Two parallel plates 4-5 mm apart to neutralize torsional forces, lower plate first and then the subapical plate. [p598])",
             "How are comminuted fractures plated? (Answer: Longer plates with six or more screws. [p598])",
@@ -211,7 +211,7 @@ TOPICS = [
         "category": "Maxillofacial Trauma",
         "reading_time": "7 min read",
         "key_points": [
-            "A plate on the convex lower border tends to open the upper border and lingual plate on final tightening, distorting the occlusion and opening the fracture line on the other side in bilateral fractures (OMS Reference, p600-p601).",
+            "A plate on the convex lower border tends to open the upper border and lingual plate on final tightening, distorting the occlusion and opening the fracture line on the other side in bilateral fractures (OMS p600-601).",
             "Spiessel 1972 and Schilli 1977 devised compression plates with at least two pear-shaped holes, the widest part near the fracture line; the screw head comes to rest in the widest, countersunk part on final tightening; compression holes one on each side of the fracture line (Spiessel, DCP) (p601).",
             "Eccentric dynamic compression plate (EDCP, Schilli): oblique lateral holes direct compression toward the upper border so the fracture line does not gape (p601).",
             "Compression osteosynthesis is precise and lengthy, needs an extraoral route, and bulky plates bring metal fatigue, plate fracture, bone-end necrosis and osteoporotic changes; with miniplates it is not used frequently, though theoretically most rigid (p601).",
@@ -238,9 +238,9 @@ TOPICS = [
             },
             {
                 "title": "2. Compression Plates",
-                "content": """(`OMS Reference` [p600-p601])
+                "content": """(`OMS Reference` [p600-601])
 
-**Problem addressed** `[p600-p601]`
+**Problem addressed** `[p600-601]`
 
 - Whenever a plate is applied to the **convex surface of the mandible at its lower border**, there is a tendency for the **upper border and lingual plate to open up** with final tightening of the screws. This **distorts occlusion** and, in **bilateral fractures, opens the fracture line on the other side**.
 - To overcome this and produce **more rigid fixation**, **Spiessel in 1972 and Schilli in 1977** devised various designs of **compression plates**.
@@ -272,7 +272,7 @@ TOPICS = [
             },
             {
                 "title": "High-Yield Viva Pearls: Examiner Q&A",
-                "content": """* **Lower border plate problem?** Upper border and lingual plate open on tightening; occlusion distorted `[p600-p601]`.
+                "content": """* **Lower border plate problem?** Upper border and lingual plate open on tightening; occlusion distorted `[p600-601]`.
 * **Who devised compression plates?** Spiessel 1972, Schilli 1977 `[p601]`.
 * **Hole shape?** Pear-shaped, widest part near the fracture line `[p601]`.
 * **Screw action in the hole?** Inserted in the narrow part; the head ends in the widest countersunk part `[p601]`.
@@ -284,7 +284,7 @@ TOPICS = [
             },
             {
                 "title": "Rapid-Fire One-Liners (Viva Drill)",
-                "content": """* **Plate site causing the tendency to open?** *Convex lower border* `[p600-p601]`.
+                "content": """* **Plate site causing the tendency to open?** *Convex lower border* `[p600-601]`.
 * **Minimum pear-shaped holes?** *Two* `[p601]`.
 * **DCP author?** *Spiessel* `[p601]`.
 * **EDCP author?** *Schilli* `[p601]`.
@@ -308,13 +308,13 @@ TOPICS = [
                     ["Principle", "Noncompression, monocortical screws", "Pear-shaped holes compress the fracture; EDCP directs compression to the upper border", "Temporary load bearing; absorbs functional loads"],
                     ["Use", "Most fractures including edentulous jaws", "Rarely now; theoretically most rigid", "Comminuted, defect, infected, severely displaced angle fractures"],
                     ["Drawbacks", "Dehiscence, infection if misplaced", "Lengthy, precise, metal fatigue, plate fracture, bone-end necrosis, osteoporosis", "Needs accurate contouring; 1 cm margin; four screws per segment"],
-                    ["Source", "OMS Reference [p596-p600]", "OMS Reference [p600-p601]", "OMS Reference [p604]"]
+                    ["Source", "OMS p596-600", "OMS p600-601", "OMS p604"]
                 ]
             }
         ],
         "must_draw": "Draw the compression plate principle with a pear-shaped hole and an EDCP, and a reconstruction plate spanning a comminuted segment with four screws on each side.",
         "viva_questions": [
-            "Why does a plate on the convex lower border cause a problem? (Answer: The upper border and lingual plate open up on final tightening of the screws, distorting the occlusion and opening the fracture line on the other side in bilateral fractures. [p600-p601])",
+            "Why does a plate on the convex lower border cause a problem? (Answer: The upper border and lingual plate open up on final tightening of the screws, distorting the occlusion and opening the fracture line on the other side in bilateral fractures. [p600-601])",
             "Who devised compression plates? (Answer: Spiessel in 1972 and Schilli in 1977. [p601])",
             "Describe the principle of the dynamic compression plate. (Answer: At least two pear-shaped holes, the widest near the fracture line; the screw is inserted in the narrow part and its head comes to rest in the widest countersunk part on final tightening, compressing the fragments; holes one on each side of the fracture (Spiessel DCP). [p601])",
             "What is the eccentric dynamic compression plate? (Answer: Schilli's plate with oblique lateral holes that direct compression toward the upper border so the fracture line does not gape. [p601])",
@@ -336,12 +336,12 @@ TOPICS = [
         "category": "Maxillofacial Trauma",
         "reading_time": "8 min read",
         "key_points": [
-            "With multiple facial fractures follow the old adage 'inside out and from bottom to top'; treat the mandible first to restore lower facial height and lower arch continuity, which guides reduction of the other fractures (OMS Reference, p602).",
-            "Edentulous mandible: alveolar resorption four times greater than the maxilla, compromised inferior alveolar vascular supply, too little cancellous bone for repair, retarded healing, and open reduction strips the periosteum which impairs osteogenesis (p602-p603).",
+            "With multiple facial fractures follow the old adage 'inside out and from bottom to top'; treat the mandible first to restore lower facial height and lower arch continuity, which guides reduction of the other fractures (OMS p602).",
+            "Edentulous mandible: alveolar resorption four times greater than the maxilla, compromised inferior alveolar vascular supply, too little cancellous bone for repair, retarded healing, and open reduction strips the periosteum which impairs osteogenesis (p602-603).",
             "Small bone discrepancies after closed reduction are usually of no consequence by maturation of the bone (p603).",
             "Bilateral body fractures near the posterior mylohyoid attachment give 'bucket handle' displacement under the digastric and mylohyoid; highly unstable; respiratory distress; early stabilization mandatory (p603).",
             "Treatment plan: closed reduction with a mandibular prosthesis held by circummandibular wiring; in nonunion or delayed healing open reduction with titanium mesh; severely atrophic ridge fracture: open reduction with primary bone grafting (p603).",
-            "Nonunion shows eburnation of the fragment ends, seen on radiograph as 'elephant foot deformity'; freshen the ends, clear entrapped soft tissue, then fix (p603-p604)."
+            "Nonunion shows eburnation of the fragment ends, seen on radiograph as 'elephant foot deformity'; freshen the ends, clear entrapped soft tissue, then fix (p603-604)."
         ],
         "clinical_pearl": "In the edentulous mandible avoid stripping the periosteum because the atrophic bone depends on it; use closed reduction with the patient's mandibular prosthesis wired on where possible, and treat a nonunion by freshening the eburnated ends and clearing entrapped soft tissue before fixation or grafting.",
         "sections": [
@@ -371,7 +371,7 @@ TOPICS = [
             },
             {
                 "title": "3. Edentulous Mandibular Fractures: Special Challenges",
-                "content": """(`OMS Reference` [p602-p603])
+                "content": """(`OMS Reference` [p602-603])
 
 With **associated medical problems in these patients** there is a special challenge:
 
@@ -389,7 +389,7 @@ With **associated medical problems in these patients** there is a special challe
             },
             {
                 "title": "4. Treatment Plan, Nonunion and Elephant Foot Deformity",
-                "content": """(`OMS Reference` [p603-p604])
+                "content": """(`OMS Reference` [p603-604])
 
 **Treatment plan for edentulous mandible fractures** `[p603]`
 
@@ -397,7 +397,7 @@ With **associated medical problems in these patients** there is a special challe
 - **In nonunion or delayed healing, open reduction with titanium mesh.**
 - **Severely atrophic edentulous ridge fracture: open reduction with primary bone grafting.**
 
-**Nonunion** `[p603-p604]`
+**Nonunion** `[p603-604]`
 
 - In edentulous mandibular fractures, **nonunion is often seen** after conservative treatment because of **impaired blood supply or presence of infection**.
 - During open reduction there is typical **"eburnation" of the ends of the fractured fragments**: the process where the **outer and inner cortex heals at both fractured ends**. Many times **soft tissue entrapment** is also found between the fracture ends, leading to nonunion.
@@ -409,11 +409,11 @@ With **associated medical problems in these patients** there is a special challe
                 "content": """* **Multiple facial fractures sequence?** Inside out and from bottom to top; mandible first `[p602]`.
 * **Why mandible first?** Restores lower facial height and arch continuity to guide other reductions `[p602]`.
 * **Alveolar resorption mandible versus maxilla?** Four times greater `[p602]`.
-* **Edentulous problems?** Compromised IAN vascular supply, little cancellous bone, retarded healing, periosteal stripping impairs osteogenesis `[p602-p603]`.
+* **Edentulous problems?** Compromised IAN vascular supply, little cancellous bone, retarded healing, periosteal stripping impairs osteogenesis `[p602-603]`.
 * **Small discrepancies after closed reduction?** Usually of no consequence `[p603]`.
 * **Bucket handle fracture?** Bilateral edentulous body fractures near the posterior mylohyoid attachment; digastric and mylohyoid pull; unstable; respiratory distress `[p603]`.
 * **Treatment options?** Closed reduction with prosthesis and circummandibular wiring; titanium mesh for nonunion; primary bone grafting for severe atrophy `[p603]`.
-* **Eburnation?** Outer and inner cortex healing over at the fracture ends; nonunion `[p603-p604]`.
+* **Eburnation?** Outer and inner cortex healing over at the fracture ends; nonunion `[p603-604]`.
 * **Elephant foot deformity?** Radiographic eburnation in edentulous nonunion `[p604]`.
 * **Nonunion treatment?** Freshen ends, clear entrapped soft tissue, then fix `[p604]`."""
             },
@@ -425,7 +425,7 @@ With **associated medical problems in these patients** there is a special challe
 * **Edentulous fracture priority?** *Early stabilization* `[p603]`.
 * **Prosthesis use?** *Held in place by circummandibular wiring* `[p603]`.
 * **Delayed healing?** *Open reduction with titanium mesh* `[p603]`.
-* **Cause of nonunion in edentulous fractures?** *Impaired blood supply, infection, entrapped soft tissue* `[p603-p604]`."""
+* **Cause of nonunion in edentulous fractures?** *Impaired blood supply, infection, entrapped soft tissue* `[p603-604]`."""
             },
             {
                 "title": "Must-Draw Diagram: Edentulous Mandibular Fracture and Bucket Handle Displacement",
@@ -442,24 +442,24 @@ With **associated medical problems in these patients** there is a special challe
                     ["Bone", "Too little cancellous bone; healing retarded", "Nonunion likely after conservative treatment"],
                     ["Open reduction", "Strips periosteum, impairs osteogenesis", "Keep stripping minimal"],
                     ["Displacement", "Bucket handle by digastric and mylohyoid", "Early stabilization; respiratory risk"],
-                    ["Source", "OMS Reference [p602-p603]", ""]
+                    ["Source", "OMS p602-603", ""]
                 ]
             }
         ],
         "must_draw": "Draw the bucket handle displacement of an edentulous mandible with the three treatment options and the elephant foot deformity of nonunion.",
         "viva_questions": [
             "What is the sequence of treatment in multiple facial fractures? (Answer: 'Inside out and from bottom to top': the mandible first, to restore lower facial height and lower arch continuity that guide reduction of the other fractures. [p602])",
-            "List the challenges in treating edentulous mandibular fractures. (Answer: Alveolar resorption four times greater than in the maxilla, compromised inferior alveolar supply, too little cancellous bone, retarded healing, and periosteal stripping at open reduction impairing osteogenesis. [p602-p603])",
+            "List the challenges in treating edentulous mandibular fractures. (Answer: Alveolar resorption four times greater than in the maxilla, compromised inferior alveolar supply, too little cancellous bone, retarded healing, and periosteal stripping at open reduction impairing osteogenesis. [p602-603])",
             "Why do small bone discrepancies matter little in the edentulous mandible? (Answer: Nonanatomic alignment by closed reduction is usually of no consequence by maturation of the bone. [p603])",
             "Describe bucket handle displacement. (Answer: Bilateral body fractures near the posterior mylohyoid attachment with the anterior fragment angled extremely downward and backward by the digastric and mylohyoid; highly unstable and may cause respiratory distress; early stabilization is mandatory. [p603])",
             "Give the treatment plan for edentulous mandibular fractures. (Answer: Closed reduction with a mandibular prosthesis held by circummandibular wiring; open reduction with titanium mesh in nonunion or delayed healing; open reduction with primary bone grafting for severely atrophic ridge fractures. [p603])",
-            "Why does nonunion occur in edentulous fractures? (Answer: Impaired blood supply or infection after conservative treatment, and soft tissue entrapment between the ends. [p603-p604])",
+            "Why does nonunion occur in edentulous fractures? (Answer: Impaired blood supply or infection after conservative treatment, and soft tissue entrapment between the ends. [p603-604])",
             "What is eburnation? (Answer: The process where the outer and inner cortex heal over at both fractured ends. [p604])",
             "What is the elephant foot deformity? (Answer: The radiographic appearance of eburnation in nonunion of an edentulous mandibular fracture. [p604])",
             "How is a nonunion of the edentulous mandible treated? (Answer: Both ends freshened, soft tissue entrapment cleared, then fixation. [p604])",
             "Why is the mandible treated first when other facial fractures coexist? (Answer: It restores the lower facial height and arch continuity that guide reduction of the other fractures. [p602])",
             "Why does open reduction harm an atrophic edentulous mandible? (Answer: It strips the periosteum, which impairs osteogenesis because the atrophic mandible depends greatly on its periosteal supply. [p603])",
-            "Why do edentulous fractures often go on to nonunion after conservative treatment? (Answer: Because of impaired blood supply or infection, with soft tissue entrapment between the ends. [p603-p604])"
+            "Why do edentulous fractures often go on to nonunion after conservative treatment? (Answer: Because of impaired blood supply or infection, with soft tissue entrapment between the ends. [p603-604])"
         ]
     },
     # ------------------------------------------------------------------ TOPIC 9
@@ -470,7 +470,7 @@ With **associated medical problems in these patients** there is a special challe
         "category": "Maxillofacial Trauma",
         "reading_time": "7 min read",
         "key_points": [
-            "Infection, bleeding, lip numbness, malocclusion, nonunion, malunion, trismus, tooth loss, paresis and cosmetic compromise are reported to range as high as 40% or more; proper surgical protocols reduce them (OMS Reference, p604-p605).",
+            "Infection, bleeding, lip numbness, malocclusion, nonunion, malunion, trismus, tooth loss, paresis and cosmetic compromise are reported to range as high as 40% or more; proper surgical protocols reduce them (OMS p604-605).",
             "Early (primary treatment): infection (pathological fracture, debilitated, diabetic and steroid patients prone), nerve damage (lower lip anesthesia by neuropraxia or neurotmesis of the IAN is commonest; facial nerve with penetrating injuries), displaced teeth and foreign bodies, pulpitis, gingival and periodontal complications (p605).",
             "Swallowed teeth: chest radiograph and, if needed, bronchoscopy; foreign bodies in the lip soft tissue are explored and removed (p605).",
             "Later: malunion, delayed union, nonunion (eburnation), sequestration of bone, traumatic myositis ossificans (rare), scars (p605).",
@@ -497,7 +497,7 @@ With **associated medical problems in these patients** there is a special challe
             },
             {
                 "title": "2. Overview and Complications during Primary Treatment",
-                "content": """(`OMS Reference` [p604-p605])
+                "content": """(`OMS Reference` [p604-605])
 
 - **Untoward sequelae**, such as **infection, bleeding, lip numbness, malocclusion, nonunion, malunion, trismus, tooth loss, paresis and cosmetic compromise**, are reported to **range as high as 40% or more**. **Employment of proper surgical protocols will reduce postoperative complications.**
 
@@ -534,7 +534,7 @@ With **associated medical problems in these patients** there is a special challe
             },
             {
                 "title": "High-Yield Viva Pearls: Examiner Q&A",
-                "content": """* **Complication rate?** As high as 40% or more `[p604-p605]`.
+                "content": """* **Complication rate?** As high as 40% or more `[p604-605]`.
 * **Infection prone?** Pathological fracture, debilitated, diabetic, steroid patients `[p605]`.
 * **Commonest complication?** Lower lip anesthesia from IAN neuropraxia or neurotmesis `[p605]`.
 * **Facial nerve damage when?** Penetrating injuries `[p605]`.
@@ -566,13 +566,13 @@ With **associated medical problems in these patients** there is a special challe
                     ["Malunion", "Improper fixation, early removal of the immobilization device, tissue entrapment", "Union in a wrong position"],
                     ["Delayed union", "Local: infection; general: osteoporosis, nutritional deficiency", "Slow healing"],
                     ["Nonunion", "Infection, inadequate immobilization, tissue entrapment, thin edentulous mandible in elderly, bone and soft tissue loss, post-radiotherapy, bone pathology, general disease", "Rounding off and sclerosis of the ends: eburnation"],
-                    ["Source", "OMS Reference [p605]", ""]
+                    ["Source", "OMS p605", ""]
                 ]
             }
         ],
         "must_draw": "Draw a chart of early and later complications of mandibular fracture treatment with their causes.",
         "viva_questions": [
-            "What range of complications is reported after mandibular fracture treatment? (Answer: Infection, bleeding, lip numbness, malocclusion, nonunion, malunion, trismus, tooth loss, paresis and cosmetic compromise, as high as 40% or more; proper surgical protocols reduce them. [p604-p605])",
+            "What range of complications is reported after mandibular fracture treatment? (Answer: Infection, bleeding, lip numbness, malocclusion, nonunion, malunion, trismus, tooth loss, paresis and cosmetic compromise, as high as 40% or more; proper surgical protocols reduce them. [p604-605])",
             "Which patients are prone to infection? (Answer: Those with lowered local or general resistance: pathological fracture, debilitated patients, diabetics and patients on steroid therapy. [p605])",
             "What is the commonest nerve complication? (Answer: Lower lip anesthesia from neuropraxia or neurotmesis of the inferior alveolar nerve; facial nerve damage may occur with penetrating injuries. [p605])",
             "How are swallowed teeth and foreign bodies handled? (Answer: Chest radiograph and bronchoscopy if needed; glass or tooth fragments buried in the lip are explored and removed. [p605])",

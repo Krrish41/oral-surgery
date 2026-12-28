@@ -12,7 +12,7 @@ CHAPTERS_C = [
         "Operating Room Protocol: Dress, Fumigation, Barriers and Zones",
         "10 min read",
         [
-            "Operation theaters are disinfected by fumigation with 40% formalin for 30 minutes (OMS Reference, p135-p136).",
+            "Operation theaters are disinfected by fumigation with 40% formalin for 30 minutes (OMS p135-136).",
             "Effective fumigation: humidity over 70%, temperature 30 to 40 degrees C, formaldehyde 5 ppm or more (p136).",
             "About 180 mL of formalin for a room of 1,000 cubic feet (p136).",
             "Four zones: outer, clean, restricted and aseptic (p138).",
@@ -38,7 +38,7 @@ CHAPTERS_C = [
 - **Backs of gowned persons are nonsterile**, as are areas **below the waist** unless gowns are long and back gowns are worn. Keep arms above the waist when not operating.
 - Mask and cap are **not sterile**; do not touch them.
 - Some operating light handles are detachable and sterilizable for the surgeon; other lights are adjusted by nonscrubbed staff."""),
-            ("Fumigation", """(`OMS Reference` [p135-p136])
+            ("Fumigation", """(`OMS Reference` [p135-136])
 
 - By fumigators, or by the **potassium permanganate reaction** technique.
 - Started after setting up the instrument (STERI-TRAX). Chemical: **40% formalin**; fumigator set for **30 minutes**.
@@ -52,7 +52,7 @@ CHAPTERS_C = [
 - **Humidity** is a major factor: minimum 70%; the higher, the better the disinfection. Water in the fumigator with formalin helps maintain it.
 - **Temperature:** evaporation of fumigant rises with temperature; a fumigator, which forms mist, makes this less important.
 - **Dose:** decided by room size, about **180 mL formalin for 1,000 cubic feet** (10 x 10 x 10 feet)."""),
-            ("Masks, Eye, Hair and Foot Protection", """(`OMS Reference` [p136-p137])
+            ("Masks, Eye, Hair and Foot Protection", """(`OMS Reference` [p136-137])
 
 - **Masks:** disposable synthetic fiber masks with filters of polyester (Bard Vigilon) or polypropylene (Filtron) are better. Surgical antifog masks with flexible nosebands follow facial contours and filter efficiently. They protect the wearer against blood-borne viruses as part of universal precautions; full-face visors protect better.
 - **Eye protection:** for any procedure likely to generate droplets of blood or body fluids; lightweight antifog goggles, glasses or visors that do not obstruct vision.
@@ -96,7 +96,7 @@ CHAPTERS_C = [
         "Surgical Hand Scrub, Hand Disinfection and Gloving",
         "9 min read",
         [
-            "Hand scrub is the first step of aseptic technique and the most important method of controlling hospital infection (OMS Reference, p138).",
+            "Hand scrub is the first step of aseptic technique and the most important method of controlling hospital infection (OMS p138).",
             "20 to 30% of surgeons' gloves are punctured by the end of an operation (p138).",
             "Scrub from fingertips to 2 inches above the elbows for about 10 minutes; rinse with arms raised (p138).",
             "Residual soap gives about 3 hours of antibacterial action (p138).",
@@ -127,7 +127,7 @@ CHAPTERS_C = [
 8. Total about **10 minutes** (Dunphy and Way 1973, printed "Dunphey").
 9. Discard the brush; rinse with arms elevated above elbow height so water drains from fingertips down. Do not rub; remove only superficial excess soap (residual soap gives about 3 hours of action, Dobson and Shulls 1967).
 10. Take the sterile towel from the scrub nurse; dry from the fingertips of one hand down the arm, then the other arm with the **opposite side** of the towel."""),
-            ("Hand Disinfection", """(`OMS Reference` [p138-p139])
+            ("Hand Disinfection", """(`OMS Reference` [p138-139])
 
 Preparations that are bactericidal without excessive drying:
 
@@ -177,11 +177,11 @@ Preparations that are bactericidal without excessive drying:
         "Preparation of the Surgical Site, Draping and Other Precautions",
         "9 min read",
         [
-            "Hair is removed just before skin scrubbing; shaving the night before causes abrasions where bacteria multiply (OMS Reference, p139).",
+            "Hair is removed just before skin scrubbing; shaving the night before causes abrasions where bacteria multiply (OMS p139).",
             "Scrub from the center of the site outward in concentric circles (p139).",
             "Antiseptic mouth preparation matters in rheumatic heart disease, prostheses, dialysis shunts, immunosuppression and debility (p140).",
             "Iodophors are by far the most effective skin preparation and do not interfere with healing (p140).",
-            "Handpiece sterilization is difficult; only a few are autoclavable (p140-p141).",
+            "Handpiece sterilization is difficult; only a few are autoclavable (p140-141).",
         ],
         "Paint from clean to dirty: center of the incision first, periphery last.",
         (
@@ -195,7 +195,7 @@ Preparations that are bactericidal without excessive drying:
 - Remove hair preferably **just before** skin scrubbing; shaving the night before causes small abrasions where resident bacteria multiply.
 - Put lubricating ointment in the patient's eyes and cover them; plug the external auditory meatus if bleeding nearby is expected.
 - Scrub from the **center outward, concentrically**, to avoid contaminating the scrubbed site."""),
-            ("Intraoral Preparation and Skin Solutions", """(`OMS Reference` [p139-p140])
+            ("Intraoral Preparation and Skin Solutions", """(`OMS Reference` [p139-140])
 
 - Iodophor or phenol-alcohol mouth rinses markedly reduce bacteremia at extraction (Zinner 1961; Scopp and Orvieto 1971; Cutcher 1971).
 
@@ -222,7 +222,7 @@ Preparations that are bactericidal without excessive drying:
 - **Preoperative gingival care:** clear embrasures of plaque and debris; scale if calculus; give oral hygiene instructions.
 - **Antimicrobial mouth rinse** (diguanides such as chlorhexidine): mechanical removal plus antisepsis.
 - **Antibiotic prophylaxis:** rely on asepsis and meticulous surgery; avoid antibiotics without a real, specific indication, because of resistance and superinfection."""),
-            ("Handpieces", """(`OMS Reference` [p140-p141])
+            ("Handpieces", """(`OMS Reference` [p140-141])
 
 - Saliva, bone debris and bacteria are sucked inside during use; only a few handpieces are autoclavable.
 - Autoclaving increases corrosion and makes cleaning harder; they need lubrication afterwards, which may contaminate.

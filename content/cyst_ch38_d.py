@@ -22,7 +22,7 @@ CHAPTERS = [
         "Keratocystic Odontogenic Tumor: History, Definition, Etiology, Clinical and Radiological Features",
         "13 min read",
         [
-            "WHO 2005 reclassified the odontogenic keratocyst as the keratocystic odontogenic tumor (OMS Reference, p739-p740).",
+            "WHO 2005 reclassified the odontogenic keratocyst as the keratocystic odontogenic tumor (OMS p739-740).",
             "5 to 11% of odontogenic lesions; 2nd to 4th decades; males 2:1; about 10% are part of basal cell nevus syndrome (p740).",
             "About 49% involve the mandibular angle; mostly behind the first bicuspid (p740).",
             "Grows along the medulla, so expansion is late; a missing tooth with vital neighbours should raise suspicion (p741).",
@@ -48,7 +48,7 @@ CHAPTERS = [
 | 2005 | WHO | Reclassified as keratocystic odontogenic tumor |
 
 Called keratocyst because the epithelium produces much keratin that fills the lumen; flattened basement membrane and palisaded basal cells are characteristic."""),
-            ("Definition and the Case for a Tumor", """(`OMS Reference` [p739-p740])
+            ("Definition and the Case for a Tumor", """(`OMS Reference` [p739-740])
 
 > **Keratocystic odontogenic tumor:** "Benign uni or multicystic intraosseous tumor of odontogenic origin with characteristic lining of parakeratinized stratified squamous epithelium and potential for aggressive infiltrative behavior." (`OMS Reference` [p740])
 
@@ -68,7 +68,7 @@ Generally considered a developmental anomaly from odontogenic epithelium (develo
 - **Incidence:** 5 to 11% of odontogenic lesions; mostly 2nd, 3rd and 4th decades; males to females 2:1.
 - About **10%** represent basal cell nevus syndrome (BCNS / NBCCS).
 - **Site:** mandible more than maxilla; about **49%** involve the angle, extending into ramus and body; can occur anywhere including midline; majority behind the first bicuspid; anterior maxilla, third molar and antrum also reported."""),
-            ("Clinical Features", """(`OMS Reference` [p741-p742])
+            ("Clinical Features", """(`OMS Reference` [p741-742])
 
 - Small lesions found by chance on radiographs; free of symptoms until large, even the whole ramus.
 - "This is because the primordial odontogenic cystic lesion initially extends in the medullary cavity along the path of least resistance, rather than expanding the cortex and clinically observable expansion of the bone occurs late." (`OMS Reference` [p741])
@@ -87,7 +87,7 @@ Generally considered a developmental anomaly from odontogenic epithelium (develo
 - Buccal expansion with resorption of cortex and perforation in **30% of maxillary and 50% of mandibular** lesions; lingual sometimes.
 - Periapical to vital teeth it mimics a **radicular cyst**; around an impeded tooth it looks like a **dentigerous cyst** (25 to 40%).
 - Larger lesions with possible perforation need CT."""),
-            ("KCOT versus Orthokeratinized Odontogenic Cyst (Tables 38.7 and 38.8)", """(`OMS Reference` [p740-p741])
+            ("KCOT versus Orthokeratinized Odontogenic Cyst (Tables 38.7 and 38.8)", """(`OMS Reference` [p740-741])
 
 Cytokeratin, EMA and CEA staining differ; the less aggressive orthokeratinized lesion is named **orthokeratinized odontogenic cyst (OOC)** (Shear, 2002).
 
@@ -126,8 +126,8 @@ Cytokeratin, EMA and CEA staining differ; the less aggressive orthokeratinized l
         "KCOT: Histopathology, Malignant Change, Recurrence, Genetics and Aspiration",
         "12 min read",
         [
-            "Thin wall, uniform parakeratinized stratified squamous epithelium 5 to 8 cells thick, no rete pegs, palisaded reversed-polarity basal cells (OMS Reference, p743).",
-            "Satellite (daughter) cysts, weak epithelium-connective tissue interface and budding explain recurrence (p743-p744).",
+            "Thin wall, uniform parakeratinized stratified squamous epithelium 5 to 8 cells thick, no rete pegs, palisaded reversed-polarity basal cells (OMS p743).",
+            "Satellite (daughter) cysts, weak epithelium-connective tissue interface and budding explain recurrence (p743-744).",
             "Recurrence 2.5 to 62%, mostly in 5 to 7 years, sometimes after 10 (p743).",
             "PTCH loss lets SMO drive proliferation in the sonic hedgehog pathway; 2-hit mechanism with allelic loss at 9q22 (p744).",
             "Aspirate: thick dirty-white odourless keratin; total protein below 4 g/100 mL (p744).",
@@ -139,7 +139,7 @@ Cytokeratin, EMA and CEA staining differ; the less aggressive orthokeratinized l
             ["How thick is the lining?", "What is the tombstone appearance?", "What is loss of heterozygosity?"],
         ),
         [
-            ("Histological Features", """(`OMS Reference` [p742-p743])
+            ("Histological Features", """(`OMS Reference` [p742-743])
 
 Thin walled, lined by regular **keratinized stratified squamous epithelium 5 to 8 cell layers** thick, devoid of rete pegs.
 
@@ -164,7 +164,7 @@ Thin walled, lined by regular **keratinized stratified squamous epithelium 5 to 
 5. Keratinization predominantly parakeratotic, may be orthokeratotic.
 6. Keratinized inner surface often corrugated.
 7. Thin uninflamed cyst wall."""),
-            ("Malignant Transformation and Recurrence", """(`OMS Reference` [p743-p744])
+            ("Malignant Transformation and Recurrence", """(`OMS Reference` [p743-744])
 
 - MT is rare but well documented, to **squamous cell carcinoma**. Keratinization alone is nonspecific.
 - **Recurrence:** first stressed by Pindborg and Hansen (1963); **2.5 to 62%**, mostly in the first 5 to 7 years, some after 10 years, so long-term follow-up is needed. With NBCCS (Gorlin Goltz) **25 to 65%**.
@@ -218,10 +218,10 @@ Even peripheral KCOTs can recur."""),
         "KCOT: Treatment Modalities, Bramley's Plan, Carnoy's Solution and Recurrence Data",
         "13 min read",
         [
-            "No single ideal treatment: options run from decompression and marsupialization to enucleation with adjuncts and resection (OMS Reference, p745).",
+            "No single ideal treatment: options run from decompression and marsupialization to enucleation with adjuncts and resection (OMS p745).",
             "Bramley: enucleate regular lesions (intraoral or extraoral by access); marginally excise scalloped or small multilocular; resect large multilocular (p746).",
             "Most accepted: enucleation with cryosurgery; enucleation with Carnoy's and excision of attached mucosa; radical excision for multiple recurrences (p746).",
-            "Carnoy's penetrates cancellous bone to 1.54 mm in 5 minutes; neurotoxic, protect the nerve; avoid sinus (p746-p747).",
+            "Carnoy's penetrates cancellous bone to 1.54 mm in 5 minutes; neurotoxic, protect the nerve; avoid sinus (p746-747).",
             "Recurrence in one review: resection 0%, peripheral ostectomy with Carnoy's 0%, marsupialization 40% (p748).",
         ],
         "Take the overlying mucosa where the lining is stuck to it: offshoots of the oral basal layer are a likely source of the next KCOT.",
@@ -231,7 +231,7 @@ Even peripheral KCOTs can recur."""),
             ["Composition of Carnoy's solution?", "How deep does it penetrate?", "Which treatment has the lowest recurrence?"],
         ),
         [
-            ("Treatment Modalities", """(`OMS Reference` [p744-p745])
+            ("Treatment Modalities", """(`OMS Reference` [p744-745])
 
 The reclassification should motivate correspondingly aggressive management, although success with marsupialization argues against a tumor. Carcinoma arising in KCOT has been reported, and recurrence has even been reported **in a bone graft**. No modality is regarded as ideal:
 
@@ -277,7 +277,7 @@ Marsupialization is **incorrect in principle** because of the high tendency to r
 3. **Radical excision** reserved for multiple recurrent lesions.
 
 Conservative methods are less popular because of the thin friable lining, limited access, surgeon skill and wish to preserve structures. Goals: eliminate recurrence while minimizing morbidity; strict follow-up allows early and smaller second surgery."""),
-            ("Carnoy's Solution", """(`OMS Reference` [p746-p747])
+            ("Carnoy's Solution", """(`OMS Reference` [p746-747])
 
 - Introduced by **Cutler and Zollinger (1933)**.
 - A fixative described as **60% ethanol, 30% chloroform, 10% glacial acetic acid**; also given as **1 g ferric chloride in 24 mL absolute alcohol, 12 mL chloroform and 4 mL glacial acetic acid**.
@@ -290,7 +290,7 @@ Conservative methods are less popular because of the thin friable lining, limite
 - **Eliminate all bony septa** in multilocular lesions for even application.
 - **Avoid near neural structures and the maxillary sinus** (sinus wall necrosis); neurotoxic, **protect the nerve with bone wax**.
 - Cure rates of modified solution not available; freshness debated (FDA: usable up to 6 months)."""),
-            ("Recurrence Data and Etiology", """(`OMS Reference` [p747-p748])
+            ("Recurrence Data and Etiology", """(`OMS Reference` [p747-748])
 
 Review (Kaczmarzyk et al 2012 and Sharif et al) of articles from 1956 to 2010: of 1,568 articles, 168 reached the second round, 14 the third, and two review articles the final round; **108 lesions, six modalities**.
 
@@ -332,11 +332,11 @@ Review (Kaczmarzyk et al 2012 and Sharif et al) of articles from 1956 to 2010: o
         "Basal Cell Nevus (Gorlin) Syndrome and Future Trends in KCOT",
         "8 min read",
         [
-            "Autosomal dominant, equal in sexes; first reported by Jarisch (1894), detailed by Gorlin (1965) (OMS Reference, p748).",
+            "Autosomal dominant, equal in sexes; first reported by Jarisch (1894), detailed by Gorlin (1965) (OMS p748).",
             "Face: frontal and temporoparietal bossing, prominent supraorbital ridges, hypertelorism, mandibular prognathism (p748).",
             "Skeleton: bifid ribs, occult spina bifida, bridged sella, short metacarpals, calcified falx cerebri (p749).",
             "Skin: milia, palmar and plantar dyskeratosis, epidermal cysts, basal cell nevi and carcinomas; multiple KCOTs in about half (p749).",
-            "Cyclopamine and other sonic hedgehog antagonists are proposed future treatments (p750-p751).",
+            "Cyclopamine and other sonic hedgehog antagonists are proposed future treatments (p750-751).",
         ],
         "In a child or young adult with more than one keratocystic lesion, look at the skin and ask for a chest film and a skull film before you plan jaw surgery.",
         (
@@ -355,7 +355,7 @@ Multiple KCOTs may occur alone or represent the **basal cell nevus syndrome**. F
 - Prominent supraorbital ridges in men.
 - Hypertelorism.
 - Mandibular prognathism."""),
-            ("Skeletal, Skin, Jaw and Soft Tissue Features", """(`OMS Reference` [p749-p750])
+            ("Skeletal, Skin, Jaw and Soft Tissue Features", """(`OMS Reference` [p749-750])
 
 | System | Features |
 |---|---|
@@ -363,7 +363,7 @@ Multiple KCOTs may occur alone or represent the **basal cell nevus syndrome**. F
 | **Skin** | Milia around eyes; dyskeratosis of palms and soles; epidermal cysts (mostly hands); basal cell nevi; basal cell carcinomas |
 | **Jaws** | Fifty percent may show multiple KCOTs |
 | **Soft tissues** | Ovarian fibromata; lipomas |"""),
-            ("Future Trends", """(`OMS Reference` [p750-p751])
+            ("Future Trends", """(`OMS Reference` [p750-751])
 
 Genetic studies may reduce or remove the need for aggressive surgery through molecular treatment.
 

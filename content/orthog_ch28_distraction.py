@@ -12,7 +12,7 @@ CHAPTERS = [
         "Distraction Osteogenesis: Definition, History and Phases",
         "14 min read",
         [
-            "DO lengthens bone by moving osteotomized ends apart so new regenerate forms between them; soft tissues regenerate too (OMS Reference, p482).",
+            "DO lengthens bone by moving osteotomized ends apart so new regenerate forms between them; soft tissues regenerate too (OMS p482).",
             "Three phases: latency (3-5 days), distraction, consolidation (6-12 weeks) (p482).",
             "Rate usually 1 mm in 24 hours (0.5-1.3 mm), in 2-4 increments (p482).",
             "Too slow: early consolidation; too fast: fibrous union (p482).",
@@ -48,7 +48,7 @@ When the regenerate is strong enough the device is removed and the bone slowly l
 - Aim for **slow continuous** distraction, usually **1 mm in 24 hours** (rate); may vary **0.5 to 1.3 mm/day** with age and judgement.
 - Usually given in **2 to 4 increments of 0.5 to 0.25 mm** each.
 - **Too slow:** early consolidation. **Too fast:** fibrous union."""),
-            ("History", """(`OMS Reference` [p482-p483])
+            ("History", """(`OMS Reference` [p482-483])
 
 - Begins with the old repositioning and stabilization of fractures used by **Hippocrates**.
 - **1905, Codvilla** (spelling of the source): first case report of femoral extension by distraction forces.
@@ -83,7 +83,7 @@ When the regenerate is strong enough the device is removed and the bone slowly l
         "Types of Distraction: Monofocal, Bifocal, Trifocal and Transport Disk",
         "11 min read",
         [
-            "Monofocal: one gap between two ends, for lengthening such as mandibular hypoplasia (OMS Reference, p483).",
+            "Monofocal: one gap between two ends, for lengthening such as mandibular hypoplasia (OMS p483).",
             "Bifocal: one transport disk moved across a continuity defect (p483).",
             "Trifocal: two transport disks from both sides meeting in the centre, for midline defects (p483).",
             "TDDO reconstructs mandibular, maxillary and zygomatic defects and narrows alveolar clefts (p500).",
@@ -113,7 +113,7 @@ A small segment of bone is used as a transport disk to get new bone formation.
 - In mandibular continuity defects, bifocal or trifocal DO regenerates lost bone.
 
 Devices take guidance from a mandibular reconstruction plate; a customized distractor can be made from a three-dimensional model."""),
-            ("Source Case Figures", """(`OMS Reference` [p500], caption of Fig. 28.22)
+            ("Source Case Figures", """(OMS p500, caption of Fig. 28.22)
 
 A 54-year-old with plexiform ameloblastoma of the anterior mandible: excision left a defect from right second premolar to left first premolar; transport disks on both sides (right with first and second molars, left with second premolar); distraction for **40 days at 0.75 mm/day**; device removed after **4 months** consolidation; tooth supported overdenture."""),
         ],
@@ -140,7 +140,7 @@ A 54-year-old with plexiform ameloblastoma of the anterior mandible: excision le
         "Biology of Distraction Osteogenesis",
         "10 min read",
         [
-            "Ossification is membranous with no endochondral component, after controlled microtrauma (OMS Reference, p483).",
+            "Ossification is membranous with no endochondral component, after controlled microtrauma (OMS p483).",
             "Zones: primary mineralization fronts next to the cuts and a central fibrous interzone (p483).",
             "Blood flow rises 8-10 times during distraction, then falls in consolidation (p484).",
             "Poor stability or more than 1 mm a day gives fibrous tissue (p484).",
@@ -158,7 +158,7 @@ A 54-year-old with plexiform ameloblastoma of the anterior mandible: excision le
 - After osteotomy a **haematoma** with red cells, inflammatory cells, fibroblasts, undifferentiated mesenchymal cells and platelets starts healing.
 - Unlike fracture repair there is **controlled microtrauma** and ossification is **truly membranous**, with no endochondral component.
 - **Zones:** primary mineralization fronts next to the osteotomy sites and a central **fibrous interzone**."""),
-            ("Growth Factors", """(`OMS Reference` [p483-p484])
+            ("Growth Factors", """(`OMS Reference` [p483-484])
 
 | Factor | Note |
 |---|---|
@@ -199,7 +199,7 @@ Growth factors, cytokines and matrix proteins synthesize, mineralize and mature 
         "Distraction Devices: Parts, Classification, External versus Internal",
         "11 min read",
         [
-            "A distractor is a nut and bolt mechanism with a rod fixed to both sides of the osteotomy (OMS Reference, p484).",
+            "A distractor is a nut and bolt mechanism with a rod fixed to both sides of the osteotomy (OMS p484).",
             "Classified by relation to skin, anchorage, vector and site (p485).",
             "External: large and multivector movements, vector changeable, but scars and pin track infection (p485).",
             "Internal (semi-buried): psychosocial advantage but fixed vector and removal under general anesthesia (p485).",
@@ -259,7 +259,7 @@ Growth factors, cytokines and matrix proteins synthesize, mineralize and mature 
         "Indications of Distraction Osteogenesis",
         "8 min read",
         [
-            "For large discrepancies that conventional orthognathic surgery cannot manage without instability or grafts (OMS Reference, p485-p486).",
+            "For large discrepancies that conventional orthognathic surgery cannot manage without instability or grafts (OMS p485-486).",
             "Mandibular advancement beyond 10 mm by BSSO is unstable (p486).",
             "Maxillary advancement beyond 8 mm, especially in cleft, relapses and needs grafting (p486).",
             "DO manages these with minimal relapse and no grafts (p486).",
@@ -271,7 +271,7 @@ Growth factors, cytokines and matrix proteins synthesize, mineralize and mature 
             ["Limit of stable mandibular advancement?", "Limit of maxillary advancement?", "Cranial indication?"],
         ),
         [
-            ("Versus Conventional Surgery", """(`OMS Reference` [p485-p486])
+            ("Versus Conventional Surgery", """(`OMS Reference` [p485-486])
 
 - Large skeletal discrepancies where the required movement is too large or needs bone grafts for the gap.
 - Large conventional movements are unstable with high chance of relapse.
@@ -310,7 +310,7 @@ Growth factors, cytokines and matrix proteins synthesize, mineralize and mature 
         "Mandibular Distraction Osteogenesis",
         "12 min read",
         [
-            "Used for syndromic and non-syndromic growth abnormalities and continuity defects (OMS Reference, p486-p487).",
+            "Used for syndromic and non-syndromic growth abnormalities and continuity defects (OMS p486-487).",
             "Multivector devices control the regenerate horizontally, vertically and mediolaterally (p487).",
             "For a maxillary cant, distract the maxilla at Le Fort I too, or use maxillomandibular fixation (p487).",
             "Advancement enlarges the pharyngeal airway: sleep apnea and Pierre Robin sequence (p490).",
@@ -323,7 +323,7 @@ Growth factors, cytokines and matrix proteins synthesize, mineralize and mature 
             ["Which syndrome needs neonatal distraction?", "Where is the maxilla distracted for a cant?", "Use of mandibular widening?"],
         ),
         [
-            ("Uses", """(`OMS Reference` [p486-p487])
+            ("Uses", """(`OMS Reference` [p486-487])
 
 - Regeneration of bone for growth abnormalities, syndromic and non-syndromic.
 - Continuity defects of symphysis, body, ramus and condyle region.
@@ -367,7 +367,7 @@ Maxillary cant, as in unilateral or bilateral **TMJ ankylosis** deformity and **
         "Maxillary and Midface Distraction Osteogenesis",
         "7 min read",
         [
-            "Revolutionized severe maxillary hypoplasia in cleft lip and palate and Crouzon and Apert syndromes (OMS Reference, p490).",
+            "Revolutionized severe maxillary hypoplasia in cleft lip and palate and Crouzon and Apert syndromes (OMS p490).",
             "More stable than orthognathic surgery when discrepancy exceeds 8 mm (p490).",
             "Rigid external distractor is the work horse at Le Fort I, II, III and monoblock (p490).",
         ],
@@ -413,7 +413,7 @@ Maxillary cant, as in unilateral or bilateral **TMJ ankylosis** deformity and **
         "Cranial Distraction in Craniosynostosis",
         "7 min read",
         [
-            "Increases cranial vault volume in syndromic and non-syndromic craniosynostosis (OMS Reference, p501).",
+            "Increases cranial vault volume in syndromic and non-syndromic craniosynostosis (OMS p501).",
             "Fused sutures raise intracranial pressure: copper beaten skull and Arnold Chiari malformation (p501).",
             "Osteotomies parallel to the fused sutures with distractors across them (p501).",
             "Less complex, no grafts, less time and blood replacement (p501).",

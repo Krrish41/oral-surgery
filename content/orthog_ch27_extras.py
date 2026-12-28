@@ -35,7 +35,7 @@ def _maxilla(dx=0, dy=0):
 
 
 def _svg_pedicles():
-    body = _title("Blood supply that permits osteotomy (OMS Reference p450)")
+    body = _title("Blood supply that permits osteotomy (OMS p450)")
     body += _maxilla()
     body += _path("M110 150 Q320 176 530 150", _CUT, 2.4, dash=True)
     for x in (190, 250, 390, 450):
@@ -45,7 +45,7 @@ def _svg_pedicles():
 
 
 def _svg_body():
-    body = _title("Mandibular body osteotomies (OMS Reference p452-p454)")
+    body = _title("Mandibular body osteotomies (OMS p452-454)")
     body += _mandible(30, 0)
     body += _path("M170 124 L166 240", _CUT, 3, dash=True)
     body += _path("M284 124 L284 236", "#b45309", 3, dash=True)
@@ -58,7 +58,7 @@ def _svg_body():
 
 
 def _svg_subapical():
-    body = _title("Anterior subapical osteotomy (OMS Reference p455)")
+    body = _title("Anterior subapical osteotomy (OMS p455)")
     body += _path("M140 90 Q320 40 500 90 L470 250 Q320 290 170 250 Z", _BONE, 2.2, fill="#ffffff")
     for i in range(8):
         x = 216 + i * 26
@@ -73,7 +73,7 @@ def _svg_subapical():
 
 
 def _svg_genio():
-    body = _title("Sliding augmentation genioplasty (OMS Reference p457-p458)")
+    body = _title("Sliding augmentation genioplasty (OMS p457-458)")
     body += _path("M160 40 L330 40 L338 150 Q356 180 342 216 L322 250 Q260 268 210 250 L170 160 Z", _BONE, 2.2, fill="#ffffff")
     body += _path("M232 40 Q250 110 280 146", _BONE, 2)
     body += _path("M196 184 L352 184", _CUT, 3, dash=True)
@@ -88,7 +88,7 @@ def _svg_genio():
 
 
 def _svg_subsigmoid():
-    body = _title("Extraoral ramus cuts (OMS Reference p461-p463)")
+    body = _title("Extraoral ramus cuts (OMS p461-463)")
     body += _mandible(0, 10)
     body += _path("M388 68 L386 234", _CUT, 3, dash=True)
     body += _path("M390 74 L424 168", "#15803d", 3, dash=True)
@@ -102,7 +102,7 @@ def _svg_subsigmoid():
 
 
 def _svg_ivro():
-    body = _title("IVRO set back (OMS Reference p464)")
+    body = _title("IVRO set back (OMS p464)")
     body += _mandible(0, 10)
     body += _path("M386 68 Q396 150 380 236", _CUT, 3, dash=True)
     body += _line(250, 108, 300, 108, color="#15803d")
@@ -113,7 +113,7 @@ def _svg_ivro():
 
 
 def _svg_bsso():
-    body = _title("Sagittal split cuts (OMS Reference p466)")
+    body = _title("Sagittal split cuts (OMS p466)")
     body += _mandible(0, 10)
     body += _path("M402 126 L362 126", "#0369a1", 3, dash=True)
     body += _path("M362 126 Q334 150 262 152", _CUT, 3, dash=True)
@@ -126,7 +126,7 @@ def _svg_bsso():
 
 
 def _svg_posterior_max():
-    body = _title("Posterior maxillary osteotomy (OMS Reference p473-p474)")
+    body = _title("Posterior maxillary osteotomy (OMS p473-474)")
     body += _maxilla()
     body += _path("M400 150 L514 146", _CUT, 3, dash=True)
     body += _path("M400 150 L396 228", _CUT, 3, dash=True)
@@ -136,7 +136,7 @@ def _svg_posterior_max():
 
 
 def _svg_anterior_max():
-    body = _title("Anterior maxillary osteotomy (OMS Reference p471)")
+    body = _title("Anterior maxillary osteotomy (OMS p471)")
     body += _maxilla()
     body += _path("M242 228 L240 150 Q284 132 320 140 Q356 132 400 150 L398 228", _CUT, 3, dash=True)
     body += _line(320, 140, 320, 214, arrow=False, color="#0369a1", dash=True)
@@ -147,7 +147,7 @@ def _svg_anterior_max():
 
 
 def _svg_lefort():
-    body = _title("Le Fort I superior repositioning (OMS Reference p477-p481)")
+    body = _title("Le Fort I superior repositioning (OMS p477-481)")
     body += _maxilla()
     body += _path("M128 150 Q230 164 284 120 M356 120 Q410 164 512 150", _CUT, 3, dash=True)
     body += _path("M124 130 Q230 142 282 100 M358 100 Q410 142 516 130", "#b45309", 2.4, dash=True)
@@ -160,7 +160,7 @@ def _svg_lefort():
 
 
 def _svg_horseshoe():
-    body = _title("Horseshoe osteotomy, palatal view (OMS Reference p481)")
+    body = _title("Horseshoe osteotomy, palatal view (OMS p481)")
     body += _path("M190 240 L190 130 C190 20 450 20 450 130 L450 240 Z", _BONE, 2.2, fill="#ffffff")
     body += _path("M236 240 L236 140 C236 70 404 70 404 140 L404 240", _CUT, 3, dash=True)
     body += _t(320, 170, "central vault and", 10, "#0f172a", "middle")
@@ -181,7 +181,7 @@ _add("orthog_ch27_history", _svg_pedicles(), [
     ("1897", "Blair", "St Louis operation", "p449."),
     ("1955", "Obwegeser", "Sagittal split", "p449."),
 ])
-_add("orthog_ch27_protocol", _flow("Three families of osteotomy, Table 27.2 (OMS Reference p451)", [
+_add("orthog_ch27_protocol", _flow("Three families of osteotomy, Table 27.2 (OMS p451)", [
     ("Mandibular body", "anterior, posterior, midsymphysis, subapical, genioplasty"),
     ("Mandibular ramus", "subcondylar (extraoral, intraoral, arching), sagittal split"),
     ("Maxilla", "segmental and Le Fort I"),
@@ -267,7 +267,7 @@ _add("orthog_ch27_anterior_maxillary", _svg_anterior_max(), [
     ("Wunderer", "1962", "Transverse palatal", "p469."),
     ("Epker", "1980", "Vestibular premolar to premolar", "p470."),
 ])
-_add("orthog_ch27_lefort_indications", _flow("Le Fort I movements (OMS Reference p474-p476)", [
+_add("orthog_ch27_lefort_indications", _flow("Le Fort I movements (OMS p474-476)", [
     ("Advance", "cleft, hypoplasia, trauma, severe prognathism"), ("Inferior", "VMD, cleft palate; needs bone graft"),
     ("Superior", "vertical maxillary excess"), ("Level", "canted plane; move mandible too in adults"),
     ("Widen or narrow", "midpalatal split"), ("Segment", "multiple pieces on soft tissue pedicle"),

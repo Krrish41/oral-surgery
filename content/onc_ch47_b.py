@@ -19,10 +19,10 @@ CHAPTERS = [
         "Oral Submucous Fibrosis: Etiopathogenesis and Clinical Features",
         "13 min read",
         [
-            "Commonest premalignant condition; first described by Joshi et al. in 1950 (OMS Reference, p992).",
+            "Commonest premalignant condition; first described by Joshi et al. in 1950 (OMS p992).",
             "Areca nut is the main cause: arecoline, tannins, catechins and copper drive subepithelial fibrosis (p993).",
             "Affects up to 0.4% of Indians; 3rd and 4th decades; both sexes equally (p993).",
-            "Starts in both buccal mucosae; blanched marble like mucosa, vertical fibrous bands, trismus (p993-p994).",
+            "Starts in both buccal mucosae; blanched marble like mucosa, vertical fibrous bands, trismus (p993-994).",
             "Histology: atrophic epithelium, loss of rete pegs, submucosal inflammation, hyalinized collagen (p994, Box 47.4).",
         ],
         "Burning with spicy food in a young areca nut chewer is the early warning, long before the mouth stops opening.",
@@ -32,7 +32,7 @@ CHAPTERS = [
             ["Which alkaloid of areca nut is responsible?", "Which mucosa is affected first?", "Why is hearing affected?"],
         ),
         [
-            ("Introduction and Definition", """(`OMS Reference` [p992-p993])
+            ("Introduction and Definition", """(`OMS Reference` [p992-993])
 
 - The most common premalignant condition of the oral cavity: chronic and debilitating, with generalized submucosal inflammation and fibrosis causing progressive inability to open the mouth.
 - First described by **Joshi et al. in 1950**, in a woman of Indian origin from Africa.
@@ -64,7 +64,7 @@ The boxes of the printed flowchart place the words "metalloproteinase" and "inhi
 - Common in the Indian subcontinent; affects up to **0.4%** of the Indian population.
 - Rising among the young because of easy availability and aggressive marketing of areca nut products.
 - Any age, mostly **3rd and 4th decades**; both sexes equally."""),
-            ("Clinical Features", """(`OMS Reference` [p993-p994])
+            ("Clinical Features", """(`OMS Reference` [p993-994])
 
 - Long term use of areca nut, paan, gutka or related products.
 - Large areas of mucosa involved: usually both buccal mucosae first, then labial, lingual and palatal; gingiva less often. Soft palate, uvula and faucial pillars in advanced cases.
@@ -112,10 +112,10 @@ The boxes of the printed flowchart place the words "metalloproteinase" and "inhi
         "Oral Submucous Fibrosis: Clinical and Histological Classifications",
         "13 min read",
         [
-            "Desa (1957): stomatitis and vesiculation, fibrosis, sequelae (OMS Reference, p994).",
+            "Desa (1957): stomatitis and vesiculation, fibrosis, sequelae (OMS p994).",
             "Pindborg (1989): stomatitis, fibrosis, sequelae; leukoplakia in more than 25% (p994).",
-            "Pindborg and Sirsat (1966): very early, early, moderately advanced, advanced, on histology alone (p994-p995).",
-            "Khanna and Andrade (1995): Groups I, II (26-35 mm), III (15-25 mm), IVA (under 15 mm), IVB (with leukoplakia or carcinoma) (p995-p996).",
+            "Pindborg and Sirsat (1966): very early, early, moderately advanced, advanced, on histology alone (p994-995).",
+            "Khanna and Andrade (1995): Groups I, II (26-35 mm), III (15-25 mm), IVA (under 15 mm), IVB (with leukoplakia or carcinoma) (p995-996).",
             "In advanced histology collagen is completely hyalinized and vessels are obliterated (p995).",
         ],
         "Learn Khanna and Andrade by the ruler: 26-35, 15-25, under 15 millimetres.",
@@ -138,7 +138,7 @@ The boxes of the printed flowchart place the words "metalloproteinase" and "inhi
 - **Stage I:** stomatitis with erythematous mucosa, vesicles, ulcers, melanotic pigmentation, petechiae.
 - **Stage II:** fibrosis in healing vesicles and ulcers (hallmark). Early lesions blanch; older ones have vertical and circular palpable bands in the buccal mucosa and around the mouth or lips, giving a mottled marble like appearance. Reduced opening, stiff small tongue, blanched leathery floor, fibrotic depigmented gingiva, rubbery soft palate with reduced mobility, blanched atrophic tonsils, shrunken bud like uvula, sunken cheeks out of keeping with age or nutrition.
 - **Stage III:** sequelae; leukoplakia in **more than 25%**; speech and hearing deficits from tongue and eustachian tube involvement."""),
-            ("Histological Classification: Pindborg and Sirsat (1966)", """(`OMS Reference` [p994-p995])
+            ("Histological Classification: Pindborg and Sirsat (1966)", """(`OMS Reference` [p994-995])
 
 | Stage | Collagen | Fibroblasts and vessels | Inflammatory cells |
 |---|---|---|---|
@@ -146,7 +146,7 @@ The boxes of the printed flowchart place the words "metalloproteinase" and "inhi
 | Early | Juxtaepithelial early hyalinization; separate thick bundles | Moderate number of plump young fibroblasts; vessels dilated and congested | Lymphocytes, eosinophils, occasional plasma cells |
 | Moderately advanced | Moderately hyalinized, thickened bundles with slight residual oedema | Less fibroblastic response; vessels normal or compressed | Lymphocytes and plasma cells |
 | Advanced | Completely hyalinized smooth sheets, no oedema | Hyaline area devoid of fibroblasts; vessels obliterated or narrowed | Lymphocytes and plasma cells |"""),
-            ("Khanna and Andrade (1995)", """(`OMS Reference` [p995-p996])
+            ("Khanna and Andrade (1995)", """(`OMS Reference` [p995-996])
 
 A clinical and histological system developed for surgical management.
 
@@ -181,7 +181,7 @@ A clinical and histological system developed for surgical management.
         "Management of Oral Submucous Fibrosis",
         "8 min read",
         [
-            "Early disease: conservative and medical; advanced disease: surgery plus long term physiotherapy (OMS Reference, p996).",
+            "Early disease: conservative and medical; advanced disease: surgery plus long term physiotherapy (OMS p996).",
             "Stop areca nut and tobacco, give nutritional support (p996).",
             "Intralesional steroid, placental extract, hyaluronidase, interferon gamma, pentoxifylline, chymotrypsin, collagenase and antioxidants give only short term relief (p996).",
             "Excision of fibrous bands is the mainstay of surgery, with interposition (p996).",
@@ -205,7 +205,7 @@ A clinical and histological system developed for surgical management.
     - Short term improvement in opening and burning from **intralesional steroids, placental extract, hyaluronidase, gamma interferon, pentoxifylline, chymotrypsin, collagenase** and **antioxidants**; none gives long lasting relief.
     - Topical anesthetics and steroids may help.
     - Long term antioxidants may improve the condition."""),
-            ("Surgical Management", """(`OMS Reference` [p996-p997])
+            ("Surgical Management", """(`OMS Reference` [p996-997])
 
 **Excision of fibrous bands** is the mainstay. Options:
 
@@ -249,7 +249,7 @@ May be combined with **temporalis myotomy, coronoidectomy and third molar remova
         "Oral Lichen Planus, Grinspan's Syndrome and Lichenoid Reaction",
         "14 min read",
         [
-            "Chronic immunologic inflammatory disease of skin and mucosa; about 1% of people; 40-50% with oral lesions have skin lesions (OMS Reference, p998).",
+            "Chronic immunologic inflammatory disease of skin and mucosa; about 1% of people; 40-50% with oral lesions have skin lesions (OMS p998).",
             "4th to 6th decade, females; bilateral buccal mucosa commonest (p998).",
             "Skin: flat polygonal pruritic papules with Wickham striae; Koebner phenomenon (p998).",
             "Oral forms: hypertrophic, atrophic or erosive, bullous (p999).",
@@ -292,7 +292,7 @@ Not definitely known.
             ("Grinspan's Syndrome", """(`OMS Reference` [p998])
 
 Triad of **essential hypertension, diabetes mellitus and oral lichen planus**, first reported by **Grinspan in 1966**. The nature of the association is unclear."""),
-            ("Investigations and Differential Diagnosis", """(`OMS Reference` [p998-p999])
+            ("Investigations and Differential Diagnosis", """(`OMS Reference` [p998-999])
 
 - Hypertrophic forms can be diagnosed clinically; atrophic, erosive and bullous forms may need histology.
 - Immunofluorescence differentiates from other ulcerative or bullous conditions.

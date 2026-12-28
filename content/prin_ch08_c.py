@@ -12,10 +12,10 @@ CHAPTERS_C = [
         "Antifungals: Amphotericin B and Nystatin",
         "11 min read",
         [
-            "Two groups of antimycotics: polyenes (nystatin, amphotericin B) and azoles (OMS Reference, p172).",
+            "Two groups of antimycotics: polyenes (nystatin, amphotericin B) and azoles (OMS p172).",
             "Polyenes act on ergosterol; fungicidal or fungistatic by concentration (p172).",
             "Amphotericin B: nephrotoxicity, hypokalemia, anemia; IV 0.25 mg/kg/day (p172).",
-            "Nystatin: topical agent for superficial Candida, tablets of 500,000 IU (p172-p173).",
+            "Nystatin: topical agent for superficial Candida, tablets of 500,000 IU (p172-173).",
             "Pastilles suit denture stomatitis but their sucrose raises caries risk (p173).",
         ],
         "Contact time is everything in topical antifungal therapy: slow forms work better than rinses.",
@@ -46,7 +46,7 @@ Few antimycotics with minimal toxicity exist; used for forms of oral candidiasis
 | Lozenges | 8 hourly, maximum 80 mg a day |
 | Oral suspension | 1 mL 8 hourly after food, held on the lesions |
 | IV infusion (adults and children) | 0.25 mg/kg/day |"""),
-            ("Nystatin", """(`OMS Reference` [p172-p173])
+            ("Nystatin", """(`OMS Reference` [p172-173])
 
 - Most popular for superficial *C. albicans*; topical, also orally for mucocutaneous infection. Similar to amphotericin B; cidal and static by concentration.
 - Adverse effects, as printed: "It causes systemic toxicity."
@@ -89,9 +89,9 @@ Few antimycotics with minimal toxicity exist; used for forms of oral candidiasis
         "Azole Antifungals",
         "14 min read",
         [
-            "Imidazoles (clotrimazole, miconazole, ketoconazole and others) and triazoles (fluconazole, itraconazole) (OMS Reference, p173).",
+            "Imidazoles (clotrimazole, miconazole, ketoconazole and others) and triazoles (fluconazole, itraconazole) (OMS p173).",
             "Azoles inhibit cytochrome P450 enzymes of fungal membrane synthesis (p173).",
-            "Fluconazole is the drug of choice for oropharyngeal candidiasis in HIV (p173-p174).",
+            "Fluconazole is the drug of choice for oropharyngeal candidiasis in HIV (p173-174).",
             "Itraconazole is the drug of choice for fluconazole resistant Candida (p174).",
             "All azoles are fungistatic and may be hepatotoxic (p174).",
         ],
@@ -125,7 +125,7 @@ Few antimycotics with minimal toxicity exist; used for forms of oral candidiasis
 - Rare effects topically; IV thrombophlebitis; azoles enhance warfarin.
 - Tablets, oral gel, IV, topical and vaginal; cream for angular cheilitis.
 - **Lacquer (Dumicoat 50 mg/g)** for denture stomatitis: one bottle on the cleaned dried upper surface of the upper denture, repeated twice at one week intervals; a single application to the fitting surface lowers *Candida* for a long time."""),
-            ("Ketoconazole", """(`OMS Reference` [p173-p174])
+            ("Ketoconazole", """(`OMS Reference` [p173-174])
 
 - Wide spectrum including *Candida*; readily absorbed orally unlike other imidazoles.
 - Main indication: secondary oral candidiasis such as chronic mucocutaneous candidiasis.
@@ -181,7 +181,7 @@ Few antimycotics with minimal toxicity exist; used for forms of oral candidiasis
         "Metronidazole, Lincomycin and Clindamycin",
         "12 min read",
         [
-            "Metronidazole treats anaerobic infections and ANUG, often with amoxicillin (OMS Reference, p174).",
+            "Metronidazole treats anaerobic infections and ANUG, often with amoxicillin (OMS p174).",
             "Blood tests if metronidazole therapy exceeds 10 days; contraindicated with phenytoin (p175).",
             "Clindamycin is more active and less toxic than lincomycin; both bacteriostatic (p175).",
             "Both reach bone and are second line in osteomyelitis (p175).",
@@ -194,7 +194,7 @@ Few antimycotics with minimal toxicity exist; used for forms of oral candidiasis
             ["Drug with metronidazole for orofacial infection?", "Colour of urine with metronidazole?", "Does clindamycin reach CSF?"],
         ),
         [
-            ("Metronidazole: Use and Spectrum", """(`OMS Reference` [p174-p175])
+            ("Metronidazole: Use and Spectrum", """(`OMS Reference` [p174-175])
 
 - Effective in anaerobic infections and ANUG.
 - With a penicillin, usually **amoxicillin**, for acute orofacial infections with an anaerobic part; with cephalosporins when penicillin is contraindicated.
@@ -247,7 +247,7 @@ Few antimycotics with minimal toxicity exist; used for forms of oral candidiasis
         "Antibiotic Prophylaxis Against Bacterial Endocarditis",
         "14 min read",
         [
-            "Standard regimen: amoxicillin 2 g (children 50 mg/kg) orally 1 hour before (OMS Reference, p176).",
+            "Standard regimen: amoxicillin 2 g (children 50 mg/kg) orally 1 hour before (OMS p176).",
             "Penicillin allergy: clindamycin or erythromycin 600 mg (children 20 mg/kg) 1 hour before (p176).",
             "High risk: prosthetic valves, previous endocarditis, complex cyanotic disease, surgical shunts (p176).",
             "Prophylaxis for extractions, periodontal procedures, implants and intraligamentary injections (p176).",

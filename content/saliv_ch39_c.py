@@ -21,11 +21,11 @@ CHAPTERS = [
         "Sialography: Indications, Contraindications, Technique and Interpretation",
         "17 min read",
         [
-            "First performed by Carpy in 1902 with mercury; used mainly for parotid and submandibular glands (OMS Reference, p783).",
+            "First performed by Carpy in 1902 with mercury; used mainly for parotid and submandibular glands (OMS p783).",
             "Contraindicated in iodine or contrast allergy, acute infection and before thyroid function tests (p783).",
-            "Three phases: ductal, acinar, postevacuation (p783-p784).",
+            "Three phases: ductal, acinar, postevacuation (p783-784).",
             "Contrast: 0.76-1.0 mL parotid, 0.5-0.75 mL submandibular (p785).",
-            "Normal parotid is tree in winter, normal submandibular bush in winter (p779-p780).",
+            "Normal parotid is tree in winter, normal submandibular bush in winter (p779-780).",
         ],
         "Name the pattern and you have the diagnosis: sausage, ball in hand, pruned tree, cherry blossom.",
         (
@@ -56,7 +56,7 @@ CHAPTERS = [
 - **Allergy to iodine or other contrast media.** Ask every patient about reactions: marked urticaria, dyspnoea, asthmatic attacks, anaphylaxis.
 - **Acute inflammation or infection** (e.g. acute suppurative sialadenitis): contrast irritates; risk of duct rupture and extravasation into an inflamed gland; retrograde dissemination of pyogenic organisms.
 - **Forthcoming thyroid function tests:** absorbed iodine may interfere; defer sialography or do the tests first."""),
-            ("Phases", """(`OMS Reference` [p783-p784])
+            ("Phases", """(`OMS Reference` [p783-784])
 
 **1. Ductal phase:** begins with retrograde injection and ends when the parenchyma starts to become hazy. Normal parotid ducts look like a **leafless tree** with progressive tapering. Accessory parotid ducts often fill now. Spot films: AP, puffed cheek AP, lateral.
 
@@ -79,7 +79,7 @@ CHAPTERS = [
 | Discomfort | Greater pain | Little pain |
 | Calculus | May be pushed backwards | Coats and outlines calculi better |
 | Extravasation | Not readily resorbed; spray artifacts on later CT; foreign body reaction, inflammation, granuloma | Residual contrast absorbed and excreted by the kidney |"""),
-            ("Equipment and Procedure", """(`OMS Reference` [p784-p785])
+            ("Equipment and Procedure", """(`OMS Reference` [p784-785])
 
 **Equipment:** polyethylene tubing with a blunt metal tip with **side holes** for the parotid; similar tubing with an **end hole** for the submandibular; 5-10 mL syringe; lacrimal dilator; contrast; lemon slices or lemon extract.
 
@@ -97,14 +97,14 @@ CHAPTERS = [
 | Occlusal | Stone in the anterior part of Wharton's duct |
 | AP | Medial and lateral gland structures. Parotid: mouth open to see the deep part. Submandibular: chin raised so the lower border and skull base are level |
 | Panoramic | During filling: easy to expose, relatively low dose, satisfactory bony detail |"""),
-            ("Normal Interpretation", """(`OMS Reference` [p779-p780, p785])
+            ("Normal Interpretation", """(`OMS Reference` [p779-780, p785])
 
 **Parotid (tree in winter):** main duct of even diameter **1-2 mm**, completely and uniformly filled; branches uniform, tapering to the periphery. On AP, parenchyma and ducts opacify; superficial and deep parts joined by the isthmus, where ducts are normally **stretched** (not pathology). Stensen's duct **5-6 cm** long, **3 mm** wide, **2 cm** from the lateral border of the mandible; lateral displacement suggests a mass. An accessory gland may lie above the duct. Ducts are finer in children.
 
 **Submandibular (bush in winter):** main duct **3-4 mm**, uniformly filled; uniform branching and tapering; gland slightly shorter than the parotid. Wharton's duct **5-6 cm** long, **2-4 mm** wide, with a narrow orifice.
 
 A sialogram shows duct distribution, uniformity of calibre and filling or non-filling of acini; dye reaches only areas continuous with intact ducts."""),
-            ("Appearances in Disease", """(`OMS Reference` [p779-p782, p785-p786])
+            ("Appearances in Disease", """(`OMS Reference` [p779-782, p785-786])
 
 | Condition | Appearance (Table 39.4) | Details (Table 39.5) |
 |---|---|---|
@@ -117,7 +117,7 @@ A sialogram shows duct distribution, uniformity of calibre and filling or non-fi
 **Sialectasis** (contrast blobs): **punctate** (small spherical), **globular** (large spherical), **cavitatory** (largest, non-spherical).
 
 - Calculi, strictures and other obstructions appear as **radiolucent** areas `[p785]`.
-- Sjogren's: many large dye-filled spaces; the dye may pass through the weakened duct `[p785-p786]`.
+- Sjogren's: many large dye-filled spaces; the dye may pass through the weakened duct `[p785-786]`.
 - Tumours: the source states sialography is **not useful** for salivary tumours, although adenomas displace the gland and curve the collecting ducts (hand holding the ball) `[p786]`."""),
             ("Integrity of Architecture by Phase (Table 39.6)", """(`OMS Reference` [p786])
 
@@ -161,10 +161,10 @@ A sialogram shows duct distribution, uniformity of calibre and filling or non-fi
         "Salivary Imaging: Plain Films, Scintigraphy, CT, MRI and Ultrasound",
         "13 min read",
         [
-            "Plain radiographs show change only after 30% of mineral content is lost (OMS Reference, p783).",
-            "Radionuclide imaging uses technetium 99m pertechnetate with a gamma camera; three phases (p786-p787).",
+            "Plain radiographs show change only after 30% of mineral content is lost (OMS p783).",
+            "Radionuclide imaging uses technetium 99m pertechnetate with a gamma camera; three phases (p786-787).",
             "CT: displacement of the retromandibular vein shows whether a parotid mass is medial or lateral to the facial nerve (p787).",
-            "MRI shows the facial nerve directly and early perineural spread; contrast gadolinium-DTPA (p787-p788).",
+            "MRI shows the facial nerve directly and early perineural spread; contrast gadolinium-DTPA (p787-788).",
             "Ultrasound is the cheap first-line test and separates malignant from benign in almost 90% (p788).",
         ],
         "Retromandibular vein pushed outwards: the mass is deep to the facial nerve.",
@@ -174,7 +174,7 @@ A sialogram shows duct distribution, uniformity of calibre and filling or non-fi
             ["Isotope for salivary scan?", "Region poorly seen on ultrasound?", "Film for a Stensen's duct stone?"],
         ),
         [
-            ("Modalities and Disease Groups", """(`OMS Reference` [p782-p783])
+            ("Modalities and Disease Groups", """(`OMS Reference` [p782-783])
 
 Conventional radiography, sialography, ultrasonography, computed tomography, radionuclide imaging, magnetic resonance imaging.
 
@@ -186,7 +186,7 @@ Abnormalities are grouped as developmental, inflammatory, autoimmune, metabolic,
 - Views: posteroanterior, lateral, lateral oblique, frontal.
 - **Parotid:** head turned **10 degrees** to the opposite side. **Intrabuccal view:** periapical film against the buccal mucosa near the Stensen's duct opening, for duct calculi.
 - **Submandibular duct stones:** occlusal and lateral oblique views."""),
-            ("Radionuclide Salivary Imaging", """(`OMS Reference` [p786-p787])
+            ("Radionuclide Salivary Imaging", """(`OMS Reference` [p786-787])
 
 - Evaluates physiology and pathology of the major glands.
 - Particularly for suspected **obstructive sialadenitis** when contrast sialography is contraindicated or technically impossible.
@@ -222,7 +222,7 @@ Excellent soft tissue detail: lesions and involvement of adjacent structures.
 | Non-enhanced images show | Enhanced images assess |
 |---|---|
 | Radiodense sialoliths, enlargement, focal masses, altered texture, lost tissue planes, masses in adjacent structures, adenopathy | Normal enhancement, abnormal enhancing masses (tumour, abscess wall), nodal enhancement |"""),
-            ("Magnetic Resonance Imaging", """(`OMS Reference` [p787-p788])
+            ("Magnetic Resonance Imaging", """(`OMS Reference` [p787-788])
 
 - No ionising radiation; magnetic field and radiofrequency energy.
 - **Direct axial, sagittal and coronal** images.
@@ -262,7 +262,7 @@ Excellent soft tissue detail: lesions and involvement of adjacent structures.
         "Clinical Examination, Differential Diagnosis and Sialochemistry of Salivary Swellings",
         "13 min read",
         [
-            "Sudden painful onset suggests acute inflammation; relation to eating suggests a stone (OMS Reference, p789).",
+            "Sudden painful onset suggests acute inflammation; relation to eating suggests a stone (OMS p789).",
             "Slow mobile lobulated painless swelling suggests pleomorphic adenoma; sudden rapid painless growth suggests high grade malignancy (p790).",
             "Palpate bimanually, express the duct and check mobility (p790).",
             "Pain on palpation means inflammation; no pain in neoplasms (p790).",
@@ -275,7 +275,7 @@ Excellent soft tissue detail: lesions and involvement of adjacent structures.
             ["What is sialometry?", "Feature of a sialolith swelling?", "Parotid saliva change in cirrhosis?"],
         ),
         [
-            ("History: Duration, Nature and Rate of Growth", """(`OMS Reference` [p789-p790])
+            ("History: Duration, Nature and Rate of Growth", """(`OMS Reference` [p789-790])
 
 | History | Suggests |
 |---|---|
@@ -362,7 +362,7 @@ Na and K normally change with flow rate; changes in electrolyte concentration in
         "Parotidectomy: Indications, Incisions, Facial Nerve Identification and Steps",
         "16 min read",
         [
-            "Commonest indication for superficial parotidectomy is pleomorphic adenoma (OMS Reference, p790).",
+            "Commonest indication for superficial parotidectomy is pleomorphic adenoma (OMS p790).",
             "Extraoral Y-shaped incision; close the fascial sheath, corrugated drain, pressure dressing (p791).",
             "Facial nerve trunk: 1-1.5 cm deep and inferior to the tip of the tragal (Conley's) pointer (p792).",
             "Retrograde dissection has a 10% higher incidence of nerve injury (p792).",
@@ -390,7 +390,7 @@ Na and K normally change with flow rate; changes in electrolyte concentration in
 1. Incise the skin; dissect platysma and superficial fascia.
 2. Identify the duct at the anterior border of the gland.
 3. Follow it back through the gland until the calculus is found and recovered."""),
-            ("Protection, Closure and Incision", """(`OMS Reference` [p790-p791])
+            ("Protection, Closure and Incision", """(`OMS Reference` [p790-791])
 
 - Extreme care for facial nerve branches, particularly the **lower zygomatic branch**, which lies on the duct just below the accessory parotid.
 - **Close the fascial sheath completely** to stop saliva leaking into the tissues.
@@ -405,7 +405,7 @@ Follow sternocleidomastoid superiorly to find the main trunk. If this fails, fin
 3. **Supravital staining:** blue normal gland against unstained tumour and gleaming white nerve fibres.
 4. **Nerve stimulator** to identify branches during dissection.
 5. **Magnifying loupes** to help prevent injury."""),
-            ("Complete Excision of the Parotid", """(`OMS Reference` [p792-p793])
+            ("Complete Excision of the Parotid", """(`OMS Reference` [p792-793])
 
 The prime concern is to conserve the facial nerve and its branches; in malignancy this may not be possible and the deformity must be explained to the patient.
 
@@ -420,7 +420,7 @@ The prime concern is to conserve the facial nerve and its branches; in malignanc
 9. Dissect the deep portion out of the retromandibular space; it rests on the styloid process and the stylohyoid, styloglossus and digastric muscles.
 10. For a very bulky tumour, **divide and reflect the ascending ramus**, then rewire the mandible.
 11. Close in layers with a drain (soft rubber Penrose drains in the upper and lower parts)."""),
-            ("Parotid Bed After Total Parotidectomy", """(`OMS Reference` [p792], Fig. 39.24 legend)
+            ("Parotid Bed After Total Parotidectomy", """(OMS p792, Fig. 39.24 legend)
 
 - Auriculotemporal nerve.
 - Styloid process and stylohyoid muscle.
@@ -430,7 +430,7 @@ The prime concern is to conserve the facial nerve and its branches; in malignanc
 - External jugular vein.
 - Posterior belly of digastric.
 - Facial nerve."""),
-            ("Specialty Considerations", """(`OMS Reference` [p758, p794-p795])
+            ("Specialty Considerations", """(`OMS Reference` [p758, p794-795])
 
 - The plane of cleavage between superficial and deep parts is defined by tracing the nerve **from behind forwards** `[p758]`.
 - Take informed consent: most complications come from nerve damage `[p794]`.
@@ -442,7 +442,7 @@ The prime concern is to conserve the facial nerve and its branches; in malignanc
         [
             ("Commonest indication?", "Pleomorphic adenoma (OMS Reference [p790])."),
             ("Three approaches?", "Preauricular, submandibular, combined (p790)."),
-            ("Branch at risk on the duct?", "Lower zygomatic branch (p790-p791)."),
+            ("Branch at risk on the duct?", "Lower zygomatic branch (p790-791)."),
             ("Why close the fascia completely?", "To stop saliva leaking into tissues (p791)."),
             ("Shape of the incision?", "Y-shaped, extraoral (p791)."),
             ("Distance of nerve from the tragal pointer?", "1 to 1.5 cm deep and inferior (p792)."),
@@ -461,7 +461,7 @@ The prime concern is to conserve the facial nerve and its branches; in malignanc
         "Submandibular Gland Excision and Complications of Salivary Gland Surgery",
         "14 min read",
         [
-            "Skin crease incision 4-5 cm long, about 2.5-5 cm below the submandibular border (OMS Reference, p793).",
+            "Skin crease incision 4-5 cm long, about 2.5-5 cm below the submandibular border (OMS p793).",
             "Facial artery is ligated and the lingual nerve dissected off the upper pole; the duct is divided between two ligatures (p794).",
             "Most complications are from nerve damage: take informed consent (p794).",
             "Frey's syndrome: sweating and flushing over the auriculotemporal area on salivary stimulation (p794).",
@@ -474,7 +474,7 @@ The prime concern is to conserve the facial nerve and its branches; in malignanc
             ["Which nerves are at risk?", "Treatment of sialocele?", "Grafts used to prevent Frey's syndrome?"],
         ),
         [
-            ("Extraoral Excision: Incision and Exposure", """(`OMS Reference` [p793-p794])
+            ("Extraoral Excision: Incision and Exposure", """(`OMS Reference` [p793-794])
 
 For biopsy or excision of the gland.
 
@@ -502,7 +502,7 @@ Most complications result from **nerve damage**; explain them and take informed 
 | Damage to Wharton's duct | Weakness of the upper eyelid muscles: patch the eye to prevent corneal abrasion |
 | | Auriculotemporal nerve or Frey's syndrome |
 | | Numbness of the ear from severance of the greater auricular nerve |"""),
-            ("Frey's (Auriculotemporal) Syndrome", """(`OMS Reference` [p794-p795])
+            ("Frey's (Auriculotemporal) Syndrome", """(`OMS Reference` [p794-795])
 
 > "It is a condition wherein sweating and sometimes flushing of the skin in the area of distribution of the auriculotemporal nerve occurs, which is caused by a stimulus to secretion of saliva."
 

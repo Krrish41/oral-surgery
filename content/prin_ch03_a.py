@@ -16,7 +16,7 @@ CHAPTERS_A = [
         "ASA Physical Status, Risk Assessment and Stress Reduction Protocol",
         "9 min read",
         [
-            "ASA physical status classification was adopted in 1962 (OMS Reference, p58).",
+            "ASA physical status classification was adopted in 1962 (OMS p58).",
             "ASA I healthy; II mild; III severe, limiting; IV incapacitating, constant threat to life; V moribund, not expected to survive 24 hours; E emergency (p58).",
             "Risk depends on the medical condition, functional capacity, emotional status and the procedure (p58).",
             "Stress reduction: short morning appointments, sedation, profound local anesthesia, pain control, follow up (p58).",
@@ -65,7 +65,7 @@ Rule: "know your patient well and do not treat a stranger"."""),
 10. Avoid hypoglycemia and fatigue
 11. Adequate postoperative pain control
 12. Contact and follow up"""),
-            ("Basic Protocol for Every Compromised Patient", """(`OMS Reference` [p78-p79], chapter conclusion)
+            ("Basic Protocol for Every Compromised Patient", """(OMS p78-79, chapter conclusion)
 
 - Obtain thorough knowledge of the medical background, medicines and regularity of taking them.
 - Obtain a written consent from a specialist in the field before the procedure.
@@ -98,7 +98,7 @@ Rule: "know your patient well and do not treat a stranger"."""),
         "Cardiac Patients, Anticoagulant and Antiplatelet Therapy",
         "14 min read",
         [
-            "Unstable angina, congestive cardiac failure, valvular septal defects and myocardial infarction increase risk fourfold (OMS Reference, p58).",
+            "Unstable angina, congestive cardiac failure, valvular septal defects and myocardial infarction increase risk fourfold (OMS p58).",
             "No need to withdraw anticoagulants for nonsurgical or minor surgical dental procedures (p59).",
             "PTR 1.5-2 and INR 2.0-3.0: do not alter; INR 2.5-3.5: may be altered; INR above 3.5: delay invasive work (p59).",
             "Oral anticoagulants block vitamin K dependent factors II, VII, IX and X (p59).",
@@ -111,7 +111,7 @@ Rule: "know your patient well and do not treat a stranger"."""),
             ["Name the vitamin K dependent factors.", "Normal Ivy bleeding time.", "Within how many hours can dosage be restored?"],
         ),
         [
-            ("Cardiac Patients: Overview", """(`OMS Reference` [p58-p59])
+            ("Cardiac Patients: Overview", """(`OMS Reference` [p58-59])
 
 **Categories**
 
@@ -152,7 +152,7 @@ Withdrawing therapy may precipitate thromboembolism. **No need to withdraw for n
 | Warfarin (Uniwarfarin) | 1, 2, 5 mg |
 
 **Action:** antagonize synthesis of vitamin K dependent factors **II, VII, IX, X** in the liver. Effect appears only after body stores are used up, and persists after withdrawal until the liver makes the factors again."""),
-            ("Protocol for the Anticoagulated Patient", """(`OMS Reference` [p59-p60])
+            ("Protocol for the Anticoagulated Patient", """(`OMS Reference` [p59-60])
 
 - History: dose, medical status, PTR and INR
 - Proper antibiotic cover
@@ -207,7 +207,7 @@ Only if Ivy bleeding time exceeds **20 minutes** is clinically significant posto
         "Congenital, Rheumatic and Ischemic Heart Disease, Myocardial Infarction and Prosthetic Valves",
         "14 min read",
         [
-            "Rheumatic heart disease prophylaxis: amoxicillin 2 g 1 hour before the procedure (OMS Reference, p60).",
+            "Rheumatic heart disease prophylaxis: amoxicillin 2 g 1 hour before the procedure (OMS p60).",
             "Anginal chest pain: stop, nitroglycerin 0.4 mg sublingually, up to 3 tablets in 15 minutes (p60).",
             "No routine dental care until at least six months after myocardial infarction (p61).",
             "Epinephrine 1:100,000, not more than 3 cartridges, aspirate and inject slowly (p61).",
@@ -234,7 +234,7 @@ Only if Ivy bleeding time exceeds **20 minutes** is clinically significant posto
 - **Problem:** infective endarteritis.
 - **Prophylaxis:** **amoxicillin 2 g, 1 hour** before the procedure.
 - Patients on daily low dose or monthly penicillin to prevent recurrent rheumatic fever continue their medication."""),
-            ("Angina Pectoris", """(`OMS Reference` [p60-p61])
+            ("Angina Pectoris", """(`OMS Reference` [p60-61])
 
 **Potential problems:** stress may precipitate an attack; myocardial infarction; sudden death from dysrhythmia or arrest without acute MI.
 
@@ -311,7 +311,7 @@ Avoid ultrasonic scaler (cavitron) and electrocautery with a pacemaker."""),
         "Hypertension: Classification and Management in Oral Surgery",
         "12 min read",
         [
-            "Hypertension is blood pressure above 140/90 mm Hg (OMS Reference, p61).",
+            "Hypertension is blood pressure above 140/90 mm Hg (OMS p61).",
             "Stage II (160/100 or more): recheck in 5 minutes, noninvasive care only; emergency care only below 180/110 (p62).",
             "Hypertensive crisis above 220/120: no dental therapy until corrected (p62).",
             "Give the morning antihypertensive with sips of water (p62).",
@@ -324,7 +324,7 @@ Avoid ultrasonic scaler (cavitron) and electrocautery with a pacemaker."""),
             ["Define hypertension.", "What is a hypertensive crisis?"],
         ),
         [
-            ("Definition and Effects", """(`OMS Reference` [p61-p62])
+            ("Definition and Effects", """(`OMS Reference` [p61-62])
 
 > **Hypertension:** "Hypertension is considered to be the elevation of the blood pressure greater than 140/90 mm of mercury."
 
@@ -332,7 +332,7 @@ Uncontrolled hypertension:
 
 - Reflects cardiac status and increases anesthetic risk
 - Causes excessive bleeding at the operation site and blood loss"""),
-            ("Tables 3.1 and 3.2 Classification and Dental Care", """(`OMS Reference` [p62], after JNC 7; highest category decides)
+            ("Tables 3.1 and 3.2 Classification and Dental Care", """(OMS p62, after JNC 7; highest category decides)
 
 | Class | Systolic | Diastolic | Dental management |
 |---|---|---|---|
@@ -349,7 +349,7 @@ Uncontrolled hypertension:
 - Salt below **6.0 g NaCl** a day
 - Less sedentary time; daily aerobic activity
 - Alcohol: no more than two drinks a day (0.5 ounce ethanol each) for most men; one for women or lighter persons"""),
-            ("Investigations and Perioperative Care", """(`OMS Reference` [p62-p63])
+            ("Investigations and Perioperative Care", """(`OMS Reference` [p62-63])
 
 **Preoperative**
 
@@ -416,10 +416,10 @@ Control pressure before surgery; morning dose with sips of water.
         "Respiratory Disease and Bronchial Asthma",
         "14 min read",
         [
-            "Any respiratory disease is first characterized by dyspnea (OMS Reference, p63).",
+            "Any respiratory disease is first characterized by dyspnea (OMS p63).",
             "The key question is respiratory reserve and ability to tolerate general anesthesia (p63).",
             "Asthma is a chronic inflammatory disorder with mostly reversible obstruction; atopy is the strongest factor (p64).",
-            "Elective work only if asymptomatic or well controlled; own inhaler at every visit (p64-p65).",
+            "Elective work only if asymptomatic or well controlled; own inhaler at every visit (p64-65).",
             "Nitrous oxide helps mild to moderate asthma and is contraindicated in severe asthma (p65).",
         ],
         "Before an asthmatic is seated: dose taken, inhaler present, oxygen ready.",
@@ -429,7 +429,7 @@ Control pressure before surgery; morning dose with sips of water.
             ["Define asthma.", "Best appointment time?", "Which drugs for pretreatment?"],
         ),
         [
-            ("Respiratory Diseases", """(`OMS Reference` [p63-p64])
+            ("Respiratory Diseases", """(`OMS Reference` [p63-64])
 
 - **Obstructive:** asthma, chronic bronchitis, pneumothorax, emphysema (as grouped in the book). **Infiltrative:** inflammatory changes in alveolar walls.
 - Decreased pulmonary reserve is a great risk under general anesthesia. Ask about bidi or cigarette smoking, past tuberculosis, its drugs and duration.
@@ -455,7 +455,7 @@ Control pressure before surgery; morning dose with sips of water.
 Elective work only in patients **asymptomatic or well controlled**.
 
 **Dental materials that may exacerbate:** dentifrices, fissure sealants, enamel dust, methyl methacrylate; fluoride trays and cotton rolls."""),
-            ("Immune Status and Assessment", """(`OMS Reference` [p64-p65])
+            ("Immune Status and Assessment", """(`OMS Reference` [p64-65])
 
 - Severe asthmatics on large systemic corticosteroid doses are immunosuppressed and may have adrenal suppression: consider **antibiotic prophylaxis** and **corticosteroid replacement** to prevent adrenal crisis.
 
@@ -512,7 +512,7 @@ Elective work only in patients **asymptomatic or well controlled**.
         "Renal and Hepatic Disease",
         "11 min read",
         [
-            "Renal disease disturbs acid base balance, calcium, phosphorus, fluid and electrolytes; with hypertension and anemia (OMS Reference, p65).",
+            "Renal disease disturbs acid base balance, calcium, phosphorus, fluid and electrolytes; with hypertension and anemia (OMS p65).",
             "Renal patients: washed packed cells, avoid potassium overload (p65).",
             "Recommended antibiotics in renal disease: amoxicillin, doxycycline, minocycline (p65).",
             "Liver disease: avoid halothane; correct clotting with vitamin K and fresh frozen plasma (p66).",
@@ -582,7 +582,7 @@ Renal failure, acute glomerulonephritis and nephrotic syndrome carry significant
         "Diabetes Mellitus in Oral Surgery",
         "12 min read",
         [
-            "Absolute or relative insulin deficiency; type 1 and type 2 (OMS Reference, p66).",
+            "Absolute or relative insulin deficiency; type 1 and type 2 (OMS p66).",
             "Surgical groups: diet and oral drugs, insulin, and brittle diabetes (p66).",
             "Oral hypoglycemic users are shifted to insulin on the day; at least 200 g carbohydrate with covering insulin (p66).",
             "Unconscious hypoglycemic: 50% glucose IV (5-10 min) or glucagon 1 mg IM (15 min) (p67).",
@@ -616,7 +616,7 @@ Renal failure, acute glomerulonephritis and nephrotic syndrome carry significant
 3. **Brittle diabetes:** usually juvenile onset, labile needs, long standing sequelae (renal failure, retinopathy, vascular disease)
 
 Elective surgery is usually uncomplicated in groups 1 and 2; group 3 needs more rigid control."""),
-            ("Investigations and Preparation", """(`OMS Reference` [p66-p67])
+            ("Investigations and Preparation", """(`OMS Reference` [p66-67])
 
 - Chest radiograph, ECG
 - Fasting and postprandial sugar, glucose tolerance test, BUN, creatinine, electrolytes
@@ -666,11 +666,11 @@ Elective surgery is usually uncomplicated in groups 1 and 2; group 3 needs more 
         "Thyroid and Adrenal Disorders",
         "12 min read",
         [
-            "Euthyroid patients carry no risk; in hypo and hyperthyroidism postpone elective surgery until euthyroid (OMS Reference, p67).",
+            "Euthyroid patients carry no risk; in hypo and hyperthyroidism postpone elective surgery until euthyroid (OMS p67).",
             "Thyroid storm lasts 24-48 hours with hyperpyrexia and is life threatening (p67).",
             "Untreated hypothyroid patients may pass into myxedema coma under stress (p67).",
             "Steroids for more than 2 weeks within a year before surgery: treat as adrenal insufficiency (p68).",
-            "Cushing's: diabetes, sodium and water retention, hypertension, osteoporosis, poor healing, purpura (p67-p68).",
+            "Cushing's: diabetes, sodium and water retention, hypertension, osteoporosis, poor healing, purpura (p67-68).",
         ],
         "Ask every patient whether they took steroids in the past year.",
         (
@@ -700,7 +700,7 @@ Three groups: hypothyroid, euthyroid, hyperthyroid.
 - Infuse thyroid hormone if hypothyroid signs appear
 - **Storm:** cool the patient, IV glucose and fluids, glucose and corticosteroids
 - Use narcotics and anesthetics carefully in hypothyroid patients (profound depression)"""),
-            ("Adrenal Disorders", """(`OMS Reference` [p67-p68])
+            ("Adrenal Disorders", """(`OMS Reference` [p67-68])
 
 - **Cushing's syndrome (overproduction):** diabetes, sodium and water retention, potassium loss, hypertension, fat redistribution, osteoporosis, poor wound healing, purpura. During surgery keep carbohydrates, sodium, potassium and BP optimal; postoperative bleeding and delayed healing.
 - **Underproduction:** adrenal suppression from exogenous steroids, or Addison's disease. Any patient who received steroids for **more than 2 weeks within a year** before surgery is a candidate."""),

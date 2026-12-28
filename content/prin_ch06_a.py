@@ -12,10 +12,10 @@ CHAPTERS_A = [
         "Asepsis and Sterilization: History, Definitions and Instrument Classification",
         "7 min read",
         [
-            "Sterilization is the process of destruction or removal of all microbial forms (OMS Reference, p121).",
+            "Sterilization is the process of destruction or removal of all microbial forms (OMS p121).",
             "Asepsis is the avoidance of pathogenic organisms; antisepsis inhibits their growth on contact without necessarily giving sterility (p121).",
             "Disinfection reduces viable pathogens to an acceptable level but may not inactivate some viruses and endospores (p121).",
-            "Instruments are critical, semicritical or noncritical according to the tissue they contact (p121-p122).",
+            "Instruments are critical, semicritical or noncritical according to the tissue they contact (p121-122).",
             "Most postoperative infections are blamed on faulty surgical technique, inadequate asepsis and disinfection (p121).",
         ],
         "Sterilize what penetrates, high-level disinfect what touches mucosa, clean and disinfect what touches skin.",
@@ -72,7 +72,7 @@ Examples: scrubbing up and preparation of operative sites.
 A second wording is given under methods of sterilization (p124):
 
 > **Sterilization:** "Sterilization can be defined as the use of a physical or chemical procedure to destroy all forms of microorganisms including bacteria, spores, fungi and viruses." """),
-            ("Classification of Instruments", """(`OMS Reference` [p121-p122])
+            ("Classification of Instruments", """(`OMS Reference` [p121-122])
 
 | Class | Definition | Examples | Processing |
 |---|---|---|---|
@@ -119,7 +119,7 @@ Correct cleaning, packaging, sterilizer loading, sterilization or high-level dis
         "Instrument Processing: Transport, Cleaning, Packaging and Storage",
         "12 min read",
         [
-            "Cleaning is the most effective stage of any decontamination procedure and must precede sterilization (OMS Reference, p123).",
+            "Cleaning is the most effective stage of any decontamination procedure and must precede sterilization (OMS p123).",
             "Glutaraldehyde or another high-level disinfectant is not recommended as a holding solution (p122).",
             "Washer disinfectors are the safest, most reliable option; an ultrasonic bath is the alternative (p123).",
             "Autoclave packaging must be porous; closed containers and aluminum foil cannot be used (p124).",
@@ -155,7 +155,7 @@ A dedicated separate area, for quality control and safety, with these sections:
 - Visible debris left behind interferes with microbial inactivation and compromises disinfection or sterilization.
 - If manual cleaning is delayed, place instruments in a **puncture resistant container** with detergent, disinfectant or enzymatic cleaner so blood does not dry.
 - A liquid chemical sterilant or high-level disinfectant (such as glutaraldehyde) is **not recommended** as holding solution."""),
-            ("Cleansing Agents", """(`OMS Reference` [p122-p123])
+            ("Cleansing Agents", """(`OMS Reference` [p122-123])
 
 **Soaps and detergents** remove debris by reducing surface tension, emulsifying contaminants which are rinsed off. Soaps are salts of fatty acids; detergents are synthetic compounds.
 
@@ -234,10 +234,10 @@ A dedicated separate area, for quality control and safety, with these sections:
         "Moist Heat Sterilization: The Autoclave",
         "12 min read",
         [
-            "Saturated steam under pressure is the most practical, quickest, safest, effective and economic method (OMS Reference, p126).",
+            "Saturated steam under pressure is the most practical, quickest, safest, effective and economic method (OMS p126).",
             "Three factors: pressure, temperature and time (p127).",
             "At 15 psi steam reaches 121 degrees C and kills all organisms in 15 minutes; 126 degrees C needs 10 and 134 degrees C needs 3 minutes (p127).",
-            "Three phases: pretreatment (at least three vacuum pulses), holding time, post-treatment drying (p126-p127).",
+            "Three phases: pretreatment (at least three vacuum pulses), holding time, post-treatment drying (p126-127).",
             "Disadvantages: blunting and corrosion of sharp instruments, damage to some rubber goods (p126).",
         ],
         "Holding time starts only when every part of the chamber and load has reached the sterilizing temperature.",
@@ -247,7 +247,7 @@ A dedicated separate area, for quality control and safety, with these sections:
             ["Temperature and pressure of standard autoclaving?", "Name the two types of steam sterilizer.", "What is holding time?"],
         ),
         [
-            ("Methods of Sterilization and SAL", """(`OMS Reference` [p124-p126])
+            ("Methods of Sterilization and SAL", """(`OMS Reference` [p124-126])
 
 - The term sterilization applies only to **instruments, not skin**, where only antisepsis is possible.
 - General principle: all items that penetrate soft tissue or bone, or enter or contact blood or other sterile tissue, should be sterilized and be sterile at the point of use.
@@ -281,7 +281,7 @@ Water is heated to steam in a closed chamber (autoclave); moist heat kills rapid
 | Instruments can be wrapped first | Damage to certain rubber goods |
 | Time efficient | |
 | Good penetration | |"""),
-            ("Types and Phases", """(`OMS Reference` [p126-p127])
+            ("Types and Phases", """(`OMS Reference` [p126-127])
 
 **Types**
 
@@ -311,15 +311,15 @@ Water is heated to steam in a closed chamber (autoclave); moist heat kills rapid
 | 121 degrees C | 15 psi | 15 minutes to kill all organisms | p127 |
 | 126 degrees C | not stated | 10 minutes | p127 |
 | 134 degrees C | not stated | 3 minutes | p127 |
-| 121 degrees C (porous load autoclave) | 20 psi | 20 minutes | p127-p128 |
-| 136 degrees C (small portable bench model) | 32 psi | 5 minutes | p127-p128 |
+| 121 degrees C (porous load autoclave) | 20 psi | 20 minutes | p127-128 |
+| 136 degrees C (small portable bench model) | 32 psi | 5 minutes | p127-128 |
 | 273 degrees F (unwrapped, solid, immediate use) | not stated | 3 to 10 minutes; residual air invariably stays | p128 |
 
 - Sterilizable: dressing packs, surgical instruments, laboratory equipment, culture media, pharmaceuticals; liquids if heat does not inactivate them.
 - Time also varies with amount of material and thickness of wrap (Perkins 1969 described wrapping and pack placement).
 - **Porous load autoclave** items: draping towels, suture materials, cotton rolls, rubber gloves.
 - In the **bench model**, steam enters the top and penetrates top to bottom."""),
-            ("Why Steam Beats Hot Air", """(`OMS Reference` [p127-p128])
+            ("Why Steam Beats Hot Air", """(`OMS Reference` [p127-128])
 
 | Point | Moist heat | Dry heat |
 |---|---|---|
@@ -361,7 +361,7 @@ Water is heated to steam in a closed chamber (autoclave); moist heat kills rapid
         "Sterilization Monitoring",
         "6 min read",
         [
-            "Mechanical, chemical and biological parameters evaluate the conditions and effectiveness (OMS Reference, p128).",
+            "Mechanical, chemical and biological parameters evaluate the conditions and effectiveness (OMS p128).",
             "Spore test weekly: Geobacillus stearothermophilus for the autoclave (p128).",
             "Bacillus atrophaeus is used for the dry heat sterilizer, also weekly (p129).",
             "Bowie-Dick test uses autoclave tape at 134 degrees C for 3.5 minutes for high vacuum autoclaves (p128).",
@@ -379,7 +379,7 @@ Water is heated to steam in a closed chamber (autoclave); moist heat kills rapid
 - Observe cycle time, temperature and pressure on gauges or displays and note them for each lot.
 - Some tabletop sterilizers print these parameters.
 - Correct readings do not ensure sterilization; incorrect readings give the first indication of a problem."""),
-            ("Biological Monitoring (Spore Testing)", """(`OMS Reference` [p128-p129])
+            ("Biological Monitoring (Spore Testing)", """(`OMS Reference` [p128-129])
 
 | Sterilizer | Organism | Frequency |
 |---|---|---|

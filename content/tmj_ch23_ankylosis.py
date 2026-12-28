@@ -22,7 +22,7 @@ CHAPTERS = [
         "TMJ Ankylosis: Definition, Classification, Etiopathology and Pathogenesis",
         "11 min read",
         [
-            "Ankylosis (Greek, stiff joint) is immobility or pathological intracapsular fibrous or bony union between condylar head and glenoid fossa (OMS Reference, p376).",
+            "Ankylosis (Greek, stiff joint) is immobility or pathological intracapsular fibrous or bony union between condylar head and glenoid fossa (OMS p376).",
             "Classified as false or true, extra- or intra-articular, fibrous or bony, unilateral or bilateral, partial or complete (p376).",
             "Main factors are trauma (26 to 75%) and infection (44 to 68%) (Topazian 1968) (p376).",
             "Pathogenesis: hemarthrosis, calcification, obliteration of joint space during prolonged immobility; fibrous bands consolidate into bone (p378).",
@@ -114,7 +114,7 @@ In intra-articular ankylosis the **meniscus is progressively destroyed**, the gl
         "TMJ Ankylosis: Clinical Features, Radiology, Sawhney and CT Grading, and Sequelae",
         "13 min read",
         [
-            "Diagnosis rests mainly on clinical examination: restricted or nil opening, absent protrusion on the involved side, immobile condyle and no pain (OMS Reference, p378).",
+            "Diagnosis rests mainly on clinical examination: restricted or nil opening, absent protrusion on the involved side, immobile condyle and no pain (OMS p378).",
             "Unilateral childhood ankylosis: chin deviates to the affected side, which looks full and round; the unaffected side looks flat and elongated (p378).",
             "Bilateral: symmetrical micrognathia, bird face deformity, opening under 5 mm or nil (p379).",
             "Sawhney (1986) grades Type I to IV; Hakim and Metwalli (2002) give CT Classes 1 to 4 by relation to the maxillary artery and skull base (p382).",
@@ -127,7 +127,7 @@ In intra-articular ankylosis the **meniscus is progressively destroyed**, the gl
             ["Is ankylosis painful?", "What is the antegonial notch due to?", "Which CT class has the artery within the mass?"],
         ),
         [
-            ("Basis of Diagnosis", """(`OMS Reference` [p378-p379])
+            ("Basis of Diagnosis", """(`OMS Reference` [p378-379])
 
 Diagnosis is relatively easy and depends more on careful clinical examination than on tests.
 
@@ -147,7 +147,7 @@ Manifestations vary with **severity, time of onset and duration**.
 | Early joint involvement, under 15 years | Severe | Severe loss |
 | Later involvement, after 15 years | Marginal or nil | Severe loss |
 | After full growth is completed | None | Lost |"""),
-            ("Unilateral Ankylosis", """(`OMS Reference` [p378-p379])
+            ("Unilateral Ankylosis", """(`OMS Reference` [p378-379])
 
 Seen in a child, or where onset was in childhood.
 
@@ -172,7 +172,7 @@ Seen in a child, or where onset was in childhood.
 - Oral opening **less than 5 mm** or often nil.
 - Multiple carious teeth and bad periodontal health.
 - Severe malocclusion and crowding; many impacted teeth on radiographs."""),
-            ("Radiographs and CT", """(`OMS Reference` [p379-p380])
+            ("Radiographs and CT", """(`OMS Reference` [p379-380])
 
 | Investigation | What it shows |
 |---|---|
@@ -246,7 +246,7 @@ Groups ankylosed joints by the relation of the mass to vital structures, especia
         "Management of TMJ Ankylosis: Condylectomy, Gap Arthroplasty and Interpositional Arthroplasty",
         "13 min read",
         [
-            "Treatment is always surgical, and early correction is highly desirable (OMS Reference, p382).",
+            "Treatment is always surgical, and early correction is highly desirable (OMS p382).",
             "Three basic methods: condylectomy, gap arthroplasty, interpositional arthroplasty (p382).",
             "Condylectomy suits fibrous ankylosis with little deformity of the head (p383).",
             "Gap arthroplasty: two horizontal cuts below the old joint space, nothing interposed, gap at least 1 cm (p384).",
@@ -287,7 +287,7 @@ The treatment is **always surgical**; early correction is highly desirable for s
 6. Close in layers.
 
 **Effects:** unilateral condylectomy tends to deviate the mandible to the operated side on opening; bilateral causes **anterior open bite** from loss of ramal height. After mobilisation and arthroplasty, an alloplast can be used to maintain joint space, occlusion and movement."""),
-            ("Gap Arthroplasty", """(`OMS Reference` [p383-p384])
+            ("Gap Arthroplasty", """(`OMS Reference` [p383-384])
 
 **Why:** in extensive bony ankylosis a broad thick mass obliterates joint, sigmoid notch and coronoid; old structures cannot be identified (the fossa roof, which is the floor of the middle cranial fossa), so mobilisation at joint level is difficult or impossible.
 
@@ -345,11 +345,11 @@ Interpositional arthroplasty creates a gap **and** inserts a barrier (autogenous
         "Kaban's Protocol, Temporalis Myofascial Flap and Costochondral Graft Reconstruction",
         "10 min read",
         [
-            "Kaban, Perrott and Fisher (1990): early surgery, aggressive resection of at least 1 to 1.5 cm, coronoidectomy, temporalis lining, costochondral graft, early physiotherapy, long follow-up (OMS Reference, p384-p387).",
+            "Kaban, Perrott and Fisher (1990): early surgery, aggressive resection of at least 1 to 1.5 cm, coronoidectomy, temporalis lining, costochondral graft, early physiotherapy, long follow-up (OMS p384-387).",
             "Contralateral coronoidectomy is needed if maximum incisal opening stays under 35 mm after the ipsilateral side (p387).",
             "Temporalis flap is axial, based on the middle and deep temporal arteries and veins (p387).",
             "Costochondral graft: 5th, 6th or 7th rib through an inframammary incision with at least 1.5 cm of costochondral junction (p388).",
-            "Keep 0.5 to 1 cm between graft and glenoid fossa; physiotherapy for at least 6 months (p387-p388).",
+            "Keep 0.5 to 1 cm between graft and glenoid fossa; physiotherapy for at least 6 months (p387-388).",
         ],
         "After the gap is made, measure the opening: 35 mm is the line that decides whether the other coronoid also has to go.",
         (
@@ -422,9 +422,9 @@ Interpositional arthroplasty creates a gap **and** inserts a barrier (autogenous
         "Complications of Ankylosis Surgery, Frey's Syndrome and Reankylosis",
         "10 min read",
         [
-            "Anesthesia is difficult: awake blind intubation, small mandible, altered larynx position and risk of tongue fall after extubation (OMS Reference, p391).",
+            "Anesthesia is difficult: awake blind intubation, small mandible, altered larynx position and risk of tongue fall after extubation (OMS p391).",
             "Operative risks: hemorrhage from temporal, transverse facial, inferior alveolar and maxillary vessels, ear canal and facial nerve damage, entry into the middle cranial fossa (p391).",
-            "Frey's (auriculotemporal nerve) syndrome: gustatory sweating and flushing; Minor's starch iodine test is positive (p392-p393).",
+            "Frey's (auriculotemporal nerve) syndrome: gustatory sweating and flushing; Minor's starch iodine test is positive (p392-393).",
             "Radiation for severe Frey's syndrome needs 50 Gy; tympanic neurectomy is a safe outpatient option (p393).",
             "Reankylosis: inadequate gap, missed medial stump, graft fracture or loosening, poor fossa lining, poor physiotherapy, child's osteogenic potential (p393).",
         ],
@@ -441,7 +441,7 @@ Interpositional arthroplasty creates a gap **and** inserts a barrier (autogenous
 - Small mandible and altered position of the larynx make intubation a problem.
 - **Aspiration** of blood clot, tooth or foreign body at extubation, as the throat cannot be packed before surgery.
 - The tongue may fall back and obstruct the airway after extubation."""),
-            ("Complications During Surgery", """(`OMS Reference` [p391-p392])
+            ("Complications During Surgery", """(`OMS Reference` [p391-392])
 
 - **Hemorrhage:** superficial temporal vessels, transverse facial artery, inferior alveolar vessel, internal maxillary vessels, pterygoid venous plexus.
 - Damage to the external auditory meatus.
@@ -455,7 +455,7 @@ Interpositional arthroplasty creates a gap **and** inserts a barrier (autogenous
 - Infection.
 - Open bite.
 - Recurrence of ankylosis."""),
-            ("Frey's Syndrome (Auriculotemporal Nerve Syndrome)", """(`OMS Reference` [p392-p393])
+            ("Frey's Syndrome (Auriculotemporal Nerve Syndrome)", """(`OMS Reference` [p392-393])
 
 Frey described localised **gustatory sweating and flushing** following a gunshot wound and suppurative parotitis. It may follow parotid or TMJ surgery, a facial wound or parotid abscess.
 

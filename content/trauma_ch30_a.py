@@ -17,12 +17,12 @@ TOPICS = [
         "category": "Maxillofacial Trauma",
         "reading_time": "10 min read",
         "key_points": [
-            "Facial skeleton in three parts: upper third (frontal bone), middle third (frontal bone to upper teeth or upper alveolus if edentulous), lower third (mandible) (OMS Reference, p513).",
+            "Facial skeleton in three parts: upper third (frontal bone), middle third (frontal bone to upper teeth or upper alveolus if edentulous), lower third (mandible) (OMS p513).",
             "Fractures of the middle third and/or mandible are 'maxillofacial skeletal injuries' (p513).",
             "Causes: direct violence, indirect violence, crush injuries (RTA, aeroplane crashes, mining accidents), high velocity missiles; predisposing local causes (cysts, osteomyelitis, tumors, third molars) and systemic bone diseases (p513).",
             "Glasgow coma scale: eye opening (E) 4 to 1, best motor response (M) 6 to 1, best verbal response (V) 5 to 1 (Table 30.2, p514).",
             "Retrograde amnesia: inability to recall events leading up to the accident; anterograde amnesia: failure to remember events immediately following the accident (p514).",
-            "History: who, when, where, how, what treatment; AMPLE mnemonic: Allergies, Medications, Past illness, Last meal, Events related to the injury (p514-p515).",
+            "History: who, when, where, how, what treatment; AMPLE mnemonic: Allergies, Medications, Past illness, Last meal, Events related to the injury (p514-515).",
             "Neurosurgical clearance should be obtained before general anesthesia (p515)."
         ],
         "clinical_pearl": "An unconscious patient with facial fractures is not always head-injured: epilepsy, cerebral or cardiovascular events, alcohol or drugs, hypoglycemia or hyperglycemia can cause it, and a fall on the chin after a fit or faint suggests a midline mandibular fracture with possible condylar neck fracture.",
@@ -76,7 +76,7 @@ Injuries vary from a **simple crack to major fractures of the entire facial skel
                 "title": "4. Preliminary Examination: Head Injury and Level of Consciousness",
                 "content": """After initial steps for preservation of life are taken satisfactorily and the patient is stabilised, a **full examination** is carried out to detect associated important injuries `[p513]`.
 
-**Head injury** `[p513-p514]`: to assess the level of consciousness the **Glasgow coma scale** is used. It relates clinical observations for motor response, verbal response and eye examination and its responses (Table 30.2). The skull or cranium should be examined for lacerations or fractures.
+**Head injury** `[p513-514]`: to assess the level of consciousness the **Glasgow coma scale** is used. It relates clinical observations for motor response, verbal response and eye examination and its responses (Table 30.2). The skull or cranium should be examined for lacerations or fractures.
 
 **Table 30.2: Glasgow coma scale** `[p514]`
 
@@ -168,7 +168,7 @@ Also ask `[p515]`: drug allergy, bleeding disorders, pre-existing systemic bone 
                 "headers": ["Feature", "Direct violence", "Indirect violence"],
                 "rows": [
                     ["Examples", "Fights, blows, fall, RTA, occupation hazards, iatrogenic", "Fall from a height, counter coup fractures, excessive muscle contraction (coronoid process)"],
-                    ["Source", "OMS Reference [p513]", "OMS Reference [p513]"]
+                    ["Source", "OMS p513", "OMS p513"]
                 ]
             },
             {
@@ -180,7 +180,7 @@ Also ask `[p515]`: drug allergy, bleeding disorders, pre-existing systemic bone 
                     ["Semiconscious", "Irrational answers"],
                     ["Semi coma", "Unconscious, responds to painful stimuli"],
                     ["Coma", "Unconscious, no response to painful stimuli"],
-                    ["Source", "OMS Reference [p514]"]
+                    ["Source", "OMS p514"]
                 ]
             }
         ],
@@ -210,7 +210,7 @@ Also ask `[p515]`: drug allergy, bleeding disorders, pre-existing systemic bone 
         "category": "Maxillofacial Trauma",
         "reading_time": "11 min read",
         "key_points": [
-            "Wash the face with warm saline or water and clean the mouth before examination; examine in an organised, sequential fashion (OMS Reference, p515).",
+            "Wash the face with warm saline or water and clean the mouth before examination; examine in an organised, sequential fashion (OMS p515).",
             "Inspection: edema, ecchymosis, deformity, soft tissue wounds (measure length, breadth, depth), bleeding or CSF from nose and ear, periorbital edema, subconjunctival hemorrhage, Battle's sign (bruises behind the ear, skull fracture) (p515).",
             "Cranial nerves: II, III, IV, VI (vision, ocular level, extraocular movements, pupils), VII (facial muscles), V (mastication and facial sensation) (p515).",
             "CSF rhinorrhea in LeFort II and III fractures through a dural tear at the cribriform plate; tram line pattern, halo or ring test, salty taste, Dextrostix glucose, penicillin does not cross the blood-brain barrier (p516).",
@@ -258,14 +258,14 @@ Also ask `[p515]`: drug allergy, bleeding disorders, pre-existing systemic bone 
             },
             {
                 "title": "3. Extraoral Palpation",
-                "content": """(`OMS Reference` [p515-p517])
+                "content": """(`OMS Reference` [p515-517])
 
 - Start with **both hands simultaneously on each half of the external face**, gentle but firm pressure, comparing the normal side with the abnormal (Figs 30.1A to H).
 - Begin at the **back of the head**: explore the cranium for wounds and bony injuries; run the fingers over the **forehead** for depression; keep the fingers in the **midline** and go sideways over the **supraorbital rims, infraorbital rims, zygomatic bones and arch**. Note **tenderness, step deformities, abnormal mobility**.
 - **Nasal bridge**: palpate from the top to the nasal tip in the centre, then sideways; note any **crackling**.
 - Firm digital pressure evaluates bony contours (difficult with gross edema). After intranasal cleaning, ascertain fresh bleeding or CSF leak.
 - **Intercanthal distance** between the innermost portions of the medial canthi is measured. **Naso-orbitoethmoid injuries** frequently spread the nasal bones and detach the medial canthal ligaments, giving **traumatic telecanthus (widening of the medial intercanthal distance)** `[p516]`.
-- **TMJ**: evaluate function with the **index fingers on the preauricular area or in the external auditory meatus**; check all movements; then palpate the **posterior and inferior border of the mandible** for tenderness and step deformity `[p516-p517]`."""
+- **TMJ**: evaluate function with the **index fingers on the preauricular area or in the external auditory meatus**; check all movements; then palpate the **posterior and inferior border of the mandible** for tenderness and step deformity `[p516-517]`."""
             },
             {
                 "title": "4. Cerebrospinal Fluid Rhinorrhea",
@@ -352,7 +352,7 @@ The **occlusal view** for mandible or maxilla and **intraoral periapical views**
                     ["Protein", "Little", "Not stated in the source"],
                     ["Handkerchief", "Does not stiffen", "Stiffens (secretions do)"],
                     ["Mixed with blood", "Central circle rimmed by blood (halo, tram line)", "Not stated in the source"],
-                    ["Source", "OMS Reference [p516]", "OMS Reference [p516]"]
+                    ["Source", "OMS p516", "OMS p516"]
                 ]
             }
         ],
@@ -368,7 +368,7 @@ The **occlusal view** for mandible or maxilla and **intraoral periapical views**
             "How is CSF leak managed? (Answer: May arrest spontaneously or after reduction; antibiotic cover (not penicillin) for at least 48 hours after cessation; semirecumbent position; no straining, sneezing or nose blowing. [p516])",
             "How is CSF identified? (Answer: Ring or halo test and tram line pattern, handkerchief not stiffening, salty taste, Dextrostix glucose, low protein, sugar without mucin. [p516])",
             "What is traumatic telecanthus? (Answer: Widening of the medial intercanthal distance from naso-orbitoethmoid injury spreading the nasal bones and detaching the medial canthal ligaments. [p516])",
-            "How is the TMJ examined? (Answer: Index fingers on the preauricular area or in the external auditory meatus while movements are checked; then palpate the posterior and inferior border of the mandible. [p516-p517])",
+            "How is the TMJ examined? (Answer: Index fingers on the preauricular area or in the external auditory meatus while movements are checked; then palpate the posterior and inferior border of the mandible. [p516-517])",
             "What is looked for intraorally? (Answer: Restricted opening, gagging of occlusion, lacerations, ecchymosis, sublingual hematoma, loose teeth, arch step deformity, palatal tear. [p517])",
             "How is maxillary mobility tested? (Answer: Head steadied by a hand on the forehead, maxilla grasped between thumb and forefinger and rocked to detect alveolar fracture or palatal split. [p517])",
             "List the minimum radiographs for midface, zygomaticomaxillary and mandibular fractures. (Answer: Midface: 15 and 30 degree occipitomental, submentovertex, PA skull, lateral skull, Waters. ZMC: occipitomental, Waters, submentovertex, orbital CT. Mandible: OPG, lateral obliques, PA mandible, Towne's. [p517])"
@@ -382,11 +382,11 @@ The **occlusal view** for mandible or maxilla and **intraoral periapical views**
         "category": "Maxillofacial Trauma",
         "reading_time": "11 min read",
         "key_points": [
-            "Fracture: a sudden break in the continuity of bone, complete or incomplete (OMS Reference, p517).",
+            "Fracture: a sudden break in the continuity of bone, complete or incomplete (OMS p517).",
             "Principal factors: dynamic factor (blow or impact; intensity and direction) and static factor (jaw; physiological age, physical condition, predisposing causes, anatomical weakness, muscle pull) (p517).",
-            "Classical signs: history of injury, pain, abnormal mobility, bleeding, crepitus, deformity, ecchymosis and edema, loss of function, radiographic evidence (p517-p518).",
+            "Classical signs: history of injury, pain, abnormal mobility, bleeding, crepitus, deformity, ecchymosis and edema, loss of function, radiographic evidence (p517-518).",
             "Principles: reduction, fixation, immobilization (p518).",
-            "Closed reduction by manipulation (fresh fractures) or traction (intraoral elastic from arch bars; extraoral headgear); observe 12-24 hours; at 48 hours open reduction if occlusion is unsatisfactory (p518-p519).",
+            "Closed reduction by manipulation (fresh fractures) or traction (intraoral elastic from arch bars; extraoral headgear); observe 12-24 hours; at 48 hours open reduction if occlusion is unsatisfactory (p518-519).",
             "Immobilization: maxilla 3-4 weeks, mandible 4-6 weeks, condyle 2-3 weeks (to prevent TMJ ankylosis) (p520).",
             "IMF principle formulated after 1887; Gilmer (1887) revived intermaxillary wiring (p520)."
         ],
@@ -419,7 +419,7 @@ The **occlusal view** for mandible or maxilla and **intraoral periapical views**
             },
             {
                 "title": "3. Classical Clinical Signs and Symptoms of Fracture of the Jaws",
-                "content": """(`OMS Reference` [p517-p518])
+                "content": """(`OMS Reference` [p517-518])
 
 | Sign | Detail |
 |---|---|
@@ -449,7 +449,7 @@ The general classification discussed under mandibular fractures applies to any j
 
 **Reduction by manipulation** `[p518]`: when fragments are adequately mobile **without much overriding or impaction** and the patient comes immediately (**fresh fractures**), digital or hand manipulation is used. Specially designed instruments grasp the fragments (**disimpaction forceps, bone-holding forceps**). Done under **LA with sedation or GA** (Figs 30.2A and B).
 
-**Reduction by traction** `[p518-p519]`: **intraoral** and **extraoral** methods.
+**Reduction by traction** `[p518-519]`: **intraoral** and **extraoral** methods.
 
 - **Intraoral traction**: prefabricated **arch bars** attached to the maxillary and mandibular dental arches by **interdental wiring**; fragments are subjected to **gradual elastic traction** by elastics from upper to lower arch bars in a definite manner and direction depending on the fracture line (Figs 30.3A and B).
 - **Extraoral traction**: anchorage from the **intact skull**; various **head gears** connected to the arch bars by elastics and wires.
@@ -546,7 +546,7 @@ Next steps: prevention of infection and gradual rehabilitation of function `[p52
 * **Crepitus is?** *Grating sound from broken bones rubbing* `[p517]`.
 * **Condylar fracture function loss?** *Loss of transmitted movements* `[p518]`.
 * **Manipulation instruments?** *Disimpaction forceps, bone-holding forceps* `[p518]`.
-* **Traction types?** *Intraoral (arch bars, elastics), extraoral (headgear)* `[p518-p519]`.
+* **Traction types?** *Intraoral (arch bars, elastics), extraoral (headgear)* `[p518-519]`.
 * **After elastic traction?** *Observe 12-24 hours; replace by wires; MMF* `[p519]`.
 * **Direct fixation?** *External (bone clamps, pins), internal (wiring, plates)* `[p519]`.
 * **Indirect fixation?** *Via denture-bearing area: arch bars, IML, gunning splint* `[p519]`.
@@ -568,7 +568,7 @@ Next steps: prevention of infection and gradual rehabilitation of function `[p52
                     ["Cost and setting", "Inexpensive, outpatient, simple", "Expensive hardware, operating room, prolonged anesthesia"],
                     ["Complications", "TMJ sequelae, myofibrosis, muscle atrophy, reduced bite force", "Malocclusion, facial nerve palsy, scarring, second operation to remove hardware"],
                     ["Healing", "Callus, bridges small gaps", "No callus, no bridging of small defect"],
-                    ["Source", "OMS Reference [p518]", "OMS Reference [p520]"]
+                    ["Source", "OMS p518", "OMS p520"]
                 ]
             },
             {
@@ -578,7 +578,7 @@ Next steps: prevention of infection and gradual rehabilitation of function `[p52
                     ["Maxillary", "3-4 weeks", "Sufficient for union"],
                     ["Mandibular", "4-6 weeks", "Varies with type and bone"],
                     ["Condylar", "2-3 weeks", "Prevention of TMJ ankylosis"],
-                    ["Source", "OMS Reference [p520]", ""]
+                    ["Source", "OMS p520", ""]
                 ]
             }
         ],
@@ -587,12 +587,12 @@ Next steps: prevention of infection and gradual rehabilitation of function `[p52
             "Define fracture and name the principal factors. (Answer: A sudden break in the continuity of bone, complete or incomplete; the dynamic factor (blow) and the static factor (jaw). [p517])",
             "How does the dynamic factor determine the fracture? (Answer: Light blow gives simple or incomplete fracture, heavy impact gives compound comminuted displaced fracture, and direction decides the location. [p517])",
             "How does the static factor modify it? (Answer: Children have resilient bone and incomplete fractures; athletes' calcified bone resists; physical condition, predisposing causes, anatomical weakness and muscle pull matter. [p517])",
-            "List the classical signs and symptoms of jaw fracture. (Answer: History of injury, pain, abnormal mobility, bleeding, crepitus, deformity, ecchymosis and edema, loss of function, radiographic evidence. [p517-p518])",
+            "List the classical signs and symptoms of jaw fracture. (Answer: History of injury, pain, abnormal mobility, bleeding, crepitus, deformity, ecchymosis and edema, loss of function, radiographic evidence. [p517-518])",
             "State the principles and aims of treatment. (Answer: Reduction, fixation, immobilization; aims: satisfactory facial form, functional occlusion, jaw movements, no second surgery, no bone grafting. [p518])",
             "Define reduction. (Answer: Restoration of the fractured fragments to their original anatomical position. [p518])",
             "What is closed reduction? (Answer: Alignment without visualization of the fracture line, without surgery, guided by occlusion; by manipulation or traction. [p518])",
             "When is manipulation used? (Answer: When fragments are adequately mobile without much overriding or impaction in fresh fractures, with disimpaction or bone-holding forceps under LA with sedation or GA. [p518])",
-            "Describe intraoral and extraoral traction. (Answer: Intraoral: arch bars with interdental wiring and elastics from upper to lower arch; extraoral: head gear anchored on the intact skull connected to arch bars by elastics and wires. [p518-p519])",
+            "Describe intraoral and extraoral traction. (Answer: Intraoral: arch bars with interdental wiring and elastics from upper to lower arch; extraoral: head gear anchored on the intact skull connected to arch bars by elastics and wires. [p518-519])",
             "What happens after traction? (Answer: Elastics replaced by wires for IMF once occlusion is right; observe 12-24 hours; if occlusion is unsatisfactory at 48 hours, open reduction. [p519])",
             "List the advantages and disadvantages of closed reduction. (Answer: See Table 30.3: inexpensive, simple, callus healing; but no absolute stability, long IMF, poor hygiene and nutrition, TMJ sequelae, muscle atrophy, myofibrosis, weight loss. [p518])",
             "List the advantages and disadvantages of open reduction with rigid fixation. (Answer: See Table 30.4: early function, absolute stability, normal nutrition and hygiene, lower infection and nonunion; but surgery, theatre time, expensive hardware, malocclusion, nerve palsy, scarring, second operation. [p520])",

@@ -20,10 +20,10 @@ CHAPTERS = [
         "Trigeminal Neuralgia: Definition, History, Etiology and Pathogenesis",
         "10 min read",
         [
-            "Definition: sudden, usually unilateral, severe, brief, stabbing, lancinating, paroxysmal, recurring pain in one or more branches of the 5th cranial nerve (OMS Reference, p943).",
+            "Definition: sudden, usually unilateral, severe, brief, stabbing, lancinating, paroxysmal, recurring pain in one or more branches of the 5th cranial nerve (OMS p943).",
             "Nicholaus Andre (1756) coined Tic Douloureux; John Fothergill (1773) gave a detailed description, hence Fothergill's disease (p943).",
             "Cause unknown, usually idiopathic; tumours and vascular anomalies compressing the root point to root injury as an initiating factor (p943).",
-            "Superior cerebellar artery anomaly or loop at the root entry zone is the most blamed vascular cause (p943-p944).",
+            "Superior cerebellar artery anomaly or loop at the root entry zone is the most blamed vascular cause (p943-944).",
             "Devor's ignition hypothesis: injured hyperexcitable sensory neurons discharge together and recruit the whole population (p944).",
         ],
         "Think compression until imaging says otherwise: an artery, vein, tumour or plaque at the root entry zone can copy classic neuralgia exactly.",
@@ -53,7 +53,7 @@ Although known for centuries, its pathogenesis remains an enigma, and many thera
 - **Vascular factors:** transient ischaemia and autoimmune hypersensitivity responses have been proposed as causes of demyelination of the nerve.
 - **Mechanical factors:** aneurysms of the intrapetrous portion of the internal carotid artery may erode the floor of the intracranial fossa and exert a pulsatile irritation on the ventral side of the trigeminal ganglion.
 - **Superior cerebellar artery anomaly:** the artery lies in contact with the sensory root; its anomaly is implicated as a cause of demyelination. Surgical elevation of the artery or decompression of the sensory root is highly successful in relieving paroxysmal pain in idiopathic TN."""),
-            ("Probable Etiologic Factors", """(`OMS Reference` [p943-p944])
+            ("Probable Etiologic Factors", """(`OMS Reference` [p943-944])
 
 | Factor | What the source states |
 |---|---|
@@ -99,10 +99,10 @@ Based on the morphologic and physiologic changes following partial nerve injury:
         "Trigeminal Neuralgia: General and Clinical Characteristics",
         "9 min read",
         [
-            "Rare: about 4 in 100,000; 5th or 6th decade; female 58%; right side 60% (OMS Reference, p944).",
+            "Rare: about 4 in 100,000; 5th or 6th decade; female 58%; right side 60% (OMS p944).",
             "V3 is involved more often than V2; V1 is very rare, about 5%, and only its sensory division (p944).",
             "No abnormal neurological deficit: corneal reflex, sensation and muscle power are normal (p944).",
-            "Pain lasts seconds, rarely crosses the midline, has a refractory period and does not occur during sleep (p944-p945).",
+            "Pain lasts seconds, rarely crosses the midline, has a refractory period and does not occur during sleep (p944-945).",
             "Trigger zones: V2 upper lip, ala nasi, cheek, upper gums; V3 lower lip, teeth, gums; V1 supraorbital ridge (p945).",
         ],
         "A patient who cannot shave, wash or brush one side of the face, but has normal sensation, has told you the diagnosis. Do not extract teeth for it.",
@@ -180,11 +180,11 @@ A **trigger zone** is an area of facial skin or oral mucosa where low intensity 
         "Diagnosis of Trigeminal Neuralgia: Criteria, Algorithm and Diagnostic Blocks",
         "12 min read",
         [
-            "Sweet (White and Sweet) 5 criteria: paroxysmal, provoked by light touch, confined to trigeminal distribution, unilateral, normal sensory examination (OMS Reference, p945, Table 44.1).",
+            "Sweet (White and Sweet) 5 criteria: paroxysmal, provoked by light touch, confined to trigeminal distribution, unilateral, normal sensory examination (OMS p945, Table 44.1).",
             "ICHD-II divides TN into classical idiopathic and symptomatic; attacks last a fraction of a second to 2 minutes (p945).",
             "Under 35 years of age, suspect an intracranial space occupying lesion or arteriovenous anomaly (p945).",
             "Response to carbamazepine is used as a diagnostic indicator; failure to improve questions the diagnosis (p946).",
-            "Diagnostic blocks start at the surface site of pain and move proximally: saline 0.5 cc first, then 0.5 mL 2% lignocaine without adrenaline, waiting 5 minutes (p946-p947).",
+            "Diagnostic blocks start at the surface site of pain and move proximally: saline 0.5 cc first, then 0.5 mL 2% lignocaine without adrenaline, waiting 5 minutes (p946-947).",
         ],
         "Normal saline first: relief from saline points to psychogenic pain before any drug or blade is used.",
         (
@@ -226,7 +226,7 @@ The criteria were incorporated into the official research criteria by the Intern
     - Precipitated from trigger areas or by trigger factors.
 - Attacks are stereotyped in the individual patient.
 - A **causative lesion, other than vascular compression**, has been demonstrated by special investigations and/or posterior fossa exploration."""),
-            ("Clinical Workup and Differential Diagnosis", """(`OMS Reference` [p945-p946])
+            ("Clinical Workup and Differential Diagnosis", """(`OMS Reference` [p945-946])
 
 - Diagnosis is made from a well-taken history; the classic pattern leads to it.
 - Less classic symptoms may mimic **toothache, sinusitis, stomatitis** or other inflammatory conditions, so proper clinical examination with history is mandatory.
@@ -245,7 +245,7 @@ The criteria were incorporated into the official research criteria by the Intern
 5. Pain relief? **Yes:** maintenance medication.
 6. **No:** add a second AED. Pain relief? **Yes:** maintenance medication.
 7. **No:** does the patient truly fit the TN criteria? **Yes:** consider surgical treatment. Otherwise return to evaluation."""),
-            ("Diagnostic Local Anesthetic Peripheral Nerve Blocks", """(`OMS Reference` [p946-p947])
+            ("Diagnostic Local Anesthetic Peripheral Nerve Blocks", """(`OMS Reference` [p946-947])
 
 Most patients have an extremely sensitive trigger zone in the perioral region. A standard block of the region containing the trigger often gives an immediate reduction in attacks, lets the patient talk so that a full history can be taken, and may eliminate bouts of pain for longer than the duration of the agent.
 
@@ -291,7 +291,7 @@ Selective inferior alveolar, lingual, buccal, infraorbital and posterior superio
         "Medical Management of Trigeminal Neuralgia",
         "13 min read",
         [
-            "Medical treatment comes first; surgery only if it fails. Analgesics, including opiates, do not work (OMS Reference, p947).",
+            "Medical treatment comes first; surgery only if it fails. Analgesics, including opiates, do not work (OMS p947).",
             "Carbamazepine 100 mg three times a day, titrated over 1-5 weeks (p948).",
             "Monitor complete blood count, platelets and liver function before treatment, after a month and every 3-4 months, especially at 1,000-1,500 mg/day (p948).",
             "Phenytoin 100 mg TDS, oxcarbazepine 1,200 mg/day, valproic acid 600 mg/day, clonazepam 1.5 mg/day, baclofen 10 mg tds (p948).",

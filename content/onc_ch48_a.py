@@ -20,10 +20,10 @@ CHAPTERS = [
         "Oral Cancer: Incidence, Anatomical Subsites and Etiology",
         "14 min read",
         [
-            "92% of primary oral malignancies are squamous cell carcinoma (OMS Reference, p1001).",
+            "92% of primary oral malignancies are squamous cell carcinoma (OMS p1001).",
             "About 300,000 new cases a year worldwide, two-thirds in developing countries; 45,000 deaths a year in India (p1001).",
             "Indian oral cancer is gingivo-buccal: buccal mucosa, lower alveolus and retromolar trigone, from chewed tobacco and areca nut (p1001).",
-            "Tobacco and alcohol are the two most important risk factors and act together (p1002-p1003).",
+            "Tobacco and alcohol are the two most important risk factors and act together (p1002-1003).",
             "Nitrosamines from nicotine are the main carcinogens; 40 or more cigarettes a day gives 5-7 times risk (p1002).",
         ],
         "In India look at the gingivobuccal sulcus first: that is where the quid rests and where the cancer starts.",
@@ -53,7 +53,7 @@ CHAPTERS = [
 - Most present with locally advanced disease (stage III and IV), with 5 year survival of **20-50%**.
 - **145,000** deaths worldwide and **45,000** in India each year.
 - Two broad groups: tongue and floor of mouth cancers; buccal mucosa and alveolus cancers. The West (smoked tobacco, alcohol) sees more tongue and floor; India (chewed tobacco, areca nut) sees buccal mucosa, lower alveolus and retromolar trigone: the **gingivo-buccal cancers**, the "Indian oral cancer"."""),
-            ("Anatomical Subsites (Fig. 48.1)", """(`OMS Reference` [p1001-p1002])
+            ("Anatomical Subsites (Fig. 48.1)", """(`OMS Reference` [p1001-1002])
 
 | Subsite | Extent |
 |---|---|
@@ -65,7 +65,7 @@ CHAPTERS = [
 | Floor of mouth | Semilunar, over mylohyoid and hyoglossus, from lower ridge to undersurface of tongue; posterior limit base of anterior tonsillar pillar |
 | Hard palate | Semilunar area inside the upper ridge over the palatine processes |
 | Anterior two-thirds of tongue | Mobile tongue in front of the circumvallate papillae to the floor junction |"""),
-            ("Etiology: Tobacco and Alcohol", """(`OMS Reference` [p1002-p1003])
+            ("Etiology: Tobacco and Alcohol", """(`OMS Reference` [p1002-1003])
 
 - Case control and cohort studies: **tobacco and alcohol** are the two most important factors.
 - **Tobacco:** nitrosamines derived from nicotine are the main carcinogens. Smoking 40 or more cigarettes a day gives **5-7 times** the risk of a non-smoker. Type, curing (bidi) and method (reverse smoking) matter.
@@ -102,7 +102,7 @@ CHAPTERS = [
         "Oral Cancer: Routes of Spread, Clinical Features and Biopsy",
         "13 min read",
         [
-            "Spread is by local infiltration, lymphatics and blood (OMS Reference, p1003).",
+            "Spread is by local infiltration, lymphatics and blood (OMS p1003).",
             "Tongue, floor and alveolus drain first to ipsilateral submandibular, jugulodigastric and middle deep cervical nodes (p1003).",
             "Midline tongue, lip and floor lesions metastasize bilaterally (p1003).",
             "Recent trismus suggests infratemporal fossa invasion; long standing trismus suggests submucous fibrosis (p1004).",
@@ -136,7 +136,7 @@ Squamous cell carcinoma spreads by **local infiltration** into:
 
 - Once in the deep jugular chain, spread is node to node downwards towards the mediastinum.
 - Blood borne metastasis gives distant spread. The source places the drainage points above under its blood borne heading; they describe lymphatic drainage (extra note)."""),
-            ("Clinical Features", """(`OMS Reference` [p1003-p1004])
+            ("Clinical Features", """(`OMS Reference` [p1003-1004])
 
 - Classically a **non-healing ulcer** with varying pain and occasional bleeding, or an **exophytic growth**, present for weeks to months.
 - Ulcers: irregular edge and induration of the underlying tissue.
@@ -180,11 +180,11 @@ Squamous cell carcinoma spreads by **local infiltration** into:
         "Imaging, FNAC and TNM Staging of Oral Cancer",
         "15 min read",
         [
-            "Contrast CT with puffed cheek technique is recommended for early mandibular and sinus bone invasion (OMS Reference, p1004).",
-            "SPECT has the highest sensitivity (97) for bone but is expensive and not readily available (p1004-p1005).",
+            "Contrast CT with puffed cheek technique is recommended for early mandibular and sinus bone invasion (OMS p1004).",
+            "SPECT has the highest sensitivity (97) for bone but is expensive and not readily available (p1004-1005).",
             "FNAC diagnoses neck node metastasis; open biopsy is never performed (p1005).",
             "T1 2 cm or less, T2 over 2 and under 4 cm, T3 over 4 cm; T4a and T4b by structures invaded (p1005).",
-            "N1 single ipsilateral under 3 cm; N2 3-6 cm, multiple or contralateral; N3 over 6 cm (p1005-p1006).",
+            "N1 single ipsilateral under 3 cm; N2 3-6 cm, multiple or contralateral; N3 over 6 cm (p1005-1006).",
         ],
         "Never cut open a neck node to find out what it is: aspirate it, or you seed the field.",
         (
@@ -236,7 +236,7 @@ The running text states that **CT is the modality of choice for soft tissue spre
 | T3 | More than 4 cm |
 | T4a | Invades cortical bone, deep or extrinsic tongue muscles (genioglossus, hyoglossus, printed "hypoglossus", palatoglossus, styloglossus), maxillary sinus or skin of face |
 | T4b | Invades masticator space, pterygoid plates or skull base and/or encases the internal carotid artery |"""),
-            ("N and M Staging", """(`OMS Reference` [p1005-p1006])
+            ("N and M Staging", """(`OMS Reference` [p1005-1006])
 
 | Stage | Definition |
 |---|---|
@@ -288,7 +288,7 @@ The table is printed as a shaded grid and prints "Any T any N N1" for IVC, where
         "Management of Oral Cancer: Principles, Early Stage, Radiotherapy and Brachytherapy",
         "13 min read",
         [
-            "Stage I and II: single modality; III and IVA: combined; IVB and IVC: palliative (OMS Reference, p1006).",
+            "Stage I and II: single modality; III and IVA: combined; IVB and IVC: palliative (OMS p1006).",
             "Early cancer: surgery and radiotherapy give equal survival, but surgery is the treatment of choice (p1006).",
             "Brachytherapy suits lesions under 3 cm, superficial and away from bone; local control T1 86%, T2 80% (p1006).",
             "Radiotherapy causes xerostomia, caries and osteoradionecrosis and can usually be given only once (p1006).",

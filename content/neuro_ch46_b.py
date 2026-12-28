@@ -18,7 +18,7 @@ CHAPTERS = [
         "Evaluation of Facial Nerve Function, House-Brackmann Grading and Prognosis",
         "11 min read",
         [
-            "Acute onset on waking is typical of Bell's palsy; slow progressive paresis suggests neoplasm (OMS Reference, p977).",
+            "Acute onset on waking is typical of Bell's palsy; slow progressive paresis suggests neoplasm (OMS p977).",
             "Test forehead wrinkling, eyelid closure, forced smile and blowing, nasolabial fold and platysma (p977).",
             "Investigations: CT, MRI, EMG, evoked EMG, electroneurography, nerve excitability, transcranial magnetic stimulation (p978).",
             "House-Brackmann (1985): grade I normal to grade VI total paralysis (p978).",
@@ -111,11 +111,11 @@ Prognosis depends on the grade."""),
         "Surgical Treatment of Facial Nerve Injury: Repair, Grafting, Reanimation and Masking",
         "16 min read",
         [
-            "Immediate primary repair of an open transection gives the best result; 12 months is often the limit for facial nerve repair (OMS Reference, p978).",
-            "Donors: hypoglossal, sural (30-40 cm), cervical plexus (9-12 cm, 4-5 branches), great auricular (p978-p979).",
+            "Immediate primary repair of an open transection gives the best result; 12 months is often the limit for facial nerve repair (OMS p978).",
+            "Donors: hypoglossal, sural (30-40 cm), cervical plexus (9-12 cm, 4-5 branches), great auricular (p978-979).",
             "Use a graft about 20% longer than the defect; no tension on the repair (p979).",
             "Two, four or six 10.0 nylon epineural sutures; end to end only immediately after sharp injury (p979).",
-            "Long-standing palsy: temporalis, masseter or platysma transposition, fascia lata slings, gold weight eyelid implant (p979-p980).",
+            "Long-standing palsy: temporalis, masseter or platysma transposition, fascia lata slings, gold weight eyelid implant (p979-980).",
         ],
         "Past a year the muscles have atrophied: stop thinking about nerve repair and plan a muscle transfer or sling.",
         (
@@ -129,7 +129,7 @@ Prognosis depends on the grade."""),
 - Repair open injuries as soon as possible; **immediate primary repair** at the time of transection gives the best result.
 - **Delayed primary or early secondary repair** is acceptable with a contaminated wound, compromised medical status or extensive tissue destruction.
 - Distal degeneration and muscle atrophy make **12 months** often the limit."""),
-            ("Neurorrhaphy and Grafting", """(`OMS Reference` [p978-p979])
+            ("Neurorrhaphy and Grafting", """(`OMS Reference` [p978-979])
 
 - **Direct end-to-end** approximation and suture for lacerations, iatrogenic injuries and benign conditions; either epineural suture (outer sheath only) or individual perineural suture.
 - With a gap and nerve loss: **autogenous nerve grafting**, including variations from the main trunk to three peripheral branches, or a single graft to the dominant division.
@@ -156,11 +156,11 @@ Prognosis depends on the grade."""),
 3. Identify at least a **2 mm** thick stump with a nerve stimulator.
 4. Repair main trunk and small distal branches with **epineural sutures** (easier, less trauma to inner structures), **two, four or six 10.0 nylon** sutures by diameter.
 5. End-to-end anastomosis only immediately after a sharp injury."""),
-            ("Reanimation", """(`OMS Reference` [p979-p980])
+            ("Reanimation", """(`OMS Reference` [p979-980])
 
 - Hypoglossal and/or contralateral facial nerve anastomosis, or redirection of the accessory nerve into the degenerate seventh nerve, restores some muscle function.
 - **Cross-face grafting (Fisch technique):** an intact buccal branch of the normal side is joined to the paralysed stem with a **sural** graft passed over the upper lip."""),
-            ("Masking Procedures", """(`OMS Reference` [p979-p980])
+            ("Masking Procedures", """(`OMS Reference` [p979-980])
 
 For long-standing palsy, where muscle atrophy makes micronerve reconstruction unfavourable.
 
@@ -168,7 +168,7 @@ For long-standing palsy, where muscle atrophy makes micronerve reconstruction un
 - **Fascia lata strips:** looped through the cheek, anchored to temporal and parotid fascia and to the angle of mouth and lips.
 - **Blair's four strips:** upper lip, lower lip, just external to the angle of the mouth, and the nasolabial fold.
 - **Prosthesis:** rim on a denture distends the lateral vestibule in front of the zygomatic process to support the cheek and improve appearance."""),
-            ("Eyelid Correction", """(`OMS Reference` [p980-p981])
+            ("Eyelid Correction", """(`OMS Reference` [p980-981])
 
 - Medical protection of the cornea (ointment, taping) often fails.
 - **Tarsorrhaphy** (including McLaughlin's), magnetic implants and springs may be associated with infection.
@@ -206,7 +206,7 @@ For long-standing palsy, where muscle atrophy makes micronerve reconstruction un
         "Bell's Palsy and Ramsay-Hunt Syndrome",
         "16 min read",
         [
-            "Definition: idiopathic paresis or paralysis of the facial nerve of sudden onset (OMS Reference, p982).",
+            "Definition: idiopathic paresis or paralysis of the facial nerve of sudden onset (OMS p982).",
             "Incidence 15-40 per lakh; 3.3 times commoner in pregnancy, especially third trimester and first week postpartum (p982).",
             "Bell's sign: on attempted closure the eyeball rolls up and only sclera shows (p983).",
             "85% begin to recover within 3 weeks; the rest may take up to 6 months (p983).",
@@ -278,7 +278,7 @@ Thickened oedematous perineurium with normal blood vessels, diffuse small round 
 - After **3-4 weeks** steroid therapy is of no use.
 
 **Workup and eye care:** audiogram; consider CT or MRI and EMG. For incomplete closure use lubrication, taping, a spring, gold weight or tarsorrhaphy against exposure keratitis; baseline ophthalmic examination helps."""),
-            ("Chronic Sequelae, Decompression and Anastomosis", """(`OMS Reference` [p983-p984])
+            ("Chronic Sequelae, Decompression and Anastomosis", """(`OMS Reference` [p983-984])
 
 **Hyperkinesia:** denervate the offending muscles or use botulinum toxin. Clostridium botulinum toxin (Botox) temporarily interferes with acetylcholine release at motor end plates; effect lasts **4-6 months**. It weakens the normal side to centre the mouth, improve smile symmetry and treat hypertrophic platysmal bands.
 

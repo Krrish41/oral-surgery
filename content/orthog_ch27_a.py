@@ -12,7 +12,7 @@ CHAPTERS = [
         "Orthognathic Surgery: Indications, History and Biological Basis",
         "12 min read",
         [
-            "Simple splitting of bone is osteotomy; removal of part of the bone is ostectomy (OMS Reference, p449).",
+            "Simple splitting of bone is osteotomy; removal of part of the bone is ostectomy (OMS p449).",
             "Hullihen did the first anterior mandibular osteotomy in 1849; Blair the St Louis operation in 1897 (p449).",
             "Obwegeser published the intraoral sagittal split in 1955 (p449).",
             "Bell (1969-1975, rhesus monkeys): one intact soft tissue pedicle maintains the blood supply of the segment (p450).",
@@ -33,12 +33,12 @@ It is used to improve or correct:
 1. Gross jaw bone discrepancies in the anteroposterior, vertical or transverse plane.
 2. Facial skeletal discrepancies associated with documented sleep apnea, airway defects and soft tissue discrepancies.
 3. Facial skeletal discrepancies associated with documented temporomandibular joint pathology."""),
-            ("Osteotomy and Ostectomy", """(`OMS Reference` [p449-p450])
+            ("Osteotomy and Ostectomy", """(`OMS Reference` [p449-450])
 
 > **Osteotomy and ostectomy:** "Simple splitting of the bone is known as osteotomy and removal of part of the bone is known as ostectomy."
 
 - In orthognathic surgery the jaw bones are intentionally sectioned at various sites and repositioned at the desired position."""),
-            ("History", """(`OMS Reference` [p449], with Table 27.1)
+            ("History", """(OMS p449, with Table 27.1)
 
 - **1849, Hullihen** (USA): first anterior mandibular osteotomy, for facial distortion from severe burns.
 - The early work was in **St. Louis**, by the orthodontist **Edward Angle** and the surgeon **Blair**.
@@ -94,7 +94,7 @@ It is used to improve or correct:
         "Protocol, Classification of Procedures and Soft Tissue Incisions",
         "13 min read",
         [
-            "Subapical cuts stay at least 4-5 mm away from tooth apices (OMS Reference, p450).",
+            "Subapical cuts stay at least 4-5 mm away from tooth apices (OMS p450).",
             "Cut under constant normal saline irrigation and aim for class I canine and molar occlusion (p450).",
             "Body osteotomies and genioplasty use an intraoral degloving incision (p450).",
             "Extraoral ramus approaches: submandibular Risdon's or postramal Hind's incision (p451).",
@@ -138,7 +138,7 @@ It is used to improve or correct:
 
 - I. Segmental: single tooth dento-osseous, interdental, anterior maxillary, posterior maxillary.
 - II. Total (Le Fort I): superior repositioning; superior repositioning leaving nasal floor intact (horseshoe); advancement (with expansion or narrowing); inferior repositioning; levelling."""),
-            ("Soft Tissue Incisions", """(`OMS Reference` [p450-p452])
+            ("Soft Tissue Incisions", """(`OMS Reference` [p450-452])
 
 | Procedure | Incision |
 |---|---|
@@ -176,7 +176,7 @@ In the three incision anterior maxillary approach the horizontal central incisio
         "Mandibular Body Osteotomies: Anterior, Posterior and Midsymphysis",
         "12 min read",
         [
-            "Anterior to the mental foramen is an anterior body osteotomy; posterior to it is a posterior body osteotomy (OMS Reference, p452).",
+            "Anterior to the mental foramen is an anterior body osteotomy; posterior to it is a posterior body osteotomy (OMS p452).",
             "Anterior body osteotomy uses a first or second premolar extraction site (p453).",
             "Posterior body osteotomy: preserving the neurovascular bundle is of utmost importance (p453).",
             "Midsymphysis osteotomy widens or narrows the anterior arch (p452, p454).",
@@ -196,7 +196,7 @@ Body osteotomies can be done between adjacent teeth, through a pre-existing eden
 - Posterior to the mental foramen: **posterior body osteotomy**.
 - **Midsymphysis osteotomy** widens or narrows the anterior arch width.
 - Posterior body osteotomy corrects the level of the posterior segment, posterior cross bite or lingual inclination."""),
-            ("Anterior Body Osteotomy: Indications", """(`OMS Reference` [p452-p453])
+            ("Anterior Body Osteotomy: Indications", """(`OMS Reference` [p452-453])
 
 - Mandibular prognathism with functional posterior occlusion.
 - Class III malocclusion with or without anterior open bite where the posterior cross bite is dental (correctable by orthodontics).
@@ -214,7 +214,7 @@ Body osteotomies can be done between adjacent teeth, through a pre-existing eden
 9. Close in a single layer.
 
 The straight cut can be changed to a **step osteotomy** to avoid the mental nerve and improve bony contact."""),
-            ("Posterior Body Osteotomy", """(`OMS Reference` [p453-p454])
+            ("Posterior Body Osteotomy", """(`OMS Reference` [p453-454])
 
 Not commonly used. Uses: (1) missing posterior teeth, (2) selected class III cases, (3) correction of cross bite.
 
@@ -255,7 +255,7 @@ Not commonly used. Uses: (1) missing posterior teeth, (2) selected class III cas
         "Segmental Subapical Mandibular Osteotomies",
         "13 min read",
         [
-            "Anterior subapical: corrects dentoalveolar proclination and closes mild open bite (OMS Reference, p454).",
+            "Anterior subapical: corrects dentoalveolar proclination and closes mild open bite (OMS p454).",
             "Horizontal subapical cut about 5 mm below the anterior apices (p455).",
             "Posterior subapical is rare: technically difficult with high risk to the inferior alveolar bundle (p455).",
             "Total subapical cut lies below the neurovascular bundle; the nerve tolerates 3-6 mm stretch (p456).",
@@ -267,7 +267,7 @@ Not commonly used. Uses: (1) missing posterior teeth, (2) selected class III cas
             ["How far below the apices is the cut?", "Stretch tolerated by the nerve?", "Name two uses of anterior subapical osteotomy."],
         ),
         [
-            ("Anterior Subapical Osteotomy: Uses", """(`OMS Reference` [p454-p455])
+            ("Anterior Subapical Osteotomy: Uses", """(`OMS Reference` [p454-455])
 
 Segmental subapical surgery repositions the anterior, posterior or entire mandibular dentoalveolar segment. The anterior one is very popular.
 
@@ -284,7 +284,7 @@ Segmental subapical surgery repositions the anterior, posterior or entire mandib
 6. **Miniplate** fixation; close in **two layers** (muscle and mucosa); external pressure dressing.
 
 **Levelling the curve of Spee only:** no extraction; vertical interdental cuts between canine and first premolar on each side with a fine bur and osteotome or saw; remove a horizontal wedge to depress the fragment."""),
-            ("Posterior Subapical Osteotomy", """(`OMS Reference` [p455-p456])
+            ("Posterior Subapical Osteotomy", """(`OMS Reference` [p455-456])
 
 Used rarely: technically difficult, high risk to the inferior alveolar neurovascular bundle.
 
@@ -330,9 +330,9 @@ Not routine: difficult, high risk to the bundle. Repositions the whole dentoalve
         "Genioplasty: Augmentation, Reduction, Straightening and Lengthening",
         "13 min read",
         [
-            "Genioplasty is done alone or with other osteotomies, in all three planes (OMS Reference, p456).",
+            "Genioplasty is done alone or with other osteotomies, in all three planes (OMS p456).",
             "Augmentation: sliding osteotomy, autogenous graft or alloplast (p457).",
-            "Cut at least 4-5 mm below the canine apices; advancement 8-12 mm is possible (p457-p458).",
+            "Cut at least 4-5 mm below the canine apices; advancement 8-12 mm is possible (p457-458).",
             "Lengthening: push the segment down and sandwich a bone graft (p461).",
         ],
         "Keep the advanced chin pedicled on geniohyoid and the lingual periosteum.",
@@ -347,7 +347,7 @@ Not routine: difficult, high risk to the bundle. Repositions the whole dentoalve
 - Used alone or as an adjunct to major osteotomies.
 - Consider chin deformity in **anteroposterior, vertical and transverse** planes: symphysis shape varies greatly even with the same basic deformity.
 - Can **augment, reduce, straighten or lengthen** the chin."""),
-            ("Augmentation Genioplasty", """(`OMS Reference` [p457-p458])
+            ("Augmentation Genioplasty", """(`OMS Reference` [p457-458])
 
 Increases chin projection by (a) sliding horizontal osteotomy, (b) autogenous bone graft, (c) alloplast such as silastic or hydroxyapatite.
 

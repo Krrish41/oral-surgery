@@ -23,7 +23,7 @@ CHAPTERS = [
         "Medical Emergencies in the Dental Clinic: Definition, Patient at Risk and Preparedness",
         "8 min read",
         [
-            "Medical emergency is a sudden unexpected condition demanding urgent attention and treatment (OMS Reference, p1065).",
+            "Medical emergency is a sudden unexpected condition demanding urgent attention and treatment (OMS p1065).",
             "Thorough medical and drug history, taken by the dentist in person, is mandatory (p1065).",
             "ASA III and IV patients are at more risk of complications (p1065).",
             "Anxious patients are at risk of syncope and hyperventilation (p1065).",
@@ -89,7 +89,7 @@ CHAPTERS = [
         "Emergency Drug Kit: Essential and Optional Drugs with Doses",
         "9 min read",
         [
-            "Keep drugs in a crash cart, or a readily transportable tray or box (OMS Reference, p1065).",
+            "Keep drugs in a crash cart, or a readily transportable tray or box (OMS p1065).",
             "Essential list: adrenaline, pheniramine, nitroglycerin, ephedrine, atropine, salbutamol, hydrocortisone, glucose, saline or Ringer's lactate, distilled water (p1066).",
             "Optional list for advanced training: esmolol, naloxone, flumazenil, dextrose 50%, glucagon, aspirin, diazepam, aromatic ammonia (p1066).",
             "Adrenaline 0.3 mL of 1:1,000 IM for anaphylaxis (p1066).",
@@ -158,7 +158,7 @@ CHAPTERS = [
         "Emergency Instruments and Equipment: AED, Oxygen, Airway Devices and Monitors",
         "10 min read",
         [
-            "Every clinic should have an automatic external defibrillator (OMS Reference, p1066).",
+            "Every clinic should have an automatic external defibrillator (OMS p1066).",
             "A full E type oxygen cylinder gives 6 L/min for about 2 hours (p1066).",
             "Endotracheal tube No. 7 or 8 and laryngeal mask No. 3 or 4 for adults (p1068).",
             "Intravenous cannulae 18-22 G, four of different sizes (p1069).",
@@ -171,7 +171,7 @@ CHAPTERS = [
             ["What is an Ambu bag?", "Size of endotracheal tube in adults?", "What is a glucometer used for?"],
         ),
         [
-            ("AED and Oxygen", """(`OMS Reference` [p1066-p1067])
+            ("AED and Oxygen", """(`OMS Reference` [p1066-1067])
 
 - **Automatic external defibrillator (AED):** the most important equipment to reverse ventricular fibrillation to normal rhythm.
 - **Oxygen:** the most important emergency lifesaving gas. Large hospitals: central piped supply. Small clinic: **E type cylinder** with flow meter and **Ventimask**, on wheels; a full cylinder gives **6 L/min for about 2 hours**.
@@ -186,7 +186,7 @@ CHAPTERS = [
 | **Laryngoscope** | Visualizes the larynx at intubation |
 | **Endotracheal tubes** | Oro or nasotracheal intubation; **No. 7 or 8** in adults |
 | **Laryngeal mask airway** | Supraglottic device inserted blindly; prehospital use or when intubation skill is lacking; **No. 3 or 4** in adults |"""),
-            ("Monitoring Equipment", """(`OMS Reference` [p1068-p1069])
+            ("Monitoring Equipment", """(`OMS Reference` [p1068-1069])
 
 - **Pulse oximeter:** noninvasive oxygen saturation by finger probe.
 - **Glucometer:** chairside blood glucose; prick with a **26 G** needle and place a drop on the strip.
@@ -228,10 +228,10 @@ CHAPTERS = [
         "Emergency Drugs I: Adrenaline, Oxygen, Diazepam, Salbutamol, Saline, Atropine, Antihistamine, Nitroglycerin, Hydrocortisone",
         "14 min read",
         [
-            "Adrenaline in cardiac arrest: 1 mg IV bolus in 10 mL, flush with 20 mL saline, repeat every 3-5 minutes (OMS Reference, p1069).",
+            "Adrenaline in cardiac arrest: 1 mg IV bolus in 10 mL, flush with 20 mL saline, repeat every 3-5 minutes (OMS p1069).",
             "Lack of oxygen is fatal within 5-6 minutes; keep saturation above 90% (p1070).",
             "Nasal prongs give 25-40% at 1-4 L/min; face mask 35-70% at 4-15 L/min, never below 4 (p1070).",
-            "Nitroglycerin 0.4 mg sublingual, up to three times at 5 minute intervals; caution below 90-100 mm Hg systolic (p1070-p1071).",
+            "Nitroglycerin 0.4 mg sublingual, up to three times at 5 minute intervals; caution below 90-100 mm Hg systolic (p1070-1071).",
             "Hydrocortisone effect is delayed for hours, so it has very little role in the acute phase but prevents relapse (p1071).",
         ],
         "Never withhold oxygen when it might be needed, with one exception taught in this chapter: the hyperventilating patient.",
@@ -241,7 +241,7 @@ CHAPTERS = [
             ["How often is adrenaline repeated in CPR?", "What concentration does a face mask give?", "What is the side effect of salbutamol?"],
         ),
         [
-            ("Epinephrine (Adrenaline)", """(`OMS Reference` [p1069-p1070])
+            ("Epinephrine (Adrenaline)", """(`OMS Reference` [p1069-1070])
 
 - A direct adrenergic agonist.
 - **Indications:** cardiac arrest, symptomatic bradycardia, severe hypotension, bronchospasm, anaphylaxis.
@@ -298,7 +298,7 @@ CHAPTERS = [
 
 - H1 antihistamine for mild to late-onset allergy.
 - **22.5-45 mg (1-2 mL)** IV or IM."""),
-            ("Nitroglycerin and Hydrocortisone", """(`OMS Reference` [p1070-p1071])
+            ("Nitroglycerin and Hydrocortisone", """(`OMS Reference` [p1070-1071])
 
 **Nitroglycerin**
 
@@ -340,7 +340,7 @@ CHAPTERS = [
         "Emergency Drugs II: Dextrose, Esmolol, Ephedrine, Glucagon, Naloxone, Flumazenil, Aspirin, Ammonia",
         "11 min read",
         [
-            "Glucagon fails if liver glycogen is depleted (OMS Reference, p1071).",
+            "Glucagon fails if liver glycogen is depleted (OMS p1071).",
             "Naloxone 0.4 mg IM or IV reverses opioid respiratory depression (p1071).",
             "Flumazenil 0.2 mg IV every 1-2 minutes to a maximum of 1 mg (p1071).",
             "Aspirin 150-300 mg chewed and swallowed in evolving myocardial infarction (p1071).",
@@ -420,7 +420,7 @@ CHAPTERS = [
         "Basic Life Support and the Automatic External Defibrillator in the Dental Clinic",
         "10 min read",
         [
-            "2015 AHA sequence is C-A-B for adults, children and infants, newborns excluded (OMS Reference, p1071).",
+            "2015 AHA sequence is C-A-B for adults, children and infants, newborns excluded (OMS p1071).",
             "Check the carotid pulse for 5 to not more than 10 seconds (p1072).",
             "Compress at least 2 inches in adults and children, 1.5 inches in infants; ratio 30:2 (p1072).",
             "Ventricular fibrillation is the commonest cause of adult cardiac arrest (p1073).",
@@ -451,7 +451,7 @@ For a person who is **unresponsive and not breathing normally**:
 8. Continue **30 compressions to 2 breaths** until help arrives; do not interrupt compressions for more than **10 seconds** to ventilate.
 
 **Source error (extra, not from the source):** the 2015 AHA rate is **100-120** compressions per minute, not 100-200. Answer 100-120."""),
-            ("Ventilation Devices", """(`OMS Reference` [p1072-p1073])
+            ("Ventilation Devices", """(`OMS Reference` [p1072-1073])
 
 - Mouth to mouth can be replaced by **mouth to mask** or a **bag-valve-mask (Ambu bag)**: two breaths of 1 second each while watching for chest rise.
 - A person with advanced training can secure the airway with orotracheal intubation or supraglottic devices such as the laryngeal mask."""),

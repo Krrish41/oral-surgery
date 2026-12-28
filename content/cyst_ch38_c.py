@@ -23,11 +23,11 @@ CHAPTERS = [
         "Ossifying Fibroma and Juvenile Aggressive Ossifying Fibroma",
         "10 min read",
         [
-            "Ossifying fibroma arises from undifferentiated cells of the periodontal ligament; third and fourth decades; females 5:1; mandibular premolar-molar (OMS Reference, p723).",
+            "Ossifying fibroma arises from undifferentiated cells of the periodontal ligament; third and fourth decades; females 5:1; mandibular premolar-molar (OMS p723).",
             "Well circumscribed; mostly radiolucent early, dense with a radiolucent rim when mature; downward bowing of the inferior border (p723).",
             "Focal osteoblasts on the bone deposits distinguish it from fibrous dysplasia (p723).",
             "Enucleation by intraoral approach; it separates easily; recurrence not seen (p723).",
-            "Juvenile aggressive type: under 15, orbital, frontal and ethmoid bones, psammoma-like bodies, recurrence 30 to 58% (p724-p726).",
+            "Juvenile aggressive type: under 15, orbital, frontal and ethmoid bones, psammoma-like bodies, recurrence 30 to 58% (p724-726).",
         ],
         "Ossifying fibroma shells out in one or a few pieces; fibrous dysplasia blends into bone. That operative feel matches the radiograph: sharp border against no border.",
         (
@@ -49,7 +49,7 @@ Also called **cemento-ossifying fibroma** or cementifying fibroma. Formerly cons
 - **Radiograph:** well circumscribed with sharp border; most often unilocular radiolucency with varying radiopacity; mature lesion is dense radiopaque with thin regular radiolucent rim; displaces teeth, less often resorbs roots; large mandibular lesions show **downward bowing of the inferior cortex**.
 - **Histology:** fibrous capsule or well demarcated; fibrous tissue with calcified bone, cementum or both; collagenous stroma with uniform spindled or stellate cells. Distinguished from fibrous dysplasia by **focal osteoblasts along the surface of bone deposits**. Calcifications: (1) trabeculae of osteoid and bone, (2) basophilic ovoid cementum-like bodies.
 - **Management:** well demarcated, so separates easily in one or several large pieces; **intraoral enucleation** preferred; preserve teeth, nerve and bone; extensive lesions need resection and bone grafting. **Recurrence is not seen.**"""),
-            ("Juvenile Aggressive Ossifying Fibroma", """(`OMS Reference` [p724-p726])
+            ("Juvenile Aggressive Ossifying Fibroma", """(`OMS Reference` [p724-726])
 
 Uncommon, controversial lesion; also called juvenile active or aggressive psammomatoid ossifying fibroma. Distinguished by **younger age, different sites and aggressive behavior**.
 
@@ -83,7 +83,7 @@ Uncommon, controversial lesion; also called juvenile active or aggressive psammo
         "Osteoma, Gardner Syndrome, Benign Osteoblastoma and Osteochondroma",
         "10 min read",
         [
-            "Osteoma: mature compact or cancellous bone, only in the craniofacial skeleton (rarely elsewhere); periosteal or endosteal (OMS Reference, p726).",
+            "Osteoma: mature compact or cancellous bone, only in the craniofacial skeleton (rarely elsewhere); periosteal or endosteal (OMS p726).",
             "Condylar osteoma shifts the occlusion with chin deviation to the unaffected side (p727).",
             "Gardner syndrome: autosomal dominant; colonic polyps, multiple osteomas, fibromas, odontomas, cysts; prophylactic colectomy (p728).",
             "Benign osteoblastoma: over 2 cm, young males under 25, osteoid with active osteoblasts and giant cells (p728).",
@@ -96,7 +96,7 @@ Uncommon, controversial lesion; also called juvenile active or aggressive psammo
             ["Types of osteoma?", "Inheritance of Gardner syndrome?", "Which occlusal change does condylar osteochondroma produce?"],
         ),
         [
-            ("Osteoma", """(`OMS Reference` [p726-p727])
+            ("Osteoma", """(`OMS Reference` [p726-727])
 
 Benign tumors of **mature compact or cancellous bone**, found only in the craniofacial skeleton and rarely in other bones such as clavicles and long bones. Etiology unclear: some true neoplasms, others a response to trauma or infection.
 
@@ -118,7 +118,7 @@ Benign tumors of **mature compact or cancellous bone**, found only in the cranio
 - Some have hyperplastic changes of the **retinal pigmented epithelium**, which may precede colonic or osseous lesions.
 
 Multiple facial osteomas are an **important early marker**; evaluate the patient and family. **Prophylactic colectomy** prevents malignant change of the polyps."""),
-            ("Benign Osteoblastoma", """(`OMS Reference` [p728-p729])
+            ("Benign Osteoblastoma", """(`OMS Reference` [p728-729])
 
 First described as **giant osteoid osteoma** by Dahlin and Johnson (1954); present term **benign osteoblastoma** by Jaffe and Lichtenstein (1956).
 
@@ -164,11 +164,11 @@ First described as **giant osteoid osteoma** by Dahlin and Johnson (1954); prese
         "Fibro-osseous Lesions and Fibrous Dysplasia of the Jaws",
         "13 min read",
         [
-            "Fibro-osseous lesion describes a process, not a diagnosis: normal bone replaced by fibrous tissue with newly formed mineralized bone (OMS Reference, p729).",
+            "Fibro-osseous lesion describes a process, not a diagnosis: normal bone replaced by fibrous tissue with newly formed mineralized bone (OMS p729).",
             "Fibrous dysplasia: self-limiting replacement of medullary bone by fibrous tissue with woven bone; monostotic 80 to 85% (p731).",
-            "McCune-Albright: polyostotic disease, cafe au lait macules and endocrinopathy, chiefly precocious puberty in girls (p731-p733).",
-            "Ground glass or orange peel radiograph with margins that blend into normal bone; serum calcium, phosphorus and alkaline phosphatase normal (p731-p732).",
-            "Recontouring (surgical shave down) after active growth; regrowth 25 to 50%; radiotherapy contraindicated (p733-p734).",
+            "McCune-Albright: polyostotic disease, cafe au lait macules and endocrinopathy, chiefly precocious puberty in girls (p731-733).",
+            "Ground glass or orange peel radiograph with margins that blend into normal bone; serum calcium, phosphorus and alkaline phosphatase normal (p731-732).",
+            "Recontouring (surgical shave down) after active growth; regrowth 25 to 50%; radiotherapy contraindicated (p733-734).",
         ],
         "You do not try to excise fibrous dysplasia; you wait for growth to settle and shave it to an acceptable contour, and you never irradiate it.",
         (
@@ -177,7 +177,7 @@ First described as **giant osteoid osteoma** by Dahlin and Johnson (1954); prese
             ["What is the ground glass appearance?", "Chinese character trabeculae?", "Why is radiotherapy contraindicated?"],
         ),
         [
-            ("Fibro-osseous Lesions", """(`OMS Reference` [p729-p730])
+            ("Fibro-osseous Lesions", """(`OMS Reference` [p729-730])
 
 A diverse group characterized by replacement of normal bone by a **fibrous tissue matrix containing trabeculae of newly formed mineralized bone**. The term describes a process, not a specific diagnosis; it includes developmental (hamartomatous), reactive and dysplastic processes. Histology may be very similar, so the final diagnosis depends on **clinical, radiographic, operative and microscopic** features together.
 
@@ -209,7 +209,7 @@ Skull and jaws are commonly involved in all forms. Three percent of polyostotic 
 - Unilateral slow enlargement with facial asymmetry, often the chief complaint.
 - Fusiform, oval (low plateau), firm smooth swelling, mostly **buccal** cortical expansion; lingual rarely; may protrude at the inferior border. Growth usually **stops with skeletal growth**.
 - Teeth firm but may be displaced; occlusal level may change. Aggressive forms: rapid growth, pain, nasal obstruction, exophthalmos."""),
-            ("Radiology, Biochemistry and Histology", """(`OMS Reference` [p731-p732])
+            ("Radiology, Biochemistry and Histology", """(`OMS Reference` [p731-732])
 
 **Four radiographic pictures**
 
@@ -224,13 +224,13 @@ Skull and jaws are commonly involved in all forms. Three percent of polyostotic 
 - **Histology:** proliferating fibroblasts in interlacing collagen; irregular or C-shaped trabeculae giving a **Chinese character** appearance; woven or lamellar; with maturation lamellar spicules with osteoblastic rimming.
 - **Differential diagnosis:** ossifying fibroma, cementifying fibroma, Paget's disease, osteosarcoma.
 - **Course:** slow growth for a decade or so, stabilization and slow return to normal; monitor occlusion during growth."""),
-            ("Polyostotic Disease (McCune-Albright Syndrome)", """(`OMS Reference` [p732-p733])
+            ("Polyostotic Disease (McCune-Albright Syndrome)", """(`OMS Reference` [p732-733])
 
 - Skull and jaw involvement with facial asymmetry; both jaws with long bones.
 - **Hockey stick** deformity of femur with leg length discrepancy.
 - Well-defined, usually unilateral tan **cafe au lait** macules on trunk, thighs, oral mucosa, with **very irregular** margins (neurofibromatosis spots have smooth borders).
 - **Sexual precocity**, mostly girls (breast development, pubic hair, menstrual bleeding in the first few years of life)."""),
-            ("Management", """(`OMS Reference` [p733-p734])
+            ("Management", """(`OMS Reference` [p733-734])
 
 Depends on extent, functional disability, danger to function, neurologic symptoms and esthetics. Separate monostotic from polyostotic disease; **bone scintigraphy** shows multiple sites. Treatment ranges from observation to radical resection.
 
@@ -266,8 +266,8 @@ Depends on extent, functional disability, danger to function, neurologic symptom
         "Cemento-osseous Dysplasias: Periapical, Focal and Florid",
         "9 min read",
         [
-            "Commonest fibro-osseous lesions of tooth-bearing jaws; periapical, focal and florid are variants of one process (OMS Reference, p734).",
-            "Periapical: lower anterior and premolar apices, vital teeth, postmenopausal black women 30 to 50; three stages; no treatment (p734-p735).",
+            "Commonest fibro-osseous lesions of tooth-bearing jaws; periapical, focal and florid are variants of one process (OMS p734).",
+            "Periapical: lower anterior and premolar apices, vital teeth, postmenopausal black women 30 to 50; three stages; no treatment (p734-735).",
             "Focal: white females 40 to 50, posterior mandible; cannot be separated from bone, unlike ossifying fibroma (p734).",
             "Florid: adult black women, bilateral symmetric, cotton wool; osteomyelitis follows extraction or biopsy (p734, p736).",
             "Florid disease needs no treatment; avoid trauma, extraction and biopsy (p736).",
@@ -282,7 +282,7 @@ Depends on extent, functional disability, danger to function, neurologic symptom
             ("General Features", """(`OMS Reference` [p734])
 
 Most common fibro-osseous lesions of the tooth-bearing areas. Cause not precisely known; possibly disordered metabolism of cells producing bone and cementum matrix. Microscopically fibrous tissue, bone and cementum-like calcification. On clinical and radiological grounds: (1) **periapical**, (2) **focal**, (3) **florid**: variants of the same process."""),
-            ("Periapical Cemento-osseous Dysplasia (Table 38.6)", """(`OMS Reference` [p734-p735])
+            ("Periapical Cemento-osseous Dysplasia (Table 38.6)", """(`OMS Reference` [p734-735])
 
 Also called periapical cemental dysplasia or periapical cementoma.
 
@@ -347,11 +347,11 @@ Also called **gigantiform cementoma**; a rare familial form is familial gigantif
         "Giant Cell Lesions of the Jaws: Cherubism and Central Giant Cell Granuloma",
         "13 min read",
         [
-            "Cherubism: autosomal dominant, non-neoplastic, male to female 2:1, mandibular angle and rami, usual age 2 to 7 (OMS Reference, p736).",
+            "Cherubism: autosomal dominant, non-neoplastic, male to female 2:1, mandibular angle and rami, usual age 2 to 7 (OMS p736).",
             "Fordyce grades I to IV: posterior mandible; plus tuberosities; extensive with upturned eyes; condyle and coronoid involvement (p736).",
-            "Progresses to about age 7, plateaus, regresses from puberty; treat by curettage and contouring when needed (p737-p738).",
+            "Progresses to about age 7, plateaus, regresses from puberty; treat by curettage and contouring when needed (p737-738).",
             "Central giant cell granuloma: children and young adults, females 2:1, mandible 72%, anterior jaws; nonaggressive and aggressive types (p738).",
-            "Exclude brown tumor of hyperparathyroidism with serum calcium, phosphate and PTH; recurrence 10 to 50% or more (p738-p739).",
+            "Exclude brown tumor of hyperparathyroidism with serum calcium, phosphate and PTH; recurrence 10 to 50% or more (p738-739).",
         ],
         "Before calling any giant cell lesion a granuloma, send calcium, phosphate and parathyroid hormone: histology cannot separate it from a brown tumor.",
         (
@@ -388,7 +388,7 @@ Several jaw conditions show multinucleated giant cells. The benign intraosseous 
 - Bilateral painless slow expansion; firm nontender bone; wide alveolar bone; teeth displaced, unerupted, malformed or absent; palatal vault reduced or obliterated.
 - Extreme cases: grotesque appearance with problems of speech, respiration, swallowing, jaw motion, mastication; sinus obliteration; visual disturbance from globe displacement.
 - **Regional lymphadenopathy** is common."""),
-            ("Cherubism: Radiology, Behavior and Treatment", """(`OMS Reference` [p737-p738])
+            ("Cherubism: Radiology, Behavior and Treatment", """(`OMS Reference` [p737-738])
 
 **Radiograph (virtually diagnostic):** bilateral multiloculated expansile radiolucencies, cortical expansion and thinning; coronoid may be involved with flattening of the sigmoid notch; condyles usually spared; teeth displaced, unerupted, floating in cyst-like spaces; cortical perforations common. **CT:** bone replaced by soft tissue density, buccal and lingual cortical disruption and superomedial extension.
 
@@ -402,7 +402,7 @@ Also called giant cell lesion or tumor; termed central giant cell granuloma by *
 - Relatively uncommon; **children, teens, young adults**; females 2:1.
 - **Mandible 72%**, maxilla 28%; anterior regions; may be multiple in both jaws.
 - From slow asymptomatic swelling without perforation or root resorption to rapidly expanding, painful lesions with root resorption and high recurrence: divided into **nonaggressive** and **aggressive**."""),
-            ("Central Giant Cell Granuloma: Radiology, Histology and Treatment", """(`OMS Reference` [p738-p739])
+            ("Central Giant Cell Granuloma: Radiology, Histology and Treatment", """(`OMS Reference` [p738-739])
 
 - **Radiograph:** from incidental findings to large destructive multilocular radiolucencies; **outpocketing** growth with irregular cortical resorption; septate multilocularity, ill-defined border; honey comb or soap bubble; buccal and lingual expansion, occasional perforation.
 - **Histology:** spindled fibroblasts in collagenous stroma with many small vascular channels; multinucleated giant cells, small irregular with **5 to 10** nuclei or large rounded with **more than 20**, clustered round vessels. Aggressive lesions have denser, more nucleated giant cells and less fibrovascular tissue.

@@ -17,12 +17,12 @@ TOPICS = [
         "category": "Maxillofacial Trauma",
         "reading_time": "12 min read",
         "key_points": [
-            "Wiring techniques: Essig's, Gilmer's, Risdon's, Ivy eyelet, Col. Stout's multiloop (OMS Reference, p521).",
+            "Wiring techniques: Essig's, Gilmer's, Risdon's, Ivy eyelet, Col. Stout's multiloop (OMS p521).",
             "Armamentarium: presterilized 26-G stainless steel wire, lengths of 20 cm; cut on a bevel; prestretched about 10%; two needle holders; wire cutters (p521).",
             "Essig: 40 cm 26-G prestretched wire, stabilization at least three teeth away from the fracture line, for dentoalveolar fractures and anchorage for IMF (p521).",
-            "Gilmer: direct IMF wiring, 20 cm 26-G wire around the neck of the tooth; the most common, simple, practical method; disadvantage: complete removal of wires needed to open the mouth in an emergency (p521-p522).",
+            "Gilmer: direct IMF wiring, 20 cm 26-G wire around the neck of the tooth; the most common, simple, practical method; disadvantage: complete removal of wires needed to open the mouth in an emergency (p521-522).",
             "Risdon: horizontal wire fixation; second molars; 26-G 25 cm wire twisted into a base wire (p522).",
-            "Ivy eyelet: loop around two adjacent teeth, twisted thrice; one or two eyelets per quadrant; elastics or wires can be removed and replaced without disturbing the main wiring (p522-p523).",
+            "Ivy eyelet: loop around two adjacent teeth, twisted thrice; one or two eyelets per quadrant; elastics or wires can be removed and replaced without disturbing the main wiring (p522-523).",
             "Erich arch bar: the most popular prefabricated bar; hooks up on the maxilla, down on the mandible; 26-G wire twisted clockwise (p524)."
         ],
         "clinical_pearl": "Arch bars give the most stable, least traumatic dental anchorage and bridge edentulous gaps; Ivy eyelets and elastics let you open the mouth quickly in vomiting or airway emergency, which Gilmer's direct wiring cannot do without cutting every wire.",
@@ -74,7 +74,7 @@ TOPICS = [
             },
             {
                 "title": "4. Gilmer's Wiring",
-                "content": """(`OMS Reference` [p521-p522])
+                "content": """(`OMS Reference` [p521-522])
 
 - A **direct wiring method of IMF** between maxillary and mandibular teeth (Fig. 30.5); the **most common, simple and practical** method; secures the teeth and stabilises the jaw.
 - Choose **a few firm teeth in each jaw**; **at least one tooth anterior and one posterior to the fracture** must be available; best to involve multiple teeth to lessen the strain on any individual tooth. **Do not apply wire to a tooth directly adjacent to the fracture.**
@@ -108,7 +108,7 @@ This horizontal wiring offers **strong fixation** (Fig. 30.6)."""
             },
             {
                 "title": "6. Ivy Eyelet Wiring",
-                "content": """(`OMS Reference` [p522-p523])
+                "content": """(`OMS Reference` [p522-523])
 
 - The Ivy loop **embraces two adjacent teeth**; **26-G stainless steel wire cut in 20 cm lengths**.
 - A loop is formed in the centre of the wire around the **beak of a towel clip or the shank of a dental bur** and **twisted thrice** with the two tail ends. Loops can be **preformed and stored in cold sterilizing solution** for emergencies.
@@ -125,7 +125,7 @@ This horizontal wiring offers **strong fixation** (Fig. 30.6)."""
             },
             {
                 "title": "7. Col. Stout's Multiloop Wiring",
-                "content": """(`OMS Reference` [p523-p524])
+                "content": """(`OMS Reference` [p523-524])
 
 - The **four posterior quadrants** are used (Figs 30.8A to C). **Four pieces of 26-G, 20 cm** wire, and a piece of **solder wire or any thick wire** to make the loops.
 
@@ -142,7 +142,7 @@ This horizontal wiring offers **strong fixation** (Fig. 30.6)."""
             },
             {
                 "title": "8. Arch Bars (Erich Arch Bar)",
-                "content": """(`OMS Reference` [p524-p525])
+                "content": """(`OMS Reference` [p524-525])
 
 - Many prefabricated arch bars exist; the **most popular and commonly used is the Erich arch bar**: prefabricated, **hooks incorporated on the outer surface**, flat **malleable stainless steel** strip; effective, quick and inexpensive; supplied in **spool form**.
 - Cut the bar **accurately to the length of the dental arch** so protruding ends do not injure soft tissue. A bar is fixed to each of the upper and lower arches (Figs 30.9A and B).
@@ -156,11 +156,11 @@ This horizontal wiring offers **strong fixation** (Fig. 30.6)."""
 
 **Inadequate stability results from** improper adaptation of the bar, ligation of an insufficient number of teeth and inefficient tightening.
 
-**Advantages** `[p524]`: less trauma because of the thin wire; **greater stability in an arch even if teeth are missing** (edentulous gaps are spanned by the rigid appliance); if a wire breaks the fixation generally does not suffer and it is easily replaced; **hooks are flat and do not irritate tissue**. In **displaced mandibular body fractures** the arch bar can be **divided and placed on either side of the fracture line**; elastic traction reduces the fracture into normal occlusion, then elastics are replaced by wiring `[p524-p525]`. Its use is **accepted universally** `[p525]`."""
+**Advantages** `[p524]`: less trauma because of the thin wire; **greater stability in an arch even if teeth are missing** (edentulous gaps are spanned by the rigid appliance); if a wire breaks the fixation generally does not suffer and it is easily replaced; **hooks are flat and do not irritate tissue**. In **displaced mandibular body fractures** the arch bar can be **divided and placed on either side of the fracture line**; elastic traction reduces the fracture into normal occlusion, then elastics are replaced by wiring `[p524-525]`. Its use is **accepted universally** `[p525]`."""
             },
             {
                 "title": "High-Yield Viva Pearls: Examiner Q&A",
-                "content": """* **Wire gauge and length?** 26-G stainless steel, 20 cm (Essig 40 cm, Risdon 25 cm) `[p521-p522]`.
+                "content": """* **Wire gauge and length?** 26-G stainless steel, 20 cm (Essig 40 cm, Risdon 25 cm) `[p521-522]`.
 * **Why prestretch 10%?** To prevent loosening after fixing `[p521]`.
 * **Why bevel-cut?** The bevel acts as a needle point through interdental areas `[p521]`.
 * **Most common simple IMF wiring?** Gilmer's `[p521]`.
@@ -200,7 +200,7 @@ This horizontal wiring offers **strong fixation** (Fig. 30.6)."""
                     ["Risdon", "25 cm, 26-G", "Second molars both sides", "Horizontal base wire, strong fixation"],
                     ["Ivy eyelet", "20 cm, 26-G", "Two adjacent teeth; one or two per quadrant", "Elastics or wires replaced singly"],
                     ["Stout multiloop", "Four 20 cm, 26-G, solder wire", "Four posterior quadrants", "Eyelets away from (elastics) or towards (wires) the occlusal plane"],
-                    ["Source", "OMS Reference [p521-p524]", "", ""]
+                    ["Source", "OMS p521-524", "", ""]
                 ]
             }
         ],
@@ -210,15 +210,15 @@ This horizontal wiring offers **strong fixation** (Fig. 30.6)."""
             "Describe the wire used. (Answer: Presterilized 26-G stainless steel, 20 cm lengths, cut on a bevel to act as a needle, prestretched about 10%. [p521])",
             "What equipment is needed? (Answer: Two needle holders or wire holders and wire cutters, with the wire. [p521])",
             "Describe Essig's wiring. (Answer: 40 cm 26-G wire around the necks of teeth starting at least three teeth from the fracture line; buccal and lingual base wires twisted and secured by small interdental wires; for dentoalveolar fractures and IMF anchorage. [p521])",
-            "Describe Gilmer's wiring and its disadvantages. (Answer: 20 cm 26-G wire around the neck of a tooth, ends twisted buccally; mandibular wires twisted with maxillary after reduction; needs complete wire removal to open the mouth in emergency, may extrude teeth. [p521-p522])",
+            "Describe Gilmer's wiring and its disadvantages. (Answer: 20 cm 26-G wire around the neck of a tooth, ends twisted buccally; mandibular wires twisted with maxillary after reduction; needs complete wire removal to open the mouth in emergency, may extrude teeth. [p521-522])",
             "How is Risdon's wiring done? (Answer: 26-G 25 cm wire around the second molars, twisted to a base wire, crossed at the midline, and secured to each tooth by interdental wires. [p522])",
-            "How is an Ivy eyelet made and used? (Answer: Loop twisted thrice around a towel clip beak or bur shank; tails passed around two adjacent teeth and through the loop; one or two per quadrant; elastics or bridging wires attach upper to lower. [p522-p523])",
+            "How is an Ivy eyelet made and used? (Answer: Loop twisted thrice around a towel clip beak or bur shank; tails passed around two adjacent teeth and through the loop; one or two per quadrant; elastics or bridging wires attach upper to lower. [p522-523])",
             "What is the advantage of Ivy eyelets? (Answer: Rubber bands or wires can be removed and replaced without disturbing the main wiring; a broken wire needs replacement of only that eyelet. [p523])",
-            "Describe Col. Stout's multiloop wiring. (Answer: Four 20 cm wires with a solder wire; a stationary wire and a working end loop around both at each tooth, twisted into eyelets in the four posterior quadrants. [p523-p524])",
+            "Describe Col. Stout's multiloop wiring. (Answer: Four 20 cm wires with a solder wire; a stationary wire and a working end loop around both at each tooth, twisted into eyelets in the four posterior quadrants. [p523-524])",
             "How do you choose elastics or wires in Stout's wiring? (Answer: Eyelets bent away from the occlusal plane for elastics; towards it for wires; elastics preferred early as they can be removed in vomiting or airway emergency. [p524])",
             "What is the Erich arch bar? (Answer: A prefabricated flat malleable stainless steel bar with hooks on the outer surface, supplied as a spool, cut to arch length. [p524])",
             "How is an arch bar applied? (Answer: Hooks up on the maxilla and down on the mandible; bent from the last tooth past the midline; ligated to each tooth with 26-G wire passed mesial to lingual and back distally, one end above and one below the bar, twisted clockwise. [p524])",
-            "List the advantages of arch bars. (Answer: Thin wire so less trauma, stable even with missing teeth, a broken wire does not compromise fixation, flat hooks do not irritate, can be divided in displaced body fractures. [p524-p525])",
+            "List the advantages of arch bars. (Answer: Thin wire so less trauma, stable even with missing teeth, a broken wire does not compromise fixation, flat hooks do not irritate, can be divided in displaced body fractures. [p524-525])",
             "What causes inadequate arch bar stability? (Answer: Improper adaptation, insufficient teeth ligated, inefficient tightening. [p524])"
         ]
     },
@@ -230,12 +230,12 @@ This horizontal wiring offers **strong fixation** (Fig. 30.6)."""
         "category": "Maxillofacial Trauma",
         "reading_time": "10 min read",
         "key_points": [
-            "Custom splints (acrylic or cast metal) are indicated when wiring will not give adequate fixation, when horizontal splinting is needed without closing the mouth, when both jaws are edentulous, in growing children with mixed dentition, and in pregnant or mentally challenged patients where IML is not desirable (OMS Reference, p525).",
+            "Custom splints (acrylic or cast metal) are indicated when wiring will not give adequate fixation, when horizontal splinting is needed without closing the mouth, when both jaws are edentulous, in growing children with mixed dentition, and in pregnant or mentally challenged patients where IML is not desirable (OMS p525).",
             "Acrylic splints: lateral compression splint and gunning splint (p525).",
-            "Lateral compression splint: mandibular arch, mainly children with mixed dentition; 19-G wire reinforcement; fixed by interdental or circummandibular wiring (p525-p526).",
+            "Lateral compression splint: mandibular arch, mainly children with mixed dentition; 19-G wire reinforcement; fixed by interdental or circummandibular wiring (p525-526).",
             "Gunning splint: edentulous jaws; circumferential wiring to the mandible and peralveolar wiring to the maxilla (p526).",
             "Peralveolar wiring through Kelsey-Fry bone awl introducer with 26-G wire in the canine region (p527).",
-            "Circummandibular wiring: Obwegeser's method, two wires in the canine region under GA, long no. 18 hypodermic needle, Kelsey-Fry awl or Reverdin needle, 26-G or 28-G wire (p527-p528).",
+            "Circummandibular wiring: Obwegeser's method, two wires in the canine region under GA, long no. 18 hypodermic needle, Kelsey-Fry awl or Reverdin needle, 26-G or 28-G wire (p527-528).",
             "Cast metal splint: 28-G sheet wax wax-up, cemented; expensive and time consuming (p528)."
         ],
         "clinical_pearl": "When there are no teeth to wire (edentulous jaws) or the dentition is mixed, the denture or a gunning splint becomes the anchorage: circumferential wires hold the mandibular splint and peralveolar wires hold the maxillary one, with grooves in the canine region so the wires cannot slip.",
@@ -272,7 +272,7 @@ This horizontal wiring offers **strong fixation** (Fig. 30.6)."""
             },
             {
                 "title": "3. Lateral Compression Splint",
-                "content": """(`OMS Reference` [p525-p526])
+                "content": """(`OMS Reference` [p525-526])
 
 - Made for **stabilization of the mandibular arch** (Figs 30.10A to H). Mainly in **children with mixed dentition and developing tooth buds** (open reduction and direct fixation contraindicated). Also in **adult mandibular body fracture** when stability cannot be obtained by other horizontal wiring methods. Can be made of **self-curing acrylic** (quicker, easier).
 
@@ -287,7 +287,7 @@ This horizontal wiring offers **strong fixation** (Fig. 30.6)."""
             },
             {
                 "title": "4. Gunning Splint and Its Construction",
-                "content": """(`OMS Reference` [p526-p527])
+                "content": """(`OMS Reference` [p526-527])
 
 - For **edentulous jaws**: the patient's **own dentures suitably modified**, or a specially constructed **gunning splint**. **Circumferential wiring** fixes the splint to the mandibular bone; the upper denture or splint is fixed to the maxilla by **peralveolar wiring** (Figs 30.11A to D).
 
@@ -318,7 +318,7 @@ This horizontal wiring offers **strong fixation** (Fig. 30.6)."""
             },
             {
                 "title": "6. Circumferential (Circummandibular) Wiring: Obwegeser's Method",
-                "content": """(`OMS Reference` [p527-p528])
+                "content": """(`OMS Reference` [p527-528])
 
 - Used after reduction of the mandibular fracture to fix a lateral compression or gunning splint to the mandibular bone. **Two wires in the canine region on either side**, under **GA** after reduction (Figs 30.13 and 30.14).
 - Instrument: a **long no. 18 hypodermic needle**, a **Kelsey-Fry curved bone awl** or a specially designed **Reverdin needle**.
@@ -363,7 +363,7 @@ This horizontal wiring offers **strong fixation** (Fig. 30.6)."""
 * **Hooks?** *Buccal side of the bite blocks* `[p527]`.
 * **Grooves?** *Canine region, to stop wires slipping* `[p527]`.
 * **Peralveolar wire gauge?** *26-G* `[p527]`.
-* **Circumferential wire gauge?** *26-G or 28-G* `[p527-p528]`.
+* **Circumferential wire gauge?** *26-G or 28-G* `[p527-528]`.
 * **Needle options?** *Long no. 18 hypodermic needle, Kelsey-Fry awl, Reverdin needle* `[p528]`.
 * **Wax for cast splint?** *28-G sheet wax* `[p528]`."""
             },
@@ -381,7 +381,7 @@ This horizontal wiring offers **strong fixation** (Fig. 30.6)."""
                     ["Material", "Self-curing acrylic with 19-G wire reinforcement", "Heat cure acrylic with bite blocks"],
                     ["Features", "Buccal and lingual flanges, occlusal surface open, optional hooks", "Posterior bite blocks, anterior opening for feeding, buccal hooks, canine grooves"],
                     ["Fixation", "Interdental wiring or circummandibular wiring", "Circumferential wiring (mandible), peralveolar wiring (maxilla)"],
-                    ["Source", "OMS Reference [p525-p526]", "OMS Reference [p526-p527]"]
+                    ["Source", "OMS p525-526", "OMS p526-527"]
                 ]
             }
         ],
@@ -389,14 +389,14 @@ This horizontal wiring offers **strong fixation** (Fig. 30.6)."""
         "viva_questions": [
             "When are custom made splints indicated? (Answer: Wiring inadequate, horizontal splinting without closing the mouth, both jaws edentulous, growing children with too few firm teeth, pregnant or mentally challenged patients where IML is undesirable. [p525])",
             "Name the acrylic splints. (Answer: Lateral compression splint and gunning splint. [p525])",
-            "Where is the lateral compression splint used? (Answer: Mandibular arch stabilization, mainly in mixed dentition children with developing tooth buds where open reduction is contraindicated, and adult body fractures lacking stability. [p525-p526])",
+            "Where is the lateral compression splint used? (Answer: Mandibular arch stabilization, mainly in mixed dentition children with developing tooth buds where open reduction is contraindicated, and adult body fractures lacking stability. [p525-526])",
             "Describe its construction. (Answer: Impressions and casts, cast cut at the fracture line and reassembled in occlusion with sticky wax, 19-G wire adapted at the necks of the teeth buccally and lingually, acrylic flanges around it with occlusal surfaces open, optional hooks. [p526])",
             "How is it fixed? (Answer: By interdental wiring or circummandibular wiring. [p526])",
             "What is a gunning splint? (Answer: The patient's modified dentures or a specially constructed splint for edentulous jaws, fixed by circumferential wiring below and peralveolar wiring above. [p526])",
             "Give the steps of constructing a gunning splint. (Answer: Impressions, casts (cut and assembled if displaced), base plates, posterior bite blocks, heat cure acrylic leaving the anterior open for feeding, buccal hooks, canine grooves. [p527])",
             "Why are the grooves needed? (Answer: To prevent the peralveolar and circumferential wires slipping along the splint surface. [p527])",
             "Describe peralveolar wiring. (Answer: Two wires in the canine region; mark the sulcus and palate with ink, push a Kelsey-Fry introducer buccal to palatal, thread 26-G wire, withdraw, repeat, twist over the grooves. [p527])",
-            "Describe Obwegeser's circumferential wiring. (Answer: Under GA after reduction, a no. 18 needle or Kelsey-Fry awl or Reverdin needle passed beneath the lower border close to the lingual cortex to the floor of the mouth, wire threaded, introducer rotated around the lower border to the sulcus, wire sawed down to the border, twisted in the canine grooves. [p527-p528])",
+            "Describe Obwegeser's circumferential wiring. (Answer: Under GA after reduction, a no. 18 needle or Kelsey-Fry awl or Reverdin needle passed beneath the lower border close to the lingual cortex to the floor of the mouth, wire threaded, introducer rotated around the lower border to the sulcus, wire sawed down to the border, twisted in the canine grooves. [p527-528])",
             "Which wires are used for circumferential wiring? (Answer: 26-G or 28-G. [p528])",
             "Describe the cast metal splint. (Answer: Cast sawed at the fracture line and reassembled in occlusion, 28-G sheet wax pattern with centric relation checked, cast in metal and cemented to the reduced jaw. [p528])",
             "Why is the cast metal splint not used routinely? (Answer: It is more expensive than acrylic and the construction is time consuming. [p528])"
@@ -410,13 +410,13 @@ This horizontal wiring offers **strong fixation** (Fig. 30.6)."""
         "category": "Maxillofacial Trauma",
         "reading_time": "12 min read",
         "key_points": [
-            "Treatment without fixation: minimal displacement and mobility, green stick fractures, elderly edentulous high-risk patients without gross displacement (OMS Reference, p528).",
-            "Intraoral fixation alone: dentoalveolar fractures, unilateral maxillary fracture, dentulous mandibular body fracture with minimal displacement, edentulous mandibular body fractures (p528-p529).",
+            "Treatment without fixation: minimal displacement and mobility, green stick fractures, elderly edentulous high-risk patients without gross displacement (OMS p528).",
+            "Intraoral fixation alone: dentoalveolar fractures, unilateral maxillary fracture, dentulous mandibular body fracture with minimal displacement, edentulous mandibular body fractures (p528-529).",
             "External fixation: plaster of Paris head cap or prefabricated head frames; Halo frame devised by Crewe in 1943 (p529).",
-            "Craniomaxillary fixation: skull to maxillary arch; craniomandibular fixation: mandibular arch to skull (p529-p530).",
+            "Craniomaxillary fixation: skull to maxillary arch; craniomandibular fixation: mandibular arch to skull (p529-530).",
             "Internal (direct suspension): wires from stable skeletal points above the fracture (pyriform fossa, zygomatic buttress, zygomatic arch, infraorbital rim, zygomatic process of the frontal bone); first described by Adams in 1943 (p530, p532).",
-            "Circumzygomatic wiring: Lesney, 1953 (p533-p535).",
-            "Antral pack not retained for more than two weeks; Foley's catheter no. 16 or 18 balloon with 20 mL saline for 1-2 weeks (p535-p536)."
+            "Circumzygomatic wiring: Lesney, 1953 (p533-535).",
+            "Antral pack not retained for more than two weeks; Foley's catheter no. 16 or 18 balloon with 20 mL saline for 1-2 weeks (p535-536)."
         ],
         "clinical_pearl": "Suspension wires are always passed from a stable point above the fracture line and on both sides to keep the balance; direct suspension of the upper jaw is permissible only when precise articulation is not required, and mandibulomaxillary fixation is contraindicated with severe nasal obstruction unless a tracheostomy is done.",
         "sections": [
@@ -447,7 +447,7 @@ This horizontal wiring offers **strong fixation** (Fig. 30.6)."""
 2. **Green stick fractures**.
 3. **Elderly edentulous patients in the high or poor risk category** with no gross displacement.
 
-**Intraoral fixation alone** can treat `[p528-p529]`: **dentoalveolar fractures**; **unilateral fracture of the maxilla**; **dentulous mandibular body fracture** with minimal or no displacement; **edentulous mandibular body fractures**. It is achieved by:
+**Intraoral fixation alone** can treat `[p528-529]`: **dentoalveolar fractures**; **unilateral fracture of the maxilla**; **dentulous mandibular body fracture** with minimal or no displacement; **edentulous mandibular body fractures**. It is achieved by:
 
 - an **arch bar** or suitable **wiring method**;
 - **cap splints** with locking plates and a connecting bar;
@@ -464,7 +464,7 @@ This horizontal wiring offers **strong fixation** (Fig. 30.6)."""
 
 **Different possibilities for external skeletal fixation** `[p529]`: plaster of Paris head cap, intraoral arch bars, side bars fixed to the upper arch bar, connection between side bars and head cap by **bilateral elastic bands**, **bilateral rods and universal joints**, or **bilateral transbuccal cheek wires attached to the arch bars**; or a **Halo frame** (instead of the head cap) with traction and fixation elements and intraoral splints.
 
-**Types of extraoral fixation** `[p529-p530]`:
+**Types of extraoral fixation** `[p529-530]`:
 
 | Type | Description |
 |---|---|
@@ -506,7 +506,7 @@ This horizontal wiring offers **strong fixation** (Fig. 30.6)."""
 - Simple, **minimum armamentarium**.
 - **No elaborate laboratory facilities**.
 
-**Limits** `[p532-p533]`: direct suspension of the upper jaw is permissible when **precise articulation is not required**, e.g. **one or both jaws edentulous** and when **immobilization of the mandible is not needed**. **Fixation of the mandible with the maxilla is contraindicated with severe associated nasal obstruction unless a tracheostomy is performed.**
+**Limits** `[p532-533]`: direct suspension of the upper jaw is permissible when **precise articulation is not required**, e.g. **one or both jaws edentulous** and when **immobilization of the mandible is not needed**. **Fixation of the mandible with the maxilla is contraindicated with severe associated nasal obstruction unless a tracheostomy is performed.**
 
 **Technique** `[p533]`: suspensory wires are secured to the arch bars through **holes drilled in the bone by small incisions** at: **margins of the pyriform fossa; zygomatic buttress; infraorbital margin** (intraoral incision for these three); **zygomatic process of the frontal bone** (extraoral incision). After reduction, one end of the wire passes through the drilled hole and returns to its point of origin on the splint or arch bar, and the free ends are twisted together. **All suspensory wires are passed bilaterally to maintain balance**; the fractured facial skeleton is suspended from the intact skeleton (Figs 30.26A to C).
 
@@ -514,7 +514,7 @@ This horizontal wiring offers **strong fixation** (Fig. 30.6)."""
             },
             {
                 "title": "6. Circumzygomatic Wiring (Lesney, 1953)",
-                "content": """(`OMS Reference` [p533-p535])
+                "content": """(`OMS Reference` [p533-535])
 
 - Wires pass through the tissues over the **zygomatic arches**, both ends secured to the splint or arch bar. Technique **described by Lesney in 1953** (Figs 30.28A and B).
 
@@ -550,19 +550,19 @@ This horizontal wiring offers **strong fixation** (Fig. 30.6)."""
 
 **Antral pack** `[p535]`: a long strip of **half inch ribbon gauze soaked in betadine or iodoform and lubricated with Vaseline**. Packing starts **at the back of the floor**, laid in layers **anteroposteriorly**; do **not force the pack tightly at the floor of the orbit**: adjust so the **ocular level is brought to normal**. The last end comes out through the corner of the intraoral incision or through the nose via a **nasal antrostomy**. **The pack is not retained for more than two weeks.** In a zygomatic complex fracture it is **reduced first**, then the pack is inserted.
 
-**Balloon catheter** `[p535-p536]`: devised by **Shea and Anthony in 1952** to support a comminuted orbital floor (Figs 30.24A and B). Now **Foley's catheter no. 16 or 18** is recommended. Preliminary steps as for the antral pack; a **nasal antrostomy** is made and a curved hemostat is passed from the antrum into it to grasp the tip of the Foley catheter and pull it into the antrum; position it, then inject **20 mL of sterile saline** through the rubber stopper and **inflate slowly under direct vision** until satisfactory reduction. Keep the balloon **1 to 2 weeks**, then remove it after deflating through the nose."""
+**Balloon catheter** `[p535-536]`: devised by **Shea and Anthony in 1952** to support a comminuted orbital floor (Figs 30.24A and B). Now **Foley's catheter no. 16 or 18** is recommended. Preliminary steps as for the antral pack; a **nasal antrostomy** is made and a curved hemostat is passed from the antrum into it to grasp the tip of the Foley catheter and pull it into the antrum; position it, then inject **20 mL of sterile saline** through the rubber stopper and **inflate slowly under direct vision** until satisfactory reduction. Keep the balloon **1 to 2 weeks**, then remove it after deflating through the nose."""
             },
             {
                 "title": "High-Yield Viva Pearls: Examiner Q&A",
                 "content": """* **When is no fixation used?** Minimal displacement, green stick fractures, elderly edentulous high-risk patients `[p528]`.
 * **Halo frame?** Crewe, 1943; screw pins in the skull cortex `[p529]`.
-* **Craniomaxillary versus craniomandibular?** Skull to maxillary arch versus mandibular arch to skull `[p529-p530]`.
+* **Craniomaxillary versus craniomandibular?** Skull to maxillary arch versus mandibular arch to skull `[p529-530]`.
 * **Adams' suspensory wires?** Internal wire suspension, 1943 `[p532]`.
 * **Sites for direct suspension?** Pyriform fossa, zygomatic buttress, zygomatic arch, infraorbital rim, zygomatic process of the frontal bone `[p530]`.
-* **Lesney?** Circumzygomatic wiring, 1953 `[p533-p535]`.
+* **Lesney?** Circumzygomatic wiring, 1953 `[p533-535]`.
 * **Oldest simplest internal fixation?** Wire osteosynthesis `[p531]`.
 * **Antral pack limit?** Not more than two weeks `[p535]`.
-* **Balloon?** Foley no. 16 or 18, 20 mL saline, 1-2 weeks `[p535-p536]`."""
+* **Balloon?** Foley no. 16 or 18, 20 mL saline, 1-2 weeks `[p535-536]`."""
             },
             {
                 "title": "Rapid-Fire One-Liners (Viva Drill)",
@@ -594,7 +594,7 @@ This horizontal wiring offers **strong fixation** (Fig. 30.6)."""
                     ["Scalp injury", "Problematic", "Can be used in scalp injuries"],
                     ["Interference", "Patient can interfere", "Cannot interfere (mental derangement, cerebral irritation)"],
                     ["Laboratory", "Needs fabrication", "No elaborate laboratory facilities"],
-                    ["Source", "OMS Reference [p529-p530]", "OMS Reference [p530, p532]"]
+                    ["Source", "OMS p529-530", "OMS p530, p532"]
                 ]
             },
             {
@@ -605,27 +605,27 @@ This horizontal wiring offers **strong fixation** (Fig. 30.6)."""
                     ["Route", "Caldwell-Luc type antral approach; end out via incision or nasal antrostomy", "Antral approach with nasal antrostomy; catheter drawn into the antrum with a hemostat"],
                     ["Application", "Laid in layers from the back of the floor, anteroposteriorly, not tight", "Inflated slowly with 20 mL saline under direct vision"],
                     ["Duration", "Not more than 2 weeks", "1 to 2 weeks, removed after deflation through the nose"],
-                    ["Source", "OMS Reference [p535]", "OMS Reference [p535-p536]"]
+                    ["Source", "OMS p535", "OMS p535-536"]
                 ]
             }
         ],
         "must_draw": "Draw the head cap with side bars and rods connected to the arch bar, and the five suspension sites with wires from the skeleton above the fracture to the arch bar.",
         "viva_questions": [
             "When is treatment without fixation reserved? (Answer: Minimal displacement and mobility without occlusal discrepancy, green stick fractures, elderly edentulous high-risk patients with no gross displacement. [p528])",
-            "When is intraoral fixation alone adequate? (Answer: Dentoalveolar fractures, unilateral maxillary fracture, dentulous mandibular body fracture with minimal displacement, edentulous mandibular body fractures. [p528-p529])",
+            "When is intraoral fixation alone adequate? (Answer: Dentoalveolar fractures, unilateral maxillary fracture, dentulous mandibular body fracture with minimal displacement, edentulous mandibular body fractures. [p528-529])",
             "Describe external skeletal fixation. (Answer: The intact skull anchors a plaster head cap or head frame; connecting bars attached to intraoral arch bars carry elastic traction through cross struts. [p529])",
             "What is the Halo frame? (Answer: A metallic frame devised by Crewe in 1943, secured by multiple screw pins into the external cortex of the skull, with vertical rods, check wires and side bars. [p529])",
-            "Define craniomaxillary and craniomandibular fixation. (Answer: Craniomaxillary: rigid suspension of the detached middle third from the skull to the maxillary arch bars; craniomandibular: middle third sandwiched between the intact skull and the rigid mandible via a mandibular splint or transbuccal wires. [p529-p530])",
+            "Define craniomaxillary and craniomandibular fixation. (Answer: Craniomaxillary: rigid suspension of the detached middle third from the skull to the maxillary arch bars; craniomandibular: middle third sandwiched between the intact skull and the rigid mandible via a mandibular splint or transbuccal wires. [p529-530])",
             "Describe construction of a plaster of Paris head cap. (Answer: Hair trimmed or tied, stockinette over the head, first bandage above the supraorbital ridge, second higher on the forehead and below the occiput, framework ends adjusted and embedded under the third bandage, stockinette turned over, cap sets. [p532])",
             "What is internal (direct) suspension and its sites? (Answer: Wires passed subcutaneously from stable skeletal points above the fracture to arch bars: pyriform fossa, zygomatic buttress, zygomatic arch, infraorbital rim, zygomatic process of the frontal bone. [p530])",
             "List advantages of Adams' suspension. (Answer: No cumbersome apparatus, usable in scalp injuries, patient cannot interfere, simple with minimum armamentarium, no elaborate laboratory. [p532])",
-            "What are the limits of direct suspension? (Answer: Permissible when precise articulation is not required (edentulous jaws, mandible not immobilized); mandibulomaxillary fixation is contraindicated with severe nasal obstruction unless a tracheostomy is done. [p532-p533])",
+            "What are the limits of direct suspension? (Answer: Permissible when precise articulation is not required (edentulous jaws, mandible not immobilized); mandibulomaxillary fixation is contraindicated with severe nasal obstruction unless a tracheostomy is done. [p532-533])",
             "Describe wiring at the zygomatic process of the frontal bone. (Answer: Incision along a Crow's foot wrinkle or in the outer third of the eyebrow, drill hole, 6 inch 26-G wire passed down the temporoposterior surface of the zygoma to the second molar vestibule with a bone awl or 18-G needle, tied to the arch bar. [p533])",
-            "Describe Lesney's circumzygomatic wiring. (Answer: Introducer through a stab incision at the upper border of the anterior arch, medial side, to the second molar vestibule; 26-G 10 inch wire; tip turned back over the lateral surface to encircle the arch; ends sawed down and ligated to the arch bars. [p533-p535])",
+            "Describe Lesney's circumzygomatic wiring. (Answer: Introducer through a stab incision at the upper border of the anterior arch, medial side, to the second molar vestibule; 26-G 10 inch wire; tip turned back over the lateral surface to encircle the arch; ends sawed down and ligated to the arch bars. [p533-535])",
             "What are the sites, merits and demerits of transosseous wiring? (Answer: Zygomaticofrontal, zygomaticomaxillary, comminuted zygoma, palatal processes, frontonasal, mandibular angle, edentulous mandible, condyle; oldest and simplest; but IMF needed, no 3-D stability, pressure not controlled, delayed healing. [p531])",
             "What is transfixation? (Answer: Kirschner wires or Steinmann pins from zygoma to zygoma or maxilla, or in edentulous or bone-loss mandibular fractures. [p531])",
             "Describe the antral pack. (Answer: Caldwell-Luc approach, half inch ribbon gauze with betadine or iodoform and Vaseline, laid from the back of the floor anteroposteriorly without forcing at the orbital floor, end out via incision or nasal antrostomy, kept at most two weeks. [p535])",
-            "Describe the balloon catheter technique. (Answer: Shea and Anthony 1952; Foley no. 16 or 18 drawn through a nasal antrostomy with a hemostat, inflated slowly with 20 mL saline under direct vision, kept 1-2 weeks and deflated through the nose. [p535-p536])"
+            "Describe the balloon catheter technique. (Answer: Shea and Anthony 1952; Foley no. 16 or 18 drawn through a nasal antrostomy with a hemostat, inflated slowly with 20 mL saline under direct vision, kept 1-2 weeks and deflated through the nose. [p535-536])"
         ]
     },
     # ------------------------------------------------------------------ TOPIC 7
@@ -636,13 +636,13 @@ This horizontal wiring offers **strong fixation** (Fig. 30.6)."""
         "category": "Maxillofacial Trauma",
         "reading_time": "12 min read",
         "key_points": [
-            "Rigid internal fixation gives three-dimensional stability, removes or shortens IMF and reduces relapse (OMS Reference, p536).",
+            "Rigid internal fixation gives three-dimensional stability, removes or shortens IMF and reduces relapse (OMS p536).",
             "Indications: absolute contraindication to IMF (epileptics, mentally retarded, asthmatics, alcoholics, drug abusers, pregnant women), early return to work, edentulous patients with bone loss, subcondylar and angle fractures needing early mobilization, atrophic mandible (p536).",
             "Contraindications: heavily contaminated fractures with active infection, badly comminuted fractures, mixed dentition children, gross bone pathology (p536).",
             "At least two screws on each side of the fracture; plates and screws of the same metal; titanium handled with titanium tipped instruments (p536).",
             "AO compression plate (DCP and EDCP): interfragmentary gap less than 0.8 mm, primary bone healing, 2.7 mm screw, stainless steel, bulky, needs removal (p537).",
-            "Champy miniplate: Michelet 1973, Champy 1975; monocortical self-tapping screws; stability by anatomic reduction without compression; fixed along ideal osteosynthesis lines (p537-p539).",
-            "Miniplate 2 cm long, 0.9 mm thick, 6 mm wide; second plate 4.5 mm below the first anteriorly; complication rate 5% to 15% (p539-p540)."
+            "Champy miniplate: Michelet 1973, Champy 1975; monocortical self-tapping screws; stability by anatomic reduction without compression; fixed along ideal osteosynthesis lines (p537-539).",
+            "Miniplate 2 cm long, 0.9 mm thick, 6 mm wide; second plate 4.5 mm below the first anteriorly; complication rate 5% to 15% (p539-540)."
         ],
         "clinical_pearl": "Champy's rule: place the miniplate on the tension side, along the line of tension at the base of the alveolar process, above the inferior alveolar nerve and below the apices behind the mental foramen; add a second parallel plate near the lower border between the mental foramina to neutralise torsion.",
         "sections": [
@@ -709,7 +709,7 @@ Bone plate osteosynthesis **totally eliminates the need for IMF or minimizes its
 - **AO system** (Figs 30.30 to 30.33): **dynamic compression plate (DCP)** and **eccentric dynamic compression plate (EDCP)**. Plates and screws are **stainless steel**, need later **removal**, and are **very bulky**.
 - DCP: screw holes designed on the **spherical gliding principle for a 2.7 mm screw**. EDCP: the **eccentric gliding hole principle**, with **two lateral oblique holes** in addition to the conventional spherical gliding holes. A spherical-head screw in the **two inner holes** gives interfragmentary compression; the **two outer holes** give additional compression at the **alveolar margin**, the two lateral oblique holes taking over the function of the **tension band** in the alveolar margin.
 
-**Miniplate osteosynthesis (noncompression monocortical screw system)** `[p537-p538]`:
+**Miniplate osteosynthesis (noncompression monocortical screw system)** `[p537-538]`:
 
 - A completely different concept; developed in France by **Michelet in 1973** and made clinically popular by **Champy in 1975 (Strasbourg miniplate osteosynthesis)**. (Champy and Michelet introduced it for facial fracture fixation, `[p531]`.)
 - **Aim**: a **functionally oriented fracture adaptation**; fixation with a miniplate system as small as possible; **plate applied at the region of the traction (tension) side of the bone**.
@@ -719,7 +719,7 @@ Bone plate osteosynthesis **totally eliminates the need for IMF or minimizes its
                 "title": "5. Mandibular Anatomy and Champy's Ideal Osteosynthesis Lines",
                 "content": """**Important anatomical issues for monocortical miniplates** `[p538]`: location of the **dense cortical bone**; location and course of the **mandibular canal**; **displacing forces** acting on the mandible.
 
-**Anatomy and biomechanics** `[p538-p539]`:
+**Anatomy and biomechanics** `[p538-539]`:
 
 - The mandible has a **parabola-shaped body** with outer and inner cortical plates and central spongiosa. The external cortex is strong and thicker in the chin, reinforced laterally by the **external oblique line**; the chin has a stronger cortex inferiorly at the lower border, giving good anchorage for screws.
 - In tooth-bearing areas the alveolar process is of variable thickness: **screw fixation is not possible** because of root anatomy and bone structure.
@@ -737,7 +737,7 @@ Bone plate osteosynthesis **totally eliminates the need for IMF or minimizes its
                 "title": "6. Material, Miniplate Specifications and Technique Points",
                 "content": """**Biophysical properties** `[p539]`: **bio-inert, well tolerated, can be miniaturised, strong enough to withstand bending and tension forces up to 60-100 DaN**. An **alloy of chrome, nickel and molybdenum with a trace of 0.03% carbon** ensures good malleability; screws and plates can also be **stainless steel, titanium**, etc.
 
-**Miniplates** `[p539-p540]`: **2 cm long, 0.9 mm thick, 6 mm wide**. **Screws, plates and instruments should be of the same material**: variation leads to **oxidation-reduction phenomena** with detrimental tissue effects. The screws have a **thread of 10/10**; in cortical bone of average thickness **3.3 mm** the screws are secured with **three turns**, sufficient for monocortical anchorage.
+**Miniplates** `[p539-540]`: **2 cm long, 0.9 mm thick, 6 mm wide**. **Screws, plates and instruments should be of the same material**: variation leads to **oxidation-reduction phenomena** with detrimental tissue effects. The screws have a **thread of 10/10**; in cortical bone of average thickness **3.3 mm** the screws are secured with **three turns**, sufficient for monocortical anchorage.
 
 **Points to be observed** `[p540]`:
 
@@ -795,7 +795,7 @@ Bone plate osteosynthesis **totally eliminates the need for IMF or minimizes its
                     ["Healing", "Primary, no callus, gap less than 0.8 mm", "Immediate jaw function; plate on the tension side"],
                     ["Occlusion", "Must be exact before fixation; no later correction", "Can be adjusted (as with wires)"],
                     ["Origin", "European surgeons (AO)", "Michelet 1973; Champy 1975 (Strasbourg)"],
-                    ["Source", "OMS Reference [p537]", "OMS Reference [p537-p540]"]
+                    ["Source", "OMS p537", "OMS p537-540"]
                 ]
             }
         ],
@@ -812,8 +812,8 @@ Bone plate osteosynthesis **totally eliminates the need for IMF or minimizes its
             "What anatomical points matter for miniplates? (Answer: Dense cortical bone, the mandibular canal course, displacing forces. [p538])",
             "What is known about the inferior alveolar nerve and mental foramen? (Answer: Nerve 8-10 mm from the lower border and 4-6 mm from the outer cortex; the mental foramen lies higher than the canine apices, so no osteosynthesis there. [p538])",
             "What are Champy's ideal osteosynthesis lines? (Answer: The line of tension at the base of the alveolar process: below the root apices and above the nerve behind the mental foramen; high on the external oblique line at the angle; two parallel plates 4.5 mm apart between the mental foramina. [p539])",
-            "What are the forces on the mandible? (Answer: Tension at the upper border, compression at the lower, torsion in the canine region; 60 DaN maximum in the molar region and 100 DaN in the incisor region. [p538-p539])",
-            "Specify the miniplate and screw. (Answer: Plate 2 cm long, 0.9 mm thick, 6 mm wide; thread 10/10 with three turns in 3.3 mm cortex; self-tapping, drill same width as core, same material throughout. [p539-p540])",
+            "What are the forces on the mandible? (Answer: Tension at the upper border, compression at the lower, torsion in the canine region; 60 DaN maximum in the molar region and 100 DaN in the incisor region. [p538-539])",
+            "Specify the miniplate and screw. (Answer: Plate 2 cm long, 0.9 mm thick, 6 mm wide; thread 10/10 with three turns in 3.3 mm cortex; self-tapping, drill same width as core, same material throughout. [p539-540])",
             "List the complications of miniplates. (Answer: Rate 5%-15% of infection, delayed union, malunion, malocclusion; wound dehiscence with plate exposure, fracture mobility, pain at the plate, metallic feeling when shaving; causes incorrect diagnosis, occlusion or osteosynthesis. [p540])"
         ]
     }

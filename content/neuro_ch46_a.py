@@ -19,7 +19,7 @@ CHAPTERS = [
         "Facial Nerve: Roots, Course, Branches and Ganglia",
         "13 min read",
         [
-            "Seventh cranial nerve, nerve of the second branchial arch, with a motor and a sensory root (nervus intermedius) (OMS Reference, p971).",
+            "Seventh cranial nerve, nerve of the second branchial arch, with a motor and a sensory root (nervus intermedius) (OMS p971).",
             "Intrapetrous course has three parts and two bends; the first bend (genu) carries the geniculate ganglion (p972).",
             "Exits the stylomastoid foramen, about 2 cm deep to the middle of the anterior border of the mastoid process (p972).",
             "Terminal branches: temporal, zygomatic, buccal, mandibular, cervical (p973).",
@@ -32,7 +32,7 @@ CHAPTERS = [
             ["What is the nervus intermedius?", "Where does the facial nerve leave the skull?", "Name the terminal branches."],
         ),
         [
-            ("Components", """(`OMS Reference` [p971-p972])
+            ("Components", """(`OMS Reference` [p971-972])
 
 - **Seventh cranial nerve**; the nerve of the **second branchial arch**.
 - Has a **motor** and a **sensory** root; the sensory root is the **nervus intermedius**.
@@ -54,7 +54,7 @@ CHAPTERS = [
 3. Third part runs vertically down behind the promontory. The gradual second bend lies between the promontory and the aditus to the mastoid antrum.
 
 It leaves the skull through the **stylomastoid foramen**."""),
-            ("Extracranial Course", """(`OMS Reference` [p972-p973])
+            ("Extracranial Course", """(`OMS Reference` [p972-973])
 
 - At its exit it lies about **2 cm deep** to the middle of the anterior border of the mastoid process.
 - Crosses the lateral side of the base of the styloid process.
@@ -62,7 +62,7 @@ It leaves the skull through the **stylomastoid foramen**."""),
 - Behind the neck of the mandible divides into **five terminal branches**, which emerge along the anterior border of the parotid.
 
 The figure legend (Fig. 46.4) gives the temporofacial (TF) and cervicofacial (CF) divisions, and distances from the posterior aspect of the tragus (PAT) to marked points A of **22.5 mm** and B of **23 mm**."""),
-            ("Branches", """(`OMS Reference` [p972-p973])
+            ("Branches", """(`OMS Reference` [p972-973])
 
 | Site | Branches |
 |---|---|
@@ -70,7 +70,7 @@ The figure legend (Fig. 46.4) gives the temporofacial (TF) and cervicofacial (CF
 | **B. At exit from the stylomastoid foramen** | Posterior auricular; digastric (posterior belly); stylohyoid |
 | **C. Terminal (within parotid, on face)** | Temporal, zygomatic, buccal (upper and lower), mandibular, cervical |
 | **D. Communicating** | With adjacent cranial and spinal nerves (motor nerves of first, second and third arches) and with sensory nerves over its motor territory |"""),
-            ("Ganglia", """(`OMS Reference` [p973-p974])
+            ("Ganglia", """(`OMS Reference` [p973-974])
 
 **1. Geniculate ganglion:** sensory; on the first bend, related to the medial wall of the middle ear. Taste fibres are peripheral processes of its pseudounipolar neurons.
 
@@ -104,10 +104,10 @@ Branches appearing to arise from it: orbital; palatine (greater and lesser); nas
         "Facial Paralysis: Upper and Lower Motor Neuron Types, Signs and Associated Syndromes",
         "14 min read",
         [
-            "Lower motor neuron lesion paralyses all facial muscles on the same side; upper motor neuron lesion paralyses only the lower face (OMS Reference, p974).",
+            "Lower motor neuron lesion paralyses all facial muscles on the same side; upper motor neuron lesion paralyses only the lower face (OMS p974).",
             "In supranuclear palsy the frontalis and orbicularis oculi escape (p974).",
-            "Signs: asymmetry at rest, no forehead creases, eyeball rolls up on attempted closure, mouth triangular on smiling (p974-p975).",
-            "Crocodile tear syndrome: injury proximal to the geniculate ganglion misdirects fibres to the lacrimal gland; treated by dividing the greater petrosal nerve (p975-p976).",
+            "Signs: asymmetry at rest, no forehead creases, eyeball rolls up on attempted closure, mouth triangular on smiling (p974-975).",
+            "Crocodile tear syndrome: injury proximal to the geniculate ganglion misdirects fibres to the lacrimal gland; treated by dividing the greater petrosal nerve (p975-976).",
             "Melkersson-Rosenthal syndrome: persistent lip swelling, facial paralysis and fissured tongue (p975).",
         ],
         "Ask the patient to raise the eyebrows first: a wrinkling forehead with a drooping mouth points to the brain, not the nerve.",
@@ -156,7 +156,7 @@ Lesions vary by the point of injury:
 - With **fracture of the skull base** the auditory and petrosal nerves are usually involved.
 
 The source states that the most common cause of facial palsy is injury at or after the nerve's exit from the stylomastoid foramen (Bell's palsy)."""),
-            ("Clinical Features", """(`OMS Reference` [p974-p975])
+            ("Clinical Features", """(`OMS Reference` [p974-975])
 
 - Face asymmetrical even at rest, more in the old than the young.
 - Affected side of face and forehead stays motionless on voluntary or emotional movement.
@@ -169,7 +169,7 @@ The source states that the most common cause of facial palsy is injury at or aft
 - On smiling, the mouth angle rises on the normal side and the mouth takes a **triangular** form.
 - On mastication food collects in the cheek (buccinator paralysis) and dribbles from the lips.
 - On protrusion the tongue is thrust towards the paralysed side (as printed; tongue movement is supplied by the hypoglossal nerve, so check this with your teacher, extra note)."""),
-            ("Histrionic Spasm and Syndromes", """(`OMS Reference` [p975-p976])
+            ("Histrionic Spasm and Syndromes", """(`OMS Reference` [p975-976])
 
 **Histrionic spasm:** facial nerve dysfunction with almost constant uncontrollable twitching of some or all facial muscles, sometimes severe enough to embarrass the patient and disturb sleep. Tonic contraction of orbicularis oculi alone may give constant blinking.
 
@@ -200,7 +200,7 @@ The source states that the most common cause of facial palsy is injury at or aft
         "Etiology of Facial Paralysis, Iatrogenic Injury and Local Anesthetic Palsy",
         "12 min read",
         [
-            "Three etiological groups: intracranial, intratemporal and extracranial (OMS Reference, p976).",
+            "Three etiological groups: intracranial, intratemporal and extracranial (OMS p976).",
             "Injuries in TMJ surgery are reported from 1% to 55%, mostly temporary and resolving within 6 months (p976).",
             "Permanent motor deficit from surgery is much less than 1%, excluding intentional sacrifice (p976).",
             "Pterygomandibular block too far backwards deposits solution in the parotid and paralyses the facial nerve for the duration of anesthesia (p976).",
@@ -213,7 +213,7 @@ The source states that the most common cause of facial palsy is injury at or aft
             ["Why does palsy follow a block?", "Which syndrome is congenital nuclear aplasia?", "Which viral causes are listed?"],
         ),
         [
-            ("Etiological Classification", """(`OMS Reference` [p976-p977])
+            ("Etiological Classification", """(`OMS Reference` [p976-977])
 
 | Intracranial (central) | Intratemporal | Extracranial |
 |---|---|---|

@@ -25,7 +25,7 @@ CHAPTERS = [
         "Benign Jaw Tumors: Definitions and Classifications (Odontogenic and Nonodontogenic)",
         "12 min read",
         [
-            "Tumor or neoplasm is an abnormal new, uncoordinated growth from excessive, autonomous, purposeless proliferation of cells that continues even after the stimulus stops (OMS Reference, p692).",
+            "Tumor or neoplasm is an abnormal new, uncoordinated growth from excessive, autonomous, purposeless proliferation of cells that continues even after the stimulus stops (OMS p692).",
             "A benign tumor grows slowly, is usually encapsulated, enlarges by peripheral expansion, pushes structures away and does not metastasize, but may be locally aggressive (p692).",
             "Benign jaw tumors are odontogenic or nonodontogenic (p692).",
             "Odontogenic origins: ectodermal (dental lamina rests of Serres, enamel organ or reduced enamel epithelium, HERS) and mesenchymal (dental papilla, dental sac) (p692).",
@@ -131,7 +131,7 @@ Odontogenic tumors are not all neoplasms in the strict sense; some are hamartoma
 1. Odontogenic myxoma
 2. Odontogenic fibroma
 3. Cementoma: (a) periapical cemental dysplasia (PCD); (b) benign cementoblastoma; (c) cementifying fibroma; (d) familial multiple (gigantiform) cementoma (florid osseous dysplasia, FOD)"""),
-            ("Nonodontogenic Tumors (Tables 38.4 and 38.5)", """(`OMS Reference` [p693-p694])
+            ("Nonodontogenic Tumors (Tables 38.4 and 38.5)", """(`OMS Reference` [p693-694])
 
 Nonodontogenic tumors of the jaw include a wide spectrum of lesions from different tissues.
 
@@ -182,7 +182,7 @@ Nonodontogenic tumors of the jaw include a wide spectrum of lesions from differe
         "Clinical Evaluation of a Jaw Lesion: History, Examination, Imaging and Biopsy",
         "12 min read",
         [
-            "Duration: prolonged may be congenital; long duration without pain suggests benign; short duration with rapid growth suggests malignancy (OMS Reference, p694).",
+            "Duration: prolonged may be congenital; long duration without pain suggests benign; short duration with rapid growth suggests malignancy (OMS p694).",
             "Inspection and palpation are the main methods; percussion is only for the dentition and auscultation for suspected vascular lesions; large lesions are palpated bimanually (p695).",
             "A pulsatile lesion indicates a large vascular component: feel the thrill, listen for the bruit (p695).",
             "Aspirate any fluid-containing or intraosseous lesion before surgery with an 18-G needle and 5/10 cc syringe at the most fluctuant point (p696).",
@@ -195,7 +195,7 @@ Nonodontogenic tumors of the jaw include a wide spectrum of lesions from differe
             ["What does a bloody aspirate suggest?", "When is excisional biopsy used?", "Why is exfoliative cytology limited?", "Which fixative is used?"],
         ),
         [
-            ("History of the Lesion", """(`OMS Reference` [p694-p695])
+            ("History of the Lesion", """(`OMS Reference` [p694-695])
 
 **Duration**
 
@@ -242,7 +242,7 @@ Plain radiographs, CT and CT three-dimensional reconstruction show the **site, s
 - **MRI:** soft tissue extension and lymphadenopathy.
 - **Angiography:** vascular tumors.
 - **Confirmatory diagnosis:** histopathology following biopsy."""),
-            ("Biopsy Techniques", """(`OMS Reference` [p695-p696])
+            ("Biopsy Techniques", """(`OMS Reference` [p695-696])
 
 Biopsy: tissue obtained from a living person and sent for histopathological examination. The technique depends on the nature, access, extent and tissue of the lesion: **exfoliative cytology, aspiration biopsy, incisional biopsy, excisional biopsy**. Intraoperative **frozen section** can show the extent of surgery needed. It may be done under LA, sedation or GA.
 
@@ -303,7 +303,7 @@ For larger lesions a small wedge representing the entire lesion is taken.
         "Principles of Surgical Management of Jaw Tumors, Resection Terminology and Enucleation",
         "11 min read",
         [
-            "Goals: complete eradication, preservation of normal tissue, excision with least morbidity, restoration of tissue, form and function, and long-term follow-up (OMS Reference, p696-p697).",
+            "Goals: complete eradication, preservation of normal tissue, excision with least morbidity, restoration of tissue, form and function, and long-term follow-up (OMS p696-697).",
             "Gold, Upton and Marx 1991 terms: enucleation, curettage, marsupialization, recontouring, resection without continuity defect, resection with continuity defect, disarticulation (p697).",
             "Partial, total and composite resection; disarticulation when the condylar head is removed (p697).",
             "Factors: location, aggressiveness, size and confinement, vital structures, maxilla or mandible, reconstruction method (p697).",
@@ -316,7 +316,7 @@ For larger lesions a small wedge representing the entire lesion is taken.
             ["What is disarticulation?", "What is composite resection?", "Which maxillary tumors have poorer prognosis and why?"],
         ),
         [
-            ("Goals and Planning", """(`OMS Reference` [p696-p697])
+            ("Goals and Planning", """(`OMS Reference` [p696-697])
 
 **Goals of treatment:** (1) complete eradication of the lesion; (2) preservation of normal tissue as permissible; (3) excision with least morbidity; (4) restoration of tissue loss, form and function; (5) long-term follow-up for recurrence.
 
@@ -334,7 +334,7 @@ All excisions of jaw bone lesions can be described as: **enucleation, curettage,
 | **Disarticulation** | Condylar head included in the resection: hemimandibulectomy with disarticulation (if the head is retained for rehabilitation: without disarticulation) |
 | **Total resection** | Removal of the involved bone: maxillectomy or mandibulectomy |
 | **Composite resection** | For malignant tumors: wider margins, with neck and lymph node dissection; radiotherapy or chemotherapy alone or added according to tumor type |"""),
-            ("Factors to be Evaluated before Surgery", """(`OMS Reference` [p697-p698])
+            ("Factors to be Evaluated before Surgery", """(`OMS Reference` [p697-698])
 
 1. **Anatomical location:** access affects prognosis. Small benign lesions in inaccessible areas (infratemporal region, pterygomaxillary fissure) are harder to treat. Aggressive anterior mandibular tumors are more accessible with better prognosis. Intraosseous tumors are more difficult than extraosseous ones.
 2. **Aggressiveness:** locally invasive tumors need wider resection to prevent recurrence.
@@ -382,9 +382,9 @@ The surgical procedure of enucleation is described with the cysts (Chapter 37)."
         "Marginal (En Bloc) Resection and Peripheral Osteotomy: Intraoral and Extraoral",
         "11 min read",
         [
-            "Indicated for benign lesions prone to recur, incompletely encapsulated or growing beyond the apparent capsule, and for recurrence after enucleation (OMS Reference, p698).",
+            "Indicated for benign lesions prone to recur, incompletely encapsulated or growing beyond the apparent capsule, and for recurrence after enucleation (OMS p698).",
             "Jaw continuity is retained, so deformity and secondary cosmetic and prosthetic surgery are avoided (p698).",
-            "Intraoral: extract one tooth on each side, cut vertically through the sockets buccal to lingual, join with a horizontal cut through normal bone (p698-p699).",
+            "Intraoral: extract one tooth on each side, cut vertically through the sockets buccal to lingual, join with a horizontal cut through normal bone (p698-699).",
             "Extraoral peripheral osteotomy relies on the fact that the inferior border, posterior ramus border and condyle are generally spared (p699).",
             "If the lesion is perforated, sacrifice the overlying mucosa with the tumor (p698).",
         ],
@@ -406,7 +406,7 @@ Enucleation of a locally aggressive lesion is **not safe** and makes recurrence 
 **Lesions treated by this method:** ameloblastoma, calcifying epithelial odontogenic tumor (CEOT), myxoma, ameloblastic odontoma, squamous odontogenic tumor, benign chondroblastoma, hemangioma.
 
 **Advantage:** complete excision while the **continuity of the jaw is retained**, avoiding deformity, disfigurement and the need for secondary cosmetic surgery and prosthetic rehabilitation."""),
-            ("Intraoral Marginal Resection: Procedure", """(`OMS Reference` [p698-p699])
+            ("Intraoral Marginal Resection: Procedure", """(`OMS Reference` [p698-699])
 
 1. **Circumgingival incision**, with releasing incisions into the buccal mucosa on either side of the lesion, leaving at least one or two adjacent teeth on either side.
 2. Reflect the **full thickness mucoperiosteal flap**; take care not to perforate the lesion. If perforated, **sacrifice the overlying mucosa** with the tumor.
@@ -461,10 +461,10 @@ Complete resection involving the horizontal and ascending rami, or disarticulati
         "Segmental Resection of the Mandible: Intraoral and Extraoral Approach, Disarticulation and Midline Resection",
         "13 min read",
         [
-            "Indications: infiltrative or recurrence-prone lesions, lesions near borders, sinus or nasal cavity, malignancy, recurrent odontogenic tumors, maxillary ameloblastoma, risk of pathologic fracture (OMS Reference, p699).",
+            "Indications: infiltrative or recurrence-prone lesions, lesions near borders, sinus or nasal cavity, malignancy, recurrent odontogenic tumors, maxillary ameloblastoma, risk of pathologic fracture (OMS p699).",
             "Posterior to the mental foramen, ligate the inferior alveolar bundle above the lingula before resection (p700).",
             "Intraoral disadvantages: contamination, no dependent drainage, difficult posterior access, maxillary artery risk, 30% infection and graft loss with immediate grafting (p700).",
-            "Disarticulation: combined postramal (Hinds) and submandibular (Risdon) incision at least 2 cm below the borders; reconstruction plate with condylar prosthesis (p700-p701).",
+            "Disarticulation: combined postramal (Hinds) and submandibular (Risdon) incision at least 2 cm below the borders; reconstruction plate with condylar prosthesis (p700-701).",
             "Anterior resection: suture genioglossus forward to the soft tissues or plate to stop the tongue falling back (p700, p702).",
         ],
         "Whenever the front of the mandible comes out, secure the genioglossus before you detach it: a tongue that falls back is an airway emergency, not a cosmetic problem.",
@@ -475,7 +475,7 @@ Complete resection involving the horizontal and ascending rami, or disarticulati
             ["Which incisions are combined for disarticulation?", "How is airway obstruction prevented?", "Why stabilize segments before removing the specimen?"],
         ),
         [
-            ("Indications and Preoperative Assessment", """(`OMS Reference` [p699-p700])
+            ("Indications and Preoperative Assessment", """(`OMS Reference` [p699-700])
 
 - Lesions that are **infiltrative** or tend to **recur**.
 - Lesions extending close to the inferior or posterior border of the mandible, the maxillary sinus or nasal cavity.
@@ -510,7 +510,7 @@ The patient must be informed and prepared psychologically for the facial and fun
 10. Primary closure; **intermaxillary fixation or reconstruction plate** to preserve alignment.
 
 **Extraoral approach** may be needed for difficult access; the procedure is as for marginal resection."""),
-            ("Segmental Resection Including the Condyle (Disarticulation)", """(`OMS Reference` [p700-p701])
+            ("Segmental Resection Including the Condyle (Disarticulation)", """(`OMS Reference` [p700-701])
 
 1. Combined **postramal (Hinds)** and **submandibular (Risdon)** incision at least **2 cm** below and parallel to the inferior and posterior borders.
 2. Through skin, subcutaneous tissue and platysma; dissect deep to platysma along the investing fascia to the inferior border.
@@ -520,7 +520,7 @@ The patient must be informed and prepared psychologically for the facial and fun
 6. Detach **temporalis** from the coronoid and **lateral pterygoid** from the condylar head; protect the maxillary artery.
 7. Irrigate; smooth the proximal segment to prevent intraoral perforation.
 8. **Reconstruction plate with condylar prosthesis** fixed to the stump with screws; close in layers after hemostasis."""),
-            ("Segmental Resection Involving the Mandibular Midline", """(`OMS Reference` [p701-p702])
+            ("Segmental Resection Involving the Mandibular Midline", """(`OMS Reference` [p701-702])
 
 1. Incision at least **2 cm** below the inferior border: skin, subcutaneous tissue, undermine at platysma, cut it sharply, through the investing layer of deep cervical fascia to the periosteum.
 2. Detach **digastric and mylohyoid** subperiosteally on both sides.
@@ -556,10 +556,10 @@ The patient must be informed and prepared psychologically for the facial and fun
         "Maxillectomy for Jaw Tumors: Weber-Fergusson Access, Bone Cuts, Obturator and Modifications",
         "11 min read",
         [
-            "Access is by the classic Weber-Fergusson incision with temporary tarsorrhaphy; tattoo the vermilion with methylene blue for accurate closure (OMS Reference, p702).",
+            "Access is by the classic Weber-Fergusson incision with temporary tarsorrhaphy; tattoo the vermilion with methylene blue for accurate closure (OMS p702).",
             "Bone cuts: palate near the midline, frontal process, below the infraorbital rim into the zygoma, and pterygoid plate separation with a pterygoid chisel (p703).",
             "Split thickness skin graft over the defect, impression compound and a prefabricated surgical obturator wired to the teeth (p703).",
-            "Orbital floor is removed if the tumor reaches the sinus roof; exenteration if orbit or ethmoid is invaded; premaxilla spared for posterior tumors (p703-p704).",
+            "Orbital floor is removed if the tumor reaches the sinus roof; exenteration if orbit or ethmoid is invaded; premaxilla spared for posterior tumors (p703-704).",
             "Obturator removed after 15 days; antibiotics 5 to 7 days; long-term follow-up (p704).",
         ],
         "Retain the palatal mucosa wherever oncology allows: turning it over the medial bone cut gives a lined, comfortable margin for the obturator to sit on.",
@@ -577,7 +577,7 @@ The patient must be informed and prepared psychologically for the facial and fun
 - Typical incision splits the **midline of the upper lip**; better cosmesis by incising along the **philtral ridges** and offsetting at the vermilion border.
 - Turns laterally at the base of the columella, around the alar base and along the side of the nose to within **2 mm of the medial canthus**.
 - Intraorally: down through the gingival margin, joined to a horizontal incision at the depth of the labiobuccal vestibule back to the tuberosity; then medially across the posterior edge of the hard palate; turns **90 degrees** anteriorly several millimetres to the proximal side of the midline, if possible to cross the gingival margin once again."""),
-            ("Flap, Bone Cuts and Removal", """(`OMS Reference` [p702-p703])
+            ("Flap, Bone Cuts and Removal", """(`OMS Reference` [p702-703])
 
 1. Carry the incision to bone, except beneath the lower eyelid where **orbicularis oculi is preserved**.
 2. Reflect the cheek flap back to the tuberosity.
@@ -596,7 +596,7 @@ The patient must be informed and prepared psychologically for the facial and fun
 - Suture a **split thickness skin graft** to the wound margins to cover the defect; hold it with a softened **impression compound** ball.
 - Place the **prefabricated surgical obturator** to seal the defect and support packing; fix it to remaining teeth by interdental wiring.
 - Turn back the cheek flap and close in layers."""),
-            ("Modifications", """(`OMS Reference` [p703-p704])
+            ("Modifications", """(`OMS Reference` [p703-704])
 
 | Extent of tumor | Modification |
 |---|---|
@@ -632,11 +632,11 @@ The patient must be informed and prepared psychologically for the facial and fun
         "Reconstruction after Jaw Resection: Need, Timing, Immediate and Delayed",
         "8 min read",
         [
-            "Hemimandibulectomy causes deviation, altered movements and facial asymmetry (OMS Reference, p704).",
+            "Hemimandibulectomy causes deviation, altered movements and facial asymmetry (OMS p704).",
             "Need: movement and equilibrium, occlusal plane and floor of mouth and tongue position, mastication, esthetics and speech, social acceptance (p704).",
             "Immediate reconstruction: single stage, early function, minimal esthetic compromise; risk of recurrence in the graft and loss from infection (p704, p706).",
             "Third route for immediate work: extract involved teeth first, wait 6 to 8 weeks, then operate entirely extraorally (p706).",
-            "Delayed reconstruction: hold the fragments with IMF or a reconstruction plate; usually wait 6 months for recurrence (p706-p707).",
+            "Delayed reconstruction: hold the fragments with IMF or a reconstruction plate; usually wait 6 months for recurrence (p706-707).",
         ],
         "The enemy of delayed reconstruction is scar and muscle pull: a plate or IMF placed at the first operation decides how easy the second one will be.",
         (
@@ -654,7 +654,7 @@ After resection with continuity defect there is facial disfigurement; after hemi
 - Restore near normal feeding and mastication.
 - Acceptable esthetics and function; establish speech.
 - More favorable social acceptance."""),
-            ("Immediate Reconstruction", """(`OMS Reference` [p704-p706])
+            ("Immediate Reconstruction", """(`OMS Reference` [p704-706])
 
 | Advantages | Disadvantages |
 |---|---|
@@ -667,7 +667,7 @@ After resection with continuity defect there is facial disfigurement; after hemi
 1. Surgical excision and grafting both by the **intraoral** approach.
 2. Excision using **intraoral and extraoral** approaches: first obtain a watertight oral closure, then graft through the extraoral approach.
 3. **Extract involved teeth first**, wait **6 to 8 weeks** for oral healing, then do the complete procedure by an **extraoral** approach to avoid oral communication of the graft."""),
-            ("Delayed (Second Stage) Reconstruction", """(`OMS Reference` [p706-p707])
+            ("Delayed (Second Stage) Reconstruction", """(`OMS Reference` [p706-707])
 
 - Keep the residual mandibular fragments in their normal relationship with **intermaxillary fixation** or a **reconstruction plate**.
 - This avoids **cicatricial and muscular deformation** and displacement of the segments, and aids secondary reconstruction.

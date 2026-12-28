@@ -23,7 +23,7 @@ CHAPTERS = [
         "Advances in TMJ Surgery: Arthroscopy, One Point Arthroscopy and Buccal Pad of Fat",
         "8 min read",
         [
-            "TMJ arthroscopy and arthrocentesis are minimally invasive with low complication rates (OMS Reference, p1097).",
+            "TMJ arthroscopy and arthrocentesis are minimally invasive with low complication rates (OMS p1097).",
             "Standard arthroscopy uses two portals: arthroscope and blunt probe for lysis and lavage (p1097).",
             "One point system: disposable 1.2 mm fiberoptic scope, no larger than an 18 gauge needle (p1097).",
             "Buccal pad of fat fills the dead space after gap arthroplasty, through the same preauricular approach (p1097).",
@@ -82,11 +82,11 @@ CHAPTERS = [
         "Trauma Advances I: IMF Screws, Rapid IMF, Resorbable Plates and SonicWeld",
         "13 min read",
         [
-            "IMF screws have a hole below the head for wire; risk is root injury (OMS Reference, p1098).",
+            "IMF screws have a hole below the head for wire; risk is root injury (OMS p1098).",
             "Rapid IMF is a flexible plastic band around the tooth with elastic chain; holds up to 3 weeks (p1098).",
             "Resorbable plates are polylactic and polyglycolic acid; PLLA strongest, PLDA weaker and rapidly degrading (p1098).",
             "Complete resorption may take 12-24 months (p1098).",
-            "SonicWeld drives a resorbable pin with ultrasound; strength lasts about 10 weeks (p1099-p1100).",
+            "SonicWeld drives a resorbable pin with ultrasound; strength lasts about 10 weeks (p1099-1100).",
         ],
         "Resorbable fixation saves a second operation but is bulkier and weaker: not for heavily loaded sites.",
         (
@@ -126,7 +126,7 @@ CHAPTERS = [
 - Possible need for removal.
 
 Resorbable plates give initial strength for direct bone healing and then disappear."""),
-            ("Polymers, Degradation and Problems", """(`OMS Reference` [p1098-p1099])
+            ("Polymers, Degradation and Problems", """(`OMS Reference` [p1098-1099])
 
 | Polymer | Property |
 |---|---|
@@ -140,7 +140,7 @@ Resorbable plates give initial strength for direct bone healing and then disappe
 - Complete resorption **12-24 months**, by composition.
 - **Problems:** less strength, screws need tapping, water bath heating to adapt, bulkier, costlier than titanium.
 - **Self-reinforced** plates (BioSorb FXs): fibres of the same material in the matrix; bend at room temperature."""),
-            ("SonicWeld Rx", """(`OMS Reference` [p1099-p1100])
+            ("SonicWeld Rx", """(`OMS Reference` [p1099-1100])
 
 1. A resorbable **SonicPin** is put into a predrilled hole.
 2. The SonicWelder vibrates ultrasonically while driving the pin.
@@ -177,7 +177,7 @@ Resorbable plates give initial strength for direct bone healing and then disappe
         "Trauma Advances II: Self-drilling Screws, Locking, 3D and Condylar Plates, Porous Polyethylene",
         "14 min read",
         [
-            "Self-drilling screws match self-tapping screws in thin bone and give threefold retention in cancellous bone (OMS Reference, p1100).",
+            "Self-drilling screws match self-tapping screws in thin bone and give threefold retention in cancellous bone (OMS p1100).",
             "Locking plates: a double threaded screw locks to bone and plate, a mini internal fixator (p1100).",
             "TriLock allows locking within plus or minus 15 degrees, adjustable three times (p1100).",
             "Farmand developed the 3D plate in 1992: two miniplates joined by crossbars (p1101).",
@@ -196,7 +196,7 @@ Resorbable plates give initial strength for direct bone healing and then disappe
 - AO center tests (1-3 mm cortical bone and cancellous block): pull out strength equal to self-tapping screws in thin bone; **three times** the retention in cancellous bone (compresses rather than cuts).
 - Much superior for fixing into cancellous grafts.
 - May be hard to apply in dense bone such as the mandible."""),
-            ("Locking Plate and Screw System", """(`OMS Reference` [p1100-p1101])
+            ("Locking Plate and Screw System", """(`OMS Reference` [p1100-1101])
 
 - **Double threaded** screw: one thread engages bone, the other the threaded plate hole: a **mini internal fixator**.
 
@@ -219,7 +219,7 @@ Resorbable plates give initial strength for direct bone healing and then disappe
 - Stability depends on the **shape**, not the thickness; monocortical screws form a cuboid giving three dimensional stability.
 - Intraoral insertion, low complication rates, small and easy to adjust.
 - A mini locking 3D system was developed with the AO/ASIF Institute to overcome loosening and exact adaptation."""),
-            ("Condylar Plates: Trapezoidal and Delta", """(`OMS Reference` [p1101-p1102])
+            ("Condylar Plates: Trapezoidal and Delta", """(`OMS Reference` [p1101-1102])
 
 **Trapezoidal condylar plate (TCP)**
 
@@ -235,7 +235,7 @@ Resorbable plates give initial strength for direct bone healing and then disappe
 - Top arm with two holes (lower one gliding) and two gliding holes at the base corners.
 - Suits even high condylar neck fractures; can be placed endoscopically through the mouth.
 - **TriLock delta condyle trauma plate:** pure titanium **1.3 mm**, **2.0 mm** monocortical locking screws."""),
-            ("Porous Polyethylene Implants", """(`OMS Reference` [p1102-p1103])
+            ("Porous Polyethylene Implants", """(`OMS Reference` [p1102-1103])
 
 - Linear high density polyethylene, sintered; inert, nonabsorbable (MEDPOR, Porex, Biopore, SynPOR).
 - Uses: facial augmentation, contour deformities, **orbital floor repair and enophthalmos**.
@@ -269,7 +269,7 @@ Resorbable plates give initial strength for direct bone healing and then disappe
         "Advances in Topical Hemostatic Agents and Tissue Sealants",
         "13 min read",
         [
-            "Ostene is a water soluble alkylene oxide copolymer replacing bone wax; dissolves within 48 hours (OMS Reference, p1104).",
+            "Ostene is a water soluble alkylene oxide copolymer replacing bone wax; dissolves within 48 hours (OMS p1104).",
             "Gelitacel oxidized cellulose is absorbed in 96 hours (p1104).",
             "Chitosan is a positively charged deacetylated chitin that works independently of clotting factors (p1104).",
             "Floseal is bovine thrombin with cross linked gelatin granules; needs only functional fibrinogen (p1105).",
@@ -282,7 +282,7 @@ Resorbable plates give initial strength for direct bone healing and then disappe
             ["How does QuikClot act?", "What does Floseal need to work?", "Why is Ostene preferred to bone wax?"],
         ),
         [
-            ("Principle", """(`OMS Reference` [p1103-p1104])
+            ("Principle", """(`OMS Reference` [p1103-1104])
 
 > **Hemostatic agents:** "Hemostatic agents provide control of bleeding by enhancing or accelerating the natural clotting process."
 
@@ -295,7 +295,7 @@ Resorbable plates give initial strength for direct bone healing and then disappe
 | **Ostene** | Wax-like, water soluble alkylene oxide copolymers | Replaces bone wax (which persists, inhibits healing, raises inflammation and infection); dissolves within **48 hours**; lowers bacterial adhesion; possible drug carrier |
 | **ActCel** | Chemically treated cellulose gauze | Hypoallergenic; no additives, thrombin or collagen; expands **3-4 times**; gel dissolves into glucose and saline over **1-2 weeks**; speeds fibrin cross linking, raises viscosity; removed with water |
 | **Gelitacel** | Oxidized resorbable cellulose from cotton | Absorbed in **96 hours**; approved for dental use in Europe; can be cut and sutured; does not stick to gloves or instruments; keeps gauze form |"""),
-            ("Chitosan, HemoStase, QuikClot", """(`OMS Reference` [p1104-p1105])
+            ("Chitosan, HemoStase, QuikClot", """(`OMS Reference` [p1104-1105])
 
 **Chitosan**
 
@@ -369,7 +369,7 @@ Resorbable plates give initial strength for direct bone healing and then disappe
         "Atraumatic Extraction: Luxators, Periotomes, Piezotome, Easy X-TRAC and Physics Forceps",
         "13 min read",
         [
-            "Aim: extract with minimal trauma and maximum preservation of bone for immediate implants (OMS Reference, p1105).",
+            "Aim: extract with minimal trauma and maximum preservation of bone for immediate implants (OMS p1105).",
             "Manual periotome: advance 2-3 mm at a time, proximally, never buccally (p1106).",
             "Powered periotome: solenoid driven blade, 10 power settings, 2-4 mm increments (p1106).",
             "Easy X-TRAC: corkscrew style screw and lever; each screw used at most three times (p1107).",
@@ -387,7 +387,7 @@ Resorbable plates give initial strength for direct bone healing and then disappe
 - To place implants in immediate sockets, exodontia must be fast, predictable and atraumatic.
 - Remove the tooth with minimal alveolar trauma and maximum bone and soft tissue preservation.
 - All techniques use efficient **class I lever** principles and the biomechanics of releasing the tooth."""),
-            ("Luxators and Manual Periotome", """(`OMS Reference` [p1105-p1106])
+            ("Luxators and Manual Periotome", """(`OMS Reference` [p1105-1106])
 
 **Luxators**
 
@@ -401,7 +401,7 @@ Resorbable plates give initial strength for direct bone healing and then disappe
 - Placed **proximally, not buccally** (buccal bone is thinnest and weakest).
 - Best for single rooted teeth; multirooted teeth are sectioned and roots removed separately.
 - Forceps then lift the luxated tooth gently."""),
-            ("Powered Periotome and Piezotome", """(`OMS Reference` [p1106-p1107])
+            ("Powered Periotome and Piezotome", """(`OMS Reference` [p1106-1107])
 
 **Powered periotome (Powertome 100S)**
 
@@ -418,7 +418,7 @@ Resorbable plates give initial strength for direct bone healing and then disappe
 - An endodontic post-like screw is driven into a single rooted tooth; a special lever pulls it out (corkscrew mechanism).
 
 **Limitations:** not for badly mutilated teeth or teeth with posts; expensive; each screw at most **three times**."""),
-            ("Physics Forceps", """(`OMS Reference` [p1107-p1108])
+            ("Physics Forceps", """(`OMS Reference` [p1107-1108])
 
 - Golden-Misch design on a **first class lever**.
 - One handle carries a **bumper** (fulcrum) on the facial side over the mucogingival junction; the beak goes lingually or palatally.
@@ -452,9 +452,9 @@ Resorbable plates give initial strength for direct bone healing and then disappe
         "Ultrasonic and Plasma Tissue Dissection; Hydrogen Peroxide Gas Plasma Sterilization",
         "10 min read",
         [
-            "Harmonic scalpel blade vibrates at 25-55 kHz over 100 micrometres (OMS Reference, p1108).",
+            "Harmonic scalpel blade vibrates at 25-55 kHz over 100 micrometres (OMS p1108).",
             "Plasma dissection works in bipolar mode at 40-70 degrees C (p1108).",
-            "Plasma sterilizer: hydrogen peroxide radicals at 37-44 degrees C, cycle 55-75 minutes (p1108-p1109).",
+            "Plasma sterilizer: hydrogen peroxide radicals at 37-44 degrees C, cycle 55-75 minutes (p1108-1109).",
             "By-products are oxygen and water vapour; no aeration is needed, unlike ethylene oxide (p1109).",
             "Not suitable for cotton, linen or paper (p1109).",
         ],
@@ -476,7 +476,7 @@ Resorbable plates give initial strength for direct bone healing and then disappe
 - Field between the two beaks; **bipolar**, so no current through the body.
 - No return current: no burns or pacemaker problems.
 - **40-70 degrees C**: cuts and coagulates without collateral damage; bloodless field."""),
-            ("Hydrogen Peroxide Gas Plasma Sterilizer", """(`OMS Reference` [p1108-p1109])
+            ("Hydrogen Peroxide Gas Plasma Sterilizer", """(`OMS Reference` [p1108-1109])
 
 - **Sterrad:** gas plasma in a closed chamber under deep vacuum.
 - High radiofrequency energy excites gas molecules into charged particles, many **free radicals** (atoms with unpaired electrons).

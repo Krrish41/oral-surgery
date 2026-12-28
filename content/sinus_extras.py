@@ -62,7 +62,7 @@ def _add(tid, svg, cards, preset_title, types):
 
 
 def _svg_anatomy():
-    body = _title("Coronal section through nose and antrum (OMS Reference p825-p826)")
+    body = _title("Coronal section through nose and antrum (OMS p825-826)")
     body += _p("M70 70 Q140 45 250 60 L270 100 L70 100 Z", _SLT[0])
     body += _p("M430 70 Q500 45 570 60 L570 100 L430 100 Z", _SLT[0])
     body += _p("M270 55 L370 55 L400 250 L240 250 Z", "#ffffff")
@@ -89,7 +89,7 @@ def _svg_anatomy():
 
 
 def _svg_roots():
-    body = _title("Closeness of roots to the sinus floor (OMS Reference p826)")
+    body = _title("Closeness of roots to the sinus floor (OMS p826)")
     body += _p("M40 40 L600 40 L600 90 Q500 150 420 120 Q340 160 250 135 Q160 110 40 90 Z", _AIR, width=2)
     body += _lab(320, 70, "maxillary sinus", "middle", "#0f172a", 10, True)
     teeth = [("canine", "6"), ("1st premolar", "5"), ("2nd premolar", "4"), ("1st molar", "2"), ("2nd molar", "1"), ("3rd molar", "3")]
@@ -117,7 +117,7 @@ def _antrum(x, y, level=None, tilt=0):
 
 
 def _svg_om():
-    body = _title("Occipitomental view: fluid level (OMS Reference p830)")
+    body = _title("Occipitomental view: fluid level (OMS p830)")
     body += _antrum(40, 60)
     body += _antrum(200, 60, 108)
     body += _lab(95, 185, "normal: radiolucent", "middle", bold=True)
@@ -131,7 +131,7 @@ def _svg_om():
 
 
 def _svg_spread():
-    body = _title("Periapical abscess to antrum (OMS Reference p831-p832)")
+    body = _title("Periapical abscess to antrum (OMS p831-832)")
     body += _p("M150 40 L470 40 L470 130 Q310 170 150 130 Z", _AIR, width=2)
     body += _p("M150 130 Q310 170 470 130 L470 215 L150 215 Z", _BONE)
     body += _tooth(276, 170, 68, 50)
@@ -147,7 +147,7 @@ def _svg_spread():
 
 
 def _svg_trocar():
-    body = _title("Surgical drainage through the inferior meatus (OMS Reference p834)")
+    body = _title("Surgical drainage through the inferior meatus (OMS p834)")
     body += _p("M330 50 L560 60 Q575 160 520 215 Q420 235 345 200 Z", _AIR, width=2)
     body += _p("M350 185 Q430 175 535 188 Q500 224 420 222 Q370 215 350 185 Z", _PUS, "#92400e")
     body += _p("M330 50 L345 200", width=4)
@@ -165,7 +165,7 @@ def _svg_trocar():
 
 
 def _svg_definition():
-    body = _title("Communication versus fistula (OMS Reference p834)")
+    body = _title("Communication versus fistula (OMS p834)")
     for dx, label, sub, lined in ((0, "oroantral communication", "fresh opening, not lined", False),
                                   (320, "oroantral fistula", "epithelialized tract", True)):
         body += _p(f"M{40 + dx} 40 L{280 + dx} 40 L{280 + dx} 100 L{40 + dx} 100 Z", _AIR, width=2)
@@ -182,7 +182,7 @@ def _svg_definition():
 
 
 def _svg_es_ps():
-    body = _title("Signs: 5 Es when fresh, 5 Ps when established (OMS Reference p835-p836)")
+    body = _title("Signs: 5 Es when fresh, 5 Ps when established (OMS p835-836)")
     es = ["Escape of fluids to nose", "Epistaxis (one side)", "Escape of air", "Enhanced column of air (voice)", "Excruciating pain"]
     ps = ["Pain now negligible", "Persistent foul discharge", "Postnasal drip", "Possible systemic toxaemia", "Popping out of antral polyp"]
     body += _b(30, 34, 280, 28, ["FRESH: 5 Es"], _RED, 11) + _b(330, 34, 280, 28, ["ESTABLISHED: 5 Ps"], _BLU, 11)
@@ -193,7 +193,7 @@ def _svg_es_ps():
 
 
 def _svg_fistula_flap():
-    body = _title("Buccal advancement flap (OMS Reference p840-p841)")
+    body = _title("Buccal advancement flap (OMS p840-841)")
     for dx in (0, 320):
         body += _p(f"M{40 + dx} 215 Q{60 + dx} 130 {160 + dx} 125 Q{260 + dx} 130 {280 + dx} 215 L{250 + dx} 225 "
                    f"Q{230 + dx} 165 {160 + dx} 160 Q{90 + dx} 165 {70 + dx} 225 Z", _GUM)
@@ -216,7 +216,7 @@ def _svg_fistula_flap():
 
 
 def _svg_palatal():
-    body = _title("Palatal rotation advancement flap, Ashley (OMS Reference p842-p843)")
+    body = _title("Palatal rotation advancement flap, Ashley (OMS p842-843)")
     body += _p("M140 290 Q140 45 320 40 Q500 45 500 290 Z", _GUM, width=2)
     for x, y in ((170, 120), (152, 165), (146, 210), (146, 255), (455, 120), (472, 165), (478, 255)):
         body += _p(f"M{x} {y} h18 v24 h-18 Z", "#ffffff")
@@ -235,7 +235,7 @@ def _svg_palatal():
 
 
 def _svg_caldwell():
-    body = _title("Caldwell-Luc: incision and window (OMS Reference p844)")
+    body = _title("Caldwell-Luc: incision and window (OMS p844)")
     body += _p("M120 45 Q320 30 520 45 L540 215 L100 215 Z", _BONE, width=2)
     body += '<circle cx="270" cy="75" r="8" fill="#fde68a" stroke="#b45309" stroke-width="1.5"/>'
     body += _lead(262, 73, 116, 60) + _lab(112, 60, "infraorbital foramen", "end")
@@ -282,7 +282,7 @@ def _setup():
           ("Communication", "3", "Oroantral fistula", "Oral flora enters."),
           ("Foreign body", "4", "Displaced tooth or root", "Must be retrieved.")])
     _add("sinus_ch41_acute_sinusitis",
-         _flow("Antral regimen, at least 5-7 days (OMS Reference p832-p833)", [("Rest and fluids", "bed rest, oral hygiene"), ("Antimicrobial", "erythromycin 6 hourly or amoxicillin 8 hourly, 5 days"), ("Decongestant", "ephedrine 0.5-1% or xylometazoline 0.1%"), ("Mucolytic", "benzoin steam inhalation"), ("Analgesic", "aspirin, paracetamol, ibuprofen"), ("Goal", "open ostium, ciliary drainage")]),
+         _flow("Antral regimen, at least 5-7 days (OMS p832-833)", [("Rest and fluids", "bed rest, oral hygiene"), ("Antimicrobial", "erythromycin 6 hourly or amoxicillin 8 hourly, 5 days"), ("Decongestant", "ephedrine 0.5-1% or xylometazoline 0.1%"), ("Mucolytic", "benzoin steam inhalation"), ("Analgesic", "aspirin, paracetamol, ibuprofen"), ("Goal", "open ostium, ciliary drainage")]),
          [("Most valuable view?", "Water's view"), ("Amoxicillin dose?", "250-500 mg 8 hourly, 5 days"), ("Xylometazoline strength?", "0.1%"), ("Pain worse on?", "Bending down")],
          "Drugs in acute sinusitis",
          [("Antimicrobial", "5 days", "Erythromycin or amoxicillin", "250-500 mg."),
@@ -309,7 +309,7 @@ def _setup():
           ("Established", "5 Ps", "Discharge, drip, toxaemia, polyp", "Pain is now slight."),
           ("Silent", "wide", "Free drainage", "No sinusitis symptoms.")])
     _add("sinus_ch41_oaf_management",
-         _flow("Management by time since injury (OMS Reference p838-p840)", [("Within 24 hours", "clean edges: close at once"), ("Displaced root", "surgery under GA"), ("After 24 hours", "defer about 3 weeks, antibiotics"), ("Discharge", "irrigate with warm saline"), ("Over 14 days", "chronic fistula"), ("Over 1 month", "enlarge, irrigate, then repair")]),
+         _flow("Management by time since injury (OMS p838-840)", [("Within 24 hours", "clean edges: close at once"), ("Displaced root", "surgery under GA"), ("After 24 hours", "defer about 3 weeks, antibiotics"), ("Discharge", "irrigate with warm saline"), ("Over 14 days", "chronic fistula"), ("Over 1 month", "enlarge, irrigate, then repair")]),
          [("Chronic fistula after?", "14 days"), ("Deferred closure after?", "About 3 weeks"), ("Penicillin V dose?", "250-500 mg 6 hourly"), ("Varnish pack named?", "Whitehead's")],
          "Temporary and definitive measures",
          [("Whitehead pack", "temporary", "Gauze over socket, mattress suture", "Benzoin, storax, tolu, iodoform."),
@@ -334,7 +334,7 @@ def _setup():
           ("Trauma", "support", "Haematoma, ZMC with orbital floor", "Pack through the window."),
           ("Lesions", "removal", "Cysts, benign growths, impacted teeth", "Also with fistula closure.")])
     _add("sinus_ch41_fess",
-         _flow("Anand and Panje types of FESS (OMS Reference p846)", [("Type I", "endoscopy and uncinectomy"), ("Type II", "plus bulla ethmoidectomy and frontal recess"), ("Type III", "plus maxillary antrostomy via natural ostium"), ("Type IV", "plus posterior ethmoidectomy"), ("Type V", "plus sphenoidectomy and stripping"), ("Aim", "restore mucociliary function")]),
+         _flow("Anand and Panje types of FESS (OMS p846)", [("Type I", "endoscopy and uncinectomy"), ("Type II", "plus bulla ethmoidectomy and frontal recess"), ("Type III", "plus maxillary antrostomy via natural ostium"), ("Type IV", "plus posterior ethmoidectomy"), ("Type V", "plus sphenoidectomy and stripping"), ("Aim", "restore mucociliary function")]),
          [("Aim of FESS?", "Restore mucociliary function"), ("1978 pioneers?", "Messerklinger and Wigand"), ("Type III adds?", "Antrostomy via natural ostium"), ("First step?", "Reflect middle turbinate medially")],
          "Anand and Panje types",
          [("Type I", "limited", "Uncinectomy", "Infundibular disease."),
@@ -356,7 +356,7 @@ SINUS_COMPARISONS.extend([
 SINUS_CHEAT_KEY_POINTS.append(
     "Maxillary sinus (Ch 41): 15-30 mL, ostium 3-6 mm in middle meatus; OAF 5 Es fresh and 5 Ps established; "
     "chronic fistula after 14 days; close within 24 hours or defer about 3 weeks; Rehrmann buccal flap, Ashley "
-    "palatal flap, Caldwell-Luc through canine fossa (OMS Reference, p825-p847).")
+    "palatal flap, Caldwell-Luc through canine fossa (OMS p825-847).")
 
 SINUS_CHEAT_SECTIONS["ch41"] = {
     "title": "Maxillary Sinus (Ch 41): Numbers and Names",
@@ -373,6 +373,6 @@ SINUS_CHEAT_SECTIONS["ch41"] = {
 | Delayed closure | After about **3 weeks** `[p840]` |
 | Buccal flap | Von Rehrmann **1936** `[p840]` |
 | Palatal flap | Ashley **1939** `[p843]` |
-| Caldwell-Luc | **1893** and **1897** `[p843-p844]` |
+| Caldwell-Luc | **1893** and **1897** `[p843-844]` |
 | FESS types | Anand and Panje **I-V** `[p846]` |""",
 }

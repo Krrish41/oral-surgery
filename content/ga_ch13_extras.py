@@ -8,7 +8,7 @@ from content.ga_extras import (
 
 
 def _svg_machine():
-    body = _title("Continuous flow anesthesia machine (OMS Reference p235)")
+    body = _title("Continuous flow anesthesia machine (OMS p235)")
     body += _b(20, 40, 120, 50, ["Gas supply", "pipeline and", "cylinders"], _SLT, 9)
     body += _b(170, 40, 110, 50, ["Flow meters", "one per gas"], _BLU, 9)
     body += _b(310, 40, 110, 50, ["Vaporizer", "agent specific"], _AMB, 9)
@@ -22,7 +22,7 @@ def _svg_machine():
 
 
 def _svg_circle():
-    body = _title("Closed circle system (OMS Reference p236-p237)")
+    body = _title("Closed circle system (OMS p236-237)")
     body += _b(40, 100, 130, 60, ["Fresh gas", "low flow from", "the machine"], _SLT, 9)
     body += _b(470, 100, 130, 60, ["Patient", "mask or tube"], _GRN, 10)
     body += _b(250, 36, 140, 42, ["Inspiratory limb"], _BLU, 10)
@@ -37,7 +37,7 @@ def _svg_circle():
 
 
 def _svg_blades():
-    body = _title("Curved and straight blade tip positions (OMS Reference p238-p239)")
+    body = _title("Curved and straight blade tip positions (OMS p238-239)")
     for i, (name, note) in enumerate((("Curved (MacIntosh)", "tip in front of epiglottis"), ("Straight (Magill)", "tip behind epiglottis, lifts it"))):
         x = 20 + i * 310
         body += f'<path d="M{x + 20} 100 Q{x + 120} 60 {x + 190} 130 L{x + 200} 200 L{x + 40} 200 Q{x + 90} 150 {x + 20} 100 Z" fill="#fda4af" stroke="#be123c" stroke-width="2"/>'
@@ -54,7 +54,7 @@ def _svg_blades():
 
 
 def _svg_ett():
-    body = _title("Cuffed endotracheal tube (OMS Reference p239-p241)")
+    body = _title("Cuffed endotracheal tube (OMS p239-241)")
     body += '<path d="M60 90 Q260 80 380 120 Q470 150 560 200" fill="none" stroke="#bfdbfe" stroke-width="20"/>'
     body += '<path d="M60 90 Q260 80 380 120 Q470 150 560 200" fill="none" stroke="#1e3a8a" stroke-width="2"/>'
     body += '<path d="M548 184 L590 204 L556 214 Z" fill="#bfdbfe" stroke="#1e3a8a" stroke-width="2"/>'
@@ -70,7 +70,7 @@ def _svg_ett():
 
 
 def _svg_airways():
-    body = _title("Where the airways end (OMS Reference p241-p242)")
+    body = _title("Where the airways end (OMS p241-242)")
     body += '<path d="M180 50 Q300 30 340 80 L372 116 L346 126 L352 142 Q300 150 300 150 L330 164 L320 196 L272 200 L270 270 L214 270 L218 200 Q140 150 180 50 Z" fill="#fef3c7" stroke="#b45309" stroke-width="2.5"/>'
     body += '<path d="M360 116 Q290 108 248 122 Q224 134 228 186" fill="none" stroke="#0369a1" stroke-width="7" stroke-linecap="round"/>'
     body += '<path d="M360 148 Q330 134 280 140 Q246 148 244 186" fill="none" stroke="#b91c1c" stroke-width="7" stroke-linecap="round"/>'
@@ -82,7 +82,7 @@ def _svg_airways():
 
 
 def _svg_lma():
-    body = _title("Laryngeal mask airway and Magill forceps (OMS Reference p242-p243)")
+    body = _title("Laryngeal mask airway and Magill forceps (OMS p242-243)")
     body += '<path d="M40 50 Q160 60 200 160" fill="none" stroke="#0369a1" stroke-width="14" stroke-linecap="round"/>'
     body += '<ellipse cx="216" cy="190" rx="34" ry="52" fill="#fde68a" stroke="#b45309" stroke-width="5" transform="rotate(-28 216 190)"/>'
     body += _t(216, 262, "cuff seals around laryngeal inlet", 10, "#0f172a", "middle")
@@ -95,7 +95,7 @@ def _svg_lma():
 
 
 def _svg_monitor():
-    body = _title("Monitoring under anesthesia (OMS Reference p244-p246)")
+    body = _title("Monitoring under anesthesia (OMS p244-246)")
     body += '<path d="M40 130 h40 l8 -10 l8 10 h12 l8 -60 l10 90 l8 -30 h20 l14 -18 l14 18 h30" fill="none" stroke="#15803d" stroke-width="2.5"/>'
     body += _t(140, 190, "ECG: rate, rhythm, ST segment", 10, "#0f172a", "middle", "bold")
     body += '<path d="M250 160 h30 l8 -68 h70 l8 68 h40 l8 -68 h70 l8 68 h30" fill="none" stroke="#0369a1" stroke-width="2.5"/>'
@@ -106,7 +106,7 @@ def _svg_monitor():
 
 
 def _svg_oxygen():
-    body = _title("Oxygen delivered by each device (OMS Reference p247)")
+    body = _title("Oxygen delivered by each device (OMS p247)")
     for i, (name, pct, flow, pal) in enumerate((("Nasal prongs", "24-28%", "1-2 L", _GRN), ("Poly mask", "max 35%", "3-6 L", _BLU),
                                                  ("Reservoir bag", "up to 65%", "10-15 L", _AMB), ("With valves", "up to 90%", "10-15 L", _RED))):
         x = 20 + i * 152
@@ -140,7 +140,7 @@ _add("ga_ch13_mask_laryngoscope", _svg_blades(), [
     ("Handle batteries", "Two of 1.5 volt"),
 ], "Blade", [
     ("Curved", "Indirect lift", "Tip at tongue base", "Adults mostly (p238)."),
-    ("Straight", "Direct lift", "Tip behind epiglottis", "Neonates, small children (p238-p239)."),
+    ("Straight", "Direct lift", "Tip behind epiglottis", "Neonates, small children (p238-239)."),
     ("Nasal mask", "Nose only", "Small", "Conservative dentistry (p237)."),
 ])
 _add("ga_ch13_endotracheal_tube", _svg_ett(), [
@@ -175,9 +175,9 @@ _add("ga_ch13_monitoring", _svg_monitor(), [
     ("Pulse oximeter sites", "Finger, toe, ear lobe"),
     ("ECG leads range", "3 to 12"),
 ], "Monitors", [
-    ("Cardioscope", "Electrical", "Rhythm and ST", "Warns of arrest (p244-p245)."),
+    ("Cardioscope", "Electrical", "Rhythm and ST", "Warns of arrest (p244-245)."),
     ("Pulse oximeter", "Saturation", "Heart rate too", "p245."),
-    ("Capnograph", "CO2", "Waveform", "Disconnection and misplacement (p245-p246)."),
+    ("Capnograph", "CO2", "Waveform", "Disconnection and misplacement (p245-246)."),
 ])
 _add("ga_ch13_oxygen_delivery", _svg_oxygen(), [
     ("Maximum with poly mask", "35%"),
@@ -188,7 +188,7 @@ _add("ga_ch13_oxygen_delivery", _svg_oxygen(), [
     ("Venti mask", "Fixed concentration", "Entrains air", "p247."),
     ("Reservoir mask", "High flow", "Up to 90% with valves", "p247."),
 ])
-_add("ga_ch13_iv_equipment", _flow("Setting up an infusion (OMS Reference p247-p248)", [
+_add("ga_ch13_iv_equipment", _flow("Setting up an infusion (OMS p247-248)", [
     ("1 Fluid", "dextrose 5%, saline 0.9%, Ringer lactate"), ("2 Prime", "fill set, half fill Murphy chamber"),
     ("3 Cannulate", "25 G small to 16 G large"), ("4 Advance", "1 to 2 mm, then cannula only"),
     ("5 Three way", "drugs through third port"), ("6 Rate", "15 drops per mL ordinary"),
@@ -201,7 +201,7 @@ _add("ga_ch13_iv_equipment", _flow("Setting up an infusion (OMS Reference p247-p
     ("Scalp needle", "Steel", "Flange and tube", "p247."),
     ("Colloid", "Volume", "Blood loss", "When blood unavailable (p248)."),
 ])
-_add("ga_ch13_video_laryngoscopes", _flow("Newer airway devices (OMS Reference p249)", [
+_add("ga_ch13_video_laryngoscopes", _flow("Newer airway devices (OMS p249)", [
     ("Fiberoptic", "flexible; patient may stay conscious"), ("Glide Scope", "first commercial video"),
     ("McGrath", "camera stick, light, portable"), ("Bullard", "S shaped rigid, suction channel"),
     ("C-Mac", "camera in MacIntosh blade"), ("Airtraq", "disposable optical, two channels"),
@@ -220,7 +220,7 @@ GA_COMPARISONS.append({"id": "comp_ga_blades", "title": "Curved versus Straight 
                        "table": [["Epiglottis", "Lifted indirectly", "Picked up directly"], ["Use", "Most popular", "Neonates and small children"]]})
 GA_COMPARISONS.append({"id": "comp_ga_airways", "title": "Oral versus Nasal Airway",
                        "table": [["Tolerance", "Needs depressed reflexes", "Better with reflexes"], ["Bleeding disorder", "Allowed", "Contraindicated"]]})
-GA_CHEAT_KEY_POINTS.append("Equipment: hypoxic mixture is the worst machine hazard; LMA does not protect from aspiration; capnography detects esophageal intubation (p235-p246).")
+GA_CHEAT_KEY_POINTS.append("Equipment: hypoxic mixture is the worst machine hazard; LMA does not protect from aspiration; capnography detects esophageal intubation (p235-246).")
 GA_CHEAT_SECTIONS["ch13"] = {"title": "Ch 13: Equipment Numbers", "content": """| Item | Value |
 |---|---|
 | Reservoir bag | 1.5-2 L |

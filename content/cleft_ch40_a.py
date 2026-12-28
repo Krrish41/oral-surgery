@@ -21,11 +21,11 @@ CHAPTERS = [
         "Orofacial Clefts: Definition, Incidence, Risk of Recurrence and Etiology",
         "12 min read",
         [
-            "Orofacial clefts are the most frequent craniofacial birth defects and the second commonest birth anomaly after clubfoot (OMS Reference, p799).",
+            "Orofacial clefts are the most frequent craniofacial birth defects and the second commonest birth anomaly after clubfoot (OMS p799).",
             "Overall incidence about 1:700 live births in non-syndromic cases; Vellore survey 1:639 (p800).",
             "Left : right : bilateral = 6 : 3 : 1; males to females 3 : 2 (p800).",
             "Risk: one affected child 4%, one affected parent 2-4%, two affected children 9%, one child and one parent 14-17% (p800).",
-            "Cause is multifactorial: genetic and environmental factors in the first trimester (p800-p801).",
+            "Cause is multifactorial: genetic and environmental factors in the first trimester (p800-801).",
         ],
         "Cleft lip is commoner in boys, cleft palate in girls, and the left side wins.",
         (
@@ -44,7 +44,7 @@ CHAPTERS = [
 - Old term **lagocheilos (harelip)**, credited to **Galen** (around AD 120-200).
 - Accepted terms: cleft lip, cleft palate, or cleft lip and palate (CLP).
 - Facial aesthetics, speech, mastication, deglutition and dental occlusion can be impaired; psychological and socioeconomic effects can be severe."""),
-            ("Goals of Treatment", """(`OMS Reference` [p799-p800])
+            ("Goals of Treatment", """(`OMS Reference` [p799-800])
 
 Management needs a multidisciplinary approach, a complex long-term plan and an individual rehabilitation programme, aimed at:
 
@@ -96,7 +96,7 @@ No all-India figures exist; incidence is thought to be increasing. Highest in Na
 | One child and one parent affected | 14-17% |
 
 Most cases are sporadic and multifactorial; some are X-linked, familial or autosomal dominant."""),
-            ("Etiology: Table 40.1", """(`OMS Reference` [p800-p801])
+            ("Etiology: Table 40.1", """(`OMS Reference` [p800-801])
 
 The exact cause is unknown; genetic and environmental factors interact to disturb morphogenesis of the primary and secondary palates.
 
@@ -143,7 +143,7 @@ The exact cause is unknown; genetic and environmental factors interact to distur
         "Embryology of the Face and Palate and the Theories of Cleft Formation",
         "13 min read",
         [
-            "The face develops between the 4th and 8th weeks of gestation (OMS Reference, p801).",
+            "The face develops between the 4th and 8th weeks of gestation (OMS p801).",
             "Median nasal processes coalesce in the 6th week and form premaxilla, philtrum, columella and primary palate (p801).",
             "Palatine shelves appear in the 6th week and become horizontal and fuse in the 7th (p802).",
             "Primary and secondary palate meet at the incisive foramen between the 7th and 10th weeks (p802).",
@@ -163,7 +163,7 @@ The exact cause is unknown; genetic and environmental factors interact to distur
 - Mesoderm heaps up at their margins to form a horseshoe-shaped ridge open below, whose limbs become the **median (MNP) and lateral (LNP) nasal processes**.
 - The paired MNP merge with the frontonasal prominence to form most of the frontal process, and coalesce in the **6th week**. Their caudal prolongation forms the premaxilla, philtrum, columella, nares, lip, cartilaginous nasal septum and **primary palate**.
 - The LNP form the alar region of the nose."""),
-            ("Mandibular Arch and Maxillary Processes", """(`OMS Reference` [p801-p802])
+            ("Mandibular Arch and Maxillary Processes", """(`OMS Reference` [p801-802])
 
 - The mandibular arch lies between the stomodeum and the first branchial groove; its free ends converge ventrally to complete the arch in the **6th week**. It gives the lower lip, mandible and (by paired lateral elevations) the anterior tongue.
 - **Maxillary processes (MXP):** paired masses of paraxial mesoderm budding off the mandibular arches; they enlarge ventrally, coalesce with the mesoderm of the globular process to form the upper lip, and give the cheek, maxilla, zygoma and secondary palate."""),
@@ -176,7 +176,7 @@ The exact cause is unknown; genetic and environmental factors interact to distur
 | 7th to 10th week | Secondary palate fuses with the triangular primary palate, forming the **incisive foramen**; the nasal septum grows down to join the new palate |
 
 The secondary palate, from the maxillary process, makes up **90%** of the hard and soft palate."""),
-            ("What the Processes Form", """(`OMS Reference` [p802-p803])
+            ("What the Processes Form", """(`OMS Reference` [p802-803])
 
 | Process | Derivatives |
 |---|---|
@@ -228,9 +228,9 @@ The premaxillary segment is continuous with the nasal septum from the frontal pr
         "Classification of Cleft Lip and Palate, and Associated Syndromes",
         "15 min read",
         [
-            "Basic description: location (lip, alveolus, palate), completeness, and unilateral or bilateral (OMS Reference, p803).",
+            "Basic description: location (lip, alveolus, palate), completeness, and unilateral or bilateral (OMS p803).",
             "Primary palate ends at the incisive foramen; secondary palate runs from it to the uvula (p804).",
-            "Davis and Ritchie (1922), Veau (1931), Rome 1967, Kernahan's striped Y and Elsahy's modification (p804-p806).",
+            "Davis and Ritchie (1922), Veau (1931), Rome 1967, Kernahan's striped Y and Elsahy's modification (p804-806).",
             "Submucous triad: bifid uvula, notched posterior hard palate, muscular diastasis of the velum (p804).",
             "Van der Woude's syndrome is the commonest syndrome with CLP (p806).",
         ],
@@ -246,7 +246,7 @@ The premaxillary segment is continuous with the nasal septum from the frontal pr
 - **Location:** lip, alveolus, palate.
 - **Completeness:** complete, incomplete or microform.
 - **Extent:** unilateral or bilateral."""),
-            ("Spectrum of Cleft Lip", """(`OMS Reference` [p803-p804])
+            ("Spectrum of Cleft Lip", """(`OMS Reference` [p803-804])
 
 | Type | Features |
 |---|---|
@@ -265,7 +265,7 @@ The premaxillary segment is continuous with the nasal septum from the frontal pr
 - **Submucous cleft:** midline deficiency or lack of muscle; the posterior nasal spine is almost always missing. **Triad** in some: bifid uvula, notched posterior hard palate, muscular diastasis of the velum.
 - Speech problems are common, otherwise it may be asymptomatic; **15%** may develop velopharyngeal insufficiency.
 - Bifid uvula can occur without a submucous cleft."""),
-            ("Davis and Ritchie, and Veau", """(`OMS Reference` [p804-p805])
+            ("Davis and Ritchie, and Veau", """(`OMS Reference` [p804-805])
 
 **Davis and Ritchie (1922), anatomical**
 
@@ -279,7 +279,7 @@ The premaxillary segment is continuous with the nasal septum from the frontal pr
 - Group II: cleft of hard and soft palate.
 - Group III: complete unilateral cleft, from uvula to incisive foramen, then deviating to one side through the alveolus.
 - Group IV: complete bilateral alveolar cleft."""),
-            ("Internationally Approved Classification (Rome 1967), Table 40.2", """(`OMS Reference` [p805-p806])
+            ("Internationally Approved Classification (Rome 1967), Table 40.2", """(`OMS Reference` [p805-806])
 
 Based on embryology, landmark the **incisive foramen**. First advocated by Fogh-Andersen (1942), confirmed by Kernahan and Stark (1958), later put forward by V Spina (1972) and others.
 
@@ -346,11 +346,11 @@ Clefts are charted on a Y, which makes recording easy in a cleft clinic.
         "Problems of the Cleft Child: Deformity, Hearing, Teeth, Feeding and Speech",
         "13 min read",
         [
-            "Loss of the orbicularis oris sphincter makes the cleft segments deviate (OMS Reference, p806-p807).",
+            "Loss of the orbicularis oris sphincter makes the cleft segments deviate (OMS p806-807).",
             "Recurrent otitis media and hearing loss in 22-88% of patients (p807).",
             "The cleft usually runs between the lateral incisor and canine (p807).",
             "Sucking fails for want of negative pressure; spoon feeding upright is preferred (p807).",
-            "Hypernasality is from velopharyngeal incompetence; consonants p, b, t, d, k and g suffer most (p807-p808).",
+            "Hypernasality is from velopharyngeal incompetence; consonants p, b, t, d, k and g suffer most (p807-808).",
         ],
         "The baby can swallow perfectly well; it is sucking that fails.",
         (
@@ -359,7 +359,7 @@ Clefts are charted on a Y, which makes recording easy in a cleft clinic.
             ["Why do cleft children get ear infections?", "Which teeth border the cleft?", "What is VPI?"],
         ),
         [
-            ("Associated Deformities of Lip and Nose", """(`OMS Reference` [p806-p807])
+            ("Associated Deformities of Lip and Nose", """(`OMS Reference` [p806-807])
 
 - Loss of the **orbicularis oris** complex: the developing parts of the maxilla deviate and accentuate the alveolar cleft.
 - All significant cleft lips have a **nostril defect**, from mild asymmetry to absent nasal floor with gross deformity of cartilage and septum.
@@ -395,7 +395,7 @@ Clefts are charted on a Y, which makes recording easy in a cleft clinic.
 - **Spoon feeding is preferred** and more hygienic; expressed breast milk can be spoon fed.
 - **Burp frequently:** air swallowed through the large velopharyngeal port makes the child feel full early.
 - Wean to spoon feeds **at least a week before** surgery."""),
-            ("Speech Problems", """(`OMS Reference` [p807-p808])
+            ("Speech Problems", """(`OMS Reference` [p807-808])
 
 - **80%** of CLP children are non-syndromic; if the palate is repaired by **18 months**, reasonably good speech can be expected without intervention.
 - **Hypernasality** is due to **velopharyngeal incompetence (VPI)**.
@@ -428,7 +428,7 @@ Clefts are charted on a Y, which makes recording easy in a cleft clinic.
         "Management Protocol of the Cleft Patient: Team, Timing by Age and by Dentition",
         "13 min read",
         [
-            "Aims: acceptable facial aesthetics, intelligible speech and a functional, aesthetic dentition (OMS Reference, p808).",
+            "Aims: acceptable facial aesthetics, intelligible speech and a functional, aesthetic dentition (OMS p808).",
             "Cleft lip can be diagnosed by ultrasound after 16 weeks of pregnancy (p808).",
             "Lip repair 10-12 weeks (3-6 months in India); palate repair before 6-12 months (p808).",
             "Alveolar bone graft before eruption of the permanent dentition; orthognathic surgery after growth ends (p809).",

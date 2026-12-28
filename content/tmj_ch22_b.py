@@ -20,10 +20,10 @@ CHAPTERS = [
         "Dislocation of the TMJ: Classification, Acute Dislocation, Reduction and Long-standing Dislocation",
         "14 min read",
         [
-            "Dislocation is displacement of the condyles past the articular eminence, which must be manually reduced; subluxation is the self-reducing form (OMS Reference, p358).",
-            "Anterior (anteromedial) dislocation is the commonest: acute, chronic recurrent (habitual) and long-standing (p358-p359).",
+            "Dislocation is displacement of the condyles past the articular eminence, which must be manually reduced; subluxation is the self-reducing form (OMS p358).",
+            "Anterior (anteromedial) dislocation is the commonest: acute, chronic recurrent (habitual) and long-standing (p358-359).",
             "Causes of acute dislocation: extrinsic or iatrogenic in 60%, intrinsic or self-induced in 40% (p359).",
-            "Unilateral: chin deviates to the opposite side; bilateral: open mouth, protruding chin, anterior open bite, molar gagging, preauricular hollows (p360-p361).",
+            "Unilateral: chin deviates to the opposite side; bilateral: open mouth, protruding chin, anterior open bite, molar gagging, preauricular hollows (p360-361).",
             "Reduction: thumbs wrapped in gauze on lower molars, fingers below chin, push down then back; barrel bandage 10 to 14 days (p362).",
         ],
         "Downward pressure first, backward pressure second: the condyle has to clear the articular eminence before it can go back into the fossa.",
@@ -44,7 +44,7 @@ CHAPTERS = [
 - As printed in the source: Hippocrates first reported a mandibular dislocation as far back as 3,000 BC in Egypt, and his method of reduction is still used.
 - Condylar dislocation is uncommon: **3.1%** of all reported dislocated joints.
 - **Luxation** is also used for acute dislocation; subluxation, hypermobility or habitual chronic recurrent dislocation is used for recurrent incomplete (partial) dislocation."""),
-            ("Classification", """(`OMS Reference` [p358-p359])
+            ("Classification", """(`OMS Reference` [p358-359])
 
 Dislocation can be unilateral or bilateral, partial or complete. **Anterior** mandibular dislocation is commoner and is classified as:
 
@@ -74,7 +74,7 @@ Dislocation can be unilateral or bilateral, partial or complete. **Anterior** ma
 | **I** | Directly below the tip of the articular eminence |
 | **II** | In front of the tip of the eminence |
 | **III** | High up in front of the base of the eminence |"""),
-            ("Causes and Predisposing Factors of Acute Dislocation", """(`OMS Reference` [p359-p360])
+            ("Causes and Predisposing Factors of Acute Dislocation", """(`OMS Reference` [p359-360])
 
 In acute anterior dislocation the normal relations are completely disrupted and the condyle is fixed anterior to the eminence; it does not relocate voluntarily. It may be a single event or recur.
 
@@ -93,7 +93,7 @@ In acute anterior dislocation the normal relations are completely disrupted and 
 Spasm of the lateral pterygoid and other muscles of mastication locks the condylar head anteriorly in the **infratemporal fossa**, so unassisted reduction becomes impossible.
 
 **Predisposing factors:** altered structure of the TMJ, laxity of ligaments and capsule, abnormal skeletal form; previous injuries and occlusal disharmony (capsular laxity); flattened eminence and shallow fossa; systemic disease such as Parkinson's disease, epilepsy and Ehlers-Danlos syndrome; **antipsychotic drugs** causing extrapyramidal reactions."""),
-            ("Clinical Features", """(`OMS Reference` [p360-p361])
+            ("Clinical Features", """(`OMS Reference` [p360-361])
 
 Dislocation is a dramatic event, unilateral or bilateral; the history may be diagnostic.
 
@@ -152,7 +152,7 @@ The procedure is the same whatever the anesthesia.
 11. Warn the patient to avoid wide opening and to support the chin while yawning.
 
 **Awang (1987):** rapid method, inducing the **gag reflex** by probing the soft palate, which produces a reflex neuromuscular action and reduction."""),
-            ("Long-standing (Chronic Protracted) Dislocation", """(`OMS Reference` [p362-p363])
+            ("Long-standing (Chronic Protracted) Dislocation", """(`OMS Reference` [p362-363])
 
 - The term **"long-standing"** applies to cases that remain dislocated for **longer than one month**.
 - Frequently follows extraction or tonsillectomy under GA with the jaw forced open; it may go unnoticed if the patient is not examined postoperatively, or be passively accepted by the patient.
@@ -202,11 +202,11 @@ The procedure is the same whatever the anesthesia.
         "Chronic Recurrent (Habitual) Dislocation of the TMJ: Etiology, Management and Eminectomy",
         "13 min read",
         [
-            "Recurrent subluxation: the condyle moves forward and back over the eminence unassisted, or the patient manipulates it back (OMS Reference, p363).",
+            "Recurrent subluxation: the condyle moves forward and back over the eminence unassisted, or the patient manipulates it back (OMS p363).",
             "Triad: ligamentous and capsular flaccidity, eminential erosion and flattening, and trauma (p363).",
             "Ehlers-Danlos syndrome: hyperelastic skin, fragile skin, hypermobile joints, fragile blood vessels (p363).",
             "Miller and Murphy (1976) surgical categories: capsule tightening, mechanical obstacle, direct restraint, new muscle balance, removal of mechanical obstacle (p365).",
-            "Eminectomy (Myrhaug 1951) removes the eminence so the condyle moves freely without opening the joint; eminence lies about 1.5 cm anterior to the external auditory meatus (p366-p367).",
+            "Eminectomy (Myrhaug 1951) removes the eminence so the condyle moves freely without opening the joint; eminence lies about 1.5 cm anterior to the external auditory meatus (p366-367).",
         ],
         "Eminectomy works by the opposite logic of an obstacle operation: instead of stopping the condyle going forward, it lets it come back freely.",
         (
@@ -240,7 +240,7 @@ The term is reserved for repeated dislocation with **abnormal anterior excursion
 **Chronic subluxation with pain:** excessive movement of the condyle is not necessarily painful, but some patients get sudden sharp severe pain on wide opening, sometimes enough to make them reluctant to chew.
 
 Over at least 100 years many procedures have been described; the number shows the problem is difficult, and most have proved less than successful over time."""),
-            ("Non-surgical Management", """(`OMS Reference` [p364-p365])
+            ("Non-surgical Management", """(`OMS Reference` [p364-365])
 
 **Intermaxillary fixation or limiting opening with elastics**
 
@@ -259,7 +259,7 @@ Over at least 100 years many procedures have been described; the number shows th
 | Botulinum toxin type A (intramuscular) | Short-lived results |
 
 Sclerosing solutions cause capsular fibrosis, but the results are short lived, so their use is **not recommended**. When pain persists with no effective sclerosant and conservative treatment fails, it becomes a surgical problem."""),
-            ("Surgical Categories (Miller and Murphy, 1976)", """(`OMS Reference` [p365-p366])
+            ("Surgical Categories (Miller and Murphy, 1976)", """(`OMS Reference` [p365-366])
 
 **1. Capsule tightening** (effective only over a short period)
 
@@ -303,7 +303,7 @@ All mechanical restraining devices have long-term disadvantages and poor success
 - Irreversible TMJ pain with clicking or grating.
 
 **Advantages:** relatively simple; the main joint cavity is not opened, so meniscus and capsule are not injured; can be done under **local anesthesia bilaterally** with gratifying results."""),
-            ("Eminectomy: Step-by-Step Technique", """(`OMS Reference` [p367-p368])
+            ("Eminectomy: Step-by-Step Technique", """(`OMS Reference` [p367-368])
 
 1. The articular eminence lies about **1.5 cm anterior to the external auditory meatus**; measure and mark it with ink before incision.
 2. Undermine and turn the skin and subcutaneous flap upward, with a small horizontal incision over the zygomatic arch at the eminence, in front of the tragus.
@@ -353,11 +353,11 @@ All mechanical restraining devices have long-term disadvantages and poor success
         "Surgical Approaches to the Temporomandibular Joint and Mandibular Condyle",
         "15 min read",
         [
-            "Approaches: submandibular (Risdon), postramal (Hind), postauricular, endaural, preauricular (Dingman, Blair, Thoma, Popowich modification of Al-Kayat and Bramley), hemicoronal and coronal (OMS Reference, p370).",
+            "Approaches: submandibular (Risdon), postramal (Hind), postauricular, endaural, preauricular (Dingman, Blair, Thoma, Popowich modification of Al-Kayat and Bramley), hemicoronal and coronal (OMS p370).",
             "Preauricular (Dingman 1951) is the most basic and standard approach (p370).",
             "Facial nerve divides 1.5 to 2.8 cm below the lowest concavity of the bony external auditory canal (p373).",
             "Temporal branches average 2 cm from the anterior concavity of the canal (range 0.8 to 3.5 cm): incise temporal fascia and periosteum not more than 0.8 cm in front of its anterior border (p374).",
-            "Submandibular incision is about 1 cm below the angle and gives poor access to the condylar head (p368-p369).",
+            "Submandibular incision is about 1 cm below the angle and gives poor access to the condylar head (p368-369).",
         ],
         "The number that protects the face is 0.8 cm: go through temporal fascia and periosteum no further forward than that from the anterior border of the external auditory canal.",
         (
@@ -393,7 +393,7 @@ Surgical access to the TMJ is exacting and needs technical skill and thorough an
 - Short facial skin incision extending into the external auditory meatus: begins above the level of the zygomatic arch, extends down and back into the **intercartilaginous cleft between tragus and helix**, then inward along the roof of the meatus for about **1 cm**.
 - Advantage: excellent cosmetics.
 - Disadvantages: limited access; possible meatal stenosis or chondritis."""),
-            ("Submandibular (Risdon) and Postramal (Hind) Approaches", """(`OMS Reference` [p368-p370])
+            ("Submandibular (Risdon) and Postramal (Hind) Approaches", """(`OMS Reference` [p368-370])
 
 **Submandibular (Risdon)**
 
@@ -408,7 +408,7 @@ Surgical access to the TMJ is exacting and needs technical skill and thorough an
 - Separate the fascia communicating between sternomastoid, parotid and masseter (parotidomasseteric fascia) to expose the posterior border of the ramus, avoiding perforation of the **posterior facial vein** and injury to the facial nerve trunk.
 - Incise the pterygomasseteric sling at the angle; reflect masseter and parotid up and laterally to expose the condylar neck.
 - Reapproximate and suture the sling; close in layers."""),
-            ("Preauricular Approach: Step by Step", """(`OMS Reference` [p370-p373])
+            ("Preauricular Approach: Step by Step", """(`OMS Reference` [p370-373])
 
 The most basic and standard approach, popularised by **Dingman (1951)**; many modifications aim to avoid the auriculotemporal nerve and improve exposure.
 
@@ -430,7 +430,7 @@ The most basic and standard approach, popularised by **Dingman (1951)**; many mo
 | **Thoma (1958)** | Angulated vertical incision across the arch in the fold directly in front of the ear, ending slightly above the lobe | Avoids the main trunk of the facial nerve |
 | **Al-Kayat and Bramley (1979)** | Modified preauricular approach to TMJ and arch | Respects the main branches of vessels and nerves |
 | **Popowich and Crane (1982)** | Large question-mark incision, temporal extending into preauricular | Further modification of Al-Kayat and Bramley `[p375]` |"""),
-            ("Facial Nerve Relations", """(`OMS Reference` [p373-p374])
+            ("Facial Nerve Relations", """(`OMS Reference` [p373-374])
 
 - The facial nerve leaves the skull by the **stylomastoid foramen**, enters the parotid and usually divides into **temporofacial and cervicofacial** trunks.
 - Al-Kayat and Bramley: it divides **1.5 to 2.8 cm below the lowest concavity of the bony external auditory canal**; use this to find and avoid the main trunk.

@@ -22,7 +22,7 @@ CHAPTERS = [
         "Nonodontogenic Developmental Cysts: Median Mandibular, Median Palatal, Globulomaxillary, Nasopalatine, Nasolabial and Median Lingual",
         "11 min read",
         [
-            "Fissural cysts arise from epithelium entrapped in lines of closure of the facial processes (OMS Reference, p669).",
+            "Fissural cysts arise from epithelium entrapped in lines of closure of the facial processes (OMS p669).",
             "Globulomaxillary: pear-shaped radiolucency between maxillary lateral incisor and canine, apex to the crest, vital teeth, root divergence (p671).",
             "Nasopalatine duct cyst: commonest maxillary developmental nonodontogenic cyst, 1% of population, heart-shaped, vital central incisors (p671).",
             "A fossa shadow under 6 mm wide is a normal incisive fossa (Kay 1972) (p671).",
@@ -35,13 +35,13 @@ CHAPTERS = [
             ["Radiographic shape of nasopalatine cyst?", "Normal width of incisive fossa?", "Why is nasoalveolar a misnomer?"],
         ),
         [
-            ("Developmental Fissural Cysts", """(`OMS Reference` [p669]; Fig. 37.11)
+            ("Developmental Fissural Cysts", """(OMS p669; Fig. 37.11)
 
 Nonodontogenic cysts from **epithelial inclusions or entrapment in the lines of closure** of developing facial processes; each is correlated with its anatomic location."""),
             ("Median Mandibular Cyst", """(`OMS Reference` [p670])
 
 The mandibular mesenchyme fuses beneath the epithelium, so these should not exist; probably from epithelial inclusions at the symphysis. Least common fissural cyst; no sex predilection; midline mandible; small (**1 to 3 cm**); teeth vital, may diverge; labial swelling; well defined round or ovoid with intact lamina dura; stratified squamous lining, wall may be inflamed. Differentiate from primordial or residual cyst; **enucleate without damaging incisor apices.**"""),
-            ("Median Palatal Cyst", """(`OMS Reference` [p670-p671])
+            ("Median Palatal Cyst", """(`OMS Reference` [p670-671])
 
 Controversial: true fissural cyst of the palatal processes, or posterior extension of an incisive canal cyst (median palatine) or anterior extension (median alveolar). Rare, adults. In the alveolus: **median alveolar cyst**; between incisive fossa and posterior hard palate: **median palatal cyst.** Silent unless large (ovoid mid-palatal or mid-alveolar swelling). **Maxillary occlusal view.** Lining stratified squamous, pseudostratified ciliated columnar or cuboidal with chronic inflammation. Differentiate from midline primordial cyst; enucleate with primary closure."""),
             ("Globulomaxillary (Lateral Fissural) Cyst", """(`OMS Reference` [p671])
@@ -53,7 +53,7 @@ Since **Thoma (1937)** thought to arise from inclusions at fusion of the globula
 - Spherical when small; then **pear-shaped** radiolucency with apex toward the alveolar crest; lamina dura preserved.
 - Pseudostratified ciliated columnar lining (often nasal mucosa); thick wall with plasma cells and lymphocytes.
 - **Enucleation** sparing adjacent roots, primary closure."""),
-            ("Nasopalatine Duct (Incisive Canal) Cyst", """(`OMS Reference` [p671-p672]; Figs 37.12, 37.13)
+            ("Nasopalatine Duct (Incisive Canal) Cyst", """(OMS p671-672; Figs 37.12, 37.13)
 
 True nonodontogenic cyst from embryonic epithelial remnants in the nasopalatine canal. **Mayer (1914)** described it as a "supernumerary nasal sinus". **1% of population.**
 
@@ -79,7 +79,7 @@ Rare, almost always present since birth; anterior two thirds of the tongue; fluc
         ],
         [("Nasopalatine versus Globulomaxillary Cyst", ["Feature", "Nasopalatine", "Globulomaxillary"],
           [["Site", "Midline between central incisors", "Between lateral incisor and canine"], ["Shape", "Heart-shaped or ovoid", "Inverted pear"],
-           ["Lining", "Varies with level", "Pseudostratified ciliated columnar"], ["Teeth", "Vital", "Vital"], ["Source", "OMS Reference [p671-p672]", ""]])],
+           ["Lining", "Varies with level", "Pseudostratified ciliated columnar"], ["Teeth", "Vital", "Vital"], ["Source", "OMS p671-672", ""]])],
         "a palate showing the sites: nasopalatine, median palatal, median alveolar, globulomaxillary and nasolabial.",
         [
             ("How do fissural cysts arise?", "From epithelium entrapped in lines of closure of facial processes. [p669]"),
@@ -103,10 +103,10 @@ Rare, almost always present since birth; anterior two thirds of the tongue; fluc
         "Pseudocysts: Solitary (Traumatic) Bone Cyst and Stafne's Idiopathic Bone Cavity",
         "8 min read",
         [
-            "Solitary bone cyst (traumatic, hemorrhagic, unicameral): probably a misnomer; 10-20 years, males; mandibular canine and molar region above the canal (OMS Reference, p672-p673).",
+            "Solitary bone cyst (traumatic, hemorrhagic, unicameral): probably a misnomer; 10-20 years, males; mandibular canine and molar region above the canal (OMS p672-673).",
             "Characteristic scalloped dome-shaped upper border between the roots; teeth vital, lamina dura intact (p673).",
             "Often an empty cavity; exploration with gentle curettage causes bleeding and healing (p673).",
-            "Stafne cavity: not a cyst; below the inferior alveolar canal, near third molar, males over 40, 1-3 cm with dense radiopaque margin (p673-p674).",
+            "Stafne cavity: not a cyst; below the inferior alveolar canal, near third molar, males over 40, 1-3 cm with dense radiopaque margin (p673-674).",
             "Stafne cavity needs no surgery, only radiographic follow-up (p674).",
         ],
         "Above the canal and scalloping between roots: solitary bone cyst. Below the canal and well corticated near the angle: Stafne cavity.",
@@ -116,7 +116,7 @@ Rare, almost always present since birth; anterior two thirds of the tongue; fluc
             ["Other names of solitary bone cyst?", "Where is Stafne's cavity?", "Contents on aspiration?"],
         ),
         [
-            ("Solitary Bone Cyst: Names and Etiology", """(`OMS Reference` [p672-p673]; Fig. 37.14)
+            ("Solitary Bone Cyst: Names and Etiology", """(OMS p672-673; Fig. 37.14)
 
 Also **traumatic** or **hemorrhagic extravasation bone cyst**; the term cyst is probably a misnomer. Similar lesions at proximal humerus and femoral and tibial shafts: **unicameral bone cyst.**
 
@@ -130,7 +130,7 @@ Also **traumatic** or **hemorrhagic extravasation bone cyst**; the term cyst is 
 - **Histology:** often empty, no lining; thin membrane, granulation or clot; loose vascular fibrous tissue with hemosiderin and small multinucleate cells; osteoclastic resorption of inner bone surface.
 - **Aspirate:** deep yellow fluid with plasma proteins that clots on standing; small cysts: bloody fluid or blood; some empty or with nitrogen, oxygen and carbon dioxide.
 - **Treatment:** surgical exploration (diagnostic and curative); gentle curettage causes hemorrhage and obliteration with new bone."""),
-            ("Stafne's Idiopathic Bone Cavity", """(`OMS Reference` [p673-p674])
+            ("Stafne's Idiopathic Bone Cavity", """(`OMS Reference` [p673-674])
 
 Mandibular salivary gland depression; **latent or static bone cavity**; not a cyst but mimics one.
 
@@ -145,10 +145,10 @@ Mandibular salivary gland depression; **latent or static bone cavity**; not a cy
         ],
         [("Solitary Bone Cyst versus Stafne's Cavity", ["Feature", "Solitary bone cyst", "Stafne's cavity"],
           [["Age", "10-20 years", "Over 40 years"], ["Relation to canal", "Above", "Below"], ["Margin", "Scalloped between roots", "Dense corticated oval"],
-           ["Treatment", "Exploration and curettage", "Observation"], ["Source", "OMS Reference [p672-p674]", ""]])],
+           ["Treatment", "Exploration and curettage", "Observation"], ["Source", "OMS p672-674", ""]])],
         "a mandible showing the scalloped cyst above the canal and the oval Stafne cavity below it near the angle.",
         [
-            ("Other names of solitary bone cyst?", "Traumatic, hemorrhagic extravasation, unicameral bone cyst. [p672-p673]"),
+            ("Other names of solitary bone cyst?", "Traumatic, hemorrhagic extravasation, unicameral bone cyst. [p672-673]"),
             ("Age and sex?", "10 to 20 years, males. [p673]"),
             ("Relation to the mandibular canal?", "Above it. [p673]"),
             ("Characteristic outline?", "Scalloped dome between roots. [p673]"),
@@ -168,11 +168,11 @@ Mandibular salivary gland depression; **latent or static bone cavity**; not a cy
         "Aneurysmal Bone Cyst: Features, Histology and Treatment Options Including Embolization",
         "8 min read",
         [
-            "First described by Jaffe and Lichtenstein (1942); neither a vascular aneurysm nor a true cyst; blown out rapidly growing swelling (OMS Reference, p674).",
+            "First described by Jaffe and Lichtenstein (1942); neither a vascular aneurysm nor a true cyst; blown out rapidly growing swelling (OMS p674).",
             "Long bones 50%, pelvis and vertebrae 20%; jaws about 1.9% of ABCs; mandible posterior; children and young adults (p675).",
             "Ballooned cortex, honeycomb or soap bubble; dark venous blood; no bruit or pulsation (p675).",
-            "WHO: tumor-like expanding osteolytic lesion of blood filled spaces separated by septa with osteoid and osteoclast giant cells (p675-p676).",
-            "Curettage is the choice (recurrence 26-53% if incomplete); radiotherapy contraindicated; embolization for large recurrent lesions (p676-p677).",
+            "WHO: tumor-like expanding osteolytic lesion of blood filled spaces separated by septa with osteoid and osteoclast giant cells (p675-676).",
+            "Curettage is the choice (recurrence 26-53% if incomplete); radiotherapy contraindicated; embolization for large recurrent lesions (p676-677).",
         ],
         "Radiotherapy is contraindicated because of postradiation sarcoma, and curettage may need external carotid ligation for hemorrhage.",
         (
@@ -181,7 +181,7 @@ Mandibular salivary gland depression; **latent or static bone cavity**; not a cy
             ["Why is the name misleading?", "Aspirate?", "Why is radiotherapy contraindicated?"],
         ),
         [
-            ("Definition, Names and Etiology", """(`OMS Reference` [p674-p675]; Figs 37.15 to 37.17)
+            ("Definition, Names and Etiology", """(OMS p674-675; Figs 37.15 to 37.17)
 
 First described by **Jaffe and Lichtenstein (1942).** An uncommon hemorrhagic bone lesion with a misleading name: no vascular aneurysm and not a true bone cyst. "Aneurysmal" stresses the **blown out** contour; "bone cyst" that on entry it is largely a blood filled cavity. Earlier names: atypical giant cell tumor, hemorrhagic osteomyelitis, ossifying hematoma, benign bone cyst. Rapidly growing swelling ballooning out of the jaw.
 
@@ -193,10 +193,10 @@ First described by **Jaffe and Lichtenstein (1942).** An uncommon hemorrhagic bo
 - Firm swelling, **rapid enlargement**; teeth displaced but vital; egg shell crackling possible; **no bruit, not pulsatile.**
 - Unilocular oval or spherical with marked cortical **ballooning** and subperiosteal new bone; septa may give **honeycomb or soap bubble**; displaced teeth, root resorption; outer cortex may be destroyed.
 - **Aspirate:** dark venous blood."""),
-            ("Histopathology", """(`OMS Reference` [p675-p676])
+            ("Histopathology", """(`OMS Reference` [p675-676])
 
 Benign, nonneoplastic, expansile, vascular, locally destructive. **WHO** classes it as a tumor-like lesion: "an expanding osteolytic lesion consisting of blood filled spaces of variable sizes separated by connective tissue septa containing trabeculae of osteoid tissue and osteoclast giant cells." Solid areas may resemble fibrous dysplasia or ossifying fibroma, or show many giant cells, fibroblasts, hemorrhage and hemosiderin."""),
-            ("Treatment", """(`OMS Reference` [p676-p677])
+            ("Treatment", """(`OMS Reference` [p676-677])
 
 - Observation with long follow up may allow spontaneous regression.
 - Bleeding persists until all vascular tissue is removed. **Curettage** is the choice; incomplete removal of large lesions recurs in **26 to 53%.**
@@ -213,7 +213,7 @@ Benign, nonneoplastic, expansile, vascular, locally destructive. **WHO** classes
 Embolization occludes the lesion without disturbing surrounding supply, may involute the soft tissue part and causes sclerosis and ossification, apparent at **2 to 3 months.**"""),
         ],
         [("ABC versus Solitary Bone Cyst", ["Feature", "Aneurysmal", "Solitary"],
-          [["Growth", "Rapid, ballooning", "Silent"], ["Aspirate", "Dark venous blood", "Yellow fluid or empty"], ["Treatment", "Curettage, embolization, resection", "Exploration and curettage"], ["Source", "OMS Reference [p672-p677]", ""]])],
+          [["Growth", "Rapid, ballooning", "Silent"], ["Aspirate", "Dark venous blood", "Yellow fluid or empty"], ["Treatment", "Curettage, embolization, resection", "Exploration and curettage"], ["Source", "OMS p672-677", ""]])],
         "a ballooned posterior mandible with blood filled spaces and septa (soap bubble).",
         [
             ("Who described ABC?", "Jaffe and Lichtenstein, 1942. [p674]"),
@@ -223,7 +223,7 @@ Embolization occludes the lesion without disturbing surrounding supply, may invo
             ("Is it pulsatile?", "No, and no bruit. [p675]"),
             ("Radiographic description?", "Ballooned cortex, honeycomb or soap bubble. [p675]"),
             ("Aspirate?", "Dark venous blood. [p675]"),
-            ("WHO definition?", "Expanding osteolytic lesion of blood filled spaces separated by septa with osteoid and giant cells. [p675-p676]"),
+            ("WHO definition?", "Expanding osteolytic lesion of blood filled spaces separated by septa with osteoid and giant cells. [p675-676]"),
             ("Treatment of choice?", "Curettage. [p676]"),
             ("Recurrence if incomplete?", "26 to 53%. [p676]"),
             ("Why not radiotherapy?", "Risk of postradiation sarcoma. [p676]"),
@@ -236,9 +236,9 @@ Embolization occludes the lesion without disturbing surrounding supply, may invo
         "Cysts of the Maxillary Antrum, Mucocele and Ranula",
         "9 min read",
         [
-            "Surgical ciliated cyst: iatrogenic, from sinus lining trapped at surgery; pseudostratified ciliated columnar; enucleate (OMS Reference, p676).",
-            "Benign mucosal cyst of the antrum: dome radiopacity on the sinus floor; Caldwell-Luc only if symptomatic (p676-p677).",
-            "Mucocele: extravasation (no lining) or retention (epithelium lined); lower lip commonest; excise with the minor gland (p678-p679).",
+            "Surgical ciliated cyst: iatrogenic, from sinus lining trapped at surgery; pseudostratified ciliated columnar; enucleate (OMS p676).",
+            "Benign mucosal cyst of the antrum: dome radiopacity on the sinus floor; Caldwell-Luc only if symptomatic (p676-677).",
+            "Mucocele: extravasation (no lining) or retention (epithelium lined); lower lip commonest; excise with the minor gland (p678-679).",
             "Ranula: mucocele of the floor of mouth, sublingual gland trauma; plunging type passes through mylohyoid (p679).",
             "Ranula: marsupialization recurs; remove the sublingual gland intraorally (p679).",
         ],
@@ -252,12 +252,12 @@ Embolization occludes the lesion without disturbing surrounding supply, may invo
             ("Surgical Ciliated Cyst of the Maxilla", """(`OMS Reference` [p676])
 
 Highly uncommon **iatrogenic** cyst: there is always previous surgery opening the maxillary sinus. Sinus epithelium trapped in the incision during closure after maxillary osteotomy, Caldwell-Luc or fractures involving the antrum. Close to but not communicating with the sinus (proved with radiopaque dye). Dull localized pain; not tooth related. Well defined radiolucent expansion with radiopaque margin. **Pseudostratified ciliated columnar** lining. **Enucleation.**"""),
-            ("Benign Mucosal Cyst (Pseudocyst) of the Antrum", """(`OMS Reference` [p676-p677])
+            ("Benign Mucosal Cyst (Pseudocyst) of the Antrum", """(`OMS Reference` [p676-677])
 
 Also mucocele or retention cyst of the antrum; mostly from infection and inflammation of mucous gland ducts. Common on routine films, 3rd decade; **floor of the sinus**, unilateral, sometimes bilateral or multiple. Mostly accidental finding; dull pain, fullness or numbness; large or lateral wall ones: nasal obstruction, yellowish discharge, postnasal drip, swelling; not tooth related. **Smooth spherical or ovoid radiopacity** in the antrum; confirm with OPG. May or may not be lined; secretory type pseudostratified ciliated columnar with mucin and chronic inflammatory cells.
 
 **Treatment:** symptomatic: **Caldwell-Luc** removal and intranasal antrostomy drainage; asymptomatic: radiographic follow up (static or regress with antibiotics, decongestants and antral lavage)."""),
-            ("Mucocele", """(`OMS Reference` [p678-p679])
+            ("Mucocele", """(`OMS Reference` [p678-679])
 
 Two entities: **retention cyst** (epithelium lined) and **mucus extravasation cyst** (pooled mucus, no lining, compressed connective tissue or granulation).
 
@@ -279,7 +279,7 @@ A mucocele of the floor of the mouth beneath the tongue, named for resemblance t
 **Treatment:** **marsupialization recurs**; remove the **sublingual gland intraorally** for both types."""),
         ],
         [("Extravasation versus Retention Mucocele", ["Feature", "Extravasation", "Retention"],
-          [["Lining", "None", "Epithelium"], ["Age", "Younger", "Older"], ["Source", "OMS Reference [p678-p679]", ""]])],
+          [["Lining", "None", "Epithelium"], ["Age", "Younger", "Older"], ["Source", "OMS p678-679", ""]])],
         "a coronal floor of mouth showing superficial ranula above mylohyoid and plunging ranula passing below it.",
         [
             ("Why is the surgical ciliated cyst iatrogenic?", "Sinus lining is trapped during closure after surgery. [p676]"),
@@ -302,8 +302,8 @@ A mucocele of the floor of the mouth beneath the tongue, named for resemblance t
         "Developmental Soft Tissue Cysts: Dermoid, Epidermoid, Branchial, Thyroglossal, Cystic Hygroma, Parasitic and Heterotopic",
         "11 min read",
         [
-            "Dermoid contains skin appendages; epidermoid does not; median, above or below geniohyoid and mylohyoid; dough-like feel; 5% malignant change in an element (OMS Reference, p679-p680).",
-            "Above geniohyoid: raised tongue; below: submental double chin (p679-p680).",
+            "Dermoid contains skin appendages; epidermoid does not; median, above or below geniohyoid and mylohyoid; dough-like feel; 5% malignant change in an element (OMS p679-680).",
+            "Above geniohyoid: raised tongue; below: submental double chin (p679-680).",
             "Branchial cleft cyst: at mandibular angle anterior to sternocleidomastoid, 20-40 years; lymphoid tissue in wall (p680).",
             "Thyroglossal duct cyst: midline, moves on swallowing and tongue protrusion; excise with tract and central 1-2 cm of hyoid (p681).",
             "Cystic hygroma: lymphangioma in infancy, compressible, transilluminant; early excision (p681).",
@@ -315,7 +315,7 @@ A mucocele of the floor of the mouth beneath the tongue, named for resemblance t
             ["Difference between dermoid and epidermoid?", "Pathognomonic sign of thyroglossal cyst?", "Why remove part of the hyoid?"],
         ),
         [
-            ("Dermoid and Epidermoid Cysts", """(`OMS Reference` [p679-p680]; Figs 37.18)
+            ("Dermoid and Epidermoid Cysts", """(OMS p679-680; Figs 37.18)
 
 **Dermoid:** a form of cystic teratoma, epithelium lined with skin appendages (hair, sebaceous glands, teeth). **Epidermoid:** epithelium lined without appendages.
 
@@ -335,7 +335,7 @@ Branchial arch remnants; cervical commoner than intraoral (**Bhaskar 1966**).
 - **Theories:** remnants of branchial clefts and pouches; residual cervical sinus epithelium; salivary inclusions in parotid nodes; cystic change in cervical node epithelial inclusions (benign lymphoepithelial cyst).
 - Cervical: ciliated or nonciliated pseudostratified columnar with goblet cells over lymphoid germinal centres; mucus and parakeratotic cells. Intraoral: stratified squamous, watery fluid, lymphoid envelope.
 - Aspiration or drainage recurs: **complete excision.**"""),
-            ("Thyroglossal Duct Cyst", """(`OMS Reference` [p680-p681])
+            ("Thyroglossal Duct Cyst", """(`OMS Reference` [p680-681])
 
 - Rare; highest in infancy and 2nd decade.
 - **Midline** anywhere from **foramen cecum** to thyroid isthmus: floor of mouth, around hyoid, thyroid cartilage.
@@ -352,7 +352,7 @@ A **lymphangioma**: communicating cavernous lymphatic spaces form large thin wal
 - Painless, **compressible**, may enlarge, stay or regress; bluish skin, **transillumination positive**; sudden enlargement with upper respiratory infection may obstruct airway (tracheostomy or surgery).
 - Dilated spaces lined by **endothelium.**
 - **Early excision** even in newborns (infiltrates muscle and nerves); no satisfactory nonsurgical treatment (sclerosants failed); remove the wall as completely as possible."""),
-            ("Parasitic and Heterotopic Cysts", """(`OMS Reference` [p681-p682])
+            ("Parasitic and Heterotopic Cysts", """(`OMS Reference` [p681-682])
 
 **Parasitic:** **hydatid** cyst of echinococcosis, larvae of *E. granulosus* (dog tapeworm); **cysticercosis** from *Taenia solium* (pork tapeworm). Larvae penetrate intestinal mucosa and spread by blood and lymph to orofacial tissues.
 
@@ -360,7 +360,7 @@ A **lymphangioma**: communicating cavernous lymphatic spaces form large thin wal
         ],
         [("Midline Neck and Floor Swellings", ["Feature", "Dermoid", "Thyroglossal", "Cystic hygroma"],
           [["Age", "Adolescent", "Infancy, 2nd decade", "Infancy"], ["Sign", "Dough-like", "Moves with tongue protrusion", "Transilluminant"],
-           ["Treatment", "Excision", "Excision with tract and hyoid centre", "Early excision"], ["Source", "OMS Reference [p679-p681]", "", ""]])],
+           ["Treatment", "Excision", "Excision with tract and hyoid centre", "Early excision"], ["Source", "OMS p679-681", "", ""]])],
         "a sagittal section of floor of mouth and neck with dermoid above and below geniohyoid and the thyroglossal duct course from foramen cecum.",
         [
             ("Dermoid versus epidermoid?", "Dermoid has skin appendages. [p679]"),

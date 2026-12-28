@@ -12,7 +12,7 @@ CHAPTERS_B = [
         "Dry Heat, Glass Bead, Boiling Water and Hot Oil",
         "9 min read",
         [
-            "Dry heat kills by dehydration and oxidation and keeps cutting edges sharp (OMS Reference, p128-p129).",
+            "Dry heat kills by dehydration and oxidation and keeps cutting edges sharp (OMS p128-129).",
             "Hot air oven: 160 degrees C takes 60 to 120 minutes; forced air at 190 degrees C takes 12 minutes wrapped and 6 unwrapped (p128).",
             "Glass bead sterilizer: 220 degrees C, 10 seconds for clean small instruments (p129).",
             "Boiling water (100 degrees C) is not recommended for tissue penetrating instruments (p131).",
@@ -25,7 +25,7 @@ CHAPTERS_B = [
             ["Temperature of a glass bead sterilizer?", "Spore test organism for dry heat?", "Can paper packs go in a hot air oven?"],
         ),
         [
-            ("Principle, Advantages and Disadvantages", """(`OMS Reference` [p128-p129])
+            ("Principle, Advantages and Disadvantages", """(`OMS Reference` [p128-129])
 
 Heated air transfers heat to the instruments. It is an alternative method, **particularly for sharp instruments**. Action: **dehydration and oxidation** of organisms. Less penetrating and less effective than moist heat.
 
@@ -42,7 +42,7 @@ Heated air transfers heat to the instruments. It is an alternative method, **par
 |---|---|
 | Dry heat oven (static air) | Coils; heat rises within 60 to 120 minutes at 320 degrees F (160 degrees C) |
 | Rapid heat transfer (forced air, high velocity) | 375 degrees F (190 degrees C): within 12 minutes for wrapped items, 6 minutes for unwrapped |"""),
-            ("Hot Air Oven", """(`OMS Reference` [p128-p130])
+            ("Hot Air Oven", """(`OMS Reference` [p128-130])
 
 - For items not damaged by high temperature: laboratory glassware, glass syringes, instruments.
 - Hot air is a poor conductor with poor penetration: it does not penetrate **grease, oil and powders**.
@@ -66,7 +66,7 @@ Heated air transfers heat to the instruments. It is an alternative method, **par
 - Some handpieces can be sterilized by dry heat after careful cleaning and lubrication with special heat resistant oils.
 - Others with sealed bearings, or pressure lubricated with appropriate oils, can be autoclaved.
 - Follow the manufacturer's instructions for cleaning, lubrication and sterilization."""),
-            ("Glass Bead Sterilizer", """(`OMS Reference` [p129-p130])
+            ("Glass Bead Sterilizer", """(`OMS Reference` [p129-130])
 
 - A heat transfer device: **glass beads, molten metal or salt** in a cup or crucible at **220 degrees C**.
 - Small instruments (endodontic files, burs, rotary instruments) are submerged and sterilized in **10 seconds, provided they are clean**.
@@ -112,8 +112,8 @@ Heated air transfers heat to the instruments. It is an alternative method, **par
         "Ethylene Oxide, Chemical Vapor and Radiation Sterilization",
         "10 min read",
         [
-            "Ethylene oxide kills by alkylation; used for heat sensitive items; toxic, mutagenic, explosive (OMS Reference, p130).",
-            "Chemical vapor (Harvey sterilizer or Chemiclave): 127 to 132 degrees C at 20 to 40 psi for 30 minutes, no corrosion (p130-p131).",
+            "Ethylene oxide kills by alkylation; used for heat sensitive items; toxic, mutagenic, explosive (OMS p130).",
+            "Chemical vapor (Harvey sterilizer or Chemiclave): 127 to 132 degrees C at 20 to 40 psi for 30 minutes, no corrosion (p130-131).",
             "Gamma rays from cobalt-60 sterilize industrial disposables without appreciable temperature rise (p131).",
             "Ultraviolet rays purify operating room air but penetrate poorly (p131).",
             "Infrared is a form of dry heat with no penetrating ability (p131).",
@@ -146,7 +146,7 @@ Heated air transfers heat to the instruments. It is an alternative method, **par
 | Sterilizes heat sensitive plastic and rubber | |
 
 **Extra (not from the source):** "comparatively nontoxic" contradicts the same page, which calls the gas highly toxic; treat it as toxic."""),
-            ("Chemical Vapor Sterilization", """(`OMS Reference` [p130-p131])
+            ("Chemical Vapor Sterilization", """(`OMS Reference` [p130-131])
 
 - Dry saturated steam plus **formaldehyde**; kills bacteria, spores and most viruses by heat and chemical action. Formaldehyde alkylates nucleic acids.
 - Takes longer than an autoclave, shorter than dry heat.
@@ -205,7 +205,7 @@ Heated air transfers heat to the instruments. It is an alternative method, **par
         "Disinfection: Methods and Disinfectants",
         "13 min read",
         [
-            "High-level disinfection destroys all pathogens except bacterial endospores on inanimate surfaces (OMS Reference, p132).",
+            "High-level disinfection destroys all pathogens except bacterial endospores on inanimate surfaces (OMS p132).",
             "Glutaraldehyde 2% (Cidex): 20 minutes disinfects, 6 to 10 hours sterilizes (p133).",
             "Sodium hypochlorite 1:10 freshly prepared is an effective surface disinfectant (p133).",
             "70% alcohol is more effective than higher strengths because water speeds protein denaturation (p133).",
@@ -228,7 +228,7 @@ Heated air transfers heat to the instruments. It is an alternative method, **par
 | Heat | Simple, reliable for almost anything except living tissue; hot water improves mechanical cleaning |
 | Low temperature steam | **73 degrees C for 20 minutes below atmospheric pressure**; kills most vegetative organisms and viruses; coagulated protein is easily removed, making dirty instruments safe to handle before sterilization |
 | Chemical agents | Disinfect patient's skin and operator's hands. No available solution will sterilize immersed instruments, and residual solution carried into a wound may damage tissue. Groups: aldehydes, diguanides, phenolics, halogen derivatives |"""),
-            ("How Antiseptics and Disinfectants Act", """(`OMS Reference` [p123-p124])
+            ("How Antiseptics and Disinfectants Act", """(`OMS Reference` [p123-124])
 
 **Mechanisms (Box 6.1)**
 
@@ -258,7 +258,7 @@ Classified by property as **bactericidal, sporicidal, viricidal, fungicidal**; u
 | Stability | Dilute unstable agents must be freshly made, or they lose efficacy and grow bacteria and yeasts |
 | Adequate contact | Needs an appropriate exposure period |
 | Neutralization | Soaps and detergents may neutralize |"""),
-            ("Aldehydes, Diguanides and Halogens", """(`OMS Reference` [p132-p133])
+            ("Aldehydes, Diguanides and Halogens", """(`OMS Reference` [p132-133])
 
 | Agent | Facts |
 |---|---|
@@ -272,7 +272,7 @@ Classified by property as **bactericidal, sporicidal, viricidal, fungicidal**; u
 - 0.5% in 70% alcohol, or with cetrimide (Cetavlon or Savlon)
 - 4% with detergent (Hibiscrub) as preoperative scrub
 - 0.2% aqueous solution or 1% gel to suppress plaque and postoperative infection"""),
-            ("Alcohols (Low-level Disinfectant)", """(`OMS Reference` [p133-p134])
+            ("Alcohols (Low-level Disinfectant)", """(`OMS Reference` [p133-134])
 
 - Ethanol and isopropyl alcohol; act by **denaturing proteins**; some activity against Gram-positives and Gram-negatives, especially *M. tuberculosis*; **not effective against spores and viruses**.
 - Maximum effect needs **10 minutes** contact (Spaulding 1939).
@@ -324,7 +324,7 @@ Classified by property as **bactericidal, sporicidal, viricidal, fungicidal**; u
         "Antiseptics and Common Disinfectants",
         "9 min read",
         [
-            "Antiseptics are dilute enough for living tissue and are usually bacteriostatic at that strength (OMS Reference, p134).",
+            "Antiseptics are dilute enough for living tissue and are usually bacteriostatic at that strength (OMS p134).",
             "Ethanol 70% and isopropyl alcohol 60 to 70% v/v are used on skin; neither is reliably sporicidal or viricidal (p134).",
             "Iodophors (povidone-iodine) are the most effective antiseptics, acting in 5 to 10 minutes (p135).",
             "Hexachlorophene builds up on skin with repeated scrubs; useful in iodine sensitive patients (p135).",
@@ -356,7 +356,7 @@ Classified by property as **bactericidal, sporicidal, viricidal, fungicidal**; u
 - No reliable sporicidal, viricidal or fungicidal action: **not for sterilizing instruments**.
 
 **Benzalkonium chloride (Zephiran):** printed as the most commonly used antiseptic (p134), mainly Gram-positive, well tolerated, but not widely used because of its narrow spectrum."""),
-            ("Hexachlorophene", """(`OMS Reference` [p134-p135])
+            ("Hexachlorophene", """(`OMS Reference` [p134-135])
 
 - Used for years for surgical scrubs and site preparation.
 - Effective on Gram-positives, less on Gram-negatives and fungi; not on viruses, spores, *M. tuberculosis*.

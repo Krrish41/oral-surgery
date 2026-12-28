@@ -50,7 +50,7 @@ def _note(x, y, lines, anchor="start", bold_first=True, gap=13):
 
 
 def _svg_classification():
-    body = _title("Benign odontogenic tumors, Kramer-Pindborg-Shear 1992 (OMS Reference p693)")
+    body = _title("Benign odontogenic tumors, Kramer-Pindborg-Shear 1992 (OMS p693)")
     body += _b(220, 28, 200, 26, ["Odontogenic tumors"], _SLT, 10)
     for x in (112, 320, 528):
         body += _line(320, 54, x, 76)
@@ -68,7 +68,7 @@ def _svg_classification():
 
 
 def _svg_evaluation():
-    return _flow("Working up a jaw lesion (OMS Reference p694-p696)", [
+    return _flow("Working up a jaw lesion (OMS p694-696)", [
         ("1 History", "duration, progress, change, pain, paresthesia, weight loss, recurrence, habits"),
         ("2 Inspection", "number, size, site, shape, colour, surface, pedunculated or sessile"),
         ("3 Palpation", "consistency, fluctuation, egg shell crackling, thrill, fixity, nodes"),
@@ -79,7 +79,7 @@ def _svg_evaluation():
 
 
 def _svg_levels():
-    body = _title("Levels of excision (OMS Reference p697)")
+    body = _title("Levels of excision (OMS p697)")
     body += _mandible(40, 40) + _teeth(60, 107, 6)
     body += _ell(120, 132, 24, 17)
     body += _p("M86,100 L86,158 L158,161 L158,103", stroke=_CUT, width=2, dash=True)
@@ -92,7 +92,7 @@ def _svg_levels():
 
 
 def _svg_marginal():
-    body = _title("Marginal (en bloc) resection (OMS Reference p698-p699)")
+    body = _title("Marginal (en bloc) resection (OMS p698-699)")
     body += _mandible(40, 40) + _teeth(58, 107, 8)
     body += _ell(122, 124, 28, 20)
     body += _p("M79,82 L79,160 L165,163 L165,86", stroke=_CUT, width=2.4, dash=True)
@@ -105,7 +105,7 @@ def _svg_marginal():
 
 
 def _svg_segmental():
-    body = _title("Segmental resections (OMS Reference p699-p702)")
+    body = _title("Segmental resections (OMS p699-702)")
     body += _mandible(40, 40)
     body += _p("M110,108 L110,171", stroke=_CUT, width=2.4) + _p("M180,111 L180,175", stroke=_CUT, width=2.4)
     body += _p("M228,110 L312,126", stroke="#0369a1", width=2.4, dash=True)
@@ -118,7 +118,7 @@ def _svg_segmental():
 
 
 def _svg_maxillectomy():
-    body = _title("Weber-Fergusson incision for maxillectomy (OMS Reference p702)")
+    body = _title("Weber-Fergusson incision for maxillectomy (OMS p702)")
     body += _p("M70,40 C160,30 250,50 254,120 C256,190 210,250 160,256 C110,250 64,190 66,120 C66,70 66,44 70,40 Z", _MUC)
     for cx in (114, 206):
         body += _ell(cx, 110, 22, 9, _WHITE, _INK) + _c(cx, 110, 4, _INK)
@@ -135,7 +135,7 @@ def _svg_maxillectomy():
 
 
 def _svg_reconstruction():
-    body = _title("Bridging a continuity defect (OMS Reference p704-p707)")
+    body = _title("Bridging a continuity defect (OMS p704-707)")
     body += _mandible(40, 40)
     body += _p("M122,108 L190,111 L190,174 L122,171 Z", "#fde68a", _CUT, dash=True)
     body += _p("M78,152 L250,162", stroke="#64748b", width=7)
@@ -149,7 +149,7 @@ def _svg_reconstruction():
 
 
 def _svg_ameloblastoma():
-    body = _title("Ameloblastoma on a radiograph (OMS Reference p707-p708)")
+    body = _title("Ameloblastoma on a radiograph (OMS p707-708)")
     body += _mandible(40, 40) + _teeth(60, 107, 6)
     for cx, cy, rx, ry in ((206, 130, 30, 25), (244, 122, 24, 22), (232, 152, 26, 17), (188, 146, 20, 18), (262, 96, 14, 20)):
         body += _ell(cx, cy, rx, ry, _LUC, _WHITE, 2)
@@ -162,7 +162,7 @@ def _svg_ameloblastoma():
 
 
 def _svg_histology():
-    body = _title("Ameloblastoma: two patterns (OMS Reference p708-p710)")
+    body = _title("Ameloblastoma: two patterns (OMS p708-710)")
     body += _p("M20,34 h290 v170 h-290 Z", _MUC) + _p("M330,34 h290 v170 h-290 Z", _MUC)
     for cx, cy, r in ((92, 100, 46), (226, 140, 50)):
         body += _c(cx, cy, r, "#ede9fe", "#6d28d9")
@@ -181,7 +181,7 @@ def _svg_histology():
 
 
 def _svg_margins():
-    body = _title("Margins in ameloblastoma (OMS Reference p711-p712)")
+    body = _title("Margins in ameloblastoma (OMS p711-712)")
     body += _mandible(40, 40)
     body += _ell(214, 134, 34, 26)
     body += _ell(214, 134, 60, 46, "none", "#0369a1", 1.8, True)
@@ -193,7 +193,7 @@ def _svg_margins():
 
 
 def _svg_ceot():
-    body = _title("Driven snow appearance of CEOT (OMS Reference p714)")
+    body = _title("Driven snow appearance of CEOT (OMS p714)")
     body += _p("M20,34 h300 v190 h-300 Z", _BONE)
     body += _ell(170, 140, 104, 70, _LUC, _WHITE, 2)
     body += _p("M146,160 h48 v-22 q-12,-14 -24,0 q-12,-14 -24,0 Z", _WHITE)
@@ -208,7 +208,7 @@ def _svg_ceot():
 
 
 def _svg_aot():
-    body = _title("Adenomatoid odontogenic tumor (OMS Reference p716-p717)")
+    body = _title("Adenomatoid odontogenic tumor (OMS p716-717)")
     body += _p("M20,34 h300 v200 h-300 Z", _BONE)
     body += _ell(170, 144, 66, 76, _LUC, _WHITE, 2)
     body += _p("M152,160 C152,190 166,212 172,212 C178,212 192,190 190,160 Z", _WHITE)
@@ -224,7 +224,7 @@ def _svg_aot():
 
 
 def _svg_odontoma():
-    body = _title("Compound and complex odontoma (OMS Reference p717-p720)")
+    body = _title("Compound and complex odontoma (OMS p717-720)")
     for x0 in (20, 330):
         body += _p(f"M{x0},34 h290 v160 h-290 Z", _BONE)
     body += _ell(165, 112, 84, 56, _LUC, _WHITE, 2)
@@ -239,7 +239,7 @@ def _svg_odontoma():
 
 
 def _svg_cementoblastoma():
-    body = _title("Cementoblastoma and odontogenic myxoma (OMS Reference p720-p723)")
+    body = _title("Cementoblastoma and odontogenic myxoma (OMS p720-723)")
     body += _p("M20,34 h290 v176 h-290 Z", _BONE) + _p("M330,34 h290 v176 h-290 Z", _BONE)
     body += _p("M128,92 C118,72 130,52 146,58 C158,50 172,50 184,58 C200,52 212,72 202,92 L196,118 C190,150 180,160 176,122 L156,122 C152,160 140,150 134,118 Z", _WHITE)
     body += _ell(165, 150, 52, 42, _LUC, _LUC)
@@ -256,7 +256,7 @@ def _svg_cementoblastoma():
 
 
 def _svg_ossifying():
-    body = _title("Ossifying fibroma (OMS Reference p723)")
+    body = _title("Ossifying fibroma (OMS p723)")
     body += _mandible(40, 40)
     body += _p("M110,170 C130,200 190,204 220,177", _BONE)
     body += _ell(168, 150, 44, 36, "#e2e8f0", _LUC, 5)
@@ -269,7 +269,7 @@ def _svg_ossifying():
 
 
 def _svg_osteochondroma():
-    body = _title("Condylar osteochondroma and jaw osteoma (OMS Reference p726-p729)")
+    body = _title("Condylar osteochondroma and jaw osteoma (OMS p726-729)")
     body += _mandible(40, 50)
     body += _c(314, 60, 17, _BONE)
     body += _p("M308,44 C326,36 342,52 332,70", stroke="#0369a1", width=7)
@@ -281,7 +281,7 @@ def _svg_osteochondroma():
 
 
 def _svg_fibrous_dysplasia():
-    body = _title("Fibrous dysplasia (OMS Reference p731-p734)")
+    body = _title("Fibrous dysplasia (OMS p731-734)")
     body += _p("M20,40 h290 v180 h-290 Z", _BONE)
     for i, (r, col) in enumerate(((74, "#e7e5e4"), (60, "#d6d3d1"), (44, "#c7c2bd"))):
         body += _ell(165, 130, int(r * 1.6), r, col, col)
@@ -299,7 +299,7 @@ def _svg_fibrous_dysplasia():
 
 
 def _svg_cod():
-    body = _title("Periapical cemento-osseous dysplasia: three stages (OMS Reference p735)")
+    body = _title("Periapical cemento-osseous dysplasia: three stages (OMS p735)")
     for i, (x, label) in enumerate(((20, "I radiolucent, no sclerotic border"), (228, "II mixed, mottled"), (436, "III opaque with dark rim"))):
         body += _p(f"M{x},34 h184 v160 h-184 Z", _BONE)
         for dx in (48, 108):
@@ -319,7 +319,7 @@ def _svg_cod():
 
 
 def _svg_cherubism():
-    body = _title("Cherubism: Fordyce grades (OMS Reference p736-p737)")
+    body = _title("Cherubism: Fordyce grades (OMS p736-737)")
     for i, (x, g, note) in enumerate(((14, "Grade I", ["posterior mandible"]), (170, "Grade II", ["mandible plus", "both tuberosities"]), (326, "Grade III", ["extensive both jaws,", "eyes upturned"]), (482, "Grade IV", ["coronoid and condyle", "also involved"]))):
         body += _p(f"M{x+20},50 C{x+10},110 {x+30},150 {x+72},152 C{x+114},150 {x+134},110 {x+124},50 Z", _MUC)
         body += _c(x + 52, 74, 4, _INK) + _c(x + 92, 74, 4, _INK)
@@ -334,7 +334,7 @@ def _svg_cherubism():
 
 
 def _svg_kcot():
-    body = _title("KCOT: long spread, little expansion (OMS Reference p740-p742)")
+    body = _title("KCOT: long spread, little expansion (OMS p740-742)")
     body += _mandible(40, 40) + _teeth(60, 107, 5)
     body += _p("M128,130 C140,112 166,126 186,116 C200,106 216,126 236,108 C244,92 246,68 258,58 C272,50 280,62 276,84 C270,116 268,144 244,160 C222,172 204,154 184,164 C164,170 132,160 128,144 Z", _LUC, _WHITE, 2.4)
     body += _line(356, 66, 270, 70) + _line(356, 124, 220, 140) + _line(356, 178, 152, 108)
@@ -345,7 +345,7 @@ def _svg_kcot():
 
 
 def _svg_kcot_lining():
-    body = _title("KCOT lining (OMS Reference p743)")
+    body = _title("KCOT lining (OMS p743)")
     body += _p("M20,34 h380 v30 h-380 Z", "#f1f5f9")
     body += _p("M20,64 q19,-12 38,0 t38,0 t38,0 t38,0 t38,0 t38,0 t38,0 t38,0 t38,0 t38,0 v14 h-380 Z", "#f9a8d4")
     body += _p("M20,78 h380 v64 h-380 Z", "#fbcfe8")
@@ -368,7 +368,7 @@ def _svg_kcot_lining():
 
 
 def _svg_kcot_treatment():
-    return _flow("KCOT: choosing the operation, Bramley (OMS Reference p746-p747)", [
+    return _flow("KCOT: choosing the operation, Bramley (OMS p746-747)", [
         ("Small, spherical", "good access: intraoral enucleation"),
         ("Large or hard to reach, spherical", "extraoral enucleation; remove every fragment of lining"),
         ("Scalloped or small multilocular", "marginal excision, keep lower and posterior borders"),
@@ -379,7 +379,7 @@ def _svg_kcot_treatment():
 
 
 def _svg_gorlin():
-    body = _title("Basal cell nevus (Gorlin) syndrome (OMS Reference p748-p750)")
+    body = _title("Basal cell nevus (Gorlin) syndrome (OMS p748-750)")
     body += _b(226, 98, 188, 46, ["Autosomal dominant,", "both sexes equally"], _SLT, 10)
     boxes = (
         (14, 32, ["Face", "frontal bossing, hypertelorism,", "mandibular prognathism"], _AMB),
@@ -454,7 +454,7 @@ _add("segmental_resection_disarticulation", _svg_segmental(),
       _q("Airway precaution anteriorly?", "Secure genioglossus forward", "p700")],
      "Segmental Resection",
      [("Body", "Intraoral", "Ligate bundle", "IMF or reconstruction plate (p700)."),
-      ("With condyle", "Extraoral", "Hinds plus Risdon", "Plate with condylar prosthesis (p700-p701)."),
+      ("With condyle", "Extraoral", "Hinds plus Risdon", "Plate with condylar prosthesis (p700-701)."),
       ("Midline", "Extraoral", "Genial muscles", "Plate contoured before excision (p702).")])
 
 _add("maxillectomy", _svg_maxillectomy(),
@@ -471,7 +471,7 @@ _add("reconstruction_after_resection", _svg_reconstruction(),
       _q("Wait after extraction before extraoral grafting?", "6 to 8 weeks", "p706"),
       _q("Waiting period before delayed reconstruction?", "Usually 6 months", "p707")],
      "Reconstruction",
-     [("Immediate", "Single stage", "Early function", "Risk of recurrence in graft and infection (p704-p706)."),
+     [("Immediate", "Single stage", "Early function", "Risk of recurrence in graft and infection (p704-706)."),
       ("Delayed", "Second stage", "IMF or plate", "Prevents cicatricial displacement (p706).")])
 
 _add("ameloblastoma_clinical_radiology", _svg_ameloblastoma(),
@@ -517,7 +517,7 @@ _add("mixed_tumors_aot", _svg_aot(),
      "Mixed Tumors",
      [("Ameloblastic fibroma", "No hard tissue", "Enucleate", "Mandibular third molar area (p715)."),
       ("Fibro-odontoma", "Enamel and dentin", "Enucleate", "Children, males 3:1 (p715)."),
-      ("AOT", "Capsule", "Enucleate", "Anterior maxilla, recurrence rare (p716-p717).")])
+      ("AOT", "Capsule", "Enucleate", "Anterior maxilla, recurrence rare (p716-717).")])
 
 _add("odontoma", _svg_odontoma(),
      [_q("Is it a true neoplasm?", "No", "p717"),
@@ -549,8 +549,8 @@ _add("osteoma_osteoblastoma_osteochondroma", _svg_osteochondroma(),
       _q("Old name of osteoblastoma?", "Giant osteoid osteoma", "p728"),
       _q("Cap of osteochondroma?", "Hyaline cartilage", "p729")],
      "Bone Tumors",
-     [("Osteoma", "Mature bone", "Peripheral or endosteal", "Conservative excision (p726-p727)."),
-      ("Osteoblastoma", "Over 2 cm", "Active osteoblasts", "Complete excision (p728-p729)."),
+     [("Osteoma", "Mature bone", "Peripheral or endosteal", "Conservative excision (p726-727)."),
+      ("Osteoblastoma", "Over 2 cm", "Active osteoblasts", "Complete excision (p728-729)."),
       ("Osteochondroma", "Cartilage cap", "Condyle, coronoid", "Excise; no recurrence reported (p729).")])
 
 _add("fibrous_dysplasia", _svg_fibrous_dysplasia(),
@@ -559,7 +559,7 @@ _add("fibrous_dysplasia", _svg_fibrous_dysplasia(),
       _q("Contraindicated therapy?", "Radiation", "p734")],
      "Fibrous Dysplasia",
      [("Monostotic", "80-85%", "One bone", "Maxilla more than mandible (p731)."),
-      ("Polyostotic", "Uncommon", "Several bones", "McCune-Albright in females (p731-p733)."),
+      ("Polyostotic", "Uncommon", "Several bones", "McCune-Albright in females (p731-733)."),
       ("Treatment", "Contour", "After growth", "Regrowth 25 to 50% (p734).")])
 
 _add("cemento_osseous_dysplasias", _svg_cod(),
@@ -567,7 +567,7 @@ _add("cemento_osseous_dysplasias", _svg_cod(),
       _q("Focal type patient?", "White females 40 to 50", "p734"),
       _q("Avoid in florid disease?", "Extraction, biopsy and trauma", "p736")],
      "Dysplasia",
-     [("Periapical", "Lower anterior", "3 stages", "No treatment (p734-p735)."),
+     [("Periapical", "Lower anterior", "3 stages", "No treatment (p734-735)."),
       ("Focal", "Posterior mandible", "Curettage biopsy", "Not separable from bone (p734)."),
       ("Florid", "Bilateral", "Cotton wool", "Osteomyelitis risk (p736).")])
 
@@ -578,7 +578,7 @@ _add("cherubism_giant_cell_granuloma", _svg_cherubism(),
      "Giant Cell Lesions",
      [("Cherubism", "Inherited", "Bilateral", "Involutes after puberty (p737)."),
       ("CGCG nonaggressive", "Slow", "Curettage", "Painless swelling (p738)."),
-      ("CGCG aggressive", "Rapid", "Resection", "Pain and root resorption (p738-p739).")])
+      ("CGCG aggressive", "Rapid", "Resection", "Pain and root resorption (p738-739).")])
 
 _add("kcot_features", _svg_kcot(),
      [_q("Who coined keratocyst?", "Philipsen, 1956", "p739"),
@@ -625,23 +625,23 @@ TUMOR_COMPARISONS.extend([
 ])
 
 TUMOR_CHEAT_KEY_POINTS.extend([
-    "Benign jaw tumors (Ch 38): ameloblastoma 18% of odontogenic tumors, mandible to maxilla 5:1, margin about 2 cm, never curette; AOT anterior maxilla with impacted canine; CEOT driven snow; myxoma tennis racket; fibrous dysplasia ground glass, no radiotherapy; CGCG check calcium and PTH; KCOT lining 5-8 cells, PTCH, Carnoy's 1.54 mm (OMS Reference, p692-p751).",
+    "Benign jaw tumors (Ch 38): ameloblastoma 18% of odontogenic tumors, mandible to maxilla 5:1, margin about 2 cm, never curette; AOT anterior maxilla with impacted canine; CEOT driven snow; myxoma tennis racket; fibrous dysplasia ground glass, no radiotherapy; CGCG check calcium and PTH; KCOT lining 5-8 cells, PTCH, Carnoy's 1.54 mm (OMS p692-751).",
 ])
 
 TUMOR_CHEAT_SECTIONS["ch38"] = {
     "title": "Benign Jaw Tumors (Ch 38): Numbers and Names",
     "content": """| Item | Exact Value / Fact (`OMS Reference`) |
 |---|---|
-| Ameloblastoma | **1%** of oral, **18%** of odontogenic tumors; age **36**; **5:1** `[p707-p708]` |
+| Ameloblastoma | **1%** of oral, **18%** of odontogenic tumors; age **36**; **5:1** `[p707-708]` |
 | Curettage recurrence | Multicystic **55-100%**, unicystic **18-25%**; margin **2 cm** `[p711]` |
 | Malignant change | **2-4%**, lung and long bones `[p708]` |
 | CEOT | Pindborg **1955**; **1%**; recurrence **15%** `[p714]` |
-| AOT | **10-20** years; females **65%**; maxilla **65%**; canine **74%** `[p716-p717]` |
+| AOT | **10-20** years; females **65%**; maxilla **65%**; canine **74%** `[p716-717]` |
 | Ameloblastic fibroma | Recurrence **20%** `[p715]` |
 | Myxoma | **9.2%**; recurrence **25%**, also given as **33%** `[p720, p722]` |
-| Ossifying fibroma | Female **5:1**; juvenile under **15**, recurs **30-58%** `[p723-p726]` |
+| Ossifying fibroma | Female **5:1**; juvenile under **15**, recurs **30-58%** `[p723-726]` |
 | Fibrous dysplasia | Monostotic **80-85%**; regrowth **25-50%** `[p731, p734]` |
-| CGCG | Mandible **72%**; females **2:1**; recurrence **10-50%** or more `[p738-p739]` |
+| CGCG | Mandible **72%**; females **2:1**; recurrence **10-50%** or more `[p738-739]` |
 | KCOT | **5-11%**; **49%** at angle; recurrence **2.5-62%** `[p740, p743]` |
 | Carnoy's solution | **60:30:10**; **3-15** min; **1.54 mm** in 5 min `[p746]` |
 | Maxillectomy | Antibiotics **5-7** days; obturator out at **15** days `[p704]` |""",

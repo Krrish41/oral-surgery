@@ -26,7 +26,7 @@ def _arch(cx, removed_upper, removed_lower):
 
 
 def _svg_extractions():
-    body = _title("Surgical extraction patterns (OMS Reference p440-p442)")
+    body = _title("Surgical extraction patterns (OMS p440-442)")
     body += _arch(170, 5, 4) + _arch(470, 4, 5)
     body += _b(70, 326, 200, 46, ["Class II", "upper 5 (or none), lower 4"], _BLU, 10)
     body += _b(370, 326, 200, 46, ["Class III", "upper 4, lower 5"], _AMB, 10)
@@ -42,7 +42,7 @@ def _incisors(ox, oy, up_tilt, low_tilt, overjet, color):
 
 
 def _svg_decompensation():
-    body = _title("Decompensation increases the overjet (OMS Reference p442-p443)")
+    body = _title("Decompensation increases the overjet (OMS p442-443)")
     for row, (name, before, after) in enumerate((("Class II", (-10, 16, 16), (8, 0, 42)), ("Class III", (16, -12, -10), (2, 2, -34)))):
         y = 40 + row * 140
         body += _t(20, y + 60, name, 12, "#0f172a", weight="bold")
@@ -55,7 +55,7 @@ def _svg_decompensation():
 
 
 def _svg_openbite():
-    body = _title("Open bite: level segments separately (OMS Reference p444-p445)")
+    body = _title("Open bite: level segments separately (OMS p444-445)")
     for i, (x, y) in enumerate(((60, 96), (96, 96), (132, 96), (168, 96), (214, 66), (250, 60), (286, 60), (322, 60), (358, 66), (404, 96), (440, 96), (476, 96), (512, 96))):
         body += f'<rect x="{x}" y="{y}" width="28" height="40" rx="6" fill="#ffffff" stroke="#475569" stroke-width="1.6"/>'
         body += _dot(x + 14, y + 20, "#0369a1", 3)
@@ -68,7 +68,7 @@ def _svg_openbite():
 
 
 def _svg_model():
-    body = _title("Marking the maxillary cast (OMS Reference p448)")
+    body = _title("Marking the maxillary cast (OMS p448)")
     body += _path("M80 70 L560 70 L560 200 L80 200 Z", "#94a3b8", 1.6)
     body += _path("M80 100 L560 100", "#b91c1c", 2)
     body += _t(566, 104, "base line", 10, "#0f172a")
@@ -81,7 +81,7 @@ def _svg_model():
     return _svg(640, 318, body)
 
 
-_add("orthog_ch26_principles", _flow("Three phases (OMS Reference p440)", [
+_add("orthog_ch26_principles", _flow("Three phases (OMS p440)", [
     ("Presurgical orthodontics", "3 to 12 months; decompensate"),
     ("Surgery", "3 to 8 days in hospital; 3 to 8 weeks with surgeon"),
     ("Postsurgical detailing", "3 to 6 months"),
@@ -99,7 +99,7 @@ _add("orthog_ch26_extractions", _svg_extractions(), [
     ("Surgical class III", "Upper first, lower second premolars"),
     ("Extraction threshold", "Over 6 mm deficiency"),
 ], "Extraction Patterns", [
-    ("Class II", "Upper 5 or none", "Lower 4", "p440-p441."),
+    ("Class II", "Upper 5 or none", "Lower 4", "p440-441."),
     ("Class III", "Upper 4", "Lower 5", "p441."),
 ])
 _add("orthog_ch26_ap_transverse", _svg_decompensation(), [
@@ -120,7 +120,7 @@ _add("orthog_ch26_vertical", _svg_openbite(), [
     ("Short face deep bite", "Level upper only", "Extrude later", "p445."),
     ("Long face deep bite", "Level by intrusion", "Before surgery", "p445."),
 ])
-_add("orthog_ch26_postsurgical", _flow("After surgery (OMS Reference p447)", [
+_add("orthog_ch26_postsurgical", _flow("After surgery (OMS p447)", [
     ("4 to 6 weeks", "rest and consolidation"), ("Remove", "splint and stabilizing wires"),
     ("Settle", "light wires, box elastics"), ("Retain", "prevent relapse"),
 ], cols=4), [

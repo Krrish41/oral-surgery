@@ -20,7 +20,7 @@ CHAPTERS = [
         "Maxillary Sinus: Anatomy, Blood and Nerve Supply, Growth, Physiology and Functions",
         "12 min read",
         [
-            "Described in 1651 by Nathaniel Highmore, hence the antrum of Highmore; it is the largest paranasal sinus (OMS Reference, p825).",
+            "Described in 1651 by Nathaniel Highmore, hence the antrum of Highmore; it is the largest paranasal sinus (OMS p825).",
             "Average 3.5 (anteroposterior) x 3.2 (height) x 2.5 cm (width); volume 15-30 mL; ostium 3-6 mm opening into the middle meatus (p825).",
             "Pyramid: base is the lateral wall of the nose, apex points into the zygomatic process of the maxilla (p825).",
             "Lining is the schneiderian membrane: mucus secreting, pseudostratified, ciliated, columnar epithelium (p826).",
@@ -127,11 +127,11 @@ In early stages the sinus is **high in the maxilla**; it later grows downward by
         "Applied Surgical Anatomy of the Maxillary Sinus",
         "13 min read",
         [
-            "Roots of the second molar are closest to the floor, then first molar, third molar, second premolar, first premolar and canine (OMS Reference, p826).",
+            "Roots of the second molar are closest to the floor, then first molar, third molar, second premolar, first premolar and canine (OMS p826).",
             "The floor of the sinus is about 1.25 cm below the floor of the nose (p828); the antrostomy section gives about 1.5 cm (p842).",
             "Antral puncture: middle meatus in children, inferior meatus in adults (p828).",
             "Canine fossa wall is very thin: used for diagnostic aspiration and the Caldwell-Luc operation (p828).",
-            "A foreign body that does not move on serial films is trapped in polyps or mucosa, or lies between lining and bone (p828-p829).",
+            "A foreign body that does not move on serial films is trapped in polyps or mucosa, or lies between lining and bone (p828-829).",
         ],
         "Do not chase a broken upper molar root with blind force: that is how it ends up in the antrum.",
         (
@@ -147,7 +147,7 @@ In early stages the sinus is **high in the maxilla**; it later grows downward by
 - **Von Bornsdorff (1925):** roots of the **second molar** were closest to the floor; **Paatero (1939)** confirmed this.
 - Order of frequency after the second molar: **first molar, third molar, second premolar, first premolar, canine**.
 - Periapical films show the close proximity of upper posterior roots to the sinus floor (Figs 41.3A to C)."""),
-            ("Children and Young Adults", """(`OMS Reference` [p826-p827])
+            ("Children and Young Adults", """(`OMS Reference` [p826-827])
 
 - The sinus reaches its normal adult size by the age of **15 years**, so the risk of creating an oroantral fistula is **less in children and young adults**.
 - In adults the roots are usually in proximity to the floor.
@@ -161,7 +161,7 @@ In early stages the sinus is **high in the maxilla**; it later grows downward by
     - Lies close to the sinus and may be displaced into it, especially with **conical roots** (Fig. 41.4).
     - Attempts to remove broken apices may displace them into the sinus if extreme care is not taken.
     - An unerupted third molar in the tuberosity is a **line of weakness**: extracting the adjacent second molar may fracture the tuberosity."""),
-            ("Lining of the Sinus; Cracks and Fractures of the Floor", """(`OMS Reference` [p827-p828])
+            ("Lining of the Sinus; Cracks and Fractures of the Floor", """(`OMS Reference` [p827-828])
 
 **Lining**
 
@@ -215,7 +215,7 @@ In early stages the sinus is **high in the maxilla**; it later grows downward by
 **Canine fossa**
 
 - The wall is very thin here. Used for (1) diagnostic aspiration and (2) the site of the **Caldwell-Luc** operation (antral exploration with or without an intraoral antrostomy)."""),
-            ("Fractures and Foreign Bodies", """(`OMS Reference` [p828-p829])
+            ("Fractures and Foreign Bodies", """(`OMS Reference` [p828-829])
 
 **Middle third fractures**
 
@@ -253,7 +253,7 @@ In early stages the sinus is **high in the maxilla**; it later grows downward by
         "Clinical Examination and Radiology of the Maxillary Sinus",
         "12 min read",
         [
-            "Transillumination: the affected sinus transmits less light (OMS Reference, p829).",
+            "Transillumination: the affected sinus transmits less light (OMS p829).",
             "Extraoral views: OM, lateral skull, submentovertex, linear tomography, OPG and CT; intraoral views: occlusal, lateral occlusal and periapical (p829).",
             "The 15 degree OM view shows a horizontal fluid level that stays horizontal when the head is tilted (p830).",
             "Normal antral lining is 1-2 mm and may increase 10-15 times in sinusitis (p831).",
@@ -271,7 +271,7 @@ In early stages the sinus is **high in the maxilla**; it later grows downward by
 - **Extraoral:** pain and tenderness, swelling over the prominence of the cheek bones.
 - **Intraoral:** pain, tenderness and swelling over the maxilla between the **canine fossa and the zygomatic buttress**.
 - **Transillumination:** the affected sinus shows decreased transmission of light due to fluid, debris, pus and thickened mucosa."""),
-            ("Radiographic Views and the Normal Antrum", """(`OMS Reference` [p829-p830])
+            ("Radiographic Views and the Normal Antrum", """(`OMS Reference` [p829-830])
 
 | Extraoral views | Intraoral views |
 |---|---|
@@ -352,10 +352,10 @@ In early stages the sinus is **high in the maxilla**; it later grows downward by
         "Odontogenic Sinusitis: Etiology, Spread from Apical Abscess, Features and Management",
         "10 min read",
         [
-            "Odontogenic sinusitis is inflammation of the mucosa of any paranasal sinus; all or most together is pansinusitis (OMS Reference, p831).",
+            "Odontogenic sinusitis is inflammation of the mucosa of any paranasal sinus; all or most together is pansinusitis (OMS p831).",
             "Maxillary sinusitis is usually odontogenic because of the close relation to the teeth (p831).",
             "A blocked ostium traps mucus, and bacterial growth then produces infection (p831).",
-            "Periapical abscess is the commonest oral source (15-20%) (p831-p832).",
+            "Periapical abscess is the commonest oral source (15-20%) (p831-832).",
             "Pain from a confined apical abscess eases after 12-24 hours when pus breaks into the antrum (p832).",
         ],
         "Sudden relief of a severe upper molar toothache followed by foul unilateral nasal discharge means the pus has entered the antrum.",
@@ -389,7 +389,7 @@ In early stages the sinus is **high in the maxilla**; it later grows downward by
 - The ostium is in the middle meatus, **higher than the sinus floor**; sinusitis is aggravated when it becomes oedematous and drainage suffers.
 - Vascularity of the sinus is very high.
 - Close relation to the roots means symptoms may be **referred to the teeth**."""),
-            ("Spread from an Apical Abscess: Clinical Features and Diagnosis", """(`OMS Reference` [p831-p832])
+            ("Spread from an Apical Abscess: Clinical Features and Diagnosis", """(`OMS Reference` [p831-832])
 
 - The commonest cause of spread of oral infection to the antrum is a **periapical abscess (15-20%)**.
 - Teeth most likely involved: **first molars, second molars** and others (studies vary); here the antral floor intrudes between the roots.

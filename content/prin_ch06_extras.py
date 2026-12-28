@@ -8,7 +8,7 @@ from content.prin_extras import (
 
 
 def _svg_autoclave_cycle():
-    body = _title("Autoclave cycle: three phases (OMS Reference p126-p127)")
+    body = _title("Autoclave cycle: three phases (OMS p126-127)")
     body += _line(60, 230, 610, 230) + _line(60, 230, 60, 36)
     body += _t(613, 233, "time", 10) + _t(16, 34, "temp.", 10)
     body += ('<path d="M60 220 L85 180 L100 200 L125 150 L140 172 L165 115 L180 135 L215 80 '
@@ -23,7 +23,7 @@ def _svg_autoclave_cycle():
 
 
 def _svg_zones():
-    body = _title("Operating theater zones and fumigation (OMS Reference p136, p138)")
+    body = _title("Operating theater zones and fumigation (OMS p136, p138)")
     rings = [(14, 30, 400, 260, "#e2e8f0", "1 Outer (general access): reception, office"),
              (40, 62, 348, 208, "#e0f2fe", "2 Clean (limited access): corridors, staff room"),
              (66, 94, 296, 156, "#fef3c7", "3 Restricted: properly clothed staff, anesthetic room"),
@@ -41,7 +41,7 @@ def _svg_zones():
 
 
 def _svg_scrub():
-    body = _title("Direction of the surgical scrub (OMS Reference p138)")
+    body = _title("Direction of the surgical scrub (OMS p138)")
     # raised hand and forearm
     body += ('<path d="M250 262 L238 170 Q230 140 214 116 Q206 102 217 98 Q226 96 236 114 L246 128 L243 62 '
              'Q243 50 252 50 Q261 50 262 62 L266 108 L270 46 Q271 35 280 35 Q289 35 289 47 L289 108 L298 54 '
@@ -59,7 +59,7 @@ def _svg_scrub():
 
 
 def _svg_site():
-    body = _title("Skin preparation: center outward (OMS Reference p139-p140)")
+    body = _title("Skin preparation: center outward (OMS p139-140)")
     body += '<ellipse cx="200" cy="160" rx="92" ry="112" fill="#fde68a" stroke="#92400e" stroke-width="1.6"/>'
     body += '<path d="M106 120 Q200 10 294 120 Q200 76 106 120 Z" fill="#bae6fd" stroke="#0369a1" stroke-width="1.5"/>'
     body += '<path d="M90 268 Q200 232 310 268 L310 296 L90 296 Z" fill="#bbf7d0" stroke="#15803d" stroke-width="1.5"/>'
@@ -75,17 +75,17 @@ def _svg_site():
     return _svg(640, 306, body)
 
 
-_add("prin_ch06_definitions_classification", _flow("Instrument classification (OMS Reference p121-p122)", [
+_add("prin_ch06_definitions_classification", _flow("Instrument classification (OMS p121-122)", [
     ("Critical", "penetrate mucosa or contact bone or blood: scalpel, burs, needles, scalers: STERILIZE"),
     ("Semicritical", "contact mucosa only: mirror, handpiece: heat or high-level disinfectant"),
     ("Noncritical", "contact intact skin: X-ray head, face bow, BP cuff: low or intermediate level"),
 ]), [("Sterilization", "Destruction or removal of all microbial forms"), ("Asepsis", "Avoidance of pathogenic organisms"),
      ("Antisepsis", "Inhibits growth on contact; not necessarily sterile")], "Instrument Classes", [
-    ("Critical", "Sterilize", "Penetrates tissue", "Surgical instruments, blades, burs, needles, scalers (p121-p122)."),
+    ("Critical", "Sterilize", "Penetrates tissue", "Surgical instruments, blades, burs, needles, scalers (p121-122)."),
     ("Semicritical", "Heat or HLD", "Touches mucosa", "Mirrors and handpieces (p122)."),
     ("Noncritical", "Clean and disinfect", "Intact skin", "X-ray heads, face bows, oximeter, BP cuff (p122)."),
 ])
-_add("prin_ch06_instrument_processing", _flow("Instrument processing chain (OMS Reference p122-p124, p132)", [
+_add("prin_ch06_instrument_processing", _flow("Instrument processing chain (OMS p122-124, p132)", [
     ("1 Transport", "separate tray; needles burnt, cut, sharps box"), ("2 Clean", "utility gloves; ultrasonic or washer disinfector"),
     ("3 Pack", "porous wrap, indicator inside, no pins"), ("4 Sterilize", "label contents, date, autoclave, load"),
     ("5 Store", "8 inches off floor, 18 from ceiling"), ("Rule", "sterile does not mean clean: clean first"),
@@ -99,27 +99,27 @@ _add("prin_ch06_autoclave", _svg_autoclave_cycle(), [
     ("Porous load", "121 C, 20 psi, 20 minutes"), ("Wrapped loads", "20 to 30 minutes"),
 ], "Autoclave Cycles", [
     ("Gravity displacement", "Nonvacuum", "Steam pushes air down", "Downward displacement sterilizer (p126)."),
-    ("Class B", "Pre and post vacuum", "3 or more pulses", "For wrapped, hollow, porous loads (p126-p127)."),
-    ("Bench model", "136 C", "32 psi, 5 min", "Steam enters the top (p127-p128)."),
+    ("Class B", "Pre and post vacuum", "3 or more pulses", "For wrapped, hollow, porous loads (p126-127)."),
+    ("Bench model", "136 C", "32 psi, 5 min", "Steam enters the top (p127-128)."),
 ])
-_add("prin_ch06_monitoring", _flow("Monitoring sterilization (OMS Reference p128-p129)", [
+_add("prin_ch06_monitoring", _flow("Monitoring sterilization (OMS p128-129)", [
     ("Mechanical", "time, temperature, pressure gauges and printout"), ("Chemical", "Brown's ampoule red-amber-green; autoclave tape; Bowie-Dick 134 C 3.5 min"),
     ("Biological", "weekly spore test: G. stearothermophilus (autoclave), B. atrophaeus (dry heat)"),
 ]), [("Autoclave spore", "Geobacillus stearothermophilus"), ("Dry heat spore", "Bacillus atrophaeus"), ("Bowie-Dick", "134 C for 3.5 minutes")],
     "Monitoring", [
     ("Mechanical", "Every load", "Gauges", "Incorrect readings warn; correct ones do not prove sterility (p128)."),
     ("Chemical", "Every pack", "Color change", "Indicator inside every package (p124)."),
-    ("Biological", "Weekly", "Spores", "Geobacillus or Bacillus atrophaeus (p128-p129)."),
+    ("Biological", "Weekly", "Spores", "Geobacillus or Bacillus atrophaeus (p128-129)."),
 ])
-_add("prin_ch06_dry_heat", _flow("Dry heat and other heat methods (OMS Reference p128-p131)", [
+_add("prin_ch06_dry_heat", _flow("Dry heat and other heat methods (OMS p128-131)", [
     ("Hot air 160 C", "60-120 min"), ("170 C / 150 C / 140 C", "60 / 150 / 180 min"), ("Forced air 190 C", "12 min wrapped, 6 unwrapped"),
     ("Glass beads 220 C", "10 seconds, clean small files"), ("Boiling 100 C", "10 min; spores need 24 h"), ("Hot oil 175 C", "15 min"),
 ]), [("Dry heat mechanism", "Dehydration and oxidation"), ("Glass bead", "220 C, 10 s")], "Heat Methods", [
-    ("Hot air oven", "160 C", "60-120 min", "Glassware, sharps; not fabric, rubber, plastic (p128-p130)."),
+    ("Hot air oven", "160 C", "60-120 min", "Glassware, sharps; not fabric, rubber, plastic (p128-130)."),
     ("Glass bead", "220 C", "10 s", "Endodontic files and burs (p129)."),
     ("Boiling", "100 C", "Not sterile", "Not for penetrating instruments (p131)."),
 ])
-_add("prin_ch06_eto_vapor_radiation", _flow("Non-heat and vapor methods (OMS Reference p130-p131)", [
+_add("prin_ch06_eto_vapor_radiation", _flow("Non-heat and vapor methods (OMS p130-131)", [
     ("Ethylene oxide", "alkylation; heat sensitive items; toxic, explosive"), ("Chemical vapor", "formaldehyde, 127-132 C, 20-40 psi, 30 min"),
     ("Gamma (cobalt-60)", "industrial disposables; no heat"), ("Ultraviolet", "air purification; poor penetration"),
     ("Infrared", "dry heat; no penetration"), ("Degassing", "plastics 1-7 days after ETO"),
@@ -128,7 +128,7 @@ _add("prin_ch06_eto_vapor_radiation", _flow("Non-heat and vapor methods (OMS Ref
     ("Chemiclave", "Vapor", "No corrosion", "Handpieces, burs, pliers (p131)."),
     ("Irradiation", "Gamma, UV, IR", "DNA damage", "Industry and theater air (p131)."),
 ])
-_add("prin_ch06_disinfection", _flow("Chemical disinfectants (OMS Reference p132-p134)", [
+_add("prin_ch06_disinfection", _flow("Chemical disinfectants (OMS p132-134)", [
     ("Glutaraldehyde 2%", "20 min disinfect; 6-10 h sterilize"), ("Formaldehyde", "large equipment; irritant"),
     ("Chlorhexidine", "not spores, fungi, viruses"), ("Hypochlorite 1:10", "fresh; surfaces; kills HBV"),
     ("Alcohol 70%", "low level; no spores"), ("Phenolics", "intermediate; residual activity"),
@@ -138,13 +138,13 @@ _add("prin_ch06_disinfection", _flow("Chemical disinfectants (OMS Reference p132
     ("Hypochlorite", "Surface", "1:10 fresh", "Inactivated by blood and pus (p133)."),
     ("Phenolics", "Intermediate", "Not sporicidal", "Walls, floors, furniture (p134)."),
 ])
-_add("prin_ch06_antiseptics", _flow("Antiseptics (OMS Reference p134-p135)", [
+_add("prin_ch06_antiseptics", _flow("Antiseptics (OMS p134-135)", [
     ("Ethanol 70%", "needle site; poor sporicidal"), ("Isopropyl 60-70%", "degreasing; twice as toxic"),
     ("Benzalkonium", "Gram-positive mainly"), ("Hexachlorophene", "Gram-positive; dry skin; iodine sensitive"),
     ("Iodophor", "widest: bacteria, spores, viruses, fungi; 5-10 min"), ("Hypochlorite 1:9", "3 min surface"),
 ]), [("Iodine carrier", "Polyvinylpyrrolidone"), ("Iodophor time", "5 to 10 minutes")], "Antiseptics", [
     ("Iodophor", "Broad", "Residual", "Most effective antiseptic (p135)."),
-    ("Hexachlorophene", "Gram-positive", "Cumulative", "For iodine sensitive patients (p134-p135)."),
+    ("Hexachlorophene", "Gram-positive", "Cumulative", "For iodine sensitive patients (p134-135)."),
     ("Alcohol", "Cleansing", "Evaporates", "Not for instrument sterilization (p134)."),
 ])
 _add("prin_ch06_operating_room", _svg_zones(), [("Fumigation chemical", "40% formalin, 30 min"), ("Humidity", "Over 70%"),
@@ -173,7 +173,7 @@ PRIN_COMPARISONS.extend([
      "table": [["Applied to", "Living tissue", "Nonvital objects"], ["Toxicity", "Lower", "Higher"]]},
 ])
 PRIN_CHEAT_KEY_POINTS.append(
-    "Asepsis (Ch 6): 121 C 15 psi 15 min; hot air 160 C 60-120 min; glass beads 220 C 10 s; glutaraldehyde 2% 6-10 h; fumigate with 40% formalin (OMS Reference, p127-p136).")
+    "Asepsis (Ch 6): 121 C 15 psi 15 min; hot air 160 C 60-120 min; glass beads 220 C 10 s; glutaraldehyde 2% 6-10 h; fumigate with 40% formalin (OMS p127-136).")
 PRIN_CHEAT_SECTIONS["ch06"] = {
     "title": "Asepsis and Sterilization (Ch 6): Numbers",
     "content": """| Item | Exact Value (`OMS Reference`) |

@@ -33,7 +33,7 @@ def _add(tid, flow_title, steps, cards, preset_title, types):
 # ================================================================ Chapter 42
 _add(
     _P + "etiology_classification_pathways_abscess_cellulitis",
-    "Odontogenic infection: sources, forms and course (OMS Reference p851-p855)",
+    "Odontogenic infection: sources, forms and course (OMS p851-855)",
     [
         ("Sources", "pulp disease, periodontal disease, infected cyst or odontome, root fragment, residual infection, pericoronal infection"),
         ("Pulp pathway", "decay, necrosis, anaerobic reservoir, egress into alveolar bone"),
@@ -60,7 +60,7 @@ _add(
 
 _add(
     _P + "microbiology_and_antibiotic_therapy_of_odontogenic_infection",
-    "Microbiology and antibiotic therapy (OMS Reference p855-p856, p863-p864)",
+    "Microbiology and antibiotic therapy (OMS p855-856, p863-864)",
     [
         ("Aerobes", "viridans streptococci, about 80%: S. milleri, sanguis, salivarius, mutans"),
         ("Anaerobes", "peptococci; Porphyromonas, Prevotella; Fusobacterium is the most virulent"),
@@ -87,7 +87,7 @@ _add(
 
 _add(
     _P + "spread_of_orofacial_infection_lymph_nodes_barriers",
-    "Spread of orofacial infection (OMS Reference p857-p859)",
+    "Spread of orofacial infection (OMS p857-859)",
     [
         ("Routes", "direct continuity; lymphatics to nodes; bloodstream (emissary veins to cavernous sinus)"),
         ("Submandibular nodes", "all maxillary teeth and mandibular teeth except incisors"),
@@ -114,7 +114,7 @@ _add(
 
 _add(
     _P + "evaluation_of_patient_with_orofacial_infection_imaging",
-    "Evaluation of the patient with orofacial infection (OMS Reference p859-p863)",
+    "Evaluation of the patient with orofacial infection (OMS p859-863)",
     [
         ("Immediate hospital", "toxic, CNS changes, airway compromise: aggressive medical and surgical treatment"),
         ("History", "onset, toothache, chills, hospitalization, trauma, recurrence, swelling rate, airway"),
@@ -126,7 +126,7 @@ _add(
     [
         ("Triad for immediate hospitalization?", "Toxic, CNS changes, airway compromise (OMS Reference [p859])."),
         ("Pulse rise per degree of fever?", "10 beats per minute (OMS Reference [p860])."),
-        ("Acute lymph node feel?", "Soft, tender, enlarged with edema; chronic nodes are firm and nontender (OMS Reference [p860-p861])."),
+        ("Acute lymph node feel?", "Soft, tender, enlarged with edema; chronic nodes are firm and nontender (OMS Reference [p860-861])."),
         ("Gold standard imaging?", "CT (OMS Reference [p861])."),
         ("Normal submandibular node size on CT?", "Not more than 1.5 cm, homogeneous and nonenhancing (OMS Reference [p862])."),
     ],
@@ -141,7 +141,7 @@ _add(
 
 _add(
     _P + "principles_of_management_incision_drainage_hiltons_method",
-    "Management of acute extensive infection (OMS Reference p856-p866)",
+    "Management of acute extensive infection (OMS p856-866)",
     [
         ("Three pillars", "hospitalize; aggressive medical treatment; aggressive surgery with airway"),
         ("Hilton's method", "ethyl chloride; stab at fluctuation; sinus forceps; open parallel to vital structures; drain 24 hours"),
@@ -159,7 +159,7 @@ _add(
     ],
     "Infection Management",
     [
-        ("Hilton's method", "Steps", "Stab | Forceps | Drain", "Does not damage nearby vessels or nerves (p856-p857)."),
+        ("Hilton's method", "Steps", "Stab | Forceps | Drain", "Does not damage nearby vessels or nerves (p856-857)."),
         ("Airway", "Seven options", "Tracheotomy | Fiberoptic | Jet ventilation", "Secure the airway first (p864)."),
         ("Needle decompression", "Before intubation", "14-18 gauge", "For pterygomandibular, peritonsillar, lateral pharyngeal (p865)."),
         ("Review", "Early | Late", "48-72 hours", "Malaise is the earliest sign of recovery (p866)."),
@@ -168,7 +168,7 @@ _add(
 
 _add(
     _P + "fascial_spaces_cervical_fascia_classification",
-    "Fascial spaces and cervical fascia (OMS Reference p867-p869)",
+    "Fascial spaces and cervical fascia (OMS p867-869)",
     [
         ("Cervical fascia", "superficial; deep: superficial, pretracheal, prevertebral layers"),
         ("Space 3", "pretracheal: mediastinitis, empyema, pericardial effusion"),
@@ -186,7 +186,7 @@ _add(
     ],
     "Fascial Space",
     [
-        ("Grodinsky and Holyoke", "1938", "Spaces 1, 2, 3, 3A, 4", "Potential spaces of the neck (p867-p868)."),
+        ("Grodinsky and Holyoke", "1938", "Spaces 1, 2, 3, 3A, 4", "Potential spaces of the neck (p867-868)."),
         ("Danger space", "Space 4", "Alar | Prevertebral", "Direct route to the posterior mediastinum (p868)."),
         ("Primary spaces", "Direct", "Maxillary | Mandibular", "Odontogenic infection arrives directly (p869)."),
         ("Clinical groups", "Four", "Face | Suprahyoid | Infrahyoid | Total neck", "Classification by clinical significance (p869)."),
@@ -195,7 +195,7 @@ _add(
 
 _add(
     _P + "primary_maxillary_spaces_lip_canine_palatal_buccal_infratemporal",
-    "Maxillary spaces (OMS Reference p869-p876)",
+    "Maxillary spaces (OMS p869-876)",
     [
         ("Upper lip", "vestibular abscess; valveless veins to the cavernous sinus; Melkersson-Rosenthal in the differential"),
         ("Canine space", "canine, premolar, mesiobuccal root of first molar; nasolabial fold lost; drain above caninus"),
@@ -216,13 +216,13 @@ _add(
         ("Canine space", "Infraorbital", "Nasolabial fold | Eyelid", "Mosquito forceps above caninus (p870)."),
         ("Palatal", "Circumscribed", "AP incision", "Avoid greater palatine vessels (p871)."),
         ("Buccal", "Buccinator and masseter", "Gum boil | Cheek", "Differential: Haemophilus cellulitis, erysipelas, Crohn's (p872)."),
-        ("Infratemporal", "Retrozygomatic", "Trismus | Proptosis", "Pterygoid plexus; E of Vesalius (p872-p876)."),
+        ("Infratemporal", "Retrozygomatic", "Trismus | Proptosis", "Pterygoid plexus; E of Vesalius (p872-876)."),
     ],
 )
 
 _add(
     _P + "primary_mandibular_spaces_submental_submandibular_sublingual",
-    "Mandibular spaces (OMS Reference p876-p881)",
+    "Mandibular spaces (OMS p876-881)",
     [
         ("Submental", "six anterior teeth; taut board-like skin; transverse incision below the symphysis"),
         ("Submandibular", "between digastric bellies; molars; incision 1.5-2 cm, 2 cm below the border"),
@@ -249,7 +249,7 @@ _add(
 
 _add(
     _P + "secondary_spaces_temporal_parotid_masticatory_submasseteric",
-    "Secondary spaces (OMS Reference p882-p886)",
+    "Secondary spaces (OMS p882-886)",
     [
         ("Temporal", "superficial and deep pouches; incision above the hairline at 45 degrees to the arch"),
         ("Parotid", "blood-borne or via Stenson's duct; tight fascia; retromandibular incision"),
@@ -276,7 +276,7 @@ _add(
 
 _add(
     _P + "pterygomandibular_lateral_pharyngeal_retropharyngeal_peritonsillar",
-    "Pterygomandibular and parapharyngeal spaces (OMS Reference p886-p890)",
+    "Pterygomandibular and parapharyngeal spaces (OMS p886-890)",
     [
         ("Pterygomandibular", "third molar pericoronitis, IANB needle; extreme trismus; vertical 1.5 cm intraoral incision"),
         ("Lateral pharyngeal", "cone, styloid divides; carotid sheath behind; extraoral along sternocleidomastoid or 3-5 cm above hyoid"),
@@ -286,7 +286,7 @@ _add(
         ("Table 42.4", "trismus: extreme, moderate, some; external swelling: little, none, none"),
     ],
     [
-        ("Hallmark of pterygomandibular infection?", "Extreme trismus with little external swelling (OMS Reference [p886-p887])."),
+        ("Hallmark of pterygomandibular infection?", "Extreme trismus with little external swelling (OMS Reference [p886-887])."),
         ("Lateral pharyngeal space shape?", "Cone with base at the skull base and apex at the greater horn of the hyoid, divided by the styloid process (OMS Reference [p887])."),
         ("Lincoln's highway of the neck?", "Spread down the carotid sheath towards the mediastinum, named by Mosher (OMS Reference [p889])."),
         ("Retropharyngeal continuation?", "Retroesophageal space to the sixth thoracic vertebra (OMS Reference [p889])."),
@@ -294,16 +294,16 @@ _add(
     ],
     "Pharyngeal Space",
     [
-        ("Pterygomandibular", "Extreme trismus", "Little external swelling", "Intraoral drainage at the anterior ramus (p886-p887)."),
-        ("Lateral pharyngeal", "Moderate trismus", "No external swelling", "Carotid sheath relation; upward to skull base (p887-p889)."),
-        ("Retropharyngeal", "Midline", "To T6", "Unilateral cervical adenitis (p889-p890)."),
+        ("Pterygomandibular", "Extreme trismus", "Little external swelling", "Intraoral drainage at the anterior ramus (p886-887)."),
+        ("Lateral pharyngeal", "Moderate trismus", "No external swelling", "Carotid sheath relation; upward to skull base (p887-889)."),
+        ("Retropharyngeal", "Midline", "To T6", "Unilateral cervical adenitis (p889-890)."),
         ("Peritonsillar", "Some trismus", "Quinsy", "Ruptures through the anterior pillar in 3-5 days (p890)."),
     ],
 )
 
 _add(
     _P + "pericoronitis_pericoronal_abscess",
-    "Pericoronitis (OMS Reference p890-p891)",
+    "Pericoronitis (OMS p890-891)",
     [
         ("Definition", "inflammation of the soft tissue covering the crown of a partially erupted or unerupted tooth"),
         ("Etiology", "impacted or malpositioned, mostly mandibular third molars; trauma from opposing cusps"),
@@ -329,7 +329,7 @@ _add(
 
 _add(
     _P + "ludwigs_angina_definition_etiology_microbiology_clinical_features",
-    "Ludwig's angina: definition to fate (OMS Reference p891-p895)",
+    "Ludwig's angina: definition to fate (OMS p891-895)",
     [
         ("Definition", "bilateral submandibular, sublingual and submental brawny cellulitis; toxic; rarely fluctuant"),
         ("History", "von Ludwig 1836; term by Camerer 1837; angere means to choke; three Fs"),
@@ -356,7 +356,7 @@ _add(
 
 _add(
     _P + "ludwigs_angina_principles_of_treatment_airway_drainage_antibiotics",
-    "Ludwig's angina: treatment (OMS Reference p895-p898)",
+    "Ludwig's angina: treatment (OMS p895-898)",
     [
         ("Five principles", "early diagnosis; airway; prolonged antibiotics; extract; decompress"),
         ("Airway", "awake fiberoptic nasoendotracheal; no blind intubation; cricothyroidotomy over tracheostomy"),
@@ -374,7 +374,7 @@ _add(
     ],
     "Ludwig's Angina Treatment",
     [
-        ("Airway", "Awake", "Fiberoptic | Nasoendotracheal", "Cricothyroidotomy preferred over tracheostomy (p895-p896)."),
+        ("Airway", "Awake", "Fiberoptic | Nasoendotracheal", "Cricothyroidotomy preferred over tracheostomy (p895-896)."),
         ("Decompression", "Surgical", "Submandibular | Submental", "Divide the mylohyoid (p897)."),
         ("Antibiotics", "Combination", "Penicillin + metronidazole or gentamicin", "Change after 48-72 hours without response (p897)."),
         ("Support", "Hydration", "Cold gauze", "Hydrotherapy, Steward Mead 1939 (p898)."),
@@ -383,7 +383,7 @@ _add(
 
 _add(
     _P + "complications_carotid_sheath_brain_abscess_meningitis_mediastinitis_cavernous_sinus",
-    "Life-threatening complications (OMS Reference p898-p903)",
+    "Life-threatening complications (OMS p898-903)",
     [
         ("Carotid sheath", "herald bleeds; IX, X, XII palsies; Horner's; vascular control before dissection"),
         ("Brain abscess", "headache; IV chloramphenicol, steroids, mannitol; drainage"),
@@ -401,10 +401,10 @@ _add(
     ],
     "Infection Complications",
     [
-        ("Carotid sheath", "Herald bleeds", "IX | X | XII | Horner", "Control the carotid first (p898-p899)."),
+        ("Carotid sheath", "Herald bleeds", "IX | X | XII | Horner", "Control the carotid first (p898-899)."),
         ("Meningitis", "Kernig", "Brudzinski", "Cloudy CSF, high protein, low glucose (p899)."),
-        ("Mediastinitis", "40%", "DNM", "Widened mediastinum and gas on films (p899-p900)."),
-        ("Cavernous sinus", "Two routes", "External | Internal", "Valveless facial veins (p901-p902)."),
+        ("Mediastinitis", "40%", "DNM", "Widened mediastinum and gas on films (p899-900)."),
+        ("Cavernous sinus", "Two routes", "External | Internal", "Valveless facial veins (p901-902)."),
     ],
 )
 
@@ -449,7 +449,7 @@ INF_COMPARISONS.extend([
 ])
 
 INF_CHEAT_KEY_POINTS.extend([
-    "Orofacial infections (Ch 42): second and third molar apices lie below the mylohyoid line (submandibular), premolars and first molars above it (sublingual); Hilton's method; drain 24 hours to 2-7 days; admission if fever over 101 F; trismus under 30 mm means difficult intubation; Ludwig's angina is bilateral submandibular, sublingual and submental (OMS Reference, p851-p903).",
+    "Orofacial infections (Ch 42): second and third molar apices lie below the mylohyoid line (submandibular), premolars and first molars above it (sublingual); Hilton's method; drain 24 hours to 2-7 days; admission if fever over 101 F; trismus under 30 mm means difficult intubation; Ludwig's angina is bilateral submandibular, sublingual and submental (OMS p851-903).",
 ])
 
 INF_CHEAT_SECTIONS["ch42"] = {
@@ -468,10 +468,10 @@ INF_CHEAT_SECTIONS["ch42"] = {
 | Drain duration | At least **24 hours**; infected wounds **2 to 7 days** `[p857]` |
 | Submandibular incision | **1.5-2 cm**, **2 cm** below the mandibular border `[p878]` |
 | Infratemporal fever | Up to **104 degrees F** `[p874]` |
-| Ludwig's angina | von Ludwig **1836**; Camerer **1837**; odontogenic about **90%**; death in **10-24 hours**; mortality **75% to 4%** `[p891-p895]` |
+| Ludwig's angina | von Ludwig **1836**; Camerer **1837**; odontogenic about **90%**; death in **10-24 hours**; mortality **75% to 4%** `[p891-895]` |
 | Tracheal stenosis after tracheostomy | **25-50%** `[p896]` |
 | Penicillin G | **2-4 million units** IV 4-6 hourly; metronidazole **400 mg** 8 hourly; clindamycin **300-600 mg** IV 8 hourly; gentamicin **80 mg** IM BD `[p897]` |
-| Mediastinitis | Mortality **40%**; male to female **5:1**; third to fifth decade `[p899-p900]` |
+| Mediastinitis | Mortality **40%**; male to female **5:1**; third to fifth decade `[p899-900]` |
 | Cavernous sinus treatment | Chloramphenicol **1 g** 6 hourly; heparin **20,000 units** in **1,500 mL** 5% dextrose `[p903]` |""",
 }
 
@@ -481,7 +481,7 @@ _Q = "inf_ch43_"
 
 _add(
     _Q + "osteomyelitis_definition_predisposing_pathogenesis_microbiology",
-    "Osteomyelitis of the jaws: definition to microbiology (OMS Reference p904-p907)",
+    "Osteomyelitis of the jaws: definition to microbiology (OMS p904-907)",
     [
         ("Definition", "inflammation beginning in the medullary cavity and haversian systems, extending to the periosteum; Nelaton 1834"),
         ("Predisposing", "host resistance, vascular perfusion, virulence; diabetes, leukemia, irradiation, Paget's"),
@@ -500,7 +500,7 @@ _add(
     "Osteomyelitis Pathogenesis",
     [
         ("Predisposing", "Three", "Host | Vascular | Virulence", "Hudson 1993 adds noncompliance and inaccessibility (p904)."),
-        ("Blood supply", "Mandible", "Inferior alveolar | Periosteal", "Coronoid from temporalis vessels (p905-p906)."),
+        ("Blood supply", "Mandible", "Inferior alveolar | Periosteal", "Coronoid from temporalis vessels (p905-906)."),
         ("Sequestrum", "Dead bone", "Involucrum | Cloacae", "Pus travels haversian canals under the periosteum (p906)."),
         ("Microbes", "Polymicrobial", "Streptococci | Anaerobes", "S. aureus not primary in tooth-bearing bone (p906)."),
     ],
@@ -508,7 +508,7 @@ _add(
 
 _add(
     _Q + "classification_and_staging_of_osteomyelitis",
-    "Classification and staging of osteomyelitis (OMS Reference p907-p908)",
+    "Classification and staging of osteomyelitis (OMS p907-908)",
     [
         ("Clinical course", "acute and chronic; 1 month limit"),
         ("Vibhagool", "hematogenous; contiguous focus; with or without peripheral vascular disease"),
@@ -534,7 +534,7 @@ _add(
 
 _add(
     _Q + "acute_pyogenic_osteomyelitis_etiology_clinical_features",
-    "Acute pyogenic osteomyelitis (OMS Reference p907-p909)",
+    "Acute pyogenic osteomyelitis (OMS p907-909)",
     [
         ("Organisms", "S. aureus, S. pyogenes, Vincent's spirochetes, E. coli"),
         ("Causes", "odontogenic, trauma, peritonsillar abscess, furuncle, hematogenous, odontoma, fracture"),
@@ -560,7 +560,7 @@ _add(
 
 _add(
     _Q + "chronic_osteomyelitis_radiographic_findings_and_imaging",
-    "Chronic osteomyelitis and imaging (OMS Reference p909-p913)",
+    "Chronic osteomyelitis and imaging (OMS p909-913)",
     [
         ("Chronic features", "minimal pain, nonhealing wounds, fistulae, wooden bone, enlargement, fracture"),
         ("Timing", "changes at 3 weeks; 30-60% mineral loss; 4-8 days minimum"),
@@ -570,7 +570,7 @@ _add(
         ("Advanced imaging", "CT cortex; Tc-99m poor; PET positive from day 3"),
     ],
     [
-        ("When do radiographic changes appear?", "About 3 weeks; 30-60% of mineral must be lost (OMS Reference [p909-p910])."),
+        ("When do radiographic changes appear?", "About 3 weeks; 30-60% of mineral must be lost (OMS Reference [p909-910])."),
         ("Moth-eaten appearance?", "Irregular radiolucent zones from granulation between living and dead bone (OMS Reference [p911])."),
         ("Involucrum sign?", "Laminated onion skin, fingerprint or orange-peel; marked in children, absent in adults (OMS Reference [p911])."),
         ("Earliest imaging?", "PET, within 3 days (OMS Reference [p913])."),
@@ -586,7 +586,7 @@ _add(
 
 _add(
     _Q + "diagnosis_conservative_management_antibiotic_regimens_complications",
-    "Management of osteomyelitis: conservative (OMS Reference p913-p915)",
+    "Management of osteomyelitis: conservative (OMS p913-915)",
     [
         ("Principles", "early diagnosis, culture, antibiotics, pain control, surgery, reconstruction"),
         ("Marx steps", "disrupt, debride, culture, drain, empiric antibiotics, stabilize, adjuncts, reconstruct"),
@@ -612,7 +612,7 @@ _add(
 
 _add(
     _Q + "hyperbaric_oxygen_therapy_in_osteomyelitis_and_orn",
-    "Hyperbaric oxygen therapy (OMS Reference p915-p916)",
+    "Hyperbaric oxygen therapy (OMS p915-916)",
     [
         ("Definition", "intermittent 100% humidified O2 above 1 ATA; 90-minute dives, 2.4 ATA, 30-60 dives"),
         ("Actions", "leukocyte killing, oxygen radicals vs anaerobes, inert exotoxins, hypoxia reversal, angiogenesis"),
@@ -638,7 +638,7 @@ _add(
 
 _add(
     _Q + "surgical_management_decortication_sequestrectomy_saucerization_resection",
-    "Surgical management of osteomyelitis (OMS Reference p916-p924)",
+    "Surgical management of osteomyelitis (OMS p916-924)",
     [
         ("Rules", "antibiotics 1-2 days before; hot moist compresses; no cold; minimal trauma"),
         ("Decortication", "plates 1-2 cm beyond (Obwegeser 1960); subacute or chronic; failed conservative care"),
@@ -664,7 +664,7 @@ _add(
 
 _add(
     _Q + "infantile_garres_and_chronic_sclerosing_osteomyelitis",
-    "Infantile, Garre's and sclerosing osteomyelitis (OMS Reference p921-p926)",
+    "Infantile, Garre's and sclerosing osteomyelitis (OMS p921-926)",
     [
         ("Infantile", "maxilla of infants; perinatal trauma, sinus, nipples; orbital cellulitis; IV antibiotics 2-4 weeks"),
         ("Infantile risks", "optic damage, tooth bud loss, cavernous sinus thrombophlebitis"),
@@ -681,7 +681,7 @@ _add(
     ],
     "Infantile and Sclerosing Osteomyelitis",
     [
-        ("Infantile", "Maxilla", "Orbit | Fluctuation", "Conservative sequestrectomy (p922-p925)."),
+        ("Infantile", "Maxilla", "Orbit | Fluctuation", "Conservative sequestrectomy (p922-925)."),
         ("Garre's", "Periostitis", "Onion skin", "Mild irritation; mandible (p925)."),
         ("Caffey's", "Hyperostosis", "Clavicle | Ulna | Mandible", "No antibiotic response (p926)."),
         ("Sclerosing", "Focal | Diffuse", "Condensing osteitis", "Pulp infection in lower molars (p926)."),
@@ -690,7 +690,7 @@ _add(
 
 _add(
     _Q + "actinomycotic_osteomyelitis_of_the_jaws",
-    "Actinomycotic osteomyelitis (OMS Reference p926-p927)",
+    "Actinomycotic osteomyelitis (OMS p926-927)",
     [
         ("Definition", "chronic granulomatous and suppurative infection; soft tissue, occasionally bone"),
         ("Types", "cervicofacial (two-thirds), thoracic, abdominal"),
@@ -716,7 +716,7 @@ _add(
 
 _add(
     _Q + "tuberculous_osteomyelitis_of_the_jaw_bones",
-    "Tuberculous osteomyelitis: ten-point protocol (OMS Reference p927-p932)",
+    "Tuberculous osteomyelitis: ten-point protocol (OMS p927-932)",
     [
         ("Lesions", "closed (lumpy jaw, central swelling) and open (multiple sinuses)"),
         ("Inoculation", "mucosal ulcer; socket or fracture; hematogenous or lymphatic spread"),
@@ -742,7 +742,7 @@ _add(
 
 _add(
     _Q + "osteoradionecrosis_radiation_effects_definition_etiopathology_clinical_features",
-    "Osteoradionecrosis: causes and features (OMS Reference p932-p936)",
+    "Osteoradionecrosis: causes and features (OMS p932-936)",
     [
         ("Definition", "exposed nonviable, nonhealing, nonseptic irradiated bone; hypocellular, hypovascular, hypoxic"),
         ("Incidence", "mandible 2-3%; extraction trigger 60-89%; maxilla rare; mean 7.5 years"),
@@ -768,7 +768,7 @@ _add(
 
 _add(
     _Q + "osteoradionecrosis_treatment_staging_algorithm_and_prevention",
-    "Osteoradionecrosis: treatment and prevention (OMS Reference p936-p938)",
+    "Osteoradionecrosis: treatment and prevention (OMS p936-938)",
     [
         ("Approach", "conservative versus radical; salvage viable tissue; HBO and free flaps"),
         ("Intraoral surgery", "sequestrectomy and resection preferably intraoral; fracture: excise ends and graft"),
@@ -830,7 +830,7 @@ INF_COMPARISONS.extend([
 ])
 
 INF_CHEAT_KEY_POINTS.extend([
-    "Osteomyelitis and ORN (Ch 43): Nelaton 1834; acute versus chronic limit 1 month; radiographic change after 3 weeks and 30-60% mineral loss; penicillin first choice; decortication 1-2 cm (Obwegeser 1960); HBO 90 minutes at 2.4 ATA; Antikoch's four drugs; ORN mandible 2-3%, extraction trigger 60-89%, Marx Three H (OMS Reference, p904-p938).",
+    "Osteomyelitis and ORN (Ch 43): Nelaton 1834; acute versus chronic limit 1 month; radiographic change after 3 weeks and 30-60% mineral loss; penicillin first choice; decortication 1-2 cm (Obwegeser 1960); HBO 90 minutes at 2.4 ATA; Antikoch's four drugs; ORN mandible 2-3%, extraction trigger 60-89%, Marx Three H (OMS p904-938).",
 ])
 
 INF_CHEAT_SECTIONS["ch43"] = {
@@ -840,7 +840,7 @@ INF_CHEAT_SECTIONS["ch43"] = {
 | Name of the disease coined | Nelaton, **1834** `[p904]` |
 | Acute versus chronic | Arbitrary limit of **1 month** `[p907]` |
 | Cierny stages | I medullary, II superficial, III localized, IV diffuse; defect **under 2 cm** `[p908]` |
-| Radiographic change | After **3 weeks**; **30-60%** mineral loss; **4-8 days** minimum `[p909-p910]` |
+| Radiographic change | After **3 weeks**; **30-60%** mineral loss; **4-8 days** minimum `[p909-910]` |
 | PET | Changes from **3 days** `[p913]` |
 | Penicillin regimen | Aqueous penicillin **2 million units IV** 4-hourly or oxacillin **1 g IV** 4-hourly; oral penicillin V **500 mg** with dicloxacillin **250 mg** 4-hourly for **2-4 weeks** `[p914]` |
 | Clindamycin | **300-600 mg** orally 6-hourly `[p914]` |
@@ -851,7 +851,7 @@ INF_CHEAT_SECTIONS["ch43"] = {
 | Irrigation tubes | **3-4 mm**, **6-10 inches**; antibiotics **2-3 months** after disease ceases `[p918]` |
 | Hudson antibiotic durations | Acute healthy **3-4 weeks**; compromised **6-12 weeks**; chronic **3-6 months** `[p924]` |
 | Actinomycosis penicillin | **10-20 million units** daily for **3-4 months**; probenecid **0.5 g** qid `[p927]` |
-| Tuberculosis | Culture **48 hours to 8 weeks**; Mantoux **5 TU** in **0.1 mL**, **27-G**, positive over **5-10 mm**; scintigraphy **89-100%** `[p928-p929]` |
+| Tuberculosis | Culture **48 hours to 8 weeks**; Mantoux **5 TU** in **0.1 mL**, **27-G**, positive over **5-10 mm**; scintigraphy **89-100%** `[p928-929]` |
 | Antikoch's | Isoniazid, rifampicin, ethambutol, pyrazinamide; LFT every **6 weeks** `[p931]` |
 | ORN incidence | Mandible **2-3%**; extraction trigger **60-89%**; mean latency **7.5 years**, up to **20** `[p932]` |
 | ORN HBO stages | Stage I **30** then **10**; Stage II **10**; Stage III **30**; III R **10** plus **10** `[p937]` |

@@ -24,7 +24,7 @@ CHAPTERS = [
         "category": "Maxillofacial Trauma",
         "reading_time": "9 min read",
         "key_points": [
-            "The mandible is the largest, heaviest and strongest bone of the face; a normal mandible gives a normal airway and facial contour, and a solid movable mandible allows chewing, swallowing and speech (OMS Reference, p578).",
+            "The mandible is the largest, heaviest and strongest bone of the face; a normal mandible gives a normal airway and facial contour, and a solid movable mandible allows chewing, swallowing and speech (OMS p578).",
             "Horseshoe or parabola shape; angle curvature 110-140 degrees; compared to an archery bow, strongest at its center and weakest at its ends where it often breaks; energy of 44.6-74.4 kg/m is required to fracture it (p578).",
             "Compact outer and inner cortical plates with central spongiosa whose trabeculae follow the lines of maximum stress; lower body is dense cortex with little spongiosa; alveolar plates thin and change throughout life (p578).",
             "Bony trajectories transmit and disperse masticatory forces toward the condyles and so protect the middle cranial fossa (p579).",
@@ -169,7 +169,7 @@ Figure 33.2 caption: the mandible is strengthened by the development of **massiv
                     ["Body-ramus junction", "Body considerably thicker than the ramus; curvature of trajectories", "Angle fracture"],
                     ["Dentition", "Impacted lower third molars, long canine roots; age, tooth loss and resorption reduce height", "Fracture at the compromised site"],
                     ["Condylar neck", "Slender neck; direct violence to the chin", "Condylar fracture, one or both; protects the middle cranial fossa"],
-                    ["Source", "OMS Reference [p579]", ""]
+                    ["Source", "OMS p579", ""]
                 ]
             },
             {
@@ -179,7 +179,7 @@ Figure 33.2 caption: the mandible is strengthened by the development of **massiv
                     ["Source", "Central: inferior alveolar artery; peripheral: periosteum", "Inferior alveolar nerve"],
                     ["Effect of fracture", "Torn vessels: ecchymosis and hematoma; sublingual hematoma if lingual periosteum is torn", "Paresthesia or anesthesia of the lower lip on the affected side"],
                     ["Recovery or protection", "Intact periosteum maintains collateral supply; minimal stripping in atrophic jaw", "Complete severance regenerates in 3-12 months; needs approximation, no infection, fixation, no intervening tissue"],
-                    ["Source", "OMS Reference [p579]", "OMS Reference [p580]"]
+                    ["Source", "OMS p579", "OMS p580"]
                 ]
             }
         ],
@@ -208,7 +208,7 @@ Figure 33.2 caption: the mandible is strengthened by the development of **massiv
         "category": "Maxillofacial Trauma",
         "reading_time": "8 min read",
         "key_points": [
-            "Muscles of facial expression attached to the outer anterior mandible and inserted into skin exert no effect on displacement; mylohyoid, geniohyoid, genioglossus and anterior belly of digastric act centripetally, so fragments collapse posteriorly or medially (OMS Reference, p580).",
+            "Muscles of facial expression attached to the outer anterior mandible and inserted into skin exert no effect on displacement; mylohyoid, geniohyoid, genioglossus and anterior belly of digastric act centripetally, so fragments collapse posteriorly or medially (OMS p580).",
             "Lateral pterygoid inserts into the medial fossa of the condyle: in condylar fractures the head is displaced anteriorly and medially and may rotate laterally by spasm (p580).",
             "The mandible anterior to a line through the anterior margin of the masseter is influenced by the depressor group, the ramus by the elevator group (p580).",
             "Factors in displacement: direction and intensity of the force, site and direction of the fracture line, muscle pull, presence or absence of teeth, extent of soft tissue wounds (p580).",
@@ -327,7 +327,7 @@ Explanations given in the text:
                     ["Depressor group", "Anterior to the line through the anterior border of the masseter", "Downward and backward pull"],
                     ["Elevator group", "Ramus", "Upward, forward and medial pull"],
                     ["Masseter and medial pterygoid", "Splint the ramus", "Comminuted ramus fractures show minimum displacement"],
-                    ["Source", "OMS Reference [p580]; elevator pull direction [p583]", ""]
+                    ["Source", "OMS p580; elevator pull direction [p583]", ""]
                 ]
             },
             {
@@ -339,7 +339,7 @@ Explanations given in the text:
                     ["Canine, bilateral", "Oblique forward and medially, inner to outer plate", "Whole anterior section posterior: tongue fall, airway obstruction"],
                     ["Body", "Unfavorable: alveolar margin downward and backward", "Vertical displacement reduced; medial or lingual displacement increased"],
                     ["Edentulous body, bilateral", "Atrophic molar region, near posterior mylohyoid attachment", "Bucket handle downward and backward angulation: respiratory distress"],
-                    ["Source", "OMS Reference [p580-p581]", ""]
+                    ["Source", "OMS p580-581", ""]
                 ]
             }
         ],
@@ -368,13 +368,13 @@ Explanations given in the text:
         "category": "Maxillofacial Trauma",
         "reading_time": "10 min read",
         "key_points": [
-            "Hang et al. 1983: mandibular, zygomatic and maxillary fractures in the ratio 6:2:1; nearly 70% (two-thirds) of all facial fractures are mandibular (OMS Reference, p581).",
+            "Hang et al. 1983: mandibular, zygomatic and maxillary fractures in the ratio 6:2:1; nearly 70% (two-thirds) of all facial fractures are mandibular (OMS p581).",
             "Male to female about 3:1; 35% occur between 20 and 30 years; unilateral single 53%, bilateral double 37%, multiple 10%; fifty percent of patients have more than one fracture (p581).",
             "Olson 1982 location: body 38% (symphysis 16%, rest of the body 22%), condyle 29%, angle 25%, ramus 4%, dentoalveolar 3%, coronoid 1% (p581).",
             "Etiology: vehicular 43%, altercation and assault 34%, industrial 10%, fall 7%, sports 4%, pathological or miscellaneous 2% (p581).",
             "Eleven ways to classify: general, anatomical, relation to site of injury, completeness, mechanism, number of fragments, integument, shape, direction and favorability, presence of teeth, AO (p581).",
             "Kruger's general classification: simple (closed), compound (open), comminuted, complicated (complex), impacted, greenstick and pathological (p582).",
-            "Anatomical: Rowe and Killey (dentoalveolar, or basal bone single, double, bilateral, multiple) and Dingman and Natvig regions (p582-p583)."
+            "Anatomical: Rowe and Killey (dentoalveolar, or basal bone single, double, bilateral, multiple) and Dingman and Natvig regions (p582-583)."
         ],
         "clinical_pearl": "Almost every fracture of the tooth-bearing mandible is compound through the periodontal membrane, so classify early: a closed (simple) fracture is typically condylar, coronoid or ramus, while any fracture with a tooth in the line, a mucosal tear or a skin wound is open and needs antibiotic cover and prompt management.",
         "sections": [
@@ -448,7 +448,7 @@ The table prints symphysis 16% and rest of the body 22% beside body fractures 38
             },
             {
                 "title": "3. Kruger's General Classification (Figs 33.3A to E)",
-                "content": """(`OMS Reference` [p582]; Fig. 33.3: A simple fracture; B greenstick fracture, straight line fractured cortex, dotted line bent cortex; C compound comminuted fracture; D compound fracture, arrow exposed bone; E simple comminuted fracture)
+                "content": """(OMS p582; Fig. 33.3: A simple fracture; B greenstick fracture, straight line fractured cortex, dotted line bent cortex; C compound comminuted fracture; D compound fracture, arrow exposed bone; E simple comminuted fracture)
 
 > **Simple or closed:** "The linear fracture, which does not have communication with the exterior or the interior. Such a fracture does not produce a wound open to the external environment either through the skin, mucosa or periodontal membrane. It may or may not be displaced." (`OMS Reference` [p582])
 
@@ -488,7 +488,7 @@ Examples: fractures in the region of the **condyle, coronoid process, ascending 
     - **Bilateral**
     - **Multiple**.
 
-**Dingman and Natvig classification by anatomic region** (Fig. 33.4) `[p582-p583]`
+**Dingman and Natvig classification by anatomic region** (Fig. 33.4) `[p582-583]`
 
 - **Symphysis fracture** (midline fracture).
 - **Canine region fracture.**
@@ -563,7 +563,7 @@ Source difference inside the chapter: the text list gives eight regions (symphys
                     ["Impacted", "One fragment driven firmly into the other; no clinical movement", "Rare in the mandible, commoner in the maxilla"],
                     ["Greenstick", "One cortex broken, the other bent; incomplete", "Young children, resilient growing bone"],
                     ["Pathological", "Spontaneous fracture from mild injury or normal muscle contraction", "Pre-existing bone disease"],
-                    ["Source", "OMS Reference [p582]", ""]
+                    ["Source", "OMS p582", ""]
                 ]
             },
             {
@@ -572,7 +572,7 @@ Source difference inside the chapter: the text list gives eight regions (symphys
                 "rows": [
                     ["Basis", "Involvement of basal bone", "Anatomic region of the mandible"],
                     ["Categories", "Dentoalveolar; basal bone single, double, bilateral or multiple", "Symphysis, canine, body, angle, ramus, coronoid, condylar, dentoalveolar (text); seven regions numbered in Fig. 33.4"],
-                    ["Source", "OMS Reference [p582]", "OMS Reference [p582-p583]"]
+                    ["Source", "OMS p582", "OMS p582-583"]
                 ]
             },
             {
@@ -583,7 +583,7 @@ Source difference inside the chapter: the text list gives eight regions (symphys
                     ["Developmental", "Osteopetrosis, osteogenesis imperfecta"],
                     ["Systemic", "Reticuloendothelial diseases, Paget's disease, osteomalacia, severe anemia"],
                     ["Localized skeletal", "Cysts, odontomas, tumors, osteomyelitis, osteoradionecrosis, impacted third molar"],
-                    ["Source", "OMS Reference [p582]"]
+                    ["Source", "OMS p582"]
                 ]
             }
         ],
@@ -601,7 +601,7 @@ Source difference inside the chapter: the text list gives eight regions (symphys
             "Define a complicated fracture with examples. (Answer: Associated damage to vital structures, e.g. inferior alveolar vessels or nerve, facial nerve or branches, facial vessels, condylar fracture with middle cranial fossa injury. [p582])",
             "Define impacted and greenstick fractures. (Answer: Impacted: one fragment firmly driven into the other with no appreciable movement, rare in the mandible; greenstick: one cortex broken with the other bent, incomplete, seen in young children. [p582])",
             "What is a pathological fracture and what causes it? (Answer: Spontaneous fracture from mild injury or normal muscle contraction due to pre-existing bone pathology: endocrine, developmental or systemic disease, or localized cysts, tumors, osteomyelitis, osteoradionecrosis, impacted third molar. [p582])",
-            "Describe Rowe and Killey's and Dingman and Natvig's classifications. (Answer: Rowe and Killey: dentoalveolar versus basal bone single, double, bilateral or multiple; Dingman and Natvig: symphysis, canine, body, angle (triangular masseter region), ramus (apex at the sigmoid notch), coronoid, condylar, dentoalveolar. [p582-p583])"
+            "Describe Rowe and Killey's and Dingman and Natvig's classifications. (Answer: Rowe and Killey: dentoalveolar versus basal bone single, double, bilateral or multiple; Dingman and Natvig: symphysis, canine, body, angle (triangular masseter region), ramus (apex at the sigmoid notch), coronoid, condylar, dentoalveolar. [p582-583])"
         ]
     },
     # ------------------------------------------------------------------ TOPIC 4
@@ -612,11 +612,11 @@ Source difference inside the chapter: the text list gives eight regions (symphys
         "category": "Maxillofacial Trauma",
         "reading_time": "10 min read",
         "key_points": [
-            "Favorability classification is aimed at angle fractures: the fracture line is favorable when muscle pull resists displacement and unfavorable when it distracts the fragments (OMS Reference, p583).",
-            "Horizontally favorable: line from the alveolar margin downward and forward; horizontally unfavorable: downward and backward, unopposed upward pull unless a posterior tooth contacts a maxillary tooth (p583-p584).",
+            "Favorability classification is aimed at angle fractures: the fracture line is favorable when muscle pull resists displacement and unfavorable when it distracts the fragments (OMS p583).",
+            "Horizontally favorable: line from the alveolar margin downward and forward; horizontally unfavorable: downward and backward, unopposed upward pull unless a posterior tooth contacts a maxillary tooth (p583-584).",
             "Vertically favorable: line from the outer buccal plate obliquely backward and lingually; vertically unfavorable: from the inner lingual plate obliquely backward and buccally, medial pull by the medial pterygoid (p584).",
             "Kazanjian and Converse: Class I teeth on both sides of the line; Class II teeth on one side only; Class III both fragments edentulous (p584).",
-            "AO classification (FLOSA): number of fractures, location L1-L8, occlusion O0-O2, soft tissue S0-S4, associated fractures A0-A6; used for patient selection, evaluation of results, comparison and communication (p584-p585).",
+            "AO classification (FLOSA): number of fractures, location L1-L8, occlusion O0-O2, soft tissue S0-S4, associated fractures A0-A6; used for patient selection, evaluation of results, comparison and communication (p584-585).",
             "Grades of severity: I and II closed; III and IV open; V open with a bony defect (gunshot) (p585).",
             "Fracture formula example: F0 L1 O0 S0 A0 = incomplete, precanine, normal occlusion, closed, no associated fractures (p585)."
         ],
@@ -640,7 +640,7 @@ Source difference inside the chapter: the text list gives eight regions (symphys
             },
             {
                 "title": "2. Direction of the Fracture Line and Favorability (Figs 33.5 and 33.6)",
-                "content": """(`OMS Reference` [p583-p584])
+                "content": """(`OMS Reference` [p583-584])
 
 - Classification by **direction of fracture and favorability for treatment**: **horizontally favorable, horizontally unfavorable, vertically favorable, vertically unfavorable**.
 - This classification is **aimed towards the angle fractures**. The **direction of the fracture line is important for resisting the muscle pull**. When muscle pull **resists** the displacement of the fragments the line is **favorable**; if muscle pull **distracts the fragments away from each other**, resulting in displacement, the line is **unfavorable**.
@@ -648,7 +648,7 @@ Source difference inside the chapter: the text list gives eight regions (symphys
 - In a **unilateral angle fracture**, the **posterior ramus fragment is the lesser fragment**, while the **body of the mandible bearing the teeth is the greater fragment**. The greater fragment's position is **stabilized to some extent by occlusion of the teeth**, while the **posterior ramal fragment can show displacement independently**.
 - The direction of the line is judged when the mandible is **viewed from the horizontal plane or studied on an oblique lateral view radiograph** (horizontal favorability) and **from above, from the occlusal surface in the vertical plane** (buccolingual direction, vertical favorability).
 
-**Horizontal plane (oblique lateral view)** `[p583-p584]`
+**Horizontal plane (oblique lateral view)** `[p583-584]`
 
 - **Horizontally favorable:** the fracture line passes from the **alveolar margin, downward and forward**; **upward displacement of the posterior fragment is prevented by physical obstruction caused by the body of the mandible**.
 - **Horizontally unfavorable:** the line passes **downward and backward**; the **upward movement of the posterior fragment is unopposed**. Sometimes upward displacement is prevented by **a tooth on the posterior fragment which contacts a maxillary tooth**.
@@ -687,7 +687,7 @@ Source difference inside the chapter: the text list gives eight regions (symphys
             },
             {
                 "title": "4. AO Classification (Relevant to Internal Rigid Fixation)",
-                "content": """(`OMS Reference` [p584-p585])
+                "content": """(`OMS Reference` [p584-585])
 
 The AO classification letters: **F** number of fracture or fragments; **L** location (site) of the fracture; **O** status of occlusion; **S** soft tissue involvement; **A** associated fractures of the facial skeleton.
 
@@ -724,7 +724,7 @@ Such a classification helps in: **patient selection and treatment planning; eval
 | | A5 | LeFort II |
 | | A6 | LeFort III |
 
-(`OMS Reference` [p584-p585]; the table is assembled from the text list.) For S categories the text adds: **the risk of infection and healing depends on the condition of the soft tissues surrounding the fracture** `[p585]`."""
+(OMS p584-585; the table is assembled from the text list.) For S categories the text adds: **the risk of infection and healing depends on the condition of the soft tissues surrounding the fracture** `[p585]`."""
             },
             {
                 "title": "5. Fracture Formula and Grades of Severity",
@@ -792,7 +792,7 @@ The example is printed "FO" with the letter O in the source text; it corresponds
                     ["Horizontally unfavorable", "Alveolar margin downward and backward", "Upward movement of the posterior fragment unopposed; a posterior tooth meeting a maxillary tooth may prevent it"],
                     ["Vertically favorable", "Outer (buccal) plate obliquely backward and lingually (occlusal view)", "Resists the medial pull of the medial pterygoid and mylohyoid"],
                     ["Vertically unfavorable", "Inner (lingual) plate obliquely backward and buccally", "Medial pterygoid pulls the posterior fragment inward"],
-                    ["Source", "OMS Reference [p583-p584]", ""]
+                    ["Source", "OMS p583-584", ""]
                 ]
             },
             {
@@ -804,7 +804,7 @@ The example is printed "FO" with the letter O in the source text; it corresponds
                     ["II", "One side; short edentulous posterior fragment", "Favorable: interdental wiring or arch bars, minor displacement accepted; unfavorable: open reduction with direct fixation"],
                     ["II", "One side; long edentulous posterior fragment", "No displacement: conservative; vertical and medial displacement: open reduction and fixation"],
                     ["III", "Both fragments edentulous", "Minimal displacement: gunning type splints; unfavorable simple: open reduction and fixation; compound: surgical intervention"],
-                    ["Source", "OMS Reference [p584]", ""]
+                    ["Source", "OMS p584", ""]
                 ]
             },
             {
@@ -816,7 +816,7 @@ The example is printed "FO" with the letter O in the source text; it corresponds
                     ["O", "Occlusion", "O0 none, O1 malocclusion, O2 nonexistent (edentulous)"],
                     ["S", "Soft tissue", "S0 closed, S1 open intraorally, S2 open extraorally, S3 open intra- and extraorally, S4 soft tissue defect"],
                     ["A", "Associated fractures", "A0 none, A1 tooth, A2 nasal bone, A3 zygoma, A4 LeFort I, A5 LeFort II, A6 LeFort III"],
-                    ["Source", "OMS Reference [p584-p585]", ""]
+                    ["Source", "OMS p584-585", ""]
                 ]
             }
         ],
@@ -824,16 +824,16 @@ The example is printed "FO" with the letter O in the source text; it corresponds
         "viva_questions": [
             "What is meant by a favorable and an unfavorable fracture line? (Answer: Favorable when muscle pull resists displacement of the fragments; unfavorable when it distracts them away from each other. The classification is aimed at angle fractures. [p583])",
             "Describe the muscle pull in an angle fracture. (Answer: The elevator group pulls upward, forward and medially and the depressor group downward and backward; once continuity is broken they act independently. The tooth-bearing body is the greater fragment, stabilized by occlusion, while the posterior ramus fragment displaces independently. [p583])",
-            "Define horizontally favorable and unfavorable fractures. (Answer: Favorable: the line runs from the alveolar margin downward and forward so the body obstructs upward displacement; unfavorable: downward and backward, so upward movement is unopposed unless a posterior tooth contacts a maxillary tooth. [p583-p584])",
+            "Define horizontally favorable and unfavorable fractures. (Answer: Favorable: the line runs from the alveolar margin downward and forward so the body obstructs upward displacement; unfavorable: downward and backward, so upward movement is unopposed unless a posterior tooth contacts a maxillary tooth. [p583-584])",
             "Define vertically favorable and unfavorable fractures. (Answer: Favorable: line from the outer buccal plate obliquely backward and lingually, resisting the medial pull; unfavorable: from the inner lingual plate obliquely backward and buccally, so the medial pterygoid pulls the posterior fragment inward. [p584])",
-            "Which radiographic views assess favorability? (Answer: The oblique lateral view for the horizontal direction and viewing from above, the occlusal surface, for the vertical direction. [p583-p584])",
+            "Which radiographic views assess favorability? (Answer: The oblique lateral view for the horizontal direction and viewing from above, the occlusal surface, for the vertical direction. [p583-584])",
             "What is the clinical importance of the favorability classification? (Answer: Treatment planning and fixation: the amount of displacement can be judged and the type of fixation device chosen. [p584])",
             "Why is the presence or absence of teeth in relation to the fracture line important? (Answer: Teeth guide reduction and fixation; periodontal status and tooth size matter; in edentulous patients occlusal guidance is lost and in deciduous or mixed dentition special splints are needed. [p584])",
             "State the Kazanjian and Converse classification. (Answer: Class I teeth on both sides of the line; Class II teeth only on one side; Class III both fragments edentulous. [p584])",
             "Describe the management of Kazanjian Class I. (Answer: Adequate suitable teeth: direct, continuous, multiple loop or eyelet wiring or prefabricated arch bars; inadequate teeth: lateral compression splint, arch bars or cast metal cap splints. [p584])",
             "Describe the management of Kazanjian Class II. (Answer: Short edentulous posterior fragment: favorable, interdental wiring or arch bars with minor displacement accepted; unfavorable, open reduction with direct fixation. Long fragment: no displacement conservative; vertical and medial displacement open reduction and fixation. [p584])",
             "Describe the management of Kazanjian Class III. (Answer: Simple or compound fracture with little body displacement: gunning type splints; unfavorable simple fractures: open reduction and fixation; compound fractures: surgical intervention. [p584])",
-            "Explain the AO classification. (Answer: F number of fractures (F0-F4), L location (L1-L8), O occlusion (O0-O2), S soft tissue (S0-S4), A associated fractures (A0-A6), useful for patient selection, evaluation of results, comparison of methods and communication. [p584-p585])",
+            "Explain the AO classification. (Answer: F number of fractures (F0-F4), L location (L1-L8), O occlusion (O0-O2), S soft tissue (S0-S4), A associated fractures (A0-A6), useful for patient selection, evaluation of results, comparison of methods and communication. [p584-585])",
             "Interpret the fracture formula F0 L1 O0 S0 A0 and state the grades of severity. (Answer: Incomplete fracture, precanine, normal occlusion, closed, no associated fractures. Grades: I and II closed, III and IV open, V open with a bony defect (gunshot). [p585])"
         ]
     }

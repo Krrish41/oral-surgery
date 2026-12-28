@@ -69,7 +69,7 @@ def _add(tid, svg, cards, preset_title, types):
 
 # ================================================================ Chapter 44
 def _svg_root():
-    body = _title("Root entry zone compression (OMS Reference p943-p944)")
+    body = _title("Root entry zone compression (OMS p943-944)")
     body += _p("M70 50 Q180 40 180 130 Q180 230 80 240 Z", "#e2e8f0")
     body += _lab(112, 140, "pons", "middle", "#0f172a", 11, True)
     body += _p("M178 135 L360 135", stroke=_NRV, width=16)
@@ -87,7 +87,7 @@ def _svg_root():
 
 
 def _svg_trigger():
-    body = _title("Trigger zones by division (OMS Reference p945)")
+    body = _title("Trigger zones by division (OMS p945)")
     body += _face(230, 35)
     body += _dot(285, 98) + _lead(285, 98, 190, 80) + _lab(186, 80, "V1: supraorbital ridge", "end", bold=True)
     body += _dot(306, 168) + _lead(306, 168, 190, 150) + _lab(186, 150, "V2: ala nasi, upper lip,", "end", bold=True) + _lab(186, 162, "cheek, upper gums", "end")
@@ -99,7 +99,7 @@ def _svg_trigger():
 
 
 def _svg_hartel():
-    body = _title("Hartel's three points (OMS Reference p954-p955)")
+    body = _title("Hartel's three points (OMS p954-955)")
     body += _p("M170 60 Q300 20 390 80 Q440 140 400 225 L330 260 Q260 265 215 235 Q185 215 195 185 L170 170 L195 150 Q165 100 170 60 Z", _SKIN)
     body += _p("M215 112 Q232 100 250 112 Q232 122 215 112 Z", "#ffffff")
     body += _p("M200 195 Q220 190 238 196")
@@ -116,7 +116,7 @@ def _svg_hartel():
 
 
 def _svg_ginwalla():
-    body = _title("Incisions for peripheral neurectomy (OMS Reference p950-p951)")
+    body = _title("Incisions for peripheral neurectomy (OMS p950-951)")
     body += _p("M40 200 L235 200 L262 70 L282 50 L300 70 L310 120 L325 72 L345 90 L330 230 L280 250 L40 245 Z", "#f5e6c8")
     for i in range(6):
         x = 55 + i * 28
@@ -147,13 +147,13 @@ def _setup():
           ("V2", "common", "Upper lip, ala, cheek, upper gums", "Maxillary."),
           ("V3", "commonest", "Lower lip, teeth, gums", "Tongue rarely.")])
     _add("neuro_ch44_diagnosis",
-         _flow("Diagnostic algorithm (Scrivani and Mathews, OMS Reference p946)", [("1 Criteria", "if not met, consider other diagnoses"), ("2 Imaging", "abnormal: symptomatic TN, neurosurgery consult"), ("3 Classical TN", "normal imaging: trial of one AED"), ("4 Relief", "yes: maintenance medication"), ("5 No relief", "add a second AED"), ("6 Still none", "recheck criteria, then consider surgery")]),
+         _flow("Diagnostic algorithm (Scrivani and Mathews, OMS p946)", [("1 Criteria", "if not met, consider other diagnoses"), ("2 Imaging", "abnormal: symptomatic TN, neurosurgery consult"), ("3 Classical TN", "normal imaging: trial of one AED"), ("4 Relief", "yes: maintenance medication"), ("5 No relief", "add a second AED"), ("6 Still none", "recheck criteria, then consider surgery")]),
          [("Sweet criteria number?", "Five"), ("Attack length (ICHD)?", "Up to 2 minutes"), ("First test injection?", "0.5 cc saline"), ("Age warning?", "Under 35")],
          "Types of TN",
          [("Classical", "ICHD-II", "No lesion, no deficit", "Idiopathic."),
           ("Symptomatic", "ICHD-II", "Causative lesion shown", "Other than vascular compression.")])
     _add("neuro_ch44_medical",
-         _flow("Drug ladder (OMS Reference p947-p948)", [("Carbamazepine", "100 mg TDS, titrate over 1-5 weeks"), ("Monitor", "CBC, platelets, liver at 0, 1 and every 3-4 months"), ("Inadequate", "add valproate, amitriptyline, phenytoin or baclofen"), ("Contraindicated", "clonazepam 1.5 mg/day"), ("Two AEDs fail", "a third rarely helps"), ("Next", "re-evaluate, then surgery")]),
+         _flow("Drug ladder (OMS p947-948)", [("Carbamazepine", "100 mg TDS, titrate over 1-5 weeks"), ("Monitor", "CBC, platelets, liver at 0, 1 and every 3-4 months"), ("Inadequate", "add valproate, amitriptyline, phenytoin or baclofen"), ("Contraindicated", "clonazepam 1.5 mg/day"), ("Two AEDs fail", "a third rarely helps"), ("Next", "re-evaluate, then surgery")]),
          [("Carbamazepine dose?", "100 mg TDS"), ("Worst toxicity?", "Aplastic anemia"), ("Gum overgrowth drug?", "Phenytoin"), ("Oxcarbazepine side effect?", "Hyponatremia")],
          "Drug classes and doses",
          [("Carbamazepine", "first", "100 mg TDS titrated", "Highly specific for TN."),
@@ -174,7 +174,7 @@ def _setup():
           ("RF thermocoagulation", "heat", "30-90 seconds", "Spares motor function."),
           ("Balloon", "mechanical", "1 minute, pear shape", "General anesthesia.")])
     _add("neuro_ch44_intracranial",
-         _flow("Sites of surgical control, periphery to cortex (OMS Reference p949)", [("Periphery", "neurectomy, neurolysis"), ("Ganglion", "block, ganglionolysis"), ("Sensory root", "retrogasserian rhizotomy, MVD"), ("Medulla", "medullary tractotomy"), ("Midbrain", "midbrain tractotomy"), ("Thalamus and cortex", "thalamotomy, leukotomy")]),
+         _flow("Sites of surgical control, periphery to cortex (OMS p949)", [("Periphery", "neurectomy, neurolysis"), ("Ganglion", "block, ganglionolysis"), ("Sensory root", "retrogasserian rhizotomy, MVD"), ("Medulla", "medullary tractotomy"), ("Midbrain", "midbrain tractotomy"), ("Thalamus and cortex", "thalamotomy, leukotomy")]),
          [("MVD author?", "Jannetta"), ("MVD mortality?", "2%"), ("Extradural section author?", "Frazier 1901"), ("For frail patients?", "RF lesion or gamma knife")],
          "Current choices",
          [("RF lesioning", "percutaneous", "Over 85% success", "Elderly and frail."),
@@ -184,7 +184,7 @@ def _setup():
 
 # ================================================================ Chapter 45
 def _svg_nerve_layers():
-    body = _title("Layers of a myelinated peripheral nerve (OMS Reference p959, p962)")
+    body = _title("Layers of a myelinated peripheral nerve (OMS p959, p962)")
     body += '<circle cx="190" cy="140" r="105" fill="#fef3c7" stroke="#92400e" stroke-width="3"/>'
     for cx, cy in ((150, 105), (235, 120), (170, 185)):
         body += f'<circle cx="{cx}" cy="{cy}" r="36" fill="#fde68a" stroke="#b45309" stroke-width="2"/>'
@@ -202,7 +202,7 @@ def _svg_nerve_layers():
 
 
 def _svg_sunderland():
-    body = _title("Sunderland degrees of nerve injury (OMS Reference p961-p963)")
+    body = _title("Sunderland degrees of nerve injury (OMS p961-963)")
     rows = [("1st", "conduction block only", "neuropraxia", "complete, within weeks"),
             ("2nd", "axon", "axonotmesis", "complete, up to 12 months"),
             ("3rd", "axon, endoneurium", "axonotmesis", "incomplete"),
@@ -224,7 +224,7 @@ def _svg_sunderland():
 
 
 def _svg_neuromas():
-    body = _title("Traumatic neuromas (OMS Reference p964)")
+    body = _title("Traumatic neuromas (OMS p964)")
 
     def cord(x1, x2, y):
         return _p(f"M{x1} {y} L{x2} {y}", stroke=_NRV, width=12)
@@ -243,7 +243,7 @@ def _svg_neuromas():
 
 
 def _svg_mapping():
-    body = _title("Mapping the sensory deficit (OMS Reference p964-p966)")
+    body = _title("Mapping the sensory deficit (OMS p964-966)")
     body += _face(60, 32)
     body += _p("M150 215 L205 215 L198 246 L150 250 Z", "none", _CUT, 2)
     for x in (164, 178, 192):
@@ -287,7 +287,7 @@ def _setup45():
           ("Two-point", "discrimination", "Anesthesiometer", "2 of 3."),
           ("Pin pressure", "nociception", "15-150 g gauge", "100 g cut off.")])
     _add("neuro_ch45_management",
-         _flow("Microneurosurgical repair (OMS Reference p966-p967)", [("1 Expose", "remove scar, bone, foreign body"), ("2 Neurolysis", "open epineurium if scarred"), ("3 Excise neuroma", "1 mm sections to viable fascicles"), ("4 Mobilize", "lingual gap 1-1.5 cm closes"), ("5 Suture", "10-0 epineurial, no tension"), ("6 Wider gap", "graft: great auricular or sural; conduit 1-3 cm")]),
+         _flow("Microneurosurgical repair (OMS p966-967)", [("1 Expose", "remove scar, bone, foreign body"), ("2 Neurolysis", "open epineurium if scarred"), ("3 Excise neuroma", "1 mm sections to viable fascicles"), ("4 Mobilize", "lingual gap 1-1.5 cm closes"), ("5 Suture", "10-0 epineurial, no tension"), ("6 Wider gap", "graft: great auricular or sural; conduit 1-3 cm")]),
          [("Anesthesia: operate after?", "3 months"), ("Dysesthesia: after?", "4 months"), ("Suture?", "10-0"), ("Donors?", "Great auricular, sural")],
          "Repair options",
          [("Neurorrhaphy", "direct", "Tension free", "10-0 epineurial."),
@@ -297,7 +297,7 @@ def _setup45():
 
 # ================================================================ Chapter 46
 def _svg_course():
-    body = _title("Course of the facial nerve (OMS Reference p972-p973)")
+    body = _title("Course of the facial nerve (OMS p972-973)")
     body += _p("M14 55 Q95 50 95 130 Q95 205 20 215 Z", "#e2e8f0") + _lab(46, 135, "pons", "middle", "#0f172a", 10, True)
     body += _p("M94 125 L190 105 L255 140 L262 215", stroke=_NRV, width=9)
     body += _dot(190, 105, 11, "#f59e0b")
@@ -317,7 +317,7 @@ def _svg_course():
 
 
 def _svg_umn():
-    body = _title("Why the forehead escapes in supranuclear palsy (OMS Reference p974)")
+    body = _title("Why the forehead escapes in supranuclear palsy (OMS p974)")
     body += _b(60, 32, 150, 30, ["Right motor cortex"], _BLU, 10)
     body += _b(430, 32, 150, 30, ["Left motor cortex"], _GRN, 10)
     body += _lab(135, 112, "Right facial nucleus", "middle", "#0f172a", 10, True)
@@ -335,7 +335,7 @@ def _svg_umn():
 
 
 def _svg_bells():
-    body = _title("Right lower motor neuron palsy, patient's right on your left (OMS Reference p983)")
+    body = _title("Right lower motor neuron palsy, patient's right on your left (OMS p983)")
     body += _face(230, 32)
     body += _p("M262 114 Q285 98 308 114 Q285 130 262 114 Z", "#ffffff")
     body += _dot(285, 104, 5, "#334155")
@@ -364,21 +364,21 @@ def _setup46():
           ("Nuclear", "pons", "With abducens", "Whole side."),
           ("Peripheral", "LMN", "All muscles same side", "Commonest.")])
     _add("neuro_ch46_etiology",
-         _flow("Palsy after pterygomandibular block (OMS Reference p976)", [("Cause A", "needle too far back: solution in parotid"), ("Duration A", "as long as the anesthesia"), ("Cause B", "vasoconstrictor reflex near stylomastoid foramen"), ("Duration B", "may be much longer"), ("Care", "reassure, eye patch and ointment, no contact lenses"), ("Record", "note in chart, take care in future")]),
+         _flow("Palsy after pterygomandibular block (OMS p976)", [("Cause A", "needle too far back: solution in parotid"), ("Duration A", "as long as the anesthesia"), ("Cause B", "vasoconstrictor reflex near stylomastoid foramen"), ("Duration B", "may be much longer"), ("Care", "reassure, eye patch and ointment, no contact lenses"), ("Record", "note in chart, take care in future")]),
          [("TMJ surgery injury range?", "1-55%"), ("Permanent deficit risk?", "Much less than 1%"), ("Moebius?", "Congenital nuclear aplasia"), ("Block that causes palsy?", "Pterygomandibular")],
          "Cause groups",
          [("Intracranial", "central", "Vascular, degenerative, tumour, trauma", "Central causes."),
           ("Intratemporal", "middle", "Infection, cholesteatoma, fracture", "Within temporal bone."),
           ("Extracranial", "peripheral", "Parotid tumour, lacerations, surgery", "Outside the skull.")])
     _add("neuro_ch46_evaluation",
-         _flow("House-Brackmann grades (OMS Reference p978)", [("Grade I", "normal"), ("Grade II", "mild asymmetry, minor synkinesis"), ("Grade III", "obvious, not disfiguring; forehead moves"), ("Grade IV", "disfiguring; no forehead motion, eye incomplete"), ("Grade V", "asymmetry at rest, slight movement"), ("Grade VI", "total paralysis, no tone")]),
+         _flow("House-Brackmann grades (OMS p978)", [("Grade I", "normal"), ("Grade II", "mild asymmetry, minor synkinesis"), ("Grade III", "obvious, not disfiguring; forehead moves"), ("Grade IV", "disfiguring; no forehead motion, eye incomplete"), ("Grade V", "asymmetry at rest, slight movement"), ("Grade VI", "total paralysis, no tone")]),
          [("Total paralysis grade?", "VI"), ("Forehead lost from grade?", "IV"), ("Sudden on waking?", "Bell's palsy"), ("Slow progression?", "Neoplasm")],
          "Grades",
          [("I-II", "good", "Normal or mild", "Minor synkinesis in II."),
           ("III-IV", "moderate", "Obvious asymmetry", "IV cannot close the eye fully."),
           ("V-VI", "severe", "Little or no movement", "VI is total.")])
     _add("neuro_ch46_surgery",
-         _flow("Choosing the operation (OMS Reference p978-p980)", [("Fresh cut", "immediate epineural repair"), ("Dirty or unfit", "delayed primary or early secondary"), ("Gap", "graft 20% longer: sural, cervical plexus, great auricular"), ("Stump unavailable", "hypoglossal, accessory or cross-face anastomosis"), ("Long-standing", "temporalis, masseter, platysma, fascia lata"), ("Eye", "tarsorrhaphy, gold weight, prosthesis for cheek")]),
+         _flow("Choosing the operation (OMS p978-980)", [("Fresh cut", "immediate epineural repair"), ("Dirty or unfit", "delayed primary or early secondary"), ("Gap", "graft 20% longer: sural, cervical plexus, great auricular"), ("Stump unavailable", "hypoglossal, accessory or cross-face anastomosis"), ("Long-standing", "temporalis, masseter, platysma, fascia lata"), ("Eye", "tarsorrhaphy, gold weight, prosthesis for cheek")]),
          [("Time limit?", "12 months"), ("Sural graft length?", "30-40 cm"), ("Cross-face technique?", "Fisch"), ("Four fascia strips?", "Blair")],
          "Reconstruction options",
          [("Neurorrhaphy", "direct", "End to end", "Immediate sharp injury."),
@@ -416,7 +416,7 @@ NEURO_CHEAT_SECTIONS["ch46"] = {
 
 NEURO_CHEAT_KEY_POINTS.append(
     "Facial palsy (Ch 46): lower motor neuron lesion takes the whole side, supranuclear spares the forehead; Bell's "
-    "palsy gets prednisolone 1 mg/kg/day within 2-3 weeks plus eye care (OMS Reference, p974-p983).")
+    "palsy gets prednisolone 1 mg/kg/day within 2-3 weeks plus eye care (OMS p974-983).")
 
 NEURO_CHEAT_SECTIONS["ch45"] = {
     "title": "Sensory Disturbances (Ch 45): Numbers and Names",
@@ -435,7 +435,7 @@ NEURO_CHEAT_SECTIONS["ch45"] = {
 
 NEURO_CHEAT_KEY_POINTS.append(
     "Nerve injury (Ch 45): Seddon neuropraxia, axonotmesis, neurotmesis map to Sunderland 1, 2-4, 5; operate for "
-    "anesthesia beyond 3 months or dysesthesia beyond 4 months (OMS Reference, p959-p969).")
+    "anesthesia beyond 3 months or dysesthesia beyond 4 months (OMS p959-969).")
 
 NEURO_COMPARISONS.extend([
     {"id": "comp_neuro_classical_vs_symptomatic", "title": "Classical versus Symptomatic Trigeminal Neuralgia",
@@ -447,7 +447,7 @@ NEURO_COMPARISONS.extend([
 NEURO_CHEAT_KEY_POINTS.append(
     "Trigeminal neuralgia (Ch 44): paroxysmal lancinating pain, trigger zones, normal sensation, V3 commonest; "
     "Sweet criteria; carbamazepine 100 mg TDS first; then neurectomy, gasserian procedures or microvascular "
-    "decompression (OMS Reference, p943-p958).")
+    "decompression (OMS p943-958).")
 
 NEURO_CHEAT_SECTIONS["ch44"] = {
     "title": "Trigeminal Neuralgia (Ch 44): Numbers and Names",
@@ -460,7 +460,7 @@ NEURO_CHEAT_SECTIONS["ch44"] = {
 | Alcohol block | **95%**, 0.5-2 mL `[p949]` |
 | Cryotherapy | Below **-60 degrees C**, 3 cycles `[p953]` |
 | Glycerol | **0.5-0.75 mL** `[p955]` |
-| RF thermocoagulation | **65-75 degrees C**, 30-90 s `[p956-p957]` |
+| RF thermocoagulation | **65-75 degrees C**, 30-90 s `[p956-957]` |
 | Balloon | **4FG** Fogarty, 0.75 mL, 1 minute `[p957]` |
 | MVD | Jannetta; **75-80%** pain free 5 years; mortality **2%** `[p957]` |""",
 }

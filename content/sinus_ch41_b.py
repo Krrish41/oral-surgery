@@ -21,10 +21,10 @@ CHAPTERS = [
         "Acute Maxillary Sinusitis: Signs, Symptoms, Investigations and Management",
         "14 min read",
         [
-            "May be suppurative or non-suppurative (catarrhal) inflammation of the antral mucosa (OMS Reference, p832).",
+            "May be suppurative or non-suppurative (catarrhal) inflammation of the antral mucosa (OMS p832).",
             "Pain is constant and throbbing, worse on bending down, and worse in the morning and evening (p832).",
             "Water's view (OM 15 degrees) is the most valuable radiograph (p832).",
-            "Antral regimen for at least 5-7 days: rest, fluids, oral hygiene, antimicrobials, decongestants, mucolytics, analgesics (p832-p833).",
+            "Antral regimen for at least 5-7 days: rest, fluids, oral hygiene, antimicrobials, decongestants, mucolytics, analgesics (p832-833).",
             "Erythromycin 250-500 mg 6 hourly or amoxicillin 250-500 mg 8 hourly for 5 days (p832).",
         ],
         "Treat the ostium as much as the bug: decongestant drops and steam reopen drainage.",
@@ -120,7 +120,7 @@ Note: the management section for oroantral fistula later gives ephedrine drops 0
         "Chronic Maxillary Sinusitis and Surgical Drainage of the Antrum",
         "14 min read",
         [
-            "Causes: persistent dental focus, chronic rhinitis, chronic frontal or ethmoidal infection, allergy (OMS Reference, p833).",
+            "Causes: persistent dental focus, chronic rhinitis, chronic frontal or ethmoidal infection, allergy (OMS p833).",
             "Cacosmia is a fetid odour with bad taste in the mouth; the condition may be silent except in acute exacerbations (p833).",
             "Transition to the chronic form occurs after 2 weeks; delay worsens the prognosis (p833).",
             "A displaced tooth or root must be retrieved before any other treatment (p833).",
@@ -171,7 +171,7 @@ Note: the management section for oroantral fistula later gives ephedrine drops 0
 - Chronicity has grades: it is not justified to call a case irreversible unless all conservative measures have been tried; patients with familial vasomotor or allergic rhinitis are likely to develop irreversible disease.
 - A foreign body (tooth or root) must be **retrieved first**; remove antral polyps too; irrigate gently and close; give antibiotic, decongestant and analgesics.
 - Chronic pyogenic sinusitis after an oroantral fistula needs **surgical closure of the fistula** and removal of polyps."""),
-            ("Antral Lavage before Closure", """(`OMS Reference` [p833-p834])
+            ("Antral Lavage before Closure", """(`OMS Reference` [p833-834])
 
 If the antrum is full of pus before surgery:
 
@@ -212,11 +212,11 @@ If the antrum is full of pus before surgery:
         "Oroantral Communication and Fistula: Definition and Etiology",
         "13 min read",
         [
-            "Perforation: unnatural communication between oral cavity and sinus; fistula: an epithelialized, pathological, unnatural communication (OMS Reference, p834).",
+            "Perforation: unnatural communication between oral cavity and sinus; fistula: an epithelialized, pathological, unnatural communication (OMS p834).",
             "Commonest cause: inadvertent opening during extraction of a maxillary tooth (p834).",
             "Breaking the palatal root of the upper first molar most often creates the communication (p834).",
-            "Solitary posterior teeth, impacted teeth, apicoectomy and blind root retrieval are high risk (p834-p835).",
-            "Other causes: trauma, surgery, malignancy, osteomyelitis, syphilis, implant dentures (p834-p835).",
+            "Solitary posterior teeth, impacted teeth, apicoectomy and blind root retrieval are high risk (p834-835).",
+            "Other causes: trauma, surgery, malignancy, osteomyelitis, syphilis, implant dentures (p834-835).",
         ],
         "Communication is the fresh hole; fistula is the same hole once it has an epithelial lining.",
         (
@@ -245,7 +245,7 @@ If the antrum is full of pus before surgery:
 8. Teratomatous destruction of the maxilla, such as **gumma** involving the palate.
 9. Infected maxillary implant dentures.
 10. Malignant diseases, such as malignant granuloma."""),
-            ("Extractions", """(`OMS Reference` [p834-p835])
+            ("Extractions", """(`OMS Reference` [p834-835])
 
 - **Most common cause:** inadvertent opening of the sinus during extraction of a maxillary tooth.
 - Apices of canines, premolars and molars may be close to the floor, or intrude into the cavity, separated only by the lining.
@@ -302,8 +302,8 @@ If the antrum is full of pus before surgery:
         "Oroantral Communication and Fistula: Symptoms, Signs, Confirmation and Sequelae",
         "14 min read",
         [
-            "Fresh communication, 5 Es: escape of fluids, epistaxis, escape of air, enhanced column of air, excruciating pain (OMS Reference, p835).",
-            "Established fistula, 5 Ps: pain (now negligible), persistent purulent discharge, postnasal drip, possible systemic toxaemia, popping out of an antral polyp (p835-p836).",
+            "Fresh communication, 5 Es: escape of fluids, epistaxis, escape of air, enhanced column of air, excruciating pain (OMS p835).",
+            "Established fistula, 5 Ps: pain (now negligible), persistent purulent discharge, postnasal drip, possible systemic toxaemia, popping out of an antral polyp (p835-836).",
             "Nose blowing test confirms patency; never probe a recent extraction site (p837).",
             "A perforation over 4 mm wide or a socket over 5 mm deep is likely to persist (p838).",
             "A narrow tract gives sinusitis; a wide one drains freely and may stay silent (p838).",
@@ -322,7 +322,7 @@ If the antrum is full of pus before surgery:
 3. **Escape of air** from mouth to nose on sucking, inhaling, drawing on a cigarette or puffing the cheeks (inability to blow the cheeks; air passes into the mouth on sucking).
 4. **Enhanced column of air:** altered vocal resonance and change in voice.
 5. **Excruciating pain** around the affected sinus as local anaesthesia wears off."""),
-            ("Established Fistula: the 5 Ps", """(`OMS Reference` [p835-p836])
+            ("Established Fistula: the 5 Ps", """(`OMS Reference` [p835-836])
 
 1. **Pain:** once dominant, now negligible, as the fistula lets fluid escape freely.
 2. **Persistent**, purulent or mucopurulent, foul, **unilateral** nasal discharge, especially with the head lowered; foul taste and smell.
@@ -335,7 +335,7 @@ If the antrum is full of pus before surgery:
 - Infection of the clot (from existing periapical infection, maxillary sinusitis or alveolar osteitis) recreates the fistula: the clot disintegrates and the communication becomes patent.
 - The clot may be dislodged and blown into the mouth by violent nose blowing, or washed away by vigorous rinsing.
 - **Persistence** allows food, chewing gum, fluids, impression material, dressings and packs into the antrum, causing acute or subacute exacerbation of sinusitis."""),
-            ("Physical Signs of a Recent Communication", """(`OMS Reference` [p836-p837])
+            ("Physical Signs of a Recent Communication", """(`OMS Reference` [p836-837])
 
 Signs are divided into (1) those immediately after formation and (2) those of an established fistula.
 
@@ -349,7 +349,7 @@ Signs are divided into (1) those immediately after formation and (2) those of an
 - **Nose blowing test:** compress the anterior nares and ask for gentle blowing with the mouth open; the raised intranasal pressure gives a **whistling sound** as air passes, and air bubbles, blood or pus may appear at the oral orifice.
 - A **wisp of cotton wool** held below the alveolar opening is deflected by the air stream.
 - A suspected defect at a recent extraction site **must not be explored with an instrument**: it may break down the clot and seal and produce a fistula."""),
-            ("Signs of Established Fistula and of Sinusitis", """(`OMS Reference` [p837-p838])
+            ("Signs of Established Fistula and of Sinusitis", """(`OMS Reference` [p837-838])
 
 **Early signs** (clot disintegrated, breach stays patent): (1) from infection; (2) forceful nose blowing; (3) excessive rinsing.
 
@@ -410,7 +410,7 @@ Signs are divided into (1) those immediately after formation and (2) those of an
         "Management of Oroantral Communication and Fistula: Timing, Supportive and Temporary Measures",
         "14 min read",
         [
-            "Aims: protect the sinus, stop escape of fluids, eliminate antral disease, establish drainage through the inferior meatus (OMS Reference, p838).",
+            "Aims: protect the sinus, stop escape of fluids, eliminate antral disease, establish drainage through the inferior meatus (OMS p838).",
             "Ideal for a recent communication: immediate primary closure with antibiotic prophylaxis (p838).",
             "A tract present for more than 14 days is a chronic fistula (p838).",
             "After 24 hours, defer closure until the gingival edges are sound, about 3 weeks (p840).",

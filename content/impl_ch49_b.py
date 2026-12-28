@@ -21,7 +21,7 @@ CHAPTERS = [
         "Radiographic Assessment and Treatment Sequence in Implant Dentistry",
         "11 min read",
         [
-            "Imaging complements clinical examination and locates the nerve canal, nasal cavity and sinus (OMS Reference, p1030).",
+            "Imaging complements clinical examination and locates the nerve canal, nasal cavity and sinus (OMS p1030).",
             "Periapical films have limited value for bone quantity and density (p1030).",
             "CT gives height, width, density, distance to vital structures and implant orientation (p1030).",
             "CBCT is taken seated, with less radiation, up to 600 images rebuilt into voxels (p1031).",
@@ -50,7 +50,7 @@ CHAPTERS = [
 | Periapical | Inter-radicular space, infection in adjacent teeth or bone, critical structures; limited for quantity and density; used mainly for single tooth cases with abundant bone |
 | Cephalometric | Anterior alveolar geometry and lingual plate relation to skeleton; vertical dimension loss, interarch relation, crown to implant ratio |
 | Panoramic | Opposing landmarks, vertical bone height, gross anatomy and pathology, dental status, implant location, prosthetic outcome |"""),
-            ("CT, CBCT and Software (Fig. 49.24)", """(`OMS Reference` [p1030-p1031])
+            ("CT, CBCT and Software (Fig. 49.24)", """(`OMS Reference` [p1030-1031])
 
 **CT**
 
@@ -103,7 +103,7 @@ CHAPTERS = [
         "Armamentarium, Surgical Principles, Thermal Injury and Primary Stability",
         "14 min read",
         [
-            "Bone above 47 degrees for more than 1 minute is irreversibly damaged (OMS Reference, p1033).",
+            "Bone above 47 degrees for more than 1 minute is irreversibly damaged (OMS p1033).",
             "Use copious sterile saline, sharp drills, controlled speed and increasing drill diameters (p1033).",
             "Primary stability: minimum insertion torque 45 Ncm, Periotest or resonance frequency analysis (p1033).",
             "Micromovement up to about 100 micrometres is tolerated; beyond it fibrous encapsulation (p1033).",
@@ -116,7 +116,7 @@ CHAPTERS = [
             ["What is the critical temperature?", "Factors affecting primary stability?", "How is stability measured?"],
         ),
         [
-            ("Armamentarium", """(`OMS Reference` [p1031-p1032])
+            ("Armamentarium", """(`OMS Reference` [p1031-1032])
 
 - Gowns for operator and patient, caps, masks, sterile gloves.
 - Suction; blood pressure apparatus and pulse oximeter.
@@ -126,7 +126,7 @@ CHAPTERS = [
 - Bard-Parker handle with No. 11 and 15 blades.
 - Bone gauge, osteotomes, sutures (vicryl or polypropylene).
 - **Physiodispensor with reduction handpiece (20:1):** printed requirements are minimum torque 70 Ncm, up to 1,500 rpm, reduction gear 16:1, integrated pulsating pump for sterile solution and a saline bottle stand. The ratio is given as both 20:1 and 16:1."""),
-            ("Basic Factors in Implant Surgery", """(`OMS Reference` [p1032-p1033])
+            ("Basic Factors in Implant Surgery", """(`OMS Reference` [p1032-1033])
 
 - Sterile technique; no contamination of the implant surface.
 - No thermal injury while drilling.
@@ -182,8 +182,8 @@ An implant loose in the prepared site never osseointegrates. During early healin
         "Surgical Guides, Preoperative Care, Anesthesia, Incisions and Flap Designs",
         "16 min read",
         [
-            "Stents guide mesiodistal and buccolingual position and angulation; bone, tooth or tissue supported (OMS Reference, p1034).",
-            "Preoperative: chlorhexidine rinse for 1 minute, 3 g amoxicillin then 5 day course, ibuprofen (p1034-p1035).",
+            "Stents guide mesiodistal and buccolingual position and angulation; bone, tooth or tissue supported (OMS p1034).",
+            "Preoperative: chlorhexidine rinse for 1 minute, 3 g amoxicillin then 5 day course, ibuprofen (p1034-1035).",
             "Midcrestal incision is used in most cases (p1035).",
             "Papilla: reflect if the site is 7 mm or less; at 8 mm or more a 5-6 mm crestal incision spares it (p1035).",
             "Lingual perforation at lower premolars can injure a branch of the sublingual artery (p1036).",
@@ -203,7 +203,7 @@ An implant loose in the prepared site never osseointegrates. During early healin
 - Bone, tooth or tissue supported.
 - **Indicator posts** check osteotomy length; **paralleling pins** check parallelism before the final drill.
 - With normal occlusion, maxillary indicators point to the buccal cusps of lower teeth and mandibular indicators to the palatal cusps of upper teeth, so the implant meets the opposing central fossa and load runs along its long axis."""),
-            ("Preoperative Care and Anesthesia", """(`OMS Reference` [p1034-p1035])
+            ("Preoperative Care and Anesthesia", """(`OMS Reference` [p1034-1035])
 
 - Oral prophylaxis; chlorhexidine gluconate rinse (printed "1.2/2%") for 1 minute; perioral povidone iodine scrub.
 - **Amoxicillin 3 g** preoperatively, then a 5 day course.
@@ -268,7 +268,7 @@ Edentulous jaws: a midline labial relieving incision eases elevation on a knife 
         "Drilling, Insertion, Postoperative Care, Second Stage and Impressions",
         "15 min read",
         [
-            "Round drill perforates the crest, then drills of ascending diameter at low speed (OMS Reference, p1036).",
+            "Round drill perforates the crest, then drills of ascending diameter at low speed (OMS p1036).",
             "About 1 mm of over drilling is better than under drilling (p1037).",
             "Room temperature saline; very cold saline risks thermal shock (p1038).",
             "Sutures out in 5-7 days; chlorhexidine 0.2% mouthwash (p1038).",
@@ -281,7 +281,7 @@ Edentulous jaws: a midline labial relieving incision eases elevation on a knife 
             ["Which drill is first?", "When is the second stage done?", "What is a gingival former?"],
         ),
         [
-            ("Drilling Sequence (Fig. 49.28)", """(`OMS Reference` [p1036-p1038])
+            ("Drilling Sequence (Fig. 49.28)", """(`OMS Reference` [p1036-1038])
 
 1. **Round drill** perforates the crestal cortex.
 2. Drills in ascending diameter, at low speed, generally **below 800 rpm** (another passage gives 1,500-2,000 rpm [p1033]).
@@ -346,7 +346,7 @@ Edentulous jaws: a midline labial relieving incision eases elevation on a knife 
         "Surgical Complications of Implant Therapy",
         "14 min read",
         [
-            "Complications are preoperative conditions, intraoperative, flapless and postoperative (OMS Reference, p1042).",
+            "Complications are preoperative conditions, intraoperative, flapless and postoperative (OMS p1042).",
             "Exposed cover screw: chlorhexidine 0.12-0.2% and change to a healing abutment (p1042).",
             "Early failure: poor technique, poor bone, heat from blunt drills, especially beyond 13 mm (p1043).",
             "Lip numbness: inferior alveolar or mental nerve; prefer infiltration and plan with CT (p1043).",
@@ -406,7 +406,7 @@ Lower lip numbness follows injury of the **inferior alveolar or mental nerve** (
 - Avoid heating the bone left between implant tip and canal.
 
 **Fracture:** a severely resorbed mandible may break at or soon after surgery; use CT and avoid too many implants in low volume zones such as the mandibular first premolar region."""),
-            ("Soft Tissue Complications (Figs 49.36, 49.37)", """(`OMS Reference` [p1043-p1044])
+            ("Soft Tissue Complications (Figs 49.36, 49.37)", """(`OMS Reference` [p1043-1044])
 
 Mucosa round abutments should be free of inflammation, bleeding and exudate; check probing depth and radiographs regularly. Surgical correction is for overgrowth, deficiency, persistent inflammation or infection, and continuing bone loss.
 
@@ -439,7 +439,7 @@ Mucosa round abutments should be free of inflammation, bleeding and exudate; che
         "Peri-implantitis, Explantation, Prosthetic Complications and Maintenance",
         "15 min read",
         [
-            "Peri-implantitis is an inflammatory lesion with obvious bone loss (OMS Reference, p1044).",
+            "Peri-implantitis is an inflammatory lesion with obvious bone loss (OMS p1044).",
             "Spiekermann defects: class I horizontal, II bowl shaped, III funnel shaped (p1044).",
             "Explant for mobility with advanced bone loss or therapy resistant peri-implantitis (p1044).",
             "Peri-implantitis is 75% in the failure cause review (p1045).",
@@ -480,7 +480,7 @@ Signs: inflammation, exudation, soft tissue proliferation, wide saucerization on
 
 - Mobility with advanced bone loss.
 - Therapy resistant peri-implantitis."""),
-            ("Prosthetic Complications", """(`OMS Reference` [p1044-p1045])
+            ("Prosthetic Complications", """(`OMS Reference` [p1044-1045])
 
 Screw loosening, abutment loosening and fixture fracture may signal overload from:
 

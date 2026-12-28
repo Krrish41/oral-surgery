@@ -19,7 +19,7 @@ CHAPTERS = [
         "category": "Exodontia and Minor Oral Surgery",
         "reading_time": "8 min read",
         "key_points": [
-            "Surgical endodontics: removal of pathologic tissues, other than the contents of the root canal, to retain a tooth with pulpal/periapical involvement (OMS Reference, p343).",
+            "Surgical endodontics: removal of pathologic tissues, other than the contents of the root canal, to retain a tooth with pulpal/periapical involvement (OMS p343).",
             "Synonyms: apicoectomy, apical surgery, endodontic surgery, root resection, root amputation, periradicular surgery (p343).",
             "Objective: ensure a proper seal between the periodontium and the root canal foramina (p343).",
             "Indications fall into failed nonsurgical treatment, biopsy and corrective surgery (p343).",
@@ -114,7 +114,7 @@ Technique detail is in the next topic."""
                     ["Irretrievable filling or post; apical anomaly; instrument fragment, ledge, perforation; overfilling; apical third fracture", "Leukemia, uncontrolled diabetes, anemia, thyrotoxicosis"],
                     ["Granuloma/cyst; draining sinus not responding to RCT; patient unavailable for follow-up", "Teeth damaged beyond restoration; deep pockets with grade III mobility"],
                     ["Root resorption/root caries, root resection, hemisection/bicuspidization, ceramic crowns", "Uncorrectable traumatic occlusion; short root; unresponsive acute infection; roots near nerves or sinus"],
-                    ["Source: OMS Reference [p343]", "Source: OMS Reference [p343]"]
+                    ["Source: OMS p343", "Source: OMS p343"]
                 ]
             }
         ],
@@ -142,7 +142,7 @@ Technique detail is in the next topic."""
         "category": "Exodontia and Minor Oral Surgery",
         "reading_time": "10 min read",
         "key_points": [
-            "Steps: asepsis and isolation, LA by infiltration, incision design, mucoperiosteal flap (semilunar or submarginal envelope flap extended at least one tooth on either side) (OMS Reference, p345).",
+            "Steps: asepsis and isolation, LA by infiltration, incision design, mucoperiosteal flap (semilunar or submarginal envelope flap extended at least one tooth on either side) (OMS p345).",
             "Ochsenbein-Luebke submarginal flap: scalloped incision below the attached gingiva with one or two releasing incisions; for esthetic gingival margins (maxillary teeth with crowns); contraindicated in periodontal breakdown, large periapical lesion, short root (p345).",
             "Bony window: round bur holes joined with a tapered fissure bur; do not damage adjoining roots (p345).",
             "Root tip sectioned at 30-45 degrees from the line perpendicular to the long axis facing buccally; current concept bevel horizontal or at most 10 degrees (p345, p346).",
@@ -174,7 +174,7 @@ Technique detail is in the next topic."""
                 "title": "2. Steps of Apicoectomy and Curettage",
                 "content": """Steps (`OMS Reference` [p345]): asepsis and isolation; local anesthesia with infiltration technique; incision design; mucoperiosteal flap, either semilunar or submarginal.
 
-### Procedure (Figs 21.1A to H) (`OMS Reference` [p344-p345])
+### Procedure (Figs 21.1A to H) (`OMS Reference` [p344-345])
 | Stage | Description |
 |---|---|
 | A | **Semilunar incision** (or submarginal; envelope flap with extension of at least one tooth on either side) |
@@ -190,7 +190,7 @@ Clinical figures in the source: Fig 21.3 persistent sinus tract after root canal
             },
             {
                 "title": "3. Flap Designs: Semilunar and Ochsenbein-Luebke",
-                "content": """(`OMS Reference` [p344-p345], Fig 21.2)
+                "content": """(OMS p344-345, Fig 21.2)
 
 | Flap | Description |
 |---|---|
@@ -223,7 +223,7 @@ Clinical figures in the source: Fig 21.3 persistent sinus tract after root canal
 ### Points to remember (`OMS Reference` [p346])
 Objectives and indications for surgical endodontics; contraindications; procedure and steps of apicoectomy; complications.
 
-Note [extra]: the chapter's bibliography (for Chapters 18 to 21, `OMS Reference` [p346-p347]) lists the references cited in Chapters 18 to 21 (for example Akadiri 2009, Archer 1975, Dodson 2012, Howe 1960, MacGregor 1985, Pell and Gregory 1933, Pogrel 2004/2007/2012, Renton 2001, Santamaria 1997, Ward 1956, Yuasa 2002)."""
+Note [extra]: the chapter's bibliography (for Chapters 18 to 21, OMS p346-347) lists the references cited in Chapters 18 to 21 (for example Akadiri 2009, Archer 1975, Dodson 2012, Howe 1960, MacGregor 1985, Pell and Gregory 1933, Pogrel 2004/2007/2012, Renton 2001, Santamaria 1997, Ward 1956, Yuasa 2002)."""
             },
             {
                 "title": "High-Yield Viva Pearls: Examiner Q&A",
@@ -262,7 +262,7 @@ Note [extra]: the chapter's bibliography (for Chapters 18 to 21, `OMS Reference`
                     ["Incision", "Curved incision away from the margin", "Scalloped incision below the attached gingiva with one or two releasing incisions"],
                     ["Indication", "Periapical surgery; preserves attached gingiva around teeth", "When esthetics of the gingival margin cannot be compromised (maxillary teeth with crowns)"],
                     ["Contraindications", "Often lies on the bony defect", "Periodontal breakdown, large periapical lesion, short root"],
-                    ["Source", "OMS Reference [p307, p309, p344-p345]", "OMS Reference [p345]"]
+                    ["Source", "OMS p307, p309, p344-345", "OMS p345"]
                 ]
             },
             {
@@ -271,7 +271,7 @@ Note [extra]: the chapter's bibliography (for Chapters 18 to 21, `OMS Reference`
                 "rows": [
                     ["Intraoperative", "Bleeding (adrenaline pack 1:1,000, pressure pack, Gelfoam), damage to the neighboring root, entry into the sinus or inferior alveolar canal"],
                     ["Postoperative", "Abscess formation, fenestration, sinus tract formation, increased tooth mobility"],
-                    ["Source", "OMS Reference [p346]"]
+                    ["Source", "OMS p346"]
                 ]
             }
         ],

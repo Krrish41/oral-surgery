@@ -12,7 +12,7 @@ CHAPTERS_B = [
         "Halothane, Halothane Hepatitis and Malignant Hyperthermia",
         "13 min read",
         [
-            "Halothane: 2-bromo-2-chloro-1,1,1-trifluoroethane, first synthesized 1951 (OMS Reference, p254).",
+            "Halothane: 2-bromo-2-chloro-1,1,1-trifluoroethane, first synthesized 1951 (OMS p254).",
             "MAC 0.75%; induction 2 to 4%, maintenance 0.5 to 1.5% (p254).",
             "Sensitizes the myocardium to catecholamines: arrhythmias (p255).",
             "Halothane hepatitis after repeated exposure; avoid repeating within 3 months (p255).",
@@ -106,7 +106,7 @@ A dreaded complication with:
         "Isoflurane and Sevoflurane",
         "10 min read",
         [
-            "Isoflurane is an isomer of enflurane; induction 1.5 to 3%, maintenance 1 to 2% (OMS Reference, p255-p256).",
+            "Isoflurane is an isomer of enflurane; induction 1.5 to 3%, maintenance 1 to 2% (OMS p255-256).",
             "Isoflurane does not sensitize the myocardium; pungent, so used for maintenance (p256).",
             "Sevoflurane is the agent of choice for inhalation induction (p256).",
             "Sevoflurane releases fluoride ions; about 5% is metabolized (p256).",
@@ -119,7 +119,7 @@ A dreaded complication with:
             ["Which is preferred in neurosurgery?", "Why is isoflurane not used for induction?", "Toxicity concern of sevoflurane?"],
         ),
         [
-            ("Isoflurane: Properties and Actions", """(`OMS Reference` [p255-p256])
+            ("Isoflurane: Properties and Actions", """(`OMS Reference` [p255-256])
 
 - Isomer of enflurane (1-chloro-2,2,2-trifluoroethyl difluoromethyl ether); halogenated ether.
 - Colorless, pungent, stable, no preservative.
@@ -181,7 +181,7 @@ A dreaded complication with:
         "Nitrous Oxide: Properties, Effects and Uses",
         "12 min read",
         [
-            "Laughing gas, the only inorganic anesthetic gas; prepared by Priestley 1772 (OMS Reference, p256).",
+            "Laughing gas, the only inorganic anesthetic gas; prepared by Priestley 1772 (OMS p256).",
             "Made by heating ammonium nitrate to 240 deg C; stored at 51 atm (p256).",
             "Potent analgesic, weak anesthetic; MAC 105% (p257).",
             "Second gas effect speeds halogenated agents; diffusion hypoxia at the end needs oxygen (p257).",
@@ -256,7 +256,7 @@ A dreaded complication with:
         "Nitrous Oxide in the Operatory: Safety, Premixed Gas and Zones",
         "9 min read",
         [
-            "Fresh air inlets at the ceiling, return vents at floor level, more than 10 air changes an hour (OMS Reference, p257).",
+            "Fresh air inlets at the ceiling, return vents at floor level, more than 10 air changes an hour (OMS p257).",
             "Scavenging, daily equipment check, 100% oxygen flush after use (p257).",
             "Entonox or Nitronox: 50:50 premixed gas through a demand valve (p257).",
             "Four zones: moderate analgesia, dissociative analgesia, analgesic anesthesia, light anesthesia (p258).",

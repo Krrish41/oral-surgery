@@ -25,7 +25,7 @@ TOPICS = [
         "category": "Maxillofacial Trauma",
         "reading_time": "7 min read",
         "key_points": [
-            "Mandibular fractures are common because of the prominence and relative lack of support of the mandible; the first description was in an Egyptian papyrus of 1650 BC and Hippocrates first described reapproximation and immobilization with circumdental wires and external bandaging (OMS Reference, p586).",
+            "Mandibular fractures are common because of the prominence and relative lack of support of the mandible; the first description was in an Egyptian papyrus of 1650 BC and Hippocrates first described reapproximation and immobilization with circumdental wires and external bandaging (OMS p586).",
             "Facial fractures are under 2% before the 5th year, yet the mandible is the commonest fractured bone in children (p586).",
             "Reasons for fewer fractures in children: sheltered atmosphere, decreased facial mass and proportion, soft bone, pliable cancellous bone with thin buccal and lingual plates, and taut periosteum (p586).",
             "Child's advantages: faster healing and early union with excellent osteogenic and remodeling capacity; adaptation as deciduous teeth shed and permanent teeth erupt (p586).",
@@ -136,7 +136,7 @@ TOPICS = [
                     ["Bone", "Soft; pliable cancellous bone, thin plates; taut periosteum", "Compact cortices with spongiosa"],
                     ["Healing", "Faster, early union, excellent remodeling", "Slower; recommended immobilization about 6 weeks"],
                     ["Typical treatment", "Supervised healing, lateral compression splint", "Closed reduction with IMF or open reduction with plates"],
-                    ["Source", "OMS Reference [p586]", "OMS Reference [p586-p587]"]
+                    ["Source", "OMS p586", "OMS p586-587"]
                 ]
             }
         ],
@@ -164,11 +164,11 @@ TOPICS = [
         "category": "Maxillofacial Trauma",
         "reading_time": "8 min read",
         "key_points": [
-            "Most mandibular fractures can be treated by closed reduction: simple, low cost, noninvasive; significant displacement does not preclude it (OMS Reference, p586).",
+            "Most mandibular fractures can be treated by closed reduction: simple, low cost, noninvasive; significant displacement does not preclude it (OMS p586).",
             "Teeth guide reduction, but occlusion can mislead with lingual inclination of fragments; check pre-existing occlusal abnormalities such as anterior open bite and wear facets (p587).",
             "Indications of closed reduction: nondisplaced favorable fracture, grossly comminuted, severely atrophic edentulous mandible, lack of overlying soft tissue, children with tooth buds, coronoid fractures (p587).",
             "Dental wiring or arch bars then IMF; average immobilization 6 weeks, longer in old edentulous patients (p587).",
-            "Edentulous: Gunning splint; many body fractures need only horizontal fixation: Risdon's horizontal wiring, Erich's arch bar with figure-of-eight wiring, cap splints, lateral compression splint (p587-p588).",
+            "Edentulous: Gunning splint; many body fractures need only horizontal fixation: Risdon's horizontal wiring, Erich's arch bar with figure-of-eight wiring, cap splints, lateral compression splint (p587-588).",
             "Open reduction as first choice for displaced unfavorable fractures, multiple fractures, associated midface or condylar fractures, when IMF is contraindicated, for patient comfort and early return to work (p588).",
             "Contraindications of open reduction: GA or prolonged procedure not advisable, severe comminution with soft tissue loss, gross infection, patient refusal (p588)."
         ],
@@ -192,7 +192,7 @@ TOPICS = [
             },
             {
                 "title": "2. Closed Reduction",
-                "content": """(`OMS Reference` [p586-p588])
+                "content": """(`OMS Reference` [p586-588])
 
 - **Most mandibular fractures can be treated by closed reduction.** It is often advocated because of its **relative simplicity, low cost and noninvasive nature**. **A significant degree of displacement does not preclude** its use to repair a mandibular fracture `[p586]`.
 - **The presence of teeth provides an accurate guide for reduction.** Teeth may on occasion be brought into contact during reduction yet be **occluding incorrectly owing to lingual inclination of the fractured fragments**. Whenever occlusion is used as an index of accurate reduction, recognise **pre-existing occlusal abnormalities such as anterior open bite**; **wear facets** on the teeth can provide clues to previous contact areas `[p587]`.
@@ -211,7 +211,7 @@ TOPICS = [
 - **Dental wiring or arch bars** are applied to the individual dental arches and **satisfactory occlusion is gained after reduction and intermaxillary fixation (IMF)**.
 - The recommended immobilization period correlates with the **bony callus stage of secondary bone healing**; the **average recommended period for mandibular fractures is 6 weeks**. In **old age, in edentulous mandibular fractures, a longer period of IMF is required**.
 
-**Edentulous patients and body fractures** `[p587-p588]`
+**Edentulous patients and body fractures** `[p587-588]`
 
 - In edentulous patients a **Gunning type of splint** can be used.
 - Many times in **mandibular body fractures there is no need for IMF, only horizontal type of fixation will be sufficient**: **Risdon's horizontal wiring**, **Erich's arch bar fixation with additional figure-of-eight wiring for adjoining teeth at the fracture site** give adequate fixation.
@@ -299,7 +299,7 @@ Open reduction was previously **reserved for displaced fractures in the angle an
                     ["Merits", "Simple, low cost, noninvasive", "Direct vision; stable fixation by better approximation; no IMF needed; early return to work"],
                     ["Indications", "Nondisplaced favorable, grossly comminuted, atrophic edentulous, lack of soft tissue cover, children with tooth buds, coronoid", "Displaced unfavorable, multiple, midface or condylar fractures, IMF contraindicated or impossible, patient comfort"],
                     ["Contraindications", "Not stated for closed reduction", "GA or long procedure inadvisable, severe comminution with soft tissue loss, gross infection, patient refusal"],
-                    ["Source", "OMS Reference [p586-p587]", "OMS Reference [p588]"]
+                    ["Source", "OMS p586-587", "OMS p588"]
                 ]
             }
         ],
@@ -309,14 +309,14 @@ Open reduction was previously **reserved for displaced fractures in the angle an
             "How do teeth guide reduction and what is the pitfall? (Answer: Teeth give an accurate guide, but fragments may occlude incorrectly through lingual inclination; recognise pre-existing abnormalities such as anterior open bite and use wear facets as clues. [p587])",
             "List the indications of closed reduction. (Answer: Nondisplaced favorable fracture, grossly comminuted fractures, severely atrophic edentulous mandible, lack of overlying soft tissue, children with developing tooth buds, coronoid process fractures. [p587])",
             "Describe the closed reduction procedure and immobilization period. (Answer: Dental wiring or arch bars on each arch, reduction to satisfactory occlusion and IMF; about 6 weeks, matching the bony callus stage, longer in old edentulous patients. [p587])",
-            "How are edentulous and body fractures managed conservatively? (Answer: Gunning splint; often only horizontal fixation: Risdon's horizontal wiring, Erich arch bar with figure-of-eight wiring, cap splints, lateral compression splint, without closing the mouth. [p587-p588])",
+            "How are edentulous and body fractures managed conservatively? (Answer: Gunning splint; often only horizontal fixation: Risdon's horizontal wiring, Erich arch bar with figure-of-eight wiring, cap splints, lateral compression splint, without closing the mouth. [p587-588])",
             "Give the historical landmarks of mandibular fracture management. (Answer: Erich and Austin 1844 closed reduction; Buck 1847 silver wiring; Gordon 1943 stainless steel wiring plus MMF; Spiessel 1970 compression plate; Michelet 1973 monocortical miniplate screws; Champy 1978 ideal osteosynthesis lines. [p587])",
             "What are the advantages of open reduction and direct fixation? (Answer: Reduction and fixation under direct vision and stable fixation with better approximation. [p588])",
             "When is open reduction the first choice? (Answer: Displaced unfavorable fractures, multiple fractures, associated midface or condylar fractures, when IMF is contraindicated or impossible, to avoid IMF for comfort and to allow early return to work. [p588])",
             "What was the traditional indication for open reduction? (Answer: Displaced fractures in the angle and nontooth-bearing regions of the horizontal mandible. [p588])",
             "List the contraindications of open reduction. (Answer: General anesthesia or prolonged procedure not advisable, severe comminution with soft tissue loss, gross infection at the fracture site, patient refusing. [p588])",
             "What changed to give a new paradigm for open reduction? (Answer: The antibiotic era and improved fixation methods. [p588])",
-            "Why may no IMF be needed in body fractures? (Answer: Horizontal fixation alone, such as Risdon's wiring or arch bars with figure-of-eight wiring, can be sufficient. [p587-p588])"
+            "Why may no IMF be needed in body fractures? (Answer: Horizontal fixation alone, such as Risdon's wiring or arch bars with figure-of-eight wiring, can be sufficient. [p587-588])"
         ]
     },
     # ------------------------------------------------------------------ TOPIC 3
@@ -327,10 +327,10 @@ Open reduction was previously **reserved for displaced fractures in the angle an
         "category": "Maxillofacial Trauma",
         "reading_time": "8 min read",
         "key_points": [
-            "Adequate exposure allows anatomic reduction and proper hardware placement; proper incision design gives access with minimum morbidity; a laceration sometimes gives direct access (OMS Reference, p588).",
-            "Anterior vestibular (degloving) approach for symphysis and parasymphysis: lip everted, curvilinear incision at the depth of the vestibule, mentalis fibers divided obliquely leaving a muscle cuff on bone, mental nerves identified, layered closure, pressure dressing (p588-p590).",
+            "Adequate exposure allows anatomic reduction and proper hardware placement; proper incision design gives access with minimum morbidity; a laceration sometimes gives direct access (OMS p588).",
+            "Anterior vestibular (degloving) approach for symphysis and parasymphysis: lip everted, curvilinear incision at the depth of the vestibule, mentalis fibers divided obliquely leaving a muscle cuff on bone, mental nerves identified, layered closure, pressure dressing (p588-590).",
             "Transbuccal incision for body, angle and ramus: 3-5 mm below the mucogingival junction, perpendicular to bone, over the external oblique ridge but not above the occlusal plane (buccal fat herniation); one-layer closure (p590).",
-            "Risdon's incision: 2 cm below the inferior border to protect the marginal mandibular branch, in relaxed skin tension (Langer's) lines; platysma divided, facial artery and vein clamped, divided and ligated, pterygomasseteric sling divided (p590-p591).",
+            "Risdon's incision: 2 cm below the inferior border to protect the marginal mandibular branch, in relaxed skin tension (Langer's) lines; platysma divided, facial artery and vein clamped, divided and ligated, pterygomasseteric sling divided (p590-591).",
             "Landmarks for Risdon's incision: the corner of the mouth and the eyeglobe must be visible; head turned sideways (p590)."
         ],
         "clinical_pearl": "Put the extraoral Risdon incision 2 cm below the inferior border in a skin tension line: that distance keeps you clear of the marginal mandibular branch of the facial nerve, and clamping and ligating the facial artery and vein before dividing the pterygomasseteric sling gives a bloodless route to the lower border.",
@@ -353,7 +353,7 @@ Open reduction was previously **reserved for displaced fractures in the angle an
             },
             {
                 "title": "2. Intraoral Approach: Symphysis and Parasymphysis Region",
-                "content": """(`OMS Reference` [p588-p590])
+                "content": """(`OMS Reference` [p588-590])
 
 > "Adequate exposure of a fracture site allows anatomic reduction of the fragments and proper placement of the hardware. Proper incision design allows adequate access to the fractured mandible with minimum morbidity. In some instances, lacerations provide direct access to the fractured mandible (Figs 34.3 to 34.13)." (`OMS Reference` [p588])
 
@@ -364,7 +364,7 @@ Open reduction was previously **reserved for displaced fractures in the angle an
 3. The **mentalis muscle** becomes visible and its **fibers are divided in an oblique fashion**, leaving a **margin of muscle attached to the bone for closure**.
 4. The **periosteum is divided** and a **subperiosteal dissection** is done to **identify the mental nerves**.
 5. **Reduction and bone plate fixation** is done.
-6. **Closure is completed in layers.** A **pressure dressing** is secured to the area to **prevent hematoma formation and maintain the position of the mentalis muscle** (Figs 34.4A and B) `[p588-p590]`."""
+6. **Closure is completed in layers.** A **pressure dressing** is secured to the area to **prevent hematoma formation and maintain the position of the mentalis muscle** (Figs 34.4A and B) `[p588-590]`."""
             },
             {
                 "title": "3. Intraoral Transbuccal Incision: Body, Angle and Ramus Region",
@@ -379,7 +379,7 @@ Open reduction was previously **reserved for displaced fractures in the angle an
             },
             {
                 "title": "4. Extraoral Submandibular (Risdon's) Incision",
-                "content": """(`OMS Reference` [p590-p591])
+                "content": """(`OMS Reference` [p590-591])
 
 **Use:** to access the **mandibular ramus, angle and posterior body** (Figs 34.6A and B).
 
@@ -430,7 +430,7 @@ Open reduction was previously **reserved for displaced fractures in the angle an
                     ["Anterior vestibular (degloving)", "Symphysis and parasymphysis", "Curvilinear vestibular incision; mentalis divided obliquely with a cuff; mental nerves identified; layered closure; pressure dressing"],
                     ["Transbuccal", "Body, angle, ramus", "3-5 mm below the mucogingival junction; perpendicular to bone; not above the occlusal plane; one-layer closure"],
                     ["Risdon's extraoral submandibular", "Ramus, angle, posterior body", "2 cm below the inferior border in Langer's lines; platysma, facial vessels ligated, pterygomasseteric sling divided; layered closure"],
-                    ["Source", "OMS Reference [p588]", "OMS Reference [p588-p591]"]
+                    ["Source", "OMS p588", "OMS p588-591"]
                 ]
             }
         ],
@@ -445,7 +445,7 @@ Open reduction was previously **reserved for displaced fractures in the angle an
             "What is Risdon's incision used for? (Answer: Access to the mandibular ramus, angle and posterior body. [p590])",
             "What landmarks and positioning are used for Risdon's incision? (Answer: Corner of the mouth and eyeglobe visible; head turned sideways. [p590])",
             "Where is Risdon's incision marked and why? (Answer: 2 cm below the inferior border to avoid the marginal mandibular branch of the facial nerve, in a relaxed skin tension line (Langer's lines). [p590])",
-            "List the layers in Risdon's approach. (Answer: Skin and subcutaneous tissue, platysma, superficial layer of the deep cervical fascia over the submandibular gland, facial vessels (ligated), pterygomasseteric sling, periosteum. [p590-p591])",
+            "List the layers in Risdon's approach. (Answer: Skin and subcutaneous tissue, platysma, superficial layer of the deep cervical fascia over the submandibular gland, facial vessels (ligated), pterygomasseteric sling, periosteum. [p590-591])",
             "What is done to the facial artery and vein? (Answer: They are identified, clamped, divided and ligated. [p591])",
             "How is the lower border finally exposed? (Answer: Division of the pterygomasseteric sling and the final periosteal layer, then subperiosteal dissection anteroposteriorly. [p591])"
         ]
@@ -458,11 +458,11 @@ Open reduction was previously **reserved for displaced fractures in the angle an
         "category": "Maxillofacial Trauma",
         "reading_time": "9 min read",
         "key_points": [
-            "Direct wiring across the fracture line is an age-old effective method; holes drilled on either side, 26-G stainless steel wire passed across, fracture reduced with teeth in occlusion, ends twisted, cut short and tucked into the nearest hole (OMS Reference, p591).",
-            "Variations depend on position of fracture, muscle forces, comminution, number of fragments and nature of the line: two-, three- and four-hole techniques; Obwegeser's and Hayton-William's figure-of-eight wiring (p591-p592).",
+            "Direct wiring across the fracture line is an age-old effective method; holes drilled on either side, 26-G stainless steel wire passed across, fracture reduced with teeth in occlusion, ends twisted, cut short and tucked into the nearest hole (OMS p591).",
+            "Variations depend on position of fracture, muscle forces, comminution, number of fragments and nature of the line: two-, three- and four-hole techniques; Obwegeser's and Hayton-William's figure-of-eight wiring (p591-592).",
             "Extraoral inferior border wiring indications: unfavorable grossly displaced angle fracture, severe overriding, triangular comminuted inferior border fragment, edentulous mandible fracture, malunion, nonunion (p592).",
             "Upper border (transalveolar) wiring, first advocated by Sir William Kelsey Fry, passes through the third molar socket; buccal and lingual plates involved with a horizontal mattress wire; always combined with IMF (p592).",
-            "Lower border technique: first hole 0.5 cm from the fracture and away from the inferior alveolar nerve; four-hole technique with two double 26-G wires crisscrossed (p593-p594).",
+            "Lower border technique: first hole 0.5 cm from the fracture and away from the inferior alveolar nerve; four-hole technique with two double 26-G wires crisscrossed (p593-594).",
             "Steel wires remain permanently in the bone; sutures removed on the 5th to 7th day; no IMF in the immediate postoperative period, IMF next day (p594).",
             "Detached bone pieces attached to periosteum or muscle are wired back; those devoid of attachment are removed unless removal would cause a gap and nonunion, in which case they are wired as a free graft (p594)."
         ],
@@ -486,7 +486,7 @@ Open reduction was previously **reserved for displaced fractures in the angle an
             },
             {
                 "title": "2. Transosseous (Intraosseous) Wiring: Principle and Variations",
-                "content": """(`OMS Reference` [p591-p592])
+                "content": """(`OMS Reference` [p591-592])
 
 - **Direct wiring across the fracture line** is an **age-old and effective method** of fixation of jaw bone fractures; it can be done through an **intraoral or extraoral approach**.
 - **In principle:** **holes are drilled in the bony fragments on either side of the fracture line**; a length of **26-G stainless steel wire** is passed through the holes and across the fracture. The fracture must then be **reduced independently with the teeth in occlusion** before the **free ends of the wire are tightened and twisted**. The twisted ends are **cut short and tucked into the nearest drill hole**.
@@ -523,7 +523,7 @@ Open reduction was previously **reserved for displaced fractures in the angle an
             },
             {
                 "title": "4. Extraoral Lower Border (Inferior Border) Transosseous Wiring",
-                "content": """(`OMS Reference` [p593-p594])
+                "content": """(`OMS Reference` [p593-594])
 
 1. The fragments are exposed under direct vision through **Risdon's incision** (Figs 34.10, 34.11 and 34.13). After cutting through the **pterygomasseteric sling and periosteal layer**, the bony fragments are located.
 2. The **periosteum and tissues on the medial surface are stripped from the bone for a distance of one centimeter.**
@@ -541,7 +541,7 @@ Open reduction was previously **reserved for displaced fractures in the angle an
 - **Temporary IMF is removed before extubation** if done under GA. In the **immediate postoperative period no IMF should be given**; **next day IMF can be done**. **Sutures are removed on the 5th-7th day.**
 - The **stainless steel wires remain within the bone permanently** and removal is not necessary, since it is **inert** and does not cause inflammation or irritation unless sepsis has been introduced.
 
-(The passage prints "IML"; IMF is meant.)"""
+(The book writes IML here, intermaxillary ligation: its other name for IMF `[p519, p529]`.)"""
             },
             {
                 "title": "5. Detached Fragments of Bone",
@@ -599,19 +599,19 @@ Open reduction was previously **reserved for displaced fractures in the angle an
                     ["Suitable for", "Angle fractures with minimum displacement; edentulous body areas", "Unfavorable grossly displaced angle fracture, severe overriding, triangular comminuted inferior border fragment, edentulous fracture, malunion, nonunion"],
                     ["Technique", "Hole through the alveolar process; wire through the third molar socket; horizontal mattress through buccal and lingual plates", "Two-hole to four-hole; holes at least 0.5 cm from the fracture; two crossed double 26-G wires"],
                     ["Adjunct", "Always combined with IMF", "Occlusion checked or temporary IMF before tightening; none immediately postoperatively"],
-                    ["Source", "OMS Reference [p592]", "OMS Reference [p592-p594]"]
+                    ["Source", "OMS p592", "OMS p592-594"]
                 ]
             }
         ],
         "must_draw": "Draw the four-hole lower border transosseous wiring with hole numbers 1 to 4 and the crossed 26-G wires, plus the upper border wire through the third molar socket.",
         "viva_questions": [
             "Describe the principle of transosseous wiring. (Answer: Holes are drilled in the bone on either side of the fracture and a 26-G stainless steel wire passed across; the fracture is reduced with teeth in occlusion, the ends twisted, cut short and tucked into the nearest hole. [p591])",
-            "What factors decide variations in wiring? (Answer: Position of fracture, muscle forces, degree of comminution, number of fragments and nature of the fracture line. [p591-p592])",
+            "What factors decide variations in wiring? (Answer: Position of fracture, muscle forces, degree of comminution, number of fragments and nature of the fracture line. [p591-592])",
             "Name the wiring variations. (Answer: Two-hole, three-hole, four-hole, Obwegeser's figure-of-eight and Hayton-William's modification. [p592])",
             "State the indications for extraoral lower border transosseous wiring. (Answer: Unfavorable grossly displaced angle fracture, severe overriding, triangular comminuted inferior border fragment, edentulous mandible fracture, malunion and nonunion. [p592])",
             "Describe upper border (transalveolar) wiring. (Answer: First advocated by Sir William Kelsey Fry: holes through the alveolar process of each fragment, wire through the third molar socket, buccal and lingual plates involved with horizontal mattress wiring, always with IMF. [p592])",
             "What precautions apply in upper border wiring? (Answer: Choose drill sites so thin alveolar bone does not crumble on twisting; protect the lingual nerve with a periosteal elevator when drilling the lingual plate. [p592])",
-            "Describe exposure for the lower border technique. (Answer: Risdon's incision, cut the pterygomasseteric sling and periosteum, strip medial tissue 1 cm, hold fragment ends with bone-holding forceps, remove entrapped soft tissue, protect with a ribbon retractor, expose with L-shaped retractors. [p593-p594])",
+            "Describe exposure for the lower border technique. (Answer: Risdon's incision, cut the pterygomasseteric sling and periosteum, strip medial tissue 1 cm, hold fragment ends with bone-holding forceps, remove entrapped soft tissue, protect with a ribbon retractor, expose with L-shaped retractors. [p593-594])",
             "Name the bone-holding forceps. (Answer: Crocodile, Kocher's, Rowe's modified and Harrison's bone-holding forceps. [p593])",
             "Describe the drilling sequence in the four-hole technique. (Answer: Hole 1 in the anterior fragment at least 0.5 cm from the fracture, away from the IAN; hole 2 above it; hole 3 in the posterior fragment near the inferior border 0.5 cm from the fracture; hole 4 as high as possible just below the inferior alveolar canal. [p594])",
             "How are the wires passed? (Answer: Two separate double 26-G wires: one from hole 1 across to hole 4 and another from hole 2 to hole 3, twisted individually in a crisscross manner after approximating the fragments. [p594])",
@@ -627,7 +627,7 @@ Open reduction was previously **reserved for displaced fractures in the angle an
         "category": "Maxillofacial Trauma",
         "reading_time": "6 min read",
         "key_points": [
-            "Old concept: teeth in the fracture line impede healing because tooth-bearing fractures are compounded via the periodontal membrane, trauma can make the tooth nonvital, previous periapical pathology may be present, and infection can complicate healing or cause nonunion (OMS Reference, p594-p595).",
+            "Old concept: teeth in the fracture line impede healing because tooth-bearing fractures are compounded via the periodontal membrane, trauma can make the tooth nonvital, previous periapical pathology may be present, and infection can complicate healing or cause nonunion (OMS p594-595).",
             "In the preantibiotic era all teeth in the line of fracture were extracted (p595).",
             "Present protocol: a tooth in the line which is structurally undamaged, not subluxated and in functional position is retained and antibiotics given (p595).",
             "A functionless third molar that helps stabilize the fracture should be retained (p595).",
@@ -654,7 +654,7 @@ Open reduction was previously **reserved for displaced fractures in the angle an
             },
             {
                 "title": "2. Old Concepts and Present Protocol",
-                "content": """(`OMS Reference` [p594-p595])
+                "content": """(`OMS Reference` [p594-595])
 
 As per the **old concepts**, teeth in the line of fracture were considered a **potential impediment to healing** because:
 
@@ -691,7 +691,7 @@ As per the **old concepts**, teeth in the line of fracture were considered a **p
 - **Advanced caries**
 - **Root stumps.**
 
-**What the figures show** (Figs 34.14 to 34.17) `[p594-p596]`
+**What the figures show** (Figs 34.14 to 34.17) `[p594-596]`
 
 | Tooth in the fracture line | What is done |
 | :--- | :--- |
@@ -706,7 +706,7 @@ As per the **old concepts**, teeth in the line of fracture were considered a **p
             },
             {
                 "title": "High-Yield Viva Pearls: Examiner Q&A",
-                "content": """* **Why was the tooth in the line a problem?** Periodontal membrane communication, devitalization, old periapical pathology, infection and nonunion `[p594-p595]`.
+                "content": """* **Why was the tooth in the line a problem?** Periodontal membrane communication, devitalization, old periapical pathology, infection and nonunion `[p594-595]`.
 * **Preantibiotic practice?** Extract all teeth in the line `[p595]`.
 * **Present protocol?** Retain an undamaged, nonsubluxated, functional tooth with antibiotics `[p595]`.
 * **Third molar?** Retain if it stabilizes the fracture `[p595]`.
@@ -715,7 +715,7 @@ As per the **old concepts**, teeth in the line of fracture were considered a **p
             },
             {
                 "title": "Rapid-Fire One-Liners (Viva Drill)",
-                "content": """* **Reason for infection route?** *Fracture compounded via the periodontal membrane* `[p594-p595]`.
+                "content": """* **Reason for infection route?** *Fracture compounded via the periodontal membrane* `[p594-595]`.
 * **Tooth nonvital due to?** *Trauma* `[p595]`.
 * **Retain a tooth when?** *Structurally undamaged, not subluxated, functional* `[p595]`.
 * **Always give?** *Antibiotics with a retained tooth* `[p595]`.
@@ -736,13 +736,13 @@ As per the **old concepts**, teeth in the line of fracture were considered a **p
                     ["Policy", "All teeth in the line extracted", "Retain an undamaged, nonsubluxated, functional tooth"],
                     ["Rationale", "Periodontal communication, nonvitality, periapical pathology, infection and nonunion", "Antibiotics; tooth may help stabilize the fracture"],
                     ["Third molar", "Extracted", "Retain a functionless third molar if it stabilizes the fracture"],
-                    ["Source", "OMS Reference [p594-p595]", "OMS Reference [p595]"]
+                    ["Source", "OMS p594-595", "OMS p595"]
                 ]
             }
         ],
         "must_draw": "Draw a decision tree for a tooth in the fracture line with the absolute indications for removal and the steps for retention.",
         "viva_questions": [
-            "Why were teeth in the line of fracture considered an impediment to healing? (Answer: Tooth-bearing fractures are compounded via the periodontal membrane, the tooth may become nonvital, periapical pathology may be present, and infection reaching the line can delay healing or cause nonunion. [p594-p595])",
+            "Why were teeth in the line of fracture considered an impediment to healing? (Answer: Tooth-bearing fractures are compounded via the periodontal membrane, the tooth may become nonvital, periapical pathology may be present, and infection reaching the line can delay healing or cause nonunion. [p594-595])",
             "What was the practice in the preantibiotic era? (Answer: All teeth in the line of fracture were extracted. [p595])",
             "State the present protocol. (Answer: A tooth structurally undamaged, not subluxated and in functional position is retained and antibiotics are given. [p595])",
             "What is said about third molars in the line of fracture? (Answer: A functionless third molar that helps stabilize the fracture should be retained. [p595])",
@@ -752,7 +752,7 @@ As per the **old concepts**, teeth in the line of fracture were considered a **p
             "Why must the tooth be assessed radiographically? (Answer: A good IOPA radiograph shows its status and helps plan treatment. [p595])",
             "When is a tooth splinted? (Answer: If it is luxated or mobile. [p595])",
             "When is endodontic therapy needed for a tooth in the line? (Answer: If necessary, for a retained tooth. [p595])",
-            "What infection route do these teeth provide? (Answer: A root denuded of periodontal membrane and the periodontal membrane itself communicate the fracture with the mouth. [p594-p595])",
+            "What infection route do these teeth provide? (Answer: A root denuded of periodontal membrane and the periodontal membrane itself communicate the fracture with the mouth. [p594-595])",
             "Contrast old and present practice. (Answer: Old: extract all; present: retain sound functional teeth with antibiotic cover and remove those meeting the absolute indications. [p595])"
         ]
     }

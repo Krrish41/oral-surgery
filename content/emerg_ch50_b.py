@@ -21,8 +21,8 @@ CHAPTERS = [
         "Hemophilia A and B: Severity, Factor Replacement and Dental Management",
         "13 min read",
         [
-            "Hemophilia A is factor VIII deficiency (70-80% of hereditary coagulopathies); hemophilia B (Christmas disease) is factor IX deficiency (6%) (OMS Reference, p1057).",
-            "Severity: under 1% severe, 1-5% moderate, above 5% mild (p1057-p1058).",
+            "Hemophilia A is factor VIII deficiency (70-80% of hereditary coagulopathies); hemophilia B (Christmas disease) is factor IX deficiency (6%) (OMS p1057).",
+            "Severity: under 1% severe, 1-5% moderate, above 5% mild (p1057-1058).",
             "Factor VIII units = (desired % minus initial %) x weight in kg / 2; half-life 8-12 hours (p1058).",
             "For extensive surgery raise factor VIII to 50-75% (p1058).",
             "Aspirin and NSAIDs are contraindicated; inferior alveolar and posterior superior alveolar blocks only after replacement (p1058).",
@@ -41,7 +41,7 @@ CHAPTERS = [
 - **90%** of inherited hemostatic disorders are hemophilia A, hemophilia B and von Willebrand disease.
 - **Hemophilia A:** factor VIII deficiency; most common; **70-80%** of persons with hereditary coagulopathies.
 - **Hemophilia B (Christmas disease):** factor IX deficiency; **6%**."""),
-            ("Severity of Hemophilia A", """(`OMS Reference` [p1057-p1058])
+            ("Severity of Hemophilia A", """(`OMS Reference` [p1057-1058])
 
 - Normal plasma has **1.0 unit** of a factor per mL, defined as 100%; a deficiency is expressed as a percentage (0.25 unit/mL = 25%).
 - Severity correlates closely with the plasma factor VIII level.
@@ -101,7 +101,7 @@ Most patients with hemophilia A have factor VIII below 5%."""),
 3. Local hemostatic measures. **Systemic EACA or tranexamic acid is contraindicated** here.
 4. **Plasmapheresis** to reduce antibody titre.
 5. **Desmopressin**, a synthetic vasopressin analog that raises VWF and factor VIII activity: **0.3 microgram/kg** in 100 mL normal saline IV over 30 minutes."""),
-            ("Hemophilia B", """(`OMS Reference` [p1058-p1059])
+            ("Hemophilia B", """(`OMS Reference` [p1058-1059])
 
 - Clinically indistinguishable from factor VIII deficiency, so accurate laboratory diagnosis is critical.
 - Treated with **FFP or factor IX concentrates**.
@@ -138,7 +138,7 @@ Most patients with hemophilia A have factor VIII below 5%."""),
         "Von Willebrand Disease and Acquired Coagulation Disorders (Vitamin K, Liver)",
         "10 min read",
         [
-            "VWD is an autosomal dominant disorder from a quantitative or qualitative abnormality of von Willebrand factor (OMS Reference, p1059).",
+            "VWD is an autosomal dominant disorder from a quantitative or qualitative abnormality of von Willebrand factor (OMS p1059).",
             "Type I about 70% (mild quantitative); type II qualitative (IIA, IIB, IIM, IIN); type III severe quantitative (p1059).",
             "Desmopressin 0.3 microgram/kg gives a mean 3-fold rise; types IIB and III do not respond (p1059).",
             "Vitamin K is needed to carboxylate factors II, VII, IX and X; give 10 mg for 1-3 days (p1059).",
@@ -198,7 +198,7 @@ VWF is a glycosylated protein synthesized in **endothelial cells** and **megakar
 - Local hemostatic measures and tranexamic acid.
 - An appropriate antibiotic, to reduce infection that may cause secondary hemorrhage.
 - **No aspirin or other NSAIDs**."""),
-            ("Vitamin K Deficiency", """(`OMS Reference` [p1059-p1060])
+            ("Vitamin K Deficiency", """(`OMS Reference` [p1059-1060])
 
 - Vitamin K is a necessary cofactor for carboxylation of factors **II, VII, IX, X**.
 
@@ -243,7 +243,7 @@ VWF is a glycosylated protein synthesized in **endothelial cells** and **megakar
         "Management of the Patient on Oral Anticoagulants and Antiplatelet Drugs; INR",
         "11 min read",
         [
-            "No need to stop aspirin or clopidogrel for single or multiple extractions (OMS Reference, p1060).",
+            "No need to stop aspirin or clopidogrel for single or multiple extractions (OMS p1060).",
             "For major surgery under general anesthesia antiplatelets may be stopped 5-7 days before, after consulting the physician (p1060).",
             "INR = (patient PT / control PT) to the power ISI; normal 1.0 (p1060).",
             "Therapeutic INR 2.0-3.0 for most indications; 3.0-4.5 for mechanical heart valves (p1060).",
@@ -289,7 +289,7 @@ VWF is a glycosylated protein synthesized in **endothelial cells** and **megakar
 | Artificial mechanical heart valve | 3.0-4.5 |
 
 Overall intensity ranges from 2.0 to 4.5."""),
-            ("Extraction in the Warfarinized Patient", """(`OMS Reference` [p1060-p1061])
+            ("Extraction in the Warfarinized Patient", """(`OMS Reference` [p1060-1061])
 
 - Extraction is a good test of hemostasis: hard and soft tissues are torn, usually without primary closure.
 - Balance the thrombosis risk of reducing therapy against bleeding from the sockets.
@@ -324,7 +324,7 @@ Overall intensity ranges from 2.0 to 4.5."""),
         "Shock: Definition, Classification, Hypovolemic Shock and Its Management",
         "14 min read",
         [
-            "Shock is a pathophysiologic condition recognized clinically as inadequate perfusion (OMS Reference, p1061).",
+            "Shock is a pathophysiologic condition recognized clinically as inadequate perfusion (OMS p1061).",
             "Four types: hypovolemic, cardiogenic, septic, neurogenic (p1061).",
             "Hypovolemic shock is the commonest in maxillofacial trauma; rapid loss of 30-40% of blood volume causes shock (p1061).",
             "Keep urine output above 40 mL per hour (p1062).",
@@ -447,7 +447,7 @@ Hemorrhage lowers mean systemic filling pressure, venous return and therefore ca
         "Cardiogenic, Septic and Neurogenic Shock (Vasovagal Syncope)",
         "12 min read",
         [
-            "Cardiogenic shock: wedge pressure above 18 mm Hg, cardiac index below 2.0, mean arterial pressure below 60 mm Hg (OMS Reference, p1062).",
+            "Cardiogenic shock: wedge pressure above 18 mm Hg, cardiac index below 2.0, mean arterial pressure below 60 mm Hg (OMS p1062).",
             "Dopamine 5-10 microgram/kg/min is the vasopressor of first choice in cardiogenic shock (p1062).",
             "Septic shock: systolic below 90 or mean below 60 mm Hg, altered mental status, organ failure, lactate above 2 mEq/L (p1063).",
             "Neurogenic shock is loss of vasomotor tone without blood loss; vasovagal syncope is the dental clinic example (p1063).",
@@ -482,7 +482,7 @@ Hemorrhage lowers mean systemic filling pressure, venous return and therefore ca
 2. Maintain blood pressure, cardiac output and perfusion with **volume expansion and inotropes**.
 3. **Dopamine** is the vasopressor of first choice: in normal saline or 5% dextrose at **5-10 microgram/kg/min**.
 4. Norepinephrine and dobutamine can also be used."""),
-            ("Septic Shock: Definition and Pathophysiology", """(`OMS Reference` [p1062-p1063])
+            ("Septic Shock: Definition and Pathophysiology", """(`OMS Reference` [p1062-1063])
 
 > **Septic shock:** "Septic shock describes the clinical syndrome corresponding to acute circulatory failure resulting from serious infection."
 

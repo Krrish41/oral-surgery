@@ -47,7 +47,7 @@ def _fixture(x, y, h=90, w=26):
 
 
 def _svg_interface():
-    body = _title("Natural tooth and implant interface (OMS Reference p1020)")
+    body = _title("Natural tooth and implant interface (OMS p1020)")
     for x in (40, 370):
         body += _rect(x, 140, 230, 100, _BONE, _BONE_E, 6)
         body += _rect(x, 100, 230, 40, _GUM, "#9f1239", 6)
@@ -68,7 +68,7 @@ def _svg_interface():
 
 
 def _svg_types():
-    body = _title("Classification by placement (OMS Reference p1021-p1022)")
+    body = _title("Classification by placement (OMS p1021-1022)")
     for i, name in enumerate(("Epiosteal (subperiosteal)", "Endosteal", "Transosteal")):
         x = 30 + i * 205
         body += _p(f"M{x + 35} 90 Q{x + 80} 65 {x + 125} 90 Q{x + 140} 170 {x + 115} 200 Q{x + 80} 215 {x + 45} 200 Q{x + 20} 170 {x + 35} 90 Z", _BONE, _BONE_E, 2)
@@ -85,7 +85,7 @@ def _svg_types():
 
 
 def _svg_density():
-    body = _title("Misch bone density D1 to D4 (OMS Reference p1024)")
+    body = _title("Misch bone density D1 to D4 (OMS p1024)")
     rows = (("D1", "oak", 4, "anterior mandible"), ("D2", "white pine", 14, "mandible, anterior maxilla"),
             ("D3", "balsa", 30, "maxilla, posterior mandible"), ("D4", "styrofoam", 52, "posterior maxilla"))
     for i, (d, wood, n, site) in enumerate(rows):
@@ -103,7 +103,7 @@ def _svg_density():
 
 
 def _svg_neck():
-    body = _title("Surface design: rough body, polished neck (OMS Reference p1026)")
+    body = _title("Surface design: rough body, polished neck (OMS p1026)")
     body += _rect(170, 150, 300, 110, _BONE, _BONE_E, 8) + _rect(170, 108, 300, 42, _GUM, "#9f1239", 8)
     body += _fixture(320, 150, 100, 40) + _rect(304, 108, 32, 42, "#f8fafc")
     body += _rect(308, 50, 24, 58, _TI)
@@ -115,7 +115,7 @@ def _svg_neck():
 
 
 def _svg_parts():
-    body = _title("Parts of an implant system (OMS Reference p1027-p1028)")
+    body = _title("Parts of an implant system (OMS p1027-1028)")
     body += _p("M180 40 Q200 25 225 34 Q250 25 270 40 L258 85 L192 85 Z", "#ffffff", "#64748b", 2)
     body += _rect(220, 92, 10, 30, "#94a3b8")
     body += _p("M207 128 L243 128 L235 165 L215 165 Z", _TI)
@@ -131,7 +131,7 @@ def _svg_parts():
 
 
 def _svg_spacing():
-    body = _title("Spacing and access (OMS Reference p1029)")
+    body = _title("Spacing and access (OMS p1029)")
     body += _rect(60, 130, 520, 80, _BONE, _BONE_E, 8)
     for x in (120, 420):
         body += _p(f"M{x} 70 Q{x + 45} 55 {x + 90} 70 L{x + 80} 130 L{x + 62} 195 L{x + 45} 140 L{x + 28} 195 L{x + 10} 130 Z", "#ffffff", "#64748b", 2)
@@ -143,11 +143,11 @@ def _svg_spacing():
 
 
 def _svg_order():
-    return _flow("Basic treatment order (OMS Reference p1031)", [("1-2", "examination; diagnostic set up and CBCT"), ("3-4", "consent; extractions, perio, endo"), ("5-6", "provisional; surgical guide"), ("7", "surgical placement"), ("8", "time for osseointegration"), ("9-10", "prosthodontics; maintenance")])
+    return _flow("Basic treatment order (OMS p1031)", [("1-2", "examination; diagnostic set up and CBCT"), ("3-4", "consent; extractions, perio, endo"), ("5-6", "provisional; surgical guide"), ("7", "surgical placement"), ("8", "time for osseointegration"), ("9-10", "prosthodontics; maintenance")])
 
 
 def _svg_drills():
-    body = _title("Drill sequence and limits (OMS Reference p1033, p1036)")
+    body = _title("Drill sequence and limits (OMS p1033, p1036)")
     body += _rect(30, 130, 580, 100, _BONE, _BONE_E, 8)
     for i, (w, name) in enumerate(((6, "round drill"), (10, "pilot"), (18, "wider"), (28, "final"))):
         x = 90 + i * 130
@@ -166,7 +166,7 @@ def _svg_drills():
 
 
 def _svg_incisions():
-    body = _title("Flap incisions, occlusal view of the ridge (OMS Reference p1035)")
+    body = _title("Flap incisions, occlusal view of the ridge (OMS p1035)")
 
     def ridge(x, y, label):
         out = _rect(x, y, 180, 70, _GUM, "#9f1239", 18)
@@ -189,7 +189,7 @@ def _svg_incisions():
 
 
 def _svg_stages():
-    body = _title("Two stage protocol (OMS Reference p1038)")
+    body = _title("Two stage protocol (OMS p1038)")
     labels = ("1. Cover screw, sutured", "2. Healing cap (3 or 6 months)", "3. Impression post", "4. Abutment and crown")
     for i, s in enumerate(labels):
         x = 85 + i * 157
@@ -210,7 +210,7 @@ def _svg_stages():
 
 
 def _svg_nerve():
-    body = _title("Protecting the mental nerve (OMS Reference p1043)")
+    body = _title("Protecting the mental nerve (OMS p1043)")
     body += _rect(40, 60, 560, 160, _BONE, _BONE_E, 16).replace("<rect ", '<rect data-keep="" ', 1)
     body += _p("M600 180 Q440 195 300 170 Q240 160 230 130 Q232 108 258 108 Q268 85 262 60", stroke="#ca8a04", width=7)
     body += _fixture(150, 62, 110, 32) + _fixture(420, 62, 80, 32)
@@ -223,7 +223,7 @@ def _svg_nerve():
 
 
 def _svg_defects():
-    body = _title("Spiekermann peri-implant bone defects (OMS Reference p1044)")
+    body = _title("Spiekermann peri-implant bone defects (OMS p1044)")
     paths = ("M30 100 L60 100 L60 130 L140 130 L140 100 L170 100 L170 220 L30 220 Z",
              "M30 100 L55 100 Q62 165 100 168 Q138 165 145 100 L170 100 L170 220 L30 220 Z",
              "M30 100 L45 100 L92 190 L108 190 L155 100 L170 100 L170 220 L30 220 Z")
@@ -318,7 +318,7 @@ _setup()
 
 IMPL_CHEAT_KEY_POINTS.append(
     "Implants (Ch 49): 47 degrees for 1 minute kills bone; torque 45 Ncm; second stage 3 months mandible, "
-    "6 months maxilla (OMS Reference, p1019-p1045).")
+    "6 months maxilla (OMS p1019-1045).")
 
 IMPL_CHEAT_SECTIONS["ch49"] = {
     "title": "Dental Implants (Ch 49): Numbers and Names",

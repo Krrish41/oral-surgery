@@ -14,7 +14,7 @@ CHAPTERS_C = [
         "Biopsy: Definition, Aims, Indications and Suspicion of Malignancy",
         "12 min read",
         [
-            "Biopsy: removal of representative tissue from a living subject for histological microscopic evaluation and diagnosis (OMS Reference, p49).",
+            "Biopsy: removal of representative tissue from a living subject for histological microscopic evaluation and diagnosis (OMS p49).",
             "Biopsy a lesion persisting more than 15 days without cause, or an inflammatory lesion not responding in 10-14 days (p50).",
             "Red flags: erythroplasia, ulceration, duration over 15 days, rapid growth, bleeding, induration, fixation (p50).",
             "Tobacco is responsible for 80-90% of oral cancers; heavy alcohol with heavy tobacco raises risk up to 100 fold (p50).",
@@ -114,7 +114,7 @@ CHAPTERS_C = [
         "Screening Adjuncts: Cytology, Toluidine Blue, Brush Biopsy and Light Based Tests",
         "14 min read",
         [
-            "Exfoliative cytology (Pap smear) was introduced by Papanicolaou and Traunt for uterine cancer; five classes (OMS Reference, p50-p51).",
+            "Exfoliative cytology (Pap smear) was introduced by Papanicolaou and Traunt for uterine cancer; five classes (OMS p50-51).",
             "Toluidine blue: 1% for 20 s between 1% acetic acid rinses; dark blue positive, light blue doubtful (p51).",
             "TBO sensitivity and specificity 78-100% (p51).",
             "A TBO positive but unsuspicious lesion is rechecked after 10-14 days (p51).",
@@ -136,7 +136,7 @@ Adjuncts, **not a substitute for surgical biopsy**:
 - Toluidine blue detection test
 - Oral CDx brush biopsy
 - Light based detection: VELscope, ViziLite Plus, Microlux DL"""),
-            ("Exfoliative Cytology", """(`OMS Reference` [p50-p51])
+            ("Exfoliative Cytology", """(`OMS Reference` [p50-51])
 
 > **Cytology:** "Cytology is a branch of pathology dealing with diagnosis at cellular level."
 
@@ -187,7 +187,7 @@ Apply by cotton swab for obvious lesions, or as a rinse when none is detected.
 Sensitivity and specificity **78-100%**.
 
 **Uses:** mass camp screening; adjunct to examination; delineate margins and biopsy site; detect multicentric or second tumor; follow up after treatment. A clinically unsuspicious but TBO positive lesion (irritation or inflammation) is re-examined after **10-14 days**; if still positive, biopsy. **Lugol's iodine** was used earlier (brown or black from iodine with glycogen)."""),
-            ("Oral CDx Brush Biopsy", """(`OMS Reference` [p51-p52])
+            ("Oral CDx Brush Biopsy", """(`OMS Reference` [p51-52])
 
 - A hybrid of FNAB and exfoliative cytology; a screening test with **computer assisted** microscopic analysis; introduced in **2000**.
 - A nylon brush collects **all three layers** including basal (complete transepithelial sample), unlike older cytology.
@@ -227,7 +227,7 @@ The section heading also names chemiluminescence."""),
         "Methods of Biopsy: FNAC, Core, Punch, Incisional and Excisional",
         "14 min read",
         [
-            "Three groups: closed indirect, closed image guided, open direct (OMS Reference, p52).",
+            "Three groups: closed indirect, closed image guided, open direct (OMS p52).",
             "FNAC uses a 23-26 G needle; rules out a vascular lesion before surgery (p52).",
             "Punch diameter 4 to 10 mm (p53).",
             "Incisional wedge: length about three times width; narrow deep is better than broad shallow (p53).",
@@ -259,7 +259,7 @@ A fine needle (**23-26 G**) punctures the lesion; cells, fluid and fragments are
 - Ruling out a vascular lesion before open surgery
 - Community screening of head and neck masses
 - Difficult areas with ultrasound, CT or MRI guidance"""),
-            ("Core Needle and Punch Biopsy", """(`OMS Reference` [p52-p53])
+            ("Core Needle and Punch Biopsy", """(`OMS Reference` [p52-53])
 
 **Core needle (fine needle cutting) biopsy**
 
@@ -273,7 +273,7 @@ A fine needle (**23-26 G**) punctures the lesion; cells, fluid and fragments are
 - Cylindrical circular blade, **4 to 10 mm**, pushed through full thickness and rotated; base cut with curved scissors.
 - For inaccessible mucosal sites and flat or mucocutaneous lesions: erythroplakia, pemphigus vulgaris, lupus erythematosus, vesicles, ulcers.
 - Some crush or distortion; small punches need no suture; difficult on mobile tissue (soft palate, floor of mouth)."""),
-            ("Incisional Biopsy", """(`OMS Reference` [p53-p54])
+            ("Incisional Biopsy", """(`OMS Reference` [p53-54])
 
 > "An incisional biopsy is a biopsy that samples only a particular portion or representative part of a lesion."
 
@@ -329,7 +329,7 @@ With all investigations, the final diagnosis is reached and medical or surgical 
         "Biopsy Principles, Specimen Care, Intraosseous Biopsy and Intraoperative Tests",
         "14 min read",
         [
-            "Informed written consent; block anesthesia preferred; never inject into the lesion (OMS Reference, p54-p55).",
+            "Informed written consent; block anesthesia preferred; never inject into the lesion (OMS p54-55).",
             "Margins: 2-3 mm if benign, 5 mm or more if malignant, vascular, pigmented or diffuse (p55).",
             "Fix at once in 10% neutral buffered formalin, at least ten times the specimen volume (p55).",
             "Orient the specimen with a silk suture at a known margin (p56).",
@@ -343,7 +343,7 @@ With all investigations, the final diagnosis is reached and medical or surgical 
             ["Which fixative for electron microscopy?", "When should a dentist refer for biopsy?"],
         ),
         [
-            ("Consent, Anesthesia, Stabilization", """(`OMS Reference` [p54-p55])
+            ("Consent, Anesthesia, Stabilization", """(`OMS Reference` [p54-55])
 
 - **Informed written consent** with indications and possible risks.
 - **Block** anesthesia preferred; distant infiltration if block impossible; **never inject into the lesion** (edema or distortion artifact).
@@ -387,7 +387,7 @@ With all investigations, the final diagnosis is reached and medical or surgical 
 - Malignancy reported in a doubtful case: also plan a repeat biopsy.
 
 **Refer** when the patient's health needs special management you cannot give, when size and difficulty exceed your skill, or when you are concerned about malignancy."""),
-            ("Sentinel Node, Frozen Section, Histopathology", """(`OMS Reference` [p56-p57])
+            ("Sentinel Node, Frozen Section, Histopathology", """(`OMS Reference` [p56-57])
 
 **Intraoperative lymphatic mapping (sentinel node biopsy)**
 

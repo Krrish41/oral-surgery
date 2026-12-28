@@ -15,7 +15,7 @@ CHAPTERS_A = [
         "Instrument Handling, Transfer Forceps, Field Preparation and Draping",
         "10 min read",
         [
-            "Cheatle's (transfer) forceps has no lock and stands in antiseptic changed daily; its container is autoclaved weekly (OMS Reference, p80).",
+            "Cheatle's (transfer) forceps has no lock and stands in antiseptic changed daily; its container is autoclaved weekly (OMS p80).",
             "Saline, betadine, peroxide, bleach, iodine and soaps are among solutions that damage instruments (p80).",
             "Rampley's sponge holder: fenestrated oblong tips; scrubs the field and prevents tongue fall (p81).",
             "Towel clips: pincher or forceps type (box joint) and Backhaus type (spring joint) (p81).",
@@ -100,7 +100,7 @@ Pointed curved tips overlap, penetrate the drapes and lock. Do not pinch the ski
         "Scalpel, Surgical Blades and Dissecting Scissors",
         "9 min read",
         [
-            "Bard-Parker handle no. 3 (12 cm) is commonest; no. 7 is 16 cm (OMS Reference, p82).",
+            "Bard-Parker handle no. 3 (12 cm) is commonest; no. 7 is 16 cm (OMS p82).",
             "Blade is loaded and removed with a straight hemostat; pen grip; single patient (p82).",
             "No. 10 large skin incisions; 11 stab; 12 mucogingival posterior; 15 intraoral mucoperiosteal (p82).",
             "Iris scissors 3-4 inches for fine work; Mayo for heavy tissue; Metzenbaum for delicate dissection (p82).",
@@ -112,7 +112,7 @@ Pointed curved tips overlap, penetrate the drapes and lock. Do not pinch the ski
             ["Which blade for an abscess?", "Length of No. 3 handle?"],
         ),
         [
-            ("Scalpel and Handles", """(`OMS Reference` [p81-p82])
+            ("Scalpel and Handles", """(`OMS Reference` [p81-82])
 
 > **Scalpel:** "The instrument used for making an incision is called a scalpel."
 
@@ -165,9 +165,9 @@ Two parts: **blade** and **handle**.
         "Soft Tissue Retractors",
         "13 min read",
         [
-            "Langenbeck: long handle, L shaped blade; the commonest retractor in oral surgery (OMS Reference, p83).",
+            "Langenbeck: long handle, L shaped blade; the commonest retractor in oral surgery (OMS p83).",
             "Obwegeser's ramus retractor has a forked V notch for the anterior border of the ramus (p83).",
-            "Austin and Minnesota retract cheek and flap together in third molar surgery (p83-p84).",
+            "Austin and Minnesota retract cheek and flap together in third molar surgery (p83-84).",
             "Condyle retractor hooks under the ankylosed mass to protect medial tissues (p84).",
             "Seldin's has a dull edge: retraction only, never to raise the flap (p84).",
             "Malleable retractors are brass or copper strips (p84).",
@@ -188,7 +188,7 @@ Retractors hold back tissue for atraumatic exposure, vision and access.
 | Langenbeck | Long handle, L blade, several sizes, single or double ended; incision edges, cheek, tongue, flap |
 | Obwegeser ramus | Like Langenbeck with forked V notched edge; toe in and toe out types; anterior border of ramus in sagittal split or ramus osteotomy and coronoidectomy |
 | C-shaped | Long handle, C blade; mostly abdominal surgery |"""),
-            ("Austin, Minnesota, Condyle, Weider", """(`OMS Reference` [p83-p84])
+            ("Austin, Minnesota, Condyle, Weider", """(`OMS Reference` [p83-84])
 
 - **Austin:** short right angled L, no handle, narrow end with atraumatic teeth; cheek, tongue, flap; impacted third molar, cheek and flap together.
 - **Minnesota:** S shaped, wide, slightly bent tips engaging the flap; third molar surgery; cheek or lip plus flap.
@@ -209,7 +209,7 @@ L shaped with a broad flat rounded smooth blade.
 - During intubation and extubation
 - Move tongue forward to check obstruction and prevent tongue fall; remove throat pack after GA
 - Retract tongue in surgery; retract cheek"""),
-            ("Malleable Retractor and Skin Hook", """(`OMS Reference` [p84-p85])
+            ("Malleable Retractor and Skin Hook", """(`OMS Reference` [p84-85])
 
 - **Malleable:** brass or copper strips of various sizes, bent to protect soft tissue, nerves, vessels.
 - **Skin hook:** thin long with delicate curved point; stretches incision edges during suturing to prevent **dog ear**; retracts small edges."""),
@@ -239,7 +239,7 @@ L shaped with a broad flat rounded smooth blade.
         "Instruments for Reflecting the Mucoperiosteum",
         "8 min read",
         [
-            "Moon's probe raises attached gingiva before extraction (OMS Reference, p85).",
+            "Moon's probe raises attached gingiva before extraction (OMS p85).",
             "Periosteal elevators: Molt's No. 9, Howarth's, Dial's (p85).",
             "Pointed end releases papillae; broad end raises the flap (p85).",
             "Push stroke is the most efficient; pull (scrape) stroke tends to tear periosteum (p86).",
@@ -297,7 +297,7 @@ Thin flat instrument with a small narrow sharp tip at right angles to the handle
         "Hemostatic and Tissue Holding Forceps",
         "13 min read",
         [
-            "'Artery forceps' is a misnomer: hemostats catch arteries and veins (OMS Reference, p86).",
+            "'Artery forceps' is a misnomer: hemostats catch arteries and veins (OMS p86).",
             "Small: Halstead mosquito; medium: Spencer Wells; long: Bailey (p86).",
             "Allis has delicate teeth; Babcock is fenestrated and atraumatic; Lane is stout with sharp teeth (p87).",
             "Towel clip type tongue forceps traumatizes at only one point (p87).",
@@ -317,7 +317,7 @@ Thin flat instrument with a small narrow sharp tip at right angles to the handle
 - Small bleeders by crushing; larger cauterized or ligated; catch holds for temporary occlusion; eases ligatures.
 - Right angled hemostat isolates and ligates vessels or ducts in depth.
 - Sizes: small (mosquito or Halstead), medium (Spencer Wells), long (Bailey); straight or curved."""),
-            ("Other Uses of Hemostats", """(`OMS Reference` [p86-p87])
+            ("Other Uses of Hemostats", """(`OMS Reference` [p86-87])
 
 - Hemostasis by catching or temporary occlusion; hold ligature ends
 - Tissue forceps for subcutaneous tissue and aponeurosis (not skin or nerves)
@@ -331,7 +331,7 @@ Thin flat instrument with a small narrow sharp tip at right angles to the handle
 | Allis | Short, catch, delicate teeth | Peritoneum, aponeurosis, soft muscle, epulis fissuratum; hold margins while raising a flap; traction |
 | Babcock | Fenestrated, smooth, no teeth, less traumatic | Peritoneum, fascia, cyst lining, cut skin margins, lymph nodes, glands |
 | Lane | Long, stout, sharp teeth | Skin, coarse muscle, bulky tissue |"""),
-            ("Tongue Forceps", """(`OMS Reference` [p87-p88])
+            ("Tongue Forceps", """(`OMS Reference` [p87-88])
 
 - **Swab holder type:** triangular fenestration, coarse serrations; may damage the tongue.
 - **Towel clip type:** one tip expanded to receive the other; traumatizes one point only, so better.
@@ -366,7 +366,7 @@ Thin flat instrument with a small narrow sharp tip at right angles to the handle
         "Mouth Openers, Abscess Drainage and Curettes",
         "13 min read",
         [
-            "Heister's jaw stretcher: slow gradual force, hold at least 5 minutes to break spasm (OMS Reference, p88).",
+            "Heister's jaw stretcher: slow gradual force, hold at least 5 minutes to break spasm (OMS p88).",
             "Mouth gags (Doyen, Fergusson, Ackland) keep the mouth open under GA (p90).",
             "Lister's sinus forceps: serrated only for half an inch at the tip, no lock (p90).",
             "Hilton's method: incise skin and subcutaneous tissue, pierce deep fascia bluntly, open beaks (p90).",
@@ -402,7 +402,7 @@ Doyen's, Fergusson's, Ackland's: keep mouth open under GA in oral, tonsil and ph
 3. Open the beaks to enlarge the opening for drainage and to break pus loculi
 
 **Other uses:** hold gauze to clean a cavity; dissect sinus and fistula tracts. A hemostat serves if Lister's is not available."""),
-            ("Surgical Curettes and Scoops", """(`OMS Reference` [p90-p91])
+            ("Surgical Curettes and Scoops", """(`OMS Reference` [p90-91])
 
 - Lucas curette; single or double ended, straight or angled end.
 - **Uses:** remove tooth particles and debris from socket; enucleate cysts, periapical granulomas, intraosseous tumors; small sequestra; infected clot.
@@ -432,7 +432,7 @@ Doyen's, Fergusson's, Ackland's: keep mouth open under GA in oral, tonsil and ph
         "Bone Holding and Bone Cutting Instruments",
         "14 min read",
         [
-            "Rongeur: leaf spring action; side cutting (Blumenthal), end cutting; double spring Jensen Middleton (OMS Reference, p92).",
+            "Rongeur: leaf spring action; side cutting (Blumenthal), end cutting; double spring Jensen Middleton (OMS p92).",
             "Miller and Colburn bone file is used with a pull stroke only (p93).",
             "Chisel is unibevelled: bevel to bone planes, bevel away cuts (p93).",
             "Osteotome is bibevelled and splits bone (p93).",
@@ -453,7 +453,7 @@ Doyen's, Fergusson's, Ackland's: keep mouth open under GA in oral, tonsil and ph
 | Crocodile (Fergusson's lion jaw) | Toothed beaks, catch; hold mandibular fragments in reduction, resection, osteotomy, fixation. A forceps type towel clip may substitute |
 | Kocher's toothed heavy hemostat | Holds coronoid process in coronoidectomy; stabilizes fragments |
 | Sequestrum holding | Like crocodile but **no catch** to avoid crushing; removes sequestrum |"""),
-            ("Rongeur Forceps", """(`OMS Reference` [p92-p93])
+            ("Rongeur Forceps", """(`OMS Reference` [p92-93])
 
 - Blumenthal, Jensen Middleton. Curved handles with leaf spring (single or double) open automatically for repeated cuts; angled tip, concave sharp beaks; side cutting, both side cutting (large amounts) or end cutting (small amounts).
 - Removes large amounts in multiple small bites.
@@ -462,7 +462,7 @@ Doyen's, Fergusson's, Ackland's: keep mouth open under GA in oral, tonsil and ph
 
 - **Miller and Colburn bone file** (printed "Calburn"): long curved and short oval ends, horizontal serrations; used **unidirectionally with a pull stroke**; a push stroke burnishes and crushes; clean to prevent clogging.
 - **Bone cutter:** spring action like rongeur, sharp side cutting; trim sharp margins and ridge projections."""),
-            ("Chisel and Osteotome", """(`OMS Reference` [p93-p94])
+            ("Chisel and Osteotome", """(`OMS Reference` [p93-94])
 
 - **Chisel:** unibevelled, heavy round handle, flat tip. Plane bone with bevel facing bone; cut bone with bevel facing away. Removes chips in transalveolar extraction; splits teeth.
 - **Ochsenbein chisel:** small delicate; interproximal bone, fractured root tip.
@@ -498,10 +498,10 @@ Doyen's, Fergusson's, Ackland's: keep mouth open under GA in oral, tonsil and ph
         "Rotary Instruments, Burs and Saws",
         "7 min read",
         [
-            "Rotary instruments remove bone faster and section teeth (OMS Reference, p94).",
+            "Rotary instruments remove bone faster and section teeth (OMS p94).",
             "Burs are stainless steel or carbide; fissure No. 557 and 703, round No. 8 usual, with high speed handpiece (p94).",
             "Gigli's saw: twisted wires, two handles, introducer and guide (p94).",
-            "Used mainly to cut the mandible in hemimandibulectomy; protect soft tissue (p94-p95).",
+            "Used mainly to cut the mandible in hemimandibulectomy; protect soft tissue (p94-95).",
         ],
         "A rotary instrument is quick: guard the soft tissue.",
         (
@@ -524,7 +524,7 @@ Doyen's, Fergusson's, Ackland's: keep mouth open under GA in oral, tonsil and ph
 - Release bony ankylosis
 - Bony window to cysts and tumors
 - Resection of maxilla or mandible"""),
-            ("Gigli's Saw", """(`OMS Reference` [p94-p95])
+            ("Gigli's Saw", """(`OMS Reference` [p94-95])
 
 - Set: saw, two handles, introducer, guide.
 - Few wires twisted to a sharp barbed edge, moved to and fro along its long axis; rings at ends take the handle hooks.

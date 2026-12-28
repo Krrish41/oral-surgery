@@ -12,7 +12,7 @@ CHAPTERS_A = [
         "Sutures: Definition, History and Classification",
         "11 min read",
         [
-            "A suture is a strand or thread of material used to approximate tissues and ligate blood vessels (OMS Reference, p109).",
+            "A suture is a strand or thread of material used to approximate tissues and ligate blood vessels (OMS p109).",
             "Edwin Smith Papyrus, 16th century BC, first records sutures; Rhazes used kitgut in 900 AD (p109).",
             "Absorbable sutures are digested by enzymes or hydrolyzed; nonabsorbable are encapsulated or walled off (p109).",
             "Monofilament resists microorganisms; multifilament handles better but harbors bacteria (p109).",
@@ -40,7 +40,7 @@ Sutures also help the wound withstand functional stresses and resist reopening."
 - **Rhazes** (900 AD): first employed "kitgut" for abdominal wounds (kit, the Arabic word for a dancing master's fiddle, strung with sheep intestine); it became "catgut" or "surgical gut".
 - Materials used: horse hair, pig's bristles, gold or silver wires, silk, silkworm gut, linen, cotton, tendons, intestine.
 - By 1900 the catgut industry was established in Germany; **1902 Claudius**: iodine sterilization; **1931**: synthetic absorbable fiber of polyvinyl alcohol."""),
-            ("Classification", """(`OMS Reference` [p109-p110])
+            ("Classification", """(`OMS Reference` [p109-110])
 
 Based on size, thickness, resorbability, number of filaments, making process.
 
@@ -79,7 +79,7 @@ Based on size, thickness, resorbability, number of filaments, making process.
         "Table 5.1: Properties and Uses of the Suture Materials",
         "13 min read",
         [
-            "Plain gut 70 days, chromic gut 90 days (Table 5.1, OMS Reference, p110).",
+            "Plain gut 70 days, chromic gut 90 days (Table 5.1, OMS p110).",
             "Coated Vicryl 60-90 days; polydioxanone 210 days (p110).",
             "Nylon degrades 15-20% per year in the table (p111).",
             "Silk: contraindicated in cardiovascular surgery, moderate reaction (p110).",
@@ -92,7 +92,7 @@ Based on size, thickness, resorbability, number of filaments, making process.
             ["Absorption time of chromic gut.", "Source of linen."],
         ),
         [
-            ("Natural Materials", """(`OMS Reference` [p110-p111], Table 5.1)
+            ("Natural Materials", """(OMS p110-111, Table 5.1)
 
 | Suture | Class and raw material | Absorption, reaction | Contraindication, warning | Uses |
 |---|---|---|---|---|
@@ -102,7 +102,7 @@ Based on size, thickness, resorbability, number of filaments, making process.
 | Surgical cotton | Natural multifilament nonabsorbable; Egyptian cotton | Not applicable; minimal | None; none | Ligating and suturing most tissues |
 | Surgical steel | Natural nonabsorbable; iron, nickel, chromium alloy | Not applicable; low | Not with a prosthesis of another alloy; may corrode and break at bends and knots | Abdominal wall and skin, sternum, retention, tendon, orthopedic, neurosurgery |
 | Collagen | Natural monofilament absorbable; beef flexor tendon collagen | 56 days; minimal | Only 10% strength after 10 days, so not for slow healing; none | Ophthalmic surgery |"""),
-            ("Synthetic Materials", """(`OMS Reference` [p110-p111], Table 5.1)
+            ("Synthetic Materials", """(OMS p110-111, Table 5.1)
 
 | Suture | Class and raw material | Absorption, reaction | Contraindication, warning | Uses |
 |---|---|---|---|---|
@@ -135,7 +135,7 @@ Based on size, thickness, resorbability, number of filaments, making process.
         "Requisites, Selection of Suture Material and Tissue Response",
         "14 min read",
         [
-            "Requisites: tensile strength, biocompatibility, low capillarity, good knotting, sterilizable (OMS Reference, p111).",
+            "Requisites: tensile strength, biocompatibility, low capillarity, good knotting, sterilizable (OMS p111).",
             "Choose a suture that loses strength as fast as the tissue gains it (p111).",
             "Contaminated wounds: monofilament; cosmetic: smallest inert monofilament (p112).",
             "Microsurgery: 10-0 polyamide monofilament (p112).",
@@ -155,7 +155,7 @@ Based on size, thickness, resorbability, number of filaments, making process.
 - **Low capillarity:** multifilament wicks tissue fluid, feeding microbes.
 - **Good handling and knotting:** easy tying, minimal slippage.
 - **Sterilization without deterioration:** most packaged sutures by dry heat and ethylene oxide."""),
-            ("Principles of Selection", """(`OMS Reference` [p111-p112])
+            ("Principles of Selection", """(`OMS Reference` [p111-112])
 
 Consider healing of the tissues, thickness, properties of the suture, wound condition, forces (muscle pull, swelling), postoperative course and tissue interaction.
 
@@ -209,7 +209,7 @@ Healing is delayed and tolerance to trauma reduced.
         "Nonabsorbable Sutures",
         "13 min read",
         [
-            "Silk: braided, waxed, best handling, commonest in dentistry; strength gone after 2 years (OMS Reference, p113).",
+            "Silk: braided, waxed, best handling, commonest in dentistry; strength gone after 2 years (OMS p113).",
             "Linen gains 10% tensile strength when wet (p113).",
             "Nylon loses about 25% strength in 1 year and has memory (p113).",
             "Polyesters keep strength indefinitely: choice in cardiovascular surgery (p113).",
@@ -269,8 +269,8 @@ Strong with low reaction, but needs exacting technique: can tear tissue, too tig
         "Natural Absorbable Sutures: Surgical Gut",
         "9 min read",
         [
-            "Submucosa of sheep or serosa of beef intestine; over 99% collagen (OMS Reference, p113).",
-            "Absorbed by enzymes from polymorphs and macrophages, usually in 60-120 days (p113-p114).",
+            "Submucosa of sheep or serosa of beef intestine; over 99% collagen (OMS p113).",
+            "Absorbed by enzymes from polymorphs and macrophages, usually in 60-120 days (p113-114).",
             "Plain loses strength in 15 days, chromic within 30 days (p114).",
             "Intraorally most strength is lost in 24-48 hours unless chromicized (p114).",
             "Contraindicated where intraoral pH is very low (p114).",
@@ -282,7 +282,7 @@ Strong with low reaction, but needs exacting technique: can tear tissue, too tig
             ["How is gut absorbed?", "Sizes of gut sutures."],
         ),
         [
-            ("Source and Absorption", """(`OMS Reference` [p113-p114])
+            ("Source and Absorption", """(`OMS Reference` [p113-114])
 
 - Natural polymer of amino acids from sheep submucosa or beef serosa; over **99% collagen**.
 - **Enzymatic digestion** by proteolytic enzymes from lysozymes in polymorphs and macrophages.
@@ -322,7 +322,7 @@ Table 5.1 [p110] quotes 70 days (plain) and 90 days (chromic) for absorption."""
         "Synthetic Absorbable Sutures and Coated Vicryl",
         "12 min read",
         [
-            "Absorbed by hydrolysis: no allergy and early absorption even in hypoproteinemia (OMS Reference, p114).",
+            "Absorbed by hydrolysis: no allergy and early absorption even in hypoproteinemia (OMS p114).",
             "Twice as strong as natural absorbables; need a special square knot; shelf life 5 years (p114).",
             "Polyglactin 910 is 90% glycolide and 10% lactide; coating 35% and 65% (p114).",
             "Coated Vicryl keeps strength up to 28 days (p114).",
@@ -383,7 +383,7 @@ Polyglactin 910 coated braided suture with **triclosan**, described as the only 
         "Monocryl and Polydioxanone (PDS) Sutures",
         "8 min read",
         [
-            "Monocryl is polyglecaprone 25: 75% glycolide, 25% caprolactone, monofilament (OMS Reference, p115).",
+            "Monocryl is polyglecaprone 25: 75% glycolide, 25% caprolactone, monofilament (OMS p115).",
             "Most pliable monofilament; predictable strength loss over 3 weeks (p115).",
             "PDS is polymerized para-dioxanone, broken down by hydrolysis (p115).",
             "PDS II supports beyond 4 weeks; absorbed in 180-210 days (p115).",

@@ -21,11 +21,11 @@ CHAPTERS = [
         "category": "Exodontia and Minor Oral Surgery",
         "reading_time": "10 min read",
         "key_points": [
-            "First dictum of medicine and surgery: Primum Non Nocere, first do no harm (OMS Reference, p302).",
+            "First dictum of medicine and surgery: Primum Non Nocere, first do no harm (OMS p302).",
             "Minor oral surgery: procedures a dentist can comfortably complete in not more than 30 minutes (p302).",
             "Basic purpose of surgery: elimination of disease, prevention of disease, removal of damaged or redundant tissue, improvement of function and esthetics (p302).",
             "Thirteen principles of oral surgery, from developing a surgical diagnosis to follow-up (p302).",
-            "Three basic principles of transalveolar surgery: adequate access, unimpeded path of removal, controlled force (p305-p306).",
+            "Three basic principles of transalveolar surgery: adequate access, unimpeded path of removal, controlled force (p305-306).",
             "Adequate visibility needs good access, adequate light source and a clean surgical field (p306).",
             "Surgeon and assistant follow universal precautions: eye glasses, mask, cap, gloves (p306)."
         ],
@@ -104,7 +104,7 @@ Location; shape; sharpness of boundaries; color; consistency; texture; mobility 
                 "content": """### Requirement (`OMS Reference` [p306])
 The main requirements for any surgery are **adequate visibility and assistance.** Adequate visibility depends on: adequate access/good visibility; adequate light source; a clean surgical field (free from excessive bleeding).
 
-### Three basic principles (`OMS Reference` [p305-p306])
+### Three basic principles (`OMS Reference` [p305-306])
 1. **Obtain adequate access,** which makes the difference between success and failure.
 2. **Create an unimpeded path of removal.**
 3. **Use controlled force.**
@@ -126,7 +126,7 @@ Comfortable patient; adequate oral opening; adequate flap design to expose the f
                 "content": """* **What is the first dictum of medicine and surgery?** Primum Non Nocere: first do no harm `[p302]`.
 * **Define minor oral surgery by time.** Procedures a dentist can comfortably complete in not more than 30 minutes `[p302]`.
 * **Give four purposes of surgery.** Eliminate disease, prevent disease, remove damaged or redundant tissue, improve function and esthetics `[p302]`.
-* **What are the three basic principles?** Adequate access, unimpeded path of removal, controlled force `[p305-p306]`.
+* **What are the three basic principles?** Adequate access, unimpeded path of removal, controlled force `[p305-306]`.
 * **What does adequate visibility depend on?** Access, light source, clean field free from excessive bleeding `[p306]`.
 * **Why rule out systemic disease before surgery?** The oral cavity is a barometer of general health and abnormalities can manifest systemic disease `[p302]`."""
             },
@@ -153,10 +153,10 @@ Comfortable patient; adequate oral opening; adequate flap design to expose the f
                 "title": "Elements of Surgical Preparation",
                 "headers": ["Element", "Requirement", "Source"],
                 "rows": [
-                    ["Patient", "Comfort, assurance, informed consent, minimum draping, antiseptic rinse", "OMS Reference [p306]"],
-                    ["Equipment", "Sterilized kit, light, suction", "OMS Reference [p306]"],
-                    ["Assistant", "Four-handed, anticipates needs", "OMS Reference [p306]"],
-                    ["Surgeon", "Eye glasses, mask, cap, gloves (universal precautions)", "OMS Reference [p306]"]
+                    ["Patient", "Comfort, assurance, informed consent, minimum draping, antiseptic rinse", "OMS p306"],
+                    ["Equipment", "Sterilized kit, light, suction", "OMS p306"],
+                    ["Assistant", "Four-handed, anticipates needs", "OMS p306"],
+                    ["Surgeon", "Eye glasses, mask, cap, gloves (universal precautions)", "OMS p306"]
                 ]
             }
         ],
@@ -170,7 +170,7 @@ Comfortable patient; adequate oral opening; adequate flap design to expose the f
             "List the clinical characteristics of a lesion. (Answer: Location, shape, sharpness of boundaries, color, consistency, texture, mobility or fixation, induration or inflammation, erosion or ulceration, pulsation, fluctuation, regional lymphadenopathy, radiological changes. [p302])",
             "What history is taken for a lesion? (Answer: Chief complaint (pain, edema, swelling, lymphadenopathy, hypoesthesia, paresthesia), duration, change in taste/smell/hearing/vision, change in size, fluctuation, erythema, erosion. [p303])",
             "Why is the oral cavity called a barometer? (Answer: It reflects general systemic health; oral abnormalities can be manifestations of systemic disease. [p302])",
-            "State the three basic principles of surgical extraction. (Answer: Adequate access, an unimpeded path of removal, controlled force. [p305-p306])",
+            "State the three basic principles of surgical extraction. (Answer: Adequate access, an unimpeded path of removal, controlled force. [p305-306])",
             "What are the requirements for adequate visibility? (Answer: Adequate access, adequate light source, clean field free from excessive bleeding. [p306])",
             "What does adequate access require? (Answer: Comfortable patient, adequate oral opening, adequate flap design, proper retraction by the assistant, high-volume suction and hemostasis. [p306])",
             "How is the patient prepared for minor surgery? (Answer: Comfort, alleviation of fear and anxiety, informed consent, minimum draping, antiseptic mouthwash. [p306])",
@@ -186,7 +186,7 @@ Comfortable patient; adequate oral opening; adequate flap design to expose the f
         "category": "Exodontia and Minor Oral Surgery",
         "reading_time": "14 min read",
         "key_points": [
-            "Transalveolar extraction recovers roots fractured during closed extraction: remove some investing bone if required, then use forceps or elevators (OMS Reference, p303).",
+            "Transalveolar extraction recovers roots fractured during closed extraction: remove some investing bone if required, then use forceps or elevators (OMS p303).",
             "Indications include resistant teeth, retained roots, failed previous extraction, brittle root-filled teeth, hypercementosis/ankylosis, geminated/dilacerated teeth, complicated root patterns, bone sclerosis, teeth with pathology, impacted/embedded teeth (p303).",
             "Order of multiple extractions: maxillary posteriors except first molar, maxillary anteriors except canines, maxillary first molar, maxillary canine; then the same in the mandible (p304).",
             "Broken root: reposition the patient, visualize, irrigate forcibly, suction, probe with an explorer, endo file or Apexo elevator; a very small root tip may be left if the patient is informed (p304).",
@@ -255,7 +255,7 @@ Comfortable patient; adequate oral opening; adequate flap design to expose the f
             },
             {
                 "title": "4. Pre-extraction Radiological Evaluation",
-                "content": """(`OMS Reference` [p303-p304])
+                "content": """(`OMS Reference` [p303-304])
 
 | Parameter | What to assess |
 |---|---|
@@ -300,7 +300,7 @@ The maxillary sequence is done first, then the mandibular sequence as listed in 
             },
             {
                 "title": "7. Postage Stamp Technique for Transalveolar Extraction",
-                "content": """(`OMS Reference` [p305], Figs 19.2A to J)
+                "content": """(OMS p305, Figs 19.2A to J)
 
 **Advantages:**
 1. Helps **controlled removal of bone**, preventing uncontrolled fracture of the alveolar process.
@@ -327,7 +327,7 @@ The maxillary sequence is done first, then the mandibular sequence as listed in 
 * **Order for multiple extractions?** Posteriors except first molar, anteriors except canines, first molar, canine; maxilla then mandible `[p304]`.
 * **When can a root tip be left?** If very small, the risk/benefit favors the patient and the patient is informed `[p304]`.
 * **What is the postage stamp technique for?** Controlled bone removal and sectioning, preventing uncontrolled alveolar fracture and apical root fracture `[p305]`.
-* **Which radiographic findings increase difficulty?** Dense bone (condensing osteitis, sclerosis), hypercementosis, divergent or curved roots, proximity to sinus or nerve `[p303-p304]`."""
+* **Which radiographic findings increase difficulty?** Dense bone (condensing osteitis, sclerosis), hypercementosis, divergent or curved roots, proximity to sinus or nerve `[p303-304]`."""
             },
             {
                 "title": "Rapid-Fire One-Liners (Viva Drill)",
@@ -355,7 +355,7 @@ The maxillary sequence is done first, then the mandibular sequence as listed in 
                     ["Access", "Through the socket with forceps/elevators", "Flap reflected, bone removed"],
                     ["Used for", "Routine teeth", "Resistant teeth, retained or fractured roots, hypercementosis/ankylosis, impacted teeth, brittle root-filled teeth"],
                     ["Planning", "Routine", "Radiographic planning; planned surgical extraction is less traumatic"],
-                    ["Source", "OMS Reference [p287]", "OMS Reference [p303-p304]"]
+                    ["Source", "OMS p287", "OMS p303-304"]
                 ]
             }
         ],
@@ -365,14 +365,14 @@ The maxillary sequence is done first, then the mandibular sequence as listed in 
             "List the indications for transalveolar extraction. (Answer: Resistant teeth, retained roots, previous failed extraction, large restoration with root canal (brittle), hypercementosis/ankylosis, geminated/dilacerated tooth, complicated root pattern, sclerosis, teeth with pathology, impacted/embedded teeth. [p303])",
             "What clinical assessment is made before extraction? (Answer: Infection, access and mouth opening, hypomobility, crown condition, alignment, prosthesis, age, embedded roots. [p303])",
             "When are preoperative radiographs indicated? (Answer: Difficult history, resistant tooth, proximity to sinus/canal/mental nerve, trauma, unerupted or missing teeth, heavily restored or pulpless teeth, bone disease. [p303])",
-            "What is assessed radiographically? (Answer: Vital structure relations, root configuration (number, width, curvature, length, resorption, hypercementosis, ankylosis), and bone density. [p303-p304])",
+            "What is assessed radiographically? (Answer: Vital structure relations, root configuration (number, width, curvature, length, resorption, hypercementosis, ankylosis), and bone density. [p303-304])",
             "How are multiple extractions modified? (Answer: Small envelope flap exposing crestal bone; check for spicules and undercuts; alveolectomy/plasty and suturing. [p304])",
             "State the order of multiple extractions. (Answer: Maxillary posteriors except first molar, anteriors except canines, first molar, canine; then mandibular in the same order. [p304])",
             "How is a broken root handled? (Answer: Reposition, visualize, irrigate, suction, probe with explorer/endo file/Apexo elevator; may leave a very small tip if the patient is informed. [p304])",
             "Why plan a surgical extraction? (Answer: A properly planned surgical extraction is always less traumatic and gives fewer surprises. [p304])",
             "What are the advantages of the postage stamp technique? (Answer: Controlled bone removal without uncontrolled alveolar fracture, judicious elevator/forceps use, controlled tooth sectioning instead of apical root fracture. [p305])",
             "Describe the stages of the postage stamp technique. (Answer: Flap and bur holes, join holes into a window, expose roots, section crown and roots, remove with endo file, bur division, Apexo/Cryer elevator, reamer for the apical third. [p305])",
-            "State the three basic principles of surgical extraction. (Answer: Adequate access, an unimpeded path of removal and controlled force. [p305-p306])",
+            "State the three basic principles of surgical extraction. (Answer: Adequate access, an unimpeded path of removal and controlled force. [p305-306])",
             "Why is bone density relevant? (Answer: Dense bone (condensing osteitis, sclerosis) increases the difficulty. [p303])"
         ]
     },
@@ -384,13 +384,13 @@ The maxillary sequence is done first, then the mandibular sequence as listed in 
         "category": "Exodontia and Minor Oral Surgery",
         "reading_time": "14 min read",
         "key_points": [
-            "Incision defined as a cut or wound deliberately made by an operator in skin or mucosa using a sharp instrument so the underlying structures can be exposed (OMS Reference, p306).",
+            "Incision defined as a cut or wound deliberately made by an operator in skin or mucosa using a sharp instrument so the underlying structures can be exposed (OMS p306).",
             "Extraoral incisions follow Langer's lines; intraoral incisions are planned to prevent scar contraction or fibrosis (p306).",
-            "Intraoral pen grasp; extraoral table knife grasp; firm continuous stroke; no sharp angles (p306-p307).",
+            "Intraoral pen grasp; extraoral table knife grasp; firm continuous stroke; no sharp angles (p306-307).",
             "Avoid incisions over the canine prominence, vertical incisions in the mental nerve region, palatal incisions near the greater palatine vessels, incisive papilla, over bony lesions, freni and lingual vertical incisions in the mandible (p307).",
-            "Flap length should be no more than twice the width of the base; base wider than the free margin (p307-p308).",
-            "Envelope flap is the most common: raised to the apical one-third of the tooth; two-sided triangular adds one vertical release; three-sided rhomboid adds a second; semilunar is used for periapical surgery, 5 mm from the free gingival margin (p307-p309).",
-            "Main flap complications: tearing, necrosis and dehiscence (p307-p308)."
+            "Flap length should be no more than twice the width of the base; base wider than the free margin (p307-308).",
+            "Envelope flap is the most common: raised to the apical one-third of the tooth; two-sided triangular adds one vertical release; three-sided rhomboid adds a second; semilunar is used for periapical surgery, 5 mm from the free gingival margin (p307-309).",
+            "Main flap complications: tearing, necrosis and dehiscence (p307-308)."
         ],
         "clinical_pearl": "Put the incision on sound bone so the suture line has bone support underneath, keep the flap base wider than its apex (with the axial blood supply in the base, e.g. the greater palatine artery for a palatal flap), and never run a vertical incision directly over the facial aspect of a tooth.",
         "sections": [
@@ -422,11 +422,11 @@ The maxillary sequence is done first, then the mandibular sequence as listed in 
 > **Flap dehiscence:** "This is seen in the immediate postoperative phase after suturing is done. This means separation of the flap margins or gaping of a wound." (`OMS Reference` [p308])
 
 ### Dead space (see topic 4)
-Defined in `OMS Reference` [p309] under Dead Space Elimination."""
+Defined in OMS p309 under Dead Space Elimination."""
             },
             {
                 "title": "3. Planning of an Incision",
-                "content": """(`OMS Reference` [p306-p307])
+                "content": """(`OMS Reference` [p306-307])
 - Planning an incision is a basic step in any surgery; **thorough anatomical knowledge** is essential. The incision is placed **parallel to the structures** without damaging vital structures.
 - **Extraoral incisions** follow **Langer's lines** of normal skin tension or creases for minimum scar formation.
 - **Intraoral incisions** are planned to prevent subsequent scar contraction or fibrosis, which would impair normal function of oral soft tissues.
@@ -468,7 +468,7 @@ Defined in `OMS Reference` [p309] under Dead Space Elimination."""
             },
             {
                 "title": "5. Flap Design: Principles, Types and Complications",
-                "content": """### Importance (`OMS Reference` [p307-p308])
+                "content": """### Importance (`OMS Reference` [p307-308])
 Adequate mucoperiosteal flap preparation is of paramount importance; follow standard protocols to preserve the integrity and function of soft tissues. A properly designed flap brings minimum morbidity (pain, swelling) and prevents the potential morbidity of inadequate exposure. For intraoral incisions consider convenience, access, avoidance of injury to vital structures and integrity of the interdental papilla.
 
 **Indication:** for basic oral surgical procedures, to allow complete visualization of the operative field and access to osseous tissues (`[p308]`).
@@ -476,14 +476,14 @@ Adequate mucoperiosteal flap preparation is of paramount importance; follow stan
 ### Types of flaps (`OMS Reference` [p308])
 A. Full thickness mucoperiosteal flap (partial thickness also described); B. Envelope flap, two-sided triangular flap, three-sided rhomboid flap, semilunar flap; C. Labial/buccal flaps; palatal/lingual flaps (Figs 19.4A to D).
 
-| Flap | Description (`OMS Reference` [p308-p309]) |
+| Flap | Description (`OMS Reference` [p308-309]) |
 |---|---|
 | **Envelope** | **Most common type.** Incision to any length (depending on exposure needed) around the necks of the teeth along the free gingival margin on the buccal or lingual aspect, including the interdental papillae; the entire mucoperiosteal flap is raised with a periosteal elevator to the **apical one-third of the tooth.** Mainly for surgical extraction of a tooth or roots |
 | **Two-sided triangular** | Envelope flap plus **one vertical releasing incision** at the proximal or distal end, divergent toward the buccal vestibule at an **obtuse angle** at the free gingival margin; made in the **interproximal area** (thick tissue); never directly on the facial aspect of the tooth (periodontal defect); reflected toward the base with a periosteal elevator (Figs 19.5A and B) |
 | **Three-sided rhomboid** | Modification to improve visibility and access: an **additional vertical incision in the opposite direction;** the base must be wider than the apex for blood supply |
 | **Semilunar** | For **periapical surgery;** base broader than apex; suture line must not lie on the bony defect; incision at least **5 mm** from the free gingival margin; avoids damage to the interdental papilla and periodontal postsurgical defects; suturing no problem in crowded teeth; **disadvantage: it often lies on the bony defect** |
 
-### Main complications of flap surgery (`OMS Reference` [p307-p308])
+### Main complications of flap surgery (`OMS Reference` [p307-308])
 | Complication | Cause and prevention |
 |---|---|
 | **Flap tearing** | Incision must be clean, sharp and penetrate the entire mucoperiosteum; reflect the flap as one unit; make the flap large enough; **length no more than twice the width of the base** |
@@ -531,7 +531,7 @@ A. Full thickness mucoperiosteal flap (partial thickness also described); B. Env
                     ["Two-sided triangular", "Envelope plus one vertical releasing incision", "Better access", "Vertical incision interproximal at an obtuse angle, never on the facial aspect"],
                     ["Three-sided rhomboid", "Envelope plus two vertical incisions in opposite directions", "Improved visibility and access", "Base wider than apex"],
                     ["Semilunar", "Curved incision at least 5 mm from the free gingival margin", "Periapical/endodontic surgery", "Spares papilla; often lies on the bony defect"],
-                    ["Source", "OMS Reference [p308-p309]", "OMS Reference [p308-p309]", "OMS Reference [p308-p309]"]
+                    ["Source", "OMS p308-309", "OMS p308-309", "OMS p308-309"]
                 ]
             },
             {
@@ -548,13 +548,13 @@ A. Full thickness mucoperiosteal flap (partial thickness also described); B. Env
         "viva_questions": [
             "Define an incision. (Answer: A cut or wound deliberately made by an operator in the skin or mucosa using a sharp instrument, so that the underlying structures can be exposed adequately for surgical access. [p306])",
             "Which lines are used for extraoral incisions? (Answer: Langer's lines of normal skin tension or creases. [p306])",
-            "State the principles of planning an incision. (Answer: Anatomical knowledge, parallel to structures, proper blade, on sound bone, pen or table knife grasp, stabilized tissue, single firm continuous stroke, no sharp angles. [p306-p307])",
+            "State the principles of planning an incision. (Answer: Anatomical knowledge, parallel to structures, proper blade, on sound bone, pen or table knife grasp, stabilized tissue, single firm continuous stroke, no sharp angles. [p306-307])",
             "What are the rules for intraoral incisions? (Answer: Through attached gingiva over healthy bone; sulcular near teeth; direct incisions for flaps; maintain papillae; adequate blood supply; right angles to mucosa. [p307])",
             "Where should incisions be avoided? (Answer: Canine prominence, vertical in the mental nerve region, palate near greater palatine vessels, incisive papilla/mid-crown, over bony lesions, frenum, vertical lingual incisions in the mandible. [p307])",
             "Describe the types of incisions. (Answer: Horizontal (internal bevel, crevicular), vertical (releasing; triangular or trapezoidal flap), semilunar (5 mm gap from the sulcus). [p307])",
             "What are the rules for vertical incisions? (Answer: Extend beyond the mucogingival line, obtuse angle to the horizontal incision, papillae intact, one tooth anterior and one posterior. [p307])",
             "Describe the envelope flap. (Answer: Most common; incision around the necks of the teeth along the free gingival margin including papillae; raised to the apical one-third of the tooth; for surgical extraction. [p308])",
-            "Describe the two-sided triangular and the three-sided rhomboid flaps. (Answer: Envelope plus one vertical release at an obtuse angle in the interproximal area; rhomboid adds a second vertical incision in the opposite direction with a base wider than the apex. [p308-p309])",
+            "Describe the two-sided triangular and the three-sided rhomboid flaps. (Answer: Envelope plus one vertical release at an obtuse angle in the interproximal area; rhomboid adds a second vertical incision in the opposite direction with a base wider than the apex. [p308-309])",
             "Describe the semilunar flap. (Answer: Periapical surgery flap, incision at least 5 mm from the free gingival margin, base broader than apex, suture line not on bone defect; spares papilla but often lies on the defect. [p309])",
             "What are the complications of flap surgery? (Answer: Flap tearing, necrosis, dehiscence. [p307])",
             "How is flap necrosis prevented? (Answer: Base wider than free margins, margins parallel or converging, axial blood supply in the base, e.g. greater palatine artery for a palatal flap. [p308])",
@@ -570,11 +570,11 @@ A. Full thickness mucoperiosteal flap (partial thickness also described); B. Env
         "category": "Exodontia and Minor Oral Surgery",
         "reading_time": "10 min read",
         "key_points": [
-            "Respect the tissue and the tissue will respect you: gentle handling, no excessive pulling or crushing, continuous saline irrigation during bone cutting (OMS Reference, p309).",
+            "Respect the tissue and the tissue will respect you: gentle handling, no excessive pulling or crushing, continuous saline irrigation during bone cutting (OMS p309).",
             "Hemostasis reasons: minimize blood loss, increase visibility, increase speed, minimize hematoma (p309).",
             "Pressure: 20-30 seconds for tiny vessels; 5-10 minutes of continuous pressure for large vessels (p309).",
             "Compression dressing over a wound with tie-over sutures stays 2-3 days (p309).",
-            "Dead space: area devoid of tissue after wound closure, usually filled with hematoma; avoid by multilayer suturing, pressure dressing 12-18 hours, packing, drains (p309-p310).",
+            "Dead space: area devoid of tissue after wound closure, usually filled with hematoma; avoid by multilayer suturing, pressure dressing 12-18 hours, packing, drains (p309-310).",
             "Debridement: irrigation, removal of necrotic tissue and foreign bodies, antibiotic prophylaxis; medicated mouthwash after every food intake (p310).",
             "Extensive oral wounds: feed through a Ryle's tube until healing (p310)."
         ],
@@ -661,7 +661,7 @@ Area devoid of tissue after closure, created by removal of tissue in the depths 
 ### Suturing (`OMS Reference` [p310])
 Described in detail in Chapter 5 on Suturing Materials and Techniques.
 
-### Points to remember (chapter summary, `OMS Reference` [p310])
+### Points to remember (chapter summary, OMS p310)
 Basic purpose of surgery; principles of oral surgery; indications for transalveolar extraction; various intraoral incisions and flap designing."""
             },
             {
@@ -703,7 +703,7 @@ Basic purpose of surgery; principles of oral surgery; indications for transalveo
                     ["Suture ligation", "Severed large vessel", "Hemostat grasp; nonabsorbable linen"],
                     ["Compression dressing", "Large-area oozing", "Cotton pad or ribbon gauze with tie-over sutures for 2-3 days"],
                     ["Vasoconstrictors and agents", "Local control", "Epinephrine, thrombin, collagen, Gelfoam, oxidized cellulose"],
-                    ["Source", "OMS Reference [p309]", "OMS Reference [p309]"]
+                    ["Source", "OMS p309", "OMS p309"]
                 ]
             }
         ],

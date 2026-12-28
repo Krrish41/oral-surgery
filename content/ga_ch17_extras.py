@@ -8,7 +8,7 @@ from content.ga_extras import (
 
 
 def _svg_tube():
-    body = _title("Tube depth and cuff (OMS Reference p275)")
+    body = _title("Tube depth and cuff (OMS p275)")
     body += '<path d="M60 70 C220 60 300 90 330 150 L360 232" fill="none" stroke="#64748b" stroke-width="30" stroke-linecap="round" opacity="0.3"/>'
     body += '<path d="M60 70 C220 60 300 90 330 150 L352 210" fill="none" stroke="#1d4ed8" stroke-width="9" stroke-linecap="round"/>'
     body += '<ellipse cx="343" cy="185" rx="18" ry="24" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2.5" transform="rotate(-20 343 185)"/>'
@@ -22,7 +22,7 @@ def _svg_tube():
 
 
 def _svg_submental():
-    body = _title("Submental tunnel (OMS Reference p275-p276)")
+    body = _title("Submental tunnel (OMS p275-276)")
     for i, (head, sub, pal) in enumerate((("Skin incision", "1.5 to 2 cm", _AMB), ("Subcutaneous", "blunt dissection", _SLT),
                                           ("Mylohyoid", "artery forceps", _BLU), ("Submucosa, mucosa", "lateral to ducts", _GRN))):
         y = 34 + i * 50
@@ -37,7 +37,7 @@ def _svg_submental():
 
 
 def _svg_retromolar():
-    body = _title("Retromolar intubation (OMS Reference p277)")
+    body = _title("Retromolar intubation (OMS p277)")
     body += '<path d="M150 236 C150 40 390 40 390 236" fill="none" stroke="#cbd5e1" stroke-width="34" stroke-linecap="round"/>'
     for x, y in ((150, 214), (153, 180), (162, 146), (270, 67), (378, 146), (387, 180), (390, 214)):
         body += '<circle cx="%d" cy="%d" r="13" fill="#ffffff" stroke="#475569" stroke-width="2.5"/>' % (x, y)
@@ -50,7 +50,7 @@ def _svg_retromolar():
 
 
 def _svg_timeline():
-    body = _title("Complications by time (OMS Reference p279-p280)")
+    body = _title("Complications by time (OMS p279-280)")
     for i, (head, sub, pal) in enumerate((("Extubation", "difficulty, collapse", _AMB), ("0 to 24 h", "spasm, edema, sore throat", _RED),
                                           ("24 to 72 h", "infection", _BLU), ("Beyond 72 h", "granuloma, webs, stenosis", _SLT))):
         x = 10 + i * 158
@@ -61,7 +61,7 @@ def _svg_timeline():
     return _svg(640, 204, body)
 
 
-_add("ga_ch17_overview", _flow("Why intubate (OMS Reference p273)", [
+_add("ga_ch17_overview", _flow("Why intubate (OMS p273)", [
     ("Shared airway", "anesthetist and surgeon"), ("Debris", "blood, broken teeth, fillings"), ("Stomach", "regurgitation and aspiration"),
     ("Duration", "long surgery"), ("Who", "children, uncooperative, extensive surgery"), ("Cuff", "secures, seals, protects"),
 ]), [
@@ -73,7 +73,7 @@ _add("ga_ch17_overview", _flow("Why intubate (OMS Reference p273)", [
     ("Child", "Pediatric", "Airway protection", "p273."),
     ("Major surgery", "Long", "All extensive cases", "p273."),
 ])
-_add("ga_ch17_armamentarium", _flow("Ready before laryngoscopy (OMS Reference p273-p274)", [
+_add("ga_ch17_armamentarium", _flow("Ready before laryngoscopy (OMS p273-274)", [
     ("History", "past difficult intubation"), ("Laryngoscope", "straight or curved, four sizes"), ("Tubes", "no. 0 to 11"),
     ("Suction", "functioning, many catheters"), ("Machine", "circuits checked for leaks"), ("Oxygen", "100% by tight mask"),
 ]), [
@@ -112,7 +112,7 @@ _add("ga_ch17_retromolar", _svg_retromolar(), [
     ("Adults", "Selected", "Third molar removal", "p277."),
     ("Fixation", "Wires", "Occlusion possible", "p277."),
 ])
-_add("ga_ch17_awake", _flow("Preparing for awake intubation (OMS Reference p277)", [
+_add("ga_ch17_awake", _flow("Preparing for awake intubation (OMS p277)", [
     ("Explain", "gain cooperation"), ("Dry", "atropine or glycopyrrolate"), ("Nose", "gauze or lignocaine jelly"),
     ("Pharynx, larynx", "gargle, spray, nebulizer"), ("Trachea", "cricothyroid puncture"), ("Sedate lightly", "keep breathing"),
 ]), [
@@ -124,7 +124,7 @@ _add("ga_ch17_awake", _flow("Preparing for awake intubation (OMS Reference p277)
     ("Large tumor", "Larynx hidden", "Awake route", "p277."),
     ("Small mandible", "Hypoplasia", "Awake route", "p277."),
 ])
-_add("ga_ch17_blind_fiberoptic", _flow("Fiberoptic steps (OMS Reference p278)", [
+_add("ga_ch17_blind_fiberoptic", _flow("Fiberoptic steps (OMS p278)", [
     ("Cord", "straight and taut"), ("Oxygen", "any route"), ("Landmark 1", "epiglottis"),
     ("Landmark 2", "tracheal rings"), ("Landmark 3", "carina"), ("Rail-road", "tube with rotation"),
 ]), [
@@ -136,7 +136,7 @@ _add("ga_ch17_blind_fiberoptic", _flow("Fiberoptic steps (OMS Reference p278)", 
     ("Retrograde", "Cricothyroid", "Catheter or wire", "p278."),
     ("Fiberoptic", "Under vision", "Gold standard", "p278."),
 ])
-_add("ga_ch17_injuries", _flow("Severity ladder, Table 17.1 (OMS Reference p281)", [
+_add("ga_ch17_injuries", _flow("Severity ladder, Table 17.1 (OMS p281)", [
     ("Minor", "sore throat, lips, teeth"), ("Potentially serious", "rhythm, BP, hypoxia"), ("More serious", "laryngospasm, perforation"),
     ("Also serious", "aspiration, emphysema"), ("Life threatening", "unseen esophageal tube"), ("Permanent", "cords, nerve, abscess"),
 ]), [

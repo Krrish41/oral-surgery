@@ -63,7 +63,7 @@ def _add(tid, svg, cards, preset_title, types):
 
 # ================================================================ Chapter 47
 def _svg_risk():
-    body = _title("Malignant transformation risk (OMS Reference p987-p999)")
+    body = _title("Malignant transformation risk (OMS p987-999)")
     rows = [("Erythroplakia", 50, "up to 50%", "#b91c1c"), ("Speckled leukoplakia", 20, "20%", "#ea580c"),
             ("Submucous fibrosis", 13, "7-13%", "#d97706"), ("Leukoplakia overall", 6, "3-6%", "#ca8a04"),
             ("Lichen planus", 0.4, "0.4%", "#15803d")]
@@ -78,7 +78,7 @@ def _svg_risk():
 
 
 def _svg_histology():
-    body = _title("Histology grades of leukoplakia (OMS Reference p988-p989)")
+    body = _title("Histology grades of leukoplakia (OMS p988-989)")
     for i, (name, sub) in enumerate((("Hyperkeratosis", "thick keratin, orderly cells"), ("Dysplasia", "drop shaped pegs, mitoses"), ("Carcinoma in situ", "full change, membrane intact"))):
         x = 20 + i * 208
         body += f'<rect x="{x}" y="50" width="190" height="{26 if i == 0 else 10}" fill="#fde68a" stroke="#92400e"/>'
@@ -101,11 +101,11 @@ def _svg_histology():
 
 
 def _svg_leuko_mx():
-    return _flow("Leukoplakia management (OMS Reference p990)", [("1 Cause", "stop tobacco, smooth sharp tooth or denture"), ("2 Type and site", "clinical and histological subtype"), ("3 Low risk", "homogeneous buccal or palatal: follow up"), ("4 High risk", "speckled, floor, lip, tongue, dysplasia"), ("5 Medical", "bleomycin, beta carotene, vitamin A"), ("6 Excise", "scalpel 2-4 mm, laser or cryotherapy")])
+    return _flow("Leukoplakia management (OMS p990)", [("1 Cause", "stop tobacco, smooth sharp tooth or denture"), ("2 Type and site", "clinical and histological subtype"), ("3 Low risk", "homogeneous buccal or palatal: follow up"), ("4 High risk", "speckled, floor, lip, tongue, dysplasia"), ("5 Medical", "bleomycin, beta carotene, vitamin A"), ("6 Excise", "scalpel 2-4 mm, laser or cryotherapy")])
 
 
 def _svg_red():
-    body = _title("Commonest sites of erythroplakia (OMS Reference p992)")
+    body = _title("Commonest sites of erythroplakia (OMS p992)")
     body += _mouth(210, 40)
     for cx, cy, rx, ry in ((265, 100, 16, 10), (320, 212, 30, 8), (285, 180, 11, 18), (320, 98, 18, 8)):
         body += f'<ellipse cx="{cx}" cy="{cy}" rx="{rx}" ry="{ry}" fill="#dc2626" opacity="0.85"/>'
@@ -118,7 +118,7 @@ def _svg_red():
 
 
 def _svg_osmf_path():
-    body = _title("Pathogenesis of submucous fibrosis (OMS Reference p993)")
+    body = _title("Pathogenesis of submucous fibrosis (OMS p993)")
     body += _b(230, 30, 180, 30, ["Areca nut"], _RED, 11)
     cols = [(30, "Arecoline", ["hydrolysed (lime)", "to arecaidine"], ["more collagen made,", "less broken down"]),
             (235, "Tannins, catechins", ["collagen cross linked", "and stabilized"], ["collagenase cannot", "degrade it"]),
@@ -133,7 +133,7 @@ def _svg_osmf_path():
 
 
 def _svg_khanna():
-    body = _title("Khanna and Andrade groups (OMS Reference p995-p996)")
+    body = _title("Khanna and Andrade groups (OMS p995-996)")
     steps = [("I", "no limitation", "burning, stomatitis"), ("II", "26-35 mm", "marble mucosa, bands"), ("III", "15-25 mm", "trismus, pillar bands"),
              ("IVA", "under 15 mm", "severe trismus"), ("IVB", "leukoplakia or SCC", "most advanced")]
     pals = [_GRN, _BLU, _AMB, _RED, _RED]
@@ -184,7 +184,7 @@ def _setup():
           ("Pindborg 1989", "clinical", "Stomatitis, fibrosis, sequelae", "Three stages."),
           ("Khanna and Andrade 1995", "surgical", "I, II, III, IVA, IVB", "Interincisal distance.")])
     _add("onc_ch47_osmf_management",
-         _flow("Submucous fibrosis treatment (OMS Reference p996)", [("1 Habit", "stop areca nut and tobacco, nutrition"), ("2 Early", "intralesional steroid, hyaluronidase, antioxidants"), ("3 Advanced", "excise fibrous bands"), ("4 Cover", "graft, fat pad, collagen, flaps"), ("5 Extra release", "myotomy, coronoidectomy, third molars"), ("6 After", "physiotherapy and long follow up")]),
+         _flow("Submucous fibrosis treatment (OMS p996)", [("1 Habit", "stop areca nut and tobacco, nutrition"), ("2 Early", "intralesional steroid, hyaluronidase, antioxidants"), ("3 Advanced", "excise fibrous bands"), ("4 Cover", "graft, fat pad, collagen, flaps"), ("5 Extra release", "myotomy, coronoidectomy, third molars"), ("6 After", "physiotherapy and long follow up")]),
          [("Mainstay of surgery?", "Band excision"), ("Fat used?", "Buccal fat pad"), ("Free flap?", "Radial forearm"), ("Prevent relapse?", "Physiotherapy")],
          "Interposition options",
          [("Skin graft", "graft", "Split thickness", "Simple cover."),
@@ -192,7 +192,7 @@ def _setup():
           ("Buccal fat pad", "local", "Pedicled fat", "Fig. 47.9."),
           ("Collagen", "membrane", "Resorbable", "Fig. 47.8.")])
     _add("onc_ch47_lichen_planus",
-         _flow("Lichen planus treatment by form (OMS Reference p999)", [("Hypertrophic, silent", "observe"), ("Mild symptoms", "5% lignocaine, benzydamine rinse"), ("Atrophic", "topical steroid in orabase, diazepam 5 mg"), ("Severe or bullous", "add prednisolone 20 mg BD 5 days, taper"), ("Stubborn", "intralesional betamethasone 4 mg/mL"), ("Refractory", "scalpel, cryoprobe or laser")]),
+         _flow("Lichen planus treatment by form (OMS p999)", [("Hypertrophic, silent", "observe"), ("Mild symptoms", "5% lignocaine, benzydamine rinse"), ("Atrophic", "topical steroid in orabase, diazepam 5 mg"), ("Severe or bullous", "add prednisolone 20 mg BD 5 days, taper"), ("Stubborn", "intralesional betamethasone 4 mg/mL"), ("Refractory", "scalpel, cryoprobe or laser")]),
          [("Grinspan triad?", "HT, DM, LP"), ("Striae name?", "Wickham"), ("Trauma lesions?", "Koebner"), ("Transformation?", "0.4%")],
          "Forms",
          [("Hypertrophic", "commonest look", "White striae", "Non-scrapable."),
@@ -202,7 +202,7 @@ def _setup():
 
 # ================================================================ Chapter 48
 def _svg_subsites():
-    body = _title("Subsites of the oral cavity (OMS Reference p1001-p1002)")
+    body = _title("Subsites of the oral cavity (OMS p1001-1002)")
     body += _mouth(210, 40)
     items = [(320, 46, "upper lip mucosa", 180, 40, "end"), (262, 62, "upper alveolar ridge", 180, 72, "end"),
              (232, 140, "buccal mucosa", 180, 120, "end"), (246, 182, "retromolar trigone", 180, 165, "end"),
@@ -218,11 +218,11 @@ def _svg_subsites():
 
 
 def _svg_nodes_spread():
-    return _flow("First echelon nodes by primary (OMS Reference p1003)", [("Tongue, floor, ridges", "ipsilateral submandibular, jugulodigastric, middle deep cervical"), ("Retromolar trigone", "submandibular, jugulodigastric, upper and middle deep cervical"), ("Lip and tongue", "submental and submandibular"), ("Midline lesions", "both sides"), ("Deep jugular chain", "downwards node to node"), ("Finally", "towards mediastinal nodes")])
+    return _flow("First echelon nodes by primary (OMS p1003)", [("Tongue, floor, ridges", "ipsilateral submandibular, jugulodigastric, middle deep cervical"), ("Retromolar trigone", "submandibular, jugulodigastric, upper and middle deep cervical"), ("Lip and tongue", "submental and submandibular"), ("Midline lesions", "both sides"), ("Deep jugular chain", "downwards node to node"), ("Finally", "towards mediastinal nodes")])
 
 
 def _svg_tnm():
-    body = _title("Stage grouping, M0 (OMS Reference p1005)")
+    body = _title("Stage grouping, M0 (OMS p1005)")
     cols = ["N0", "N1", "N2", "N3"]
     rows = [("Tis", ["0", "-", "-", "-"]), ("T1", ["I", "III", "IVA", "IVB"]), ("T2", ["II", "III", "IVA", "IVB"]),
             ("T3", ["III", "III", "IVA", "IVB"]), ("T4a", ["IVA", "IVA", "IVA", "IVB"]), ("T4b", ["IVB", "IVB", "IVB", "IVB"])]
@@ -241,7 +241,7 @@ def _svg_tnm():
 
 
 def _svg_margins():
-    body = _title("Marginal mandibulectomy cuts (OMS Reference p1007)")
+    body = _title("Marginal mandibulectomy cuts (OMS p1007)")
 
     def section(x):
         return _p(f"M{x + 40} 60 Q{x + 90} 40 {x + 110} 80 Q{x + 130} 170 {x + 95} 210 Q{x + 60} 230 {x + 40} 200 Q{x + 20} 140 {x + 40} 60 Z", "#f5e6c8", "#92400e", 2)
@@ -257,7 +257,7 @@ def _svg_margins():
 
 
 def _svg_recon():
-    body = _title("Mandibular reconstruction (OMS Reference p1012)")
+    body = _title("Mandibular reconstruction (OMS p1012)")
     body += _p("M80 60 Q90 190 200 215 Q320 240 440 215 Q550 190 560 60", stroke="#e7c88f", width=34)
     body += _p("M215 218 Q320 238 425 218", stroke="#f8fafc", width=36)
     for d in ("M216 217 L274 227", "M281 229 L359 229", "M366 227 L424 217"):
@@ -270,7 +270,7 @@ def _svg_recon():
 
 
 def _svg_levels():
-    body = _title("Neck lymph node levels (OMS Reference p1013-p1014)")
+    body = _title("Neck lymph node levels (OMS p1013-1014)")
     body += _p("M160 40 Q300 30 330 70 L340 100 Q420 130 470 260 L150 260 Q190 190 170 130 Q140 120 130 90 L160 40 Z", "#fde6d2")
     body += _p("M330 80 L380 100 L285 255 L235 255 Z", "#fecaca", "#b91c1c")
     body += _p("M170 130 L330 85", stroke="#475569", width=2)
@@ -286,7 +286,7 @@ def _svg_levels():
 
 
 def _svg_incisions():
-    body = _title("Skin incisions for neck dissection (OMS Reference p1015)")
+    body = _title("Skin incisions for neck dissection (OMS p1015)")
     for i, name in enumerate(("MacFee", "Triradiate", "Hayes Martin")):
         x = 20 + i * 208
         body += _p(f"M{x + 60} 40 Q{x + 140} 45 {x + 135} 100 L{x + 140} 150 Q{x + 160} 180 {x + 185} 225 L{x + 15} 225 Q{x + 50} 170 {x + 45} 130 Q{x + 15} 120 {x + 30} 85 Q{x + 30} 45 {x + 60} 40 Z", "#fde6d2")
@@ -322,7 +322,7 @@ def _setup48():
           ("III-IVA", "operable", "T3, N1-N2, T4a", "Combined."),
           ("IVB-IVC", "inoperable", "T4b, N3, M1", "Palliative.")])
     _add("onc_ch48_early",
-         _flow("Treatment by stage (OMS Reference p1006)", [("Stage I, II", "single modality: surgery preferred"), ("Stage III, IVA", "surgery plus radiotherapy, with or without chemotherapy"), ("Stage IVB, IVC", "palliative RT or CT"), ("Poor status", "symptomatic care"), ("Brachytherapy", "under 3 cm, superficial, away from bone"), ("PORT neck", "nodes, extracapsular, perineural, residual")]),
+         _flow("Treatment by stage (OMS p1006)", [("Stage I, II", "single modality: surgery preferred"), ("Stage III, IVA", "surgery plus radiotherapy, with or without chemotherapy"), ("Stage IVB, IVC", "palliative RT or CT"), ("Poor status", "symptomatic care"), ("Brachytherapy", "under 3 cm, superficial, away from bone"), ("PORT neck", "nodes, extracapsular, perineural, residual")]),
          [("Choice in early cancer?", "Surgery"), ("Brachytherapy size?", "Under 3 cm"), ("RT bone risk?", "Osteoradionecrosis"), ("T1 implant control?", "86%")],
          "Modalities",
          [("Surgery", "preferred", "Fast, repeatable", "Cost effective."),
@@ -357,7 +357,7 @@ def _setup48():
           ("Selective", "I-III", "All preserved", "Staging."),
           ("Extended", "more", "Extra structures", "Special cases.")])
     _add("onc_ch48_adjuvant",
-         _flow("Adjuvant therapy, stage III and IV after surgery (OMS Reference p1016)", [("High risk", "T4, multiple nodes, perinodal spread, positive margins"), ("Give", "concurrent cisplatin with RT"), ("Dose", "100 mg/m2 3 weekly or 30-40 weekly"), ("Low risk", "radiotherapy alone"), ("Dose", "57-60 Gy, 30 fractions, 6 weeks"), ("Dentist", "prophylaxis, fluoride, extractions before RT")]),
+         _flow("Adjuvant therapy, stage III and IV after surgery (OMS p1016)", [("High risk", "T4, multiple nodes, perinodal spread, positive margins"), ("Give", "concurrent cisplatin with RT"), ("Dose", "100 mg/m2 3 weekly or 30-40 weekly"), ("Low risk", "radiotherapy alone"), ("Dose", "57-60 Gy, 30 fractions, 6 weeks"), ("Dentist", "prophylaxis, fluoride, extractions before RT")]),
          [("Drug?", "Cisplatin"), ("RT alone dose?", "57-60 Gy"), ("Prognosis depends on?", "Stage"), ("Before RT?", "Extract hopeless teeth")],
          "Dentist's roles",
          [("Detect", "prevention", "Full mouth examination", "Tobacco cessation."),
@@ -370,7 +370,7 @@ _setup48()
 
 ONC_CHEAT_KEY_POINTS.append(
     "Oral cancer (Ch 48): 92% squamous cell; margin 1 cm; levels I-III at risk; fibula for mandible; high risk gets "
-    "cisplatin chemoradiotherapy (OMS Reference, p1001-p1016).")
+    "cisplatin chemoradiotherapy (OMS p1001-1016).")
 
 ONC_CHEAT_SECTIONS["ch48"] = {
     "title": "Oral Cancer (Ch 48): Numbers and Names",
@@ -379,7 +379,7 @@ ONC_CHEAT_SECTIONS["ch48"] = {
 | Squamous cell share | **92%** `[p1001]` |
 | Margin | **1 cm**; under **0.5 cm** compromised `[p1007]` |
 | T1, T2, T3 | **2 cm or less**, **over 2 to under 4**, **over 4 cm** `[p1005]` |
-| N1, N3 | **under 3 cm**, **over 6 cm** `[p1005-p1006]` |
+| N1, N3 | **under 3 cm**, **over 6 cm** `[p1005-1006]` |
 | Fibula | Up to **25 cm**, over **90%** of cases `[p1012]` |
 | Cisplatin | **100 mg/m2** 3 weekly or **30-40** weekly `[p1016]` |
 | Adjuvant RT | **57-60 Gy**, 30 fractions `[p1016]` |
@@ -395,7 +395,7 @@ ONC_COMPARISONS.extend([
 
 ONC_CHEAT_KEY_POINTS.append(
     "Premalignancy (Ch 47): erythroplakia up to 50%, speckled leukoplakia 20%, OSMF 7-13%, leukoplakia 3-6%, "
-    "lichen planus 0.4%; high risk floor of mouth, tongue, lip (OMS Reference, p987-p999).")
+    "lichen planus 0.4%; high risk floor of mouth, tongue, lip (OMS p987-999).")
 
 ONC_CHEAT_SECTIONS["ch47"] = {
     "title": "Premalignancy (Ch 47): Numbers and Names",

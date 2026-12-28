@@ -53,7 +53,7 @@ def _profile(ox, oy, jaw=0, mx=0, color="#334155", dash=False):
 
 # ================================================================ Chapter 25
 def _svg_mandible_profiles():
-    body = _title("Mandibular excess and deficiency (OMS Reference p418)")
+    body = _title("Mandibular excess and deficiency (OMS p418)")
     body += _profile(110, 36, jaw=20)
     body += _profile(420, 36, jaw=-24)
     body += _b(30, 276, 260, 62, ["Excess: concave profile", "prominent chin, obtuse gonial angle", "class III, reverse overjet"], _BLU, 9.5)
@@ -62,7 +62,7 @@ def _svg_mandible_profiles():
 
 
 def _svg_vme_vmd():
-    body = _title("Vertical maxillary excess and deficiency (OMS Reference p418-p420)")
+    body = _title("Vertical maxillary excess and deficiency (OMS p418-420)")
     body += '<ellipse cx="160" cy="150" rx="70" ry="112" fill="none" stroke="#334155" stroke-width="2.2"/>'
     body += '<ellipse cx="480" cy="150" rx="88" ry="82" fill="none" stroke="#334155" stroke-width="2.2"/>'
     for cx, ey in ((160, 108), (480, 118)):
@@ -79,7 +79,7 @@ def _svg_vme_vmd():
 
 
 def _svg_asymmetry():
-    body = _title("Condylar hyperplasia, front view (OMS Reference p423-p425)")
+    body = _title("Condylar hyperplasia, front view (OMS p423-425)")
     for ox in (60, 370):
         body += _path(f"M{ox+105},40 L{ox+105},236", "#64748b", 1.4, dash=True)
     # elongation: right of the drawing is the affected side, chin pushed to the other side
@@ -94,7 +94,7 @@ def _svg_asymmetry():
 
 
 def _svg_thirds():
-    body = _title("Frontal proportions (OMS Reference p427)")
+    body = _title("Frontal proportions (OMS p427)")
     body += '<ellipse cx="200" cy="170" rx="96" ry="132" fill="none" stroke="#334155" stroke-width="2.2"/>'
     for y, name in ((66, "Hairline"), (128, "Glabella"), (200, "Subnasale"), (296, "Soft tissue menton")):
         body += _path(f"M70 {y} L340 {y}", "#b45309", 1.4, dash=True)
@@ -114,7 +114,7 @@ def _svg_thirds():
 
 
 def _svg_soft_landmarks():
-    body = _title("Soft tissue landmarks (OMS Reference p429)")
+    body = _title("Soft tissue landmarks (OMS p429)")
     body += _profile(200, 30)
     for px, py, name, ty in ((230, 76, "Glabella", 66), (224, 94, "Soft tissue nasion", 92), (234, 142, "Subnasale", 134),
                              (245, 152, "Labiale superius", 156), (240, 174, "Labiale inferius", 178),
@@ -131,7 +131,7 @@ def _svg_soft_landmarks():
 
 
 def _svg_tracing():
-    body = _title("Lateral tracing for the 10 measurements (OMS Reference p431)")
+    body = _title("Lateral tracing for the 10 measurements (OMS p431)")
     pts = {"S": (150, 70), "N": (330, 56), "A": (332, 166), "B": (316, 226), "Pg": (322, 262), "Me": (302, 280), "Go": (170, 238)}
     body += _path("M150 70 L330 56", "#0f172a", 1.8)
     body += _path("M330 56 L332 166", "#0369a1", 1.8)
@@ -154,7 +154,7 @@ def _svg_tracing():
 
 
 def _svg_case():
-    body = _title("Planned movements in the case (OMS Reference p434-p435)")
+    body = _title("Planned movements in the case (OMS p434-435)")
     body += _profile(180, 40, jaw=26, mx=-8, color="#94a3b8", dash=True)
     body += _profile(180, 40, jaw=2, mx=6)
     body += _line(206, 150, 206, 122, color="#15803d") + _line(206, 150, 240, 150, color="#15803d")
@@ -166,7 +166,7 @@ def _svg_case():
     return _svg(640, 280, body)
 
 
-_add("orthog_ch25_deformity", _flow("Options for skeletal deformity (OMS Reference p425)", [
+_add("orthog_ch25_deformity", _flow("Options for skeletal deformity (OMS p425)", [
     ("Growth modification", "child with growth left; headgear, myofunctional appliance"),
     ("Camouflage", "borderline deformity; dental compensation"),
     ("Orthognathic surgery", "severe discrepancy after growth has ceased"),
@@ -196,7 +196,7 @@ _add("orthog_ch25_maxilla_types", _svg_vme_vmd(), [
     ("VME without open bite", "Compensated", "Incisor over eruption", "p418."),
     ("VMD", "Short face", "Overclosure", "p420."),
 ])
-_add("orthog_ch25_combination", _flow("Combination deformities (OMS Reference p420-p421)", [
+_add("orthog_ch25_combination", _flow("Combination deformities (OMS p420-421)", [
     ("Bimaxillary protrusion", "convex, incompetent thick lips, tongue thrust"),
     ("Hypoplasia with prognathism", "flat sunken midface, no incisor show"),
     ("Hypoplasia with cleft", "pseudoprognathism, constricted arch, nasal twang"),
@@ -217,7 +217,7 @@ _add("orthog_ch25_asymmetry", _svg_asymmetry(), [
     ("Elongation", "Neck and ramus", "Chin deviates away", "p423."),
     ("Hyperplasia", "Three dimensional", "Bowed lower border", "p423."),
 ])
-_add("orthog_ch25_planning", _flow("Phases of planning, Table 25.9 (OMS Reference p426)", [
+_add("orthog_ch25_planning", _flow("Phases of planning, Table 25.9 (OMS p426)", [
     ("Phase I", "database, problem list, diagnosis, conference"),
     ("Phase II", "priorities, tentative then definitive plan"),
     ("Phase III", "preparatory, orthodontic and surgical treatment"),
@@ -268,7 +268,7 @@ _add("orthog_ch25_case", _svg_case(), [
     ("Phase II", "Surgery", "Bimaxillary", "p435."),
     ("Phase III", "Detailing", "Retention", "p435."),
 ])
-_add("orthog_ch25_vsp", _flow("Virtual surgical planning (OMS Reference p435-p437)", [
+_add("orthog_ch25_vsp", _flow("Virtual surgical planning (OMS p435-437)", [
     ("CBCT", "DICOM skeletal and dental data"), ("3D photograph", "stereophotogrammetry"), ("Image fusion", "photorealistic model"),
     ("Virtual surgery", "osteotomies, interferences in mm"), ("Soft tissue", "simulation"), ("CAD/CAM splint", "3D printed"),
 ]), [

@@ -12,7 +12,7 @@ CHAPTERS_B = [
         "Universal Precautions, Handwashing and Personal Protection",
         "12 min read",
         [
-            "Universal precautions: consider all patients infected and follow basic procedures for every one (OMS Reference, p147).",
+            "Universal precautions: consider all patients infected and follow basic procedures for every one (OMS p147).",
             "Barrier technique: clinic attire, facemask, protective eyewear and gloves (p148).",
             "Masks are changed between patients, when damp or after sneezing, and worn no more than 1 hour (p148).",
             "About 80% of gloves may be perforated during surgery; change at least hourly (p149).",
@@ -34,7 +34,7 @@ CHAPTERS_B = [
 1. Personal protective barriers (gown, facemask, eyewear, gloves) plus precautions against sharp injury
 2. Immunization: CDC recommends hepatitis B vaccination for all exposed dental team members, with a booster after 3 years
 3. Routine handwashing"""),
-            ("When to Wash Hands", """(`OMS Reference` [p147-p148])
+            ("When to Wash Hands", """(`OMS Reference` [p147-148])
 
 - At the beginning of each session
 - Between patient contacts
@@ -60,7 +60,7 @@ Operate soap dispensers and taps with elbows or wrists, not hands."""),
 - Remove torn, cut or punctured gloves at once; cover sores and cuts with waterproof adhesive dressings.
 - Staff with exudative or suppurative lesions or dermatitis stay away from patient care until healed.
 - Use hand cream at session end; keep nails short and clean."""),
-            ("Attire, Mask, Head Cap and Eyewear", """(`OMS Reference` [p148-p149])
+            ("Attire, Mask, Head Cap and Eyewear", """(`OMS Reference` [p148-149])
 
 | Barrier | Rules |
 |---|---|
@@ -113,7 +113,7 @@ Operate soap dispensers and taps with elbows or wrists, not hands."""),
         "Surface Disinfection, Sharps, Dental Unit Water and Specimens",
         "13 min read",
         [
-            "Intermediate level (tuberculocidal) disinfectants are for surfaces soiled by patient material (OMS Reference, p150).",
+            "Intermediate level (tuberculocidal) disinfectants are for surfaces soiled by patient material (OMS p150).",
             "Chlorine 500 to 800 ppm on cleaned surfaces; 70% alcohol and quats are inadequate for surface disinfection (p150).",
             "Spray-wipe-spray leaves the final spray for 10 minutes (p150).",
             "Dental unit water should contain no more than 200 CFU/mL (p152).",
@@ -126,7 +126,7 @@ Operate soap dispensers and taps with elbows or wrists, not hands."""),
             ["Which zone surrounds the patient?", "Concentration of chlorine for surfaces?", "How long do gonococci survive on a swab?"],
         ),
         [
-            ("Spills and Environmental Disinfection", """(`OMS Reference` [p149-p150])
+            ("Spills and Environmental Disinfection", """(`OMS Reference` [p149-150])
 
 **Spills**
 
@@ -156,7 +156,7 @@ Operate soap dispensers and taps with elbows or wrists, not hands."""),
 
 - Posters and boards: easy to clean, outside the splatter zone.
 - No patient charts or radiographs in operating areas; write after gloves off and hands washed."""),
-            ("Sharps and Patient Management", """(`OMS Reference` [p150-p151])
+            ("Sharps and Patient Management", """(`OMS Reference` [p150-151])
 
 - Needles, blades and wires contaminated with blood or saliva are potentially infective; dispose in puncture resistant containers. Orthodontic wires and bands count as sharps.
 - No unsheathed needles on tray or field; never pass an uncapped needle and syringe between assistant and surgeon.
@@ -169,7 +169,7 @@ Operate soap dispensers and taps with elbows or wrists, not hands."""),
 - Suspect TB with productive cough over **3 weeks**, bloody cough, fever, fatigue, chills, night sweats.
 - In the patient's presence: open sterile trays and handpiece, fit suction tips and saliva ejector, place the paper cup.
 - Discourage family members in the operatory."""),
-            ("Handpieces and Dental Unit Water", """(`OMS Reference` [p151-p152])
+            ("Handpieces and Dental Unit Water", """(`OMS Reference` [p151-152])
 
 - Handpiece interiors collect blood and debris which are expelled in the next mouth; **surface disinfection is not adequate**.
 - Non-autoclavable handpieces: wrap in gauze soaked in recommended disinfectant in a sealed bag for the set time; rinse residue with sterile water or wipe with alcohol.
@@ -225,11 +225,11 @@ Operate soap dispensers and taps with elbows or wrists, not hands."""),
         "Needlestick Injury and Postexposure Prophylaxis",
         "12 min read",
         [
-            "Wash with soap and water, do not scrub, encourage bleeding and protect the wound (OMS Reference, p153).",
+            "Wash with soap and water, do not scrub, encourage bleeding and protect the wound (OMS p153).",
             "HIV risk: about 0.4% needlestick, 0.04% mucosal exposure; HBV seroconversion 6 to 30% (p155).",
             "Unvaccinated staff exposed to HBV need HBIg within 48 hours and a vaccine course (p153).",
             "Antibody titer above 100 mU/mL within the last year needs no further action (p153).",
-            "PEP regimens run for 28 days: basic zidovudine plus lamivudine, expanded adds a third drug (p155-p156).",
+            "PEP regimens run for 28 days: basic zidovudine plus lamivudine, expanded adds a third drug (p155-156).",
         ],
         "The baseline HIV test is immediate; a negative result today says nothing about today's exposure.",
         (
@@ -238,7 +238,7 @@ Operate soap dispensers and taps with elbows or wrists, not hands."""),
             ["First aid after a prick?", "When is the HIV test repeated?", "Dose of zidovudine in basic PEP?"],
         ),
         [
-            ("Prevention", """(`OMS Reference` [p152-p153])
+            ("Prevention", """(`OMS Reference` [p152-153])
 
 - Sheath or cover needles and blades when not in use.
 - Keep full control and concentration with sharps.
@@ -327,7 +327,7 @@ Recommended after significant exposure to material known or strongly suspected t
         "Operating on an HIV Positive or High Risk Patient",
         "11 min read",
         [
-            "Post the patient at the end of the operation list (OMS Reference, p153).",
+            "Post the patient at the end of the operation list (OMS p153).",
             "Two pairs of disposable sterile latex gloves; double gloving cuts skin contamination about fivefold (p154).",
             "Sharps go into a kidney tray before transfer; no hand to hand passing (p154).",
             "Blood spills: 1% sodium hypochlorite for 30 minutes (p154).",
@@ -340,7 +340,7 @@ Recommended after significant exposure to material known or strongly suspected t
             ["Why is the patient recovered in theater?", "Concentration of hypochlorite for spills?", "Fluid in suction bottles?"],
         ),
         [
-            ("Theater and Personnel", """(`OMS Reference` [p153-p154])
+            ("Theater and Personnel", """(`OMS Reference` [p153-154])
 
 **Theater**
 
@@ -382,7 +382,7 @@ Recommended after significant exposure to material known or strongly suspected t
 | Laboratory specimens | 10% formalin in leak proof jar, in a sealed bag labelled biohazard |
 | Operating room | No closure or fumigation needed; clean table, floor, walls with 1% sodium hypochlorite |
 | Hard to disinfect equipment | Cover with aluminum foil or disposable plastic |"""),
-            ("Universal Precautions in Theater", """(`OMS Reference` [p154-p155])
+            ("Universal Precautions in Theater", """(`OMS Reference` [p154-155])
 
 - Proper handwashing
 - Theater surgical attire
@@ -413,9 +413,9 @@ Recommended after significant exposure to material known or strongly suspected t
         "Biomedical Waste Disposal",
         "10 min read",
         [
-            "Aims: disinfection, volume reduction, making waste unrecognizable and recyclables unusable (OMS Reference, p156).",
+            "Aims: disinfection, volume reduction, making waste unrecognizable and recyclables unusable (OMS p156).",
             "Segregation is the key to hospital waste management (p156).",
-            "Colour coding under the Biomedical Waste Rules 1998: yellow, red, blue or white translucent, black (p156-p157).",
+            "Colour coding under the Biomedical Waste Rules 1998: yellow, red, blue or white translucent, black (p156-157).",
             "Infected waste is incinerated or buried deep with bleaching powder or lime (p157).",
             "Sharps go into puncture resistant containers with 1% sodium hypochlorite (p157).",
         ],
@@ -452,7 +452,7 @@ Recommended after significant exposure to material known or strongly suspected t
 | Teeth and incidental tissue | X-ray packets |
 | Blood soaked cotton rolls, gauze, pellets | Surface covers |
 | Bloody gloves | |"""),
-            ("Segregation and Colour Coding", """(`OMS Reference` [p156-p157])
+            ("Segregation and Colour Coding", """(`OMS Reference` [p156-157])
 
 - Segregation sorts categories into different containers or bags. Advantages: lower treatment cost, general waste does not become infectious, lower risk to health workers, compliance with guidelines.
 - Label bags with the international biohazard symbol.
@@ -467,7 +467,7 @@ Recommended after significant exposure to material known or strongly suspected t
 | Black | Plastic bag | 5, 9 and 10 (solid) | Secured landfill |
 
 **Extra (not from the source):** the rules were replaced in 2016 with different colour allotments; quote 1998 only as the textbook answer."""),
-            ("Disposal Procedure", """(`OMS Reference` [p156-p157])
+            ("Disposal Procedure", """(`OMS Reference` [p156-157])
 
 - Household noninfective waste: thick polythene bags or plastic cans, like household waste.
 - Staff must be trained and aware of the risks.

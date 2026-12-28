@@ -8,7 +8,7 @@ from content.ga_extras import (
 
 
 def _svg_position():
-    body = _title("Semisupine position and mouth pack (OMS Reference p269)")
+    body = _title("Semisupine position and mouth pack (OMS p269)")
     body += '<path d="M60 130 L250 190 L470 200" fill="none" stroke="#64748b" stroke-width="10" stroke-linecap="round"/>'
     body += '<path d="M112 120 L250 168 L440 180" fill="none" stroke="#1e3a8a" stroke-width="22" stroke-linecap="round"/>'
     body += '<circle cx="86" cy="100" r="28" fill="#fde68a" stroke="#b45309" stroke-width="2.5"/>'
@@ -22,7 +22,7 @@ def _svg_position():
 
 
 def _svg_laryngospasm():
-    body = _title("Management of laryngospasm (OMS Reference p271)")
+    body = _title("Management of laryngospasm (OMS p271)")
     for i, (head, pal) in enumerate((("Stop surgery, suction the pharynx", _AMB), ("Give 100% oxygen", _GRN),
                                      ("Deepen (IV propofol), positive pressure ventilation", _BLU),
                                      ("Unresolved: suxamethonium 0.5 mg/kg, ventilate", _RED), ("Still unresolved: intubate", _RED))):
@@ -34,7 +34,7 @@ def _svg_laryngospasm():
 
 
 def _svg_faint():
-    body = _title("Fainting in the dental chair (OMS Reference p272)")
+    body = _title("Fainting in the dental chair (OMS p272)")
     for i, (head, sub, pal) in enumerate((("Fear, pain", "limbic cortex", _SLT), ("Vagal surge", "bradycardia, sweating", _AMB),
                                           ("Vasodilatation", "venous return falls", _BLU), ("Low output", "hypotension, unconscious", _RED))):
         x = 14 + i * 156
@@ -46,7 +46,7 @@ def _svg_faint():
     return _svg(640, 236, body)
 
 
-_add("ga_ch16_indications", _flow("Reaching general anesthesia (OMS Reference p267-p268)", [
+_add("ga_ch16_indications", _flow("Reaching general anesthesia (OMS p267-268)", [
     ("First", "local anesthesia"), ("Then", "behaviour management, hypnosis, sedation"), ("Child", "multiple quadrants"),
     ("Cannot cooperate", "disability or extreme fear"), ("Infection", "acute; not Ludwig's angina"), ("Failures", "LA allergy, failed LA or sedation"),
 ]), [
@@ -58,7 +58,7 @@ _add("ga_ch16_indications", _flow("Reaching general anesthesia (OMS Reference p2
     ("Infection", "Low pH", "LA fails", "p267."),
     ("Failure", "LA or sedation", "GA indicated", "p268."),
 ])
-_add("ga_ch16_daystay", _flow("Day stay checklist (OMS Reference p268-p269)", [
+_add("ga_ch16_daystay", _flow("Day stay checklist (OMS p268-269)", [
     ("Fitness", "ASA I or II"), ("Duration", "under 1 hour"), ("Risk", "no expected bleeding or vomiting"),
     ("Recovery", "rapid, with facilities"), ("Escort", "responsible adult and home care"), ("Fasting", "6 hours; clear sips to 2 hours"),
 ]), [
@@ -79,7 +79,7 @@ _add("ga_ch16_position_pack", _svg_position(), [
     ("Supine", "Bourne", "Obstruction and soiling", "p269."),
     ("Semisupine", "Usual", "Best balance", "p269."),
 ])
-_add("ga_ch16_induction_maintenance", _flow("Sevoflurane induction in a child (OMS Reference p270)", [
+_add("ga_ch16_induction_maintenance", _flow("Sevoflurane induction in a child (OMS p270)", [
     ("Monitor", "pulse oximeter and ECG before sleep"), ("Induce", "2% steps to 8% with O2 and N2O"), ("Cannulate", "once asleep"),
     ("Protect", "mouth prop and pack"), ("Maintain", "O2 at least 30%, about 2%"), ("Airway", "hold mandible forward and up"),
 ]), [
@@ -91,7 +91,7 @@ _add("ga_ch16_induction_maintenance", _flow("Sevoflurane induction in a child (O
     ("Propofol", "Intravenous", "Clear recovery", "p270."),
     ("LMA", "Airway", "Fewer hypoxic episodes", "p270."),
 ])
-_add("ga_ch16_endotracheal_recovery", _flow("From intubation to home (OMS Reference p270-p271)", [
+_add("ga_ch16_endotracheal_recovery", _flow("From intubation to home (OMS p270-271)", [
     ("Intubate", "nasal preferred; avoid adenoids"), ("Reverse", "neostigmine with atropine"), ("Clear", "suction, remove pack"),
     ("Recover", "lateral, oxygen"), ("Stay", "at least 2 hours"), ("Home", "escort, written advice"),
 ]), [
@@ -124,7 +124,7 @@ _add("ga_ch16_circulation_complications", _svg_faint(), [
 
 GA_COMPARISONS.append({"id": "comp_ga_positions", "title": "Upright versus Supine Position in Dental Anesthesia",
                        "table": [["Unrecognized faint", "Risk", "Less risk"], ["Airway obstruction", "Less", "More"]]})
-GA_CHEAT_KEY_POINTS.append("Dental chair GA: semisupine, mouth pack with tail; laryngospasm: 100% O2, propofol, suxamethonium 0.5 mg/kg (p269-p271).")
+GA_CHEAT_KEY_POINTS.append("Dental chair GA: semisupine, mouth pack with tail; laryngospasm: 100% O2, propofol, suxamethonium 0.5 mg/kg (p269-271).")
 GA_CHEAT_SECTIONS["ch16"] = {"title": "Ch 16: Dental Chair Anesthesia", "content": """| Item | Value |
 |---|---|
 | Sevoflurane induction / maintenance | up to 8% / about 2% |

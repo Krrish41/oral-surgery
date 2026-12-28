@@ -49,7 +49,7 @@ def _add(tid, svg, cards, preset_title, types):
 
 
 def _svg_parotid():
-    body = _title("Parotid gland, lateral view (OMS Reference p756-p758)")
+    body = _title("Parotid gland, lateral view (OMS p756-758)")
     # ramus and angle of mandible
     body += _p("M300,70 L345,70 L350,200 C350,222 335,232 315,232 L170,232 L170,200 L285,196 Z", "#f5e6c8")
     # masseter
@@ -100,7 +100,7 @@ _add("saliv_ch39_parotid_anatomy", _svg_parotid(), [
 
 
 def _svg_submandibular():
-    body = _title("Submandibular and sublingual glands, seen from the lingual side (OMS Reference p759-p760)")
+    body = _title("Submandibular and sublingual glands, seen from the lingual side (OMS p759-760)")
     # mylohyoid
     body += _p("M80,120 L360,112 L372,130 L84,140 Z", _MUS)
     body += _lab(138, 132, "mylohyoid", "middle")
@@ -148,7 +148,7 @@ _add("saliv_ch39_submandibular_sublingual_minor", _svg_submandibular(), [
 
 
 def _svg_secretomotor():
-    body = _title("Secretomotor pathways (OMS Reference p761)")
+    body = _title("Secretomotor pathways (OMS p761)")
     rows = [
         (34, "Parotid (CN IX)", ["Inferior salivary nucleus", "Lesser petrosal nerve", "Otic ganglion", "Auriculotemporal nerve", "Parotid"], _BLU),
         (104, "Submandibular and sublingual (CN VII)", ["Superior salivary nucleus", "Chorda tympani, lingual n.", "Submandibular ganglion", "Postganglionic fibres", "Both glands"], _GRN),
@@ -184,7 +184,7 @@ _add("saliv_ch39_physiology_saliva", _svg_secretomotor(), [
 
 
 def _svg_saliv_classification():
-    return _flow("Classification of salivary gland diseases (OMS Reference p764)", [
+    return _flow("Classification of salivary gland diseases (OMS p764)", [
         ("A. Developmental", "aplasia, atresia, aberrancy, hyperplasia, congenital fistula"),
         ("B. Inflammatory enlargement", "viral, bacterial, fungal, allergic, sarcoid, obstructive"),
         ("B. Non-inflammatory", "Sjogren, Mikulicz, cirrhosis, diabetes, nutrition, HIV"),
@@ -208,7 +208,7 @@ _add("saliv_ch39_classification_sialorrhea_xerostomia", _svg_saliv_classificatio
 
 
 def _svg_stone_formation():
-    return _flow("Sialolith formation and effects (OMS Reference p765-p766)", [
+    return _flow("Sialolith formation and effects (OMS p765-766)", [
         ("1. Stasis", "dehydration, fasting, drugs, tortuous uphill duct"),
         ("2. Organic nidus", "epithelial cells, bacteria, foreign body, mucin"),
         ("3. Calcification", "laminated calcium phosphate, about 1 mm a year"),
@@ -231,7 +231,7 @@ _add("saliv_ch39_sialolithiasis", _svg_stone_formation(), [
 
 
 def _svg_sialolithotomy():
-    body = _title("Transoral sialolithotomy of the submandibular duct (OMS Reference p768)")
+    body = _title("Transoral sialolithotomy of the submandibular duct (OMS p768)")
     # floor of mouth with tongue retracted
     body += _p("M150,230 C150,90 250,40 320,40 C390,40 490,90 490,230", "#fecdd3")
     body += _p("M250,44 C270,110 370,110 390,44", "#fda4af")
@@ -271,7 +271,7 @@ _add("saliv_ch39_stone_management", _svg_sialolithotomy(), [
 
 
 def _svg_sialadenitis():
-    return _flow("Mumps against bacterial parotitis (OMS Reference p769-p770)", [
+    return _flow("Mumps against bacterial parotitis (OMS p769-770)", [
         ("Mumps cause", "paramyxovirus, droplets"),
         ("Mumps picture", "75% bilateral, ear lobe raised, no pus"),
         ("Mumps tests and care", "raised amylase; symptomatic; MMR vaccine"),
@@ -294,7 +294,7 @@ _add("saliv_ch39_sialadenitis_mumps_bacterial", _svg_sialadenitis(), [
 
 
 def _svg_mucocele_ranula():
-    body = _title("Mucocele types and plunging ranula (OMS Reference p771-p775)")
+    body = _title("Mucocele types and plunging ranula (OMS p771-775)")
     # extravasation
     body += _p("M30,70 L190,70", stroke=_INK, width=2.4)
     body += '<ellipse cx="110" cy="112" rx="52" ry="34" fill="#bfdbfe" stroke="#b45309" stroke-width="3" stroke-dasharray="3,3"/>'
@@ -337,7 +337,7 @@ _add("saliv_ch39_mucocele_ranula", _svg_mucocele_ranula(), [
 
 
 def _svg_tumor_distribution():
-    body = _title("Salivary tumours by gland and behaviour (OMS Reference p775)")
+    body = _title("Salivary tumours by gland and behaviour (OMS p775)")
     rows = [("Parotid", 75, 80, "80% benign"), ("Submandibular", 15, 50, "50% benign, 50% malignant"),
             ("Sublingual and minor", 10, 35, "60-70% malignant")]
     for i, (name, share, benign, note) in enumerate(rows):
@@ -366,7 +366,7 @@ _add("saliv_ch39_benign_tumors", _svg_tumor_distribution(), [
 
 
 def _svg_malignant():
-    return _flow("Malignant salivary tumours and their mimic (OMS Reference p776-p779)", [
+    return _flow("Malignant salivary tumours and their mimic (OMS p776-779)", [
         ("Mucoepidermoid, low grade", "nearly benign, very good prognosis"),
         ("Mucoepidermoid, high grade", "pain, ulcer, palsy; nodes, lung, bone, brain"),
         ("Adenoid cystic", "cylindroma; perineural invasion; radical excision; radioresistant"),
@@ -389,7 +389,7 @@ _add("saliv_ch39_malignant_sialometaplasia", _svg_malignant(), [
 
 
 def _svg_sjogren():
-    body = _title("Sjogren syndrome (OMS Reference p779-p782)")
+    body = _title("Sjogren syndrome (OMS p779-782)")
     body += _b(30, 40, 160, 44, ["Dry eyes", "lacrimal hypofunction"], _BLU)
     body += _b(240, 40, 160, 44, ["Dry mouth", "salivary hypofunction"], _BLU)
     body += _b(450, 40, 160, 44, ["Connective tissue disease", "RA, SLE, PAN"], _RED, 9)
@@ -418,7 +418,7 @@ _add("saliv_ch39_sialadenosis_sjogren", _svg_sjogren(), [
 
 
 def _svg_sialograms():
-    body = _title("Sialogram patterns to draw (OMS Reference p779-p782)")
+    body = _title("Sialogram patterns to draw (OMS p779-782)")
 
     def branch(x, y):
         out = _p(f"M{x},{y+120} L{x},{y+60} M{x},{y+95} L{x-30},{y+62} L{x-42},{y+40} M{x-30},{y+62} L{x-44},{y+66}"
@@ -468,7 +468,7 @@ _add("saliv_ch39_sialography", _svg_sialograms(), [
 
 
 def _svg_retromandibular():
-    body = _title("Axial CT sign: the retromandibular vein marks the facial nerve plane (OMS Reference p787)")
+    body = _title("Axial CT sign: the retromandibular vein marks the facial nerve plane (OMS p787)")
     for ox, label, deep in ((0, "Superficial mass", False), (320, "Deep mass", True)):
         body += _p(f"M{60+ox},60 C{140+ox},30 {250+ox},60 {260+ox},130 C{262+ox},190 {200+ox},215 {110+ox},200 C{70+ox},190 {40+ox},110 {60+ox},60 Z", _GLAND, "#b45309")
         body += _lab(ox + 20, 232, "medial") + _lab(ox + 262, 232, "lateral")
@@ -499,7 +499,7 @@ _add("saliv_ch39_imaging_other", _svg_retromandibular(), [
 
 
 def _svg_exam_algorithm():
-    return _flow("Working up a salivary swelling (OMS Reference p789-p790)", [
+    return _flow("Working up a salivary swelling (OMS p789-790)", [
         ("1. History", "onset, pain, relation to meals, growth rate"),
         ("2. Inspection", "red warm skin, tense parotid, facial weakness"),
         ("3. Palpation", "bimanual; tenderness; consistency; whole gland or part"),
@@ -523,7 +523,7 @@ _add("saliv_ch39_examination_dd_sialochemistry", _svg_exam_algorithm(), [
 
 
 def _svg_nerve_landmarks():
-    body = _title("Finding the facial nerve trunk, antegrade (OMS Reference p792)")
+    body = _title("Finding the facial nerve trunk, antegrade (OMS p792)")
     # ear and Y incision
     body += _p("M210,48 C262,34 288,96 252,124 C238,136 220,124 214,110 Z", "#ffffff")
     body += _p("M206,48 C196,90 196,120 210,140 C200,170 150,180 112,214 L70,222", stroke=_ART, width=2.2, dash=True)
@@ -561,7 +561,7 @@ _add("saliv_ch39_parotidectomy_facial_nerve", _svg_nerve_landmarks(), [
 
 
 def _svg_smg_excision():
-    body = _title("Submandibular gland excision (OMS Reference p793-p795)")
+    body = _title("Submandibular gland excision (OMS p793-795)")
     body += _p("M60,50 L560,50 C570,90 540,104 500,104 L120,92 C90,90 66,76 60,50 Z", "#f5e6c8")
     body += _lab(300, 74, "lower border of mandible", "middle")
     body += _p("M220,120 C290,104 420,116 418,166 C412,208 300,214 240,192 C200,176 194,132 220,120 Z", _GLAND, "#b45309", 1.8)
@@ -605,20 +605,20 @@ SALIV_COMPARISONS.extend([
 SALIV_CHEAT_KEY_POINTS.append(
     "Salivary glands (Ch 39): 1-1.5 L a day; stones 80-94% submandibular; 75% of tumours parotid, 80% of those benign; "
     "pleomorphic adenoma 90% of benign tumours, radioresistant; nerve trunk 1-1.5 cm deep and inferior to the tragal pointer "
-    "(OMS Reference, p755-p796).")
+    "(OMS p755-796).")
 
 SALIV_CHEAT_SECTIONS["ch39"] = {
     "title": "Salivary Gland Diseases (Ch 39): Numbers and Names",
     "content": """| Item | Exact Value / Fact (`OMS Reference`) |
 |---|---|
-| Gland weights | Parotid **15-30 g**, submandibular **7-15 g**, sublingual **3-4 g** `[p756-p760]` |
-| Ducts | Stensen **4-6 cm**, 1-5 mm; Wharton **5 cm**, 2-4 mm `[p758-p759]` |
+| Gland weights | Parotid **15-30 g**, submandibular **7-15 g**, sublingual **3-4 g** `[p756-760]` |
+| Ducts | Stensen **4-6 cm**, 1-5 mm; Wharton **5 cm**, 2-4 mm `[p758-759]` |
 | Daily saliva | **1-1.5 L**; parotid 45%, submandibular 45% `[p761]` |
-| Stones | Submandibular **80-94%**, parotid 5-18%; grow **1 mm a year** `[p765-p766]` |
+| Stones | Submandibular **80-94%**, parotid 5-18%; grow **1 mm a year** `[p765-766]` |
 | Pilocarpine | **5-10 mg** 3-4 times daily `[p765]` |
 | Mumps | Incubation **2-3 weeks**; orchitis **20%** `[p769]` |
 | Tumour share | Parotid **75%** (80% benign); minor **60-70%** malignant `[p775]` |
-| Sjogren | F:M **10:1**; Schirmer **under 5 mm** `[p780-p781]` |
+| Sjogren | F:M **10:1**; Schirmer **under 5 mm** `[p780-781]` |
 | Sialography | Carpy **1902**; **0.76-1.0 mL** parotid, **0.5-0.75 mL** submandibular `[p783, p785]` |
 | Nerve landmark | **1-1.5 cm** deep and inferior to tragal pointer `[p792]` |""",
 }

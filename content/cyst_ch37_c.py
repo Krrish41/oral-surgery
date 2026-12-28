@@ -20,10 +20,10 @@ CHAPTERS = [
         "Diagnosis of Cysts of the Jaws: Clinical Features, Vitality Tests, Radiography, Aspiration, Biopsy and Assessment",
         "10 min read",
         [
-            "A smooth rounded expansion of the jaw is a cyst until proved otherwise; expansion of both plates suggests a lesion other than a cyst (OMS Reference, p682).",
+            "A smooth rounded expansion of the jaw is a cyst until proved otherwise; expansion of both plates suggests a lesion other than a cyst (OMS p682).",
             "Vitality tests on all related teeth before and after treatment (p682).",
             "Periapical, occlusal, oblique lateral, OPG, PA mandible, Water's projection, CT and contrast (lipiodol, triosil) (p683).",
-            "Aspirate with an 18 gauge needle and 5 or 10 mL syringe; failure to aspirate liquid usually means a solid tumor (p683-p684).",
+            "Aspirate with an 18 gauge needle and 5 or 10 mL syringe; failure to aspirate liquid usually means a solid tumor (p683-684).",
             "Keratocyst protein under 5.0 g/100 mL with parakeratinized cells; dentigerous protein above 4.0 g/100 mL with cholesterol (p683).",
         ],
         "Place the biopsy incision so that it can be incorporated in the definitive flap and closed over sound bone.",
@@ -69,7 +69,7 @@ Essential **preoperatively and postoperatively** on all related teeth whatever t
 Multilocular lesions: differentiate giant cell lesions, myxoma, hemangioma, ameloblastoma.
 
 **Radiopaque dyes** (lipiodol, triosil) injected after aspiration when size and relations are doubtful; not with force, avoid soft tissue overflow; aspirate the contrast afterwards. Also follows regression of a marsupialized lesion."""),
-            ("Aspiration (Table 37.4)", """(`OMS Reference` [p683-p684])
+            ("Aspiration (Table 37.4)", """(`OMS Reference` [p683-684])
 
 Distinguishes maxillary cyst from sinus, cyst from solid tumor, ABC from central cavernous hemangioma, and cysts from one another. After topical or a little local anesthetic, use an **18 gauge** needle with a **5 or 10 mL** syringe. **Failure to aspirate liquid usually means a solid tumor.**
 
@@ -104,7 +104,7 @@ Valuable for differential diagnosis and to separate cyst from tumor; under local
         ],
         [("Aspirates: Dentigerous, Keratocyst and Periodontal", ["Feature", "Dentigerous", "Keratocyst", "Periodontal"],
           [["Appearance", "Straw, clear", "Creamy white viscoid", "Straw, clear"], ["Protein per 100 mL", "Over 4.0 g", "Under 5.0 g", "5 to 11 g"],
-           ["Cells or crystals", "Cholesterol", "Parakeratinized cells", "Cholesterol"], ["Source", "OMS Reference [p683]", "", ""]])],
+           ["Cells or crystals", "Cholesterol", "Parakeratinized cells", "Cholesterol"], ["Source", "OMS p683", "", ""]])],
         "a diagnostic flow chart: history and examination, vitality, radiographs, aspiration, biopsy, assessment.",
         [
             ("Smooth rounded jaw expansion means?", "A cyst until proved otherwise. [p682]"),
@@ -128,9 +128,9 @@ Valuable for differential diagnosis and to separate cyst from tumor; under local
         "Marsupialization (Decompression): Principle, Indications, Partsch I, Partsch II (Waldron) and Opening into Nose or Antrum",
         "11 min read",
         [
-            "Marsupialization creates a surgical window in the cyst wall and evacuates contents, lowering pressure to promote shrinkage and bone fill (OMS Reference, p684).",
+            "Marsupialization creates a surgical window in the cyst wall and evacuates contents, lowering pressure to promote shrinkage and bone fill (OMS p684).",
             "Indications: young child with tooth germs, debilitated elderly, proximity to vital structures, eruption of teeth, very large cyst, vitality of many teeth (p684).",
-            "Partsch I: window 1 cm or larger, 0.5-1 cm from gingival margin or inverted U flap; suture lining to mucosa; pack 7-14 days (p685-p686).",
+            "Partsch I: window 1 cm or larger, 0.5-1 cm from gingival margin or inverted U flap; suture lining to mucosa; pack 7-14 days (p685-686).",
             "Waldron (1941) or Partsch II: marsupialization then later enucleation (p686).",
             "Disadvantages: pathologic tissue left behind, lining not fully examined, long healing and aftercare (p685).",
         ],
@@ -156,12 +156,12 @@ It lowers intracystic pressure and promotes shrinkage and bone fill; only the wi
 - **Eruption:** dentigerous or pseudofollicular keratocyst in the young.
 - **Size:** very large cysts where enucleation risks fracture.
 - **Vitality:** many adjacent erupted apices involved."""),
-            ("Advantages and Disadvantages", """(`OMS Reference` [p684-p685])
+            ("Advantages and Disadvantages", """(`OMS Reference` [p684-685])
 
 **Advantages:** simple; spares vital structures; allows eruption; prevents oronasal/oroantral fistula and pathological fracture; less operating time and blood loss; lining shrinks; endosteal bone forms; ridge preserved.
 
 **Disadvantages:** pathologic tissue left in situ; entire lining not examined; slow healing; inconvenience; long follow up; irrigation; plug adjustments; pack changes; possible secondary surgery; slit-like food pockets; risk of invagination and new cyst."""),
-            ("Partsch I Technique", """(`OMS Reference` [p685-p686]; Figs 37.19)
+            ("Partsch I Technique", """(OMS p685-686; Figs 37.19)
 
 1. LA, or GA/conscious sedation. **Aspirate** the contents.
 2. **Incision:** circular, oval or elliptic **1 cm or larger**, **0.5 to 1 cm** from gingival margins or crest; or **inverted U flap** based at the buccal sulcus.
@@ -181,7 +181,7 @@ Two stages: marsupialize, then **enucleate** when the cavity is smaller and exam
 **Indications:** bone has covered vital structures; bone fill has strengthened the jaw; patient cannot keep the cavity clean; to detect occult pathology.
 
 **Advantages:** thickened lining eases enucleation; spares vital structures; less morbidity; faster healing; residual tissue examined. **Disadvantage:** second operation and its complications."""),
-            ("Marsupialization by Opening into Nose or Antrum", """(`OMS Reference` [p686-p687]; Figs 37.20)
+            ("Marsupialization by Opening into Nose or Antrum", """(OMS p686-687; Figs 37.20)
 
 For large maxillary cysts encroaching on antrum or nose.
 
@@ -191,7 +191,7 @@ For large maxillary cysts encroaching on antrum or nose.
         ],
         [("Marsupialization versus Enucleation", ["Feature", "Marsupialization", "Enucleation"],
           [["Lining", "Left in situ", "Removed entirely"], ["Histology", "Window only", "Whole lining"], ["Healing", "Slow, open", "Rapid, primary"],
-           ["Aftercare", "Packs, plug, irrigation", "Little"], ["Source", "OMS Reference [p684-p687]", ""]])],
+           ["Aftercare", "Packs, plug, irrigation", "Little"], ["Source", "OMS p684-687", ""]])],
         "cross-sections of Partsch I (window, sutured margin, pack), then shrinkage and enucleation of Partsch II.",
         [
             ("Define marsupialization.", "Creating a surgical window in the cyst wall and evacuating contents. [p684]"),
@@ -205,7 +205,7 @@ For large maxillary cysts encroaching on antrum or nose.
             ("Whitehead varnish constituents?", "Benzoin, iodoform, storax, balsam of Tolu in ether. [p686]"),
             ("Why vent the plug?", "To prevent pressure build up. [p686]"),
             ("Partsch II is also called?", "Waldron's method, 1941. [p686]"),
-            ("Releasing incision angle for antral method?", "45 degrees. [p686-p687]"),
+            ("Releasing incision angle for antral method?", "45 degrees. [p686-687]"),
             ("What lines the cavity after opening into antrum?", "Ciliated mucus secreting respiratory epithelium. [p687]"),
         ],
     ),
@@ -215,10 +215,10 @@ For large maxillary cysts encroaching on antrum or nose.
         "Enucleation of Cysts: Packing, Primary Closure (Intraoral and Extraoral), Reconstruction, Complications and Follow Up",
         "11 min read",
         [
-            "Enucleation lets a mucoperiosteal flap cover the cavity, which fills with clot that organizes into bone (OMS Reference, p687).",
+            "Enucleation lets a mucoperiosteal flap cover the cavity, which fills with clot that organizes into bone (OMS p687).",
             "Intraoral: flap on sound bone, lining eased with concave surface of instrument facing it; separate along nerves, never across (p688).",
-            "Extraoral: incision 1.5-2 cm below the inferior border, adrenaline saline 1:300,000, protect marginal mandibular nerve (p688-p689).",
-            "Remove 1-2 mm of peripheral bone; Stoelinga: Carnoy's solution to reduce recurrence; drain 48-72 hours if over 4-5 cm (p689-p690).",
+            "Extraoral: incision 1.5-2 cm below the inferior border, adrenaline saline 1:300,000, protect marginal mandibular nerve (p688-689).",
+            "Remove 1-2 mm of peripheral bone; Stoelinga: Carnoy's solution to reduce recurrence; drain 48-72 hours if over 4-5 cm (p689-690).",
             "Perforated destroyed mandible: reconstruction plate or graft with intermaxillary ligation 4-6 weeks; follow primordial cysts at least up to 8 years (p690).",
         ],
         "Dissect along the nerve, never across it, and keep the curette's concave face toward the lining so the sac comes out whole.",
@@ -237,10 +237,10 @@ The cavity is covered by a mucoperiosteal flap, fills with clot and organizes in
 **Advantages:** primary closure; rapid healing; less postoperative care; whole lining examined.
 
 **Disadvantages:** healing cannot be observed; unerupted teeth in a dentigerous cyst removed in the young; large cyst removal weakens the mandible (fracture); damage to vital structures; pulpal necrosis."""),
-            ("Enucleation and Packing", """(`OMS Reference` [p687-p688])
+            ("Enucleation and Packing", """(`OMS Reference` [p687-688])
 
 When previous or present infection in a large cyst would make primary closure fail, or edges cannot be approximated: enucleate and pack as in marsupialization; heals by granulation until epithelialized. Also used secondarily for dehiscence after primary closure."""),
-            ("Intraoral Enucleation with Primary Closure", """(`OMS Reference` [p688]; Figs 37.21)
+            ("Intraoral Enucleation with Primary Closure", """(OMS p688; Figs 37.21)
 
 1. LA, sedation or GA.
 2. Incision round the necks of involved teeth and one on either side (flap on sound bone), crestal if edentulous; releasing incisions into the sulcus with a broader base; buccal or palatal; three sided (trapezoidal) flap, reflected from the anterior incision working parallel to the margin. Reflection is hard at sinus tracts or eroded cortex.
@@ -250,7 +250,7 @@ When previous or present infection in a large cyst would make primary closure fa
 6. Extract planned teeth; apicoectomy and seal of endodontically treated teeth; remove remnants; suture nasal or antral tears with 3-0 absorbable.
 7. Haemostasis: pressure, bone wax, gelfoam, diathermy. Irrigate with saline and **povidone iodine 2%.**
 8. Leave the cavity or fill (resorbable sponge, HA, autogenous or allogenous bone); replace flap with interdental sutures."""),
-            ("Extraoral Enucleation", """(`OMS Reference` [p688-p690])
+            ("Extraoral Enucleation", """(`OMS Reference` [p688-690])
 
 For large inaccessible mandibular lesions (pseudofollicular dentigerous cysts of ramus, body and angle).
 
@@ -273,12 +273,12 @@ When cortices and inferior border are destroyed: reconstruct primarily with a st
         ],
         [("Intraoral versus Extraoral Approach", ["Feature", "Intraoral", "Extraoral"],
           [["Lesion", "Small or accessible", "Large ramus, angle, body"], ["Anesthesia", "LA, sedation or GA", "GA"],
-           ["Special risk", "Nerve, teeth, antrum", "Marginal mandibular nerve, facial vessels"], ["Source", "OMS Reference [p688-p689]", ""]])],
+           ["Special risk", "Nerve, teeth, antrum", "Marginal mandibular nerve, facial vessels"], ["Source", "OMS p688-689", ""]])],
         "the three sided mucoperiosteal flap, bony window, curette with concave face to the lining, and the submandibular incision 1.5 to 2 cm below the border.",
         [
             ("Principle of enucleation?", "Flap covers the cavity; clot organizes into bone. [p687]"),
             ("Indications?", "Primordial cysts and recurrent cysts. [p687]"),
-            ("When enucleate and pack?", "Infected large cyst or edges not approximable; dehiscence. [p687-p688]"),
+            ("When enucleate and pack?", "Infected large cyst or edges not approximable; dehiscence. [p687-688]"),
             ("Which surface of the curette faces the lining?", "The concave surface. [p688]"),
             ("Direction of dissection near a nerve?", "Along the nerve, never across. [p688]"),
             ("Irrigant strength?", "Povidone iodine 2%. [p688]"),
@@ -286,7 +286,7 @@ When cortices and inferior border are destroyed: reconstruct primarily with a st
             ("Level of submandibular incision?", "1.5 to 2 cm below the inferior border. [p688]"),
             ("Nerve to protect?", "Marginal mandibular. [p689]"),
             ("Who advocated Carnoy's solution?", "Stoelinga. [p689]"),
-            ("When drain?", "Cysts beyond 4 to 5 cm, for 48 to 72 hours. [p689-p690]"),
+            ("When drain?", "Cysts beyond 4 to 5 cm, for 48 to 72 hours. [p689-690]"),
             ("IML after reconstruction?", "4 to 6 weeks. [p690]"),
             ("Follow up for primordial cysts?", "At least up to 8 years. [p690]"),
         ],

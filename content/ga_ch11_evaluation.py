@@ -12,7 +12,7 @@ CHAPTERS = [
         "Preanesthetic Evaluation: Objectives, A to G Mnemonic and History",
         "11 min read",
         [
-            "Anesthetic administration always begins with preoperative evaluation and planning (OMS Reference, p220).",
+            "Anesthetic administration always begins with preoperative evaluation and planning (OMS p220).",
             "Ultimate goal: reduce morbidity and mortality, improve operating room efficiency and safety (p220).",
             "The evaluation decides suitability for GA and GA versus conscious sedation (p220).",
             "Table 11.1 mnemonic A to G covers airway to grade and consent (p220).",
@@ -52,7 +52,7 @@ CHAPTERS = [
 | E | Evaluate investigations, end point to take up the patient for surgery |
 | F | Fluid status, food intake time, fasting instructions |
 | G | Give physical status grade, get consent from patient or guardian |"""),
-            ("History", """(`OMS Reference` [p220-p221])
+            ("History", """(`OMS Reference` [p220-221])
 
 Source: previous records and personal interview with the patient and/or a knowledgeable guardian.
 
@@ -105,7 +105,7 @@ Pregnancy: risk of **teratogenicity** from GA drugs and a **higher risk of regur
         "Physical Examination, Airway Assessment and Difficult Laryngoscopy",
         "12 min read",
         [
-            "Minimum examination: vital signs, airway, cardiovascular and respiratory systems and extremities (OMS Reference, p221).",
+            "Minimum examination: vital signs, airway, cardiovascular and respiratory systems and extremities (OMS p221).",
             "Airway: teeth, mouth opening, cervical flexion and atlanto-occipital extension (p221).",
             "Micrognathia, large tongue, limited TMJ or neck movement and short neck predict difficult intubation (p221).",
             "Infective trismus is usually relaxed by anesthetics; ankylotic trismus is fixed (p222).",
@@ -141,7 +141,7 @@ History and examination complement each other. A healthy asymptomatic patient ne
 - Extent of **mouth opening**, with **flexion of the cervical spine** and **extension of the atlanto-occipital joint**.
 - Difficulty in endotracheal intubation is suggested by **micrognathia** ("a short distance between the chin and the hyoid bone"), large tongue, limited TMJ or cervical spine movement, short neck.
 - In trauma patients consider **cervical spine injury**."""),
-            ("Anatomical Causes of Difficult Laryngoscopy", """(`OMS Reference` [p221-p222])
+            ("Anatomical Causes of Difficult Laryngoscopy", """(`OMS Reference` [p221-222])
 
 - Short muscular neck
 - Large breasts in females
@@ -193,8 +193,8 @@ These may be normal variations, or congenital, developmental or acquired deformi
         "Mallampati Grading and Thyromental Distance (Patil's Test)",
         "9 min read",
         [
-            "Mallampati: pharyngeal view at maximal mouth opening and tongue protrusion (OMS Reference, p222).",
-            "Patient sits, head neutral, and does not phonate (p222-p223).",
+            "Mallampati: pharyngeal view at maximal mouth opening and tongue protrusion (OMS p222).",
+            "Patient sits, head neutral, and does not phonate (p222-223).",
             "Classes I to IV run from full view of pillars to only hard palate (p223).",
             "Difficult laryngoscopy is more likely if the posterior pharyngeal wall is not seen (p223).",
             "Thyromental distance below 6.5 cm strengthens the prediction (p223).",
@@ -206,7 +206,7 @@ These may be normal variations, or congenital, developmental or acquired deformi
             ["What is seen in class III?", "From which points is thyromental distance measured?", "Position for Mallampati test?"],
         ),
         [
-            ("Mallampati Test: Method", """(`OMS Reference` [p222-p223])
+            ("Mallampati Test: Method", """(`OMS Reference` [p222-223])
 
 A simple classification of the pharyngeal view (Fig. 11.1B).
 
@@ -264,9 +264,9 @@ The table prints **mm**; the running text on the same page gives **6.5 cm**. Use
         "Cardiovascular and Respiratory Assessment and Risk Factors",
         "11 min read",
         [
-            "Cardiac diseases of concern: congenital, valvular, coronary, arrhythmias and conduction defects, congestive failure (OMS Reference, p223).",
+            "Cardiac diseases of concern: congenital, valvular, coronary, arrhythmias and conduction defects, congestive failure (OMS p223).",
             "Hypertension is a symptom; diastolic above 110 mm Hg raises the risk of myocardial ischemia (p223).",
-            "A large share of dental office anesthetic fatalities may be due to cardiac disease (p223-p224).",
+            "A large share of dental office anesthetic fatalities may be due to cardiac disease (p223-224).",
             "Respiratory disease matters because of gas exchange (p224).",
             "Table 11.3: difficult airway, aspiration risk and reduced tolerance to sedatives (p224).",
         ],
@@ -339,7 +339,7 @@ Arrhythmias and conduction defects are also of concern."""),
         "Laboratory Tests and ASA Physical Status Classification",
         "9 min read",
         [
-            "Routine for all: hemoglobin and hematocrit, total and differential WBC count, urinalysis (OMS Reference, p224).",
+            "Routine for all: hemoglobin and hematocrit, total and differential WBC count, urinalysis (OMS p224).",
             "Above 40 years under GA: ECG, chest X-ray, blood sugar, electrolytes, creatinine, blood urea nitrogen (p224).",
             "ASA grading of 1962 correlates with the risk of anesthesia and surgery (p224).",
             "Suffix E marks an emergency; class VI is a brain dead organ donor (p224).",
@@ -376,7 +376,7 @@ Introduced by the American Society of Anesthesiologists in **1962** as a simple 
 | ASA V | "A moribund patient who is not expected to survive 24 hours, irrespective of treatment" |
 | ASA E | Suffix for an emergency operation of any variety, for example ASA III-E |
 | ASA VI | "A declared brain dead patient, whose organs may be removed for transplant donation purpose" |"""),
-            ("Advantages of the Classification", """(`OMS Reference` [p224-p225])
+            ("Advantages of the Classification", """(`OMS Reference` [p224-225])
 
 1. Lets anesthesiologists and others compare outcomes (complications or death) within their institutions; outcome is an important measure of care.
 2. Gives a quick daily summary of physical status.

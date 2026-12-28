@@ -12,7 +12,7 @@ CHAPTERS_B = [
         "Droperidol, Phenothiazines, Antihistamines and Ketamine",
         "11 min read",
         [
-            "Droperidol is mainly an antiemetic; IV or IM 2.5 to 7.5 mg (OMS Reference, p229).",
+            "Droperidol is mainly an antiemetic; IV or IM 2.5 to 7.5 mg (OMS p229).",
             "Phenothiazines are sedative, anticholinergic and antiemetic (p229).",
             "Promethazine 10 to 25 mg is especially useful in children (p229).",
             "Ketamine is analgesic, keeps airway reflexes, but raises heart rate, BP and salivation (p229).",
@@ -79,7 +79,7 @@ Sedative, anticholinergic and antiemetic; always used with opioid analgesics (pr
         "Opioid Premedicants",
         "10 min read",
         [
-            "Opioids sedate and relieve pain rather than relieve anxiety (OMS Reference, p230).",
+            "Opioids sedate and relieve pain rather than relieve anxiety (OMS p230).",
             "Common effects: respiratory depression, nausea and vomiting, cardiovascular depression (p230).",
             "Spasm of the sphincter of Oddi can cause upper quadrant pain (p230).",
             "Fentanyl is 50 to 125 times as potent as morphine (p230).",
@@ -149,7 +149,7 @@ Sedative and analgesic more than anxiolytic; more side effects than benzodiazepi
         "Anticholinergic Premedicants: Atropine, Glycopyrrolate and Scopolamine",
         "11 min read",
         [
-            "Actions: vagolytic, antisialagogue, sedation and amnesia (OMS Reference, p230).",
+            "Actions: vagolytic, antisialagogue, sedation and amnesia (OMS p230).",
             "Atropine is the most effective at raising heart rate; glycopyrrolate the longer drying agent (p230).",
             "Glycopyrrolate does not cross the blood brain barrier (p230).",
             "Drying takes 20 to 30 minutes, so give 30 minutes before (p230).",
@@ -228,7 +228,7 @@ In the elderly prefer glycopyrrolate."""),
         "Aspiration Prophylaxis and Antiemetics",
         "12 min read",
         [
-            "Aspiration prophylaxis is not routine; indicated in obesity, pregnancy, diabetes, alcoholism, steroids, ascites, hiatus hernia, reflux (OMS Reference, p231).",
+            "Aspiration prophylaxis is not routine; indicated in obesity, pregnancy, diabetes, alcoholism, steroids, ascites, hiatus hernia, reflux (OMS p231).",
             "H2 blockers raise gastric pH but not volume or emptying (p231).",
             "Metoclopramide speeds emptying and raises lower esophageal sphincter tone (p231).",
             "A clear antacid raises pH above 2.5; particulate antacids can injure the lung if aspirated (p231).",
@@ -269,7 +269,7 @@ Drug groups: **H2 receptor blockers, gastrokinetic drugs, clear antacids, antich
 - Commonly used: 30 mL of sodium citrate solution, printed as "0.3 mg".
 
 **Extra (not from the source):** the usual strength is 0.3 molar."""),
-            ("Antiemetics", """(`OMS Reference` [p231-p232])
+            ("Antiemetics", """(`OMS Reference` [p231-232])
 
 - Given with premedication by some, before emergence or in recovery by others.
 - Not regularly needed for routine dental sedation and anesthesia.

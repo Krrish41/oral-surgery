@@ -49,7 +49,7 @@ CHAPTERS = [
         "Preprosthetic Surgery: Definition, Objectives, Ideal Denture Base, Examination and Treatment Planning",
         "10 min read",
         [
-            "Preprosthetic surgery is carried out to reform or redesign soft and hard tissues by eliminating biological hindrances so that a comfortable and stable prosthesis can be received (OMS Reference, p621).",
+            "Preprosthetic surgery is carried out to reform or redesign soft and hard tissues by eliminating biological hindrances so that a comfortable and stable prosthesis can be received (OMS p621).",
             "Objective: a better anatomic environment and proper supporting structures for denture construction, with maximum preservation of hard and soft tissue; planning should start before extraction whenever possible (p621).",
             "Ideal ridge: broad U-shaped bone with parallel cortices, firm keratinized mucosa, no undercuts, sharp ridges, scar bands, high attachments, redundancies or pathology, and correct jaw relation in all three planes (p623).",
             "Radiology: orthopantograph and lateral cephalogram; CT, dental CT or CBCT in difficult cases; diagnostic models mounted on an articulator at proper vertical dimension (p625).",
@@ -89,7 +89,7 @@ It reforms the denture bearing area to create an oral environment that supports 
 - Relocate frenal and muscle attachments.
 - Relocate the mental nerve.
 - Lateralize the inferior alveolar nerve."""),
-            ("Denture Base Areas of Concern and the Ideal Ridge", """(`OMS Reference` [p622-p623])
+            ("Denture Base Areas of Concern and the Ideal Ridge", """(`OMS Reference` [p622-623])
 
 | Jaw | Areas of concern |
 |---|---|
@@ -107,7 +107,7 @@ It reforms the denture bearing area to create an oral environment that supports 
 - No soft tissue redundancies or hypertrophies on ridges or in sulci.
 - No intraoral or extraoral pathology.
 - Proper maxillary to mandibular ridge relationship in all three planes: **anteroposterior, vertical and transverse.**"""),
-            ("Treatment Planning, History and Psychological Assessment", """(`OMS Reference` [p623-p624])
+            ("Treatment Planning, History and Psychological Assessment", """(`OMS Reference` [p623-624])
 
 Planning needs coordination between the **prosthodontist and the oral and maxillofacial surgeon**, who discuss the requirements for function and esthetics. It includes a thorough **medical, surgical and dental history**, medical and dental clinical examination, radiographs and, where indicated, dental casts.
 
@@ -115,7 +115,7 @@ Planning needs coordination between the **prosthodontist and the oral and maxill
 - **Long-term medications** may interfere with the surgical plan; temporary modification or withdrawal may be needed. Many drugs cause **xerostomia:** caries and periodontal problems in the partially edentulous, and burning sensation with full dentures from loss of salivary lubrication.
 - **Psychological make up:** know the patient's expectations, willingness and acceptance of a full denture. An unwilling, uncooperative patient is problematic; **cooperation, will power and motivation are mandatory** for success.
 - Assess attitude to **oral hygiene** (partial denture, crown and bridge, full denture or implant prosthesis); a patient willing to learn helps the choice of appliance. Know parafunctional and food/eating habits."""),
-            ("Clinical and Radiological Examination", """(`OMS Reference` [p624-p625])
+            ("Clinical and Radiological Examination", """(`OMS Reference` [p624-625])
 
 **Facial esthetic examination** (note the degree of each): unsupported upper lip; poor vermilion show; loss of or decreased nasolabial fold; poor/obtuse nasolabial angle with poor projection; excessive lower lip show.
 
@@ -129,7 +129,7 @@ Planning needs coordination between the **prosthodontist and the oral and maxill
 
 **Systematic evaluation of ridge and supporting tissue:** ridge form and contour; height and width; flabby or mobile tissue; gross irregularities; exostosis, undercuts, prominences, tori, sharp mylohyoid ridge with severe resorption of external oblique ridge; depth and soft tissue of buccal, labial and lingual vestibules; palatal vault; tuberosity (undercuts, hyperplastic or flabby tissue; excess height or width, fibrous or bony, can impair arch space); interarch relationship; adequate post-tuberosity notching.
 
-**Supporting soft tissue** `[p624-p625]`: amount of keratinized tissue firmly attached to bone (versus tissue unsupported by bone, poorly keratinized or freely movable); inflammation, scars, ulcers, hyperplasia from ill-fitting dentures; frenal attachments (a high maxillary labial frenum needs excessive notching and can be unesthetic with a high smile line; high mandibular lingual frena may affect removable partial denture design); buccal and lingual vestibular depth; on the lingual side the **mylohyoid and genioglossus** attachments; **tongue size and movement** (denture stability).
+**Supporting soft tissue** `[p624-625]`: amount of keratinized tissue firmly attached to bone (versus tissue unsupported by bone, poorly keratinized or freely movable); inflammation, scars, ulcers, hyperplasia from ill-fitting dentures; frenal attachments (a high maxillary labial frenum needs excessive notching and can be unesthetic with a high smile line; high mandibular lingual frena may affect removable partial denture design); buccal and lingual vestibular depth; on the lingual side the **mylohyoid and genioglossus** attachments; **tongue size and movement** (denture stability).
 
 **Radiological evaluation** `[p625]`: orthopantograph (panoramic) and lateral cephalogram; in difficult cases CT, dental CT or CBCT, and 3D CT if cost permits. Look for bony lesions, impacted teeth, cysts, tumors, root pieces; trabecular pattern; distance of neurovascular bundle from the crest; level of mental foramen; size and pneumatization of the maxillary sinus.
 
@@ -155,7 +155,7 @@ Procedures are (1) **basic procedures**, done under LA as day care, and (2) **ad
 Objective of preprosthetic surgery; preprosthetic surgical procedures; alveolar ridge correction; ridge extension procedure; ridge augmentation procedures; soft tissue correction surgeries; sinus lift/grafting; distraction osteogenesis for preprosthetic purpose; ridge split before implant placement; mental/inferior alveolar nerve transposition."""),
         ],
         [("Basic versus Advanced Preprosthetic Procedures", ["Feature", "Basic", "Advanced"],
-          [["Anesthesia", "Local anesthesia", "General anesthesia"], ["Setting", "Day care", "Hospitalization"], ["Source", "OMS Reference [p625]", ""]])],
+          [["Anesthesia", "Local anesthesia", "General anesthesia"], ["Setting", "Day care", "Hospitalization"], ["Source", "OMS p625", ""]])],
         "a flow chart of preprosthetic surgery: ridge correction (bony and soft tissue), ridge extension (vestibuloplasty) and ridge augmentation, with the ideal U-shaped ridge in cross-section.",
         [
             ("Define preprosthetic surgery.", "Surgery to reform or redesign soft and hard tissues by eliminating biological hindrances, to receive a comfortable and stable prosthesis. [p621]"),
@@ -179,7 +179,7 @@ Objective of preprosthetic surgery; preprosthetic surgical procedures; alveolar 
         "Pathophysiology of Edentulous Bone Loss: Causes, Rate and Patterns of Residual Ridge Resorption",
         "8 min read",
         [
-            "Alveolar atrophy is the regression of the tooth-supporting crescent-shaped osseous part of the jaws after loss of teeth (OMS Reference, p622).",
+            "Alveolar atrophy is the regression of the tooth-supporting crescent-shaped osseous part of the jaws after loss of teeth (OMS p622).",
             "Causes of bone loss: physiologic, environmental, pathologic or a combination; metabolic factors, ageing, trauma, periodontal disease, combination problems, disuse and long-term denture wear (p622).",
             "Tallgren (1972): most loss in the first year of denture wearing (10 times later years); EBL up to 1 mm per year, greatest in 12 to 18 months; mandible loses 4 times more than maxilla (p622).",
             "Maxilla resorbs upward and inward (width reduces); mandible resorbs downward and outward with rapid flattening of the ridge (p623).",
@@ -226,7 +226,7 @@ The rate of resorption of residual alveolar ridges depends on:
 - the patient's resistance to these forces.
 
 Denture forces on the bearing areas are **compressive**, resulting in resorption; **ill-fitting dentures give excessive compressive forces.**"""),
-            ("Patterns of Bone Loss", """(`OMS Reference` [p622-p623]; Fig. 36.1)
+            ("Patterns of Bone Loss", """(OMS p622-623; Fig. 36.1)
 
 **Tallgren (1972):** most bone loss occurs in the **first year of denture wearing**, **10 times** greater than in following years (probably a period of reaching equilibrium). Edentulous bone loss (EBL) is **up to 1 mm/year**, greatest within **12 to 18 months** after extraction, and **4 times more in the mandible than the maxilla** (the maxilla spreads compressive forces over a wider area). The direction of resorption differs between the jaws.
 
@@ -253,7 +253,7 @@ Denture forces on the bearing areas are **compressive**, resulting in resorption
         [
             ("Maxillary versus Mandibular Resorption", ["Feature", "Maxilla", "Mandible"],
              [["Direction", "Upward and inward", "Downward and outward"], ["Relative amount (Tallgren)", "1", "4 times more"],
-              ["Surface", "Buccal and inferior", "Labial and buccal of alveolar part"], ["Source", "OMS Reference [p622-p623]", ""]]),
+              ["Surface", "Buccal and inferior", "Labial and buccal of alveolar part"], ["Source", "OMS p622-623", ""]]),
             ("Osteoporosis versus Osteomalacia (Table 36.1)", ["Feature", "Osteoporosis", "Osteomalacia"],
              [["Matrix to mineral ratio", "Normal", "Increased osteoid"], ["Causes", "Senile, postmenopausal, hyperparathyroidism, Cushing's", "Vitamin D deficiency, renal osteodystrophy, secondary hyperparathyroidism, malnutrition"]]),
         ],
@@ -280,9 +280,9 @@ Denture forces on the bearing areas are **compressive**, resulting in resorption
         "Alveolectomy and Alveoloplasty: Simple, Intraseptal (Dean), Obwegeser Modification and Secondary",
         "9 min read",
         [
-            "Alveolectomy is the surgical removal or trimming of the alveolar process; alveoloplasty is surgical recontouring of the alveolar process (OMS Reference, p625).",
+            "Alveolectomy is the surgical removal or trimming of the alveolar process; alveoloplasty is surgical recontouring of the alveolar process (OMS p625).",
             "Primary alveoloplasty is done at the time of single or multiple extractions; conservation is the key; digital compression after extraction is simple compression alveoloplasty (p626).",
-            "Dean's intraseptal alveoloplasty: maxilla (anterior), reduces gross overjet, no flap, removes intraseptal bone and greensticks the labial cortex palatally with periosteum attached (p626-p628).",
+            "Dean's intraseptal alveoloplasty: maxilla (anterior), reduces gross overjet, no flap, removes intraseptal bone and greensticks the labial cortex palatally with periosteum attached (p626-628).",
             "Obwegeser's modification (1966) repositions both labial and palatal cortices for a gross overjet (p628).",
             "In severe periodontitis do alveoloplasty 4 to 6 weeks after multiple extractions (p626).",
         ],
@@ -294,7 +294,7 @@ Denture forces on the bearing areas are **compressive**, resulting in resorption
             ["Define alveolectomy.", "Which jaw is Dean's technique used in?", "When is alveoloplasty delayed?"],
         ),
         [
-            ("Definitions", """(`OMS Reference` [p625-p626])
+            ("Definitions", """(`OMS Reference` [p625-626])
 
 > **Alveolectomy:** "Surgical removal or trimming of the alveolar process is termed as alveolectomy." (`OMS Reference` [p625])
 
@@ -303,7 +303,7 @@ Denture forces on the bearing areas are **compressive**, resulting in resorption
 **Alveolectomy (labial):** after extraction, sharp margins at the interdental, interseptal or labiobuccal crest are trimmed with a rongeur or round bur and smoothed with a bone file, judiciously and minimally; **too much bone loss gives a poor denture base** (Figs 36.2A to E).
 
 **Aim of alveoloplasty:** take care of bony projections, sharp crestal bone or undercuts, and recontour the ridge for the best tissue contour for denture support while keeping as much bone and soft tissue as possible (broad ridges give maximum distribution of masticatory load). **Cancellous bone resorbs faster than compact bone.**"""),
-            ("Primary (Simple) Alveoloplasty", """(`OMS Reference` [p626]; Figs 36.3A, B)
+            ("Primary (Simple) Alveoloplasty", """(OMS p626; Figs 36.3A, B)
 
 **Primary alveoloplasty is always done at the time of single or multiple extractions.** Conservation is the key. Minimum resorption occurs if, after simple extraction, **digital compression of the alveolar cortices** is done immediately: **simple compression alveoloplasty.**
 
@@ -317,7 +317,7 @@ Denture forces on the bearing areas are **compressive**, resulting in resorption
 
 - Undercuts can be removed by raising a **mucoperiosteal flap** and reducing the buccal cortex with rongeurs or a rotary bur.
 - In **severe periodontitis**, alveoloplasty is done **4 to 6 weeks after** multiple extractions."""),
-            ("Intraseptal (Dean's) Alveoloplasty", """(`OMS Reference` [p626-p628]; Figs 36.4A to G)
+            ("Intraseptal (Dean's) Alveoloplasty", """(OMS p626-628; Figs 36.4A to G)
 
 **Features and indications**
 
@@ -338,7 +338,7 @@ Denture forces on the bearing areas are **compressive**, resulting in resorption
 5. Compress the fractured cortex palatally with digital pressure so labial and palatal plates approximate.
 6. File sharp margins at the new crest.
 7. Interrupted or continuous suturing; prefabricated splint may be placed (Fig. 36.4G)."""),
-            ("Obwegeser's Modification (1966)", """(`OMS Reference` [p628]; Figs 36.5A to G)
+            ("Obwegeser's Modification (1966)", """(OMS p628; Figs 36.5A to G)
 
 **Repositioning of both labial and palatal cortices**, used when maxillary overjet is gross and compression of the labial cortex alone is not enough.
 
@@ -358,7 +358,7 @@ Teeth extracted at different times leave an irregular ridge, knife-edged or with
         ],
         [("Dean's Technique versus Buccal Cortex Reduction", ["Feature", "Intraseptal (Dean)", "Buccal reduction"],
           [["Flap", "Not raised", "Mucoperiosteal flap raised"], ["Periosteum on labial plate", "Maintained", "Stripped"],
-           ["Ridge height and resorption", "Height kept; less resorption", "More resorption"], ["Source", "OMS Reference [p626]", ""]])],
+           ["Ridge height and resorption", "Height kept; less resorption", "More resorption"], ["Source", "OMS p626", ""]])],
         "Dean's alveoloplasty in steps: extraction sockets, septal bone removal canine to canine, distal vertical labial cuts, greenstick fracture and compression, sutures.",
         [
             ("Define alveolectomy.", "Surgical removal or trimming of the alveolar process. [p625]"),
@@ -383,11 +383,11 @@ Teeth extracted at different times leave an irregular ridge, knife-edged or with
         "Unfavorable Undercuts and Exostoses: Genial Tubercle, Mylohyoid Ridge, Palatal and Mandibular Tori",
         "10 min read",
         [
-            "Severe atrophy (Type 3 or 4) exposes lingual prominences: genial tubercle and sharp mylohyoid ridge, causing unstable painful dentures and ulceration (OMS Reference, p628).",
+            "Severe atrophy (Type 3 or 4) exposes lingual prominences: genial tubercle and sharp mylohyoid ridge, causing unstable painful dentures and ulceration (OMS p628).",
             "Torus: exostosis of cortical or cortico-cancellous bone, localized, usually benign, asymptomatic and slow growing; origin unknown (p630).",
             "Palatal torus: midline, 20% females and 10% males; mandibular torus: 8% of population, equal sexes, bilateral lingual premolar region in 80% (p630).",
-            "Palatal torus is never excised en masse, because of the nasal floor: divide into segments with a bur and remove with chisel and mallet (p631-p632).",
-            "Mandibular torus: lingual flap only, groove on the medial aspect, cleavage with osteotome; danger to the submandibular duct and floor of mouth (p632-p633).",
+            "Palatal torus is never excised en masse, because of the nasal floor: divide into segments with a bur and remove with chisel and mallet (p631-632).",
+            "Mandibular torus: lingual flap only, groove on the medial aspect, cleavage with osteotome; danger to the submandibular duct and floor of mouth (p632-633).",
         ],
         "The two feared complications are oronasal perforation on the palate (hence sectioning the torus) and life-threatening floor of mouth hemorrhage or infection with airway obstruction after mandibular torus surgery.",
         (
@@ -399,7 +399,7 @@ Teeth extracted at different times leave an irregular ridge, knife-edged or with
             ("Elimination of Unfavorable Undercuts", """(`OMS Reference` [p628])
 
 With severe mandibular atrophy (type 3 or 4), prominences hinder denture construction, usually on the **lingual aspect:** genial tubercle and sharp mylohyoid ridge. The patient wearing old dentures presents with instability, severe lingual pain at the mylohyoid ridge, sometimes ulceration or inflammation. **Ask the patient to stop using the dentures** and plan surgery."""),
-            ("Reduction of the Genial Tubercles", """(`OMS Reference` [p628]; Fig. 36.6)
+            ("Reduction of the Genial Tubercles", """(OMS p628; Fig. 36.6)
 
 The genial tubercles (bony attachment of the **genioglossus**) come to lie almost at the crest; the shelf-like projection dislodges the lower denture with the slightest tongue movement (no lingual peripheral seal) and often ulcerates.
 
@@ -409,7 +409,7 @@ The genial tubercles (bony attachment of the **genioglossus**) come to lie almos
 4. Remove the muscle attachment by sharp dissection.
 5. Excise the tubercle with rotary instruments or rongeurs; smooth with bone file.
 6. Copious irrigation and suturing."""),
-            ("Reduction of the Mylohyoid Ridge", """(`OMS Reference` [p628-p630]; Figs 36.7A to E)
+            ("Reduction of the Mylohyoid Ridge", """(OMS p628-630; Figs 36.7A to E)
 
 Usually a concavity lies just below the crest with a prominent mylohyoid ridge below. Done under **pterygomandibular block.**
 
@@ -432,7 +432,7 @@ Usually a concavity lies just below the crest with a prominent mylohyoid ridge b
 With teeth present tori are of no consequence and usually cause no speech problem; after extraction an upper denture or lower partial/full denture cannot be made unless they are excised.
 
 **Indications for reduction or excision:** extremely large torus filling the palatal vault; large torus extending beyond the postdam area; ulceration, trauma or hyperkeratinization of the mucosa; deep bony undercuts; interference with speech or deglutition; psychological reasons (cancer phobia); food lodgement under folds and projections."""),
-            ("Excision of Palatal Torus", """(`OMS Reference` [p630-p632]; Figs 36.8, 36.9)
+            ("Excision of Palatal Torus", """(OMS p630-632; Figs 36.8, 36.9)
 
 1. **Bilateral greater palatine and incisive nerve block.**
 2. **Anteroposterior linear midline incision**, with **Y-shaped releasing incisions** at one or both ends.
@@ -444,7 +444,7 @@ With teeth present tori are of no consequence and usually cause no speech proble
 8. Prefabricated acrylic stent or iodoform tie-over pack to prevent hematoma.
 
 **Complications** `[p632]`: intraoperative: bleeding from greater palatine vessels, fracture of the palatal shelf, oronasal or oroantral perforation. Postoperative: hematoma, sloughing/necrosis of palatal mucosa, gaping or nonhealing wound, oroantral/oronasal fistula."""),
-            ("Excision of Mandibular Tori", """(`OMS Reference` [p632-p633]; Figs 36.10A, B)
+            ("Excision of Mandibular Tori", """(OMS p632-633; Figs 36.10A, B)
 
 1. **Pterygomandibular block with local infiltration.**
 2. Edentulous: incision over the alveolar ridge in the lower premolar region. Dentulous: **lingual sulcus incision without releasing incision** (prevents lingual nerve damage).
@@ -460,7 +460,7 @@ With teeth present tori are of no consequence and usually cause no speech proble
            ["Incision", "Midline with Y releases", "Crestal (edentulous) or lingual sulcus without release"],
            ["Removal", "Sectioned into pieces", "Single piece cleaved with osteotome"],
            ["Main danger", "Oronasal perforation", "Submandibular duct, floor of mouth hemorrhage"],
-           ["Source", "OMS Reference [p630-p633]", ""]])],
+           ["Source", "OMS p630-633", ""]])],
         "palatal torus incision (midline with Y releasing ends) and segmental sectioning, plus the lingual groove and osteotome for a mandibular torus.",
         [
             ("Define torus.", "Localized exostosis of cortical or cortico-cancellous bone, usually benign, asymptomatic, slow growing, of unknown origin. [p630]"),
@@ -468,7 +468,7 @@ With teeth present tori are of no consequence and usually cause no speech proble
             ("Incidence of mandibular tori?", "8% of the population, equal sex incidence, bilateral in 80%. [p630]"),
             ("Give four indications for torus removal.", "Large torus filling the vault or crossing the postdam, ulceration, deep undercuts, interference with speech or swallowing, cancer phobia, food lodgement. [p630]"),
             ("Which blocks for palatal torus?", "Bilateral greater palatine and incisive. [p630]"),
-            ("Why section a palatal torus?", "To avoid oronasal communication through the nasal floor. [p631-p632]"),
+            ("Why section a palatal torus?", "To avoid oronasal communication through the nasal floor. [p631-632]"),
             ("Which suture is used on the palate?", "Continuous over and under with fine absorbable material. [p632]"),
             ("Which duct is at risk in mandibular torus surgery?", "Submandibular salivary duct. [p632]"),
             ("Why no releasing incision in dentulous patients?", "To prevent lingual nerve damage. [p632]"),
@@ -484,9 +484,9 @@ With teeth present tori are of no consequence and usually cause no speech proble
         "Maxillary Tuberosity Reduction and Soft Tissue Surgery: Flabby Ridge, Denture Hyperplasia, Epulis Fissurata, Papillary Hyperplasia",
         "8 min read",
         [
-            "Excess tuberosity bone or soft tissue can leave insufficient interarch space for a lower denture; take OPG or periapical films for bone, soft tissue and sinus floor (OMS Reference, p633).",
+            "Excess tuberosity bone or soft tissue can leave insufficient interarch space for a lower denture; take OPG or periapical films for bone, soft tissue and sinus floor (OMS p633).",
             "Tuberosity reduction uses crestal elliptical incisions from tuberosity to premolar area with tangential submucosal wedge removal (p633).",
-            "Flabby crestal tissue: maxilla at the enlarged tuberosity, mandible at the enlarged retromolar pad (p634-p635).",
+            "Flabby crestal tissue: maxilla at the enlarged tuberosity, mandible at the enlarged retromolar pad (p634-635).",
             "Epulis fissurata is excess pedunculated vestibular tissue from an overextended or ill-fitting denture: sharp excision, electrocautery, cryosurgery or laser (p635).",
             "Palatal papillary hyperplasia: chronic denture irritation with possible Candida; relieve denture, give antifungal, then supraperiosteal excision with electrocautery (p635).",
         ],
@@ -497,14 +497,14 @@ With teeth present tori are of no consequence and usually cause no speech proble
             ["Which nerve blocks for tuberosity reduction?", "What is done if the sinus is perforated?", "Common site of redundant tissue in the mandible?"],
         ),
         [
-            ("Maxillary Tuberosity: Problem, Investigation and Aims", """(`OMS Reference` [p633]; Figs 36.11, 36.12)
+            ("Maxillary Tuberosity: Problem, Investigation and Aims", """(OMS p633; Figs 36.11, 36.12)
 
 Excess horizontal and vertical bony or soft tissue in the tuberosity may interfere with denture construction: bony undercut, mobile or redundant soft tissue or hyperplastic fibrous tissue (or both), protruding into the intermaxillary space so there is **insufficient space for the lower denture.**
 
 **Radiographs** (OPG or intraoral periapical): extent of bone and soft tissue; level of the maxillary sinus floor.
 
 **Aims:** remove bony/soft tissue irregularities; create adequate interarch space posteriorly."""),
-            ("Tuberosity Reduction Technique", """(`OMS Reference` [p633-p634])
+            ("Tuberosity Reduction Technique", """(`OMS Reference` [p633-634])
 
 1. LA: infiltration, or **posterior superior alveolar and greater palatine blocks.**
 2. **Crestal elliptical incisions** from the tuberosity to the premolar area.
@@ -515,7 +515,7 @@ Excess horizontal and vertical bony or soft tissue in the tuberosity may interfe
 7. Trim excess soft tissue along the incision edges.
 8. Suture and place a stent.
 9. **Sinus perforation:** place a **collagen matrix** before suturing."""),
-            ("Removal of Redundant Crestal Soft Tissue (Flabby Ridge)", """(`OMS Reference` [p634-p635]; Figs 36.13)
+            ("Removal of Redundant Crestal Soft Tissue (Flabby Ridge)", """(OMS p634-635; Figs 36.13)
 
 Fibrous hyperplastic tissue gives a **flabby, wobbly ridge** and, whether dense fibromatous or soft redundant, an unstable denture base. Sites: **maxilla: enlarged tuberosity; mandible: enlarged retromolar pad.**"""),
             ("Denture Granuloma or Hyperplasia", """(`OMS Reference` [p635])
@@ -532,7 +532,7 @@ Seen on the palate, at the vestibular depth (obliterating the sulcus) or lingual
         ],
         [("Epulis Fissurata versus Palatal Papillary Hyperplasia", ["Feature", "Epulis fissurata", "Papillary hyperplasia"],
           [["Site", "Vestibule", "Palate"], ["Cause", "Overextended or ill-fitting denture", "Chronic irritation under denture, Candida"],
-           ["Treatment", "Sharp, cautery, cryo or laser excision", "Relieve denture, antifungal, supraperiosteal electrocautery excision"], ["Source", "OMS Reference [p635]", ""]])],
+           ["Treatment", "Sharp, cautery, cryo or laser excision", "Relieve denture, antifungal, supraperiosteal electrocautery excision"], ["Source", "OMS p635", ""]])],
         "the elliptical crestal incision over the tuberosity with tangential wedge removal and closure.",
         [
             ("Why reduce the maxillary tuberosity?", "Excess tissue leaves insufficient interarch space for the lower denture. [p633]"),
@@ -540,7 +540,7 @@ Seen on the palate, at the vestibular depth (obliterating the sulcus) or lingual
             ("Which blocks are used?", "Posterior superior alveolar and greater palatine, or infiltration. [p633]"),
             ("Incision for tuberosity reduction?", "Crestal elliptical incision from tuberosity to premolar area. [p633]"),
             ("How is fibrous excess removed?", "Tangential thinning of medial margins to remove a wedge down to bone. [p633]"),
-            ("Instruments for bony excess?", "Chisel, mallet or burs. [p633-p634]"),
+            ("Instruments for bony excess?", "Chisel, mallet or burs. [p633-634]"),
             ("Management of sinus perforation?", "Collagen matrix before suturing. [p634]"),
             ("Mandibular site of redundant crestal tissue?", "Enlarged retromolar pad. [p635]"),
             ("Define epulis fissurata.", "Benign pedunculated redundant vestibular tissue related to an overextended or ill-fitting denture. [p635]"),
@@ -555,9 +555,9 @@ Seen on the palate, at the vestibular depth (obliterating the sulcus) or lingual
         "Frenectomy: Maxillary Labial and Lingual Frenum (Ankyloglossia), Techniques and Complications",
         "7 min read",
         [
-            "A frenal attachment is a thin band of fibrous tissue and a few muscle fibers covered by mucous membrane (OMS Reference, p635).",
+            "A frenal attachment is a thin band of fibrous tissue and a few muscle fibers covered by mucous membrane (OMS p635).",
             "Indication: high labial or buccal bands near the crest displace dentures or ulcerate; relieve the border or, if persistent, do frenectomy (p635).",
-            "Labial frenum: cross-diamond excision when tissue is ample; Z-plasty for broad frenum with short vestibule; V-Y for localized lengthening; semilunar supraperiosteal for broad premolar-molar frena (p635-p636).",
+            "Labial frenum: cross-diamond excision when tissue is ample; Z-plasty for broad frenum with short vestibule; V-Y for localized lengthening; semilunar supraperiosteal for broad premolar-molar frena (p635-636).",
             "Lingual frenum (tongue tie, ankyloglossia): aim is speech, denture construction and tongue mobility; bilateral lingual nerve block and infiltration (p636).",
             "Complications: superior lingual vessels, Wharton's duct or papilla, floor of mouth hematoma, pain, restricted tongue movement, partial dysphasia (p637).",
         ],
@@ -575,7 +575,7 @@ Seen on the palate, at the vestibular depth (obliterating the sulcus) or lingual
 The **maxillary midline frenum** is most common; lingual frenum in some patients; maxillary and mandibular frena also in premolar-molar areas.
 
 **Indications:** high labial frena or fibrous bands near the crest in buccal regions often displace dentures in function and may ulcerate from denture impingement. One option is to relieve the denture border; for persistent problems, **frenectomy.**"""),
-            ("Maxillary Midline (Labial) Frenectomy", """(`OMS Reference` [p635-p636]; Figs 36.14A to C)
+            ("Maxillary Midline (Labial) Frenectomy", """(OMS p635-636; Figs 36.14A to C)
 
 It usually extends from the upper lip to the crest and sometimes to the incisive papilla.
 
@@ -586,7 +586,7 @@ It usually extends from the upper lip to the crest and sometimes to the incisive
 **V-Y incision:** for lengthening a localized area.
 
 **Broad premolar-molar frena:** semilunar incision at the mucogingival junction with **supraperiosteal dissection**; suture the superior edge to periosteum at the depth of the vestibule; the raw area below heals by secondary epithelialization; a **prefabricated stent** is necessary."""),
-            ("Lingual Frenectomy", """(`OMS Reference` [p636-p637]; Figs 36.15, 36.16)
+            ("Lingual Frenectomy", """(OMS p636-637; Figs 36.15, 36.16)
 
 The lingual frenum attaches to the alveolar crest and joins the tongue below its tip in edentulous patients; in dentulous patients it attaches to the lingual gingiva behind the mandibular incisors. Also called **tongue tie or ankyloglossia.**
 
@@ -608,7 +608,7 @@ The lingual frenum attaches to the alveolar crest and joins the tongue below its
         ],
         [("Frenectomy Incisions", ["Technique", "Use"],
           [["Cross-diamond", "Ample tissue; also lingual frenum"], ["Z-plasty", "Broad frenum with short vestibule"],
-           ["V-Y", "Lengthening a localized area"], ["Semilunar supraperiosteal with stent", "Broad premolar-molar frena"], ["Source", "OMS Reference [p635-p637]"]])],
+           ["V-Y", "Lengthening a localized area"], ["Semilunar supraperiosteal with stent", "Broad premolar-molar frena"], ["Source", "OMS p635-637"]])],
         "cross-diamond, Z-plasty and V-Y incisions with their closures.",
         [
             ("Define a frenal attachment.", "Thin band of fibrous tissue and a few muscle fibers covered by mucous membrane. [p635]"),

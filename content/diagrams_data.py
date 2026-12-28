@@ -27,7 +27,7 @@ _SCHEMATICS = {
 </svg>""",
     "la_ch09_pharmacology_lignocaine_vasoconstrictors_doses": """<svg viewBox="0 0 640 189" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="189" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Maximum Recommended Vasoconstrictor Dose per Appointment (OMS Reference p187-p189)</text>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Maximum Recommended Vasoconstrictor Dose per Appointment (OMS p187-189)</text>
 <rect x="20.0" y="40" width="192.0" height="114" fill="#ffffff" stroke="#15803d" stroke-width="1.6" rx="6"/>
 <text x="28.0" y="57.0" font-size="10.5" font-weight="bold" fill="#15803d">Healthy adult (NYHA 1954)</text>
 <text x="29.0" y="75.0" font-size="9.5" fill="#1e293b">Epinephrine 0.2 mg</text>
@@ -52,7 +52,7 @@ _SCHEMATICS = {
 </svg>""",
     "la_ch09_armamentarium_topical_infiltration": """<svg viewBox="0 0 640 227" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="227" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Dental Cartridge, Needle and Syringe: Labelled Parts (OMS Reference p190-p192)</text>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Dental Cartridge, Needle and Syringe: Labelled Parts (OMS p190-192)</text>
 <rect x="20.0" y="40" width="141.0" height="168" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
 <text x="28.0" y="57.0" font-size="10.5" font-weight="bold" fill="#0369a1">Cartridge: 4 parts</text>
 <text x="29.0" y="75.0" font-size="9.5" fill="#1e293b">1. Cylindrical glass</text>
@@ -96,7 +96,7 @@ _SCHEMATICS = {
 </svg>""",
     "la_ch09_maxillary_nerve_blocks": """<svg viewBox="0 0 640 214" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="214" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Maxillary Nerve Blocks: Needle, Depth, Volume (OMS Reference p198-p203)</text>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Maxillary Nerve Blocks: Needle, Depth, Volume (OMS p198-203)</text>
 <rect x="20.0" y="40" width="110.4" height="154" fill="#ffffff" stroke="#0369a1" stroke-width="1.6" rx="6"/>
 <text x="28.0" y="57.0" font-size="10.5" font-weight="bold" fill="#0369a1">PSA block</text>
 <text x="29.0" y="75.0" font-size="9.5" fill="#1e293b">25 G short (25 mm)</text>
@@ -240,7 +240,7 @@ _SCHEMATICS = {
 </div>""",
     "la_ch09_complications_management": """<svg viewBox="0 0 640 255" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;display:block;margin:8px auto;font-family:Segoe UI,Arial,sans-serif;">
 <rect x="0" y="0" width="640" height="255" fill="#f8fafc" stroke="#cbd5e1" rx="6"/>
-<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Complications of Local Anesthesia (OMS Reference p212-p213, p1127-p1130)</text>
+<text x="320" y="24" font-size="12" font-weight="bold" fill="#0b3a5b" text-anchor="middle">Complications of Local Anesthesia (OMS p212-213, p1127-1130)</text>
 <rect x="20.0" y="40" width="110.4" height="195" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" rx="6"/>
 <text x="28.0" y="57.0" font-size="10.5" font-weight="bold" fill="#b91c1c">Trismus</text>
 <text x="29.0" y="75.0" font-size="9.5" fill="#1e293b">Muscle or vessel</text>
@@ -359,7 +359,7 @@ FLASHCARDS = {
         },
         {
             "q": "How many mg of lignocaine are in one 2 mL cartridge of 2% solution?",
-            "a": "40 mg (2% = 20 mg/mL × 2 mL). Max per manufacturer with epi: 500 mg (12.5 cartridges); without epi: 300 mg (7.5 cartridges) (OMS Reference [p184-p185])."
+            "a": "40 mg (2% = 20 mg/mL × 2 mL). Max per manufacturer with epi: 500 mg (12.5 cartridges); without epi: 300 mg (7.5 cartridges) (OMS Reference [p184-185])."
         },
         {
             "q": "What is the most common cause of death from local anesthetic overdose?",
@@ -371,7 +371,7 @@ FLASHCARDS = {
         },
         {
             "q": "What color does oxidized epinephrine turn, and which chemical prevents it?",
-            "a": "Pink to brown (discard!). Prevented by sodium metabisulfite (oxidizes to sodium bisulfate, lowering pH) (OMS Reference [p186-p187])."
+            "a": "Pink to brown (discard!). Prevented by sodium metabisulfite (oxidizes to sodium bisulfate, lowering pH) (OMS Reference [p186-187])."
         },
         {
             "q": "What is the rebound phenomenon with epinephrine?",
@@ -397,7 +397,7 @@ FLASHCARDS = {
         },
         {
             "q": "Why is the bevel recommended to be 12 degrees and why prefer 25G for nerve blocks?",
-            "a": "12 deg monobevel governs deflection. 25G offers less deflection, greater accuracy, and easier/more reliable blood aspiration (OMS Reference [p191-p192])."
+            "a": "12 deg monobevel governs deflection. 25G offers less deflection, greater accuracy, and easier/more reliable blood aspiration (OMS Reference [p191-192])."
         },
         {
             "q": "Why are adrenaline vials amber-colored?",
@@ -417,7 +417,7 @@ FLASHCARDS = {
         },
         {
             "q": "Most popular topical LA agent?",
-            "a": "20% benzocaine (onset 20 sec, lasts 12–15 min) [p193-p194]."
+            "a": "20% benzocaine (onset 20 sec, lasts 12–15 min) [p193-194]."
         },
         {
             "q": "What is EMLA?",
@@ -443,7 +443,7 @@ FLASHCARDS = {
         },
         {
             "q": "Direction of PSA needle insertion?",
-            "a": "Upward, inward, backward (16 mm, no bone contact) [p198-p199]."
+            "a": "Upward, inward, backward (16 mm, no bone contact) [p198-199]."
         },
         {
             "q": "Most painful intraoral injection?",
@@ -565,7 +565,7 @@ FLASHCARDS = {
         },
         {
             "q": "How many mg of lignocaine are in one 2 mL cartridge of 2% solution?",
-            "a": "40 mg (2% = 20 mg/mL × 2 mL). Max per manufacturer with epi: 500 mg (12.5 cartridges); without epi: 300 mg (7.5 cartridges) (OMS Reference [p184-p185])."
+            "a": "40 mg (2% = 20 mg/mL × 2 mL). Max per manufacturer with epi: 500 mg (12.5 cartridges); without epi: 300 mg (7.5 cartridges) (OMS Reference [p184-185])."
         },
         {
             "q": "Why does a plain LA solution cause less burning and faster onset than one with epinephrine?",
@@ -577,7 +577,7 @@ FLASHCARDS = {
         },
         {
             "q": "Why is the bevel recommended to be 12 degrees and why prefer 25G for nerve blocks?",
-            "a": "12 deg monobevel governs deflection. 25G offers less deflection, greater accuracy, and easier/more reliable blood aspiration (OMS Reference [p191-p192])."
+            "a": "12 deg monobevel governs deflection. 25G offers less deflection, greater accuracy, and easier/more reliable blood aspiration (OMS Reference [p191-192])."
         },
         {
             "q": "What happens if an IANB is injected too low/posterior or too medial?",

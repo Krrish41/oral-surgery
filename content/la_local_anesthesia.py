@@ -20,8 +20,8 @@ CHAPTERS = [
         "category": "Local Anesthesia",
         "reading_time": "15 min read",
         "key_points": [
-            "Halsted gave the first inferior alveolar nerve block in 1884 (OMS Reference, p181).",
-            "Local anesthesia is a transient reversible loss of sensation in a circumscribed area of the body, caused by depression of excitation in nerve endings or inhibition of the conduction process in peripheral nerves, without loss of consciousness (OMS Reference, p181).",
+            "Halsted gave the first inferior alveolar nerve block in 1884 (OMS p181).",
+            "Local anesthesia is a transient reversible loss of sensation in a circumscribed area of the body, caused by depression of excitation in nerve endings or inhibition of the conduction process in peripheral nerves, without loss of consciousness (OMS p181).",
             "Resting membrane potential is -70 mV to -90 mV (inside negative), maintained by the sodium pump; depolarization is a rapid Na+ influx, followed by repolarization (p181).",
             "Specific receptor theory is the most accepted theory: LA binds specific receptors on sodium channels and reduces or eliminates Na+ permeability (p182, Box 9.1).",
             "Esters (metabolized to PABA, allergenic) versus amides (heat stable, liver-metabolized, rarely allergic); amides are remembered as ABDE LMPR (p182).",
@@ -51,7 +51,7 @@ CHAPTERS = [
 ### Pain (`OMS Reference` [p181])
 > "Pain is defined as an unpleasant sensational experience initiated by noxious stimulus and transmitted over a specialized neural network to central nervous system (CNS), where it is interpreted as unpleasant pain sensation." (`OMS Reference` [p181])
 
-### Local Anesthesia (`OMS Reference` [p181-p182])
+### Local Anesthesia (`OMS Reference` [p181-182])
 Etymology: Greek word `"an-"` means *without* and `"aisthesis"` means *sensation*; anesthesia means *without sensation*.
 
 > **Local anesthesia:** "Local anesthesia is defined as transient reversible loss of sensation in a circumscribed area of the body caused by either a depression of excitation in nerve endings, or an inhibition of conduction process in the peripheral nerves, without loss of consciousness." (`OMS Reference` [p181])
@@ -101,7 +101,7 @@ Etymology: Greek word `"an-"` means *without* and `"aisthesis"` means *sensation
 | **Medium-acting** | `90–150 min` | 4% prilocaine with 1:200,000 epinephrine; 2% lidocaine and 2% mepivacaine with a vasoconstrictor (pulpal anesthesia) |
 | **Long-acting** | `>= 180 min` | 0.5% bupivacaine with 1:200,000 epinephrine; 0.5% or 1.5% etidocaine with 1:200,000 epinephrine |
 
-*(&ast;) Printed in `OMS Reference` [p183] as `1:200,000 levonordefrin`; note [extra]: standard dental preparation is commonly 1:20,000 levonordefrin.*  
+*(&ast;) Printed in OMS p183 as `1:200,000 levonordefrin`; note [extra]: standard dental preparation is commonly 1:20,000 levonordefrin.*  
 *Summary line in text [p183]: Short-acting: articaine, lidocaine, mepivacaine, prilocaine, etc.; Long-acting: bupivacaine, etidocaine, bucricaine, etc.*
 
 ### D. Newer Local Anesthetic Agents (`OMS Reference` [p183])
@@ -199,9 +199,9 @@ Four newer agents with improved efficacy and safety:
         "category": "Local Anesthesia",
         "reading_time": "15 min read",
         "key_points": [
-            "Lignocaine is an amide (acetanilide derivative), the first non-ester LA used in dentistry; synthesized by Nils Lofgren in 1943, marketed in 1948; pKa 7.85, half-life 1.6 hours (OMS Reference, p184).",
-            "2% lignocaine = 20 mg/mL; one Indian 2 mL cartridge holds 40 mg (p185-p186).",
-            "Maximum dose of lignocaine: 7.0 mg/kg with vasoconstrictor (max 500 mg, 12.5 cartridges) and 4.4 mg/kg plain or per ADA (max 300 mg, 7.5 cartridges) (p184-p185).",
+            "Lignocaine is an amide (acetanilide derivative), the first non-ester LA used in dentistry; synthesized by Nils Lofgren in 1943, marketed in 1948; pKa 7.85, half-life 1.6 hours (OMS p184).",
+            "2% lignocaine = 20 mg/mL; one Indian 2 mL cartridge holds 40 mg (p185-186).",
+            "Maximum dose of lignocaine: 7.0 mg/kg with vasoconstrictor (max 500 mg, 12.5 cartridges) and 4.4 mg/kg plain or per ADA (max 300 mg, 7.5 cartridges) (p184-185).",
             "Respiratory arrest (apnea) is the most common cause of death from local anesthetic overdose (p186).",
             "Epinephrine limit: 0.2 mg in a healthy adult; 0.04 mg in a cardiac patient (1.6 cartridges of 1:80,000, 2 of 1:100,000, 4 of 1:200,000) (p188).",
             "Rebound phenomenon: alpha vasoconstriction first, later beta-2 vasodilatation, so post-operative bleeding hours afterwards (p188).",
@@ -248,7 +248,7 @@ Four newer agents with improved efficacy and safety:
             },
             {
                 "title": "4. Lignocaine (Lidocaine, Xylocaine, Octocaine, Dentocaine)",
-                "content": """| Parameter | Detail (`OMS Reference` [p184-p186]) |
+                "content": """| Parameter | Detail (`OMS Reference` [p184-186]) |
 |---|---|
 | Class & origin | Amide, acetanilide (xylidine) derivative; **first non-ester LA used in dentistry** |
 | History | Synthesized by **Nils Löfgren (1943)**; marketed **1948** |
@@ -266,7 +266,7 @@ Four newer agents with improved efficacy and safety:
 | Topical forms | **`2%` jelly**, **`5%` ointment**, **`10%` and `15%` spray (aerosol)** |
 | India availability (Box 9.2) | Cartridges: **2% lidocaine with epinephrine 1:80,000**. Vials: **2% plain**, and 2% with epinephrine **1:80,000, 1:100,000, 1:200,000** |
 
-### Concentrations & Comparative Properties (Tables 9.2 & 9.3, `OMS Reference` [p185])
+### Concentrations & Comparative Properties (Tables 9.2 & 9.3, OMS p185)
 
 | Percentage | Example | Strength |
 |---|---|---|
@@ -284,7 +284,7 @@ Four newer agents with improved efficacy and safety:
 | **Bupivacaine** | 5 min | 2–5 min | 5–6 hrs | 5 hrs |
 | **Procaine** | 7 min | 4 min | 2.5 hrs | 2 hrs |
 
-### Systemic Toxicity of Lignocaine (`OMS Reference` [p185-p186])
+### Systemic Toxicity of Lignocaine (`OMS Reference` [p185-186])
 - **CNS**: Stimulation (mild restlessness -> severe convulsions, brief) -> Depression (drowsiness -> loss of consciousness). IV lidocaine can produce analgesia and even general anesthesia.
 - **CVS**:
   - *Moderately large doses*: Decreased myocardial electrical excitability, decreased force of contraction (**negative inotropic**), decreased impulse conduction rate (**negative chronotropic**).
@@ -327,7 +327,7 @@ Four newer agents with improved efficacy and safety:
 4. Decreases bleeding at injection site (hemostasis).
 *(Plain solution has higher pH `5.5–6.0` -> less burning & faster clinical onset than vasoconstrictor solution `3.3–4.0`.)*
 
-### Epinephrine (Adrenaline) Dilutions (Table 9.5, `OMS Reference` [p188])
+### Epinephrine (Adrenaline) Dilutions (Table 9.5, OMS p188)
 
 | Dilution | Concentration (`mg/mL`) | Clinical Note |
 |---|---|---|
@@ -338,7 +338,7 @@ Four newer agents with improved efficacy and safety:
 | `1:100,000` | `0.01 mg/mL` | Standard USA/Canada dental cartridge |
 | `1:200,000` | `0.005 mg/mL` | Indian vial / cardiac-sparing option |
 
-### Systemic Actions of Epinephrine (`OMS Reference` [p188-p189])
+### Systemic Actions of Epinephrine (`OMS Reference` [p188-189])
 - **Receptors**: Direct **alpha** and **beta** agonist (**beta** effects predominate).
 - **Myocardium (`beta-1`)**: Positive inotropic + positive chronotropic -> increased CO & HR.
 - **Pacemaker cells (`beta-1`)**: Increased irritability -> dysrhythmias.
@@ -385,7 +385,7 @@ Four newer agents with improved efficacy and safety:
 - **Manufacturer (without vasoconstrictor)**: **`4.4 mg/kg`**, max **`300 mg`** (`15 mL` = **`7.5` Indian 2 mL cartridges**).
 - **ADA Council on Dental Therapeutics / USP Convention**: **`4.4 mg/kg`** with OR without vasoconstrictor (max `300 mg`).
 
-### Table 9.1: MRD for Body Weights (`4.4 mg/kg`, `OMS Reference` [p185])
+### Table 9.1: MRD for Body Weights (`4.4 mg/kg`, OMS p185)
 
 | Body Weight (kg) | Dose (`wt × 4.4`, mg) | MRD (mL of 2%) | MRD (2 mL cartridges, approx) |
 |---|---|---|---|
@@ -442,10 +442,10 @@ Four newer agents with improved efficacy and safety:
                 "title": "High-Yield Viva Pearls: Examiner Q&A",
                 "content": """* **Who synthesized lignocaine, and what is its pKa and half-life?** **Nils Löfgren (1943)**, marketed **1948**; `pKa = 7.85`, half-life = **`1.6 hours`**, melting point **`69 deg C`** (`OMS Reference` [p184]).
 * **Why is lignocaine the agent of choice in plasma cholinesterase deficiency?** It is metabolized in the **liver** by microsomal fixed function oxidases, NOT affected by plasma cholinesterase (`OMS Reference` [p184]).
-* **How many mg of lignocaine are in one 2 mL cartridge of 2% solution?** **`40 mg`** (`2%` = `20 mg/mL` × `2 mL`). Max per manufacturer with epi: `500 mg` (`12.5` cartridges); without epi: `300 mg` (`7.5` cartridges) (`OMS Reference` [p184-p185]).
+* **How many mg of lignocaine are in one 2 mL cartridge of 2% solution?** **`40 mg`** (`2%` = `20 mg/mL` × `2 mL`). Max per manufacturer with epi: `500 mg` (`12.5` cartridges); without epi: `300 mg` (`7.5` cartridges) (`OMS Reference` [p184-185]).
 * **What is the most common cause of death from local anesthetic overdose?** **Respiratory arrest (apnea)**, usually precedes cardiac arrest (`OMS Reference` [p186]).
 * **Why does a plain LA solution cause less burning and faster onset than one with epinephrine?** Plain solution is less acidic (`pH 5.5–6.0`) than vasoconstrictor solution (`pH 3.3–4.0`) (`OMS Reference` [p186]).
-* **What color does oxidized epinephrine turn, and which chemical prevents it?** **Pink to brown** (discard!). Prevented by **sodium metabisulfite** (oxidizes to sodium bisulfate, lowering pH) (`OMS Reference` [p186-p187]).
+* **What color does oxidized epinephrine turn, and which chemical prevents it?** **Pink to brown** (discard!). Prevented by **sodium metabisulfite** (oxidizes to sodium bisulfate, lowering pH) (`OMS Reference` [p186-187]).
 * **What is the rebound phenomenon with epinephrine?** Early high local conc. -> `alpha` vasoconstriction (hemostasis). Later low conc. -> `beta-2` vasodilatation predominates -> **post-op bleeding** hours later (`OMS Reference` [p188]).
 * **What is the maximum epinephrine dose for a cardiac patient?** **`0.04 mg` per appointment** (~1/5 of healthy `0.2 mg`): `1.6` cartridges of `1:80,000`, `2` of `1:100,000`, or `4` of `1:200,000` (`OMS Reference` [p188]).
 * **Why is felypressin contraindicated in pregnancy?** It has **oxytocic** (and antidiuretic) action as a vasopressin analog (`OMS Reference` [p189])."""
@@ -458,12 +458,12 @@ Four newer agents with improved efficacy and safety:
 * **Potency and toxicity of lignocaine vs procaine?** *2× as potent, 2× as toxic* `[p184]`.
 * **What does LA potency depend solely on?** *Chemical structure* `[p183]`.
 * **What two factors determine LA duration?** *Molecular configuration and presence of vasoconstrictor* `[p183]`.
-* **First systemic sign of LA toxicity?** *CNS stimulation (restlessness to convulsions), then depression* `[p183-p184]`.
+* **First systemic sign of LA toxicity?** *CNS stimulation (restlessness to convulsions), then depression* `[p183-184]`.
 * **Most common cause of death from LA overdose?** *Respiratory arrest (apnea)* `[p186]`.
 * **Amount of lignocaine in 1 mL of 2% solution?** *`20 mg/mL`* `[p184]`.
 * **Amount of lignocaine in one Indian 2 mL cartridge (2%)?** *`40 mg`* `[p186]`.
-* **Manufacturer MRD of lidocaine with vs without epi?** *`7.0 mg/kg` (max `500 mg`) vs `4.4 mg/kg` (max `300 mg`)* `[p184-p185]`.
-* **Antioxidant in dental cartridges?** *Sodium metabisulfite* `[p186-p187]`.
+* **Manufacturer MRD of lidocaine with vs without epi?** *`7.0 mg/kg` (max `500 mg`) vs `4.4 mg/kg` (max `300 mg`)* `[p184-185]`.
+* **Antioxidant in dental cartridges?** *Sodium metabisulfite* `[p186-187]`.
 * **What happens when sodium metabisulfite consumes `O2`?** *Oxidizes to sodium bisulfate, lowering pH* `[p187]`.
 * **Color of oxidized epinephrine?** *Pink to brown (discard)* `[p186]`.
 * **Preservative discontinued in USA single-use cartridges?** *Methylparaben* `[p187]`.
@@ -540,10 +540,10 @@ Four newer agents with improved efficacy and safety:
         "viva_questions": [
             "Who synthesized lignocaine, and what is its pKa and half-life? (Answer: Nils Löfgren (1943), marketed 1948; pKa = 7.85, half-life = 1.6 hours, melting point 69 deg C (OMS Reference [p184]).)",
             "Why is lignocaine the agent of choice in plasma cholinesterase deficiency? (Answer: It is metabolized in the liver by microsomal fixed function oxidases, NOT affected by plasma cholinesterase (OMS Reference [p184]).)",
-            "How many mg of lignocaine are in one 2 mL cartridge of 2% solution? (Answer: 40 mg (2% = 20 mg/mL × 2 mL). Max per manufacturer with epi: 500 mg (12.5 cartridges); without epi: 300 mg (7.5 cartridges) (OMS Reference [p184-p185]).)",
+            "How many mg of lignocaine are in one 2 mL cartridge of 2% solution? (Answer: 40 mg (2% = 20 mg/mL × 2 mL). Max per manufacturer with epi: 500 mg (12.5 cartridges); without epi: 300 mg (7.5 cartridges) (OMS Reference [p184-185]).)",
             "What is the most common cause of death from local anesthetic overdose? (Answer: Respiratory arrest (apnea), usually precedes cardiac arrest (OMS Reference [p186]).)",
             "Why does a plain LA solution cause less burning and faster onset than one with epinephrine? (Answer: Plain solution is less acidic (pH 5.5–6.0) than vasoconstrictor solution (pH 3.3–4.0) (OMS Reference [p186]).)",
-            "What color does oxidized epinephrine turn, and which chemical prevents it? (Answer: Pink to brown (discard!). Prevented by sodium metabisulfite (oxidizes to sodium bisulfate, lowering pH) (OMS Reference [p186-p187]).)",
+            "What color does oxidized epinephrine turn, and which chemical prevents it? (Answer: Pink to brown (discard!). Prevented by sodium metabisulfite (oxidizes to sodium bisulfate, lowering pH) (OMS Reference [p186-187]).)",
             "What is the rebound phenomenon with epinephrine? (Answer: Early high local conc. -> alpha vasoconstriction (hemostasis). Later low conc. -> beta-2 vasodilatation predominates -> post-op bleeding hours later (OMS Reference [p188]).)",
             "What is the maximum epinephrine dose for a cardiac patient? (Answer: 0.04 mg per appointment (~1/5 of healthy 0.2 mg): 1.6 cartridges of 1:80,000, 2 of 1:100,000, or 4 of 1:200,000 (OMS Reference [p188]).)",
             "Why is felypressin contraindicated in pregnancy? (Answer: It has oxytocic (and antidiuretic) action as a vasopressin analog (OMS Reference [p189]).)",
@@ -553,12 +553,12 @@ Four newer agents with improved efficacy and safety:
             "Potency and toxicity of lignocaine vs procaine? (Answer: 2× as potent, 2× as toxic [p184].)",
             "What does LA potency depend solely on? (Answer: Chemical structure [p183].)",
             "What two factors determine LA duration? (Answer: Molecular configuration and presence of vasoconstrictor [p183].)",
-            "First systemic sign of LA toxicity? (Answer: CNS stimulation (restlessness to convulsions), then depression [p183-p184].)",
+            "First systemic sign of LA toxicity? (Answer: CNS stimulation (restlessness to convulsions), then depression [p183-184].)",
             "Most common cause of death from LA overdose? (Answer: Respiratory arrest (apnea) [p186].)",
             "Amount of lignocaine in 1 mL of 2% solution? (Answer: 20 mg/mL [p184].)",
             "Amount of lignocaine in one Indian 2 mL cartridge (2%)? (Answer: 40 mg [p186].)",
-            "Manufacturer MRD of lidocaine with vs without epi? (Answer: 7.0 mg/kg (max 500 mg) vs 4.4 mg/kg (max 300 mg) [p184-p185].)",
-            "Antioxidant in dental cartridges? (Answer: Sodium metabisulfite [p186-p187].)",
+            "Manufacturer MRD of lidocaine with vs without epi? (Answer: 7.0 mg/kg (max 500 mg) vs 4.4 mg/kg (max 300 mg) [p184-185].)",
+            "Antioxidant in dental cartridges? (Answer: Sodium metabisulfite [p186-187].)",
             "What happens when sodium metabisulfite consumes O2? (Answer: Oxidizes to sodium bisulfate, lowering pH [p187].)",
             "Color of oxidized epinephrine? (Answer: Pink to brown (discard) [p186].)",
             "Preservative discontinued in USA single-use cartridges? (Answer: Methylparaben [p187].)",
@@ -580,7 +580,7 @@ Four newer agents with improved efficacy and safety:
             "Lignocaine pH (plain / with epi)? (Answer: 5–5.5 (5.5–6.0) / 3–3.5 (3.3–4.0) [p184, p186])",
             "Lignocaine renal excretion? (Answer: < 10% unchanged; > 80% other [p184])",
             "Lignocaine antiarrhythmic IV dose? (Answer: 50–100 mg (1.5 mg/kg) [p186])",
-            "Lignocaine MRD (mfr, w/ epi)? (Answer: 7.0 mg/kg, max 500 mg (25 mL = 12.5 cartridges) [p184-p185])",
+            "Lignocaine MRD (mfr, w/ epi)? (Answer: 7.0 mg/kg, max 500 mg (25 mL = 12.5 cartridges) [p184-185])",
             "Lignocaine MRD (mfr, plain / ADA)? (Answer: 4.4 mg/kg, max 300 mg (15 mL = 7.5 cartridges) [p185])",
             "Cartridge sizes globally? (Answer: India 2.0 mL; USA/France 1.8 mL; UK/Australia 2.2 mL [p185, p192])",
             "Shelf life (plain / w/ epi)? (Answer: ~2 years / 12–18 months [p187])",
@@ -595,10 +595,10 @@ Four newer agents with improved efficacy and safety:
         "category": "Local Anesthesia",
         "reading_time": "15 min read",
         "key_points": [
-            "Four essential components: syringe, needle, cartridge or multidose vial (30 or 50 mL), and additional armamentarium (OMS Reference, p190).",
-            "Dental needles are stainless steel and disposable: 3 parts (bevel, shank, hub); monobevel 12 deg; 23-30 G, 25 G preferred for blocks (less deflection, better aspiration); short 25 mm, long 38-40 mm (p191-p192).",
+            "Four essential components: syringe, needle, cartridge or multidose vial (30 or 50 mL), and additional armamentarium (OMS p190).",
+            "Dental needles are stainless steel and disposable: 3 parts (bevel, shank, hub); monobevel 12 deg; 23-30 G, 25 G preferred for blocks (less deflection, better aspiration); short 25 mm, long 38-40 mm (p191-192).",
             "A prefilled cartridge has 4 parts (glass tube, rubber stopper, aluminium cap, rubber diaphragm) and a 1-2 mm nitrogen bubble that prevents oxidation of the vasoconstrictor (p192).",
-            "Topical anesthesia: maximum 28 g per patient per 24 hours; 20% benzocaine is the most popular agent (onset 20 s, lasts 12-15 min) (p193-p194).",
+            "Topical anesthesia: maximum 28 g per patient per 24 hours; 20% benzocaine is the most popular agent (onset 20 s, lasts 12-15 min) (p193-194).",
             "Maxillary teeth: occlusal plane about 45 deg to the floor, above the operator's elbow; mandibular teeth: occlusal plane parallel to the floor, below the elbow (p193).",
             "Paraperiosteal (buccal) infiltration: 25 or 27 G short needle, 45 deg to cortical plate, 0.5 mL over 20 s after negative aspiration, wait 2-3 min (p195).",
             "Supplementary techniques: PDL 0.2 mL over 20 s; intraseptal 0.2-0.4 mL; intrapulpal 0.2-0.3 mL (p197)."
@@ -641,7 +641,7 @@ Four newer agents with improved efficacy and safety:
             },
             {
                 "title": "3. Injection Techniques (Classification)",
-                "content": """### Injection Techniques (`OMS Reference` [p193-p194, p198, p204])
+                "content": """### Injection Techniques (`OMS Reference` [p193-194, p198, p204])
 - **Minor type**: Topical / surface anesthesia.
 - **Three major types**: (1) Local infiltration (paraperiosteal; plus supplementary PDL, intraosseous, intraseptal, intrapulpal); (2) Field block; (3) Nerve block (intraoral and extraoral)."""
             },
@@ -752,7 +752,7 @@ Four newer agents with improved efficacy and safety:
             {
                 "title": "High-Yield Viva Pearls: Examiner Q&A",
                 "content": """* **What is the 1–2 mm bubble inside a dental cartridge?** **Nitrogen gas**, introduced during manufacture to prevent oxygen from oxidizing the vasoconstrictor (`OMS Reference` [p192]).
-* **Why is the bevel recommended to be 12 degrees and why prefer 25G for nerve blocks?** **`12 deg` monobevel** governs deflection. **`25G`** offers less deflection, greater accuracy, and easier/more reliable **blood aspiration** (`OMS Reference` [p191-p192])."""
+* **Why is the bevel recommended to be 12 degrees and why prefer 25G for nerve blocks?** **`12 deg` monobevel** governs deflection. **`25G`** offers less deflection, greater accuracy, and easier/more reliable **blood aspiration** (`OMS Reference` [p191-192])."""
             },
             {
                 "title": "Rapid-Fire One-Liners (Viva Drill)",
@@ -760,7 +760,7 @@ Four newer agents with improved efficacy and safety:
 * **What gas is inside the `1–2 mm` cartridge bubble?** *Nitrogen gas* `[p192]`.
 * **Topical antiseptic recommended before injection?** *`5%` Betadine (povidone-iodine)* `[p192]`.
 * **Recommended needle bevel angle?** *`12 deg` monobevel* `[p191]`.
-* **Most popular topical LA agent?** *`20%` benzocaine (onset `20 sec`, lasts `12–15 min`)* `[p193-p194]`.
+* **Most popular topical LA agent?** *`20%` benzocaine (onset `20 sec`, lasts `12–15 min`)* `[p193-194]`.
 * **What is EMLA?** *Eutectic mixture of local anesthetics (lidocaine + prilocaine)* `[p193]`.
 * **What is Cetacaine's onset and duration?** *Onset `30 sec`, lasts `30 min`* `[p193]`.
 * **Maxillary vs mandibular chair plane?** *Max: `45 deg`, above elbow; Mand: parallel, below elbow* `[p193]`.
@@ -817,12 +817,12 @@ Four newer agents with improved efficacy and safety:
         "must_draw": "Labelled cartridge (4 parts and nitrogen bubble) and needle (bevel, shank, hub) with gauge and length.",
         "viva_questions": [
             "What is the 1–2 mm bubble inside a dental cartridge? (Answer: Nitrogen gas, introduced during manufacture to prevent oxygen from oxidizing the vasoconstrictor (OMS Reference [p192]).)",
-            "Why is the bevel recommended to be 12 degrees and why prefer 25G for nerve blocks? (Answer: 12 deg monobevel governs deflection. 25G offers less deflection, greater accuracy, and easier/more reliable blood aspiration (OMS Reference [p191-p192]).)",
+            "Why is the bevel recommended to be 12 degrees and why prefer 25G for nerve blocks? (Answer: 12 deg monobevel governs deflection. 25G offers less deflection, greater accuracy, and easier/more reliable blood aspiration (OMS Reference [p191-192]).)",
             "Why are adrenaline vials amber-colored? (Answer: Prevents sunlight oxidation [p192].)",
             "What gas is inside the 1–2 mm cartridge bubble? (Answer: Nitrogen gas [p192].)",
             "Topical antiseptic recommended before injection? (Answer: 5% Betadine (povidone-iodine) [p192].)",
             "Recommended needle bevel angle? (Answer: 12 deg monobevel [p191].)",
-            "Most popular topical LA agent? (Answer: 20% benzocaine (onset 20 sec, lasts 12–15 min) [p193-p194].)",
+            "Most popular topical LA agent? (Answer: 20% benzocaine (onset 20 sec, lasts 12–15 min) [p193-194].)",
             "What is EMLA? (Answer: Eutectic mixture of local anesthetics (lidocaine + prilocaine) [p193].)",
             "What is Cetacaine's onset and duration? (Answer: Onset 30 sec, lasts 30 min [p193].)",
             "Maxillary vs mandibular chair plane? (Answer: Max: 45 deg, above elbow; Mand: parallel, below elbow [p193].)",
@@ -840,10 +840,10 @@ Four newer agents with improved efficacy and safety:
             "Give the needle, entry, depth, volume and onset for PDL (intraligamentary). (Answer: Needle 25–27G short; entry Gingival sulcus to resistance; depth Sulcus; volume 0.2 mL / 20 s; onset/wait Rapid [p197])",
             "Give the needle, entry, depth, volume and onset for Intraseptal. (Answer: Needle 25–27G short; entry Base of papilla, 45 deg; depth Septum; volume 0.2–0.4 mL; onset/wait Very quick [p197])",
             "Give the needle, entry, depth, volume and onset for Intrapulpal. (Answer: Needle Short (bend ok); entry Pulp chamber / canal; depth Canal; volume 0.2–0.3 mL; onset/wait Immediate [p197])",
-            "Needle bevel / gauge / lengths? (Answer: 12 deg monobevel; 23–30G (25G blocks); short 25 mm (1 in), long 38–40 mm (1.5 in) [p191-p192])",
+            "Needle bevel / gauge / lengths? (Answer: 12 deg monobevel; 23–30G (25G blocks); short 25 mm (1 in), long 38–40 mm (1.5 in) [p191-192])",
             "Cartridge nitrogen bubble? (Answer: 1–2 mm [p192])",
             "Multidose vial sizes? (Answer: 30 mL or 50 mL (amber = epi, clear = plain) [p192])",
-            "Topical max / 24 hrs? (Answer: 28 g; metered spray = 50 mg/spray [p193-p194])"
+            "Topical max / 24 hrs? (Answer: 28 g; metered spray = 50 mg/spray [p193-194])"
         ]
     },
     {
@@ -853,7 +853,7 @@ Four newer agents with improved efficacy and safety:
         "category": "Local Anesthesia",
         "reading_time": "15 min read",
         "key_points": [
-            "PSA block: 25 G short (25 mm) needle, inserted upward, inward and backward to 16 mm without bone contact; aspirate in two planes; deposit over 30-60 s; wait 3-5 min (OMS Reference, p198-p199).",
+            "PSA block: 25 G short (25 mm) needle, inserted upward, inward and backward to 16 mm without bone contact; aspirate in two planes; deposit over 30-60 s; wait 3-5 min (OMS p198-199).",
             "The mesiobuccal root of the maxillary first molar is not consistently anesthetized by PSA; a second paraperiosteal injection is needed in 28% of patients (p198).",
             "PSA is contraindicated in hemophilia or severe hemorrhage risk because the pterygoid venous plexus can bleed (hematoma) (p198).",
             "Infraorbital block covers the central incisor to second premolar and the mesiobuccal root of the first molar, with lower eyelid, lateral nose and upper lip skin; keep finger pressure over the foramen during and for at least 1 min after injection (p200).",
@@ -924,7 +924,7 @@ Four newer agents with improved efficacy and safety:
                 "title": "7. Applied Anatomy: Landmarks of Maxillary Blocks (Exam Table)",
                 "content": """| Block / Region | Anatomical Landmark | What It Is | Significance for Anesthesia |
 |---|---|---|---|
-| **PSA Block** [p198-p199] | Zygomatic process of maxilla | Curved bony prominence above maxillary 1st–2nd molar | Finger rests on posterior surface; needle bisects fingernail upward, inward, backward at `45 deg` to sagittal plane |
+| **PSA Block** [p198-199] | Zygomatic process of maxilla | Curved bony prominence above maxillary 1st–2nd molar | Finger rests on posterior surface; needle bisects fingernail upward, inward, backward at `45 deg` to sagittal plane |
 | **PSA Block** [p198] | Maxillary tuberosity & infratemporal surface | Posterior aspect of maxilla | Target area is posterosuperior & medial to tuberosity (foramina for PSA); avoid over-insertion into **pterygoid venous plexus** (hematoma) |
 | **PSA Block** [p198] | Anterior border / coronoid process of ramus | Lateral bony border near tuberosity | Mandible pulled to side of injection to create space |
 | **Infraorbital Block** [p200] | Supraorbital notch, pupil, infraorbital margin, infraorbital depression/foramen | Deepest point of depression below infraorbital margin (in line with pupil/mental foramen) | Needle targets infraorbital foramen; palpating finger feels solution beneath skin and applies pressure for >= 1 min |
@@ -952,7 +952,7 @@ Four newer agents with improved efficacy and safety:
                 "title": "9. Techniques in Short: Maxillary Blocks (Viva Sheet)",
                 "content": """| Technique | Needle | Entry / Direction | Depth | Volume | Onset / Wait |
 |---|---|---|---|---|---|
-| **PSA block** `[p198-p199]` | `25G` short (`25 mm`) | Up, in, back (`45 deg`) | `16 mm` | 1 cartridge / `30–60 s` | `3–5 min` |
+| **PSA block** `[p198-199]` | `25G` short (`25 mm`) | Up, in, back (`45 deg`) | `16 mm` | 1 cartridge / `30–60 s` | `3–5 min` |
 | **Infraorbital** `[p200]` | `25G` long/short | 1st PM fold or canine (`5 mm`) | `<= 3/4 in` | `~2 mL` | `3–5 min` |
 | **Greater palatine** `[p201]` | `25/27G` short | Opposite side, ant. to foramen | To bone | `0.25–0.5 mL` | Slow |
 | **Nasopalatine** `[p202]` | `25G` `1 in` | Incisive papilla / canal | `0.5 cm` | `0.25–0.5 mL` | Slow |
@@ -965,7 +965,7 @@ Four newer agents with improved efficacy and safety:
             {
                 "title": "Rapid-Fire One-Liners (Viva Drill)",
                 "content": """* **Which molar root is missed by PSA in 28% of patients?** *Mesiobuccal root of maxillary 1st molar* `[p198]`.
-* **Direction of PSA needle insertion?** *Upward, inward, backward (`16 mm`, no bone contact)* `[p198-p199]`.
+* **Direction of PSA needle insertion?** *Upward, inward, backward (`16 mm`, no bone contact)* `[p198-199]`.
 * **Most painful intraoral injection?** *Nasopalatine nerve block* `[p202]`."""
             },
             {
@@ -978,7 +978,7 @@ Four newer agents with improved efficacy and safety:
         "viva_questions": [
             "Why does PSA block miss the mesiobuccal root of the maxillary first molar in 28% of patients? (Answer: That root is not consistently innervated by the PSA nerve (receives MSA) -> requires a second paraperiosteal injection (OMS Reference [p198]).)",
             "Which molar root is missed by PSA in 28% of patients? (Answer: Mesiobuccal root of maxillary 1st molar [p198].)",
-            "Direction of PSA needle insertion? (Answer: Upward, inward, backward (16 mm, no bone contact) [p198-p199].)",
+            "Direction of PSA needle insertion? (Answer: Upward, inward, backward (16 mm, no bone contact) [p198-199].)",
             "Most painful intraoral injection? (Answer: Nasopalatine nerve block [p202].)",
             "What is the landmark Zygomatic process of maxilla for the PSA block, and why does it matter? (Answer: Bony curve above max. 1st–2nd molar. Finger rests behind it; needle bisects fingernail upward/inward/backward (45 deg) [p199])",
             "What is the landmark Maxillary tuberosity for the PSA block, and why does it matter? (Answer: Posterior bulging aspect of maxilla. Target lies posterosuperior & medial; avoid pterygoid venous plexus [p198])",
@@ -988,14 +988,14 @@ Four newer agents with improved efficacy and safety:
             "What is the landmark Incisive papilla for the Nasopalatine block, and why does it matter? (Answer: Midline papilla behind max. central incisors. Overlies incisive canal (0.5 cm depth); blanching confirms entry [p202])",
             "What is the landmark Midpoint of zygomatic arch & notch for the Extraoral V2 block, and why does it matter? (Answer: Inferior depression mid-arch. Ink mark = extraoral entry site (4.5 cm marker max) [p203])",
             "What is the landmark Lateral pterygoid plate for the Extraoral V2 block, and why does it matter? (Answer: Deep infratemporal bony wall. Contacted first, then redirected slightly forward & upward [p203])",
-            "Give the needle, entry, depth, volume and onset for PSA block. (Answer: Needle 25G short (25 mm); entry Up, in, back (45 deg); depth 16 mm; volume 1 cartridge / 30–60 s; onset/wait 3–5 min [p198-p199])",
+            "Give the needle, entry, depth, volume and onset for PSA block. (Answer: Needle 25G short (25 mm); entry Up, in, back (45 deg); depth 16 mm; volume 1 cartridge / 30–60 s; onset/wait 3–5 min [p198-199])",
             "Give the needle, entry, depth, volume and onset for Infraorbital. (Answer: Needle 25G long/short; entry 1st PM fold or canine (5 mm); depth <= 3/4 in; volume ~2 mL; onset/wait 3–5 min [p200])",
             "Give the needle, entry, depth, volume and onset for Greater palatine. (Answer: Needle 25/27G short; entry Opposite side, ant. to foramen; depth To bone; volume 0.25–0.5 mL; onset/wait Slow [p201])",
             "Give the needle, entry, depth, volume and onset for Nasopalatine. (Answer: Needle 25G 1 in; entry Incisive papilla / canal; depth 0.5 cm; volume 0.25–0.5 mL; onset/wait Slow [p202])",
             "Give the needle, entry, depth, volume and onset for Extraoral V2. (Answer: Needle 22G 4 in (8.8 cm); entry Perpendicular mid-arch; depth 4.5 cm max; volume 1–2 mL; onset/wait Aspirate q0.5 mL [p203])",
             "PSA MB1 miss rate? (Answer: 28% [p198])",
             "Extraoral V2 needle / marker? (Answer: 22G, 4 in (8.8 cm), rubber marker 4.5 cm [p203])",
-            "Operator position (right / left)? (Answer: 8 o'clock / 10 o'clock (PSA & IANB) [p198-p199, p205])"
+            "Operator position (right / left)? (Answer: 8 o'clock / 10 o'clock (PSA & IANB) [p198-199, p205])"
         ]
     },
     {
@@ -1005,12 +1005,12 @@ Four newer agents with improved efficacy and safety:
         "category": "Local Anesthesia",
         "reading_time": "15 min read",
         "key_points": [
-            "IANB: 25 G long needle; operator at 8 o'clock for the right side and 10 o'clock for the left; injection height 6-10 mm above the mandibular molar occlusal plane (OMS Reference, p204-p205).",
-            "Direct technique: 0.8-1 mL for the IAN over 60 s, 0.5 mL for the lingual nerve, and a separate long buccal block of 0.25-0.5 mL (p205-p206).",
+            "IANB: 25 G long needle; operator at 8 o'clock for the right side and 10 o'clock for the left; injection height 6-10 mm above the mandibular molar occlusal plane (OMS p204-205).",
+            "Direct technique: 0.8-1 mL for the IAN over 60 s, 0.5 mL for the lingual nerve, and a separate long buccal block of 0.25-0.5 mL (p205-206).",
             "Indirect (three-positional) technique: 0.5 mL long buccal, 0.5 mL lingual, 1.0 mL IAN from one needle prick (p207).",
             "Causes of IANB failure include accessory innervation (cutaneous coli, C2-C3, supplies 20% of lower premolars) and a bifid inferior alveolar nerve (p206).",
-            "Gow-Gates blocks the entire V3 (including mylohyoid, auriculotemporal and long buccal); 25 G, 40 mm needle to about 25 mm at the lateral condylar neck; 2 mL over 60-90 s; onset 5-7 min (p209-p210).",
-            "Vazirani-Akinosi is a closed-mouth block for limited opening or trismus; the bevel faces away from the ramus; depth 25-30 mm with no bone contact; it spares the long buccal nerve (p210-p211).",
+            "Gow-Gates blocks the entire V3 (including mylohyoid, auriculotemporal and long buccal); 25 G, 40 mm needle to about 25 mm at the lateral condylar neck; 2 mL over 60-90 s; onset 5-7 min (p209-210).",
+            "Vazirani-Akinosi is a closed-mouth block for limited opening or trismus; the bevel faces away from the ramus; depth 25-30 mm with no bone contact; it spares the long buccal nerve (p210-211).",
             "Too low or posterior injection reaches the parotid (temporary facial nerve paralysis); too medial reaches the pharyngeal constrictor (dysphagia) (p207)."
         ],
         "clinical_pearl": "Height of injection ranks Gow-Gates highest (condylar neck), Vazirani-Akinosi in the middle (closed mouth) and conventional IANB lowest (6-10 mm above the molar occlusal plane); only Vazirani-Akinosi misses the long buccal nerve.",
@@ -1067,7 +1067,7 @@ Four newer agents with improved efficacy and safety:
 - **Specs**: Semi-supine; right = in front, left = side. **`25G`, `40 mm`** needle. Mouth **wide open** (moves condyle anteriorly) until done + **`2–3 min` after**.
 - **Steps**: Align barrel from **contralateral corner of mouth** to **ipsilateral intertragic notch** -> enter just distal to last maxillary molar at height of **mesiopalatal cusp of maxillary 2nd molar** (lateral to pterygotemporal depression, medial to temporalis tendon) -> advance **`~25 mm`** to bone contact at **lateral condylar neck below lateral pterygoid insertion** -> negative aspiration -> **`2 mL`** slowly over **`60–90 sec`**.
 - **Onset**: Slower: **`5–7 min`**.
-- **Complications**: Hematoma, trismus, temporary paralysis of **CN II, IV and VI** *(as printed in `OMS Reference` [p210]; note [extra]: clinically CN **III**, IV, VI control extraocular motility)*.
+- **Complications**: Hematoma, trismus, temporary paralysis of **CN II, IV and VI** *(as printed in OMS p210; note [extra]: clinically CN **III**, IV, VI control extraocular motility)*.
 - **Failure**: Too little volume; anatomical difficulties."""
             },
             {
@@ -1088,14 +1088,14 @@ Four newer agents with improved efficacy and safety:
                 "title": "6. Applied Anatomy: Landmarks of Mandibular Blocks (Exam Table)",
                 "content": """| Block / Region | Anatomical Landmark | What It Is | Significance for Anesthesia |
 |---|---|---|---|
-| **IANB (Pterygomandibular)** [p204-p205] | External oblique ridge & **coronoid notch** | Greatest concavity on anterior border of ramus | Horizontal line from coronoid notch to pterygomandibular raphe sets injection **height**: `6–10 mm` above mandibular molar occlusal plane |
-| **IANB** [p204-p205] | Internal oblique ridge & retromolar triangle | Medial ridge behind retromolar area | Palpating finger slides lingually across retromolar triangle onto ridge, then pulls buccal pad of fat buccally |
-| **IANB** [p204-p205] | Pterygomandibular raphe | Soft-tissue fold running from hamulus to mylohyoid line | Medial boundary guiding pterygotemporal depression entry site |
-| **IANB** [p204-p205] | Contralateral premolars | Opposite mandibular bicuspids | Barrel rests here so needle approaches medial ramus surface correctly in direct technique |
+| **IANB (Pterygomandibular)** [p204-205] | External oblique ridge & **coronoid notch** | Greatest concavity on anterior border of ramus | Horizontal line from coronoid notch to pterygomandibular raphe sets injection **height**: `6–10 mm` above mandibular molar occlusal plane |
+| **IANB** [p204-205] | Internal oblique ridge & retromolar triangle | Medial ridge behind retromolar area | Palpating finger slides lingually across retromolar triangle onto ridge, then pulls buccal pad of fat buccally |
+| **IANB** [p204-205] | Pterygomandibular raphe | Soft-tissue fold running from hamulus to mylohyoid line | Medial boundary guiding pterygotemporal depression entry site |
+| **IANB** [p204-205] | Contralateral premolars | Opposite mandibular bicuspids | Barrel rests here so needle approaches medial ramus surface correctly in direct technique |
 | **IANB** [p205] | Extraoral posterior border of ramus | Palpated simultaneously with intraoral thumb | Thumb-to-index distance estimates AP width of ramus; needle penetrates ~half that distance |
 | **Mental Block** [p208] | Mental foramen | Rough-rimmed opening between lower 1st & 2nd premolar apices, directed posteriorly | Target area (`5–6 mm` depth) for mental/incisive anesthesia |
-| **Gow-Gates Block** [p209-p210] | Intertragic notch & corner of mouth (extraoral) | Imaginary plane guiding syringe angulation | Barrel aligned to this line from contralateral corner of mouth directs needle straight to condylar neck |
-| **Gow-Gates Block** [p209-p210] | Mesiopalatal cusp of maxillary 2nd molar; temporalis tendon | Intraoral height/entry landmarks | Penetration just distal to last maxillary molar, lateral to pterygotemporal depression, medial to temporalis tendon; target is **lateral side of condylar neck just below lateral pterygoid insertion** |
+| **Gow-Gates Block** [p209-210] | Intertragic notch & corner of mouth (extraoral) | Imaginary plane guiding syringe angulation | Barrel aligned to this line from contralateral corner of mouth directs needle straight to condylar neck |
+| **Gow-Gates Block** [p209-210] | Mesiopalatal cusp of maxillary 2nd molar; temporalis tendon | Intraoral height/entry landmarks | Penetration just distal to last maxillary molar, lateral to pterygotemporal depression, medial to temporalis tendon; target is **lateral side of condylar neck just below lateral pterygoid insertion** |
 | **Vazirani-Akinosi Block** [p211] | Mucogingival junction of maxillary molars; maxillary tuberosity; occlusal plane in occlusion | Closed-mouth landmarks | Syringe held parallel to maxillary occlusal & sagittal planes at MGJ of maxillary 2nd/3rd molars; penetrates medial to ramus, lateral to tuberosity |"""
             },
             {
@@ -1111,23 +1111,23 @@ Four newer agents with improved efficacy and safety:
 |---|---|---|---|
 | **Coronoid notch** `[p205]` | IANB | Greatest concavity on anterior ramus border | Sets **height**: horizontal line to pterygomandibular raphe (`6–10 mm` above molar plane) |
 | **Internal oblique ridge** `[p205]` | IANB | Medial ridge behind retromolar triangle | Retract buccal fat pad buccally for clear entry |
-| **Pterygomandibular raphe** `[p204-p205]` | IANB | Soft-tissue fold | Medial guide to pterygotemporal depression |
+| **Pterygomandibular raphe** `[p204-205]` | IANB | Soft-tissue fold | Medial guide to pterygotemporal depression |
 | **Contralateral premolars** `[p205]` | IANB | Opposite mandibular bicuspids | Barrel rests here in direct technique |
 | **Mental foramen** `[p208]` | Mental | Rough opening between lower 1st & 2nd premolar apices | Opens posteriorly; target at `5–6 mm` depth |
 | **Intertragic notch + corner of mouth** `[p209]` | Gow-Gates | Extraoral imaginary plane | Guides barrel from opposite corner straight to condylar neck |
-| **Mesiopalatal cusp of max. 2nd molar** `[p209-p210]` | Gow-Gates | Intraoral height landmark | Entry just distal to last max. molar, medial to temporalis tendon |
+| **Mesiopalatal cusp of max. 2nd molar** `[p209-210]` | Gow-Gates | Intraoral height landmark | Entry just distal to last max. molar, medial to temporalis tendon |
 | **MGJ of max. molars** `[p211]` | Vazirani-Akinosi | Upper molar mucogingival junction | Closed-mouth entry height; parallel to occlusal & sagittal planes |"""
             },
             {
                 "title": "9. Techniques in Short: Mandibular Blocks (Viva Sheet)",
                 "content": """| Technique | Needle | Entry / Direction | Depth | Volume | Onset / Wait |
 |---|---|---|---|---|---|
-| **IANB (Direct)** `[p205-p206]` | `25G` long | Opp. PM -> bone; back `1 mm` | ~½ AP ramus | `0.8–1 mL` + `0.5 mL` (LN) | `5–10 min` |
+| **IANB (Direct)** `[p205-206]` | `25G` long | Opp. PM -> bone; back `1 mm` | ~½ AP ramus | `0.8–1 mL` + `0.5 mL` (LN) | `5–10 min` |
 | **Long buccal** `[p206]` | `25G` `1 in` | Distal to last tooth, `45 deg` | Mucobuccal | `0.25–0.5 mL` | `2–3 min` |
-| **IANB (Indirect)** `[p207-p208]` | `25G` long | 1:Opp (LB) 2:Same (LN) 3:Opp (IAN) | 3 positions | `0.5+0.5+1.0 mL` | `5–10 min` |
+| **IANB (Indirect)** `[p207-208]` | `25G` long | 1:Opp (LB) 2:Same (LN) 3:Opp (IAN) | 3 positions | `0.5+0.5+1.0 mL` | `5–10 min` |
 | **Mental** `[p208]` | `25–27G` short | Between lower PM apices | `5–6 mm` | `1.5 mL` | `3 min` |
-| **Gow-Gates** `[p209-p210]` | `25G` `40 mm` | Opp. corner -> intertragic line | `25 mm` (bone) | `2 mL` / `60–90 s` | `5–7 min` |
-| **Vazirani-Akinosi** `[p211-p212]` | `25G` `38–40 mm` | Closed; bevel **away** from bone | `25–30 mm` (no bone) | `2 mL` / `60 s` | `40–90 s` lip; `5 min` |"""
+| **Gow-Gates** `[p209-210]` | `25G` `40 mm` | Opp. corner -> intertragic line | `25 mm` (bone) | `2 mL` / `60–90 s` | `5–7 min` |
+| **Vazirani-Akinosi** `[p211-212]` | `25G` `38–40 mm` | Closed; bevel **away** from bone | `25–30 mm` (no bone) | `2 mL` / `60 s` | `40–90 s` lip; `5 min` |"""
             },
             {
                 "title": "Comparison: Conventional IANB vs Gow-Gates vs Vazirani-Akinosi",
@@ -1229,18 +1229,18 @@ Four newer agents with improved efficacy and safety:
             "Which nerve is spared in Vazirani-Akinosi block? (Answer: Long buccal nerve [p210].)",
             "What is the landmark Coronoid notch for the IANB block, and why does it matter? (Answer: Greatest concavity on anterior ramus border. Sets height: horizontal line to pterygomandibular raphe (6–10 mm above molar plane) [p205])",
             "What is the landmark Internal oblique ridge for the IANB block, and why does it matter? (Answer: Medial ridge behind retromolar triangle. Retract buccal fat pad buccally for clear entry [p205])",
-            "What is the landmark Pterygomandibular raphe for the IANB block, and why does it matter? (Answer: Soft-tissue fold. Medial guide to pterygotemporal depression [p204-p205])",
+            "What is the landmark Pterygomandibular raphe for the IANB block, and why does it matter? (Answer: Soft-tissue fold. Medial guide to pterygotemporal depression [p204-205])",
             "What is the landmark Contralateral premolars for the IANB block, and why does it matter? (Answer: Opposite mandibular bicuspids. Barrel rests here in direct technique [p205])",
             "What is the landmark Mental foramen for the Mental block, and why does it matter? (Answer: Rough opening between lower 1st & 2nd premolar apices. Opens posteriorly; target at 5–6 mm depth [p208])",
             "What is the landmark Intertragic notch + corner of mouth for the Gow-Gates block, and why does it matter? (Answer: Extraoral imaginary plane. Guides barrel from opposite corner straight to condylar neck [p209])",
-            "What is the landmark Mesiopalatal cusp of max. 2nd molar for the Gow-Gates block, and why does it matter? (Answer: Intraoral height landmark. Entry just distal to last max. molar, medial to temporalis tendon [p209-p210])",
+            "What is the landmark Mesiopalatal cusp of max. 2nd molar for the Gow-Gates block, and why does it matter? (Answer: Intraoral height landmark. Entry just distal to last max. molar, medial to temporalis tendon [p209-210])",
             "What is the landmark MGJ of max. molars for the Vazirani-Akinosi block, and why does it matter? (Answer: Upper molar mucogingival junction. Closed-mouth entry height; parallel to occlusal & sagittal planes [p211])",
-            "Give the needle, entry, depth, volume and onset for IANB (Direct). (Answer: Needle 25G long; entry Opp. PM -> bone; back 1 mm; depth ~½ AP ramus; volume 0.8–1 mL + 0.5 mL (LN); onset/wait 5–10 min [p205-p206])",
+            "Give the needle, entry, depth, volume and onset for IANB (Direct). (Answer: Needle 25G long; entry Opp. PM -> bone; back 1 mm; depth ~½ AP ramus; volume 0.8–1 mL + 0.5 mL (LN); onset/wait 5–10 min [p205-206])",
             "Give the needle, entry, depth, volume and onset for Long buccal. (Answer: Needle 25G 1 in; entry Distal to last tooth, 45 deg; depth Mucobuccal; volume 0.25–0.5 mL; onset/wait 2–3 min [p206])",
-            "Give the needle, entry, depth, volume and onset for IANB (Indirect). (Answer: Needle 25G long; entry 1:Opp (LB) 2:Same (LN) 3:Opp (IAN); depth 3 positions; volume 0.5+0.5+1.0 mL; onset/wait 5–10 min [p207-p208])",
+            "Give the needle, entry, depth, volume and onset for IANB (Indirect). (Answer: Needle 25G long; entry 1:Opp (LB) 2:Same (LN) 3:Opp (IAN); depth 3 positions; volume 0.5+0.5+1.0 mL; onset/wait 5–10 min [p207-208])",
             "Give the needle, entry, depth, volume and onset for Mental. (Answer: Needle 25–27G short; entry Between lower PM apices; depth 5–6 mm; volume 1.5 mL; onset/wait 3 min [p208])",
-            "Give the needle, entry, depth, volume and onset for Gow-Gates. (Answer: Needle 25G 40 mm; entry Opp. corner -> intertragic line; depth 25 mm (bone); volume 2 mL / 60–90 s; onset/wait 5–7 min [p209-p210])",
-            "Give the needle, entry, depth, volume and onset for Vazirani-Akinosi. (Answer: Needle 25G 38–40 mm; entry Closed; bevel away from bone; depth 25–30 mm (no bone); volume 2 mL / 60 s; onset/wait 40–90 s lip; 5 min [p211-p212])",
+            "Give the needle, entry, depth, volume and onset for Gow-Gates. (Answer: Needle 25G 40 mm; entry Opp. corner -> intertragic line; depth 25 mm (bone); volume 2 mL / 60–90 s; onset/wait 5–7 min [p209-210])",
+            "Give the needle, entry, depth, volume and onset for Vazirani-Akinosi. (Answer: Needle 25G 38–40 mm; entry Closed; bevel away from bone; depth 25–30 mm (no bone); volume 2 mL / 60 s; onset/wait 40–90 s lip; 5 min [p211-212])",
             "Vazirani-Akinosi history? (Answer: Vazirani (1960), Joseph Akinosi (1977) [p210])",
             "Lower premolar cutaneous coli? (Answer: 20% [p206])",
             "IANB height above molar plane? (Answer: 6–10 mm [p205])"
@@ -1253,12 +1253,12 @@ Four newer agents with improved efficacy and safety:
         "category": "Local Anesthesia",
         "reading_time": "15 min read",
         "key_points": [
-            "Local complications fall into three groups: from drugs (soft tissue injury, sloughing), from injection technique (cartridge or needle breakage, needle-stick, hematoma, failure of anesthesia) and from both (pain, burning, infection, trismus, edema, paresthesia, facial nerve paralysis, visual disturbances) (OMS Reference, p212-p213).",
-            "Systemic: vasodepressor syncope (most common chairside event) and adverse drug reactions (allergic, anaphylactic, toxic, idiosyncratic) (p212-p213).",
+            "Local complications fall into three groups: from drugs (soft tissue injury, sloughing), from injection technique (cartridge or needle breakage, needle-stick, hematoma, failure of anesthesia) and from both (pain, burning, infection, trismus, edema, paresthesia, facial nerve paralysis, visual disturbances) (OMS p212-213).",
+            "Systemic: vasodepressor syncope (most common chairside event) and adverse drug reactions (allergic, anaphylactic, toxic, idiosyncratic) (p212-213).",
             "Trismus: Heister jaw stretcher physiotherapy, heat, warm saline rinse, analgesics, muscle relaxants; brisement force under sedation if refractory (Appendix 2, p1129).",
             "Persistent paresthesia: reassurance (tincture of time), vitamin B1, B6, B12, observe for 2 months (most resolve within 8 weeks), then refer to OMFS (p1129).",
             "Hematoma: pressure for 2-3 min if accessible and observe for at least 12 hours; delayed hematoma needs ice, analgesic with muscle relaxant and prophylactic antibiotic (p1127).",
-            "Needle breakage: stay calm; grasp a visible needle with a hemostat; a buried needle is referred to OMFS; prevent with 25 G needles for blocks and never redirecting a buried needle (p1127-p1128).",
+            "Needle breakage: stay calm; grasp a visible needle with a hemostat; a buried needle is referred to OMFS; prevent with 25 G needles for blocks and never redirecting a buried needle (p1127-1128).",
             "Facial nerve paralysis from injection into the parotid is transient (hours): eye dressing and removal of contact lenses (p1129)."
         ],
         "clinical_pearl": "Most complications are prevented by the same few habits: sharp sterile needles, slow injection at room temperature, minimum effective volume, aspiration, and knowledge of the anatomy at the needle tip.",
@@ -1285,7 +1285,7 @@ Four newer agents with improved efficacy and safety:
             },
             {
                 "title": "3. Complications & Management: Scope of the Chapter",
-                "content": "*Chapter 9 classifies all complications and refers detailed management tables directly to Appendix 2 (`p1127–p1130`). Systemic emergency protocols are cross-referenced in `OMS Reference` Ch 51 (`p1065`).*"
+                "content": "*Chapter 9 classifies all complications and refers detailed management tables directly to Appendix 2 (`p1127-1130`). Systemic emergency protocols are cross-referenced in `OMS Reference` Ch 51 (`p1065`).*"
             },
             {
                 "title": "4. Local Complications Table (Chapter 9 and Appendix 2)",
@@ -1336,7 +1336,7 @@ Four newer agents with improved efficacy and safety:
 | **Facial nerve paralysis** | Injection into parotid gland / facial muscles | Transient (hours); **eye dressing**, **remove contact lenses** |
 | **Prolonged pain** | Subperiosteal tear; barbs; excess vasoconstrictor | Symptomatic; inject paraperiosteally |
 | **Visual disturbances** `[p212]` | Diplopia, amaurosis, permanent blindness | Urgent evaluation `[extra]` |
-| **Systemic** `[p212-p213]` | Vasodepressor syncope; ADR (allergy, anaphylaxis, toxicity, idiosyncrasy) | See `OMS Reference` Ch 51 (`p1065`) |"""
+| **Systemic** `[p212-213]` | Vasodepressor syncope; ADR (allergy, anaphylaxis, toxicity, idiosyncrasy) | See `OMS Reference` Ch 51 (`p1065`) |"""
             },
             {
                 "title": "High-Yield Viva Pearls: Examiner Q&A",
@@ -1372,7 +1372,7 @@ Four newer agents with improved efficacy and safety:
             "Facial nerve paralysis: key cause and key management? (Answer: Cause: Injection into parotid gland / facial muscles. Management: Transient (hours); eye dressing, remove contact lenses)",
             "Prolonged pain: key cause and key management? (Answer: Cause: Subperiosteal tear; barbs; excess vasoconstrictor. Management: Symptomatic; inject paraperiosteally)",
             "Visual disturbances [p212]: key cause and key management? (Answer: Cause: Diplopia, amaurosis, permanent blindness. Management: Urgent evaluation [extra])",
-            "Systemic [p212-p213]: key cause and key management? (Answer: Cause: Vasodepressor syncope; ADR (allergy, anaphylaxis, toxicity, idiosyncrasy). Management: See OMS Reference Ch 51 (p1065))",
+            "Systemic [p212-213]: key cause and key management? (Answer: Cause: Vasodepressor syncope; ADR (allergy, anaphylaxis, toxicity, idiosyncrasy). Management: See OMS Reference Ch 51 (p1065))",
             "Palatal ischemia citation? (Answer: Guinta (1975) [p1127])",
             "Hematoma observation time? (Answer: >= 12 hours [p1127])",
             "Paresthesia resolution / follow-up? (Answer: Most in 8 weeks; observe 2 months [p1129])"

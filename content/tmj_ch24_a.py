@@ -20,7 +20,7 @@ CHAPTERS = [
         "Myofascial Pain Dysfunction Syndrome: Definition, History, Trigger Points and Etiopathogenesis",
         "14 min read",
         [
-            "MPDS is a pain disorder in which unilateral pain is referred from trigger points in myofascial structures to muscles of the head and neck; the pain is constant and dull (OMS Reference, p394).",
+            "MPDS is a pain disorder in which unilateral pain is referred from trigger points in myofascial structures to muscles of the head and neck; the pain is constant and dull (OMS p394).",
             "Costen 1934 (occlusal), Schwartz 1956 (pain dysfunction syndrome), Laskin 1969 (psychophysiologic theory, MPDS) (p394).",
             "At least 30% of the population is affected; female to male 3:1; target group women of 15 to 40 years (p394).",
             "Clinical characteristics: zone of reference, trigger points, occasional associated symptoms, contributing factors (p395).",
@@ -134,7 +134,7 @@ Contributing factors form a vicious cycle; the starting point is hard to identif
         "MPDS: Symptoms, History Taking and Physical Examination of the Masticatory System",
         "15 min read",
         [
-            "Cardinal symptoms: unexplained pain about head or neck, limited jaw motion, joint noises and tenderness of masticatory muscles, with no recent history of trauma, infection, ear, joint or sinus disease (OMS Reference, p396).",
+            "Cardinal symptoms: unexplained pain about head or neck, limited jaw motion, joint noises and tenderness of masticatory muscles, with no recent history of trauma, infection, ear, joint or sinus disease (OMS p396).",
             "Normal vertical range of motion is 40 to 50 mm; protrusion 10 mm; lateral excursion about 10 mm (p397).",
             "Early deviation on opening is lateral pterygoid spasm on the side deviated towards; gradual deviation is muscle imbalance (p397).",
             "Muscles are palpated bilaterally with firm gentle pressure for 1 to 2 minutes (p398).",
@@ -147,7 +147,7 @@ Contributing factors form a vicious cycle; the starting point is hard to identif
             ["Cardinal symptoms of MPDS?", "Normal mouth opening?", "What do AROM and PROM stand for?"],
         ),
         [
-            ("Symptoms", """(`OMS Reference` [p395-p396])
+            ("Symptoms", """(`OMS Reference` [p395-396])
 
 MPDS has varied symptoms: one patient may have all of them, another only one.
 
@@ -225,7 +225,7 @@ Systematic palpation of muscles and tendons is the best way to find subclinical 
 Follow a set sequence, map the pain pattern precisely, ask whether it is unilateral or bilateral and mild, moderate or severe; note eye wincing or bodily withdrawal; locate the reference zone.
 
 **Resistance tests:** primary muscle disorders respond to maximal resistance. With the head supported and the mouth open a finger breadth, the examiner gradually builds up force to move the jaw while the patient resists; stop if pain appears. A positive response reproduces the original complaint. **Biting tests** also load the muscles and joints."""),
-            ("Dental and Cervical Examination", """(`OMS Reference` [p398-p399])
+            ("Dental and Cervical Examination", """(`OMS Reference` [p398-399])
 
 **Dental or occlusal**
 
@@ -265,11 +265,11 @@ Follow a set sequence, map the pain pattern precisely, ask whether it is unilate
         "MPDS and TMJ Disorders: Radiographs, Advanced Imaging and Psychological Evaluation",
         "9 min read",
         [
-            "Radiographs are used judiciously according to signs and symptoms, not as a routine set (OMS Reference, p399).",
+            "Radiographs are used judiciously according to signs and symptoms, not as a routine set (OMS p399).",
             "Transcranial views compare both joints open and closed for internal pathology and condylar range of motion (p400).",
             "Arthrography: 0.3 to 0.6 mL contrast in upper and lower spaces, withdrawn and replaced with 1.0 to 1.5 mL air (p400).",
             "CT gives the most accurate bony assessment; MRI shows the soft tissue disk without ionizing radiation (p400).",
-            "Bone scintigraphy: 99Tc, imaged about 3 hours after injection with a gamma camera; SPECT shows hot spots (p400-p401).",
+            "Bone scintigraphy: 99Tc, imaged about 3 hours after injection with a gamma camera; SPECT shows hot spots (p400-401).",
         ],
         "Bone scan sees change earlier than plain film but cannot say what it is: always read it against the history and examination.",
         (
@@ -281,7 +281,7 @@ Follow a set sequence, map the pain pattern precisely, ask whether it is unilate
             ("Role of Radiographs", """(`OMS Reference` [p399])
 
 Radiographs help diagnose **intra-articular pathology, osseous pathology and soft tissue pathology**. In MPDS they are used judiciously according to signs and symptoms rather than as a routine set."""),
-            ("Conventional Views", """(`OMS Reference` [p399-p400])
+            ("Conventional Views", """(`OMS Reference` [p399-400])
 
 | View | Use |
 |---|---|
@@ -297,7 +297,7 @@ Radiographs help diagnose **intra-articular pathology, osseous pathology and sof
 - Inject **0.3 to 0.6 mL** contrast into upper and lower spaces to coat the surfaces, withdraw it, then reinject **1.0 to 1.5 mL air**: a thin coating shows the shape and position of the disk.
 
 **Computed radiography (CR):** uses an imaging plate instead of film; data are stored and processed by computer; assesses soft and hard tissue."""),
-            ("CT, MRI, Bone Scintigraphy and SPECT", """(`OMS Reference` [p400-p401])
+            ("CT, MRI, Bone Scintigraphy and SPECT", """(`OMS Reference` [p400-401])
 
 | Method | Principle and value |
 |---|---|

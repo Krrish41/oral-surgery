@@ -615,7 +615,7 @@ A good driver knows which roads their licence covers. A dentist trained in oral 
 
 ### Remember
 
-- A surgical branch correcting diseases, injuries and defects of the head, neck, face and jaws, hard and soft tissues (AOMSI) (OMS Reference, p21).
+- A surgical branch correcting diseases, injuries and defects of the head, neck, face and jaws, hard and soft tissues (AOMSI) (OMS p21).
 - In India it is one of the nine specialties of dentistry, recognized by the Dental Council of India for postgraduate study (p21).
 - Often seen as the bridge between medicine and dentistry (p21).
 - Undergraduates handle simple exodontia, extraction complications, office emergencies, apicoectomy and alveoloplasty (p21).
@@ -746,7 +746,7 @@ Think of a cricket team. No one bats, bowls and keeps wicket at once. Passing th
 
 ### Remember
 
-- The undergraduate program trains competence in exodontia and minor oral surgery under local anesthesia (OMS Reference, p23).
+- The undergraduate program trains competence in exodontia and minor oral surgery under local anesthesia (OMS p23).
 - Objectives are grouped as knowledge, skills, attitude, communication and research (p23).
 - A dentist who accepts a patient for oral surgery assumes ethical and legal responsibility and must refer what is beyond ability (p23).
 - The surgeon is a member of the cleft, craniofacial and polytrauma teams (p24).
@@ -900,7 +900,7 @@ History taking is like listening to someone describe how their car broke down. L
 
 ### Remember
 
-- Five levels of diagnosis: history, clinical examination, radiological analysis, laboratory investigations, interpretation and final diagnosis (OMS Reference, p25).
+- Five levels of diagnosis: history, clinical examination, radiological analysis, laboratory investigations, interpretation and final diagnosis (OMS p25).
 - The first four give the clinical database; the fifth interprets it (p25).
 - Preoperative assessment decides anesthesia, fitness for GA and surgery, health problems to correct, premedication and treatment plan (p25).
 - History: general information, chief complaint, medical history, personal and family history (p25-26).
@@ -1096,7 +1096,7 @@ To see whether a picture hangs straight you step back and look from more than on
 
 ### Remember
 
-- Vital signs first: blood pressure, pulse, temperature, respiratory rate (OMS Reference, p27).
+- Vital signs first: blood pressure, pulse, temperature, respiratory rate (OMS p27).
 - Four aspects: inspection, palpation, percussion, auscultation; percussion is least important in the face (p27).
 - Infective swelling: soft, fluctuant, warm, tender; cystic or neoplastic: firm to bony hard with cortical expansion (p28).
 - Lingual expansion suggests ameloblastoma; equal expansion in all directions suggests ossifying or cementifying fibroma (p28).
@@ -1218,7 +1218,7 @@ Your eyes see the mango, but your fingers tell you if it is ripe. In the mouth, 
 
 ### Remember
 
-- Examine mucosa, palate, floor of mouth and tongue, retromolar region, pharynx, salivary glands and orifices, dentition and occlusion (OMS Reference, p29).
+- Examine mucosa, palate, floor of mouth and tongue, retromolar region, pharynx, salivary glands and orifices, dentition and occlusion (OMS p29).
 - Fetid odour indicates poor hygiene or infection (p29-30).
 - Raised floor of the mouth with abscess suggests Ludwig's angina; a hematoma there usually means fracture (p30).
 - Vascular lesions may give a bruit or thrill on palpation (p30).
@@ -1393,7 +1393,7 @@ You do not use a telescope to read a newspaper. Pick the X-ray view for the ques
 
 ### Remember
 
-- Imaging identifies an abnormality (presence, site, size, nature) and gives information for treatment planning (OMS Reference, p31).
+- Imaging identifies an abnormality (presence, site, size, nature) and gives information for treatment planning (OMS p31).
 - Exposure is kept as low as reasonably achievable (ALARA) (p31).
 - Noninvasive modalities: plain radiography, CT, MRI, scintigraphy, ultrasonography (p31).
 - Plain X-ray needs at least 30-50% change in mineral content; bone scan detects a 5-10% metabolic change within 48 hours (p32).
@@ -1520,7 +1520,7 @@ A shadow on a wall changes shape as you move the lamp. Each extraoral view is th
 
 ### Remember
 
-- OPG shows TMJ, ramus, angle, body, inferior border, pterygomaxillary fissures, tuberosity, sinuses and teeth (OMS Reference, p33).
+- OPG shows TMJ, ramus, angle, body, inferior border, pterygomaxillary fissures, tuberosity, sinuses and teeth (OMS p33).
 - Water's (occipitomental) view shows maxillary, frontal and ethmoid sinuses, frontozygomatic suture and orbital rims (p33).
 - PA mandible cannot show the symphysis because of the vertebral shadow (p33).
 - Transorbital view: condylar neck and subcondylar fractures; transcranial: glenoid fossa, eminence, condyle (p33).
@@ -1683,7 +1683,7 @@ A plain X-ray is a whole loaf photographed from outside. CT cuts the loaf into s
 
 ### Remember
 
-- Conventional tomography: tube and film move in opposite directions about a fixed fulcrum; the fulcrum layer is sharp (OMS Reference, p34).
+- Conventional tomography: tube and film move in opposite directions about a fixed fulcrum; the fulcrum layer is sharp (OMS p34).
 - Hounsfield's first practical scanner was used clinically in 1971 (p34).
 - CT is considered the gold standard today: no superimposition and high soft tissue discrimination (p35).
 - Axial acquisition: 5 mm slices with 4 mm feed from mandibular angle to squamous temporal bone, gantry at zero degrees (p35).
@@ -1840,7 +1840,7 @@ CT is good at showing the walls of a house, MRI at showing the furniture and cur
 
 ### Remember
 
-- MRI uses radiofrequency radiation in controlled magnetic fields; no ionizing radiation (OMS Reference, p39).
+- MRI uses radiofrequency radiation in controlled magnetic fields; no ionizing radiation (OMS p39).
 - MRI has superseded CT for TMJ and tumors of nasopharynx, parapharyngeal area, salivary glands, tongue and oropharynx (p39).
 - TMJ disk deformities are its best application; usual plane sagittal (p39).
 - MRI cannot image cortical bone (p39).
@@ -1975,7 +1975,7 @@ A bone scan is like a heat camera over a city at night. It shows where something
 
 ### Remember
 
-- Common radiopharmaceuticals: 99mTc methylene diphosphonate and 67Gallium (OMS Reference, p42).
+- Common radiopharmaceuticals: 99mTc methylene diphosphonate and 67Gallium (OMS p42).
 - Hot area: increased uptake and vascular activity; cold area: reduced vascularity, such as cyst or necrosis (p44).
 - High sensitivity, low specificity; one scan covers the whole skeleton (p44).
 - Half of the dose is deposited in bone in one hour; hydrate and image at two to four hours (p44).
@@ -2093,7 +2093,7 @@ Contrast is dye poured into a hidden pipe: the salivary duct, the joint space or
 
 ### Remember
 
-- Sialography images ducts and acini of major salivary glands, especially parotid and submandibular (OMS Reference, p45).
+- Sialography images ducts and acini of major salivary glands, especially parotid and submandibular (OMS p45).
 - Arthrography outlines upper and lower TMJ compartments and the disk; contraindicated in acute infection and contrast sensitivity (p45).
 - Angiography: contrast into the carotid or vertebral artery; used for AV malformations and embolization (p45).
 - ECG is advised above 40 years and in known heart, renal or thyroid disorders (p45).
@@ -2220,7 +2220,7 @@ Before a long drive you check fuel, oil and brakes. Blood counts tell you about 
 
 ### Remember
 
-- Hemoglobin: females 12-16 g%, males 14-18 g%; below 12 g% in adults is anemia (OMS Reference, p46).
+- Hemoglobin: females 12-16 g%, males 14-18 g%; below 12 g% in adults is anemia (OMS p46).
 - WBC 5,000-10,000/mm3; children under 7 years 6,000-15,000 (p46).
 - Differential: neutrophils 50-70%, lymphocytes 25-40%, monocytes 3-8%, eosinophils 1-8%, basophils 0-1% (p46).
 - Platelets 150,000-400,000/mm3; ESR females 0-20, males 0-10 mm/hour (Wintrobe) (p47).
@@ -2370,7 +2370,7 @@ Blood and urine are like the smoke and drain water of a factory. By testing what
 
 ### Remember
 
-- BUN 10-20 mg/100 mL; creatinine 0.7-1.4 mg/100 mL, the more sensitive index of filtration (OMS Reference, p47).
+- BUN 10-20 mg/100 mL; creatinine 0.7-1.4 mg/100 mL, the more sensitive index of filtration (OMS p47).
 - Sodium 135-145, potassium 3.2-5.5, chloride 95-105 mEq/L (p47).
 - Calcium 8.5-10.5 and phosphorus 2.5-4.5 mg/100 mL (p48).
 - Fasting glucose 65-110, postprandial 120-160 mg/100 mL (p48).
@@ -2673,7 +2673,7 @@ These tests work like a metal detector at a door. A beep tells you whom to searc
 
 ### Remember
 
-- Exfoliative cytology (Pap smear) was introduced by Papanicolaou and Traunt for uterine cancer; five classes (OMS Reference, p50-51).
+- Exfoliative cytology (Pap smear) was introduced by Papanicolaou and Traunt for uterine cancer; five classes (OMS p50-51).
 - Toluidine blue: 1% for 20 s between 1% acetic acid rinses; dark blue positive, light blue doubtful (p51).
 - TBO sensitivity and specificity 78-100% (p51).
 - A TBO positive but unsuspicious lesion is rechecked after 10-14 days (p51).
@@ -2817,7 +2817,7 @@ If you want to know what is in a cake you can poke it with a needle, take a smal
 
 ### Remember
 
-- Three groups: closed indirect, closed image guided, open direct (OMS Reference, p52).
+- Three groups: closed indirect, closed image guided, open direct (OMS p52).
 - FNAC uses a 23-26 G needle; rules out a vascular lesion before surgery (p52).
 - Punch diameter 4 to 10 mm (p53).
 - Incisional wedge: length about three times width; narrow deep is better than broad shallow (p53).
@@ -2963,7 +2963,7 @@ A sample posted to a laboratory is like a letter: badly packed or without an add
 
 ### Remember
 
-- Informed written consent; block anesthesia preferred; never inject into the lesion (OMS Reference, p54-55).
+- Informed written consent; block anesthesia preferred; never inject into the lesion (OMS p54-55).
 - Margins: 2-3 mm if benign, 5 mm or more if malignant, vascular, pigmented or diffuse (p55).
 - Fix at once in 10% neutral buffered formalin, at least ten times the specimen volume (p55).
 - Orient the specimen with a silk suture at a known margin (p56).
@@ -3063,7 +3063,7 @@ Rule: "know your patient well and do not treat a stranger".
 
 ### Basic Protocol for Every Compromised Patient
 
-(OMS Reference p78-79, chapter conclusion)
+(OMS p78-79, chapter conclusion)
 
 - Obtain thorough knowledge of the medical background, medicines and regularity of taking them.
 - Obtain a written consent from a specialist in the field before the procedure.
@@ -3085,7 +3085,7 @@ Before asking someone to climb stairs, you find out how well they walk. The ASA 
 
 ### Remember
 
-- ASA physical status classification was adopted in 1962 (OMS Reference, p58).
+- ASA physical status classification was adopted in 1962 (OMS p58).
 - ASA I healthy; II mild; III severe, limiting; IV incapacitating, constant threat to life; V moribund, not expected to survive 24 hours; E emergency (p58).
 - Risk depends on the medical condition, functional capacity, emotional status and the procedure (p58).
 - Stress reduction: short morning appointments, sedation, profound local anesthesia, pain control, follow up (p58).
@@ -3236,7 +3236,7 @@ These drugs loosen the handbrake on bleeding. Stop them and a clot may form wher
 
 ### Remember
 
-- Unstable angina, congestive cardiac failure, valvular septal defects and myocardial infarction increase risk fourfold (OMS Reference, p58).
+- Unstable angina, congestive cardiac failure, valvular septal defects and myocardial infarction increase risk fourfold (OMS p58).
 - No need to withdraw anticoagulants for nonsurgical or minor surgical dental procedures (p59).
 - PTR 1.5-2 and INR 2.0-3.0: do not alter; INR 2.5-3.5: may be altered; INR above 3.5: delay invasive work (p59).
 - Oral anticoagulants block vitamin K dependent factors II, VII, IX and X (p59).
@@ -3382,7 +3382,7 @@ A damaged heart is an old pump running near its limit. The aim is to do the work
 
 ### Remember
 
-- Rheumatic heart disease prophylaxis: amoxicillin 2 g 1 hour before the procedure (OMS Reference, p60).
+- Rheumatic heart disease prophylaxis: amoxicillin 2 g 1 hour before the procedure (OMS p60).
 - Anginal chest pain: stop, nitroglycerin 0.4 mg sublingually, up to 3 tablets in 15 minutes (p60).
 - No routine dental care until at least six months after myocardial infarction (p61).
 - Epinephrine 1:100,000, not more than 3 cartridges, aspirate and inject slowly (p61).
@@ -3446,7 +3446,7 @@ Uncontrolled hypertension:
 
 ### Tables 3.1 and 3.2 Classification and Dental Care
 
-(`OMS Reference` (p62), after JNC 7; highest category decides)
+(OMS p62, after JNC 7; highest category decides)
 
 | Class | Systolic | Diastolic | Dental management |
 |---|---|---|---|
@@ -3531,7 +3531,7 @@ Cutting into tissue under high blood pressure is like opening a tap when the mai
 
 ### Remember
 
-- Hypertension is blood pressure above 140/90 mm Hg (OMS Reference, p61).
+- Hypertension is blood pressure above 140/90 mm Hg (OMS p61).
 - Stage II (160/100 or more): recheck in 5 minutes, noninvasive care only; emergency care only below 180/110 (p62).
 - Hypertensive crisis above 220/120: no dental therapy until corrected (p62).
 - Give the morning antihypertensive with sips of water (p62).
@@ -3669,7 +3669,7 @@ The airways of an asthmatic are a door with a touchy spring. Stress can slam it 
 
 ### Remember
 
-- Any respiratory disease is first characterized by dyspnea (OMS Reference, p63).
+- Any respiratory disease is first characterized by dyspnea (OMS p63).
 - The key question is respiratory reserve and ability to tolerate general anesthesia (p63).
 - Asthma is a chronic inflammatory disorder with mostly reversible obstruction; atopy is the strongest factor (p64).
 - Elective work only if asymptomatic or well controlled; own inhaler at every visit (p64-65).
@@ -3771,7 +3771,7 @@ The liver takes drugs apart and makes the glue for clots; the kidneys carry the 
 
 ### Remember
 
-- Renal disease disturbs acid base balance, calcium, phosphorus, fluid and electrolytes; with hypertension and anemia (OMS Reference, p65).
+- Renal disease disturbs acid base balance, calcium, phosphorus, fluid and electrolytes; with hypertension and anemia (OMS p65).
 - Renal patients: washed packed cells, avoid potassium overload (p65).
 - Recommended antibiotics in renal disease: amoxicillin, doxycycline, minocycline (p65).
 - Liver disease: avoid halothane; correct clotting with vitamin K and fresh frozen plasma (p66).
@@ -3897,7 +3897,7 @@ In diabetes, sugar is stuck outside the house while the people inside go hungry.
 
 ### Remember
 
-- Absolute or relative insulin deficiency; type 1 and type 2 (OMS Reference, p66).
+- Absolute or relative insulin deficiency; type 1 and type 2 (OMS p66).
 - Surgical groups: diet and oral drugs, insulin, and brittle diabetes (p66).
 - Oral hypoglycemic users are shifted to insulin on the day; at least 200 g carbohydrate with covering insulin (p66).
 - Unconscious hypoglycemic: 50% glucose IV (5-10 min) or glucagon 1 mg IM (15 min) (p67).
@@ -4004,7 +4004,7 @@ The thyroid sets how fast the engine runs, and the adrenals are the spare fuel f
 
 ### Remember
 
-- Euthyroid patients carry no risk; in hypo and hyperthyroidism postpone elective surgery until euthyroid (OMS Reference, p67).
+- Euthyroid patients carry no risk; in hypo and hyperthyroidism postpone elective surgery until euthyroid (OMS p67).
 - Thyroid storm lasts 24-48 hours with hyperpyrexia and is life threatening (p67).
 - Untreated hypothyroid patients may pass into myxedema coma under stress (p67).
 - Steroids for more than 2 weeks within a year before surgery: treat as adrenal insufficiency (p68).
@@ -4143,7 +4143,7 @@ Clotting is a line of people passing a bucket. In haemophilia one person is miss
 
 ### Remember
 
-- Neurological aim: adequate cerebral perfusion and seizure control (OMS Reference, p68).
+- Neurological aim: adequate cerebral perfusion and seizure control (OMS p68).
 - Anticonvulsant is continued till the morning of surgery, with sips of water (p68).
 - Factor VIII is raised to at least 50-70% before surgery in a hemophiliac (p69-70).
 - Hemophilia A is factor VIII, B is factor IX deficiency; sex linked recessive (p69).
@@ -4274,7 +4274,7 @@ The immune system is the night watchman. When he falls asleep, petty thieves tha
 
 ### Remember
 
-- Immunocompromised patients need broad spectrum antibiotic cover (OMS Reference, p70).
+- Immunocompromised patients need broad spectrum antibiotic cover (OMS p70).
 - Autoimmune patients: operate in remission, protect against adrenal insufficiency (p70).
 - Scleroderma restricts mouth opening and chest expansion (p70).
 - EEC workshop (Amsterdam, August 1990) grouped oral HIV lesions into three by strength of association (p71).
@@ -4423,7 +4423,7 @@ A needle prick is like a spark on a carpet. Pour water at once, tell someone, an
 
 ### Remember
 
-- ELISA sensitivity almost 100%, specificity 99% or more; rapid tests take 10-20 minutes (OMS Reference, p71).
+- ELISA sensitivity almost 100%, specificity 99% or more; rapid tests take 10-20 minutes (OMS p71).
 - A positive diagnosis needs a preliminary enzyme immunoassay and a confirmatory Western blot (p72).
 - HIV is killed at 56 degrees C for 30 minutes and by 0.5-1% sodium hypochlorite (p72).
 - Start PEP within 2 hours; not recommended after 72 hours (p73).
@@ -4575,7 +4575,7 @@ You do not lock the shop because of one customer. You use the same clean counter
 
 ### Remember
 
-- CD4 count predicts dental complications better than clinical stage (OMS Reference, p73).
+- CD4 count predicts dental complications better than clinical stage (OMS p73).
 - CD4 above 500 and asymptomatic: any treatment including implants; symptomatic below 200: emergency surgery only, with prophylaxis (p73).
 - Post the patient at the end of the operating list (p74).
 - Spillage: cover with 1% sodium hypochlorite for 30 minutes (p75).
@@ -4694,7 +4694,7 @@ Irradiated bone is a field whose water canals have dried up. Anything you dig th
 
 ### Remember
 
-- Mucositis subsides in 2-3 weeks; taste recovers in 2-4 months, usually never above 6,000 cGy (OMS Reference, p75).
+- Mucositis subsides in 2-3 weeks; taste recovers in 2-4 months, usually never above 6,000 cGy (OMS p75).
 - Salivation falls within a week; radiation caries starts 2 to 10 months after (p76).
 - Osteoradionecrosis mainly above 6,000 cGy, mandible and floor of mouth; about 30% of osteomyelitis within 6 months (p76).
 - Trismus from fibrosis appears 3 to 6 months after (p76).
@@ -4846,7 +4846,7 @@ In pregnancy the building is being wired in the first months and is about to ope
 
 ### Remember
 
-- Chemotherapy causes leukocytopenia: all procedures under antibiotic cover (OMS Reference, p77).
+- Chemotherapy causes leukocytopenia: all procedures under antibiotic cover (OMS p77).
 - Local anesthesia procedures are safe in the second trimester (p77).
 - General anesthesia is contraindicated in the third trimester unless life saving (p77).
 - Avoid tetracyclines, salicylates, chloramphenicol; amoxicillin, cloxacillin, ampicillin, paracetamol are safe (p77).
@@ -4973,7 +4973,7 @@ Laying a clean table before dinner is pointless if you then put muddy shoes on i
 
 ### Remember
 
-- Cheatle's (transfer) forceps has no lock and stands in antiseptic changed daily; its container is autoclaved weekly (OMS Reference, p80).
+- Cheatle's (transfer) forceps has no lock and stands in antiseptic changed daily; its container is autoclaved weekly (OMS p80).
 - Saline, betadine, peroxide, bleach, iodine and soaps are among solutions that damage instruments (p80).
 - Rampley's sponge holder: fenestrated oblong tips; scrubs the field and prevents tongue fall (p81).
 - Towel clips: pincher or forceps type (box joint) and Backhaus type (spring joint) (p81).
@@ -5073,7 +5073,7 @@ A kitchen has one knife for slicing and one for piercing. Blade 15 slices neat l
 
 ### Remember
 
-- Bard-Parker handle no. 3 (12 cm) is commonest; no. 7 is 16 cm (OMS Reference, p82).
+- Bard-Parker handle no. 3 (12 cm) is commonest; no. 7 is 16 cm (OMS p82).
 - Blade is loaded and removed with a straight hemostat; pen grip; single patient (p82).
 - No. 10 large skin incisions; 11 stab; 12 mucogingival posterior; 15 intraoral mucoperiosteal (p82).
 - Iris scissors 3-4 inches for fine work; Mayo for heavy tissue; Metzenbaum for delicate dissection (p82).
@@ -5186,7 +5186,7 @@ A retractor is a hand holding back the curtain so you can see out of the window.
 
 ### Remember
 
-- Langenbeck: long handle, L shaped blade; the commonest retractor in oral surgery (OMS Reference, p83).
+- Langenbeck: long handle, L shaped blade; the commonest retractor in oral surgery (OMS p83).
 - Obwegeser's ramus retractor has a forked V notch for the anterior border of the ramus (p83).
 - Austin and Minnesota retract cheek and flap together in third molar surgery (p83-84).
 - Condyle retractor hooks under the ankylosed mass to protect medial tissues (p84).
@@ -5284,7 +5284,7 @@ Lifting the periosteum is like lifting a sticker without tearing it. Keep the ed
 
 ### Remember
 
-- Moon's probe raises attached gingiva before extraction (OMS Reference, p85).
+- Moon's probe raises attached gingiva before extraction (OMS p85).
 - Periosteal elevators: Molt's No. 9, Howarth's, Dial's (p85).
 - Pointed end releases papillae; broad end raises the flap (p85).
 - Push stroke is the most efficient; pull (scrape) stroke tends to tear periosteum (p86).
@@ -5395,7 +5395,7 @@ You hold a flower and a rope differently. Forceps with teeth or ratchets are for
 
 ### Remember
 
-- 'Artery forceps' is a misnomer: hemostats catch arteries and veins (OMS Reference, p86).
+- 'Artery forceps' is a misnomer: hemostats catch arteries and veins (OMS p86).
 - Small: Halstead mosquito; medium: Spencer Wells; long: Bailey (p86).
 - Allis has delicate teeth; Babcock is fenestrated and atraumatic; Lane is stout with sharp teeth (p87).
 - Towel clip type tongue forceps traumatizes at only one point (p87).
@@ -5503,7 +5503,7 @@ Hilton's method is like parting a thick hedge with closed hands and then opening
 
 ### Remember
 
-- Heister's jaw stretcher: slow gradual force, hold at least 5 minutes to break spasm (OMS Reference, p88).
+- Heister's jaw stretcher: slow gradual force, hold at least 5 minutes to break spasm (OMS p88).
 - Mouth gags (Doyen, Fergusson, Ackland) keep the mouth open under GA (p90).
 - Lister's sinus forceps: serrated only for half an inch at the tip, no lock (p90).
 - Hilton's method: incise skin and subcutaneous tissue, pierce deep fascia bluntly, open beaks (p90).
@@ -5609,7 +5609,7 @@ These are a carpenter's tools. The chisel chips, the osteotome splits along a li
 
 ### Remember
 
-- Rongeur: leaf spring action; side cutting (Blumenthal), end cutting; double spring Jensen Middleton (OMS Reference, p92).
+- Rongeur: leaf spring action; side cutting (Blumenthal), end cutting; double spring Jensen Middleton (OMS p92).
 - Miller and Colburn bone file is used with a pull stroke only (p93).
 - Chisel is unibevelled: bevel to bone planes, bevel away cuts (p93).
 - Osteotome is bibevelled and splits bone (p93).
@@ -5699,7 +5699,7 @@ A bur is a fast mixer in a small bowl. It does the work in seconds, but a loose 
 
 ### Remember
 
-- Rotary instruments remove bone faster and section teeth (OMS Reference, p94).
+- Rotary instruments remove bone faster and section teeth (OMS p94).
 - Burs are stainless steel or carbide; fissure No. 557 and 703, round No. 8 usual, with high speed handpiece (p94).
 - Gigli's saw: twisted wires, two handles, introducer and guide (p94).
 - Used mainly to cut the mandible in hemimandibulectomy; protect soft tissue (p94-95).
@@ -5799,7 +5799,7 @@ The needle holder is a good pair of pliers: short, strong jaws with a rough face
 
 ### Remember
 
-- Mayo-Hegar needle holder: cross hatched beaks with one vertical serration; usual length 6 inch or 15 cm (OMS Reference, p95).
+- Mayo-Hegar needle holder: cross hatched beaks with one vertical serration; usual length 6 inch or 15 cm (OMS p95).
 - Held by ring finger and thumb, index and middle fingers support (p95).
 - Adson toothed forceps hold tough tissue and are never used on skin (p96).
 - Frazier suction tip has a hole to control suction; No. 4 or 5 commonly used (p97).
@@ -5903,7 +5903,7 @@ The tracheostomy tube is a sleeve inside a sleeve. When the inner one clogs you 
 
 ### Remember
 
-- Set: tracheostomy tube, sharp hook, blunt hook, tracheal dilator (OMS Reference, p97).
+- Set: tracheostomy tube, sharp hook, blunt hook, tracheal dilator (OMS p97).
 - Jackson's tube: outer cannula with flange, inner cannula, obturator (p98).
 - Metal tube not left more than 48 hours, as printed; Portex disposable tubes can stay indefinitely (p98).
 - Prolonged cuff inflation causes pressure necrosis of the trachea (p98).
@@ -6006,7 +6006,7 @@ Each of these grips one part of the face, as a spanner fits one size of nut. Row
 
 ### Remember
 
-- Rowe's forceps: straight blade in nostril, curved blade on palate; disimpacts Le Fort fractures (OMS Reference, p100).
+- Rowe's forceps: straight blade in nostril, curved blade on palate; disimpacts Le Fort fractures (OMS p100).
 - Hayton-William's engages behind the tuberosity and is used with Rowe's (p100).
 - Walsham's manipulates nasal fragments; Asche's aligns the septum (p100).
 - 26 G wire is usual (p100).
@@ -6094,7 +6094,7 @@ When a bone has to be cut in an awkward corner, someone has made a tool with jus
 
 ### Remember
 
-- Trauma instruments also serve orthognathic surgery, since osteotomies are fixed like fractures (OMS Reference, p102).
+- Trauma instruments also serve orthognathic surgery, since osteotomies are fixed like fractures (OMS p102).
 - Sigmoid retractor sits in the sigmoid notch to depress the ramus in extraoral subsigmoid osteotomy (p102).
 - Channel retractor: sagittal split; nasal septum separator: Le Fort osteotomy (p103).
 - Smith's bone spreader has three blades (p103).
@@ -6225,7 +6225,7 @@ A drain is a gutter. It gives water a way out so that it does not collect under 
 
 ### Remember
 
-- Drainage: removal of unwanted harmful contents such as pus or blood by mechanical means (OMS Reference, p103).
+- Drainage: removal of unwanted harmful contents such as pus or blood by mechanical means (OMS p103).
 - Penrose drain cannot drain against gravity and output cannot be measured (p104).
 - Corrugated and infant feeding tube drains stay 3-5 days (p104).
 - Foley catheter balloon takes 5 mL distilled water; size 16 male, 14 female (p104-105).
@@ -6343,7 +6343,7 @@ Diathermy seals a vessel the way a hot iron seals the edge of a plastic bag. Cry
 
 ### Remember
 
-- Monopolar: generator above 20,000 Hz, regulator, foot control, indifferent and active electrodes (OMS Reference, p106).
+- Monopolar: generator above 20,000 Hz, regulator, foot control, indifferent and active electrodes (OMS p106).
 - Small active tip gives high current density and heat (p107).
 - Coagulation for capillaries and arterioles; large arteries and thin veins must be ligated (p107).
 - Bipolar: forceps tips are the electrodes; coagulation only; less risk to pacemakers (p107).
@@ -6450,7 +6450,7 @@ A braided thread is like a rope: strong and easy to tie, but it soaks up dirty w
 
 ### Remember
 
-- A suture is a strand or thread of material used to approximate tissues and ligate blood vessels (OMS Reference, p109).
+- A suture is a strand or thread of material used to approximate tissues and ligate blood vessels (OMS p109).
 - Edwin Smith Papyrus, 16th century BC, first records sutures; Rhazes used kitgut in 900 AD (p109).
 - Absorbable sutures are digested by enzymes or hydrolyzed; nonabsorbable are encapsulated or walled off (p109).
 - Monofilament resists microorganisms; multifilament handles better but harbors bacteria (p109).
@@ -6503,7 +6503,7 @@ A chart of suture classes by resorbability, filaments, coating and size.
 
 ### Natural Materials
 
-(OMS Reference p110-111, Table 5.1)
+(OMS p110-111, Table 5.1)
 
 | Suture | Class and raw material | Absorption, reaction | Contraindication, warning | Uses |
 |---|---|---|---|---|
@@ -6516,7 +6516,7 @@ A chart of suture classes by resorbability, filaments, coating and size.
 
 ### Synthetic Materials
 
-(OMS Reference p110-111, Table 5.1)
+(OMS p110-111, Table 5.1)
 
 | Suture | Class and raw material | Absorption, reaction | Contraindication, warning | Uses |
 |---|---|---|---|---|
@@ -6539,7 +6539,7 @@ Choosing from this table is like choosing scaffolding. It should stay up until t
 
 ### Remember
 
-- Plain gut 70 days, chromic gut 90 days (Table 5.1, OMS Reference, p110).
+- Plain gut 70 days, chromic gut 90 days (Table 5.1, OMS p110).
 - Coated Vicryl 60-90 days; polydioxanone 210 days (p110).
 - Nylon degrades 15-20% per year in the table (p111).
 - Silk: contraindicated in cardiovascular surgery, moderate reaction (p110).
@@ -6651,7 +6651,7 @@ You would not lace a shoe tightly over a blister. Weak or irradiated tissue is t
 
 ### Remember
 
-- Requisites: tensile strength, biocompatibility, low capillarity, good knotting, sterilizable (OMS Reference, p111).
+- Requisites: tensile strength, biocompatibility, low capillarity, good knotting, sterilizable (OMS p111).
 - Choose a suture that loses strength as fast as the tissue gains it (p111).
 - Contaminated wounds: monofilament; cosmetic: smallest inert monofilament (p112).
 - Microsurgery: 10-0 polyamide monofilament (p112).
@@ -6750,7 +6750,7 @@ These threads stay until someone takes them out, like buttons on a shirt. Silk i
 
 ### Remember
 
-- Silk: braided, waxed, best handling, commonest in dentistry; strength gone after 2 years (OMS Reference, p113).
+- Silk: braided, waxed, best handling, commonest in dentistry; strength gone after 2 years (OMS p113).
 - Linen gains 10% tensile strength when wet (p113).
 - Nylon loses about 25% strength in 1 year and has memory (p113).
 - Polyesters keep strength indefinitely: choice in cardiovascular surgery (p113).
@@ -6833,7 +6833,7 @@ Gut is made from animal tissue, so the body eats it. Acid and dryness in the mou
 
 ### Remember
 
-- Submucosa of sheep or serosa of beef intestine; over 99% collagen (OMS Reference, p113).
+- Submucosa of sheep or serosa of beef intestine; over 99% collagen (OMS p113).
 - Absorbed by enzymes from polymorphs and macrophages, usually in 60-120 days (p113-114).
 - Plain loses strength in 15 days, chromic within 30 days (p114).
 - Intraorally most strength is lost in 24-48 hours unless chromicized (p114).
@@ -6930,7 +6930,7 @@ Think of a sugar cube and a boiled sweet. Both dissolve by themselves, one soone
 
 ### Remember
 
-- Absorbed by hydrolysis: no allergy and early absorption even in hypoproteinemia (OMS Reference, p114).
+- Absorbed by hydrolysis: no allergy and early absorption even in hypoproteinemia (OMS p114).
 - Twice as strong as natural absorbables; need a special square knot; shelf life 5 years (p114).
 - Polyglactin 910 is 90% glycolide and 10% lactide; coating 35% and 65% (p114).
 - Coated Vicryl keeps strength up to 28 days (p114).
@@ -7011,7 +7011,7 @@ Both are smooth single threads that melt away. Monocryl is the short-stay guest 
 
 ### Remember
 
-- Monocryl is polyglecaprone 25: 75% glycolide, 25% caprolactone, monofilament (OMS Reference, p115).
+- Monocryl is polyglecaprone 25: 75% glycolide, 25% caprolactone, monofilament (OMS p115).
 - Most pliable monofilament; predictable strength loss over 3 weeks (p115).
 - PDS is polymerized para-dioxanone, broken down by hydrolysis (p115).
 - PDS II supports beyond 4 weeks; absorbed in 180-210 days (p115).
@@ -7110,7 +7110,7 @@ To push through leather you need a point with cutting edges; to go through cloth
 
 ### Remember
 
-- Eyed needles drag a double strand (traumatic); swaged needles are atraumatic (OMS Reference, p115).
+- Eyed needles drag a double strand (traumatic); swaged needles are atraumatic (OMS p115).
 - Three parts: eye or swaged end, body, point (p115).
 - Half circle needles are the commonest in oral surgery (p116).
 - Cutting needles for keratinized tissue; round needles for soft nonkeratinized tissue (p116).
@@ -7205,7 +7205,7 @@ Closing a wound is like buttoning a coat: bring the two sides together and stop.
 
 ### Remember
 
-- Needle enters perpendicular and follows its curve; equal depth and distance on both sides (OMS Reference, p116).
+- Needle enters perpendicular and follows its curve; equal depth and distance on both sides (OMS p116).
 - Pass movable to fixed, thinner to thicker, deeper to superficial (p116-117).
 - Never close under tension; knot never on the incision line (p117).
 - Skin sutures out in 5 days, intraoral in 7, under tension 10 (p117).
@@ -7306,7 +7306,7 @@ Separate stitches are like separate buttons. If one has to be opened, the coat s
 
 ### Remember
 
-- Interrupted suture: commonest; bites 3 mm from the edges; independent knots (OMS Reference, p118).
+- Interrupted suture: commonest; bites 3 mm from the edges; independent knots (OMS p118).
 - Continuous over and over: rapid, even tension, more watertight (p118).
 - Continuous locking prevents excessive tightening (p118).
 - Mattress: resists muscle pull and everts margins; horizontal for extraction sockets, vertical for deep wounds (p118-119).
@@ -7395,7 +7395,7 @@ Take out a stitch as you would a thorn, by the clean way. Cut it close to the sk
 
 ### Remember
 
-- Lift the suture, cut one loop close to the surface, pull out (OMS Reference, p119).
+- Lift the suture, cut one loop close to the surface, pull out (OMS p119).
 - Skin sutures 7-10 days; mucosal 5-7 days (p119).
 - Staples are contraindicated unless 5 mm from bone and vessels (p120).
 - Dermabond is 2-octyl cyanoacrylate, 3-4 times stronger than N-butyl (p120).
@@ -7537,7 +7537,7 @@ A spoon that goes in the mouth is washed; a needle that goes through skin must c
 
 ### Remember
 
-- Sterilization is the process of destruction or removal of all microbial forms (OMS Reference, p121).
+- Sterilization is the process of destruction or removal of all microbial forms (OMS p121).
 - Asepsis is the avoidance of pathogenic organisms; antisepsis inhibits their growth on contact without necessarily giving sterility (p121).
 - Disinfection reduces viable pathogens to an acceptable level but may not inactivate some viruses and endospores (p121).
 - Instruments are critical, semicritical or noncritical according to the tissue they contact (p121-122).
@@ -7704,7 +7704,7 @@ Baking a muddy potato gives you a hot muddy potato. Wash the instrument first, b
 
 ### Remember
 
-- Cleaning is the most effective stage of any decontamination procedure and must precede sterilization (OMS Reference, p123).
+- Cleaning is the most effective stage of any decontamination procedure and must precede sterilization (OMS p123).
 - Glutaraldehyde or another high-level disinfectant is not recommended as a holding solution (p122).
 - Washer disinfectors are the safest, most reliable option; an ultrasonic bath is the alternative (p123).
 - Autoclave packaging must be porous; closed containers and aluminum foil cannot be used (p124).
@@ -7836,8 +7836,8 @@ Water is heated to steam in a closed chamber (autoclave); moist heat kills rapid
 | 121 degrees C | 15 psi | 15 minutes to kill all organisms | p127 |
 | 126 degrees C | not stated | 10 minutes | p127 |
 | 134 degrees C | not stated | 3 minutes | p127 |
-| 121 degrees C (porous load autoclave) | 20 psi | 20 minutes | p127-p128 |
-| 136 degrees C (small portable bench model) | 32 psi | 5 minutes | p127-p128 |
+| 121 degrees C (porous load autoclave) | 20 psi | 20 minutes | p127-128 |
+| 136 degrees C (small portable bench model) | 32 psi | 5 minutes | p127-128 |
 | 273 degrees F (unwrapped, solid, immediate use) | not stated | 3 to 10 minutes; residual air invariably stays | p128 |
 
 - Sterilizable: dressing packs, surgical instruments, laboratory equipment, culture media, pharmaceuticals; liquids if heat does not inactivate them.
@@ -7879,7 +7879,7 @@ An autoclave is a pressure cooker. You start timing after the steam has filled i
 
 ### Remember
 
-- Saturated steam under pressure is the most practical, quickest, safest, effective and economic method (OMS Reference, p126).
+- Saturated steam under pressure is the most practical, quickest, safest, effective and economic method (OMS p126).
 - Three factors: pressure, temperature and time (p127).
 - At 15 psi steam reaches 121 degrees C and kills all organisms in 15 minutes; 126 degrees C needs 10 and 134 degrees C needs 3 minutes (p127).
 - Three phases: pretreatment (at least three vacuum pulses), holding time, post-treatment drying (p126-127).
@@ -7981,7 +7981,7 @@ The tape on the packet is like a receipt showing the parcel passed the counter. 
 
 ### Remember
 
-- Mechanical, chemical and biological parameters evaluate the conditions and effectiveness (OMS Reference, p128).
+- Mechanical, chemical and biological parameters evaluate the conditions and effectiveness (OMS p128).
 - Spore test weekly: Geobacillus stearothermophilus for the autoclave (p128).
 - Bacillus atrophaeus is used for the dry heat sterilizer, also weekly (p129).
 - Bowie-Dick test uses autoclave tape at 134 degrees C for 3.5 minutes for high vacuum autoclaves (p128).
@@ -8125,7 +8125,7 @@ Dry heat is an oven and an autoclave is a steamer. Steam works faster but rusts 
 
 ### Remember
 
-- Dry heat kills by dehydration and oxidation and keeps cutting edges sharp (OMS Reference, p128-129).
+- Dry heat kills by dehydration and oxidation and keeps cutting edges sharp (OMS p128-129).
 - Hot air oven: 160 degrees C takes 60 to 120 minutes; forced air at 190 degrees C takes 12 minutes wrapped and 6 unwrapped (p128).
 - Glass bead sterilizer: 220 degrees C, 10 seconds for clean small instruments (p129).
 - Boiling water (100 degrees C) is not recommended for tissue penetrating instruments (p131).
@@ -8260,7 +8260,7 @@ Some things melt if you cook them. Gas or radiation cleans them cold, but the ga
 
 ### Remember
 
-- Ethylene oxide kills by alkylation; used for heat sensitive items; toxic, mutagenic, explosive (OMS Reference, p130).
+- Ethylene oxide kills by alkylation; used for heat sensitive items; toxic, mutagenic, explosive (OMS p130).
 - Chemical vapor (Harvey sterilizer or Chemiclave): 127 to 132 degrees C at 20 to 40 psi for 30 minutes, no corrosion (p130-131).
 - Gamma rays from cobalt-60 sterilize industrial disposables without appreciable temperature rise (p131).
 - Ultraviolet rays purify operating room air but penetrate poorly (p131).
@@ -8425,7 +8425,7 @@ Disinfectant on a dirty surface is like paint on a dusty wall: it never touches 
 
 ### Remember
 
-- High-level disinfection destroys all pathogens except bacterial endospores on inanimate surfaces (OMS Reference, p132).
+- High-level disinfection destroys all pathogens except bacterial endospores on inanimate surfaces (OMS p132).
 - Glutaraldehyde 2% (Cidex): 20 minutes disinfects, 6 to 10 hours sterilizes (p133).
 - Sodium hypochlorite 1:10 freshly prepared is an effective surface disinfectant (p133).
 - 70% alcohol is more effective than higher strengths because water speeds protein denaturation (p133).
@@ -8565,7 +8565,7 @@ Stronger is not always better. Iodine in an iodophor is locked in a box, and wat
 
 ### Remember
 
-- Antiseptics are dilute enough for living tissue and are usually bacteriostatic at that strength (OMS Reference, p134).
+- Antiseptics are dilute enough for living tissue and are usually bacteriostatic at that strength (OMS p134).
 - Ethanol 70% and isopropyl alcohol 60 to 70% v/v are used on skin; neither is reliably sporicidal or viricidal (p134).
 - Iodophors (povidone-iodine) are the most effective antiseptics, acting in 5 to 10 minutes (p135).
 - Hexachlorophene builds up on skin with repeated scrubs; useful in iodine sensitive patients (p135).
@@ -8690,7 +8690,7 @@ The operating room is a house where shoes come off in stages. Each zone is clean
 
 ### Remember
 
-- Operation theaters are disinfected by fumigation with 40% formalin for 30 minutes (OMS Reference, p135-136).
+- Operation theaters are disinfected by fumigation with 40% formalin for 30 minutes (OMS p135-136).
 - Effective fumigation: humidity over 70%, temperature 30 to 40 degrees C, formaldehyde 5 ppm or more (p136).
 - About 180 mL of formalin for a room of 1,000 cubic feet (p136).
 - Four zones: outer, clean, restricted and aseptic (p138).
@@ -8812,7 +8812,7 @@ Water runs downhill and takes dirt with it. Keep your hands higher than your elb
 
 ### Remember
 
-- Hand scrub is the first step of aseptic technique and the most important method of controlling hospital infection (OMS Reference, p138).
+- Hand scrub is the first step of aseptic technique and the most important method of controlling hospital infection (OMS p138).
 - 20 to 30% of surgeons' gloves are punctured by the end of an operation (p138).
 - Scrub from fingertips to 2 inches above the elbows for about 10 minutes; rinse with arms raised (p138).
 - Residual soap gives about 3 hours of antibacterial action (p138).
@@ -8930,7 +8930,7 @@ When you mop a floor you do not drag the dirty mop over the clean part. Paint fr
 
 ### Remember
 
-- Hair is removed just before skin scrubbing; shaving the night before causes abrasions where bacteria multiply (OMS Reference, p139).
+- Hair is removed just before skin scrubbing; shaving the night before causes abrasions where bacteria multiply (OMS p139).
 - Scrub from the center of the site outward in concentric circles (p139).
 - Antiseptic mouth preparation matters in rheumatic heart disease, prostheses, dialysis shunts, immunosuppression and debility (p140).
 - Iodophors are by far the most effective skin preparation and do not interfere with healing (p140).
@@ -9091,7 +9091,7 @@ Infection is a relay race: source, route, next person. Take out any one runner a
 
 ### Remember
 
-- Infection is the deposition of organisms in the tissues and their growth resulting in a host reaction (OMS Reference, p142).
+- Infection is the deposition of organisms in the tissues and their growth resulting in a host reaction (OMS p142).
 - Cross infection is transmission of infectious agents among patients and staff within a clinical environment (p142).
 - Six pathways of cross infection link patient, practitioner, clinic, family and community (p142-143).
 - Chain of infection: pathogen, exposure portal and susceptible host must all be present (p143).
@@ -9212,7 +9212,7 @@ Some visitors leave and some hide in the attic. Herpes is the second kind: it go
 
 ### Remember
 
-- M. tuberculosis is highly resistant to heat and disinfectants because of its thick lipid coat (OMS Reference, p144).
+- M. tuberculosis is highly resistant to heat and disinfectants because of its thick lipid coat (OMS p144).
 - Legionella multiplies in dental unit water lines; flush before and after use (p144).
 - 90% of orolabial herpes is HSV-1 and 10% HSV-2; herpetic whitlow is the dental worker's risk (p144).
 - Rubella and CMV are the hazards for nonimmune staff of child bearing age (p145).
@@ -9314,7 +9314,7 @@ HBsAg says the thief is in the house, and HBeAg says he is busy making copies of
 
 ### Remember
 
-- HBV is a DNA virus with an incubation period of 45 to 180 days, mean 75 days (OMS Reference, p145).
+- HBV is a DNA virus with an incubation period of 45 to 180 days, mean 75 days (OMS p145).
 - HBsAg is the main indicator of active infection; HBeAg correlates with high infectivity (p145).
 - All members of the dental team should be vaccinated against HBV (p145).
 - HCV is an RNA virus, the major cause of non-A, non-B hepatitis (p145).
@@ -9463,7 +9463,7 @@ HIV does not break the windows itself. It dismisses the guards one after another
 
 ### Remember
 
-- HIV is an RNA retrovirus affecting the T helper cells (CD4) and the central nervous system (OMS Reference, p146).
+- HIV is an RNA retrovirus affecting the T helper cells (CD4) and the central nervous system (OMS p146).
 - Group I oral lesions: candidiasis, hairy leukoplakia, HIV gingivitis, NUG, HIV periodontitis, Kaposi's sarcoma, non-Hodgkin's lymphoma (p146).
 - Virus survives in dried blood or secretions for several days (p146).
 - About 30 to 40% of seropositive patients develop AIDS within 7 years (p147).
@@ -9610,7 +9610,7 @@ Treat every wire as if it were live. You do not test each one first; you just al
 
 ### Remember
 
-- Universal precautions: consider all patients infected and follow basic procedures for every one (OMS Reference, p147).
+- Universal precautions: consider all patients infected and follow basic procedures for every one (OMS p147).
 - Barrier technique: clinic attire, facemask, protective eyewear and gloves (p148).
 - Masks are changed between patients, when damp or after sneezing, and worn no more than 1 hour (p148).
 - About 80% of gloves may be perforated during surgery; change at least hourly (p149).
@@ -9768,7 +9768,7 @@ A needle without its cap is an open knife. You would put a knife down on the tab
 
 ### Remember
 
-- Intermediate level (tuberculocidal) disinfectants are for surfaces soiled by patient material (OMS Reference, p150).
+- Intermediate level (tuberculocidal) disinfectants are for surfaces soiled by patient material (OMS p150).
 - Chlorine 500 to 800 ppm on cleaned surfaces; 70% alcohol and quats are inadequate for surface disinfection (p150).
 - Spray-wipe-spray leaves the final spray for 10 minutes (p150).
 - Dental unit water should contain no more than 200 CFU/mL (p152).
@@ -9916,7 +9916,7 @@ The first blood test after a prick is a photograph of the day before. It shows w
 
 ### Remember
 
-- Wash with soap and water, do not scrub, encourage bleeding and protect the wound (OMS Reference, p153).
+- Wash with soap and water, do not scrub, encourage bleeding and protect the wound (OMS p153).
 - HIV risk: about 0.4% needlestick, 0.04% mucosal exposure; HBV seroconversion 6 to 30% (p155).
 - Unvaccinated staff exposed to HBV need HBIg within 48 hours and a vaccine course (p153).
 - Antibody titer above 100 mU/mL within the last year needs no further action (p153).
@@ -10043,7 +10043,7 @@ Think of cooking with very hot oil: fewer people in the kitchen, longer sleeves,
 
 ### Remember
 
-- Post the patient at the end of the operation list (OMS Reference, p153).
+- Post the patient at the end of the operation list (OMS p153).
 - Two pairs of disposable sterile latex gloves; double gloving cuts skin contamination about fivefold (p154).
 - Sharps go into a kidney tray before transfer; no hand to hand passing (p154).
 - Blood spills: 1% sodium hypochlorite for 30 minutes (p154).
@@ -10190,7 +10190,7 @@ One rotten tomato in the bag spoils them all. Put waste in the right bin the mom
 
 ### Remember
 
-- Aims: disinfection, volume reduction, making waste unrecognizable and recyclables unusable (OMS Reference, p156).
+- Aims: disinfection, volume reduction, making waste unrecognizable and recyclables unusable (OMS p156).
 - Segregation is the key to hospital waste management (p156).
 - Colour coding under the Biomedical Waste Rules 1998: yellow, red, blue or white translucent, black (p156-157).
 - Infected waste is incinerated or buried deep with bleaching powder or lime (p157).
@@ -10310,7 +10310,7 @@ Bacteria are small factories. Some drugs break the wall, some jam the machines a
 
 ### Remember
 
-- An antibiotic is produced by a microorganism and inhibits or kills others in dilute solution (OMS Reference, p159).
+- An antibiotic is produced by a microorganism and inhibits or kills others in dilute solution (OMS p159).
 - A chemotherapeutic agent is made entirely by chemical synthesis, such as sulfonamides and trimethoprim (p159).
 - Antibiotics are classified by source, family, spectrum, effect, Gram action and body system (p159).
 - Bacteriostatic: erythromycin, tetracycline, sulfonamide; bactericidal: penicillins, cephalosporins (p159).
@@ -10413,7 +10413,7 @@ If a pipe is leaking, mopping the floor is not a repair. The antibiotic is the m
 
 ### Remember
 
-- Confirm a susceptible infection; never use antibiotics as nonspecific antipyretics (OMS Reference, p160).
+- Confirm a susceptible infection; never use antibiotics as nonspecific antipyretics (OMS p160).
 - Take pus, saliva, blood and urine for culture and sensitivity whenever possible (p160).
 - Safe in pregnancy: penicillins, cephalosporins, erythromycin (not estolate), lincomycin, clindamycin, azithromycin, probably short-term sulfonamides (p160).
 - Bactericidal drugs are essential in infective endocarditis and immunocompromise (p160).
@@ -10561,7 +10561,7 @@ Give a plant two or three days before you decide the watering is not working. Ch
 
 ### Remember
 
-- Routine combination of 2 to 3 antimicrobials is not recommended (OMS Reference, p161).
+- Routine combination of 2 to 3 antimicrobials is not recommended (OMS p161).
 - A bacteriostatic drug added to a bactericidal one may antagonize it (p161).
 - Courses run at least 4 to 5 days, judged at 48 to 72 hours, continued 48 to 72 hours after resolution (p162).
 - All sources of infection must be dealt with: extraction or endodontics, drainage, removal of sequestra (p161).
@@ -10694,7 +10694,7 @@ Penicillin stops bacteria from mending their walls, so they burst like a balloon
 
 ### Remember
 
-- Beta-lactams inhibit cell wall synthesis, mainly in the growth phase (OMS Reference, p162).
+- Beta-lactams inhibit cell wall synthesis, mainly in the growth phase (OMS p162).
 - Penicillin was discovered in 1929, trials 1940, from Penicillium notatum (p163).
 - Allergy is the commonest side effect; anaphylaxis is life threatening (p163-164).
 - Clavulanic acid from Streptomyces clavuligerus inhibits beta-lactamase (p163).
@@ -10798,7 +10798,7 @@ Cephalosporins are penicillin's cousins. They do the same job and look alike, an
 
 ### Remember
 
-- Cephalosporins are bactericidal cell wall inhibitors with a structure like penicillin but another source (OMS Reference, p164).
+- Cephalosporins are bactericidal cell wall inhibitors with a structure like penicillin but another source (OMS p164).
 - Not to be used with bacteriostatic protein synthesis inhibitors (p164).
 - An alternative when penicillin is contraindicated, including endocarditis prophylaxis (p164).
 - Grouped into generations by spectrum; third generation is stronger against Enterobacteriaceae (p164).
@@ -10955,7 +10955,7 @@ Tetracycline grabs calcium like a magnet. In the stomach it sticks to milk, so i
 
 ### Remember
 
-- Broad spectrum, primarily bacteriostatic; bind the 30S ribosomal subunit (OMS Reference, p166).
+- Broad spectrum, primarily bacteriostatic; bind the 30S ribosomal subunit (OMS p166).
 - Chelate calcium and stain developing teeth and bone (p166-168).
 - Inactivated by calcium (milk), aluminium, iron, zinc and antacids (p167).
 - Commonest antibiotic cause of superinfection (p167).
@@ -11072,7 +11072,7 @@ The liver has a few counters for clearing drugs. Erythromycin sits down at one a
 
 ### Remember
 
-- Principal macrolide; others are azithromycin and roxithromycin (OMS Reference, p168).
+- Principal macrolide; others are azithromycin and roxithromycin (OMS p168).
 - Generally bacteriostatic protein synthesis inhibitor (p168).
 - Estolate is linked to cholestatic hepatitis in adults (p168).
 - Excreted in bile; about a quarter through the kidneys (p168).
@@ -11199,7 +11199,7 @@ Sulfonamides starve bacteria of folic acid. They leave through the kidneys, and 
 
 ### Remember
 
-- Sulfonamides (1935) are bacteriostatic, inhibit folate synthesis from PABA and are inactivated by pus (OMS Reference, p169).
+- Sulfonamides (1935) are bacteriostatic, inhibit folate synthesis from PABA and are inactivated by pus (OMS p169).
 - Crystalluria is prevented by fluids and alkaline urine (p169).
 - Co-trimoxazole: two bacteriostatic drugs make a bactericidal pair (p170).
 - Sulfadiazine crosses the blood-brain barrier; used to prevent post-traumatic meningitis (p169).
@@ -11312,7 +11312,7 @@ Acyclovir jams the photocopier. If you get there while the first pages are print
 
 ### Remember
 
-- DNA viruses include HSV, VZV, HBV, CMV; RNA viruses include rubella, measles, dengue, HIV (OMS Reference, p170).
+- DNA viruses include HSV, VZV, HBV, CMV; RNA viruses include rubella, measles, dengue, HIV (OMS p170).
 - Acyclovir is a guanosine analogue for HSV and VZV (p171).
 - Oral dose 200 mg five times a day for 7 days; bioavailability 15 to 30% (p171).
 - Acyclovir does not reduce postherpetic neuralgia (p171).
@@ -11418,7 +11418,7 @@ These are strong guests that must be let in slowly and watched. Pour vancomycin 
 
 ### Remember
 
-- Bactericidal protein synthesis inhibitors effective against Gram-negatives; given parenterally (OMS Reference, p171).
+- Bactericidal protein synthesis inhibitors effective against Gram-negatives; given parenterally (OMS p171).
 - Toxic to the VIII cranial nerve and kidneys (p171).
 - Gentamycin adult dose 3 to 7 mg/kg/day in 2 to 3 doses (p171).
 - Gentamycin is destroyed in solution with ampicillin (p171).
@@ -11534,7 +11534,7 @@ These drugs punch holes in the fungus. For a sore in the mouth they have to touc
 
 ### Remember
 
-- Two groups of antimycotics: polyenes (nystatin, amphotericin B) and azoles (OMS Reference, p172).
+- Two groups of antimycotics: polyenes (nystatin, amphotericin B) and azoles (OMS p172).
 - Polyenes act on ergosterol; fungicidal or fungistatic by concentration (p172).
 - Amphotericin B: nephrotoxicity, hypokalemia, anemia; IV 0.25 mg/kg/day (p172).
 - Nystatin: topical agent for superficial Candida, tablets of 500,000 IU (p172-173).
@@ -11669,7 +11669,7 @@ Azoles stop the fungus from making the lining of its wall. They also slow the li
 
 ### Remember
 
-- Imidazoles (clotrimazole, miconazole, ketoconazole and others) and triazoles (fluconazole, itraconazole) (OMS Reference, p173).
+- Imidazoles (clotrimazole, miconazole, ketoconazole and others) and triazoles (fluconazole, itraconazole) (OMS p173).
 - Azoles inhibit cytochrome P450 enzymes of fungal membrane synthesis (p173).
 - Fluconazole is the drug of choice for oropharyngeal candidiasis in HIV (p173-174).
 - Itraconazole is the drug of choice for fluconazole resistant Candida (p174).
@@ -11776,7 +11776,7 @@ Clindamycin clears the good lodgers out of the gut along with the bad, and one n
 
 ### Remember
 
-- Metronidazole treats anaerobic infections and ANUG, often with amoxicillin (OMS Reference, p174).
+- Metronidazole treats anaerobic infections and ANUG, often with amoxicillin (OMS p174).
 - Blood tests if metronidazole therapy exceeds 10 days; contraindicated with phenytoin (p175).
 - Clindamycin is more active and less toxic than lincomycin; both bacteriostatic (p175).
 - Both reach bone and are second line in osteomyelitis (p175).
@@ -11913,7 +11913,7 @@ A damaged valve is a rough patch on a riverbank where floating dirt can catch. P
 
 ### Remember
 
-- Standard regimen: amoxicillin 2 g (children 50 mg/kg) orally 1 hour before (OMS Reference, p176).
+- Standard regimen: amoxicillin 2 g (children 50 mg/kg) orally 1 hour before (OMS p176).
 - Penicillin allergy: clindamycin or erythromycin 600 mg (children 20 mg/kg) 1 hour before (p176).
 - High risk: prosthetic valves, previous endocarditis, complex cyanotic disease, surgical shunts (p176).
 - Prophylaxis for extractions, periodontal procedures, implants and intraligamentary injections (p176).
@@ -12020,7 +12020,7 @@ Etymology: Greek word `"an-"` means *without* and `"aisthesis"` means *sensation
 | **Medium-acting** | `90–150 min` | 4% prilocaine with 1:200,000 epinephrine; 2% lidocaine and 2% mepivacaine with a vasoconstrictor (pulpal anesthesia) |
 | **Long-acting** | `>= 180 min` | 0.5% bupivacaine with 1:200,000 epinephrine; 0.5% or 1.5% etidocaine with 1:200,000 epinephrine |
 
-*(&ast;) Printed in `OMS Reference` (p183) as `1:200,000 levonordefrin`; note [extra]: standard dental preparation is commonly 1:20,000 levonordefrin.*  
+*(&ast;) Printed in OMS p183 as `1:200,000 levonordefrin`; note [extra]: standard dental preparation is commonly 1:20,000 levonordefrin.*  
 *Summary line in text (p183): Short-acting: articaine, lidocaine, mepivacaine, prilocaine, etc.; Long-acting: bupivacaine, etidocaine, bucricaine, etc.*
 
 ### D. Newer Local Anesthetic Agents (OMS Reference p183)
@@ -12060,8 +12060,8 @@ A nerve is a row of doors that open one after another to let sodium in, and that
 
 ### Remember
 
-- Halsted gave the first inferior alveolar nerve block in 1884 (OMS Reference, p181).
-- Local anesthesia is a transient reversible loss of sensation in a circumscribed area of the body, caused by depression of excitation in nerve endings or inhibition of the conduction process in peripheral nerves, without loss of consciousness (OMS Reference, p181).
+- Halsted gave the first inferior alveolar nerve block in 1884 (OMS p181).
+- Local anesthesia is a transient reversible loss of sensation in a circumscribed area of the body, caused by depression of excitation in nerve endings or inhibition of the conduction process in peripheral nerves, without loss of consciousness (OMS p181).
 - Resting membrane potential is -70 mV to -90 mV (inside negative), maintained by the sodium pump; depolarization is a rapid Na+ influx, followed by repolarization (p181).
 - Specific receptor theory is the most accepted theory: LA binds specific receptors on sodium channels and reduces or eliminates Na+ permeability (p182, Box 9.1).
 - Esters (metabolized to PABA, allergenic) versus amides (heat stable, liver-metabolized, rarely allergic); amides are remembered as ABDE LMPR (p182).
@@ -12186,7 +12186,7 @@ A nerve is a row of doors that open one after another to let sodium in, and that
 | Topical forms | **`2%` jelly**, **`5%` ointment**, **`10%` and `15%` spray (aerosol)** |
 | India availability (Box 9.2) | Cartridges: **2% lidocaine with epinephrine 1:80,000**. Vials: **2% plain**, and 2% with epinephrine **1:80,000, 1:100,000, 1:200,000** |
 
-### Concentrations & Comparative Properties (Tables 9.2 & 9.3, OMS Reference p185)
+### Concentrations & Comparative Properties (Tables 9.2 & 9.3, OMS p185)
 
 | Percentage | Example | Strength |
 |---|---|---|
@@ -12247,7 +12247,7 @@ A nerve is a row of doors that open one after another to let sodium in, and that
 4. Decreases bleeding at injection site (hemostasis).
 *(Plain solution has higher pH `5.5–6.0` -> less burning & faster clinical onset than vasoconstrictor solution `3.3–4.0`.)*
 
-### Epinephrine (Adrenaline) Dilutions (Table 9.5, OMS Reference p188)
+### Epinephrine (Adrenaline) Dilutions (Table 9.5, OMS p188)
 
 | Dilution | Concentration (`mg/mL`) | Clinical Note |
 |---|---|---|
@@ -12305,7 +12305,7 @@ A nerve is a row of doors that open one after another to let sodium in, and that
 - **Manufacturer (without vasoconstrictor)**: **`4.4 mg/kg`**, max **`300 mg`** (`15 mL` = **`7.5` Indian 2 mL cartridges**).
 - **ADA Council on Dental Therapeutics / USP Convention**: **`4.4 mg/kg`** with OR without vasoconstrictor (max `300 mg`).
 
-### Table 9.1: MRD for Body Weights (`4.4 mg/kg`, `OMS Reference` (p185))
+### Table 9.1: MRD for Body Weights (`4.4 mg/kg`, OMS p185)
 
 | Body Weight (kg) | Dose (`wt × 4.4`, mg) | MRD (mL of 2%) | MRD (2 mL cartridges, approx) |
 |---|---|---|---|
@@ -12385,7 +12385,7 @@ The vasoconstrictor is a lid on the pot. It keeps the lignocaine where you put i
 
 ### Remember
 
-- Lignocaine is an amide (acetanilide derivative), the first non-ester LA used in dentistry; synthesized by Nils Lofgren in 1943, marketed in 1948; pKa 7.85, half-life 1.6 hours (OMS Reference, p184).
+- Lignocaine is an amide (acetanilide derivative), the first non-ester LA used in dentistry; synthesized by Nils Lofgren in 1943, marketed in 1948; pKa 7.85, half-life 1.6 hours (OMS p184).
 - 2% lignocaine = 20 mg/mL; one Indian 2 mL cartridge holds 40 mg (p185-186).
 - Maximum dose of lignocaine: 7.0 mg/kg with vasoconstrictor (max 500 mg, 12.5 cartridges) and 4.4 mg/kg plain or per ADA (max 300 mg, 7.5 cartridges) (p184-185).
 - Respiratory arrest (apnea) is the most common cause of death from local anesthetic overdose (p186).
@@ -12655,7 +12655,7 @@ Infiltration is watering one plant at its root, and a block is closing the main 
 
 ### Remember
 
-- Four essential components: syringe, needle, cartridge or multidose vial (30 or 50 mL), and additional armamentarium (OMS Reference, p190).
+- Four essential components: syringe, needle, cartridge or multidose vial (30 or 50 mL), and additional armamentarium (OMS p190).
 - Dental needles are stainless steel and disposable: 3 parts (bevel, shank, hub); monobevel 12 deg; 23-30 G, 25 G preferred for blocks (less deflection, better aspiration); short 25 mm, long 38-40 mm (p191-192).
 - A prefilled cartridge has 4 parts (glass tube, rubber stopper, aluminium cap, rubber diaphragm) and a 1-2 mm nitrogen bubble that prevents oxidation of the vasoconstrictor (p192).
 - Topical anesthesia: maximum 28 g per patient per 24 hours; 20% benzocaine is the most popular agent (onset 20 s, lasts 12-15 min) (p193-194).
@@ -12808,7 +12808,7 @@ Each upper block closes the tap of one branch. The posterior one needs the most 
 
 ### Remember
 
-- PSA block: 25 G short (25 mm) needle, inserted upward, inward and backward to 16 mm without bone contact; aspirate in two planes; deposit over 30-60 s; wait 3-5 min (OMS Reference, p198-199).
+- PSA block: 25 G short (25 mm) needle, inserted upward, inward and backward to 16 mm without bone contact; aspirate in two planes; deposit over 30-60 s; wait 3-5 min (OMS p198-199).
 - The mesiobuccal root of the maxillary first molar is not consistently anesthetized by PSA; a second paraperiosteal injection is needed in 28% of patients (p198).
 - PSA is contraindicated in hemophilia or severe hemorrhage risk because the pterygoid venous plexus can bleed (hematoma) (p198).
 - Infraorbital block covers the central incisor to second premolar and the mesiobuccal root of the first molar, with lower eyelid, lateral nose and upper lip skin; keep finger pressure over the foramen during and for at least 1 min after injection (p200).
@@ -12930,7 +12930,7 @@ Each upper block closes the tap of one branch. The posterior one needs the most 
 - **Specs**: Semi-supine; right = in front, left = side. **`25G`, `40 mm`** needle. Mouth **wide open** (moves condyle anteriorly) until done + **`2–3 min` after**.
 - **Steps**: Align barrel from **contralateral corner of mouth** to **ipsilateral intertragic notch** -> enter just distal to last maxillary molar at height of **mesiopalatal cusp of maxillary 2nd molar** (lateral to pterygotemporal depression, medial to temporalis tendon) -> advance **`~25 mm`** to bone contact at **lateral condylar neck below lateral pterygoid insertion** -> negative aspiration -> **`2 mL`** slowly over **`60–90 sec`**.
 - **Onset**: Slower: **`5–7 min`**.
-- **Complications**: Hematoma, trismus, temporary paralysis of **CN II, IV and VI** *(as printed in `OMS Reference` (p210); note [extra]: clinically CN **III**, IV, VI control extraocular motility)*.
+- **Complications**: Hematoma, trismus, temporary paralysis of **CN II, IV and VI** *(as printed in OMS p210; note [extra]: clinically CN **III**, IV, VI control extraocular motility)*.
 - **Failure**: Too little volume; anatomical difficulties.
 
 ### Vazirani-Akinosi (Closed-Mouth) Mandibular Nerve Block
@@ -13002,7 +13002,7 @@ These are three places to stop the same train. Gow-Gates stops it near the start
 
 ### Remember
 
-- IANB: 25 G long needle; operator at 8 o'clock for the right side and 10 o'clock for the left; injection height 6-10 mm above the mandibular molar occlusal plane (OMS Reference, p204-205).
+- IANB: 25 G long needle; operator at 8 o'clock for the right side and 10 o'clock for the left; injection height 6-10 mm above the mandibular molar occlusal plane (OMS p204-205).
 - Direct technique: 0.8-1 mL for the IAN over 60 s, 0.5 mL for the lingual nerve, and a separate long buccal block of 0.25-0.5 mL (p205-206).
 - Indirect (three-positional) technique: 0.5 mL long buccal, 0.5 mL lingual, 1.0 mL IAN from one needle prick (p207).
 - Causes of IANB failure include accessory innervation (cutaneous coli, C2-C3, supplies 20% of lower premolars) and a bifid inferior alveolar nerve (p206).
@@ -13147,7 +13147,7 @@ Most accidents on the road come from speed and not looking. It is the same here:
 
 ### Remember
 
-- Local complications fall into three groups: from drugs (soft tissue injury, sloughing), from injection technique (cartridge or needle breakage, needle-stick, hematoma, failure of anesthesia) and from both (pain, burning, infection, trismus, edema, paresthesia, facial nerve paralysis, visual disturbances) (OMS Reference, p212-213).
+- Local complications fall into three groups: from drugs (soft tissue injury, sloughing), from injection technique (cartridge or needle breakage, needle-stick, hematoma, failure of anesthesia) and from both (pain, burning, infection, trismus, edema, paresthesia, facial nerve paralysis, visual disturbances) (OMS p212-213).
 - Systemic: vasodepressor syncope (most common chairside event) and adverse drug reactions (allergic, anaphylactic, toxic, idiosyncratic) (p212-213).
 - Trismus: Heister jaw stretcher physiotherapy, heat, warm saline rinse, analgesics, muscle relaxants; brisement force under sedation if refractory (Appendix 2, p1129).
 - Persistent paresthesia: reassurance (tincture of time), vitamin B1, B6, B12, observe for 2 months (most resolve within 8 weeks), then refer to OMFS (p1129).
@@ -13294,7 +13294,7 @@ Local anaesthesia cuts the telephone line from one house. General anaesthesia pu
 
 ### Remember
 
-- Greek: an (not) + aisthesis (perception) + logia (study) (OMS Reference, p217).
+- Greek: an (not) + aisthesis (perception) + logia (study) (OMS p217).
 - ASA definition: a drug induced reversible state of unconsciousness in which patients are not arousable even by painful stimulation (p217).
 - Components: analgesia, amnesia, loss of consciousness and autonomic reflexes, skeletal muscle relaxation (p217).
 - No single drug achieves all of them without disadvantages, so combinations are used (p217).
@@ -13414,7 +13414,7 @@ You do not close the airport to stop one plane. If numbing the area is enough, t
 
 ### Remember
 
-- Horace Wells is credited with the first general anesthetic for a dental extraction (OMS Reference, p217).
+- Horace Wells is credited with the first general anesthetic for a dental extraction (OMS p217).
 - 1846: William Morton showed ether for dental extraction in Massachusetts (p218).
 - 1860: Colton repopularized nitrous oxide; 1884: first scientific description of local anesthetics (p218).
 - GA is for pain control, not for anxiety control, and only when LA with or without sedation is not an option (p218).
@@ -13516,7 +13516,7 @@ Someone who faints standing up falls down, and the blood runs back to the head. 
 
 ### Remember
 
-- The unprotected airway is shared between anesthetist and surgeon (OMS Reference, p218).
+- The unprotected airway is shared between anesthetist and surgeon (OMS p218).
 - Aspiration of blood or mucus can cause laryngospasm; a good throat pack is essential (p218).
 - Sitting position increases air embolism and worsens a vasovagal attack through reduced venous return (p218).
 - Dysrhythmias are common from stimulation of the 5th cranial nerve (p218).
@@ -13650,7 +13650,7 @@ A pilot walks round the plane before every flight, even one flown yesterday. The
 
 ### Remember
 
-- Anesthetic administration always begins with preoperative evaluation and planning (OMS Reference, p220).
+- Anesthetic administration always begins with preoperative evaluation and planning (OMS p220).
 - Ultimate goal: reduce morbidity and mortality, improve operating room efficiency and safety (p220).
 - The evaluation decides suitability for GA and GA versus conscious sedation (p220).
 - Table 11.1 mnemonic A to G covers airway to grade and consent (p220).
@@ -13779,7 +13779,7 @@ Before pushing a sofa through a door you look at the door. A small mouth, a shor
 
 ### Remember
 
-- Minimum examination: vital signs, airway, cardiovascular and respiratory systems and extremities (OMS Reference, p221).
+- Minimum examination: vital signs, airway, cardiovascular and respiratory systems and extremities (OMS p221).
 - Airway: teeth, mouth opening, cervical flexion and atlanto-occipital extension (p221).
 - Micrognathia, large tongue, limited TMJ or neck movement and short neck predict difficult intubation (p221).
 - Infective trismus is usually relaxed by anesthetics; ankylotic trismus is fixed (p222).
@@ -13886,7 +13886,7 @@ This is judging a room by how much you can see through the doorway. If the patie
 
 ### Remember
 
-- Mallampati: pharyngeal view at maximal mouth opening and tongue protrusion (OMS Reference, p222).
+- Mallampati: pharyngeal view at maximal mouth opening and tongue protrusion (OMS p222).
 - Patient sits, head neutral, and does not phonate (p222-223).
 - Classes I to IV run from full view of pillars to only hard palate (p223).
 - Difficult laryngoscopy is more likely if the posterior pharyngeal wall is not seen (p223).
@@ -14004,7 +14004,7 @@ Asking whether the patient can climb a flight of stairs is a road test for the h
 
 ### Remember
 
-- Cardiac diseases of concern: congenital, valvular, coronary, arrhythmias and conduction defects, congestive failure (OMS Reference, p223).
+- Cardiac diseases of concern: congenital, valvular, coronary, arrhythmias and conduction defects, congestive failure (OMS p223).
 - Hypertension is a symptom; diastolic above 110 mm Hg raises the risk of myocardial ischemia (p223).
 - A large share of dental office anesthetic fatalities may be due to cardiac disease (p223-224).
 - Respiratory disease matters because of gas exchange (p224).
@@ -14107,7 +14107,7 @@ Routine tests are like noting the kilometre reading before a trip. They rarely f
 
 ### Remember
 
-- Routine for all: hemoglobin and hematocrit, total and differential WBC count, urinalysis (OMS Reference, p224).
+- Routine for all: hemoglobin and hematocrit, total and differential WBC count, urinalysis (OMS p224).
 - Above 40 years under GA: ECG, chest X-ray, blood sugar, electrolytes, creatinine, blood urea nitrogen (p224).
 - ASA grading of 1962 correlates with the risk of anesthesia and surgery (p224).
 - Suffix E marks an emergency; class VI is a brain dead organ donor (p224).
@@ -14235,7 +14235,7 @@ Consent is explaining the route before the journey, not handing over a ticket to
 
 ### Remember
 
-- Basic plan: counselling, premedication, preoperative instructions on fasting and current drugs (OMS Reference, p226).
+- Basic plan: counselling, premedication, preoperative instructions on fasting and current drugs (OMS p226).
 - Good psychological preparation is often as effective as pharmacological preparation (p226).
 - Box 12.1: local anesthetic toxicity begins with tingling and numbness around the lips and may reach seizures (p226).
 - Skin test: 1 mm intradermal bleb of 1:100, then 1:10, then 1 mL undiluted subcutaneously (p226).
@@ -14337,7 +14337,7 @@ Premedication is packing for a trip. You do not take everything you own; you tak
 
 ### Remember
 
-- Premedication is preliminary medication given from a couple of hours to a couple of minutes before surgery (OMS Reference, p227).
+- Premedication is preliminary medication given from a couple of hours to a couple of minutes before surgery (OMS p227).
 - Table 12.1 lists the objectives as 10 A's (p227).
 - Selection and dose depend on age, weight, physical status, anesthesia, anxiety and medical conditions (p227).
 - Timing depends on onset, peak, duration and route (p227).
@@ -14448,7 +14448,7 @@ There are several doors into the same house. If a child bars the front one by sp
 
 ### Remember
 
-- Enteral: oral, sublingual, rectal; parenteral: intranasal, IM, IV (OMS Reference, p227, Table 12.2).
+- Enteral: oral, sublingual, rectal; parenteral: intranasal, IM, IV (OMS p227, Table 12.2).
 - Oral is the commonest, easiest, safest and cheapest but cannot be titrated (p227).
 - Sublingual and intranasal avoid first pass metabolism and need concentrated solutions (p227-228).
 - Rectal is very useful in young children who spit out oral drugs (p228).
@@ -14587,7 +14587,7 @@ A benzodiazepine turns down the lights and flumazenil turns them up again. But f
 
 ### Remember
 
-- Benzodiazepines are anxiolytic, sedative and amnestic but not analgesic (OMS Reference, p228).
+- Benzodiazepines are anxiolytic, sedative and amnestic but not analgesic (OMS p228).
 - Midazolam is water soluble, 3 to 5 times as potent as diazepam and causes no phlebitis (p228).
 - Diazepam is the gold standard; organic solvent makes injection painful (p228-229).
 - Flumazenil 0.1 to 0.5 mg reverses benzodiazepines and is short acting (p229).
@@ -14694,7 +14694,7 @@ Ketamine cuts the wire between the person and the room: the eyes may be open, bu
 
 ### Remember
 
-- Droperidol is mainly an antiemetic; IV or IM 2.5 to 7.5 mg (OMS Reference, p229).
+- Droperidol is mainly an antiemetic; IV or IM 2.5 to 7.5 mg (OMS p229).
 - Phenothiazines are sedative, anticholinergic and antiemetic (p229).
 - Promethazine 10 to 25 mg is especially useful in children (p229).
 - Ketamine is analgesic, keeps airway reflexes, but raises heart rate, BP and salivation (p229).
@@ -14805,7 +14805,7 @@ Opioids turn down the volume of pain, but the same knob turns down breathing. Tu
 
 ### Remember
 
-- Opioids sedate and relieve pain rather than relieve anxiety (OMS Reference, p230).
+- Opioids sedate and relieve pain rather than relieve anxiety (OMS p230).
 - Common effects: respiratory depression, nausea and vomiting, cardiovascular depression (p230).
 - Spasm of the sphincter of Oddi can cause upper quadrant pain (p230).
 - Fentanyl is 50 to 125 times as potent as morphine (p230).
@@ -14927,7 +14927,7 @@ These drugs dry the tap and take the foot off the brake of the heart. If the hea
 
 ### Remember
 
-- Actions: vagolytic, antisialagogue, sedation and amnesia (OMS Reference, p230).
+- Actions: vagolytic, antisialagogue, sedation and amnesia (OMS p230).
 - Atropine is the most effective at raising heart rate; glycopyrrolate the longer drying agent (p230).
 - Glycopyrrolate does not cross the blood brain barrier (p230).
 - Drying takes 20 to 30 minutes, so give 30 minutes before (p230).
@@ -15044,7 +15044,7 @@ If the stomach might spill, make sure there is less in it and that it is less so
 
 ### Remember
 
-- Aspiration prophylaxis is not routine; indicated in obesity, pregnancy, diabetes, alcoholism, steroids, ascites, hiatus hernia, reflux (OMS Reference, p231).
+- Aspiration prophylaxis is not routine; indicated in obesity, pregnancy, diabetes, alcoholism, steroids, ascites, hiatus hernia, reflux (OMS p231).
 - H2 blockers raise gastric pH but not volume or emptying (p231).
 - Metoclopramide speeds emptying and raises lower esophageal sphincter tone (p231).
 - A clear antacid raises pH above 2.5; particulate antacids can injure the lung if aspirated (p231).
@@ -15157,7 +15157,7 @@ You do not shake a full bottle with the lid off. An empty stomach is a safe bott
 
 ### Remember
 
-- Day surgery: atropine or glycopyrrolate 30 minutes before, diazepam 0.25 mg/kg the night before (OMS Reference, p232).
+- Day surgery: atropine or glycopyrrolate 30 minutes before, diazepam 0.25 mg/kg the night before (OMS p232).
 - Maxillofacial surgery: add pethidine 50 mg with promethazine 25 mg (p232).
 - Children: anticholinergic is mandatory, after oral or nasal sedation (p232).
 - Fasting: clear fluid 2 h, breast milk 4 h, other milk, formula and light meal 6 h, heavy meal 8 h (p232).
@@ -15269,7 +15269,7 @@ Regular medicines are the props under a shelf. Pull one out the night before sur
 
 ### Remember
 
-- Continue antihypertensives (except MAO inhibitors), angina drugs and anticonvulsants (OMS Reference, p232-233).
+- Continue antihypertensives (except MAO inhibitors), angina drugs and anticonvulsants (OMS p232-233).
 - Lithium stops 48 to 72 hours before; MAO inhibitors 2 to 3 weeks before (p233).
 - Levodopa is omitted 24 hours before and restarted early (p233).
 - Oral antidiabetics stop on the day; use insulin on a sliding scale (p233).
@@ -15370,7 +15370,7 @@ The colour of lips and nails is the anaesthetist's warning lamp. Lipstick, polis
 
 ### Remember
 
-- Stop estrogen pills at least 4 weeks before major elective surgery; continue for minor surgery (OMS Reference, p234).
+- Stop estrogen pills at least 4 weeks before major elective surgery; continue for minor surgery (OMS p234).
 - HRT and progesterone postponement pills need no change (p234).
 - Ideally stop smoking 4 to 6 weeks before surgery (p234).
 - Remove dentures, artificial eyes, contact lenses and artificial limbs; keep hearing aids (p234).
@@ -15477,7 +15477,7 @@ The machine is a careful barman mixing gases. The one mistake that must never ha
 
 ### Remember
 
-- Four groups: anesthetic and resuscitation, monitoring, oxygen delivery, IV infusion equipment (OMS Reference, p235).
+- Four groups: anesthetic and resuscitation, monitoring, oxygen delivery, IV infusion equipment (OMS p235).
 - The machine delivers a set mixture of gases and vapours with oxygen or air (p235).
 - Flow meters and vaporizers are gas or agent specific (p235).
 - The most dangerous hazard is delivery of a hypoxic gas mixture (p235-236).
@@ -15587,7 +15587,7 @@ The breathing circuit is a one-way street with a bag at the side that fills and 
 
 ### Remember
 
-- A breathing system carries the mixture to the patient and allows breathing to be watched and controlled (OMS Reference, p236).
+- A breathing system carries the mixture to the patient and allows breathing to be watched and controlled (OMS p236).
 - Essentials: reservoir bag of 1.5 to 2 L, 1 m corrugated tube, expiratory valve (p236).
 - Magill has single tubing, Bain is coaxial, the closed circuit has two tubes (p237).
 - Closed systems are economical, conserve heat and moisture and cause almost no pollution (p237).
@@ -15702,7 +15702,7 @@ The epiglottis is a flap over the door. The curved blade lifts it by pressing on
 
 ### Remember
 
-- Mask gives gases without any invasive apparatus; nasal masks are used for conservative dentistry in the dental chair (OMS Reference, p237).
+- Mask gives gases without any invasive apparatus; nasal masks are used for conservative dentistry in the dental chair (OMS p237).
 - Mask parts: connector, body, edge or seal; sizes 1 to 5 (p237).
 - Laryngoscope: handle with two 1.5 volt batteries and detachable blade (p237).
 - Curved MacIntosh blade is most popular; straight Magill blade suits neonates and small children (p238).
@@ -15805,7 +15805,7 @@ The tube is a private pipe from the machine to the lungs, and the cuff is the wa
 
 ### Remember
 
-- A tube with one straight end and a bevelled end that enters the trachea (OMS Reference, p239).
+- A tube with one straight end and a bevelled end that enters the trachea (OMS p239).
 - Used when a mask is not feasible, for long procedures, blood or secretions in the mouth, or muscle relaxants (p239).
 - Sizes 2 to 10.5 mm internal diameter (p239).
 - Plain or cuffed; PVC, red rubber or latex; oral or nasal (p241).
@@ -15922,7 +15922,7 @@ In sleep the tongue falls back like a curtain over a doorway. The airway is a st
 
 ### Remember
 
-- An airway lifts tongue and epiglottis off the posterior pharyngeal wall (OMS Reference, p241).
+- An airway lifts tongue and epiglottis off the posterior pharyngeal wall (OMS p241).
 - Oral airway parts: flange, bite portion, air or suction channel; sizes 1 to 4 (p241).
 - Depress reflexes before an oral airway, to avoid coughing or laryngospasm (p241).
 - Nasal airway: 7.0/7.5 adult male, 6.5/7.0 adult female (p241).
@@ -16040,7 +16040,7 @@ A laryngeal mask is a lid that sits over the opening and not a pipe pushed throu
 
 ### Remember
 
-- LMA sits midway between mask and endotracheal tube, sealing around the laryngeal inlet (OMS Reference, p242).
+- LMA sits midway between mask and endotracheal tube, sealing around the laryngeal inlet (OMS p242).
 - LMA needs no laryngoscopy but does not prevent aspiration (p243).
 - Magill forceps guides a nasal tube, packs the throat and retrieves lost teeth (p243).
 - A mouth prop between molars stops biting on the tube (p243).
@@ -16149,7 +16149,7 @@ Monitors are the dashboard. Capnography is the most honest light on it, because 
 
 ### Remember
 
-- Most anesthetics are vasodilators or myocardial depressants, so blood pressure is monitored (OMS Reference, p244).
+- Most anesthetics are vasodilators or myocardial depressants, so blood pressure is monitored (OMS p244).
 - Cardioscope shows rate, rhythm, arrhythmias and ST changes; 3 to 12 leads (p244).
 - Pulse oximeter: continuous saturation and heart rate from finger, toe or ear lobe (p245).
 - Capnometer records expired carbon dioxide and detects esophageal intubation and disconnection (p245).
@@ -16252,7 +16252,7 @@ Each mask is a different bucket under the tap. If the tap runs too slowly you br
 
 ### Remember
 
-- Anesthetic mixtures contain at least 30% oxygen (OMS Reference, p246).
+- Anesthetic mixtures contain at least 30% oxygen (OMS p246).
 - Oxygen cylinders are black with a white shoulder (p246).
 - Usual flow 3 to 4 L per minute (p246).
 - Poly mask at most 35%; reservoir bag up to 65%; with directional valves up to 90% (p247).
@@ -16358,7 +16358,7 @@ Fill the hose before you water the plants, and no air comes out first. A drip se
 
 ### Remember
 
-- Cannulas and scalp needles run from 25 G (small) to 16 G (large) (OMS Reference, p247).
+- Cannulas and scalp needles run from 25 G (small) to 16 G (large) (OMS p247).
 - A cannula prevents counter puncture better than a needle (p247).
 - A three way tap allows drugs with or instead of the infusion (p247-248).
 - Ordinary dropper 15 drops per mL; microdrip 50 as printed (p248).
@@ -16447,7 +16447,7 @@ It is the difference between reaching round a corner blind and sending a small c
 
 ### Remember
 
-- Fiberoptic bronchoscope or rhinoscope allows intubation with the patient conscious (OMS Reference, p249).
+- Fiberoptic bronchoscope or rhinoscope allows intubation with the patient conscious (OMS p249).
 - Video laryngoscopes use digital sensors (CMOS APS) to show the glottis (p249).
 - Glide Scope was the first commercial video laryngoscope (p249).
 - C-Mac carries a camera in a reusable MacIntosh blade (p249).
@@ -16579,7 +16579,7 @@ An anaesthetic is a flight: take-off, cruising and landing. For day patients you
 
 ### Remember
 
-- Three phases: induction, maintenance, recovery (OMS Reference, p250).
+- Three phases: induction, maintenance, recovery (OMS p250).
 - Induction is usually intravenous or inhalational; IV for older children and adults, inhalation for small children (p250).
 - Flowchart 14.1 divides agents into inhalational (gas, volatile liquids) and intravenous (p250).
 - IV gives faster onset and avoids the excitatory phase (p251).
@@ -16726,7 +16726,7 @@ MAC tells you how little of the drink is needed, so a low number is a strong dri
 
 ### Remember
 
-- Inhalational induction depends on inspired concentration, alveolar ventilation, blood gas partition coefficient and cardiac output (OMS Reference, p251).
+- Inhalational induction depends on inspired concentration, alveolar ventilation, blood gas partition coefficient and cardiac output (OMS p251).
 - Low blood solubility gives faster onset (p251).
 - MAC: alveolar concentration that abolishes reflex response to skin incision in 50% of patients (p251).
 - Table 14.1: MAC nitrous oxide 1.04, halothane 0.75, isoflurane 1.17, sevoflurane 1.8 (p252).
@@ -16847,7 +16847,7 @@ Going under is like wading into the sea. There is a rough strip of breaking wave
 
 ### Remember
 
-- Stages: I analgesia, II excitement, III surgical anesthesia in four planes, IV death (OMS Reference, p253).
+- Stages: I analgesia, II excitement, III surgical anesthesia in four planes, IV death (OMS p253).
 - Described with ether anesthesia (p253).
 - Stage II: dilated pupils, divergent eyes, irregular breathing, aspiration risk (p253).
 - Plane 3 is ideal for intubation and needs positive pressure respiration (p253).
@@ -16941,7 +16941,7 @@ Ether is the old steam engine: reliable and forgiving, but slow, smelly and able
 
 ### Remember
 
-- Prepared in 1540 by Valerius Cordus as sweet oil of vitriol (OMS Reference, p253).
+- Prepared in 1540 by Valerius Cordus as sweet oil of vitriol (OMS p253).
 - Boiling point 35 deg C, blood gas coefficient 15, MAC 3.04 (p253).
 - Inflammable in air, explosive with oxygen: no cautery (p253).
 - Stimulates sympathetic system and salivation; atropine is essential (p253).
@@ -17078,7 +17078,7 @@ Halothane is smooth but makes the heart jumpy, so adrenaline must stay weak. In 
 
 ### Remember
 
-- Halothane: 2-bromo-2-chloro-1,1,1-trifluoroethane, first synthesized 1951 (OMS Reference, p254).
+- Halothane: 2-bromo-2-chloro-1,1,1-trifluoroethane, first synthesized 1951 (OMS p254).
 - MAC 0.75%; induction 2 to 4%, maintenance 0.5 to 1.5% (p254).
 - Sensitizes the myocardium to catecholamines: arrhythmias (p255).
 - Halothane hepatitis after repeated exposure; avoid repeating within 3 months (p255).
@@ -17189,7 +17189,7 @@ Sevoflurane smells pleasant, so a child will breathe it in willingly. Isoflurane
 
 ### Remember
 
-- Isoflurane is an isomer of enflurane; induction 1.5 to 3%, maintenance 1 to 2% (OMS Reference, p255-256).
+- Isoflurane is an isomer of enflurane; induction 1.5 to 3%, maintenance 1 to 2% (OMS p255-256).
 - Isoflurane does not sensitize the myocardium; pungent, so used for maintenance (p256).
 - Sevoflurane is the agent of choice for inhalation induction (p256).
 - Sevoflurane releases fluoride ions; about 5% is metabolized (p256).
@@ -17304,7 +17304,7 @@ Nitrous oxide rushes out of the blood at the end like a crowd leaving a stadium,
 
 ### Remember
 
-- Laughing gas, the only inorganic anesthetic gas; prepared by Priestley 1772 (OMS Reference, p256).
+- Laughing gas, the only inorganic anesthetic gas; prepared by Priestley 1772 (OMS p256).
 - Made by heating ammonium nitrate to 240 deg C; stored at 51 atm (p256).
 - Potent analgesic, weak anesthetic; MAC 105% (p257).
 - Second gas effect speeds halogenated agents; diffusion hypoxia at the end needs oxygen (p257).
@@ -17397,7 +17397,7 @@ Nitrous oxide is a perfume you do not want the staff to wear. A snug mask, a qui
 
 ### Remember
 
-- Fresh air inlets at the ceiling, return vents at floor level, more than 10 air changes an hour (OMS Reference, p257).
+- Fresh air inlets at the ceiling, return vents at floor level, more than 10 air changes an hour (OMS p257).
 - Scavenging, daily equipment check, 100% oxygen flush after use (p257).
 - Entonox or Nitronox: 50:50 premixed gas through a demand valve (p257).
 - Four zones: moderate analgesia, dissociative analgesia, analgesic anesthesia, light anesthesia (p258).
@@ -17513,7 +17513,7 @@ These drugs are a light switch: off in seconds. Before you press it, be sure you
 
 ### Remember
 
-- IV induction is smooth and rapid with no theatre pollution; infusion gives TIVA (OMS Reference, p258).
+- IV induction is smooth and rapid with no theatre pollution; infusion gives TIVA (OMS p258).
 - Doses: thiopentone 3 to 5, ketamine 1 to 2, propofol 1 to 2.5, etomidate 0.2 to 0.5 mg/kg (p258).
 - Ketamine raises BP, heart rate and intracranial pressure (p258).
 - Thiopentone is contraindicated in porphyria; propofol in egg allergy (p258).
@@ -17622,7 +17622,7 @@ A muscle relaxant cuts the strings of the puppet but does not put it to sleep. S
 
 ### Remember
 
-- Relaxants aid intubation and surgery; they give paralysis only, not anesthesia (OMS Reference, p258).
+- Relaxants aid intubation and surgery; they give paralysis only, not anesthesia (OMS p258).
 - Harold Griffith first used refined curare in 1942 (p258).
 - Suxamethonium: depolarizing, 1.5 to 2 mg/kg, 5 to 10 minutes, no reversal agent (p259).
 - Nondepolarizers are competitive antagonists reversed by anticholinesterases (p259-260).
@@ -17740,7 +17740,7 @@ A fasting patient is a plant that has missed its watering. The rule tells you ho
 
 ### Remember
 
-- Balanced anesthesia involves monitoring and positioning: supine, lateral, prone, sitting (OMS Reference, p259).
+- Balanced anesthesia involves monitoring and positioning: supine, lateral, prone, sitting (OMS p259).
 - Deficit replacement 4, 2 and 1 mL/kg/h by weight bands (p259).
 - Table 14.6 gives initial sedation and analgesia doses (p260).
 - Emergence: agents off, relaxant reversed, breathing, waking, stable (p260).
@@ -17841,7 +17841,7 @@ Sedation is a slope and not a staircase. You may mean to stop halfway and slide 
 
 ### Remember
 
-- Sedation serves uncooperative children, phobic adults, medically compromised and gagging patients (OMS Reference, p261).
+- Sedation serves uncooperative children, phobic adults, medically compromised and gagging patients (OMS p261).
 - Only ASA I and II patients should be considered for sedation, as for GA (p261).
 - Levels: conscious, minimal, moderate, deep sedation, then general anesthesia (p261).
 - Moderate sedation: purposeful response to verbal command, airway unaided (p261).
@@ -17952,7 +17952,7 @@ Midazolam makes the patient not mind, and often not remember. It does not stop t
 
 ### Remember
 
-- Jorgensen's regime used dilute pentobarbitone, pethidine and hyoscine (OMS Reference, p261).
+- Jorgensen's regime used dilute pentobarbitone, pethidine and hyoscine (OMS p261).
 - Midazolam replaced diazepam: more potent and short acting (p262).
 - Endpoint: delayed response and slurred speech, verbal contact kept; usually 0.03 to 0.05 mg/kg for about 45 minutes (p262).
 - Oxygen by nasal cannula 1 to 2 L per minute with pulse oximetry (p262).
@@ -18060,7 +18060,7 @@ Propofol is a quick, clean sleep that ends soon after you stop. Ketamine kills p
 
 ### Remember
 
-- Propofol infusion is titratable with rapid recovery whatever its length (OMS Reference, p262).
+- Propofol infusion is titratable with rapid recovery whatever its length (OMS p262).
 - Propofol is antiemetic at low dose; orientation in 5 to 10 minutes (p262).
 - Ketamine gives dissociative anesthesia with intense analgesia and keeps the airway open (p262-263).
 - Avoid ketamine in hypertension and ischemic heart disease; it raises intracranial and intraocular pressure (p263).
@@ -18151,7 +18151,7 @@ With this mixture the patient is like someone looking at the rain through a wind
 
 ### Remember
 
-- Fentanyl acts for 30 to 45 minutes and suits outpatients (OMS Reference, p263).
+- Fentanyl acts for 30 to 45 minutes and suits outpatients (OMS p263).
 - Sedative dose 1 to 2 micrograms/kg IV with another hypnotic (p263).
 - Neurolept analgesia: droperidol with fentanyl (Innovar) (p263).
 - Neurolept analgesia is too long acting for dental outpatients and is discouraged (p263).
@@ -18270,7 +18270,7 @@ Relative analgesia is turning a dimmer, a little at a time, with the patient tel
 
 ### Remember
 
-- Langa popularized the term relative analgesia in 1966 (OMS Reference, p264).
+- Langa popularized the term relative analgesia in 1966 (OMS p264).
 - Three elements: low to moderate nitrous oxide (0 to 70%), reassuring suggestion, fail safe equipment (p264).
 - Pain control should come from local anesthesia; nitrous oxide only supplements it (p264).
 - Contraindicated in nasal obstruction, URTI, serious psychiatric disorder, COPD, first trimester (p264).
@@ -18363,7 +18363,7 @@ You add gas the way you add salt: a pinch, then taste. Tingling fingers and ring
 
 ### Remember
 
-- Begin and end with 100% oxygen (OMS Reference, p264).
+- Begin and end with 100% oxygen (OMS p264).
 - Start oxygen 5 L per minute with a fitting nasal mask (p265).
 - Start nitrous oxide at 10% and raise slowly to sensory changes, then reduce slightly (p265).
 - 35 to 40% or less usually gives euphoria and tranquillity with local anesthesia (p265).
@@ -18464,7 +18464,7 @@ Every patient has a weak plank in the floor. For one it is the heart, for anothe
 
 ### Remember
 
-- Cardiac patients do well with inhalational sedation and its oxygen rich mixture (OMS Reference, p265).
+- Cardiac patients do well with inhalational sedation and its oxygen rich mixture (OMS p265).
 - Asthma: halothane or sevoflurane, propofol or ketamine; avoid isoflurane and thiopentone (p265).
 - Epilepsy: midazolam with thiopentone or propofol; nitrous oxide is safe if hypoxia is avoided (p265).
 - Liver disease: nitrous oxide is safe, avoid halothane, titrate IV drugs (p265).
@@ -18569,7 +18569,7 @@ A score sheet is better than a feeling. You would not let someone drive home bec
 
 ### Remember
 
-- Oversedation shows as deep sedation or agitation, obstruction, sluggish or incoherent behaviour (OMS Reference, p265-266).
+- Oversedation shows as deep sedation or agitation, obstruction, sluggish or incoherent behaviour (OMS p265-266).
 - Modified Aldrete: activity, respiration, circulation, consciousness, oxygen saturation (p266).
 - PADSS: vitals, ambulation, nausea and vomiting, pain, surgical bleeding (p266).
 - Each item scores 0 to 2; a total of 9 or more allows discharge (p266).
@@ -18657,7 +18657,7 @@ Someone who fainted at the sight of the needle will often say they are allergic 
 
 ### Remember
 
-- Local anesthesia is safer than GA; GA only for very strong indications (OMS Reference, p267).
+- Local anesthesia is safer than GA; GA only for very strong indications (OMS p267).
 - Estimated mortality: dental anesthesia 1 in 260,000 against 1 in 10,000 for GA (p267).
 - The dental surgeon must never be operator and anesthetist at once (p267).
 - Indications: young children, uncooperative or very apprehensive patients, acute infection, LA allergy, failed LA or sedation (p267-268).
@@ -18780,7 +18780,7 @@ Alarms are smoke detectors. A detector that keeps beeping is annoying, but the a
 
 ### Remember
 
-- Monitor SpO2, ECG, noninvasive BP, and capnography if intubated; defibrillator always available (OMS Reference, p268).
+- Monitor SpO2, ECG, noninvasive BP, and capnography if intubated; defibrillator always available (OMS p268).
 - Keep two working laryngoscopes, full tube range and emergency drugs ready (p268).
 - Day stay: ASA I or II, surgery under 1 hour, low complication risk, responsible escort (p268).
 - Fasting: at least 6 hours even for light meals; clear sips up to 2 hours (p268).
@@ -18869,7 +18869,7 @@ The mouth pack is a cloth over the drain in a sink: it catches what falls. Push 
 
 ### Remember
 
-- The chair must go horizontal or head low at once, with a manual release (OMS Reference, p269).
+- The chair must go horizontal or head low at once, with a manual release (OMS p269).
 - Bourne (1957) warned of unrecognized fainting in the upright patient (p269).
 - Supine position risks airway obstruction, soiling and regurgitation (p269).
 - Semisupine is commonly adopted: head slightly extended, mandible horizontal (p269).
@@ -18962,7 +18962,7 @@ The jaw is the handle of the airway. Keep hold of the handle, forward and up, an
 
 ### Remember
 
-- Most patients are 3 to 8 years old; the airway is shared (OMS Reference, p269).
+- Most patients are 3 to 8 years old; the airway is shared (OMS p269).
 - Sevoflurane has largely replaced halothane: up to 8%, maintenance about 2% (p270).
 - IV induction: propofol 2 to 3 mg/kg preferred; thiopentone 3 to 5 mg/kg (p270).
 - Maintenance: at least 30% oxygen, nitrous oxide and a volatile agent by nasal mask (p270).
@@ -19069,7 +19069,7 @@ The throat pack is the towel left in the washing machine. It is easy to forget a
 
 ### Remember
 
-- Intubate the mentally challenged, surgery beyond 15 to 20 minutes, obstructed nose or difficult airway (OMS Reference, p270).
+- Intubate the mentally challenged, surgery beyond 15 to 20 minutes, obstructed nose or difficult airway (OMS p270).
 - Nasotracheal tube preferred; avoid it with known adenoids (p270).
 - Avoid suxamethonium in ambulant patients because of muscle pain (p270).
 - Recover in the lateral position, at least 2 hours before discharge (p271).
@@ -19171,7 +19171,7 @@ In laryngospasm the vocal cords slam like a door in the wind. Stop whatever is b
 
 ### Remember
 
-- Hypoxia can occur even with 30% oxygen unless the airway is perfect (OMS Reference, p271).
+- Hypoxia can occur even with 30% oxygen unless the airway is perfect (OMS p271).
 - Laryngospasm: stop surgery, suction, 100% oxygen, deepen, ventilate; suxamethonium 0.5 mg/kg if persistent (p271).
 - Mouth breathing dilutes the gases: seal with the pack (p271).
 - Teeth, crowns and fillings have been inhaled: protect the airway (p271).
@@ -19272,7 +19272,7 @@ Pulling hard on a tooth can tug at the heart's wiring through a reflex. Let go, 
 
 ### Remember
 
-- Fainting: parasympathetic bradycardia and vasodilatation; head low or legs raised (OMS Reference, p272).
+- Fainting: parasympathetic bradycardia and vasodilatation; head low or legs raised (OMS p272).
 - Unrecognized fainting in the chair can cause brain damage or death (p272).
 - Halothane gives dysrhythmia in 30%; enflurane and isoflurane about 10% (p272).
 - LA without adrenaline infiltrated after induction prevents cardiac disturbances (p272).
@@ -19374,7 +19374,7 @@ In oral surgery the surgeon and the anaesthetist share one narrow road. The cuff
 
 ### Remember
 
-- Tracheal intubation is placement of a specially fabricated tube into the trachea (OMS Reference, p273).
+- Tracheal intubation is placement of a specially fabricated tube into the trachea (OMS p273).
 - It gives the most reliable oxygenation and ventilation and the greatest protection against regurgitation and aspiration (p273).
 - Indications: multiple extractions or minor procedures, mentally challenged or very uncooperative, all extensive maxillofacial surgery, children (p273).
 - Reasons it is mandatory: shared airway, blood and foreign bodies, gastric aspiration, long surgery (p273).
@@ -19467,7 +19467,7 @@ Firemen check the hose before they reach the fire. Suction, light, tube and oxyg
 
 ### Remember
 
-- Assess cardiac and respiratory status, past difficult intubation and aspiration risk (OMS Reference, p273).
+- Assess cardiac and respiratory status, past difficult intubation and aspiration risk (OMS p273).
 - Laryngoscope blades for a right-handed person are straight or curved, in four sizes (p273-274).
 - Endotracheal tubes are numbered 0 to 11, neonate to adult; plain or cuffed (p274).
 - Working suction is a must before laryngoscopy (p274).
@@ -19581,7 +19581,7 @@ The windpipe splits in two like a pair of trousers. Push too far and you are in 
 
 ### Remember
 
-- Two routes of access: after induction of GA (oral or nasal) or awake (blind oral, blind nasal, retrograde, fiberoptic) (OMS Reference, p274).
+- Two routes of access: after induction of GA (oral or nasal) or awake (blind oral, blind nasal, retrograde, fiberoptic) (OMS p274).
 - Preoxygenate about 3 minutes; sedative hypnotic, opioid, induction agent, then muscle relaxant (p274).
 - Position: cervical spine flexion 35 degrees, atlanto-occipital extension 15 degrees (p274).
 - Depth at incisors: about 23 cm in males, 21 cm in females, tip 4 cm above carina; whole attempt within 30 seconds (p275).
@@ -19683,7 +19683,7 @@ If both the front door and the window are needed for the work, the pipe is broug
 
 ### Remember
 
-- A tube is passed through a surgically created opening in the submental region (OMS Reference, p275).
+- A tube is passed through a surgically created opening in the submental region (OMS p275).
 - Used in craniomaxillofacial trauma: frees the occlusion and nasal pyramid for simultaneous fracture treatment (p275).
 - 1.5 to 2 cm incision parallel and medial to the inferior border, lateral to anterior digastric; right side preferred (p276).
 - Pilot balloon is pulled through first, then the tube (p276).
@@ -19767,7 +19767,7 @@ There is a small gap behind the last molar, like the space beside a door when it
 
 ### Remember
 
-- Avoids the invasiveness and complications of submental intubation in selected cases (OMS Reference, p277).
+- Avoids the invasiveness and complications of submental intubation in selected cases (OMS p277).
 - For when nasotracheal intubation is contraindicated and teeth must be occluded for temporary intermaxillary fixation (p277).
 - Flexometallic tube lies behind the last erupted teeth (p277).
 - Fixed to first or second molar in figure of eight fashion (p277).
@@ -19870,7 +19870,7 @@ Do not take down the old bridge until the new one carries traffic. If the airway
 
 ### Remember
 
-- Indicated when mouth opening is restricted or the larynx cannot be visualised (OMS Reference, p277).
+- Indicated when mouth opening is restricted or the larynx cannot be visualised (OMS p277).
 - Examples: TMJ ankylosis, large oral cysts or tumors, marked mandibular hypoplasia, post burn or trauma deformity (p277).
 - Sedation: benzodiazepines, fentanyl or propofol infusion, never deep; keep spontaneous breathing (p277).
 - Antisialagogue: atropine or glycopyrrolate (p277).
@@ -19942,7 +19942,7 @@ Where the **cricothyroid membrane** is accessible, the retrograde method in the 
 
 ### Retrograde Nasal Intubation: Steps in Figures
 
-(OMS Reference p279-280, Figs 17.6A-R)
+(OMS p279-280, Figs 17.6A-R)
 
 1. Inspect patency of the nostril (A).
 2. Pack the nostril with roller gauze soaked in **LA with adrenaline** (B).
@@ -19990,7 +19990,7 @@ Going in blind is threading a needle in the dark by listening. The retrograde wa
 
 ### Remember
 
-- Blind nasal intubation is guided by breath sounds, ideally with spontaneous breathing (OMS Reference, p278).
+- Blind nasal intubation is guided by breath sounds, ideally with spontaneous breathing (OMS p278).
 - Its problems: nasal bleeding and a false passage in the posterior pharyngeal wall (p278).
 - Retrograde (rail-road) intubation needs access to the cricothyroid membrane (p278).
 - Fiberoptic intubation is the new gold standard awake technique; only one with the tube inserted under vision (p278).
@@ -20055,7 +20055,7 @@ A retrograde sketch: needle in cricothyroid membrane, catheter upward out of the
 
 ### Table 17.1: Laryngoscopy and Intubation
 
-(OMS Reference p281, Table 17.1)
+(OMS p281, Table 17.1)
 
 | Grade as headed in the table | Complications |
 |---|---|
@@ -20093,7 +20093,7 @@ A scratched lip or a chipped tooth is a dent in the car. A tube in the food pipe
 
 ### Remember
 
-- Direct trauma: lips, tongue, teeth, pharynx, submucosal bleeding and vocal cords; turbinates and epistaxis with nasal tubes (OMS Reference, p280).
+- Direct trauma: lips, tongue, teeth, pharynx, submucosal bleeding and vocal cords; turbinates and epistaxis with nasal tubes (OMS p280).
 - Dental complications are quoted as 1 in 1000 (p281).
 - Unrecognised esophageal intubation causes death from cerebral and cardiac anoxia (p281).
 - Table 17.1 grades complications from minor to life threatening and permanent (p281).
@@ -20201,7 +20201,7 @@ Tell this like the story of a journey: what can go wrong getting in, what while 
 
 ### Remember
 
-- Malposition: esophageal, endobronchial, cuff displaced or in larynx, unintended extubation (OMS Reference, p278).
+- Malposition: esophageal, endobronchial, cuff displaced or in larynx, unintended extubation (OMS p278).
 - During intubation: obstruction by biting, kinking or blockage; tracheal or bronchial rupture; tube fire in laser surgery (p282).
 - Early recovery (0 to 24 hours): laryngospasm, negative pressure edema, sore throat, edema, hoarseness, cord paralysis (p279).
 - Intermediate (24 to 72 hours): infection (p279).
@@ -20370,7 +20370,7 @@ See the structured comparison table below. In short: the closed method uses forc
 | Other names | Traditional, conventional | Complex/complicated extraction |
 | Bone removal | None; socket expanded by wedging | Yes |
 | Not suitable for | Root deformities, hypercementosis, grossly decayed crown/root, brittle or endodontically treated tooth/root | Used for these situations |
-| Source | OMS Reference (p287) | OMS Reference (p287) |
+| Source | OMS p287 | OMS p287 |
 
 ### Absolute versus Relative Contraindications
 
@@ -20379,7 +20379,7 @@ See the structured comparison table below. In short: the closed method uses forc
 | Meaning | Systemic or local condition can be modified or improved with medication and physician protocols | If ignored, a simple extraction may become fatal or life-threatening |
 | Examples | Uncontrolled diabetes or hypertension, anemia, leukemia, hemophilia, anticoagulants, asthma, epilepsy, ANUG, acute abscess, pericoronitis | Irradiated area within 6 months to 1 year, MI within 6 months, central hemangioma/AV malformation/aneurysm, 1st and last trimester, malignant tumor site |
 | In high-risk patients | May be treated as absolute until controlled | Remain absolute |
-| Source | OMS Reference (p288-289) | OMS Reference (p289) |
+| Source | OMS p288-289 | OMS p289 |
 
 ### In simple words
 
@@ -20387,7 +20387,7 @@ A tooth sits in bone like a fence post in soil. Before pulling a post you ask tw
 
 ### Remember
 
-- Howe's ideal extraction: the painless removal of the whole tooth/root with minimum trauma to the investing tissues (hard and soft), so that the wound heals uneventfully (OMS Reference, p287).
+- Howe's ideal extraction: the painless removal of the whole tooth/root with minimum trauma to the investing tissues (hard and soft), so that the wound heals uneventfully (OMS p287).
 - Three techniques: intra-alveolar (closed/simple), transalveolar (open/complex, flap with bone removal and sectioning) and Stobie technique (multiple mandibular anterior teeth with an elevator) (p287).
 - Indications by frequency: severe caries 49% of cases, severe periodontal disease 41% of cases (p287).
 - Third trimester: supine hypotension syndrome; the left lateral position allows venous return (p288).
@@ -20607,7 +20607,7 @@ Three work principles apply to elevators (and forceps) (OMS Reference p293-295).
 | Beak position vs CEJ | Above the CEJ | Below the CEJ |
 | Molar forceps | Non-identical beaks, one rounded and one pointed; right/left pairs | Identical broad stout open beaks with pointed tips; same forceps for both sides |
 | Cowhorn | Non-identical beaks; single tip and bifid tip; for intact trifurcation | Identical short pointed beaks into the bifurcation; for carious molars |
-| Source | OMS Reference (p289-291) | OMS Reference (p289-292) |
+| Source | OMS p289-291 | OMS p289-292 |
 
 ### Cryer's, Winter's and Winter Cryer's Elevators
 
@@ -20616,7 +20616,7 @@ Three work principles apply to elevators (and forceps) (OMS Reference p293-295).
 | Type | Straight, triangular blade | Crossbar | Crossbar with triangular blade |
 | Principle | Lever and wedge | Wheel and axle | Wheel and axle and wedge |
 | Use | Mandibular molar root stump when one root is removed or bifurcation intact | Luxate mandibular molars | Like Cryer's |
-| Source | OMS Reference (p293) | OMS Reference (p293) | OMS Reference (p293) |
+| Source | OMS p293 | OMS p293 | OMS p293 |
 
 ### Lever, Wedge and Wheel and Axle
 
@@ -20632,7 +20632,7 @@ You open a paint tin by levering with a screwdriver, split wood with a wedge and
 
 ### Remember
 
-- Forceps: two handles, a hinge joint and two beaks; American pattern hinge horizontal with the handles, English pattern hinge vertical (OMS Reference, p289).
+- Forceps: two handles, a hinge joint and two beaks; American pattern hinge horizontal with the handles, English pattern hinge vertical (OMS p289).
 - Maxillary forceps: handles and beaks at 180 degrees (straight line); mandibular forceps: handles and beaks at right angle (p290-291).
 - Maxillary molar forceps have one rounded and one pointed beak; if the pointed beak is to the left of the operator it is a right-sided forceps (p290-291).
 - Elevator = handle, shank, blade; it has no joint, needs a fulcrum and is wedged between interdental bone and tooth (p292).
@@ -20846,7 +20846,7 @@ Positioning of the patient; administration of local anesthesia; separation of so
 | Patient's head | Turned toward the operator (quadrant); straight for anteriors | Turned toward the operator (quadrant); straight for anteriors |
 | Operator | Front and right | Front and right; behind at 11 o'clock for right molars; 8 o'clock for anteriors |
 | Major force | Buccal (thinnest bone) | Buccal, except lower molars (buccolingual) |
-| Source | OMS Reference (p297-298, p300) | OMS Reference (p297-298, p300) |
+| Source | OMS p297-298, p300 | OMS p297-298, p300 |
 
 ### In simple words
 
@@ -20854,7 +20854,7 @@ A post comes out when you rock it until the hole is wider, not when you jerk it.
 
 ### Remember
 
-- Chair for maxillary teeth: tilted back, maxillary occlusal plane 45-60 degrees to the floor; for mandibular teeth: chair straight, occlusal plane parallel to the floor or 10 degrees (OMS Reference, p297).
+- Chair for maxillary teeth: tilted back, maxillary occlusal plane 45-60 degrees to the floor; for mandibular teeth: chair straight, occlusal plane parallel to the floor or 10 degrees (OMS p297).
 - Chair height: maxillary occlusal level 8 cm (3 inches) below the operator's shoulder; mandibular 16 cm (6 inches) below the elbow (p297).
 - Operator stands in front and right for all teeth except the right mandibular molars (behind, 11 o'clock); mandibular anteriors can be done from the 8 o'clock position (p297).
 - Six steps: sever soft-tissue attachment, luxate with elevator (optional), adapt forceps, major movements (apical, buccal/labial, lingual/palatal, rotation), removal by traction, compression of the socket (p299-300).
@@ -21058,7 +21058,7 @@ Usually late pregnancy (10% in American literature); patient complains of faints
 - Avoid **hot food and alcohol** for at least **24 hours.**
 - **Liquid/semisolid/soft diet.**
 
-### Points to remember (chapter summary, OMS Reference p301)
+### Points to remember (chapter summary, OMS p301)
 Techniques of dental extractions; indications and contraindications; armamentarium used for exodontia; mechanical work principles for the use of forceps and elevators; procedure for dental extraction; complications.
 
 ### Primary, Reactionary and Secondary Hemorrhage
@@ -21068,7 +21068,7 @@ Techniques of dental extractions; indications and contraindications; armamentari
 | Primary | At the time of surgery | Bleeding vessel, granulation tissue, crush injury, systemic bleeding disorders |
 | Reactionary | Within a few hours | Vasoconstriction of damaged vessels has ceased (also after vasoconstrictor-containing LA) |
 | Secondary | Up to 14 days postoperatively | Infection |
-| Source | OMS Reference (p1120) | OMS Reference (p1120) |
+| Source | OMS p1120 | OMS p1120 |
 
 ### Oroantral Communication: Small versus Large
 
@@ -21077,7 +21077,7 @@ Techniques of dental extractions; indications and contraindications; armamentari
 | Management | Blood clot organizes and is retained; no surgical closure | Hemostatic agent in socket and suture; if it fails, three-sided buccal mucoperiosteal flap advanced over the socket |
 | Sinus regimen | Nasal drops and decongestants, antibiotics | No nose blowing 10-14 days; broad-spectrum antibiotics 7 days; nasal drops and decongestants |
 | Established fistula | n/a | Refer to an oral and maxillofacial surgeon |
-| Source | OMS Reference (p1116, p1120) | OMS Reference (p1116, p1120) |
+| Source | OMS p1116, p1120 | OMS p1116, p1120 |
 
 ### In simple words
 
@@ -21085,13 +21085,13 @@ Most trouble comes from pulling a stuck drawer too hard: the handle breaks, the 
 
 ### Remember
 
-- Complications: intraoperative (immediate), postoperative (delayed), late and systemic (OMS Reference, p300-301).
+- Complications: intraoperative (immediate), postoperative (delayed), late and systemic (OMS p300-301).
 - Hemorrhage types: primary (at surgery), reactionary (within a few hours, when vasoconstriction ceases), secondary (up to 14 days, due to infection) (Appendix 1, p1120).
 - Dry socket (fibrinolytic alveolitis): acute pain, socket walls denuded of clot; trauma plus infection liberate tissue activators converting plasminogen to plasmin; metronidazole prophylaxis for 3-4 days (p1123).
 - Oroantral communication: defect under 2 mm organizes with clot; over 2 mm needs hemostatic agent and suture, then flap; sinus regimen: no nose blowing for 10-14 days, antibiotics 7 days (p1115-1116, p1120).
 - Root fragments under the apical third or 5 mm with vital pulp in a healthy patient can be left; over 5 mm with necrotic pulp or periapical radiolucency should be removed (p1114).
 - Post-extraction: pressure pack 30 minutes, no spitting/gargling/smoking, avoid hot food/alcohol 24 hours, soft diet (p301).
-- Appendix 1 gives management of every complication (OMS Reference, p1111-1126).
+- Appendix 1 gives management of every complication (OMS p1111-1126).
 
 ### Draw this
 
@@ -21244,10 +21244,10 @@ Comfortable patient; adequate oral opening; adequate flap design to expose the f
 
 | Element | Requirement | Source |
 | --- | --- | --- |
-| Patient | Comfort, assurance, informed consent, minimum draping, antiseptic rinse | OMS Reference (p306) |
-| Equipment | Sterilized kit, light, suction | OMS Reference (p306) |
-| Assistant | Four-handed, anticipates needs | OMS Reference (p306) |
-| Surgeon | Eye glasses, mask, cap, gloves (universal precautions) | OMS Reference (p306) |
+| Patient | Comfort, assurance, informed consent, minimum draping, antiseptic rinse | OMS p306 |
+| Equipment | Sterilized kit, light, suction | OMS p306 |
+| Assistant | Four-handed, anticipates needs | OMS p306 |
+| Surgeon | Eye glasses, mask, cap, gloves (universal precautions) | OMS p306 |
 
 ### In simple words
 
@@ -21255,7 +21255,7 @@ Minor surgery is still surgery, as a short flight is still a flight. The same ch
 
 ### Remember
 
-- First dictum of medicine and surgery: Primum Non Nocere, first do no harm (OMS Reference, p302).
+- First dictum of medicine and surgery: Primum Non Nocere, first do no harm (OMS p302).
 - Minor oral surgery: procedures a dentist can comfortably complete in not more than 30 minutes (p302).
 - Thirteen principles of oral surgery, from developing a surgical diagnosis to follow-up (p302).
 - Three basic principles of transalveolar surgery: adequate access, unimpeded path of removal, controlled force (p305-306).
@@ -21418,7 +21418,7 @@ The maxillary sequence is done first, then the mandibular sequence as listed in 
 
 ### Postage Stamp Technique for Transalveolar Extraction
 
-(OMS Reference p305, Figs 19.2A to J)
+(OMS p305, Figs 19.2A to J)
 
 **Advantages:**
 1. Helps **controlled removal of bone**, preventing uncontrolled fracture of the alveolar process.
@@ -21445,7 +21445,7 @@ The maxillary sequence is done first, then the mandibular sequence as listed in 
 | Access | Through the socket with forceps/elevators | Flap reflected, bone removed |
 | Used for | Routine teeth | Resistant teeth, retained or fractured roots, hypercementosis/ankylosis, impacted teeth, brittle root-filled teeth |
 | Planning | Routine | Radiographic planning; planned surgical extraction is less traumatic |
-| Source | OMS Reference (p287) | OMS Reference (p303-304) |
+| Source | OMS p287 | OMS p303-304 |
 
 ### In simple words
 
@@ -21453,7 +21453,7 @@ If a stone will not come out of a wall, you do not swing harder at the stone. Yo
 
 ### Remember
 
-- Transalveolar extraction recovers roots fractured during closed extraction: remove some investing bone if required, then use forceps or elevators (OMS Reference, p303).
+- Transalveolar extraction recovers roots fractured during closed extraction: remove some investing bone if required, then use forceps or elevators (OMS p303).
 - Indications include resistant teeth, retained roots, failed previous extraction, brittle root-filled teeth, hypercementosis/ankylosis, geminated/dilacerated teeth, complicated root patterns, bone sclerosis, teeth with pathology, impacted/embedded teeth (p303).
 - Broken root: reposition the patient, visualize, irrigate forcibly, suction, probe with an explorer, endo file or Apexo elevator; a very small root tip may be left if the patient is informed (p304).
 - Postage stamp technique: bur holes joined to make a window, giving controlled bone removal and controlled sectioning (p305).
@@ -21539,7 +21539,7 @@ Draw the postage stamp technique: flap, row of bur holes, joined window, exposed
 > **Flap dehiscence:** "This is seen in the immediate postoperative phase after suturing is done. This means separation of the flap margins or gaping of a wound." (OMS Reference p308)
 
 ### Dead space (see topic 4)
-Defined in `OMS Reference` (p309) under Dead Space Elimination.
+Defined in OMS p309 under Dead Space Elimination.
 
 ### Planning of an Incision
 
@@ -21615,7 +21615,7 @@ A. Full thickness mucoperiosteal flap (partial thickness also described); B. Env
 | Two-sided triangular | Envelope plus one vertical releasing incision | Better access | Vertical incision interproximal at an obtuse angle, never on the facial aspect |
 | Three-sided rhomboid | Envelope plus two vertical incisions in opposite directions | Improved visibility and access | Base wider than apex |
 | Semilunar | Curved incision at least 5 mm from the free gingival margin | Periapical/endodontic surgery | Spares papilla; often lies on the bony defect |
-| Source | OMS Reference (p308-309) | OMS Reference (p308-309) | OMS Reference (p308-309) |
+| Source | OMS p308-309 | OMS p308-309 | OMS p308-309 |
 
 ### Complications of Flap Surgery
 
@@ -21631,7 +21631,7 @@ A flap is a tongue of cloth still sewn to the coat. Keep the sewn end wider so t
 
 ### Remember
 
-- Incision defined as a cut or wound deliberately made by an operator in skin or mucosa using a sharp instrument so the underlying structures can be exposed (OMS Reference, p306).
+- Incision defined as a cut or wound deliberately made by an operator in skin or mucosa using a sharp instrument so the underlying structures can be exposed (OMS p306).
 - Extraoral incisions follow Langer's lines; intraoral incisions are planned to prevent scar contraction or fibrosis (p306).
 - Intraoral pen grasp; extraoral table knife grasp; firm continuous stroke; no sharp angles (p306-307).
 - Avoid incisions over the canine prominence, vertical incisions in the mental nerve region, palatal incisions near the greater palatine vessels, incisive papilla, over bony lesions, freni and lingual vertical incisions in the mandible (p307).
@@ -21777,7 +21777,7 @@ Area devoid of tissue after closure, created by removal of tissue in the depths 
 ### Suturing (OMS Reference p310)
 Described in detail in Chapter 5 on Suturing Materials and Techniques.
 
-### Points to remember (chapter summary, OMS Reference p310)
+### Points to remember (chapter summary, OMS p310)
 Basic purpose of surgery; principles of oral surgery; indications for transalveolar extraction; various intraoral incisions and flap designing.
 
 ### Methods of Hemostasis in Minor Oral Surgery
@@ -21789,7 +21789,7 @@ Basic purpose of surgery; principles of oral surgery; indications for transalveo
 | Suture ligation | Severed large vessel | Hemostat grasp; nonabsorbable linen |
 | Compression dressing | Large-area oozing | Cotton pad or ribbon gauze with tie-over sutures for 2-3 days |
 | Vasoconstrictors and agents | Local control | Epinephrine, thrombin, collagen, Gelfoam, oxidized cellulose |
-| Source | OMS Reference (p309) | OMS Reference (p309) |
+| Source | OMS p309 | OMS p309 |
 
 ### In simple words
 
@@ -21953,7 +21953,7 @@ The causes are not clearly understood and appear **multifactorial.** Currently *
 | Encasement | Completely encased in the jaw bone | Not completely encased |
 | Oral communication | None | Has communication with the oral cavity |
 | Pericoronitis risk | Low | At risk (operculum, food entrapment) |
-| Source | OMS Reference (p311) | OMS Reference (p311, p316) |
+| Source | OMS p311 | OMS p311, p316 |
 
 ### Theories of Third Molar Impaction
 
@@ -21962,7 +21962,7 @@ The causes are not clearly understood and appear **multifactorial.** Currently *
 | Orthodontic | Durbeck | Growth interference gives a small jaw and decreased space |
 | Phylogenic / Disuse | Nodine 1943 | Jaws smaller than ape-like ancestors; soft processed food gives less stimulation |
 | Mendelian | n/a | Small jaw from one parent, large teeth from the other |
-| Source | OMS Reference (p313) | OMS Reference (p313) |
+| Source | OMS p313 | OMS p313 |
 
 ### In simple words
 
@@ -21970,7 +21970,7 @@ An impacted tooth is a passenger who arrived when all the seats were taken. The 
 
 ### Remember
 
-- Impaction comes from the Latin impactus (wedged); the third molar is the most frequently impacted tooth, 16.7% to 68.6% (Queck et al. 2003) (OMS Reference, p311).
+- Impaction comes from the Latin impactus (wedged); the third molar is the most frequently impacted tooth, 16.7% to 68.6% (Queck et al. 2003) (OMS p311).
 - WHO: an impacted tooth is unable to fully erupt in its normal functional occlusion/location by its expected age of eruption, because it is blocked by overlying soft tissue or bone or another tooth (p311).
 - Durbeck (1943), Archer (1975): cessation of eruption by a physical barrier or ectopic position; failed to erupt completely with eruption potential lost (p311).
 - Insufficient space distal to the second molar is currently the most significant reason; theories: Durbeck orthodontic, Phylogenic (Nodine 1943), Disuse, Mendelian (p313).
@@ -22109,7 +22109,7 @@ Fifth, sixth and seventh molars are also mentioned in the literature but are rar
 
 ### Frequency of Other Impacted Teeth (Table 20.1)
 
-(`OMS Reference` (p313), order of frequency)
+(OMS p313, order of frequency)
 
 | Tooth | Incidence (%) |
 |---|---|
@@ -22130,7 +22130,7 @@ Fifth, sixth and seventh molars are also mentioned in the literature but are rar
 | Mesiodens | Between or just posterior to the central incisors | Commonest impacted supernumerary |
 | Paramolar | Buccal or palatal to molars | Maxillary molar region frequent |
 | Distomolar | Distal to the third molars | Fourth molar |
-| Source | OMS Reference (p312) | OMS Reference (p312-313) |
+| Source | OMS p312 | OMS p312-313 |
 
 ### In simple words
 
@@ -22138,7 +22138,7 @@ Extra teeth are extra guests at a party. Some look like the family and fit in; o
 
 ### Remember
 
-- Supernumerary: extra tooth beyond the normal permanent or deciduous series; hyperdontia is the condition (OMS Reference, p312).
+- Supernumerary: extra tooth beyond the normal permanent or deciduous series; hyperdontia is the condition (OMS p312).
 - Mesiodens between or just posterior to central incisors; paramolars buccal or palatal to molars; distomolars distal to third molars (p312).
 - Prevalence 0.1-3.8% permanent, 0.3-0.6% deciduous; single in 76-86%, double 12-23%, multiple under 1%; premaxilla 79.0-88.9%; male predominance 2:1 (p312).
 - Most accepted theory: development from epithelial remnants of the dental lamina (p312).
@@ -22276,9 +22276,9 @@ Spread of pericoronal abscess, cellulitis, **Ludwig's angina,** etc.
 
 | Category | Examples | Source |
 | --- | --- | --- |
-| Minor transient | Sensory nerve alteration, alveolitis, trismus, infection, hemorrhage, dentoalveolar fracture, tooth displacement | OMS Reference (p316) |
-| Minor permanent | Periodontal injury, adjacent tooth injury, TMJ injury | OMS Reference (p316) |
-| Major | Altered sensation, vital organ infection, mandibular/tuberosity fracture, injury and litigation | OMS Reference (p316) |
+| Minor transient | Sensory nerve alteration, alveolitis, trismus, infection, hemorrhage, dentoalveolar fracture, tooth displacement | OMS p316 |
+| Minor permanent | Periodontal injury, adjacent tooth injury, TMJ injury | OMS p316 |
+| Major | Altered sensation, vital organ infection, mandibular/tuberosity fracture, injury and litigation | OMS p316 |
 
 ### Nonintervention versus Intervention
 
@@ -22286,7 +22286,7 @@ Spread of pericoronal abscess, cellulitis, **Ludwig's angina,** etc.
 | --- | --- | --- |
 | Risks | Crowding, resorption/periodontal problems, infection, cyst, tumor | Transient, permanent and major complications |
 | Benefits | Avoids risk, preserves functional teeth and residual ridge | Less morbidity in the young; local measures against alveolitis, pain, swelling, trismus |
-| Source | OMS Reference (p316-317) | OMS Reference (p316-317) |
+| Source | OMS p316-317 | OMS p316-317 |
 
 ### In simple words
 
@@ -22294,7 +22294,7 @@ A half-erupted wisdom tooth is a half-open lid. Food gets under it and cannot be
 
 ### Remember
 
-- Pericoronitis develops in 27-34% of patients with impacted third molars (OMS Reference, p314).
+- Pericoronitis develops in 27-34% of patients with impacted third molars (OMS p314).
 - Distal pocket of 5 mm or more with a partially erupted third molar is difficult to manage; 25% of asymptomatic third molars show increased probing depth and attachment loss (p314).
 - Caries of the impacted crown/adjacent tooth 3-28%; root resorption of the second molar distal root 7-24% at 21-30 years (p314-315).
 - Cystic change 1-5%; tumors 0.1-0.2% from dental follicle under 40 years (p315).
@@ -22388,7 +22388,7 @@ Classifications into categories help in **communication, record keeping, diagnos
 
 Maxillary and mandibular impacted third molars are traditionally classified radiographically by **angulation, depth and arch length,** or (mandibular) by the relationship to the anterior aspect of the ascending ramus, from periapical or more commonly panoramic radiographs (OMS Reference p317).
 
-### Angulation (OMS Reference p317, Figs 20.5A to G)
+### Angulation (OMS p317, Figs 20.5A to G)
 According to the position of the impacted third molar to the **long axis of the second molar:**
 1. **Mesioangular**
 2. **Horizontal**
@@ -22399,7 +22399,7 @@ According to the position of the impacted third molar to the **long axis of the 
 
 These may occur simultaneously with: **a. buccal version, b. lingual version, c. torsoversion.**
 
-### Depth (OMS Reference p318, Figs 20.6A to C)
+### Depth (OMS p318, Figs 20.6A to C)
 Relationship to the occlusal surface of the adjoining second molar:
 | Position | Highest position of the tooth |
 |---|---|
@@ -22411,7 +22411,7 @@ Relationship to the occlusal surface of the adjoining second molar:
 
 ### Pell and Gregory (1933) and Depth from the Point of Elevation
 
-### Pell and Gregory classification (OMS Reference p318, Figs 20.7A and B)
+### Pell and Gregory classification (OMS p318, Figs 20.7A and B)
 Relationship of the impacted lower third molar to the **ramus of the mandible and the second molar** (space available distal to the second molar):
 | Class | Description |
 |---|---|
@@ -22426,7 +22426,7 @@ Pell and Gregory also use depth as in Winter's classification (Position A, B, C)
 
 ### Quek et al. (2003) Angulation and Maxillary Third Molar Classification
 
-### Quek et al. (2003): measurement of angulation (OMS Reference p319, Fig 20.9)
+### Quek et al. (2003): measurement of angulation (OMS p319, Fig 20.9)
 The angle formed between the intersected long axes of the second and third molars is measured with a protractor:
 | Type | Angle (degrees) |
 |---|---|
@@ -22446,7 +22446,7 @@ The angle formed between the intersected long axes of the second and third molar
 
 ### Classification of Impacted Maxillary and Mandibular Canines
 
-### Maxillary canines (OMS Reference p319-322, Figs 20.13A to E, 20.14A to H)
+### Maxillary canines (OMS p319-322, Figs 20.13A to E, 20.14A to H)
 - **Labial or palatal** placement.
 - **Intermediate position:** crown between the lateral incisor and premolar; crown above the root tip with labial/palatal orientation of the lateral incisor or premolar.
 - **Aberrant position:** impacted maxillary canines lying in the maxillary sinus or nasal cavity.
@@ -22475,7 +22475,7 @@ Fig 13: impacted canine positions: palatally placed; labially placed; partly lab
 | I | Sufficient for eruption | Crown fully accommodated |
 | II | Less than the mesiodistal crown width | Distal crown covered by ramus bone |
 | III | Absolute lack of space | Totally embedded in ramus bone |
-| Source | OMS Reference (p318) | OMS Reference (p318) |
+| Source | OMS p318 | OMS p318 |
 
 ### Winter Depth Positions
 
@@ -22501,7 +22501,7 @@ These classifications describe a car stuck in a garage: which way it points, how
 
 ### Remember
 
-- Modified AAOMS: soft-tissue impaction, partial bony impaction, complete bony impaction, complete bony impaction with unusual surgical complication (OMS Reference, p317).
+- Modified AAOMS: soft-tissue impaction, partial bony impaction, complete bony impaction, complete bony impaction with unusual surgical complication (OMS p317).
 - Winter (1926) angulation: mesioangular, horizontal, vertical, distoangular, transverse, inverted; with buccal version, lingual version, torsoversion (p317).
 - Winter depth: Position A, B, C relative to the occlusal line and cervical level of the second molar (p318).
 - Pell and Gregory (1933): Class I, II, III by space between the ascending ramus and the distal of the second molar (p318).
@@ -22601,7 +22601,7 @@ Draw Winter's six angulations of the mandibular third molar and the Pell and Gre
 
 ### Radiological Prediction of Injury to the Inferior Alveolar Nerve (Table 20.4)
 
-Depends on the relationship of the root to the canal (OMS Reference p324, Figs 20.18 to 20.21).
+Depends on the relationship of the root to the canal (OMS p324, Figs 20.18 to 20.21).
 
 | Related, but not involving the canal | Related to changes in the root | Related with changes in the canal |
 |---|---|---|
@@ -22651,7 +22651,7 @@ It is of prime importance for an optimal plan with minimum or no complications; 
 
 ### Winter's Lines and the Classic Difficulty Indices (Tables 20.5 to 20.9)
 
-### Winter's lines (OMS Reference p328, Fig 20.24)
+### Winter's lines (OMS p328, Fig 20.24)
 **George Winter (1926)** described three imaginary lines on a standard intraoral periapical X-ray (paralleling technique or positioning devices to avoid distortion, as recommended by **Howe in 1971**). **Howe (1971)** popularized them to determine the difficulty index and introduced them in teaching to determine the position and depth of impaction; they can also be traced on lateral extraoral X-ray or OPG.
 
 | Line | Description |
@@ -22768,7 +22768,7 @@ Type of anesthesia; surgeon (senior/junior/trainee); surgeon's skill, experience
 | Pederson | 1988 | Spatial relationship, depth, ramus space | Inadequate clinically (Edwards 1998, Yuasa 2002, Akadiri 2009) |
 | Parant (modified) | 1974 / 1997 | Technique: forceps, osteotomy, coronal section, root section | Intraoperative difficulty |
 | Malik index | 2016 | Radiographic, patient and surgical variables | Teaching tool |
-| Source | OMS Reference (p328-330) |  |  |
+| Source | OMS p328-330 |  |  |
 
 ### IAN Injury Radiological Signs by Location
 
@@ -22777,7 +22777,7 @@ Type of anesthesia; surgeon (senior/junior/trainee); surgeon's skill, experience
 | Not involving the canal | Root close to canal but intervening bone; no disturbance when outlines traced |
 | Changes in the root | Darkening, dark and bifid root, narrowing, deflection |
 | Changes in the canal | Interruption of tram lines, converging (hour-glass) canal, diverted canal |
-| Source | OMS Reference (p324) |
+| Source | OMS p324 |
 
 ### In simple words
 
@@ -22785,7 +22785,7 @@ Before lifting a buried stone you want to know its shape. Curved or spread roots
 
 ### Remember
 
-- Intraoral X-rays need adequate mouth opening and no gagging; extraoral (OPG, lateral oblique, PA Water's, occlusal) for trismus, gagging, aberrant position, associated pathology, IAN or sinus relation; CBCT shows exact proximity of the IAN (OMS Reference, p322).
+- Intraoral X-rays need adequate mouth opening and no gagging; extraoral (OPG, lateral oblique, PA Water's, occlusal) for trismus, gagging, aberrant position, associated pathology, IAN or sinus relation; CBCT shows exact proximity of the IAN (OMS p322).
 - Difficulty index (Table 20.5): very difficult 7-10, moderately difficult 5-7, minimally difficult 3-4; example distoangular 4 + level B 2 + class II 2 = 8 (p328).
 - Pell and Gregory 1933, MacGregor WHARFE 1985, Pederson 1988, Parant 1974/1997 scales, Neelima Malik index 2016 (p328-330).
 - Range of difficult extractions in studies: 4.1 to 44.5% (p327).
@@ -22913,7 +22913,7 @@ The flap must be designed for adequate access, visualization, placement of the r
 - Flap length and number of teeth depend on the exposure and the clinician's experience. **Do not extend the incision too far upward distally,** to avoid: brisk bleeding from buccal vessels and anastomosing branches of lingual and facial arteries; postoperative **trismus** from cutting temporalis fibers; **herniation of the buccal pad of fat** into the field.
 - **Elevation:** the sharp point of the periosteal elevator begins at the incision behind the second molar, goes forward around the second molar and down the releasing incision; the flatter end elevates the periosteum posteriorly to the ascending ramus. A **Minnesota retractor** is placed just lateral to the external oblique ridge, stabilized against the lateral mandible, held by a few fingers at its distal end so it does not block the operator's view.
 
-### Maxillary molars (OMS Reference p332, Figs 20.27A to C)
+### Maxillary molars (OMS p332, Figs 20.27A to C)
 Anterior releasing incision starts anterior to the second molar from the vestibule to the mesial interdental papilla of the second molar; follows the gingival sulcus of the second molar and continues over the tuberosity from the distal-most point of the second molar.
 
 ### Maxillary canines (OMS Reference p332)
@@ -22942,7 +22942,7 @@ Historical importance; very rarely used; **less bone necrosis than the bur techn
 1. **Vertical stop cut:** a 3 mm or 5 mm chisel placed vertically at the distal aspect of the second molar, **bevel facing posteriorly (5-6 mm height),** to prevent force transmission anterior to the direction of bone removal.
 2. **Oblique cut:** at the base of the stop cut, chisel at **45 degrees, bevel facing upward/occlusally,** to the distal-most point of the third molar, removing a triangular piece of buccal plate distal to the second molar; additional triangular bone at the junction of the vertical and oblique cuts for entry of the elevator tip; finally remove distal bone so there is no obstruction at the distobuccal aspect.
 
-### Lingual split bone technique (OMS Reference p334, Figs 20.29A to I)
+### Lingual split bone technique (OMS p334, Figs 20.29A to I)
 Described by **Sir William Kelsey Fry in 1933,** popularized by **T Ward;** quick and clean; **saucerization of the socket reduces residual blood clot;** used for mandibular third molars, especially lingually placed; support the mandible at the inferior border.
 1. Vertical stop cut with the chisel bevel facing posteriorly, distal to the second molar.
 2. With the bevel downward, a horizontal cut backward from the lower end of the stop cut.
@@ -22955,7 +22955,7 @@ Described by **Sir William Kelsey Fry in 1933,** popularized by **T Ward;** quic
 
 ### Tooth/Root Sectioning (Odontectomy)
 
-### Advantages (OMS Reference p335, Figs 20.30, 20.31A to C)
+### Advantages (OMS p335, Figs 20.30, 20.31A to C)
 Reduces the amount of bone removal (conserves bone); reduces risk of damage to neighboring teeth/inadvertent luxation; avoids inadvertent jaw fracture; reduces total surgery time; reduces postoperative edema; planned sectioning lets parts be removed separately and atraumatically by creating space.
 
 ### Technique points
@@ -22969,7 +22969,7 @@ Reduces the amount of bone removal (conserves bone); reduces risk of damage to n
 ### Indications for odontectomy (OMS Reference p335)
 Deep impacted tooth with much bone coverage; large bulbous crown locked under the second molar; unfavorable root anatomy (divergent, dilacerated, hooked, curved, extra roots, hypercementosis); roots close to the IAN; extensively carious tooth; bulbous roots with mesiodistal diameter more than the tooth diameter at the cervical line; narrow periodontal ligament space (difficult elevator placement).
 
-### Sectioning by angulation (OMS Reference p335-336, Figs 20.32A to D)
+### Sectioning by angulation (OMS p335-336, Figs 20.32A to D)
 | Impaction | Method |
 |---|---|
 | **Horizontal** | Same as distoangular |
@@ -23006,7 +23006,7 @@ Deep impacted tooth with much bone coverage; large bulbous crown locked under th
 | Bone necrosis | Thermal trauma unless irrigated | Less than bur |
 | Risk | Heat, soft-tissue injury | Can cause inadvertent bone fracture; jaw must be supported |
 | Technique | No. 7/8 round or 702/703 fissure bur; Moore Gillbe collar | Vertical stop cut then oblique cut at 45 degrees; lingual split |
-| Source | OMS Reference (p332-333) | OMS Reference (p333-334) |
+| Source | OMS p332-333 | OMS p333-334 |
 
 ### Sectioning by Impaction Type
 
@@ -23016,7 +23016,7 @@ Deep impacted tooth with much bone coverage; large bulbous crown locked under th
 | Mesioangular | Distal half of crown sectioned from the buccal groove to CEJ, into the furcation; purchase point at the mesiobuccal line angle | Straight, then Cryer or crane pick |
 | Vertical | As mesioangular | Straight, Cryer |
 | Distoangular | Most difficult; large distal bone removal; crown sectioned from the roots above the cervical line; divergent roots divided | Straight elevator for convergent roots |
-| Source | OMS Reference (p335-336) | OMS Reference (p336) |
+| Source | OMS p335-336 | OMS p336 |
 
 ### In simple words
 
@@ -23024,7 +23024,7 @@ A big cupboard will not go through a small door. You can break the wall or take 
 
 ### Remember
 
-- Tomes (1849) first described surgical access: asepsis, anesthesia, flap, bone removal, sectioning, elevation, extraction, debridement, bleeding control, closure, medication, follow-up (OMS Reference, p330).
+- Tomes (1849) first described surgical access: asepsis, anesthesia, flap, bone removal, sectioning, elevation, extraction, debridement, bleeding control, closure, medication, follow-up (OMS p330).
 - Painting: povidone-iodine 5% skin, 1% oral mucosa; chlorhexidine 7.5% skin, 0.2% oral rinse (p330).
 - Flap incision with a no. 15 blade; distal releasing incision must not go on the lingual aspect (lingual nerve above the crest in about 17%; normally 2 mm below the crest and 0.5 mm lingual) (p330-331).
 - Bur technique: no. 7/8 round or no. 702/703 fissure carbide bur, 12,000 to 20,000 rpm, with copious saline; Moore Gillbe collar technique makes a buccal gutter (p332-333).
@@ -23110,7 +23110,7 @@ A big cupboard will not go through a small door. You can break the wall or take 
 
 ### Early Removal or Germectomy: Lateral Trephination Technique
 
-(OMS Reference p337-338, Figs 20.34A to C)
+(OMS p337-338, Figs 20.34A to C)
 - Described by **Bowdler Henry.**
 - **Removal of the unerupted wisdom tooth with less than one-third root formation (9-16 years of age).**
 - Advocated when interference with the proper development or eruption of the second molar is predicted.
@@ -23119,7 +23119,7 @@ A big cupboard will not go through a small door. You can break the wall or take 
 
 ### Coronectomy (Intentional Partial Odontectomy)
 
-(OMS Reference p338, Figs 20.35A to C)
+(OMS p338, Figs 20.35A to C)
 
 > **Coronectomy (intentional partial odontectomy):** "It involves removal of a crown of mandibular healthy impacted third molar from the roots, in healthy patients (40 years and above). It is also termed as intentional partial odontectomy." (OMS Reference p338)
 
@@ -23153,9 +23153,9 @@ It is the alternative surgical option for impacted mandibular third molars in **
 - Pocket formation.
 - Sinus tract formation, oroantral fistula, oronasal fistula.
 
-Management of these complications is in the Appendix 1 material given in the exodontia topic on complications (Ch 18, Appendix 1, OMS Reference p1111-1126).
+Management of these complications is in the Appendix 1 material given in the exodontia topic on complications (Ch 18, Appendix 1, OMS p1111-1126).
 
-### Points to remember (chapter summary, OMS Reference p342)
+### Points to remember (chapter summary, OMS p342)
 Definition of impacted tooth; various theories of impaction; indications for extraction of impacted tooth; classifications of impacted teeth; factors responsible for increasing surgical difficulty; surgical procedure for removal of impacted tooth; complications.
 
 ### Germectomy versus Coronectomy
@@ -23166,7 +23166,7 @@ Definition of impacted tooth; various theories of impaction; indications for ext
 | Tooth stage | Under one-third root formation, 9-16 years | Healthy impacted third molar, patients 40 and above |
 | Procedure | S-shaped incision, round bur trephines the crypt | Crown cut at 45 degrees below CEJ; roots reduced 2-4 mm below the crest, left in situ |
 | Key point | Lower complication rate, quick recovery | Special consent: infection risk, root walkout, migration |
-| Source | OMS Reference (p337-338) | OMS Reference (p338, p342) |
+| Source | OMS p337-338 | OMS p338, p342 |
 
 ### In simple words
 
@@ -23174,7 +23174,7 @@ If a buried pipe runs against the electric cable, sometimes you cut off the top 
 
 ### Remember
 
-- Germectomy (lateral trephination, Bowdler Henry): removal of an unerupted wisdom tooth with less than one-third root formation at 9-16 years (OMS Reference, p337).
+- Germectomy (lateral trephination, Bowdler Henry): removal of an unerupted wisdom tooth with less than one-third root formation at 9-16 years (OMS p337).
 - Coronectomy (intentional partial odontectomy): crown removed at 45 degrees below the CEJ, roots reduced 2-4 mm below the cortical crest, for lower third molars close to the IAN, healthy patients 40 years and above (p338).
 - First proposed by Ecuyer and Debien in 1984; renewed interest since 2005 (p338).
 - Root migration 14-81% in some studies; 3% migrate away from the IAN in the first 24 months; Pogrel and Renton: roots may erupt away in 2-5 years (p338, p342).
@@ -23294,7 +23294,7 @@ Technique detail is in the next topic.
 | Irretrievable filling or post; apical anomaly; instrument fragment, ledge, perforation; overfilling; apical third fracture | Leukemia, uncontrolled diabetes, anemia, thyrotoxicosis |
 | Granuloma/cyst; draining sinus not responding to RCT; patient unavailable for follow-up | Teeth damaged beyond restoration; deep pockets with grade III mobility |
 | Root resorption/root caries, root resection, hemisection/bicuspidization, ceramic crowns | Uncorrectable traumatic occlusion; short root; unresponsive acute infection; roots near nerves or sinus |
-| Source: OMS Reference (p343) | Source: OMS Reference (p343) |
+| Source: OMS p343 | Source: OMS p343 |
 
 ### In simple words
 
@@ -23392,7 +23392,7 @@ Clinical figures in the source: Fig 21.3 persistent sinus tract after root canal
 
 ### Flap Designs: Semilunar and Ochsenbein-Luebke
 
-(OMS Reference p344-345, Fig 21.2)
+(OMS p344-345, Fig 21.2)
 
 | Flap | Description |
 |---|---|
@@ -23425,7 +23425,7 @@ Clinical figures in the source: Fig 21.3 persistent sinus tract after root canal
 ### Points to remember (OMS Reference p346)
 Objectives and indications for surgical endodontics; contraindications; procedure and steps of apicoectomy; complications.
 
-Note [extra]: the chapter's bibliography (for Chapters 18 to 21, OMS Reference p346-347) lists the references cited in Chapters 18 to 21 (for example Akadiri 2009, Archer 1975, Dodson 2012, Howe 1960, MacGregor 1985, Pell and Gregory 1933, Pogrel 2004/2007/2012, Renton 2001, Santamaria 1997, Ward 1956, Yuasa 2002).
+Note [extra]: the chapter's bibliography (for Chapters 18 to 21, OMS p346-347) lists the references cited in Chapters 18 to 21 (for example Akadiri 2009, Archer 1975, Dodson 2012, Howe 1960, MacGregor 1985, Pell and Gregory 1933, Pogrel 2004/2007/2012, Renton 2001, Santamaria 1997, Ward 1956, Yuasa 2002).
 
 ### Semilunar versus Ochsenbein-Luebke Submarginal Flap
 
@@ -23434,7 +23434,7 @@ Note [extra]: the chapter's bibliography (for Chapters 18 to 21, OMS Reference p
 | Incision | Curved incision away from the margin | Scalloped incision below the attached gingiva with one or two releasing incisions |
 | Indication | Periapical surgery; preserves attached gingiva around teeth | When esthetics of the gingival margin cannot be compromised (maxillary teeth with crowns) |
 | Contraindications | Often lies on the bony defect | Periodontal breakdown, large periapical lesion, short root |
-| Source | OMS Reference (p307, p309, p344-345) | OMS Reference (p345) |
+| Source | OMS p307, p309, p344-345 | OMS p345 |
 
 ### Complications of Apicoectomy
 
@@ -23442,7 +23442,7 @@ Note [extra]: the chapter's bibliography (for Chapters 18 to 21, OMS Reference p
 | --- | --- |
 | Intraoperative | Bleeding (adrenaline pack 1:1,000, pressure pack, Gelfoam), damage to the neighboring root, entry into the sinus or inferior alveolar canal |
 | Postoperative | Abscess formation, fenestration, sinus tract formation, increased tooth mobility |
-| Source | OMS Reference (p346) |
+| Source | OMS p346 |
 
 ### In simple words
 
@@ -23450,7 +23450,7 @@ Cut off the frayed end of the hose, then push in a plug. The root tip is the fra
 
 ### Remember
 
-- Steps: asepsis and isolation, LA by infiltration, incision design, mucoperiosteal flap (semilunar or submarginal envelope flap extended at least one tooth on either side) (OMS Reference, p345).
+- Steps: asepsis and isolation, LA by infiltration, incision design, mucoperiosteal flap (semilunar or submarginal envelope flap extended at least one tooth on either side) (OMS p345).
 - Ochsenbein-Luebke submarginal flap: scalloped incision below the attached gingiva with one or two releasing incisions; for esthetic gingival margins (maxillary teeth with crowns); contraindicated in periodontal breakdown, large periapical lesion, short root (p345).
 - Bony window: round bur holes joined with a tapered fissure bur; do not damage adjoining roots (p345).
 - Root tip sectioned at 30-45 degrees from the line perpendicular to the long axis facing buccally; current concept bevel horizontal or at most 10 degrees (p345, p346).
@@ -23685,7 +23685,7 @@ The jaw joint is a ball in a shallow cup with a small cushion between them. The 
 
 ### Remember
 
-- The TMJ (craniomandibular joint) is the articulation between the squamous temporal bone and the mandibular condyle: a bilateral diarthrodial, complex joint of two synovial joints that must function together (OMS Reference, p351).
+- The TMJ (craniomandibular joint) is the articulation between the squamous temporal bone and the mandibular condyle: a bilateral diarthrodial, complex joint of two synovial joints that must function together (OMS p351).
 - Components: mandibular (glenoid) fossa, articular eminence, condyle, separating disk, fibrous capsule and extracapsular check ligaments (p351).
 - Condyle: mediolateral 13-25 mm, anteroposterior 5.5-16 mm; 58% slightly convex, 25% flat, 12% pointed or angular, 3% rounded; covered by fibrocartilage, not hyaline cartilage (p352).
 - Lateral (temporomandibular) ligament is the check ligament: limits anterior excursion and prevents posterior dislocation; accessory ligaments are sphenomandibular and stylomandibular (p353).
@@ -23856,7 +23856,7 @@ It is a two-storey joint. On the lower floor the ball turns, as a door does on i
 
 ### Remember
 
-- Nerve supply is from the mandibular nerve: auriculotemporal (largest), masseteric and a branch of the posterior deep temporal (OMS Reference, p355).
+- Nerve supply is from the mandibular nerve: auriculotemporal (largest), masseteric and a branch of the posterior deep temporal (OMS p355).
 - Ginglymodiarthrodial joint: rotation in the lower space, translation of the condyle-disk complex in the upper space (p356).
 - Opening is dominated by the digastric with the lateral pterygoid as trigger; closure by masseter, medial pterygoid and temporalis (p356).
 - Retrusion is by the posterior fibres of temporalis; protrusion needs equal simultaneous contraction of both pterygoids (p356).
@@ -24016,7 +24016,7 @@ If a door will not open, first find out whether something outside is holding it 
 
 ### Remember
 
-- TMJ disorders are intra-articular (intrinsic) or extra-articular (extrinsic) in origin (OMS Reference, p357).
+- TMJ disorders are intra-articular (intrinsic) or extra-articular (extrinsic) in origin (OMS p357).
 - Extrinsic: masticatory muscle disorders (splinting, MPD syndrome, myositis) and problems from extrinsic trauma (p357).
 - Trismus is restriction of normal mouth opening from extra-articular causes; it is also called false ankylosis (p357).
 - Classic iatrogenic trismus follows inferior alveolar nerve block: medial pterygoid hematoma and fibrosis, usually resolving in 1 to 2 weeks (p358).
@@ -24249,7 +24249,7 @@ In dislocation the wheel has jumped over the kerb and is stuck on the far side. 
 
 ### Remember
 
-- Dislocation is displacement of the condyles past the articular eminence, which must be manually reduced; subluxation is the self-reducing form (OMS Reference, p358).
+- Dislocation is displacement of the condyles past the articular eminence, which must be manually reduced; subluxation is the self-reducing form (OMS p358).
 - Anterior (anteromedial) dislocation is the commonest: acute, chronic recurrent (habitual) and long-standing (p358-359).
 - Causes of acute dislocation: extrinsic or iatrogenic in 60%, intrinsic or self-induced in 40% (p359).
 - Unilateral: chin deviates to the opposite side; bilateral: open mouth, protruding chin, anterior open bite, molar gagging, preauricular hollows (p360-361).
@@ -24448,7 +24448,7 @@ When a wheel keeps jumping the kerb you can build the kerb higher or take it awa
 
 ### Remember
 
-- Recurrent subluxation: the condyle moves forward and back over the eminence unassisted, or the patient manipulates it back (OMS Reference, p363).
+- Recurrent subluxation: the condyle moves forward and back over the eminence unassisted, or the patient manipulates it back (OMS p363).
 - Triad: ligamentous and capsular flaccidity, eminential erosion and flattening, and trauma (p363).
 - Miller and Murphy (1976) surgical categories: capsule tightening, mechanical obstacle, direct restraint, new muscle balance, removal of mechanical obstacle (p365).
 - Eminectomy (Myrhaug 1951) removes the eminence so the condyle moves freely without opening the joint; eminence lies about 1.5 cm anterior to the external auditory meatus (p366-367).
@@ -24629,7 +24629,7 @@ The way to this joint runs past a bundle of live wires, the branches of the faci
 
 ### Remember
 
-- Approaches: submandibular (Risdon), postramal (Hind), postauricular, endaural, preauricular (Dingman, Blair, Thoma, Popowich modification of Al-Kayat and Bramley), hemicoronal and coronal (OMS Reference, p370).
+- Approaches: submandibular (Risdon), postramal (Hind), postauricular, endaural, preauricular (Dingman, Blair, Thoma, Popowich modification of Al-Kayat and Bramley), hemicoronal and coronal (OMS p370).
 - Preauricular (Dingman 1951) is the most basic and standard approach (p370).
 - Facial nerve divides 1.5 to 2.8 cm below the lowest concavity of the bony external auditory canal (p373).
 - Temporal branches average 2 cm from the anterior concavity of the canal (range 0.8 to 3.5 cm): incise temporal fascia and periosteum not more than 0.8 cm in front of its anterior border (p374).
@@ -24767,7 +24767,7 @@ Two pieces of wood with wet glue between them, held still, become one piece. Blo
 
 ### Remember
 
-- Ankylosis (Greek, stiff joint) is immobility or pathological intracapsular fibrous or bony union between condylar head and glenoid fossa (OMS Reference, p376).
+- Ankylosis (Greek, stiff joint) is immobility or pathological intracapsular fibrous or bony union between condylar head and glenoid fossa (OMS p376).
 - Classified as false or true, extra- or intra-articular, fibrous or bony, unilateral or bilateral, partial or complete (p376).
 - Main factors are trauma (26 to 75%) and infection (44 to 68%) (Topazian 1968) (p376).
 - Pathogenesis: hemarthrosis, calcification, obliteration of joint space during prolonged immobility; fibrous bands consolidate into bone (p378).
@@ -24955,7 +24955,7 @@ The side that is stuck does not grow, so the chin swings towards it. That makes 
 
 ### Remember
 
-- Diagnosis rests mainly on clinical examination: restricted or nil opening, absent protrusion on the involved side, immobile condyle and no pain (OMS Reference, p378).
+- Diagnosis rests mainly on clinical examination: restricted or nil opening, absent protrusion on the involved side, immobile condyle and no pain (OMS p378).
 - Unilateral childhood ankylosis: chin deviates to the affected side, which looks full and round; the unaffected side looks flat and elongated (p378).
 - Bilateral: symmetrical micrognathia, bird face deformity, opening under 5 mm or nil (p379).
 - Sawhney (1986) grades Type I to IV; Hakim and Metwalli (2002) give CT Classes 1 to 4 by relation to the maxillary artery and skull base (p382).
@@ -25098,7 +25098,7 @@ To free a rusted hinge you saw out a gap and keep the two ends apart. If the gap
 
 ### Remember
 
-- Treatment is always surgical, and early correction is highly desirable (OMS Reference, p382).
+- Treatment is always surgical, and early correction is highly desirable (OMS p382).
 - Three basic methods: condylectomy, gap arthroplasty, interpositional arthroplasty (p382).
 - Condylectomy suits fibrous ankylosis with little deformity of the head (p383).
 - Gap arthroplasty: two horizontal cuts below the old joint space, nothing interposed, gap at least 1 cm (p384).
@@ -25219,7 +25219,7 @@ This is a recipe with an order: free the joint, check how far the mouth opens, t
 
 ### Remember
 
-- Kaban, Perrott and Fisher (1990): early surgery, aggressive resection of at least 1 to 1.5 cm, coronoidectomy, temporalis lining, costochondral graft, early physiotherapy, long follow-up (OMS Reference, p384-387).
+- Kaban, Perrott and Fisher (1990): early surgery, aggressive resection of at least 1 to 1.5 cm, coronoidectomy, temporalis lining, costochondral graft, early physiotherapy, long follow-up (OMS p384-387).
 - Contralateral coronoidectomy is needed if maximum incisal opening stays under 35 mm after the ipsilateral side (p387).
 - Temporalis flap is axial, based on the middle and deep temporal arteries and veins (p387).
 - Costochondral graft: 5th, 6th or 7th rib through an inframammary incision with at least 1.5 cm of costochondral junction (p388).
@@ -25362,7 +25362,7 @@ After the surgery some nerves grow back to the wrong address. The ones meant for
 
 ### Remember
 
-- Anesthesia is difficult: awake blind intubation, small mandible, altered larynx position and risk of tongue fall after extubation (OMS Reference, p391).
+- Anesthesia is difficult: awake blind intubation, small mandible, altered larynx position and risk of tongue fall after extubation (OMS p391).
 - Operative risks: hemorrhage from temporal, transverse facial, inferior alveolar and maxillary vessels, ear canal and facial nerve damage, entry into the middle cranial fossa (p391).
 - Frey's (auriculotemporal nerve) syndrome: gustatory sweating and flushing; Minor's starch iodine test is positive (p392-393).
 - Radiation for severe Frey's syndrome needs 50 Gy; tympanic neurectomy is a safe outpatient option (p393).
@@ -25531,7 +25531,7 @@ A trigger point is a knot in a rope. Press the knot and the pull is felt at the 
 
 ### Remember
 
-- MPDS is a pain disorder in which unilateral pain is referred from trigger points in myofascial structures to muscles of the head and neck; the pain is constant and dull (OMS Reference, p394).
+- MPDS is a pain disorder in which unilateral pain is referred from trigger points in myofascial structures to muscles of the head and neck; the pain is constant and dull (OMS p394).
 - Costen 1934 (occlusal), Schwartz 1956 (pain dysfunction syndrome), Laskin 1969 (psychophysiologic theory, MPDS) (p394).
 - At least 30% of the population is affected; female to male 3:1; target group women of 15 to 40 years (p394).
 - Clinical characteristics: zone of reference, trigger points, occasional associated symptoms, contributing factors (p395).
@@ -25708,7 +25708,7 @@ With muscle pain the story tells more than the picture. Ask when it starts, what
 
 ### Remember
 
-- Cardinal symptoms: unexplained pain about head or neck, limited jaw motion, joint noises and tenderness of masticatory muscles, with no recent history of trauma, infection, ear, joint or sinus disease (OMS Reference, p396).
+- Cardinal symptoms: unexplained pain about head or neck, limited jaw motion, joint noises and tenderness of masticatory muscles, with no recent history of trauma, infection, ear, joint or sinus disease (OMS p396).
 - Normal vertical range of motion is 40 to 50 mm; protrusion 10 mm; lateral excursion about 10 mm (p397).
 - Early deviation on opening is lateral pterygoid spasm on the side deviated towards; gradual deviation is muscle imbalance (p397).
 - Muscles are palpated bilaterally with firm gentle pressure for 1 to 2 minutes (p398).
@@ -25823,7 +25823,7 @@ A bone scan notices warmth, a plain film notices cracks, and neither notices wor
 
 ### Remember
 
-- Radiographs are used judiciously according to signs and symptoms, not as a routine set (OMS Reference, p399).
+- Radiographs are used judiciously according to signs and symptoms, not as a routine set (OMS p399).
 - Transcranial views compare both joints open and closed for internal pathology and condylar range of motion (p400).
 - Arthrography: 0.3 to 0.6 mL contrast in upper and lower spaces, withdrawn and replaced with 1.0 to 1.5 mL air (p400).
 - CT gives the most accurate bony assessment; MRI shows the soft tissue disk without ionizing radiation (p400).
@@ -25969,7 +25969,7 @@ The disk is a cap that has slipped off the head. If it pops back on when you ope
 
 ### Remember
 
-- Internal derangement is a disruption inside the TMJ with an abnormal relationship between disk and condyle, fossa and eminence (OMS Reference, p401).
+- Internal derangement is a disruption inside the TMJ with an abnormal relationship between disk and condyle, fossa and eminence (OMS p401).
 - Etiology: microtrauma (bruxism, parafunction, hypermobility) and macrotrauma (p401).
 - Anteromedial displacement is commonest and prevalence rises with age (p402).
 - With reduction: reciprocal clicking, louder on opening. Without reduction: closed lock with deviation to the painful side (p402).
@@ -26121,7 +26121,7 @@ A tired muscle is like a tired leg. Explain why it hurts, rest it, warm it, reli
 
 ### Remember
 
-- Definitive therapy always removes the underlying cause (occlusal discrepancy, stress) (OMS Reference, p403).
+- Definitive therapy always removes the underlying cause (occlusal discrepancy, stress) (OMS p403).
 - Muscle injections must not contain a vasoconstrictor: use plain lignocaine or bupivacaine (p403).
 - Auriculotemporal block: 27 or 26 G needle, 1 cm deep behind the condyle, 1.5 mL; joint pain should ease within 5 minutes (p403).
 - NSAIDs for 14 to 21 days; muscle relaxants only for short periods (p404).
@@ -26272,7 +26272,7 @@ Arthrocentesis is rinsing out a stiff joint as you would flush a clogged pipe: w
 
 ### Remember
 
-- Intra-articular hydrocortisone is not for routine use; selectively once a month (OMS Reference, p404).
+- Intra-articular hydrocortisone is not for routine use; selectively once a month (OMS p404).
 - Stabilization splint: maxillary acrylic, 12 to 18 hours a day for up to 4 to 6 months, reviewed every 2 weeks (p405).
 - Relaxation splint: on maxillary incisors, short term up to 4 weeks (p406).
 - Arthrocentesis lavages the upper joint space with Ringer lactate through two 19 or 18 G needles, up to 200 mL (p407).
@@ -26450,7 +26450,7 @@ Arthroscopy is looking through the keyhole before you decide to take the door of
 
 ### Remember
 
-- Arthroscopy was popularised by Ohnishi in 1975 with a 1.7 mm needle arthroscope (OMS Reference, p408).
+- Arthroscopy was popularised by Ohnishi in 1975 with a 1.7 mm needle arthroscope (OMS p408).
 - First puncture: 10 mm anterior to the tragus and 2 mm below the canthus-tragus line; second: 20 mm anterior and 10 mm below (p410).
 - Single puncture is for diagnosis; double puncture allows anterior space examination, lavage and surgery (p410-411).
 - Surgery is only for failure of all noninvasive conservative therapy; open surgery was introduced by Humphrey in 1956 (p412).
@@ -26660,7 +26660,7 @@ A three branch chart of severe skeletal deformity: growth modification, orthodon
 
 ### Mandibular Excess (Prognathism)
 
-(OMS Reference p418, Table 25.1)
+(OMS p418, Table 25.1)
 
 **Facial features**
 
@@ -26685,7 +26685,7 @@ A three branch chart of severe skeletal deformity: growth modification, orthodon
 
 ### Mandibular Deficiency (Retrognathism, Micrognathism)
 
-(OMS Reference p418, Table 25.2)
+(OMS p418, Table 25.2)
 
 **Facial features**
 
@@ -26721,7 +26721,7 @@ Hold a ruler against the side of the face. If the lower jaw sticks out in front 
 
 ### Remember
 
-- Prognathism: prominent chin, concave profile, class III molars, reverse overjet (OMS Reference, p418).
+- Prognathism: prominent chin, concave profile, class III molars, reverse overjet (OMS p418).
 - Retrognathism: convex profile, weak chin, class II molars, increased overjet (p418).
 - Gonial angle is obtuse in excess and acute in deficiency (p418).
 - Bird face deformity is the extreme form of mandibular deficiency (p418).
@@ -26775,7 +26775,7 @@ Two facial profiles side by side, concave with a prominent chin and convex with 
 
 ### Vertical Maxillary Excess (Long Face Syndrome)
 
-(OMS Reference p418, Table 25.3)
+(OMS p418, Table 25.3)
 
 **Facial features**
 
@@ -26804,7 +26804,7 @@ Two facial profiles side by side, concave with a prominent chin and convex with 
 
 ### Vertical Maxillary Deficiency (VMD)
 
-(OMS Reference p420, Table 25.4)
+(OMS p420, Table 25.4)
 
 **Facial features**
 
@@ -26836,7 +26836,7 @@ An upper jaw that is too long is a curtain cut too long, so the gum shows under 
 
 ### Remember
 
-- VME is the long face syndrome: tall lower third, gummy smile, narrow alar base, incompetent lips (OMS Reference, p418).
+- VME is the long face syndrome: tall lower third, gummy smile, narrow alar base, incompetent lips (OMS p418).
 - Interlabial gap more than 4 mm at repose in VME (p418).
 - VME has two variants: with anterior open bite (two-thirds of patients) and without (p418).
 - VMD: short square face, edentulous appearance, deep overbite, overclosure of lips (p420).
@@ -26889,7 +26889,7 @@ Two front faces, a long face with gummy smile and interlabial gap and a short sq
 
 ### Skeletal Bimaxillary Protrusion
 
-(`OMS Reference` (p420), Table 25.5; with or without anterior open bite)
+(OMS p420, Table 25.5; with or without anterior open bite)
 
 **Facial features**
 
@@ -26910,7 +26910,7 @@ Two front faces, a long face with gummy smile and interlabial gap and a short sq
 
 ### Nasomaxillary Hypoplasia with Prognathic Mandible
 
-(OMS Reference p421, Table 25.6)
+(OMS p421, Table 25.6)
 
 **Facial features**
 
@@ -26931,7 +26931,7 @@ Two front faces, a long face with gummy smile and interlabial gap and a short sq
 
 ### Nasomaxillary Hypoplasia with Cleft Lip and Palate
 
-(OMS Reference p421, Table 25.7)
+(OMS p421, Table 25.7)
 
 **Facial features**
 
@@ -26962,7 +26962,7 @@ In a cleft face the lower jaw often looks big only because the upper one stayed 
 
 ### Remember
 
-- Bimaxillary protrusion: convex profile, extreme protrusion of upper and lower incisors, lip incompetence (OMS Reference, p420).
+- Bimaxillary protrusion: convex profile, extreme protrusion of upper and lower incisors, lip incompetence (OMS p420).
 - It may occur with or without anterior open bite and with a severe tongue thrusting habit (p420).
 - Nasomaxillary hypoplasia with prognathic mandible: flat sunken midface, anterior and posterior cross bites (p421).
 - In cleft cases the mandible only appears prognathic: pseudoprognathism (p421).
@@ -27015,7 +27015,7 @@ A chart of combination deformities: bimaxillary protrusion, hypoplasia with prog
 
 ### Classification of Facial Asymmetry
 
-(OMS Reference p423, Table 25.8)
+(OMS p423, Table 25.8)
 
 1. Asymmetrical mandibular prognathism: (a) with anterior open bite, (b) without anterior open bite.
 2. Unilateral condylar hyperplasia: (a) hemimandibular elongation, (b) hemimandibular hyperplasia.
@@ -27098,7 +27098,7 @@ If one leg of a table is longer, the top slides or tilts. A condyle that grows t
 
 ### Remember
 
-- Causes: asymmetric mandibular prognathism, unilateral condylar hyperplasia and hemifacial hypertrophy (rare) (OMS Reference, p421-423).
+- Causes: asymmetric mandibular prognathism, unilateral condylar hyperplasia and hemifacial hypertrophy (rare) (OMS p421-423).
 - Hemimandibular elongation shifts the chin to the unaffected side (p423).
 - Hemimandibular hyperplasia enlarges condyle, neck, ramus and body, ending sharply at the symphysis (p423).
 - Active growth shows increased scintigraphic uptake in the affected condyle (p425).
@@ -27220,7 +27220,7 @@ Building a house needs the architect and the mason at the same table before the 
 
 ### Remember
 
-- Orthodontist and oral and maxillofacial surgeon are equal partners (OMS Reference, p426).
+- Orthodontist and oral and maxillofacial surgeon are equal partners (OMS p426).
 - Best timing for surgery is after growth potential is over; severe psychosocial problems are the exception (p426).
 - Goal of diagnosis: a concise problem list and a rational plan of maximum benefit (p426).
 - Planning runs in four phases, ending with maintenance (p426).
@@ -27300,7 +27300,7 @@ The patient sits upright at the eye level of the clinician.
 
 ### Frontal View Analysis
 
-(`OMS Reference` (p427); Larry Wolford and Fields recommend evaluating 14 anatomic relationships)
+(OMS p427; Larry Wolford and Fields recommend evaluating 14 anatomic relationships)
 
 - Forehead, eyes, orbits and nose: symmetry, size, deformity.
 - Intercanthal distance **32 +/- 3 mm**.
@@ -27335,7 +27335,7 @@ Other vertical proportions are as in the frontal analysis.
 
 ### Five Esthetic Masses and Presurgical Data
 
-(OMS Reference p428, Tables 25.10 and 25.11)
+(OMS p428, Tables 25.10 and 25.11)
 
 | Mass | What is evaluated (norm as printed) |
 |---|---|
@@ -27385,7 +27385,7 @@ You cannot measure someone's height while they slouch. Head level, teeth togethe
 
 ### Remember
 
-- The face is divided into equal thirds: hairline to glabella, glabella to subnasale, subnasale to soft tissue menton (OMS Reference, p427).
+- The face is divided into equal thirds: hairline to glabella, glabella to subnasale, subnasale to soft tissue menton (OMS p427).
 - Intercanthal 32 +/- 3 mm; interpupillary 65 +/- 3 mm (p427).
 - Upper lip length 22 +/- 2 mm (male), 20 +/- 2 mm (female); incisor show at rest 2.5 +/- 1.5 mm (p427).
 - Nasolabial angle 100-110 degrees in males and 110-120 in females (p428).
@@ -27441,7 +27441,7 @@ A front face divided into equal thirds with the lower third split one-third to t
 
 ### Value of Cephalometrics
 
-(`OMS Reference` (p428-429); Salzman, 1964)
+(OMS p428-429; Salzman, 1964)
 
 1. Establishing two-dimensional relationships of craniofacial components.
 2. Classifying skeletal and dental abnormalities with respect to cranial base, skeletal pattern, inter and intra-arch relationships and soft tissue profile.
@@ -27535,7 +27535,7 @@ A side photograph does not tell you if someone's ears are level. For a lopsided 
 
 ### Remember
 
-- Lateral cephalometry is a two-dimensional diagnostic aid (OMS Reference, p428).
+- Lateral cephalometry is a two-dimensional diagnostic aid (OMS p428).
 - Film in natural head position, midsagittal plane parallel to the film, lips in repose, teeth in centric (p429).
 - PA cephalogram mainly assesses facial asymmetry (p430).
 - NHP cephalogram differs by at least one or two degrees from Frankfort positioning (p433).
@@ -27637,7 +27637,7 @@ A soft tissue profile with glabella, nasion, subnasale, labiale superius and inf
 
 ### Skeletal Interpretation
 
-(OMS Reference p432, Table 25.14)
+(OMS p432, Table 25.14)
 
 - **SNA (norm 82):** maxilla protrusive or retrusive, and whether in good vertical position.
 - **SNB (norm 80):** less than 80 retrusive mandible; more than 80 protrusive.
@@ -27675,7 +27675,7 @@ The ten measurements are ten questions about the same face. A number alone is on
 
 ### Remember
 
-- Ten measurements: seven skeletal, one soft tissue, two dental (OMS Reference, p431-432).
+- Ten measurements: seven skeletal, one soft tissue, two dental (OMS p431-432).
 - Indian norms: SNA 81.5, SNB 79, ANB 2.5, SN/MP 31.3, nasolabial 103 degrees (p431).
 - Jarabak ratio 65%: lower means clockwise, higher means anticlockwise rotation (p432).
 - Wit's: 0 mm in females, -1 mm in males; more reliable than SNA and SNB (p432).
@@ -27782,7 +27782,7 @@ Go down the list like a mechanic with a checklist and write a decision beside ea
 
 ### Remember
 
-- Case: 30-year-old Indian man with a protrusive lower jaw and reverse bite (OMS Reference, p433).
+- Case: 30-year-old Indian man with a protrusive lower jaw and reverse bite (OMS p433).
 - ANB -5 degrees and Wit's -10 mm confirm true mandibular prognathism (p433-434).
 - Plan: presurgical orthodontics, Le Fort I with sagittal split set-back, then postsurgical orthodontics and retention (p434-435).
 - Chin angle 88.5 degrees is normal, so no genioplasty (p434).
@@ -27883,7 +27883,7 @@ Planning on a computer is trying on clothes in a virtual mirror. It works only i
 
 ### Remember
 
-- VSP is three-dimensional planning using CBCT and computer software (OMS Reference, p435).
+- VSP is three-dimensional planning using CBCT and computer software (OMS p435).
 - Needs a 3D DICOM dataset, virtual models and optional facial photographs, with intraoral scan or electronic models (p435).
 - Software shows bony interferences in millimetres and condylar rotation (p436).
 - Stereolithographic splints replace mock surgery and laboratory splint making (p436).
@@ -28013,7 +28013,7 @@ Teeth lean over to hide a jaw problem, as people lean when they carry a heavy ba
 
 ### Remember
 
-- Three phases: presurgical orthodontics, surgery, postsurgical orthodontic detailing (OMS Reference, p440).
+- Three phases: presurgical orthodontics, surgery, postsurgical orthodontic detailing (OMS p440).
 - Presurgical orthodontics removes nature's dental compensations and deliberately worsens the occlusion (p439).
 - It is called reversed orthodontics: objectives, extraction patterns and mechanics are opposite to conventional treatment (p439).
 - Presurgical orthodontics takes 3 to 12 months; postsurgical 3 to 6 months (p440).
@@ -28152,7 +28152,7 @@ Camouflage and surgery pull in opposite directions, so they take out opposite te
 
 ### Remember
 
-- Treat the upper and lower arches independently (OMS Reference, p440).
+- Treat the upper and lower arches independently (OMS p440).
 - Extract if arch length deficiency is greater than 6 mm; a first premolar gives 7 mm (p440).
 - Class II: no upper extraction or upper second premolar, and lower first premolars (p440-441).
 - Class III: upper first and lower second premolars (p441).
@@ -28255,7 +28255,7 @@ Put the two halves of a box together in the place where they belong. If they fit
 
 ### Remember
 
-- Class II: upright the proclined lower incisors and procline the upper to maximize overjet (OMS Reference, p442).
+- Class II: upright the proclined lower incisors and procline the upper to maximize overjet (OMS p442).
 - Class III: upright both sets to maximize reverse overjet (p442).
 - Orthodontic expansion limit: 2-3 mm per side, 4-6 mm total (p444).
 - Isolated skeletal transverse discrepancy: surgically assisted rapid palatal expansion (p444).
@@ -28361,7 +28361,7 @@ In an open bite the arch is a road with a step in it. You level each stretch by 
 
 ### Remember
 
-- Do not close an anterior open bite before surgery (OMS Reference, p444).
+- Do not close an anterior open bite before surgery (OMS p444).
 - Short face deep bite: do not level the lower curve of Spee presurgically (p445).
 - Leave at least 3-4 mm of extraction space for segmental cuts (p445).
 - Stabilizing passive rectangular wire with lugs at least 3 weeks before surgery (p447).
@@ -28447,7 +28447,7 @@ After the masons leave, the carpenter fits the doors. He waits until the cement 
 
 ### Remember
 
-- Rest 4 to 6 weeks after surgery (OMS Reference, p447).
+- Rest 4 to 6 weeks after surgery (OMS p447).
 - Splint and stabilizing wires are replaced by light wires after healing is confirmed (p447).
 - Box or rectangular light interdental elastics including canines and premolars (p447).
 - The retention phase reorients oral musculature to prevent relapse (p447).
@@ -28582,7 +28582,7 @@ This is the rehearsal before the play, done on plaster. What you cut there is wh
 
 ### Remember
 
-- Model surgery remains key: cephalometric tracings cannot give a 3D view of the dental arches (OMS Reference, p447).
+- Model surgery remains key: cephalometric tracings cannot give a 3D view of the dental arches (OMS p447).
 - Reposition the anterior maxillary segment first and keep the mandibular model fixed in two-jaw surgery (p448).
 - Base line 35 mm above the maxillary canine tips and 25 mm above the first molar cusp tips (p448).
 - Models are mounted in class I and an acrylic wafer splint 2-3 mm is made (p448).
@@ -28655,7 +28655,7 @@ It is used to improve or correct:
 
 ### History
 
-(OMS Reference p449, with Table 27.1)
+(OMS p449, with Table 27.1)
 
 - **1849, Hullihen** (USA): first anterior mandibular osteotomy, for facial distortion from severe burns.
 - The early work was in **St. Louis**, by the orthodontist **Edward Angle** and the surgeon **Blair**.
@@ -28701,7 +28701,7 @@ You can move a plant as long as you leave some roots in the soil. A cut piece of
 
 ### Remember
 
-- Simple splitting of bone is osteotomy; removal of part of the bone is ostectomy (OMS Reference, p449).
+- Simple splitting of bone is osteotomy; removal of part of the bone is ostectomy (OMS p449).
 - Hullihen did the first anterior mandibular osteotomy in 1849; Blair the St Louis operation in 1897 (p449).
 - Obwegeser published the intraoral sagittal split in 1955 (p449).
 - Bell (1969-1975, rhesus monkeys): one intact soft tissue pedicle maintains the blood supply of the segment (p450).
@@ -28819,7 +28819,7 @@ When you cut a path through a garden, first find the water pipe. The incision is
 
 ### Remember
 
-- Subapical cuts stay at least 4-5 mm away from tooth apices (OMS Reference, p450).
+- Subapical cuts stay at least 4-5 mm away from tooth apices (OMS p450).
 - Cut under constant normal saline irrigation and aim for class I canine and molar occlusion (p450).
 - Body osteotomies and genioplasty use an intraoral degloving incision (p450).
 - Extraoral ramus approaches: submandibular Risdon's or postramal Hind's incision (p451).
@@ -28941,7 +28941,7 @@ A stepped join in wood holds better than a straight butt joint, since there is m
 
 ### Remember
 
-- Anterior to the mental foramen is an anterior body osteotomy; posterior to it is a posterior body osteotomy (OMS Reference, p452).
+- Anterior to the mental foramen is an anterior body osteotomy; posterior to it is a posterior body osteotomy (OMS p452).
 - Anterior body osteotomy uses a first or second premolar extraction site (p453).
 - Posterior body osteotomy: preserving the neurovascular bundle is of utmost importance (p453).
 - Midsymphysis osteotomy widens or narrows the anterior arch (p452, p454).
@@ -29056,7 +29056,7 @@ If a row of books stands too high, you take a slice out of the shelf below and l
 
 ### Remember
 
-- Anterior subapical: corrects dentoalveolar proclination and closes mild open bite (OMS Reference, p454).
+- Anterior subapical: corrects dentoalveolar proclination and closes mild open bite (OMS p454).
 - Horizontal subapical cut about 5 mm below the anterior apices (p455).
 - Posterior subapical is rare: technically difficult with high risk to the inferior alveolar bundle (p455).
 - Total subapical cut lies below the neurovascular bundle; the nerve tolerates 3-6 mm stretch (p456).
@@ -29173,7 +29173,7 @@ The chin is the front drawer of the jaw. You can slide it out, push it in, strai
 
 ### Remember
 
-- Genioplasty is done alone or with other osteotomies, in all three planes (OMS Reference, p456).
+- Genioplasty is done alone or with other osteotomies, in all three planes (OMS p456).
 - Augmentation: sliding osteotomy, autogenous graft or alloplast (p457).
 - Cut at least 4-5 mm below the canine apices; advancement 8-12 mm is possible (p457-458).
 - Lengthening: push the segment down and sandwich a bone graft (p461).
@@ -29290,7 +29290,7 @@ Cutting the ramus from outside is like sawing a branch while watching a vine on 
 
 ### Remember
 
-- First proposed by Caldwell-Letterman in 1954 (OMS Reference, p461).
+- First proposed by Caldwell-Letterman in 1954 (OMS p461).
 - Indications: set back more than 10 mm, asymmetric set back, reoperation (p461).
 - Behrman's bump marks the lingula and mandibular foramen on the lateral ramus (p462).
 - Proximal (condylar) segment overlaps the distal segment laterally (p462).
@@ -29380,7 +29380,7 @@ It is the same cut made through the mouth, so there is no scar outside. The cond
 
 ### Remember
 
-- First described by Winstanley in 1968; used for mandibular excess set back (OMS Reference, p464).
+- First described by Winstanley in 1968; used for mandibular excess set back (OMS p464).
 - Faster and simpler than SSRO with less inferior alveolar nerve injury (p464).
 - Also indicated with TMJ complaints (p464).
 - Cut with a 120 degree bevelled reciprocating saw from sigmoid notch to angle region (p464).
@@ -29495,7 +29495,7 @@ Split a biscuit sandwich and slide one half over the other. The two broad faces 
 
 ### Remember
 
-- The most popular and versatile ramus and body procedure; set back or advancement (OMS Reference, p464).
+- The most popular and versatile ramus and body procedure; set back or advancement (OMS p464).
 - Obwegeser and Trauner; modified by Dal Pont, Hunsuck and Epker (p464-465).
 - Medial cut about 2 mm above the neurovascular bundle, just posterior to the lingula (p466).
 - Vertical buccal cut by the second molar for set back, premolar region for major advancement (p466).
@@ -29610,7 +29610,7 @@ Moving one tooth with its bone is lifting one tile without cracking the floor be
 
 ### Remember
 
-- Single tooth osteotomy corrects malposition, ankylosis or closes a diastema (OMS Reference, p467).
+- Single tooth osteotomy corrects malposition, ankylosis or closes a diastema (OMS p467).
 - Sufficient space between roots is the basic criterion (p467).
 - Posterior maxillary osteotomy: Schuchardt, originally two stage, now single stage (p472).
 - Horizontal cut at least 5 mm above posterior apices; segment pedicled on palatal mucosa (p473-474).
@@ -29729,7 +29729,7 @@ The front of the upper jaw is pushed back like a drawer after a space has been m
 
 ### Remember
 
-- Most popular technique for anterior maxillary dentoalveolar protrusion (OMS Reference, p469).
+- Most popular technique for anterior maxillary dentoalveolar protrusion (OMS p469).
 - Cohn Stock 1921; Wassmund 1935; Wunderer 1962 (p469).
 - Upper first premolars are usually extracted (p470).
 - Horizontal cut 5 mm above the canine apex (p471).
@@ -29840,7 +29840,7 @@ The Le Fort I cut turns the upper jaw into a shelf that can be moved in any dire
 
 ### Remember
 
-- Versatile, dependable, predictable with low complication rate (OMS Reference, p474).
+- Versatile, dependable, predictable with low complication rate (OMS p474).
 - Allows simultaneous correction of vertical, AP and transverse deformity (p476).
 - Advancement: post-trauma, cleft, nasomaxillary hypoplasia, severe prognathism (p474).
 - Inferior positioning (VMD, cleft palate) needs bone grafts (p474).
@@ -29949,7 +29949,7 @@ To raise a shelf you take out a strip of wall and slide it up. The lower jaw is 
 
 ### Remember
 
-- For VME with gummy smile and overexposed anterior teeth (OMS Reference, p475).
+- For VME with gummy smile and overexposed anterior teeth (OMS p475).
 - Entire maxilla Le Fort I for superior movement under 5 mm (p476).
 - External reference: Kirschner wire in the nasal bridge (p477).
 - Pterygomaxillary dysjunction with a curved osteotome behind the tuberosity (p479).
@@ -30055,7 +30055,7 @@ If you have to push a drawer up a long way and the bottom gets in the way, you l
 
 ### Remember
 
-- Horseshoe-shaped osteotomy spares the nasal floor (OMS Reference, p477, p481).
+- Horseshoe-shaped osteotomy spares the nasal floor (OMS p477, p481).
 - For superior movement of 5-15 mm, reduced airway or 3-4 segments (p477).
 - More than 5-6 mm superior movement would shrink the nose and flare the alar bases (p481).
 - Transantral cut stops at the first molar to protect the greater palatine bundle (p481).
@@ -30164,7 +30164,7 @@ Pull soft toffee slowly and it stretches; pull it fast and it snaps; do not pull
 
 ### Remember
 
-- DO lengthens bone by moving osteotomized ends apart so new regenerate forms between them; soft tissues regenerate too (OMS Reference, p482).
+- DO lengthens bone by moving osteotomized ends apart so new regenerate forms between them; soft tissues regenerate too (OMS p482).
 - Three phases: latency (3-5 days), distraction, consolidation (6-12 weeks) (p482).
 - Rate usually 1 mm in 24 hours (0.5-1.3 mm), in 2-4 increments (p482).
 - Too slow: early consolidation; too fast: fibrous union (p482).
@@ -30243,7 +30243,7 @@ Devices take guidance from a mandibular reconstruction plate; a customized distr
 
 ### Source Case Figures
 
-(OMS Reference p500, caption of Fig. 28.22)
+(OMS p500, caption of Fig. 28.22)
 
 A 54-year-old with plexiform ameloblastoma of the anterior mandible: excision left a defect from right second premolar to left first premolar; transport disks on both sides (right with first and second molars, left with second premolar); distraction for **40 days at 0.75 mm/day**; device removed after **4 months** consolidation; tooth supported overdenture.
 
@@ -30261,7 +30261,7 @@ Imagine a gap in a railway line and one wagon used to fill it. The wagon rolls a
 
 ### Remember
 
-- Monofocal: one gap between two ends, for lengthening such as mandibular hypoplasia (OMS Reference, p483).
+- Monofocal: one gap between two ends, for lengthening such as mandibular hypoplasia (OMS p483).
 - Bifocal: one transport disk moved across a continuity defect (p483).
 - Trifocal: two transport disks from both sides meeting in the centre, for midline defects (p483).
 - TDDO reconstructs mandibular, maxillary and zygomatic defects and narrows alveolar clefts (p500).
@@ -30354,7 +30354,7 @@ Healing bone is a young plant tied to a stake. Shake the stake and it dies; pull
 
 ### Remember
 
-- Ossification is membranous with no endochondral component, after controlled microtrauma (OMS Reference, p483).
+- Ossification is membranous with no endochondral component, after controlled microtrauma (OMS p483).
 - Zones: primary mineralization fronts next to the cuts and a central fibrous interzone (p483).
 - Blood flow rises 8-10 times during distraction, then falls in consolidation (p484).
 - Poor stability or more than 1 mm a day gives fibrous tissue (p484).
@@ -30452,7 +30452,7 @@ The outside device has a steering wheel, but everyone can see it. The inside one
 
 ### Remember
 
-- A distractor is a nut and bolt mechanism with a rod fixed to both sides of the osteotomy (OMS Reference, p484).
+- A distractor is a nut and bolt mechanism with a rod fixed to both sides of the osteotomy (OMS p484).
 - Classified by relation to skin, anchorage, vector and site (p485).
 - External: large and multivector movements, vector changeable, but scars and pin track infection (p485).
 - Internal (semi-buried): psychosocial advantage but fixed vector and removal under general anesthesia (p485).
@@ -30535,7 +30535,7 @@ For a short step you jump, and for a wide ditch you build a bridge. When the jaw
 
 ### Remember
 
-- For large discrepancies that conventional orthognathic surgery cannot manage without instability or grafts (OMS Reference, p485-486).
+- For large discrepancies that conventional orthognathic surgery cannot manage without instability or grafts (OMS p485-486).
 - Mandibular advancement beyond 10 mm by BSSO is unstable (p486).
 - Maxillary advancement beyond 8 mm, especially in cleft, relapses and needs grafting (p486).
 - DO manages these with minimal relapse and no grafts (p486).
@@ -30632,7 +30632,7 @@ Lengthening a child's jaw is like letting down a hem while the child is still gr
 
 ### Remember
 
-- Used for syndromic and non-syndromic growth abnormalities and continuity defects (OMS Reference, p486-487).
+- Used for syndromic and non-syndromic growth abnormalities and continuity defects (OMS p486-487).
 - Multivector devices control the regenerate horizontally, vertically and mediolaterally (p487).
 - For a maxillary cant, distract the maxilla at Le Fort I too, or use maxillomandibular fixation (p487).
 - Advancement enlarges the pharyngeal airway: sleep apnea and Pierre Robin sequence (p490).
@@ -30711,7 +30711,7 @@ A cleft palate is full of scar, like a shirt that shrank in the wash. One big pu
 
 ### Remember
 
-- Revolutionized severe maxillary hypoplasia in cleft lip and palate and Crouzon and Apert syndromes (OMS Reference, p490).
+- Revolutionized severe maxillary hypoplasia in cleft lip and palate and Crouzon and Apert syndromes (OMS p490).
 - More stable than orthognathic surgery when discrepancy exceeds 8 mm (p490).
 - Rigid external distractor is the work horse at Le Fort I, II, III and monoblock (p490).
 
@@ -30788,7 +30788,7 @@ The skull of a baby is a jacket with open seams so that the brain can grow. If a
 
 ### Remember
 
-- Increases cranial vault volume in syndromic and non-syndromic craniosynostosis (OMS Reference, p501).
+- Increases cranial vault volume in syndromic and non-syndromic craniosynostosis (OMS p501).
 - Fused sutures raise intracranial pressure: copper beaten skull and Arnold Chiari malformation (p501).
 - Osteotomies parallel to the fused sutures with distractors across them (p501).
 - Less complex, no grafts, less time and blood replacement (p501).
@@ -30949,7 +30949,7 @@ Airway (A) is covered in the next topic.
 
 | Step | Action | Source |
 | --- | --- | --- |
-| 1 | Immediate general evaluation; airway, bleeding, circulation | p505-p506 |
+| 1 | Immediate general evaluation; airway, bleeding, circulation | p505-506 |
 | 2 | Systemic evaluation for head, chest, abdomen, spine injury | p505 |
 | 3 | Set priorities; do not rush into facial injury, do not delay for insignificant injury | p505 |
 | 4 | Soft tissue repair within 6-8 hours, fracture reduction and fixation first | p505 |
@@ -30961,7 +30961,7 @@ When a house is on fire you do not begin with the broken window. A smashed face 
 
 ### Remember
 
-- No fixed protocol governs treatment of an injured individual, but fundamental principles with a sound surgical basis should always be followed: prompt, thorough assessment; life-threatening situations quickly recognised and treated; specialised consultations (OMS Reference, p505).
+- No fixed protocol governs treatment of an injured individual, but fundamental principles with a sound surgical basis should always be followed: prompt, thorough assessment; life-threatening situations quickly recognised and treated; specialised consultations (OMS p505).
 - Early fatality can come from hemorrhage, shock, spinal cord injury, cardiac arrest and airway obstruction; intracranial hemorrhage with skull fracture, rib fracture with pneumothorax or hemothorax, and rupture of spleen or kidney are other immediate dangers (p505).
 - Do not rush into treating an obvious facial injury before complete evaluation, and do not delay it for an insignificant associated injury; soft tissue injuries should be treated within 6-8 hours or sooner; if possible fix fractures at the time of soft tissue repair, with fracture reduction and fixation done first (p505).
 - ABCD: A airway patency, B bleeding or hemorrhage control, C consciousness restoration and circulation maintenance, otherwise D death will follow (p506).
@@ -31138,7 +31138,7 @@ The tongue is tied to the front of the lower jaw. If that piece breaks loose, th
 
 ### Remember
 
-- Airway patency has priority, since adequate oxygenation is vital to life (OMS Reference, p506).
+- Airway patency has priority, since adequate oxygenation is vital to life (OMS p506).
 - Airway maintenance depends on: no anatomical or mechanical barrier, preserved laryngeal reflex, adequate pulmonary ventilation, integrity of the respiratory center (p506).
 - Causes of obstruction: inhalation of blood clot, vomit, saliva, mucus, teeth, bone or dentures; posterior tongue displacement after bilateral parasymphysis fracture; oropharynx occluded by soft palate after retroposition of a fractured maxilla (p506).
 - Nonsurgical measures: positioning, oropharyngeal toilet, suction, anterior traction of the tongue (suture or towel clip), disimpaction of the maxilla, temporary dental wiring of the mandible, mouth-to-mouth breathing, oro- or nasopharyngeal airways, endotracheal intubation (p507).
@@ -31353,7 +31353,7 @@ Also hampering healing: inaccurate skin repair, dead tissue, foreign body inclus
 | Entry and exit | Small entry, large ragged exit | Distorted on resistance |
 | Tissue effect | Teeth and bone fragments act as secondary missiles | Comminution, crushing around the track |
 | Infection risk | Extensive internal trauma | Devitalised muscle is a nidus for infection |
-| Source | OMS Reference (p512) | OMS Reference (p512) |
+| Source | OMS p512 | OMS p512 |
 
 ### In simple words
 
@@ -31361,7 +31361,7 @@ Before you close a suitcase you check that nothing is left inside that should no
 
 ### Remember
 
-- Thorough wound cleaning, gentle tissue handling and meticulous repair give excellent healing (OMS Reference, p508).
+- Thorough wound cleaning, gentle tissue handling and meticulous repair give excellent healing (OMS p508).
 - Repair facial lacerations at the earliest, preferably within 6-8 hours; because of the excellent blood supply, safe primary repair can be done even after 1 or 2 days (p508-509).
 - Prerequisites of repair: meticulous cleansing and hemostasis; betadine-moistened gauze over the wound; clean the skin with warm saline, dilute cetavlon or dilute hydrogen peroxide; never shave the eyebrows (p509).
 - Types: abrasion, contusion, hematoma, lacerated, incised, penetrating or punctured, crushed, gunshot (p509-511).
@@ -31546,7 +31546,7 @@ Also ask (p515): drug allergy, bleeding disorders, pre-existing systemic bone di
 | Feature | Direct violence | Indirect violence |
 | --- | --- | --- |
 | Examples | Fights, blows, fall, RTA, occupation hazards, iatrogenic | Fall from a height, counter coup fractures, excessive muscle contraction (coronoid process) |
-| Source | OMS Reference (p513) | OMS Reference (p513) |
+| Source | OMS p513 | OMS p513 |
 
 ### Levels of Consciousness
 
@@ -31557,7 +31557,7 @@ Also ask (p515): drug allergy, bleeding disorders, pre-existing systemic bone di
 | Semiconscious | Irrational answers |
 | Semi coma | Unconscious, responds to painful stimuli |
 | Coma | Unconscious, no response to painful stimuli |
-| Source | OMS Reference (p514) |
+| Source | OMS p514 |
 
 ### In simple words
 
@@ -31565,7 +31565,7 @@ Someone lying beside a fallen ladder may have fainted before the fall. Ask how i
 
 ### Remember
 
-- Facial skeleton in three parts: upper third (frontal bone), middle third (frontal bone to upper teeth or upper alveolus if edentulous), lower third (mandible) (OMS Reference, p513).
+- Facial skeleton in three parts: upper third (frontal bone), middle third (frontal bone to upper teeth or upper alveolus if edentulous), lower third (mandible) (OMS p513).
 - Fractures of the middle third and/or mandible are 'maxillofacial skeletal injuries' (p513).
 - Causes: direct violence, indirect violence, crush injuries (RTA, aeroplane crashes, mining accidents), high velocity missiles; predisposing local causes (cysts, osteomyelitis, tumors, third molars) and systemic bone diseases (p513).
 - Glasgow coma scale: eye opening (E) 4 to 1, best motor response (M) 6 to 1, best verbal response (V) 5 to 1 (Table 30.2, p514).
@@ -31734,7 +31734,7 @@ The **occlusal view** for mandible or maxilla and **intraoral periapical views**
 | Protein | Little | Not stated in the source |
 | Handkerchief | Does not stiffen | Stiffens (secretions do) |
 | Mixed with blood | Central circle rimmed by blood (halo, tram line) | Not stated in the source |
-| Source | OMS Reference (p516) | OMS Reference (p516) |
+| Source | OMS p516 | OMS p516 |
 
 ### In simple words
 
@@ -31742,7 +31742,7 @@ Clear water dripping from the ceiling after an earthquake may come from the tank
 
 ### Remember
 
-- Wash the face with warm saline or water and clean the mouth before examination; examine in an organised, sequential fashion (OMS Reference, p515).
+- Wash the face with warm saline or water and clean the mouth before examination; examine in an organised, sequential fashion (OMS p515).
 - Inspection: edema, ecchymosis, deformity, soft tissue wounds (measure length, breadth, depth), bleeding or CSF from nose and ear, periorbital edema, subconjunctival hemorrhage, Battle's sign (bruises behind the ear, skull fracture) (p515).
 - Cranial nerves: II, III, IV, VI (vision, ocular level, extraocular movements, pupils), VII (facial muscles), V (mastication and facial sensation) (p515).
 - CSF rhinorrhea in LeFort II and III fractures through a dural tear at the cribriform plate; tram line pattern, halo or ring test, salty taste, Dextrostix glucose, penicillin does not cross the blood-brain barrier (p516).
@@ -31955,7 +31955,7 @@ Next steps: prevention of infection and gradual rehabilitation of function (p520
 | Cost and setting | Inexpensive, outpatient, simple | Expensive hardware, operating room, prolonged anesthesia |
 | Complications | TMJ sequelae, myofibrosis, muscle atrophy, reduced bite force | Malocclusion, facial nerve palsy, scarring, second operation to remove hardware |
 | Healing | Callus, bridges small gaps | No callus, no bridging of small defect |
-| Source | OMS Reference (p518) | OMS Reference (p520) |
+| Source | OMS p518 | OMS p520 |
 
 ### Immobilization Periods
 
@@ -31964,7 +31964,7 @@ Next steps: prevention of infection and gradual rehabilitation of function (p520
 | Maxillary | 3-4 weeks | Sufficient for union |
 | Mandibular | 4-6 weeks | Varies with type and bone |
 | Condylar | 2-3 weeks | Prevention of TMJ ankylosis |
-| Source | OMS Reference (p520) |  |
+| Source | OMS p520 |  |
 
 ### In simple words
 
@@ -31972,7 +31972,7 @@ A broken plate goes back together by matching its pattern. In the jaws the patte
 
 ### Remember
 
-- Fracture: a sudden break in the continuity of bone, complete or incomplete (OMS Reference, p517).
+- Fracture: a sudden break in the continuity of bone, complete or incomplete (OMS p517).
 - Principal factors: dynamic factor (blow or impact; intensity and direction) and static factor (jaw; physiological age, physical condition, predisposing causes, anatomical weakness, muscle pull) (p517).
 - Classical signs: history of injury, pain, abnormal mobility, bleeding, crepitus, deformity, ecchymosis and edema, loss of function, radiographic evidence (p517-518).
 - Principles: reduction, fixation, immobilization (p518).
@@ -32182,7 +32182,7 @@ This horizontal wiring offers **strong fixation** (Fig. 30.6).
 | Risdon | 25 cm, 26-G | Second molars both sides | Horizontal base wire, strong fixation |
 | Ivy eyelet | 20 cm, 26-G | Two adjacent teeth; one or two per quadrant | Elastics or wires replaced singly |
 | Stout multiloop | Four 20 cm, 26-G, solder wire | Four posterior quadrants | Eyelets away from (elastics) or towards (wires) the occlusal plane |
-| Source | OMS Reference (p521-524) |  |  |
+| Source | OMS p521-524 |  |  |
 
 ### In simple words
 
@@ -32370,7 +32370,7 @@ Custom made appliances are fabricated for the individual patient, in **acrylic o
 | Material | Self-curing acrylic with 19-G wire reinforcement | Heat cure acrylic with bite blocks |
 | Features | Buccal and lingual flanges, occlusal surface open, optional hooks | Posterior bite blocks, anterior opening for feeding, buccal hooks, canine grooves |
 | Fixation | Interdental wiring or circummandibular wiring | Circumferential wiring (mandible), peralveolar wiring (maxilla) |
-| Source | OMS Reference (p525-526) | OMS Reference (p526-527) |
+| Source | OMS p525-526 | OMS p526-527 |
 
 ### In simple words
 
@@ -32378,7 +32378,7 @@ No teeth means no hooks, so you use the patient's denture or a splint as the han
 
 ### Remember
 
-- Custom splints (acrylic or cast metal) are indicated when wiring will not give adequate fixation, when horizontal splinting is needed without closing the mouth, when both jaws are edentulous, in growing children with mixed dentition, and in pregnant or mentally challenged patients where IML is not desirable (OMS Reference, p525).
+- Custom splints (acrylic or cast metal) are indicated when wiring will not give adequate fixation, when horizontal splinting is needed without closing the mouth, when both jaws are edentulous, in growing children with mixed dentition, and in pregnant or mentally challenged patients where IML is not desirable (OMS p525).
 - Lateral compression splint: mandibular arch, mainly children with mixed dentition; 19-G wire reinforcement; fixed by interdental or circummandibular wiring (p525-526).
 - Gunning splint: edentulous jaws; circumferential wiring to the mandible and peralveolar wiring to the maxilla (p526).
 - Peralveolar wiring through Kelsey-Fry bone awl introducer with 26-G wire in the canine region (p527).
@@ -32584,7 +32584,7 @@ Fixation is required in the majority of facial fractures (p528).
 | Scalp injury | Problematic | Can be used in scalp injuries |
 | Interference | Patient can interfere | Cannot interfere (mental derangement, cerebral irritation) |
 | Laboratory | Needs fabrication | No elaborate laboratory facilities |
-| Source | OMS Reference (p529-530) | OMS Reference (p530, p532) |
+| Source | OMS p529-530 | OMS p530, p532 |
 
 ### Antral Pack versus Balloon Catheter
 
@@ -32594,7 +32594,7 @@ Fixation is required in the majority of facial fractures (p528).
 | Route | Caldwell-Luc type antral approach; end out via incision or nasal antrostomy | Antral approach with nasal antrostomy; catheter drawn into the antrum with a hemostat |
 | Application | Laid in layers from the back of the floor, anteroposteriorly, not tight | Inflated slowly with 20 mL saline under direct vision |
 | Duration | Not more than 2 weeks | 1 to 2 weeks, removed after deflation through the nose |
-| Source | OMS Reference (p535) | OMS Reference (p535-536) |
+| Source | OMS p535 | OMS p535-536 |
 
 ### In simple words
 
@@ -32602,7 +32602,7 @@ A hanging lamp has to be tied to a beam that is not broken. The wires go from so
 
 ### Remember
 
-- Treatment without fixation: minimal displacement and mobility, green stick fractures, elderly edentulous high-risk patients without gross displacement (OMS Reference, p528).
+- Treatment without fixation: minimal displacement and mobility, green stick fractures, elderly edentulous high-risk patients without gross displacement (OMS p528).
 - Intraoral fixation alone: dentoalveolar fractures, unilateral maxillary fracture, dentulous mandibular body fracture with minimal displacement, edentulous mandibular body fractures (p528-529).
 - External fixation: plaster of Paris head cap or prefabricated head frames; Halo frame devised by Crewe in 1943 (p529).
 - Craniomaxillary fixation: skull to maxillary arch; craniomandibular fixation: mandibular arch to skull (p529-530).
@@ -32787,7 +32787,7 @@ Bone plate osteosynthesis can use (Figs 30.29A to C) (p536): **compression plate
 | Healing | Primary, no callus, gap less than 0.8 mm | Immediate jaw function; plate on the tension side |
 | Occlusion | Must be exact before fixation; no later correction | Can be adjusted (as with wires) |
 | Origin | European surgeons (AO) | Michelet 1973; Champy 1975 (Strasbourg) |
-| Source | OMS Reference (p537) | OMS Reference (p537-540) |
+| Source | OMS p537 | OMS p537-540 |
 
 ### In simple words
 
@@ -32795,7 +32795,7 @@ Bend a stick until it cracks: it opens on the outer side and squeezes on the inn
 
 ### Remember
 
-- Rigid internal fixation gives three-dimensional stability, removes or shortens IMF and reduces relapse (OMS Reference, p536).
+- Rigid internal fixation gives three-dimensional stability, removes or shortens IMF and reduces relapse (OMS p536).
 - Indications: absolute contraindication to IMF (epileptics, mentally retarded, asthmatics, alcoholics, drug abusers, pregnant women), early return to work, edentulous patients with bone loss, subcondylar and angle fractures needing early mobilization, atrophic mandible (p536).
 - Contraindications: heavily contaminated fractures with active infection, badly comminuted fractures, mixed dentition children, gross bone pathology (p536).
 - At least two screws on each side of the fracture; plates and screws of the same metal; titanium handled with titanium tipped instruments (p536).
@@ -32955,7 +32955,7 @@ Bend a stick until it cracks: it opens on the outer side and squeezes on the inn
 | Anterior (canine) | Alveolar process of the canine | Lateral boundary of the anterior nasal aperture, frontal process of the maxilla, frontal bone |
 | Middle (zygomatic) | Region of the first molar | Zygomaticoalveolar crest, zygomatic process of maxilla, frontal process of zygoma, zygomatic process of frontal bone |
 | Posterior (pterygoid) | Pterygoid process of the sphenoid | Pyramidal process of the palatine bone anchored to it |
-| Source | OMS Reference (p545) |  |
+| Source | OMS p545 |  |
 
 ### In simple words
 
@@ -32963,7 +32963,7 @@ The middle of the face is a matchbox standing on pillars. It is strong when you 
 
 ### Remember
 
-- Middle third: bounded superiorly by a line across the skull from the zygomaticofrontal suture of one side across the frontonasal and frontomaxillary sutures to the opposite zygomaticofrontal suture; inferiorly by the occlusal plane of the upper teeth (or upper alveolar ridge); posteriorly by the sphenoethmoidal junction, including the free margin of the pterygoid laminae (OMS Reference, p542).
+- Middle third: bounded superiorly by a line across the skull from the zygomaticofrontal suture of one side across the frontonasal and frontomaxillary sutures to the opposite zygomaticofrontal suture; inferiorly by the occlusal plane of the upper teeth (or upper alveolar ridge); posteriorly by the sphenoethmoidal junction, including the free margin of the pterygoid laminae (OMS p542).
 - Eight paired and two unpaired bones: two maxillae, palatines, zygomatic bones, zygomatic processes of temporal bones, nasal, lacrimal, inferior conchae, pterygoid plates; ethmoid with conchae and vomer unpaired (p542).
 - The midface acts as a cushion, like a matchbox in front of the cranium, dissipating force to protect the brain (p543).
 - The frontal bone and sphenoid body form an inclined plane at about 45 degrees to the occlusal plane; fractured midface is displaced backward slightly and downward markedly, giving premature gagging, anterior open bite and a lengthened face (p543).
@@ -33110,7 +33110,7 @@ Midface fracture patterns are far more complex than those produced in LeFort's l
 | Erich, 1942 | Direction of fracture line; relation to zygoma; level | Horizontal, pyramidal, transverse; subzygomatic, suprazygomatic; low, mid, high |
 | Rowe and Williams, 1985 | Dentoalveolar involvement and region | Central, lateral; central with teeth, combined central and lateral |
 | Marciani, 1993 | LeFort with NOE, nasal and cranial base components | I/Ia, II/IIa/IIb, III/IIIa/IIIb, IV/IVa/IVb/IVc |
-| Source | OMS Reference (p547-551) |  |
+| Source | OMS p547-551 |  |
 
 ### In simple words
 
@@ -33118,7 +33118,7 @@ Le Fort's lines are like the marked folds on a map. Real maps tear a little besi
 
 ### Remember
 
-- Classification is mainly helpful for communication (OMS Reference, p547).
+- Classification is mainly helpful for communication (OMS p547).
 - LeFort (1901, Paris): cadaver experiments divided fractures into LeFort I, II, III (p547).
 - Erich (1942): horizontal, pyramidal, transverse; subzygomatic versus suprazygomatic; low, mid, high level (p547).
 - Rowe and Williams (1985): fractures not involving, or involving, the teeth and alveolus; central and lateral regions (p548, p551).
@@ -33281,7 +33281,7 @@ Draw the three LeFort lines on a frontal midface outline and a table of Marciani
 | Pterygoid laminae | Lower third and upper two-thirds junction | About midway from the base | At the base |
 | Face | Slight edema; no disfigurement | Ballooning, moon face, black eye, flat nose | Panda facies, raccoon eyes, dish face |
 | Other | Cracked cup sound, open bite | Step at infraorbital margins, CSF leak possible | Frontozygomatic separation, CSF rhinorrhea, mobile as a single block |
-| Source | OMS Reference (p548) | OMS Reference (p548-549) | OMS Reference (p549-550) |
+| Source | OMS p548 | OMS p548-549 | OMS p549-550 |
 
 ### In simple words
 
@@ -33289,7 +33289,7 @@ Hold the upper teeth and rock. If only the shelf of teeth moves it is level one,
 
 ### Remember
 
-- LeFort I (low-level, subzygomatic, horizontal, Guerin, floating): pterygomaxillary disjunction; fracture line above the apices; pterygoid laminae fractured at the junction of lower third and upper two-thirds; usually bilateral; 'cracked cup' sound on percussion (OMS Reference, p548).
+- LeFort I (low-level, subzygomatic, horizontal, Guerin, floating): pterygomaxillary disjunction; fracture line above the apices; pterygoid laminae fractured at the junction of lower third and upper two-thirds; usually bilateral; 'cracked cup' sound on percussion (OMS p548).
 - LeFort II (pyramidal): force from anterior direction from glabella to alveolar margin; line below the frontonasal suture, across the lacrimal bones, inferior orbital margin, below the zygomatic buttress; pterygoid laminae fractured midway from the base; ballooning or moon face, black eye, bilateral subconjunctival hemorrhage in the medial half of the eye, depressed nasal bridge, CSF leak possible (p548-549).
 - LeFort III (transverse, suprazygomatic, high-level, craniofacial disjunction): force from the lateral side; separation of the entire middle third from the cranial base; panda facies, raccoon eyes, dish face, CSF rhinorrhea; mobility of the whole skeleton as one block (p549-550).
 - Midline separation: a natural line of weakness at the sutural interface between the palatine bones of the maxilla, usually with high-level impact; associated zygomatic fractures (p550).
@@ -33469,7 +33469,7 @@ In **1985** Rowe changed this classification to stable and unstable varieties, s
 | Frequency | 18% | 77% | 5% |
 | Pattern | Incomplete, one or more articulations; ZF suture unaffected | Complete fractures of all articulations, mild-to-moderate displacement | Comminution of lateral orbit, extensive posterior and lateral displacement, arch segmentation |
 | Treatment | No reduction (stable) | ORIF of anterior buttresses via eyelid and intraoral incisions; align greater wing of sphenoid | Coronal exposure to restore facial width and sphenoid wing alignment; panfacial or LeFort association |
-| Source | OMS Reference (p553) | OMS Reference (p554) | OMS Reference (p554) |
+| Source | OMS p553 | OMS p554 | OMS p554 |
 
 ### Ogata Classification and Treatment
 
@@ -33478,7 +33478,7 @@ In **1985** Rowe changed this classification to stable and unstable varieties, s
 | Shear (gap or deviation) | Medial or lateral | High-energy; two point fixation with plates including ZF (flowchart: 2 or 3 point at ZF) |
 | Greenstick (no gap) | Medial | Risk of setback; at least one point plate fixation (ZF or infraorbital) |
 | Greenstick (no gap) | Lateral | Reduction only, no plating |
-| Source | OMS Reference (p555) |  |
+| Source | OMS p555 |  |
 
 ### In simple words
 
@@ -33486,7 +33486,7 @@ The cheekbone is a stool with several legs. A blow pushes the seat in and the le
 
 ### Remember
 
-- Zygomatic complex (zygomaticomaxillary or tripod fracture); 'tetrapod' is more accurate because four sutures are disrupted: zygomaticotemporal, zygomaticomaxillary, frontozygomatic, zygomaticosphenoid (OMS Reference, p551).
+- Zygomatic complex (zygomaticomaxillary or tripod fracture); 'tetrapod' is more accurate because four sutures are disrupted: zygomaticotemporal, zygomaticomaxillary, frontozygomatic, zygomaticosphenoid (OMS p551).
 - The zygoma is like a four-pointed star (frontal, temporal, medial orbital rim, buttress) and articulates with frontal, sphenoid, maxillary and temporal bones (p552).
 - Rowe: displacement by rotation about the vertical axis and the longitudinal axis (p552).
 - Rowe and Killey (1968): types I to VIII; Rowe's modified (1985): groups A, B, C (p552-553).
@@ -33629,7 +33629,7 @@ Diplopia is common early, mainly from **edema and hemorrhage** around the extrao
 | Cause | Detached lens or globe injury | Edema, muscle entrapment, fat herniation, nerve injury, change in orbital shape |
 | Action | Immediate ophthalmologist | Hess chart, forced duction, reduction and fixation |
 | Frequency | Not stated | 10-40% of zygomatic injuries |
-| Source | OMS Reference (p556) | OMS Reference (p556) |
+| Source | OMS p556 | OMS p556 |
 
 ### Edema versus Entrapment Diplopia
 
@@ -33638,7 +33638,7 @@ Diplopia is common early, mainly from **edema and hemorrhage** around the extrao
 | Pattern | Extreme upward and downward gaze; general orbital edema | Complete lack of movement in one direction (neural: upward and lateral gaze) |
 | Course | Resolves in 5-7 days; Hess improves rapidly | Hess unchanged in the first week; permanent in 3-15% |
 | Forced duction | Distinguished from entrapment by this test (result not stated for edema) | Cannot rotate the globe superiorly |
-| Source | OMS Reference (p557-558) | OMS Reference (p557-558) |
+| Source | OMS p557-558 | OMS p557-558 |
 
 ### In simple words
 
@@ -33646,7 +33646,7 @@ Seeing double is like two cameras that no longer point at the same spot. Swellin
 
 ### Remember
 
-- Diplopia: a blurred, double vision, temporary or permanent; distinguish monocular from binocular (OMS Reference, p556).
+- Diplopia: a blurred, double vision, temporary or permanent; distinguish monocular from binocular (OMS p556).
 - Monocular diplopia (one eye with the other closed) needs immediate ophthalmologist attention: detached lens or globe injury (p556).
 - Binocular diplopia occurs in approximately 10-40% of zygomatic injuries (p556).
 - Causes: physical interference, functional interference, neurological causes (p556).
@@ -33770,7 +33770,7 @@ Related earlier points: **retrobulbar hemorrhage causes temporary blindness and 
 | Cause | Orbital volume loss, enlarged bony orbit, lost ligament support, fibrosis and fat atrophy | Hemorrhage behind the globe |
 | Vision | May have diplopia | Temporary blindness or reduced vision; pain, dilated pupil, ophthalmoplegia |
 | Treatment | Early surgery: space-occupying material or cartilage graft | Ice, sedative, bed rest, IV mannitol, dexamethasone 3 mg/kg every 6 hours |
-| Source | OMS Reference (p558-560) | OMS Reference (p560) |
+| Source | OMS p558-560 | OMS p560 |
 
 ### In simple words
 
@@ -33778,7 +33778,7 @@ If the floor of a box gives way, what is inside sinks. The eye looks sunken for 
 
 ### Remember
 
-- Enophthalmos: inward sinking of the eye; causes: loss or decrease of orbital content volume, increased bony orbital volume, loss of ligament support, post-traumatic fibrosis, scar contraction and fat atrophy, or a combination (OMS Reference, p558).
+- Enophthalmos: inward sinking of the eye; causes: loss or decrease of orbital content volume, increased bony orbital volume, loss of ligament support, post-traumatic fibrosis, scar contraction and fat atrophy, or a combination (OMS p558).
 - Initially difficult to diagnose because soft tissue edema produces relative enophthalmos (p558).
 - Clinical features: accentuated hooding of the upper eyelid; reduced anterior projection of the globe seen from above (p559).
 - Correct surgically as soon as possible; secondary correction is difficult because of fibrosis; use space-occupying material behind the globe (glass beads, silicone, sponges, hydroxyapatite, Teflon beads) or cartilage grafts (p559-560).
@@ -33893,7 +33893,7 @@ Manual reduction can be carried out in **all fresh fractures where the fragments
 | Propescu and Burlibasa (1966) | Impacted, no instruments | Rubber catheter through the nostrils, four ends |
 | Rowe and Hayton Williams forceps | Impacted; split palate | Paired prongs in the nasal floor and palate; buccal compression |
 | Elastic traction | Fracture 10-14 days old, partly consolidated | Intraoral or extraoral; replaced by IMF |
-| Source | OMS Reference (p561-562) |  |
+| Source | OMS p561-562 |  |
 
 ### In simple words
 
@@ -33901,7 +33901,7 @@ To straighten a lid you use the box it fits. The lower jaw is the box, so put th
 
 ### Remember
 
-- Principles: reduction and fixation of the fractured bones to one another and to the skull; restoration of occlusion is a must; restore the bony framework and buttresses; as early as possible (OMS Reference, p561).
+- Principles: reduction and fixation of the fractured bones to one another and to the skull; restoration of occlusion is a must; restore the bony framework and buttresses; as early as possible (OMS p561).
 - Minibone plates have largely replaced conservative methods; both methods splint both jaws when the maxillary alveolar process is involved (p561).
 - Immobilization to the skull about 6-8 weeks; IMF 3-4 weeks; no IMF needed after miniplate osteosynthesis (p561).
 - Manual reduction in fresh, non-impacted fractures after arch bars; the lower jaw is the template (p561).
@@ -34030,7 +34030,7 @@ Manson et al. (1990) described maxillary fractures in relation to impact energy 
 | Movement | No maxillary movement | | |
 | Treatment | **IMF and elastics** | **ORIF** | |
 
-Abbreviations: IMF, intermaxillary fixation; ORIF, open reduction and internal fixation (p563). (Compare the zygomatic energy figures of the same author in Chapter 31, `OMS Reference` (p553-554).)
+Abbreviations: IMF, intermaxillary fixation; ORIF, open reduction and internal fixation (p563). (Compare the zygomatic energy figures of the same author in Chapter 31, OMS p553-554.)
 
 ### Conservative Methods
 
@@ -34040,7 +34040,7 @@ Abbreviations: IMF, intermaxillary fixation; ORIF, open reduction and internal f
 | Monomaxillary fixation | Unilateral or higher fractures, tooth-bearing segment intact | 6 weeks |
 | IMF | Occlusal control | 3-4 weeks |
 | Wire suspension | Added support above the fracture line | Skull fixation about 6-8 weeks |
-| Source | OMS Reference (p561-562) |  |
+| Source | OMS p561-562 |  |
 
 ### In simple words
 
@@ -34048,7 +34048,7 @@ If a wall panel has only slipped, you can hang it from the beam above. If it is 
 
 ### Remember
 
-- Conservative treatment when surgery is not possible (poor general condition) or with extensive comminution and tissue loss; also supplementary to surgery (OMS Reference, p562).
+- Conservative treatment when surgery is not possible (poor general condition) or with extensive comminution and tissue loss; also supplementary to surgery (OMS p562).
 - Supervised spontaneous healing: slight mobility with undisturbed occlusion; avoid chewing 2-3 weeks, liquid or semisolid diet (p562).
 - Monomaxillary fixation: arch bar or palatal acrylic plate; maintained 6 weeks; IMF 3-4 weeks (p562).
 - LeFort I: zygomatic arch suspension (plus piriform aperture if needed); LeFort II: zygomatic arch or frontal bone suspension, intraosseous wiring at infraorbital margins; LeFort III: intraosseous wiring at the zygomaticofrontal sutures and bilateral frontomalar suspension (p562-563).
@@ -34149,7 +34149,7 @@ Draw the suspension points for LeFort I, II and III and the nine incisions for e
 | Rim | Infraorbital rim intact |
 | Diagnosis | Forced duction; hanging drop on Waters view; CT |
 | Treatment | Exploration and silastic or bone graft; balloon or gauze pack |
-| Source | OMS Reference (p564) |
+| Source | OMS p564 |
 
 ### In simple words
 
@@ -34157,7 +34157,7 @@ Press on a full balloon in a cardboard box and the box bursts at its thinnest si
 
 ### Remember
 
-- True blow-out fracture: direct trauma to the orbit by an object larger than the globe (cricket ball); hydraulic pressure rise in the orbit plus forces on the bone (OMS Reference, p564).
+- True blow-out fracture: direct trauma to the orbit by an object larger than the globe (cricket ball); hydraulic pressure rise in the orbit plus forces on the bone (OMS p564).
 - The orbital floor gives way into the maxillary sinus; orbital fat and sometimes inferior rectus and inferior oblique prolapse like a hernia; the infraorbital rim remains intact (p564).
 - May go unnoticed because of edema, hematoma and the intact rim; enophthalmos, restricted extraocular movement, diplopia (p564).
 - Diagnosis: forced duction test; hanging drop appearance on the PA Waters view; CT (p564).
@@ -34229,7 +34229,7 @@ Press on a full balloon in a cardboard box and the box bursts at its thinnest si
 
 - In the majority of cases **early operation is advisable**, provided there are **no ophthalmic or cranial complications**. With **gross periorbital edema and ecchymosis**, operation can be **postponed 3-5 days**, but **not more than 2 weeks**.
 - **Stable fractures**: **simple elevation** is sufficient because of high stability from the **integrity of the temporal fascia and interdigitation of the fracture lines**; **no additional fixation** is required after reduction. **Type 1**: no treatment; **Type 2**: unless vertically displaced; **Types 3 and 4(a)**: open reduction may be required and transosseous wiring is advisable.
-- **Unstable fractures** need **open reduction and transosseous wiring or bone plating**: **Type 4(b)**; **Types 5, 6, 7, 8**. (Types refer to Rowe and Killey, Chapter 31, `OMS Reference` (p552).)
+- **Unstable fractures** need **open reduction and transosseous wiring or bone plating**: **Type 4(b)**; **Types 5, 6, 7, 8**. (Types refer to Rowe and Killey, Chapter 31, OMS p552.)
 
 ### Operative Approaches
 
@@ -34307,7 +34307,7 @@ Signs and symptoms are **cosmetic, neurological, antral, masticatory, ophthalmic
 | Plane and instrument | Between temporal fascia and muscle; Bristow's elevator | Supraperiosteal; Monks' pointed curved elevator |
 | Movement | Upward, forward and outward; snap on reduction | Upward, forward and outward |
 | Aftercare | No pressure 5-7 days; not on the operated side | Temporary antral pack or balloon support |
-| Source | OMS Reference (p567-568) | OMS Reference (p568, p570) |
+| Source | OMS p567-568 | OMS p568, p570 |
 
 ### In simple words
 
@@ -34315,7 +34315,7 @@ A dented car door can be pushed out from behind without cutting the paint. In th
 
 ### Remember
 
-- Early operation is advisable unless ophthalmic or cranial complications exist; with gross periorbital edema postpone 3-5 days but not more than 2 weeks (OMS Reference, p564).
+- Early operation is advisable unless ophthalmic or cranial complications exist; with gross periorbital edema postpone 3-5 days but not more than 2 weeks (OMS p564).
 - Stable fractures: simple elevation sufficient; unstable fractures need open reduction with transosseous wiring or plating (p564).
 - Approaches: temporal fossa (Gilles et al. 1927), buccal sulcus (Keen 1909), lateral coronoid (Quinn 1977), percussion hook or Carroll-Girard screw, intranasal transantral, towel clip (Todd and Carter 2005), endoscopic (2008), modified Gillies (Swanson 2012), coronal (p565-567).
 - Gillies: 2-2.5 cm incision at 45 degrees to the zygomatic arch in the temporal region; Bristow's elevator between temporal fascia and muscle; snap sound on reduction (p567-568).
@@ -34453,7 +34453,7 @@ Draw the Gillies plane between the temporal fascia and the temporalis muscle wit
 | Force | Direct, violent, anterior | From the side |
 | Bones | Nasal bones, frontal process of maxilla, lacrimal bones, septum; fragments into orbit or ethmoid | One nasal bone medially, or both nasal bones and septum with lateral shift ('open book') |
 | Associated | Nasolacrimal ducts, ethmoid, cribriform plate; telecanthus; septal buckling | Septum displaced from the maxillary crest, vomerine groove or anterior nasal spine; vertical septal fractures |
-| Source | OMS Reference (p574-575) | OMS Reference (p575) |
+| Source | OMS p574-575 | OMS p575 |
 
 ### Instruments for Nasal Fracture Reduction
 
@@ -34462,7 +34462,7 @@ Draw the Gillies plane between the temporal fascia and the temporalis muscle wit
 | Walsham's forceps | Laterally displaced nasal bones: unpadded blade in the nose, padded blade on the skin |
 | Howarth's periosteal elevator | Inferiorly or medially displaced bones lifted upward and laterally |
 | Asche's septal forceps | Realign the septum in the vomer groove; elevate the nasal bridge |
-| Source | OMS Reference (p576) |
+| Source | OMS p576 |
 
 ### In simple words
 
@@ -34470,7 +34470,7 @@ A squashed paper cone can be opened again by putting something inside and liftin
 
 ### Remember
 
-- Incidence is high because of the prominent position of the nose; usually direct injury; repair within 7-10 days; children treated conservatively with closed reduction (OMS Reference, p574, p576).
+- Incidence is high because of the prominent position of the nose; usually direct injury; repair within 7-10 days; children treated conservatively with closed reduction (OMS p574, p576).
 - Anterior (smash) injuries: nasal bones, frontal process of the maxilla, lacrimal bones, septum; telecanthus; lateral injuries: 'open book' fracture (p574-575).
 - Diagnosis: history, bleeding, pain, swelling, obstruction, loss of smell, depressed bridge; X-rays: lateral nasal bones, 15 or 30 degree occipitomental, small dental film; CT for higher fractures (p576).
 - Closed reduction under local anesthesia with or without sedation or GA, never intravenous sedation alone (laryngeal spasm risk) (p576).
@@ -34631,7 +34631,7 @@ Figure 33.2 caption: the mandible is strengthened by the development of **massiv
 | Body-ramus junction | Body considerably thicker than the ramus; curvature of trajectories | Angle fracture |
 | Dentition | Impacted lower third molars, long canine roots; age, tooth loss and resorption reduce height | Fracture at the compromised site |
 | Condylar neck | Slender neck; direct violence to the chin | Condylar fracture, one or both; protects the middle cranial fossa |
-| Source | OMS Reference (p579) |  |
+| Source | OMS p579 |  |
 
 ### Blood Supply versus Nerve Supply Points in Mandibular Fractures
 
@@ -34640,7 +34640,7 @@ Figure 33.2 caption: the mandible is strengthened by the development of **massiv
 | Source | Central: inferior alveolar artery; peripheral: periosteum | Inferior alveolar nerve |
 | Effect of fracture | Torn vessels: ecchymosis and hematoma; sublingual hematoma if lingual periosteum is torn | Paresthesia or anesthesia of the lower lip on the affected side |
 | Recovery or protection | Intact periosteum maintains collateral supply; minimal stripping in atrophic jaw | Complete severance regenerates in 3-12 months; needs approximation, no infection, fixation, no intervening tissue |
-| Source | OMS Reference (p579) | OMS Reference (p580) |
+| Source | OMS p579 | OMS p580 |
 
 ### In simple words
 
@@ -34648,7 +34648,7 @@ The neck of the condyle is a fuse. A hard blow to the chin blows the fuse, and t
 
 ### Remember
 
-- The mandible is the largest, heaviest and strongest bone of the face; a normal mandible gives a normal airway and facial contour, and a solid movable mandible allows chewing, swallowing and speech (OMS Reference, p578).
+- The mandible is the largest, heaviest and strongest bone of the face; a normal mandible gives a normal airway and facial contour, and a solid movable mandible allows chewing, swallowing and speech (OMS p578).
 - Horseshoe or parabola shape; angle curvature 110-140 degrees; compared to an archery bow, strongest at its center and weakest at its ends where it often breaks; energy of 44.6-74.4 kg/m is required to fracture it (p578).
 - Compact outer and inner cortical plates with central spongiosa whose trabeculae follow the lines of maximum stress; lower body is dense cortex with little spongiosa; alveolar plates thin and change throughout life (p578).
 - Bony trajectories transmit and disperse masticatory forces toward the condyles and so protect the middle cranial fossa (p579).
@@ -34799,7 +34799,7 @@ Explanations given in the text:
 | Depressor group | Anterior to the line through the anterior border of the masseter | Downward and backward pull |
 | Elevator group | Ramus | Upward, forward and medial pull |
 | Masseter and medial pterygoid | Splint the ramus | Comminuted ramus fractures show minimum displacement |
-| Source | OMS Reference (p580); elevator pull direction (p583) |  |
+| Source | OMS p580; elevator pull direction (p583) |  |
 
 ### Displacement Pattern by Fracture Site
 
@@ -34810,7 +34810,7 @@ Explanations given in the text:
 | Canine, bilateral | Oblique forward and medially, inner to outer plate | Whole anterior section posterior: tongue fall, airway obstruction |
 | Body | Unfavorable: alveolar margin downward and backward | Vertical displacement reduced; medial or lingual displacement increased |
 | Edentulous body, bilateral | Atrophic molar region, near posterior mylohyoid attachment | Bucket handle downward and backward angulation: respiratory distress |
-| Source | OMS Reference (p580-581) |  |
+| Source | OMS p580-581 |  |
 
 ### In simple words
 
@@ -34818,7 +34818,7 @@ Muscles are ropes tied to the pieces. Once the bone breaks, each rope pulls its 
 
 ### Remember
 
-- Muscles of facial expression attached to the outer anterior mandible and inserted into skin exert no effect on displacement; mylohyoid, geniohyoid, genioglossus and anterior belly of digastric act centripetally, so fragments collapse posteriorly or medially (OMS Reference, p580).
+- Muscles of facial expression attached to the outer anterior mandible and inserted into skin exert no effect on displacement; mylohyoid, geniohyoid, genioglossus and anterior belly of digastric act centripetally, so fragments collapse posteriorly or medially (OMS p580).
 - Lateral pterygoid inserts into the medial fossa of the condyle: in condylar fractures the head is displaced anteriorly and medially and may rotate laterally by spasm (p580).
 - The mandible anterior to a line through the anterior margin of the masseter is influenced by the depressor group, the ramus by the elevator group (p580).
 - Factors in displacement: direction and intensity of the force, site and direction of the fracture line, muscle pull, presence or absence of teeth, extent of soft tissue wounds (p580).
@@ -34958,7 +34958,7 @@ The table prints symphysis 16% and rest of the body 22% beside body fractures 38
 
 ### Kruger's General Classification (Figs 33.3A to E)
 
-(`OMS Reference` (p582); Fig. 33.3: A simple fracture; B greenstick fracture, straight line fractured cortex, dotted line bent cortex; C compound comminuted fracture; D compound fracture, arrow exposed bone; E simple comminuted fracture)
+(OMS p582; Fig. 33.3: A simple fracture; B greenstick fracture, straight line fractured cortex, dotted line bent cortex; C compound comminuted fracture; D compound fracture, arrow exposed bone; E simple comminuted fracture)
 
 > **Simple or closed:** "The linear fracture, which does not have communication with the exterior or the interior. Such a fracture does not produce a wound open to the external environment either through the skin, mucosa or periodontal membrane. It may or may not be displaced." (OMS Reference p582)
 
@@ -35033,7 +35033,7 @@ Source difference inside the chapter: the text list gives eight regions (symphys
 | Impacted | One fragment driven firmly into the other; no clinical movement | Rare in the mandible, commoner in the maxilla |
 | Greenstick | One cortex broken, the other bent; incomplete | Young children, resilient growing bone |
 | Pathological | Spontaneous fracture from mild injury or normal muscle contraction | Pre-existing bone disease |
-| Source | OMS Reference (p582) |  |
+| Source | OMS p582 |  |
 
 ### Rowe and Killey versus Dingman and Natvig
 
@@ -35041,7 +35041,7 @@ Source difference inside the chapter: the text list gives eight regions (symphys
 | --- | --- | --- |
 | Basis | Involvement of basal bone | Anatomic region of the mandible |
 | Categories | Dentoalveolar; basal bone single, double, bilateral or multiple | Symphysis, canine, body, angle, ramus, coronoid, condylar, dentoalveolar (text); seven regions numbered in Fig. 33.4 |
-| Source | OMS Reference (p582) | OMS Reference (p582-583) |
+| Source | OMS p582 | OMS p582-583 |
 
 ### Causes of Weakness in a Pathological Fracture
 
@@ -35051,7 +35051,7 @@ Source difference inside the chapter: the text list gives eight regions (symphys
 | Developmental | Osteopetrosis, osteogenesis imperfecta |
 | Systemic | Reticuloendothelial diseases, Paget's disease, osteomalacia, severe anemia |
 | Localized skeletal | Cysts, odontomas, tumors, osteomyelitis, osteoradionecrosis, impacted third molar |
-| Source | OMS Reference (p582) |
+| Source | OMS p582 |
 
 ### In simple words
 
@@ -35237,7 +35237,7 @@ Such a classification helps in: **patient selection and treatment planning; eval
 | | A5 | LeFort II |
 | | A6 | LeFort III |
 
-(`OMS Reference` (p584-585); the table is assembled from the text list.) For S categories the text adds: **the risk of infection and healing depends on the condition of the soft tissues surrounding the fracture** (p585).
+(OMS p584-585; the table is assembled from the text list.) For S categories the text adds: **the risk of infection and healing depends on the condition of the soft tissues surrounding the fracture** (p585).
 
 ### Fracture Formula and Grades of Severity
 
@@ -35264,7 +35264,7 @@ The example is printed "FO" with the letter O in the source text; it corresponds
 | Horizontally unfavorable | Alveolar margin downward and backward | Upward movement of the posterior fragment unopposed; a posterior tooth meeting a maxillary tooth may prevent it |
 | Vertically favorable | Outer (buccal) plate obliquely backward and lingually (occlusal view) | Resists the medial pull of the medial pterygoid and mylohyoid |
 | Vertically unfavorable | Inner (lingual) plate obliquely backward and buccally | Medial pterygoid pulls the posterior fragment inward |
-| Source | OMS Reference (p583-584) |  |
+| Source | OMS p583-584 |  |
 
 ### Kazanjian and Converse Classification with Management
 
@@ -35275,7 +35275,7 @@ The example is printed "FO" with the letter O in the source text; it corresponds
 | II | One side; short edentulous posterior fragment | Favorable: interdental wiring or arch bars, minor displacement accepted; unfavorable: open reduction with direct fixation |
 | II | One side; long edentulous posterior fragment | No displacement: conservative; vertical and medial displacement: open reduction and fixation |
 | III | Both fragments edentulous | Minimal displacement: gunning type splints; unfavorable simple: open reduction and fixation; compound: surgical intervention |
-| Source | OMS Reference (p584) |  |
+| Source | OMS p584 |  |
 
 ### AO Classification (FLOSA) Codes
 
@@ -35286,7 +35286,7 @@ The example is printed "FO" with the letter O in the source text; it corresponds
 | O | Occlusion | O0 none, O1 malocclusion, O2 nonexistent (edentulous) |
 | S | Soft tissue | S0 closed, S1 open intraorally, S2 open extraorally, S3 open intra- and extraorally, S4 soft tissue defect |
 | A | Associated fractures | A0 none, A1 tooth, A2 nasal bone, A3 zygoma, A4 LeFort I, A5 LeFort II, A6 LeFort III |
-| Source | OMS Reference (p584-585) |  |
+| Source | OMS p584-585 |  |
 
 ### In simple words
 
@@ -35294,7 +35294,7 @@ Some breaks are cut at a slant so that pulling closes them, like a hook, and oth
 
 ### Remember
 
-- Favorability classification is aimed at angle fractures: the fracture line is favorable when muscle pull resists displacement and unfavorable when it distracts the fragments (OMS Reference, p583).
+- Favorability classification is aimed at angle fractures: the fracture line is favorable when muscle pull resists displacement and unfavorable when it distracts the fragments (OMS p583).
 - Horizontally favorable: line from the alveolar margin downward and forward; horizontally unfavorable: downward and backward, unopposed upward pull unless a posterior tooth contacts a maxillary tooth (p583-584).
 - Vertically favorable: line from the outer buccal plate obliquely backward and lingually; vertically unfavorable: from the inner lingual plate obliquely backward and buccally, medial pull by the medial pterygoid (p584).
 - Kazanjian and Converse: Class I teeth on both sides of the line; Class II teeth on one side only; Class III both fragments edentulous (p584).
@@ -35441,7 +35441,7 @@ Some breaks are cut at a slant so that pulling closes them, like a hook, and oth
 | Bone | Soft; pliable cancellous bone, thin plates; taut periosteum | Compact cortices with spongiosa |
 | Healing | Faster, early union, excellent remodeling | Slower; recommended immobilization about 6 weeks |
 | Typical treatment | Supervised healing, lateral compression splint | Closed reduction with IMF or open reduction with plates |
-| Source | OMS Reference (p586) | OMS Reference (p586-587) |
+| Source | OMS p586 | OMS p586-587 |
 
 ### In simple words
 
@@ -35449,7 +35449,7 @@ A child's bone is a green twig: it bends and splits on one side but holds. It al
 
 ### Remember
 
-- Mandibular fractures are common because of the prominence and relative lack of support of the mandible; the first description was in an Egyptian papyrus of 1650 BC and Hippocrates first described reapproximation and immobilization with circumdental wires and external bandaging (OMS Reference, p586).
+- Mandibular fractures are common because of the prominence and relative lack of support of the mandible; the first description was in an Egyptian papyrus of 1650 BC and Hippocrates first described reapproximation and immobilization with circumdental wires and external bandaging (OMS p586).
 - Facial fractures are under 2% before the 5th year, yet the mandible is the commonest fractured bone in children (p586).
 - Reasons for fewer fractures in children: sheltered atmosphere, decreased facial mass and proportion, soft bone, pliable cancellous bone with thin buccal and lingual plates, and taut periosteum (p586).
 - Child's advantages: faster healing and early union with excellent osteogenic and remodeling capacity; adaptation as deciduous teeth shed and permanent teeth erupt (p586).
@@ -35607,7 +35607,7 @@ Open reduction was previously **reserved for displaced fractures in the angle an
 | Merits | Simple, low cost, noninvasive | Direct vision; stable fixation by better approximation; no IMF needed; early return to work |
 | Indications | Nondisplaced favorable, grossly comminuted, atrophic edentulous, lack of soft tissue cover, children with tooth buds, coronoid | Displaced unfavorable, multiple, midface or condylar fractures, IMF contraindicated or impossible, patient comfort |
 | Contraindications | Not stated for closed reduction | GA or long procedure inadvisable, severe comminution with soft tissue loss, gross infection, patient refusal |
-| Source | OMS Reference (p586-587) | OMS Reference (p588) |
+| Source | OMS p586-587 | OMS p588 |
 
 ### In simple words
 
@@ -35615,7 +35615,7 @@ If two halves of a torn photograph meet at the edge but one is tilted, the pictu
 
 ### Remember
 
-- Most mandibular fractures can be treated by closed reduction: simple, low cost, noninvasive; significant displacement does not preclude it (OMS Reference, p586).
+- Most mandibular fractures can be treated by closed reduction: simple, low cost, noninvasive; significant displacement does not preclude it (OMS p586).
 - Teeth guide reduction, but occlusion can mislead with lingual inclination of fragments; check pre-existing occlusal abnormalities such as anterior open bite and wear facets (p587).
 - Dental wiring or arch bars then IMF; average immobilization 6 weeks, longer in old edentulous patients (p587).
 - Edentulous: Gunning splint; many body fractures need only horizontal fixation: Risdon's horizontal wiring, Erich's arch bar with figure-of-eight wiring, cap splints, lateral compression splint (p587-588).
@@ -35744,7 +35744,7 @@ If two halves of a torn photograph meet at the edge but one is tilted, the pictu
 | Anterior vestibular (degloving) | Symphysis and parasymphysis | Curvilinear vestibular incision; mentalis divided obliquely with a cuff; mental nerves identified; layered closure; pressure dressing |
 | Transbuccal | Body, angle, ramus | 3-5 mm below the mucogingival junction; perpendicular to bone; not above the occlusal plane; one-layer closure |
 | Risdon's extraoral submandibular | Ramus, angle, posterior body | 2 cm below the inferior border in Langer's lines; platysma, facial vessels ligated, pterygomasseteric sling divided; layered closure |
-| Source | OMS Reference (p588) | OMS Reference (p588-591) |
+| Source | OMS p588 | OMS p588-591 |
 
 ### In simple words
 
@@ -35752,7 +35752,7 @@ The nerve that moves the corner of the lip hangs a little below the edge of the 
 
 ### Remember
 
-- Adequate exposure allows anatomic reduction and proper hardware placement; proper incision design gives access with minimum morbidity; a laceration sometimes gives direct access (OMS Reference, p588).
+- Adequate exposure allows anatomic reduction and proper hardware placement; proper incision design gives access with minimum morbidity; a laceration sometimes gives direct access (OMS p588).
 - Anterior vestibular (degloving) approach for symphysis and parasymphysis: lip everted, curvilinear incision at the depth of the vestibule, mentalis fibers divided obliquely leaving a muscle cuff on bone, mental nerves identified, layered closure, pressure dressing (p588-590).
 - Transbuccal incision for body, angle and ramus: 3-5 mm below the mucogingival junction, perpendicular to bone, over the external oblique ridge but not above the occlusal plane (buccal fat herniation); one-layer closure (p590).
 - Risdon's incision: 2 cm below the inferior border to protect the marginal mandibular branch, in relaxed skin tension (Langer's) lines; platysma divided, facial artery and vein clamped, divided and ligated, pterygomasseteric sling divided (p590-591).
@@ -35891,7 +35891,7 @@ Draw the three approaches to the mandible with the structures protected in each:
 - **Temporary IMF is removed before extubation** if done under GA. In the **immediate postoperative period no IMF should be given**; **next day IMF can be done**. **Sutures are removed on the 5th-7th day.**
 - The **stainless steel wires remain within the bone permanently** and removal is not necessary, since it is **inert** and does not cause inflammation or irritation unless sepsis has been introduced.
 
-(The passage prints "IML"; IMF is meant.)
+(The book writes IML here, intermaxillary ligation: its other name for IMF (p519, p529).)
 
 ### Detached Fragments of Bone
 
@@ -35910,7 +35910,7 @@ Draw the three approaches to the mandible with the structures protected in each:
 | Suitable for | Angle fractures with minimum displacement; edentulous body areas | Unfavorable grossly displaced angle fracture, severe overriding, triangular comminuted inferior border fragment, edentulous fracture, malunion, nonunion |
 | Technique | Hole through the alveolar process; wire through the third molar socket; horizontal mattress through buccal and lingual plates | Two-hole to four-hole; holes at least 0.5 cm from the fracture; two crossed double 26-G wires |
 | Adjunct | Always combined with IMF | Occlusion checked or temporary IMF before tightening; none immediately postoperatively |
-| Source | OMS Reference (p592) | OMS Reference (p592-594) |
+| Source | OMS p592 | OMS p592-594 |
 
 ### In simple words
 
@@ -35918,7 +35918,7 @@ Two holes near the edge of torn cloth will tear out. Drill the holes a little aw
 
 ### Remember
 
-- Direct wiring across the fracture line is an age-old effective method; holes drilled on either side, 26-G stainless steel wire passed across, fracture reduced with teeth in occlusion, ends twisted, cut short and tucked into the nearest hole (OMS Reference, p591).
+- Direct wiring across the fracture line is an age-old effective method; holes drilled on either side, 26-G stainless steel wire passed across, fracture reduced with teeth in occlusion, ends twisted, cut short and tucked into the nearest hole (OMS p591).
 - Variations depend on position of fracture, muscle forces, comminution, number of fragments and nature of the line: two-, three- and four-hole techniques; Obwegeser's and Hayton-William's figure-of-eight wiring (p591-592).
 - Extraoral inferior border wiring indications: unfavorable grossly displaced angle fracture, severe overriding, triangular comminuted inferior border fragment, edentulous mandible fracture, malunion, nonunion (p592).
 - Lower border technique: first hole 0.5 cm from the fracture and away from the inferior alveolar nerve; four-hole technique with two double 26-G wires crisscrossed (p593-594).
@@ -36067,7 +36067,7 @@ As per the **old concepts**, teeth in the line of fracture were considered a **p
 | Policy | All teeth in the line extracted | Retain an undamaged, nonsubluxated, functional tooth |
 | Rationale | Periodontal communication, nonvitality, periapical pathology, infection and nonunion | Antibiotics; tooth may help stabilize the fracture |
 | Third molar | Extracted | Retain a functionless third molar if it stabilizes the fracture |
-| Source | OMS Reference (p594-595) | OMS Reference (p595) |
+| Source | OMS p594-595 | OMS p595 |
 
 ### In simple words
 
@@ -36075,7 +36075,7 @@ A tooth in the fracture line used to be thrown out like a tenant with noisy neig
 
 ### Remember
 
-- Old concept: teeth in the fracture line impede healing because tooth-bearing fractures are compounded via the periodontal membrane, trauma can make the tooth nonvital, previous periapical pathology may be present, and infection can complicate healing or cause nonunion (OMS Reference, p594-595).
+- Old concept: teeth in the fracture line impede healing because tooth-bearing fractures are compounded via the periodontal membrane, trauma can make the tooth nonvital, previous periapical pathology may be present, and infection can complicate healing or cause nonunion (OMS p594-595).
 - Present protocol: a tooth in the line which is structurally undamaged, not subluxated and in functional position is retained and antibiotics given (p595).
 - Management of retained teeth: good intraoral periapical radiograph, antibiotics, splint if luxated or mobile, endodontic therapy if necessary, immediate extraction if the fracture becomes infected (p595).
 
@@ -36229,7 +36229,7 @@ A tooth in the fracture line used to be thrown out like a tenant with noisy neig
 | Screw | 5-15 mm long; thread 2 mm; head 2.8 mm | Self-tapping, conical; one turn equals 1 mm |
 | Drill | 1.6 mm | 0.4 mm smaller than the screw: firm anchorage |
 | Preferred (Champy) | 2 mm by 10 mm screws with titanium plates | Monocortical, self-tapping |
-| Source | OMS Reference (p596-597) |  |
+| Source | OMS p596-597 |  |
 
 ### Miniplate Placement by Site
 
@@ -36240,7 +36240,7 @@ A tooth in the fracture line used to be thrown out like a tenant with noisy neig
 | Symphysis between mental foramina | Two parallel plates 4-5 mm apart, lower first | Neutralize torsional forces |
 | Comminution or detached triangular bone | Longer plates, six or more screws | Bridge the comminuted area |
 | Multiple body fractures | Temporary IMF; tooth-bearing section first; midline first | Avoid malocclusion |
-| Source | OMS Reference (p597-598) |  |
+| Source | OMS p597-598 |  |
 
 ### In simple words
 
@@ -36248,7 +36248,7 @@ A plate is a ruler taped across a crack. If the ruler does not lie flat, tighten
 
 ### Remember
 
-- Advantages of bone plating: rigid or stable fixation, no need for immobilization of the mandible, early return to home and work, soft diet and oral hygiene possible, useful in mentally challenged and physically handicapped patients, airway maintained in multiple fractures (OMS Reference, p595-596).
+- Advantages of bone plating: rigid or stable fixation, no need for immobilization of the mandible, early return to home and work, soft diet and oral hygiene possible, useful in mentally challenged and physically handicapped patients, airway maintained in multiple fractures (OMS p595-596).
 - Champy's simple noncompression plates of stainless steel or titanium with self-tapping monocortical screws; preferably 2 mm diameter, 10 mm long screws with titanium plates (p596).
 - Miniplate specifications: 4, 6, 8-16 hole plates and 4-6 hole plates with an intermediate bar; thickness 0.9 mm; minimum hole diameter 2.1 mm with a 30 degree bevel; self-tapping conical screws 5-15 mm; thread 2 mm; one turn equals 1 mm penetration; head 2.8 mm; drill 1.6 mm, 0.4 mm smaller than the screw (p597).
 - Approach is always intraoral, even in externally compounded injuries; secure occlusion by interdental wiring first in multiple fractures; manual reduction suffices in edentulous jaws (p597).
@@ -36380,7 +36380,7 @@ Draw plate positions for angle, canine-premolar and symphysis fractures with scr
 | Principle | Noncompression, monocortical screws | Pear-shaped holes compress the fracture; EDCP directs compression to the upper border | Temporary load bearing; absorbs functional loads |
 | Use | Most fractures including edentulous jaws | Rarely now; theoretically most rigid | Comminuted, defect, infected, severely displaced angle fractures |
 | Drawbacks | Dehiscence, infection if misplaced | Lengthy, precise, metal fatigue, plate fracture, bone-end necrosis, osteoporosis | Needs accurate contouring; 1 cm margin; four screws per segment |
-| Source | OMS Reference (p596-600) | OMS Reference (p600-601) | OMS Reference (p604) |
+| Source | OMS p596-600 | OMS p600-601 | OMS p604 |
 
 ### In simple words
 
@@ -36388,7 +36388,7 @@ A compression plate squeezes the two ends together like a clamp in a workshop. I
 
 ### Remember
 
-- A plate on the convex lower border tends to open the upper border and lingual plate on final tightening, distorting the occlusion and opening the fracture line on the other side in bilateral fractures (OMS Reference, p600-601).
+- A plate on the convex lower border tends to open the upper border and lingual plate on final tightening, distorting the occlusion and opening the fracture line on the other side in bilateral fractures (OMS p600-601).
 - Spiessel 1972 and Schilli 1977 devised compression plates with at least two pear-shaped holes, the widest part near the fracture line; the screw head comes to rest in the widest, countersunk part on final tightening; compression holes one on each side of the fracture line (Spiessel, DCP) (p601).
 - Eccentric dynamic compression plate (EDCP, Schilli): oblique lateral holes direct compression toward the upper border so the fracture line does not gape (p601).
 - Compression osteosynthesis is precise and lengthy, needs an extraoral route, and bulky plates bring metal fatigue, plate fracture, bone-end necrosis and osteoporotic changes; with miniplates it is not used frequently, though theoretically most rigid (p601).
@@ -36521,7 +36521,7 @@ With **associated medical problems in these patients** there is a special challe
 | Bone | Too little cancellous bone; healing retarded | Nonunion likely after conservative treatment |
 | Open reduction | Strips periosteum, impairs osteogenesis | Keep stripping minimal |
 | Displacement | Bucket handle by digastric and mylohyoid | Early stabilization; respiratory risk |
-| Source | OMS Reference (p602-603) |  |
+| Source | OMS p602-603 |  |
 
 ### In simple words
 
@@ -36529,7 +36529,7 @@ An old, toothless jaw is a thin twig fed only by its bark. Do not strip the bark
 
 ### Remember
 
-- With multiple facial fractures follow the old adage 'inside out and from bottom to top'; treat the mandible first to restore lower facial height and lower arch continuity, which guides reduction of the other fractures (OMS Reference, p602).
+- With multiple facial fractures follow the old adage 'inside out and from bottom to top'; treat the mandible first to restore lower facial height and lower arch continuity, which guides reduction of the other fractures (OMS p602).
 - Edentulous mandible: alveolar resorption four times greater than the maxilla, compromised inferior alveolar vascular supply, too little cancellous bone for repair, retarded healing, and open reduction strips the periosteum which impairs osteogenesis (p602-603).
 - Small bone discrepancies after closed reduction are usually of no consequence by maturation of the bone (p603).
 - Bilateral body fractures near the posterior mylohyoid attachment give 'bucket handle' displacement under the digastric and mylohyoid; highly unstable; respiratory distress; early stabilization mandatory (p603).
@@ -36653,7 +36653,7 @@ Draw the bucket handle displacement of an edentulous mandible with the three tre
 | Malunion | Improper fixation, early removal of the immobilization device, tissue entrapment | Union in a wrong position |
 | Delayed union | Local: infection; general: osteoporosis, nutritional deficiency | Slow healing |
 | Nonunion | Infection, inadequate immobilization, tissue entrapment, thin edentulous mandible in elderly, bone and soft tissue loss, post-radiotherapy, bone pathology, general disease | Rounding off and sclerosis of the ends: eburnation |
-| Source | OMS Reference (p605) |  |
+| Source | OMS p605 |  |
 
 ### In simple words
 
@@ -36794,7 +36794,7 @@ Draw a chart of early and later complications of mandibular fracture treatment w
 | III | Fragments not in contact | Head medial and forward by lateral pterygoid; outside the torn capsule; open reduction advocated |
 | IV | Head on or forward of the articular eminence | Dislocated beyond the fossa |
 | V | Vertical or oblique through the head | Rare |
-| Source | OMS Reference (p607) |  |
+| Source | OMS p607 |  |
 
 ### MacLennan's Clinical Classification
 
@@ -36804,7 +36804,7 @@ Draw a chart of early and later complications of mandibular fracture treatment w
 | Deviation | Simple angulation between condylar neck and ramus |
 | Displacement | Overlap between condylar process and ramus; fragment lateral to the ramus |
 | Dislocation | Disruption between head and glenoid fossa; fragment pulled anteriorly and medially by the lateral pterygoid |
-| Source | OMS Reference (p606) |
+| Source | OMS p606 |
 
 ### In simple words
 
@@ -36812,7 +36812,7 @@ You describe a broken chimney by where it snapped and which way the top is leani
 
 ### Remember
 
-- Condylar fractures are reported in 5% to 8% of all mandibular fractures and may result from direct or indirect impact (OMS Reference, p606).
+- Condylar fractures are reported in 5% to 8% of all mandibular fractures and may result from direct or indirect impact (OMS p606).
 - Classification 1: unilateral or bilateral; classification 2 (Rowe and Killey): simple, compound, and comminuted fracture associated with zygomatic arch fractures (p606).
 - Rowe and Killey (1968): intracapsular (high) fractures, extracapsular (low or subcondylar) fractures, fractures with injury to capsule, ligaments and meniscus, and fractures involving adjacent bone such as the glenoid fossa roof or the tympanic plate (p606).
 - MacLennan (1952): no displacement, deviation, displacement, dislocation; in dislocation the fragment is pulled anteriorly and medially by the lateral pterygoid (p606).
@@ -36962,7 +36962,7 @@ Thoma classified fractures in a simple way, **taking into consideration the dire
 | Lindhal (1977) | Level, fragment-mandible relation, head-fossa relation; two-plane radiographs | Head (vertical, compression, comminuted), neck, subcondylar; undisplaced, deviated, overlap, no contact; no displacement, displacement, meniscus injury |
 | Thoma (1945) | Direction of displacement | Without or with displacement, overriding, dislocation (lateral, medial, forward), old fractures; subcondylar fractures |
 | Spiessel and Schroll (1972) | Neck level and displacement or dislocation | Nondisplaced; low or high neck with displacement; low or high neck with dislocation; head fracture |
-| Source | OMS Reference (p607-608) | OMS Reference (p608-609) |
+| Source | OMS p607-608 | OMS p608-609 |
 
 ### In simple words
 
@@ -36970,7 +36970,7 @@ From one side a leaning pole can look straight. You have to walk round to the ot
 
 ### Remember
 
-- Lindhal (1977) comprehensive classification needs radiographs in two planes at right angles; it describes fracture level, relationship of the fragment to the mandible and relationship of the head to the fossa (OMS Reference, p607-608).
+- Lindhal (1977) comprehensive classification needs radiographs in two planes at right angles; it describes fracture level, relationship of the fragment to the mandible and relationship of the head to the fossa (OMS p607-608).
 - Fracture level: condylar head (intracapsular: vertical, compression with mushroom expansion, comminuted), condylar neck (radioconstriction corresponding to the inferior capsule attachment), subcondylar (below the neck down to the sigmoid notch) (p607-608).
 - Fragment relation: undisplaced, deviated, displaced with medial or lateral overlap, anteroposterior overlap (infrequent), without contact (p608).
 - Head-fossa relation: no displacement, displacement with increased joint space (slight or moderate), and injury to the meniscus (torn, ruptured or herniated) (p608).
@@ -37086,7 +37086,7 @@ Draw Lindhal's three descriptors and a table of Spiessel and Schroll's six group
 | Teeth separated, or force from the side | Variable displacement |
 | Mouth wide open or inadequate molar support | Full force to the condyles: fracture dislocation |
 | Denture worn or posterior teeth in occlusion | Upper-lower contact minimizes consequences |
-| Source | OMS Reference (p610) |
+| Source | OMS p610 |
 
 ### In simple words
 
@@ -37094,7 +37094,7 @@ If you fall with your teeth clenched, the teeth take the blow. If you fall with 
 
 ### Remember
 
-- Etiology: intentional trauma (interpersonal violence, fist fight) and unintentional trauma (vehicular accidents, fall on the chin, sports, industrial mishaps) (OMS Reference, p609).
+- Etiology: intentional trauma (interpersonal violence, fist fight) and unintentional trauma (vehicular accidents, fall on the chin, sports, industrial mishaps) (OMS p609).
 - A lateral facial blow: the zygomatic arch protects the condyle and coronoid, but may fracture and be associated with fracture or dislocation of the condyle (p610).
 - Position of the fractured condyle depends on direction and degree of force, point of application, occlusion at impact, and dentate or edentulous state (p610).
 - Little or no displacement when adequate natural or artificial molar support exists and teeth are in occlusion; variable displacement if teeth are separated or force is lateral; fracture dislocation if mouth wide open or inadequate molar support (p610).
@@ -37210,7 +37210,7 @@ The **diagnosis of fracture of the condyle is usually made on clinical examinati
 | Occlusion | Premature contact on the involved side; posterior open bite on the contralateral side; ipsilateral shift, possible cross bite | Anterior open bite with premature contact only on the posterior teeth (posterior gagging) |
 | Mandibular movement | Deviation toward the involved side on opening; cannot move laterally to the opposite side (below the pterygoid attachment) | Cannot protrude (below the pterygoid attachment) |
 | Mechanism | Elevator pull: class I lever on the molars of the involved side | Upward ramus displacement and lateral pterygoid telescoping |
-| Source | OMS Reference (p611) | OMS Reference (p611) |
+| Source | OMS p611 | OMS p611 |
 
 ### In simple words
 
@@ -37218,7 +37218,7 @@ A cart with one broken wheel turns towards that wheel. When the mouth opens, the
 
 ### Remember
 
-- Findings: facial trauma over the mandible and symphysis, pain and swelling at the TMJ, limited opening, deviation on opening toward the involved side, posterior open bite on the contralateral side, ipsilateral occlusal shift with possible cross bite, blood in the external auditory canal, pain on palpation, lack of condylar movement, difficult lateral excursion and protrusion (OMS Reference, p611).
+- Findings: facial trauma over the mandible and symphysis, pain and swelling at the TMJ, limited opening, deviation on opening toward the involved side, posterior open bite on the contralateral side, ipsilateral occlusal shift with possible cross bite, blood in the external auditory canal, pain on palpation, lack of condylar movement, difficult lateral excursion and protrusion (OMS p611).
 - Bilateral subcondylar fractures give an anterior open bite with posterior gagging of the occlusion (p611).
 - Persistent CSF leak through the ear (otorrhea) indicates an associated middle cranial fossa fracture (p611).
 - Diagnosis is usually clinical and confirmed radiographically (p611).
@@ -37319,7 +37319,7 @@ Draw the occlusal findings of unilateral and bilateral condylar fractures with t
 | Deviation on opening, little occlusal discrepancy | Muscle training before a mirror; class II elastics on the involved side; vertical elastics on the normal side | Not stated |
 | Overriding with altered ramus height and malocclusion | Elastic traction, then IMF | IMF 2-3 weeks |
 | Young children | Early mobilization to avoid ankylosis | Not stated |
-| Source | OMS Reference (p612) |  |
+| Source | OMS p612 |  |
 
 ### In simple words
 
@@ -37327,7 +37327,7 @@ Most condylar fractures are like a sprained ankle: rest it for a while, then sta
 
 ### Remember
 
-- Management is nonsurgical or surgical; because of the complexity of functional anatomy there is controversy and the decision varies with age, type of fracture, concomitant injuries and associated anatomical findings (OMS Reference, p611).
+- Management is nonsurgical or surgical; because of the complexity of functional anatomy there is controversy and the decision varies with age, type of fracture, concomitant injuries and associated anatomical findings (OMS p611).
 - Most condylar fractures are best managed nonsurgically, avoiding the morbidity and complications of surgery (p612).
 - Conservative treatment ranges from no fixation to various fixation devices (p612).
 - No or minimal displacement without much occlusal disturbance and with functional range of motion: no active treatment; restrict movement and semisolid soft diet for 10-15 days, then active movements (p612).
@@ -37471,7 +37471,7 @@ Many times **ankylosis, malocclusion, continued pain and dysfunction** are resid
 | --- | --- |
 | Absolute | Fracture dislocation in the auditory canal or middle cranial fossa (rare); anterior dislocation with restricted movement; bilateral fractures with a comminuted LeFort III and craniofacial dysjunction |
 | Relative | Subcondylar overriding with anterior open bite; anterior and medial displacement; delayed treatment with painful malunion; loss of posterior teeth; fragment interfering with function |
-| Source | OMS Reference (p612-613) |
+| Source | OMS p612-613 |
 
 ### Approaches and Fixation Methods for Condylar Fractures
 
@@ -37483,7 +37483,7 @@ Many times **ankylosis, malocclusion, continued pain and dysfunction** are resid
 | Fixation | Miniplate: four-hole or two-hole | Monocortical self-tapping screws |
 | Fixation | Kirschner wire or lag screw | From the inferior aspect into the head |
 | Last resort | Condylectomy | When replantation of the high fragment is not possible |
-| Source | OMS Reference (p613-616) |  |
+| Source | OMS p613-616 |  |
 
 ### In simple words
 
@@ -37491,7 +37491,7 @@ You open the engine only when shaking the car will not do. Surgery is for a cond
 
 ### Remember
 
-- Residual difficulties with conservative management: ankylosis, malocclusion, continued pain, dysfunction (OMS Reference, p612).
+- Residual difficulties with conservative management: ankylosis, malocclusion, continued pain, dysfunction (OMS p612).
 - Absolute indications: fracture dislocations into the auditory canal or middle cranial fossa (rare), anterior dislocation with restricted movement, bilateral condylar fractures with a comminuted LeFort III type craniofacial dysjunction (p612).
 - Relative indications: subcondylar fracture with overriding and anterior open bite, anterior and medial displacement, delayed treatment with pain and dysfunction from malunion, fractures with loss of posterior teeth, and a fragment position interfering with function (p613).
 - Approaches: modified preauricular incision for high fractures and postramal approach for subcondylar; the preauricular approach historically has a high facial nerve involvement, avoided through a subtemporal fascial-periosteal envelope (p613).
@@ -37593,7 +37593,7 @@ Draw the approaches to the condyle with the facial nerve and the wire or minipla
 | Meaning | Morphological change in an unreduced fracture dislocation: nonarticulating deformed condyle | Healed fracture in malposition; anatomically altered, transformed joint | False joint |
 | Symptoms | Pain and limitation of lower jaw movement | None; functionally acceptable | Very painful during normal excursions |
 | Treatment | Not stated in the text | Not stated in the text | Condylectomy may be required |
-| Source | OMS Reference (p616) | OMS Reference (p616) | OMS Reference (p616) |
+| Source | OMS p616 | OMS p616 | OMS p616 |
 
 ### In simple words
 
@@ -37784,7 +37784,7 @@ Objective of preprosthetic surgery; preprosthetic surgical procedures; alveolar 
 | --- | --- | --- |
 | Anesthesia | Local anesthesia | General anesthesia |
 | Setting | Day care | Hospitalization |
-| Source | OMS Reference (p625) |  |
+| Source | OMS p625 |  |
 
 ### In simple words
 
@@ -37792,7 +37792,7 @@ Before you build a house you prepare the ground. A denture stands on the ridge, 
 
 ### Remember
 
-- Preprosthetic surgery is carried out to reform or redesign soft and hard tissues by eliminating biological hindrances so that a comfortable and stable prosthesis can be received (OMS Reference, p621).
+- Preprosthetic surgery is carried out to reform or redesign soft and hard tissues by eliminating biological hindrances so that a comfortable and stable prosthesis can be received (OMS p621).
 - Objective: a better anatomic environment and proper supporting structures for denture construction, with maximum preservation of hard and soft tissue; planning should start before extraction whenever possible (p621).
 - Ideal ridge: broad U-shaped bone with parallel cortices, firm keratinized mucosa, no undercuts, sharp ridges, scar bands, high attachments, redundancies or pathology, and correct jaw relation in all three planes (p623).
 - Radiology: orthopantograph and lateral cephalogram; CT, dental CT or CBCT in difficult cases; diagnostic models mounted on an articulator at proper vertical dimension (p625).
@@ -37888,7 +37888,7 @@ Denture forces on the bearing areas are **compressive**, resulting in resorption
 
 ### Patterns of Bone Loss
 
-(OMS Reference p622-623; Fig. 36.1)
+(OMS p622-623; Fig. 36.1)
 
 **Tallgren (1972):** most bone loss occurs in the **first year of denture wearing**, **10 times** greater than in following years (probably a period of reaching equilibrium). Edentulous bone loss (EBL) is **up to 1 mm/year**, greatest within **12 to 18 months** after extraction, and **4 times more in the mandible than the maxilla** (the maxilla spreads compressive forces over a wider area). The direction of resorption differs between the jaws.
 
@@ -37922,7 +37922,7 @@ Denture forces on the bearing areas are **compressive**, resulting in resorption
 | Direction | Upward and inward | Downward and outward |
 | Relative amount (Tallgren) | 1 | 4 times more |
 | Surface | Buccal and inferior | Labial and buccal of alveolar part |
-| Source | OMS Reference (p622-623) |  |
+| Source | OMS p622-623 |  |
 
 ### Osteoporosis versus Osteomalacia (Table 36.1)
 
@@ -37937,7 +37937,7 @@ A beach loses sand wherever waves hit it hardest. A loose denture is the wave, a
 
 ### Remember
 
-- Alveolar atrophy is the regression of the tooth-supporting crescent-shaped osseous part of the jaws after loss of teeth (OMS Reference, p622).
+- Alveolar atrophy is the regression of the tooth-supporting crescent-shaped osseous part of the jaws after loss of teeth (OMS p622).
 - Tallgren (1972): most loss in the first year of denture wearing (10 times later years); EBL up to 1 mm per year, greatest in 12 to 18 months; mandible loses 4 times more than maxilla (p622).
 - Maxilla resorbs upward and inward (width reduces); mandible resorbs downward and outward with rapid flattening of the ridge (p623).
 - Mercier (1995): Type I minor remodelling; Type II knife-edged; Type III basal bone ridge; Type IV basal bone resorption with pencil-thin flat jaw (p623).
@@ -38005,7 +38005,7 @@ Coronal or sagittal sections showing Mercier Types I to IV, with arrows for the 
 
 ### Primary (Simple) Alveoloplasty
 
-(OMS Reference p626; Figs 36.3A, B)
+(OMS p626; Figs 36.3A, B)
 
 **Primary alveoloplasty is always done at the time of single or multiple extractions.** Conservation is the key. Minimum resorption occurs if, after simple extraction, **digital compression of the alveolar cortices** is done immediately: **simple compression alveoloplasty.**
 
@@ -38022,7 +38022,7 @@ Coronal or sagittal sections showing Mercier Types I to IV, with arrows for the 
 
 ### Intraseptal (Dean's) Alveoloplasty
 
-(OMS Reference p626-628; Figs 36.4A to G)
+(OMS p626-628; Figs 36.4A to G)
 
 **Features and indications**
 
@@ -38046,7 +38046,7 @@ Coronal or sagittal sections showing Mercier Types I to IV, with arrows for the 
 
 ### Obwegeser's Modification (1966)
 
-(OMS Reference p628; Figs 36.5A to G)
+(OMS p628; Figs 36.5A to G)
 
 **Repositioning of both labial and palatal cortices**, used when maxillary overjet is gross and compression of the labial cortex alone is not enough.
 
@@ -38074,7 +38074,7 @@ Teeth extracted at different times leave an irregular ridge, knife-edged or with
 | Flap | Not raised | Mucoperiosteal flap raised |
 | Periosteum on labial plate | Maintained | Stripped |
 | Ridge height and resorption | Height kept; less resorption | More resorption |
-| Source | OMS Reference (p626) |  |
+| Source | OMS p626 |  |
 
 ### In simple words
 
@@ -38082,7 +38082,7 @@ Smooth the ground, but do not dig a hole. Every bit of ridge you trim for neatne
 
 ### Remember
 
-- Alveolectomy is the surgical removal or trimming of the alveolar process; alveoloplasty is surgical recontouring of the alveolar process (OMS Reference, p625).
+- Alveolectomy is the surgical removal or trimming of the alveolar process; alveoloplasty is surgical recontouring of the alveolar process (OMS p625).
 - Primary alveoloplasty is done at the time of single or multiple extractions; conservation is the key; digital compression after extraction is simple compression alveoloplasty (p626).
 - Dean's intraseptal alveoloplasty: maxilla (anterior), reduces gross overjet, no flap, removes intraseptal bone and greensticks the labial cortex palatally with periosteum attached (p626-628).
 - Obwegeser's modification (1966) repositions both labial and palatal cortices for a gross overjet (p628).
@@ -38145,7 +38145,7 @@ With severe mandibular atrophy (type 3 or 4), prominences hinder denture constru
 
 ### Reduction of the Genial Tubercles
 
-(OMS Reference p628; Fig. 36.6)
+(OMS p628; Fig. 36.6)
 
 The genial tubercles (bony attachment of the **genioglossus**) come to lie almost at the crest; the shelf-like projection dislodges the lower denture with the slightest tongue movement (no lingual peripheral seal) and often ulcerates.
 
@@ -38158,7 +38158,7 @@ The genial tubercles (bony attachment of the **genioglossus**) come to lie almos
 
 ### Reduction of the Mylohyoid Ridge
 
-(OMS Reference p628-630; Figs 36.7A to E)
+(OMS p628-630; Figs 36.7A to E)
 
 Usually a concavity lies just below the crest with a prominent mylohyoid ridge below. Done under **pterygomandibular block.**
 
@@ -38187,7 +38187,7 @@ With teeth present tori are of no consequence and usually cause no speech proble
 
 ### Excision of Palatal Torus
 
-(OMS Reference p630-632; Figs 36.8, 36.9)
+(OMS p630-632; Figs 36.8, 36.9)
 
 1. **Bilateral greater palatine and incisive nerve block.**
 2. **Anteroposterior linear midline incision**, with **Y-shaped releasing incisions** at one or both ends.
@@ -38202,7 +38202,7 @@ With teeth present tori are of no consequence and usually cause no speech proble
 
 ### Excision of Mandibular Tori
 
-(OMS Reference p632-633; Figs 36.10A, B)
+(OMS p632-633; Figs 36.10A, B)
 
 1. **Pterygomandibular block with local infiltration.**
 2. Edentulous: incision over the alveolar ridge in the lower premolar region. Dentulous: **lingual sulcus incision without releasing incision** (prevents lingual nerve damage).
@@ -38221,7 +38221,7 @@ With teeth present tori are of no consequence and usually cause no speech proble
 | Incision | Midline with Y releases | Crestal (edentulous) or lingual sulcus without release |
 | Removal | Sectioned into pieces | Single piece cleaved with osteotome |
 | Main danger | Oronasal perforation | Submandibular duct, floor of mouth hemorrhage |
-| Source | OMS Reference (p630-633) |  |
+| Source | OMS p630-633 |  |
 
 ### In simple words
 
@@ -38229,7 +38229,7 @@ These bumps are stones under a carpet. A big one on the palate is broken up and 
 
 ### Remember
 
-- Severe atrophy (Type 3 or 4) exposes lingual prominences: genial tubercle and sharp mylohyoid ridge, causing unstable painful dentures and ulceration (OMS Reference, p628).
+- Severe atrophy (Type 3 or 4) exposes lingual prominences: genial tubercle and sharp mylohyoid ridge, causing unstable painful dentures and ulceration (OMS p628).
 - Torus: exostosis of cortical or cortico-cancellous bone, localized, usually benign, asymptomatic and slow growing; origin unknown (p630).
 - Palatal torus: midline, 20% females and 10% males; mandibular torus: 8% of population, equal sexes, bilateral lingual premolar region in 80% (p630).
 - Palatal torus is never excised en masse, because of the nasal floor: divide into segments with a bur and remove with chisel and mallet (p631-632).
@@ -38285,7 +38285,7 @@ Palatal torus incision (midline with Y releasing ends) and segmental sectioning,
 
 ### Maxillary Tuberosity: Problem, Investigation and Aims
 
-(OMS Reference p633; Figs 36.11, 36.12)
+(OMS p633; Figs 36.11, 36.12)
 
 Excess horizontal and vertical bony or soft tissue in the tuberosity may interfere with denture construction: bony undercut, mobile or redundant soft tissue or hyperplastic fibrous tissue (or both), protruding into the intermaxillary space so there is **insufficient space for the lower denture.**
 
@@ -38309,7 +38309,7 @@ Excess horizontal and vertical bony or soft tissue in the tuberosity may interfe
 
 ### Removal of Redundant Crestal Soft Tissue (Flabby Ridge)
 
-(OMS Reference p634-635; Figs 36.13)
+(OMS p634-635; Figs 36.13)
 
 Fibrous hyperplastic tissue gives a **flabby, wobbly ridge** and, whether dense fibromatous or soft redundant, an unstable denture base. Sites: **maxilla: enlarged tuberosity; mandible: enlarged retromolar pad.**
 
@@ -38337,7 +38337,7 @@ Seen on the palate, at the vestibular depth (obliterating the sulcus) or lingual
 | Site | Vestibule | Palate |
 | Cause | Overextended or ill-fitting denture | Chronic irritation under denture, Candida |
 | Treatment | Sharp, cautery, cryo or laser excision | Relieve denture, antifungal, supraperiosteal electrocautery excision |
-| Source | OMS Reference (p635) |  |
+| Source | OMS p635 |  |
 
 ### In simple words
 
@@ -38345,7 +38345,7 @@ A shoe that rubs gives you a corn. Cutting out the corn helps only if you change
 
 ### Remember
 
-- Excess tuberosity bone or soft tissue can leave insufficient interarch space for a lower denture; take OPG or periapical films for bone, soft tissue and sinus floor (OMS Reference, p633).
+- Excess tuberosity bone or soft tissue can leave insufficient interarch space for a lower denture; take OPG or periapical films for bone, soft tissue and sinus floor (OMS p633).
 - Tuberosity reduction uses crestal elliptical incisions from tuberosity to premolar area with tangential submucosal wedge removal (p633).
 - Flabby crestal tissue: maxilla at the enlarged tuberosity, mandible at the enlarged retromolar pad (p634-635).
 - Epulis fissurata is excess pedunculated vestibular tissue from an overextended or ill-fitting denture: sharp excision, electrocautery, cryosurgery or laser (p635).
@@ -38410,7 +38410,7 @@ The **maxillary midline frenum** is most common; lingual frenum in some patients
 
 ### Maxillary Midline (Labial) Frenectomy
 
-(OMS Reference p635-636; Figs 36.14A to C)
+(OMS p635-636; Figs 36.14A to C)
 
 It usually extends from the upper lip to the crest and sometimes to the incisive papilla.
 
@@ -38424,7 +38424,7 @@ It usually extends from the upper lip to the crest and sometimes to the incisive
 
 ### Lingual Frenectomy
 
-(OMS Reference p636-637; Figs 36.15, 36.16)
+(OMS p636-637; Figs 36.15, 36.16)
 
 The lingual frenum attaches to the alveolar crest and joins the tongue below its tip in edentulous patients; in dentulous patients it attaches to the lingual gingiva behind the mandibular incisors. Also called **tongue tie or ankyloglossia.**
 
@@ -38455,7 +38455,7 @@ The lingual frenum attaches to the alveolar crest and joins the tongue below its
 | Z-plasty | Broad frenum with short vestibule |
 | V-Y | Lengthening a localized area |
 | Semilunar supraperiosteal with stent | Broad premolar-molar frena |
-| Source | OMS Reference (p635-637) |
+| Source | OMS p635-637 |
 
 ### In simple words
 
@@ -38463,7 +38463,7 @@ The frenum is a string between lip or tongue and gum. If the string is too short
 
 ### Remember
 
-- A frenal attachment is a thin band of fibrous tissue and a few muscle fibers covered by mucous membrane (OMS Reference, p635).
+- A frenal attachment is a thin band of fibrous tissue and a few muscle fibers covered by mucous membrane (OMS p635).
 - Indication: high labial or buccal bands near the crest displace dentures or ulcerate; relieve the border or, if persistent, do frenectomy (p635).
 - Labial frenum: cross-diamond excision when tissue is ample; Z-plasty for broad frenum with short vestibule; V-Y for localized lengthening; semilunar supraperiosteal for broad premolar-molar frena (p635-636).
 - Lingual frenum (tongue tie, ankyloglossia): aim is speech, denture construction and tongue mobility; bilateral lingual nerve block and infiltration (p636).
@@ -38545,7 +38545,7 @@ Deepening of the vestibule is considered when vestibular depth is inadequate (ma
 
 ### Submucosal Vestibuloplasty
 
-(OMS Reference p637-638; Figs 36.17A, B)
+(OMS p637-638; Figs 36.17A, B)
 
 - For maxillary and mandibular labial and buccal vestibules.
 - First described by **MacIntosh and Obwegeser (1967).**
@@ -38578,7 +38578,7 @@ Pockets are created surgically in the **maxillary buttress and piriform aperture
 
 ### Lip Switch: Kazanjian and Godwin
 
-(OMS Reference p638-639; Figs 36.18 to 36.20)
+(OMS p638-639; Figs 36.18 to 36.20)
 
 **Transpositional flap (lip switch) vestibuloplasty:** soft tissue from the inner lip is shifted to a favorable zone on alveolar bone to increase denture bearing area. Effective in the mandible with **anterior bone height 15 mm or more** (below 15 mm consider implants or grafts). Mucosa must be healthy, without fibrosis, scarring or hyperplasia.
 
@@ -38593,7 +38593,7 @@ Pockets are created surgically in the **maxillary buttress and piriform aperture
 
 ### Clark's Technique and Obwegeser's Modification (1959)
 
-(OMS Reference p640; Figs 36.21A to D)
+(OMS p640; Figs 36.21A to D)
 
 **Clark's technique**
 
@@ -38615,7 +38615,7 @@ Pockets are created surgically in the **maxillary buttress and piriform aperture
 | Flap | Mucosal flap from lip adapted to new depth | Flap based on the lip, pushed into new depth |
 | Scarring | Severe lip scarring possible | Less |
 | Result | Poor long term | Better success |
-| Source | OMS Reference (p639-640) |  |
+| Source | OMS p639-640 |  |
 
 ### In simple words
 
@@ -38623,7 +38623,7 @@ If a pool is too shallow, you lower the floor at the edges. Vestibuloplasty make
 
 ### Remember
 
-- Vestibuloplasty deepens the vestibule without adding bone; it needs adequate alveolar bone height and is out of consideration when basal bone has resorbed (OMS Reference, p637).
+- Vestibuloplasty deepens the vestibule without adding bone; it needs adequate alveolar bone height and is out of consideration when basal bone has resorbed (OMS p637).
 - Secondary epithelization vestibuloplasty: supraperiosteal dissection, flap sutured to periosteum, exposed periosteum heals secondarily, about 50% relapse; graft vestibuloplasty is better (p637).
 - Submucosal vestibuloplasty (MacIntosh and Obwegeser 1967): vertical midline incision, supraperiosteal tunnel, stent; checked with the mouth mirror test (p637-638).
 - Lip switch needs 15 mm or more anterior mandibular bone height and healthy unscarred mucosa; Kazanjian (1924) is the oldest (p639).
@@ -38704,7 +38704,7 @@ Sagittal sections of Kazanjian and Clark flaps showing incision, flap base, raw 
 
 ### C. Obwegeser's Technique (Combined Buccal and Lingual)
 
-(OMS Reference p641; Figs 36.22A to E)
+(OMS p641; Figs 36.22A to E)
 
 - Incision on the alveolar ridge; mucosal flaps raised buccally and lingually.
 - Separate mylohyoid attachment and **only superficial fibers of genioglossus** lingually.
@@ -38719,7 +38719,7 @@ Sagittal sections of Kazanjian and Clark flaps showing incision, flap base, raw 
 | Plane | Supraperiosteal | Mucoperiosteal (subperiosteal) | Buccal and lingual mucosal flaps |
 | Bone reduction | None described | Mylohyoid ridge and genial tubercle | None described |
 | Retention | Extraoral sutures, skin graft, stent | Rubber tubing, transcutaneous sutures | Flaps tied under mandible, skin graft, wired stent |
-| Source | OMS Reference (p640) | (p640-641) | (p641) |
+| Source | OMS p640 | (p640-641) | (p641) |
 
 ### In simple words
 
@@ -38727,7 +38727,7 @@ It is the same idea on the tongue side: the floor of the mouth is lowered so tha
 
 ### Remember
 
-- Problem areas on the lingual mandible: mylohyoid posteriorly and genioglossus anteriorly (OMS Reference, p640).
+- Problem areas on the lingual mandible: mylohyoid posteriorly and genioglossus anteriorly (OMS p640).
 - Used when mylohyoid and genioglossus attachments are close to the ridge; provides denture bearing area and removes dislodging muscles (p640).
 - Trauner: supraperiosteal dissection, mylohyoid detached and fixed deeper; guard the lingual nerve (p640).
 - Caldwell: whole lingual mucoperiosteal flap, mylohyoid ridge and genial tubercle reduced, muscles pushed down, held with rubber tubing (p640-641).
@@ -38815,7 +38815,7 @@ Indicated when resorption is so extreme that alveolar bone has disappeared: maxi
 
 ### Superior Border Grafting (Davis 1970)
 
-(OMS Reference p641-642; Figs 36.23A, B)
+(OMS p641-642; Figs 36.23A, B)
 
 - For ridge height **less than 10 mm.**
 - Two **15 to 16 cm autogenous rib grafts from the 5th to 9th rib.**
@@ -38826,7 +38826,7 @@ Indicated when resorption is so extreme that alveolar bone has disappeared: maxi
 
 ### Inferior Border Grafting
 
-(OMS Reference p642-643; Fig. 36.24)
+(OMS p642-643; Fig. 36.24)
 
 - Indicated when the ridge is **less than 5 to 8 mm** high with risk of pathological fracture.
 - First described by **Marx and Saunders (1986)** for reconstruction after resection; modified by **Quinn (1991)** for augmenting atrophic ridges before implants.
@@ -38837,7 +38837,7 @@ Indicated when resorption is so extreme that alveolar bone has disappeared: maxi
 
 ### Interpositional (Sandwich) Grafting
 
-(OMS Reference p643; Fig. 36.25)
+(OMS p643; Fig. 36.25)
 
 Advocated by **Danielson and Nemarich:** a horizontal osteotomy splits the residual maxilla or mandible and graft is placed in the gap. In the mandible mainly for the **anterior region between the mental foramina**; autogenous, allogenic or hydroxyapatite grafts. Prosthesis delayed **3 to 5 months**; secondary vestibuloplasty may be needed; posteriorly there must be reasonable bone above the canal.
 
@@ -38845,7 +38845,7 @@ Advocated by **Danielson and Nemarich:** a horizontal osteotomy splits the resid
 
 ### Onlay Grafting
 
-(OMS Reference p643-644; Figs 36.26, 36.27)
+(OMS p643-644; Figs 36.26, 36.27)
 
 For **adequate height but inadequate width** (autogenous, allograft or alloplast).
 
@@ -38857,7 +38857,7 @@ For **adequate height but inadequate width** (autogenous, allograft or alloplast
 
 ### Visor, Modified Visor and Horizontal Pedicled Osteotomy
 
-(OMS Reference p644-646; Figs 36.28, 36.29)
+(OMS p644-646; Figs 36.28, 36.29)
 
 **Visor (vertical) osteotomy (Harle 1975):** to raise mandibular ridge height. The mandible is split buccolingually, the **lingual section moved superiorly** and wired; cancellous graft on the outer cortex over the superior labial junction improves contour.
 
@@ -38883,7 +38883,7 @@ Inadequate soft tissue cover; rejection of autografts (failure of union); mucosa
 | Sandwich | Anterior mandible | Prosthesis after 3-5 months |
 | Onlay | Good height, poor width | Symphysis block 6 mm |
 | Modified visor | Combined vertical and horizontal cuts | 80% height at 3-5 years |
-| Source | OMS Reference (p641-646) |  |
+| Source | OMS p641-646 |  |
 
 ### In simple words
 
@@ -38891,7 +38891,7 @@ If the wall is too low you can add bricks on top, build up from below, or cut it
 
 ### Remember
 
-- Augmentation is needed when the alveolar bone has disappeared; vestibuloplasty is not possible until supportive bone is replaced (OMS Reference, p641).
+- Augmentation is needed when the alveolar bone has disappeared; vestibuloplasty is not possible until supportive bone is replaced (OMS p641).
 - Superior border grafting (Davis 1970): ridge height under 10 mm; two 15-16 cm ribs from 5th to 9th rib, one kerfed (p641-642).
 - Inferior border grafting: ridge under 5-8 mm with risk of fracture; Marx and Saunders 1986, Quinn 1991; 11-17 mm gain with 5% resorption (p642-643).
 - Visor osteotomy (Harle 1975) splits the mandible buccolingually and raises the lingual segment; modified visor (Peterson and Slade 1977) adds an anterior horizontal osteotomy (p644).
@@ -38946,7 +38946,7 @@ Cross-sections of superior border, inferior border, sandwich, onlay and visor au
 
 ### Sinus Lift: Indication and Materials
 
-(OMS Reference p646; Figs 36.30)
+(OMS p646; Figs 36.30)
 
 Mainly to assist placement of osseointegrated implants in the posterior maxilla, where sinus pneumatization and ridge atrophy bring the sinus floor almost to the crest. The lining at the floor is lifted and graft placed between the lining and the alveolar crest/sinus floor.
 
@@ -38966,13 +38966,13 @@ Mainly to assist placement of osseointegrated implants in the posterior maxilla,
 
 ### Augmentation in Combination with Orthognathic Surgery
 
-(OMS Reference p648; Figs 36.31A to C)
+(OMS p648; Figs 36.31A to C)
 
 Many osteotomies reconstruct the edentulous atrophied jaws: **anterior maxillary osteotomy**; **total Le Fort I** with interpositional grafts (implants may be fixed immediately); total maxillary osteotomy with palatal vault osteotomy to deepen the vault.
 
 ### Posterior Maxillary Segmental Osteotomy (PMSO)
 
-(OMS Reference p648-649; Figs 36.32A to D)
+(OMS p648-649; Figs 36.32A to D)
 
 An unreplaced lost tooth allows **supraeruption** of the opposing tooth and loss of interocclusal clearance. Options: extraction (conventional); intentional root canal treatment and crown shortening; orthodontic intrusion with implants; **PMSO.** PMSO is versatile, especially for bilateral distal extension RPD construction.
 
@@ -38995,7 +38995,7 @@ An unreplaced lost tooth allows **supraeruption** of the opposing tooth and loss
 | Intentional RCT and crown reduction | Keeps tooth |
 | Orthodontic intrusion with implants | Slower, nonsurgical |
 | PMSO | Repositions the dentoalveolar segment |
-| Source | OMS Reference (p648) |
+| Source | OMS p648 |
 
 ### In simple words
 
@@ -39003,7 +39003,7 @@ The sinus is a room with a thin wallpaper lining, just above where you want to p
 
 ### Remember
 
-- Sinus lift raises the sinus lining and places bone graft between lining and floor to support implants in the pneumatized atrophic posterior maxilla (OMS Reference, p646).
+- Sinus lift raises the sinus lining and places bone graft between lining and floor to support implants in the pneumatized atrophic posterior maxilla (OMS p646).
 - Trap door window lateral and posterior to the canine fossa; inferior cut 15-20 mm long, 3 mm above the sinus floor; anterior cut parallel to lateral nasal wall; posterior cut at the buttress (p646-647).
 - For two-stage implant placement wait 6-9 months (p647).
 - Total Le Fort I osteotomy with interpositional grafts augments the atrophic maxilla (p648).
@@ -39072,7 +39072,7 @@ Tension stimulates new bone (with simultaneous soft tissue expansion) **parallel
 
 ### Vertical Alveolar Distraction: Procedure
 
-(OMS Reference p649-650; Figs 36.33 to 36.36)
+(OMS p649-650; Figs 36.33 to 36.36)
 
 1. LA or GA; horizontal vestibular incision at the level of the planned osteotomy.
 2. Keep **crestal and lingual soft tissue intact** for viability of the segment.
@@ -39088,13 +39088,13 @@ Tension stimulates new bone (with simultaneous soft tissue expansion) **parallel
 
 ### Horizontal Distraction
 
-(OMS Reference p650-651; Figs 36.37)
+(OMS p650-651; Figs 36.37)
 
 With a **Class III** residual ridge relationship, horizontal distraction after Le Fort I osteotomy of the edentulous maxilla can be used. The book reports the first such case in the world in 2006: a 45-year-old woman with a Class III arch relationship, Le Fort I osteotomy and intraoral distractors on both sides, dentures fixed with peralveolar and circummandibular wiring, distraction after a **latency period of 5 days**, **10 mm** of horizontal advancement, and a stable result after 3 years (p651).
 
 ### Piezosurgical Ridge Expansion (Ridge Split) with Immediate Implant
 
-(OMS Reference p651-652; Figs 36.38)
+(OMS p651-652; Figs 36.38)
 
 Long-standing edentulism leaves a thin ridge. Alternatives: guided bone regeneration with or without particulate bone and barriers, symphysis/ramus onlay grafts, interpositional osteoplasty. Ridge expansion increases available bone volume and leaves an ideal regenerative space.
 
@@ -39116,7 +39116,7 @@ Long-standing edentulism leaves a thin ridge. Alternatives: guided bone regenera
 | Gain | Height or interarch correction | Width |
 | Timing of implant | After consolidation | Same stage |
 | Principle | Tension on a transport segment | Elastic expansion of cortices |
-| Source | OMS Reference (p649-650) | (p651-652) |
+| Source | OMS p649-650 | (p651-652) |
 
 ### In simple words
 
@@ -39124,7 +39124,7 @@ A thin ridge can be slowly pulled taller or split like a log so that something f
 
 ### Remember
 
-- Distraction osteogenesis forms new bone and soft tissue by slow controlled distraction of segments with preserved periosteal and medullary blood supply (OMS Reference, p649).
+- Distraction osteogenesis forms new bone and soft tissue by slow controlled distraction of segments with preserved periosteal and medullary blood supply (OMS p649).
 - Block et al. and Chin and Toth (1996) first used it for ridge augmentation before implants; success 90.4% (p649).
 - Vertical DO: latency 5-7 days, rate 1 mm/day, consolidation 3-4 months (p650).
 - Contraindications: severe osteoporosis, no space for the device, extreme age (p649).
@@ -39188,7 +39188,7 @@ Useful for **hyperesthesia from denture pressure** on a resorbed ridge. Normally
 
 ### Repositioning of the Inferior Alveolar Nerve
 
-(OMS Reference p653; Figs 36.39A, B)
+(OMS p653; Figs 36.39A, B)
 
 With severe posterior mandibular atrophy, only a few millimetres may lie between crest and canal; simultaneous nerve lateralization with implants is the optimum treatment. **First case: Jensen and Nock, 1987**, sensory function normal at **5 weeks.**
 
@@ -39212,7 +39212,7 @@ Rosenquist et al., 114 lateralization patients: **95%** osseointegration within 
 | Window | Around nerve, includes mental foramen region, continued posteriorly | Posterior to mental foramen |
 | Incisive branch | Sectioned | Left in place |
 | Nerve protection | Periosteal elevator | Vessel loop and resorbable membrane |
-| Source | OMS Reference (p653) |  |
+| Source | OMS p653 |  |
 
 ### In simple words
 
@@ -39220,7 +39220,7 @@ If a cable runs just where you need to drill, you can move the cable. It will pr
 
 ### Remember
 
-- Mental foramen normally lies 1.5 cm below the alveolar crest and 3 cm from the midline; in atrophy it reaches the crest and denture loading causes shooting pain (OMS Reference, p652).
+- Mental foramen normally lies 1.5 cm below the alveolar crest and 3 cm from the midline; in atrophy it reaches the crest and denture loading causes shooting pain (OMS p652).
 - Mental nerve transposition repositions the nerve 8-10 mm inferiorly and distally, secured with gelfoam (p652-653).
 - IAN repositioning by lateralization or fenestration allows longer implants with bicortical fixation; first case Jensen and Nock 1987 (p653).
 - Lateralization sections the incisive branch about 5 mm from the mental foramen (p653).
@@ -39346,7 +39346,7 @@ Cyst formation; classification of orofacial cysts; theories of initiation, enlar
 | --- | --- | --- |
 | Lining | Epithelium | No epithelium |
 | Examples | Radicular, dentigerous, fissural | Solitary bone cyst, Stafne cavity, aneurysmal bone cyst |
-| Source | OMS Reference (p657-658) |  |
+| Source | OMS p657-658 |  |
 
 ### In simple words
 
@@ -39354,7 +39354,7 @@ A cyst is a bag of fluid with a lining. To name it, ask where it is, in bone or 
 
 ### Remember
 
-- A cyst is a pathologic cavity or sac in hard or soft tissue that may contain fluid, semifluid, semisolid or gas and is not always lined by epithelium (OMS Reference, p657).
+- A cyst is a pathologic cavity or sac in hard or soft tissue that may contain fluid, semifluid, semisolid or gas and is not always lined by epithelium (OMS p657).
 - Epithelium-lined cysts are true cysts; those without epithelial lining are pseudocysts; pus appears only after secondary infection (p657).
 - Classification follows a modification of Shear (1983); WHO 2005 moved the odontogenic keratocyst (KCOT) and calcifying odontogenic cyst (CCOT) to tumors (p657).
 - Cysts are commoner in the jaws than in any other bone because of the numerous rests of odontogenic epithelium left after tooth formation (p657).
@@ -39473,7 +39473,7 @@ Any process leading to involution of the epithelium (extraction of the necrotic 
 | Osmotic pressure | Intraluminal protein and fluid inflow |
 | Bone resorption | Factors released by lining |
 | Accumulation | Contents collecting in lumen |
-| Source | OMS Reference (p659) |
+| Source | OMS p659 |
 
 ### In simple words
 
@@ -39481,7 +39481,7 @@ Put a raisin in water and it swells. The contents of a cyst draw water in just t
 
 ### Remember
 
-- Two phases: initiation (epithelial proliferation and small cavity) and enlargement or expansion (OMS Reference, p657).
+- Two phases: initiation (epithelial proliferation and small cavity) and enlargement or expansion (OMS p657).
 - Hydrostatic pressure in the lumen is about 70 cm of water, higher than capillary pressure; bone resorption by PGE2 and PGE3 (p659).
 - Harris (1974) first postulated cyst expansion theory; theories: mural growth, osmotic pressure, bone resorption, accumulation (p659).
 - Volume rises by secretion, transudation and exudation, and hyperosmolarity (Toller); the wall acts as a semipermeable membrane (p659-660).
@@ -39536,7 +39536,7 @@ A cyst in bone showing lining, semipermeable wall, lumen with protein, water inf
 
 ### Definition, Incidence and Site
 
-(OMS Reference p660-661; Fig. 37.1)
+(OMS p660-661; Fig. 37.1)
 
 **Robinson (1945)** first popularized the term for cysts arising from primordial odontogenic epithelium (dental lamina or its remnants, odontogenic basal cell hamartias or enamel organ) **before formation of calcified structures**, so it is found **in place of a tooth** (normal or supernumerary).
 
@@ -39592,7 +39592,7 @@ Assess each case individually and review over a long follow up.
 | Lining | Keratinized, 5-8 cells | Nonkeratinized, 2-3 cells |
 | Aspirate | Thick granular yellowish | Clear yellowish, cholesterol |
 | Recurrence | 5-62% | Only if epithelium remains |
-| Source | OMS Reference (p661-664) |  |
+| Source | OMS p661-664 |  |
 
 ### In simple words
 
@@ -39600,7 +39600,7 @@ It is a plant that came up where a tooth should have been. It creeps along insid
 
 ### Remember
 
-- Robinson (1945) popularized the term: a cyst from primordial odontogenic epithelium before calcified structures form, found in place of a tooth (OMS Reference, p660).
+- Robinson (1945) popularized the term: a cyst from primordial odontogenic epithelium before calcified structures form, found in place of a tooth (OMS p660).
 - About 5-10% of odontogenic cysts; 2nd to 4th decades; mandible, half at the angle extending into ramus and body (p661).
 - Aspirate is thick, granular, yellowish; lining is regular keratinized stratified squamous, 5-8 cells, no rete pegs, picket fence or tombstone basal cells (p661).
 - Recurrence 5-62%, mostly in the first 5 years (Pindborg and Hansen 1963): multiplicity, satellite cysts, fragile lining (p661).
@@ -39674,7 +39674,7 @@ A mandible with a cyst at the angle where the third molar is missing, and the li
 
 ### Radiological Features
 
-(OMS Reference p662-663; Figs 37.2 to 37.5)
+(OMS p662-663; Figs 37.2 to 37.5)
 
 Unilocular radiolucency around the crown of an unerupted or impacted tooth; multilocular effect if irregular with persisting trabeculae; **well defined sclerotic margin** (poorly defined if infected). The tooth may be pushed away: lower third molar to inferior border or ramus; upper canine or incisor into the sinus, nasal floor or orbital floor. **Higher tendency to resorb adjacent roots** than other jaw cysts.
 
@@ -39708,7 +39708,7 @@ Intraoral or extraoral approach according to size, access and whether the tooth 
 | --- | --- | --- |
 | Usual procedure | Marsupialization or lining separation | Enucleation with tooth |
 | Aim | Allow eruption | Remove lesion and tooth |
-| Source | OMS Reference (p664) |  |
+| Source | OMS p664 |  |
 
 ### In simple words
 
@@ -39716,7 +39716,7 @@ It is a water balloon tied around the neck of a tooth that has not come out. The
 
 ### Remember
 
-- Enlargement of the follicular space of an impacted or unerupted crown, enclosing it at the cementoenamel junction; Paget (1863) coined the term (OMS Reference, p662).
+- Enlargement of the follicular space of an impacted or unerupted crown, enclosing it at the cementoenamel junction; Paget (1863) coined the term (OMS p662).
 - Commonest developmental odontogenic cyst, about 20% of epithelium lined jaw cysts; 1st to 3rd decades; lower third molar first (p662).
 - Radiology: unilocular radiolucency around a crown with sclerotic margin; circumferential, lateral and central types; higher tendency to root resorption (p662-663).
 - Pericoronal width over 3-4 mm is considered a cyst; aspirate clear yellow fluid with cholesterol crystals; lining 2-3 layers of nonkeratinized reduced enamel epithelium (p663).
@@ -39833,7 +39833,7 @@ Not all experts accept it as a variant of the lateral periodontal cyst because i
 | Site | Buccal or lingual aspect of dental ridge | Midpalatine raphe |
 | Origin | Dental lamina remnants | Considered nonodontogenic |
 | Treatment | None | None |
-| Source | OMS Reference (p677) |  |
+| Source | OMS p677 |  |
 
 ### In simple words
 
@@ -39841,7 +39841,7 @@ These are small bags beside healthy teeth. Most sit quietly; the glandular one i
 
 ### Remember
 
-- Lateral periodontal cyst lies lateral to roots of vital teeth, inflammatory and collateral primordial causes excluded; 0.7% of oral cysts (OMS Reference, p664).
+- Lateral periodontal cyst lies lateral to roots of vital teeth, inflammatory and collateral primordial causes excluded; 0.7% of oral cysts (OMS p664).
 - Botryoid odontogenic cyst (Weathers and Waldron 1973): grape-like multicompartment variant, cuspid-premolar mandible (p665).
 - Glandular odontogenic cyst: middle aged and older, anterior mandible, multilocular over 1 cm, duct-like structures, 30% recurrence (p665).
 - Gingival cyst of adult: 0.5% of oral cysts, 5th-6th decade, mandibular canine-premolar attached gingiva; excision curative (p677).
@@ -39911,7 +39911,7 @@ Positions of lateral periodontal cyst, botryoid cyst, adult gingival cyst and th
 
 ### Incidence, Site and Clinical Features
 
-(OMS Reference p665; Figs 37.7A, B)
+(OMS p665; Figs 37.7A, B)
 
 Very few cases; no sex predilection; wide age range, commoner in children and young adults, **peak 2nd decade.** Either jaw, most often **anterior mandible**; central, also peripheral gingival lesions.
 
@@ -39919,7 +39919,7 @@ Often symptomless; **swelling** is the commonest complaint, rarely pain. Central
 
 ### Radiology and Pathogenesis
 
-(OMS Reference p665-667; Figs 37.7C to E)
+(OMS p665-667; Figs 37.7C to E)
 
 **The only cyst that may produce calcifications**, so mixed radiolucent/radiopaque. Small ones lie between roots; margins defined or irregular; uni or multilocular; cortical perforation possible; irregular specks to large calcified areas; may be associated with **complex odontoma** or unerupted tooth; root resorption may occur.
 
@@ -39927,7 +39927,7 @@ Often symptomless; **swelling** is the commonest complaint, rarely pain. Central
 
 ### Histopathology
 
-(OMS Reference p667; Fig. 37.7F)
+(OMS p667; Fig. 37.7F)
 
 Unique and pathognomonic. Odontogenic stratified squamous lining **6 to 8 cells** thick with columnar or cuboidal basal cells showing **reversal of polarity** like ameloblasts. Patches of swollen eosinophilic cells lose their nuclei leaving a clear hole: **ghost cells**, which fuse and calcify (the radiographic opacities), separated by intercellular oedema. Irregular dentin or osteodentin; sometimes melanin; foreign body giant cell reaction; odontogenic strands in wall. The solid form is the **ghost cell tumor.**
 
@@ -39945,7 +39945,7 @@ Unique and pathognomonic. Odontogenic stratified squamous lining **6 to 8 cells*
 | --- | --- | --- |
 | Hallmark | Ghost cells, calcification | Keratinizing lining, multiple cysts |
 | Radiology | Mixed radiolucent/opaque | Radiolucent |
-| Source | OMS Reference (p665-667) |  |
+| Source | OMS p665-667 |  |
 
 ### In simple words
 
@@ -39953,7 +39953,7 @@ Under the microscope you see ghosts: cells that kept their outline but lost thei
 
 ### Remember
 
-- Described by Gorlin and associates (1962, 1964); WHO 2005 reclassified it as a cystic neoplasm, the ghost cell tumor (OMS Reference, p665).
+- Described by Gorlin and associates (1962, 1964); WHO 2005 reclassified it as a cystic neoplasm, the ghost cell tumor (OMS p665).
 - Children and young adults, peak 2nd decade; anterior mandible; usually central, sometimes peripheral on gingiva (p665).
 - The only cyst that may produce calcifications: mixed radiolucent/radiopaque (p665).
 - Lining 6-8 cells with ameloblast-like basal cells and ghost cells that calcify (p667).
@@ -40008,7 +40008,7 @@ The cyst lining with palisaded ameloblast-like basal cells, stellate layer, ghos
 
 ### Definition, Incidence and Site
 
-(OMS Reference p667; Fig. 37.8)
+(OMS p667; Fig. 37.8)
 
 > **Radicular cyst:** "The radicular cyst is an inflammatory cyst which results due to infection extending from the pulp into surrounding periapical tissues." (OMS Reference p667)
 
@@ -40050,7 +40050,7 @@ Round, pear or ovoid radiolucency with a narrow radiopaque margin continuous wit
 
 ### Residual Cyst
 
-(OMS Reference p668-669; Figs 37.9)
+(OMS p668-669; Figs 37.9)
 
 > "A residual cyst is one that is overlooked after the causative root or tooth is extracted." (OMS Reference p668)
 
@@ -40075,7 +40075,7 @@ Round, pear or ovoid radiolucency with a narrow radiopaque margin continuous wit
 | --- | --- | --- |
 | Nature | Inflammatory | Developmental |
 | Tooth | Nonvital | Vital |
-| Source | OMS Reference (p664) | (p667) |
+| Source | OMS p664 | (p667) |
 
 ### In simple words
 
@@ -40083,7 +40083,7 @@ A dead tooth is a dripping tap, and the radicular cyst is the puddle beneath it.
 
 ### Remember
 
-- Radicular cyst: inflammatory cyst from pulpal infection; commonest odontogenic cyst, 75% of jaw cysts; anterior maxilla; 3rd and 4th decades; tooth nonvital (OMS Reference, p667).
+- Radicular cyst: inflammatory cyst from pulpal infection; commonest odontogenic cyst, 75% of jaw cysts; anterior maxilla; 3rd and 4th decades; tooth nonvital (OMS p667).
 - Lining from cell rests of Malassez: initiation (granuloma), cyst formation, enlargement (p668).
 - Aspirate straw or brownish with cholesterol clefts; stratified squamous lining up to 5 mm with inflammation and Rushton's hyaline bodies (p668).
 - Treatment: RCT with apicoectomy or extraction, enucleation with primary closure; large ones near antrum, nerve or nose may be marsupialized (p668).
@@ -40140,7 +40140,7 @@ A nonvital incisor with periapical granuloma progressing to a cyst with rests of
 
 ### Developmental Fissural Cysts
 
-(OMS Reference p669; Fig. 37.11)
+(OMS p669; Fig. 37.11)
 
 Nonodontogenic cysts from **epithelial inclusions or entrapment in the lines of closure** of developing facial processes; each is correlated with its anatomic location.
 
@@ -40170,7 +40170,7 @@ Since **Thoma (1937)** thought to arise from inclusions at fusion of the globula
 
 ### Nasopalatine Duct (Incisive Canal) Cyst
 
-(OMS Reference p671-672; Figs 37.12, 37.13)
+(OMS p671-672; Figs 37.12, 37.13)
 
 True nonodontogenic cyst from embryonic epithelial remnants in the nasopalatine canal. **Mayer (1914)** described it as a "supernumerary nasal sinus". **1% of population.**
 
@@ -40208,7 +40208,7 @@ Rare, almost always present since birth; anterior two thirds of the tongue; fluc
 | Shape | Heart-shaped or ovoid | Inverted pear |
 | Lining | Varies with level | Pseudostratified ciliated columnar |
 | Teeth | Vital | Vital |
-| Source | OMS Reference (p671-672) |  |
+| Source | OMS p671-672 |  |
 
 ### In simple words
 
@@ -40216,7 +40216,7 @@ These have nothing to do with the teeth near them, like a stain on the wall behi
 
 ### Remember
 
-- Fissural cysts arise from epithelium entrapped in lines of closure of the facial processes (OMS Reference, p669).
+- Fissural cysts arise from epithelium entrapped in lines of closure of the facial processes (OMS p669).
 - Globulomaxillary: pear-shaped radiolucency between maxillary lateral incisor and canine, apex to the crest, vital teeth, root divergence (p671).
 - Nasopalatine duct cyst: commonest maxillary developmental nonodontogenic cyst, 1% of population, heart-shaped, vital central incisors (p671).
 - A fossa shadow under 6 mm wide is a normal incisive fossa (Kay 1972) (p671).
@@ -40271,7 +40271,7 @@ A palate showing the sites: nasopalatine, median palatal, median alveolar, globu
 
 ### Solitary Bone Cyst: Names and Etiology
 
-(OMS Reference p672-673; Fig. 37.14)
+(OMS p672-673; Fig. 37.14)
 
 Also **traumatic** or **hemorrhagic extravasation bone cyst**; the term cyst is probably a misnomer. Similar lesions at proximal humerus and femoral and tibial shafts: **unicameral bone cyst.**
 
@@ -40312,7 +40312,7 @@ Mandibular salivary gland depression; **latent or static bone cavity**; not a cy
 | Relation to canal | Above | Below |
 | Margin | Scalloped between roots | Dense corticated oval |
 | Treatment | Exploration and curettage | Observation |
-| Source | OMS Reference (p672-674) |  |
+| Source | OMS p672-674 |  |
 
 ### In simple words
 
@@ -40320,7 +40320,7 @@ Here the X-ray shows a hole, but there is no bag in it. One is an empty room in 
 
 ### Remember
 
-- Solitary bone cyst (traumatic, hemorrhagic, unicameral): probably a misnomer; 10-20 years, males; mandibular canine and molar region above the canal (OMS Reference, p672-673).
+- Solitary bone cyst (traumatic, hemorrhagic, unicameral): probably a misnomer; 10-20 years, males; mandibular canine and molar region above the canal (OMS p672-673).
 - Characteristic scalloped dome-shaped upper border between the roots; teeth vital, lamina dura intact (p673).
 - Often an empty cavity; exploration with gentle curettage causes bleeding and healing (p673).
 - Stafne cavity: not a cyst; below the inferior alveolar canal, near third molar, males over 40, 1-3 cm with dense radiopaque margin (p673-674).
@@ -40373,7 +40373,7 @@ A mandible showing the scalloped cyst above the canal and the oval Stafne cavity
 
 ### Definition, Names and Etiology
 
-(OMS Reference p674-675; Figs 37.15 to 37.17)
+(OMS p674-675; Figs 37.15 to 37.17)
 
 First described by **Jaffe and Lichtenstein (1942).** An uncommon hemorrhagic bone lesion with a misleading name: no vascular aneurysm and not a true bone cyst. "Aneurysmal" stresses the **blown out** contour; "bone cyst" that on entry it is largely a blood filled cavity. Earlier names: atypical giant cell tumor, hemorrhagic osteomyelitis, ossifying hematoma, benign bone cyst. Rapidly growing swelling ballooning out of the jaw.
 
@@ -40420,7 +40420,7 @@ Embolization occludes the lesion without disturbing surrounding supply, may invo
 | Growth | Rapid, ballooning | Silent |
 | Aspirate | Dark venous blood | Yellow fluid or empty |
 | Treatment | Curettage, embolization, resection | Exploration and curettage |
-| Source | OMS Reference (p672-677) |  |
+| Source | OMS p672-677 |  |
 
 ### In simple words
 
@@ -40428,7 +40428,7 @@ It is a sponge soaked in blood and sitting inside the bone. Squeeze a sponge whi
 
 ### Remember
 
-- First described by Jaffe and Lichtenstein (1942); neither a vascular aneurysm nor a true cyst; blown out rapidly growing swelling (OMS Reference, p674).
+- First described by Jaffe and Lichtenstein (1942); neither a vascular aneurysm nor a true cyst; blown out rapidly growing swelling (OMS p674).
 - Long bones 50%, pelvis and vertebrae 20%; jaws about 1.9% of ABCs; mandible posterior; children and young adults (p675).
 - Ballooned cortex, honeycomb or soap bubble; dark venous blood; no bruit or pulsation (p675).
 - WHO: tumor-like expanding osteolytic lesion of blood filled spaces separated by septa with osteoid and osteoclast giant cells (p675-676).
@@ -40527,7 +40527,7 @@ A mucocele of the floor of the mouth beneath the tongue, named for resemblance t
 | --- | --- | --- |
 | Lining | None | Epithelium |
 | Age | Younger | Older |
-| Source | OMS Reference (p678-679) |  |
+| Source | OMS p678-679 |  |
 
 ### In simple words
 
@@ -40535,7 +40535,7 @@ A mucocele is a puddle from a broken pipe. Draining the puddle is easy, but it c
 
 ### Remember
 
-- Surgical ciliated cyst: iatrogenic, from sinus lining trapped at surgery; pseudostratified ciliated columnar; enucleate (OMS Reference, p676).
+- Surgical ciliated cyst: iatrogenic, from sinus lining trapped at surgery; pseudostratified ciliated columnar; enucleate (OMS p676).
 - Benign mucosal cyst of the antrum: dome radiopacity on the sinus floor; Caldwell-Luc only if symptomatic (p676-677).
 - Mucocele: extravasation (no lining) or retention (epithelium lined); lower lip commonest; excise with the minor gland (p678-679).
 - Ranula: mucocele of the floor of mouth, sublingual gland trauma; plunging type passes through mylohyoid (p679).
@@ -40591,7 +40591,7 @@ A coronal floor of mouth showing superficial ranula above mylohyoid and plunging
 
 ### Dermoid and Epidermoid Cysts
 
-(OMS Reference p679-680; Figs 37.18)
+(OMS p679-680; Figs 37.18)
 
 **Dermoid:** a form of cystic teratoma, epithelium lined with skin appendages (hair, sebaceous glands, teeth). **Epidermoid:** epithelium lined without appendages.
 
@@ -40653,7 +40653,7 @@ A **lymphangioma**: communicating cavernous lymphatic spaces form large thin wal
 | Age | Adolescent | Infancy, 2nd decade | Infancy |
 | Sign | Dough-like | Moves with tongue protrusion | Transilluminant |
 | Treatment | Excision | Excision with tract and hyoid centre | Early excision |
-| Source | OMS Reference (p679-681) |  |  |
+| Source | OMS p679-681 |  |  |
 
 ### In simple words
 
@@ -40661,7 +40661,7 @@ These are leftovers from before birth, like spare screws in the box after assemb
 
 ### Remember
 
-- Dermoid contains skin appendages; epidermoid does not; median, above or below geniohyoid and mylohyoid; dough-like feel; 5% malignant change in an element (OMS Reference, p679-680).
+- Dermoid contains skin appendages; epidermoid does not; median, above or below geniohyoid and mylohyoid; dough-like feel; 5% malignant change in an element (OMS p679-680).
 - Above geniohyoid: raised tongue; below: submental double chin (p679-680).
 - Branchial cleft cyst: at mandibular angle anterior to sternocleidomastoid, 20-40 years; lymphoid tissue in wall (p680).
 - Thyroglossal duct cyst: midline, moves on swallowing and tongue protrusion; excise with tract and central 1-2 cm of hyoid (p681).
@@ -40811,7 +40811,7 @@ Valuable for differential diagnosis and to separate cyst from tumor; under local
 | Appearance | Straw, clear | Creamy white viscoid | Straw, clear |
 | Protein per 100 mL | Over 4.0 g | Under 5.0 g | 5 to 11 g |
 | Cells or crystals | Cholesterol | Parakeratinized cells | Cholesterol |
-| Source | OMS Reference (p683) |  |  |
+| Source | OMS p683 |  |  |
 
 ### In simple words
 
@@ -40819,7 +40819,7 @@ You get to know a closed box by its weight, its sound, a look through the cracks
 
 ### Remember
 
-- A smooth rounded expansion of the jaw is a cyst until proved otherwise; expansion of both plates suggests a lesion other than a cyst (OMS Reference, p682).
+- A smooth rounded expansion of the jaw is a cyst until proved otherwise; expansion of both plates suggests a lesion other than a cyst (OMS p682).
 - Vitality tests on all related teeth before and after treatment (p682).
 - Periapical, occlusal, oblique lateral, OPG, PA mandible, Water's projection, CT and contrast (lipiodol, triosil) (p683).
 - Aspirate with an 18 gauge needle and 5 or 10 mL syringe; failure to aspirate liquid usually means a solid tumor (p683-684).
@@ -40904,7 +40904,7 @@ It lowers intracystic pressure and promotes shrinkage and bone fill; only the wi
 
 ### Partsch I Technique
 
-(OMS Reference p685-686; Figs 37.19)
+(OMS p685-686; Figs 37.19)
 
 1. LA, or GA/conscious sedation. **Aspirate** the contents.
 2. **Incision:** circular, oval or elliptic **1 cm or larger**, **0.5 to 1 cm** from gingival margins or crest; or **inverted U flap** based at the buccal sulcus.
@@ -40930,7 +40930,7 @@ Two stages: marsupialize, then **enucleate** when the cavity is smaller and exam
 
 ### Marsupialization by Opening into Nose or Antrum
 
-(OMS Reference p686-687; Figs 37.20)
+(OMS p686-687; Figs 37.20)
 
 For large maxillary cysts encroaching on antrum or nose.
 
@@ -40946,7 +40946,7 @@ For large maxillary cysts encroaching on antrum or nose.
 | Histology | Window only | Whole lining |
 | Healing | Slow, open | Rapid, primary |
 | Aftercare | Packs, plug, irrigation | Little |
-| Source | OMS Reference (p684-687) |  |
+| Source | OMS p684-687 |  |
 
 ### In simple words
 
@@ -40954,7 +40954,7 @@ Marsupialization turns a closed bag into an open pocket. The pressure goes and t
 
 ### Remember
 
-- Marsupialization creates a surgical window in the cyst wall and evacuates contents, lowering pressure to promote shrinkage and bone fill (OMS Reference, p684).
+- Marsupialization creates a surgical window in the cyst wall and evacuates contents, lowering pressure to promote shrinkage and bone fill (OMS p684).
 - Indications: young child with tooth germs, debilitated elderly, proximity to vital structures, eruption of teeth, very large cyst, vitality of many teeth (p684).
 - Partsch I: window 1 cm or larger, 0.5-1 cm from gingival margin or inverted U flap; suture lining to mucosa; pack 7-14 days (p685-686).
 - Waldron (1941) or Partsch II: marsupialization then later enucleation (p686).
@@ -41028,7 +41028,7 @@ When previous or present infection in a large cyst would make primary closure fa
 
 ### Intraoral Enucleation with Primary Closure
 
-(OMS Reference p688; Figs 37.21)
+(OMS p688; Figs 37.21)
 
 1. LA, sedation or GA.
 2. Incision round the necks of involved teeth and one on either side (flap on sound bone), crestal if edentulous; releasing incisions into the sulcus with a broader base; buccal or palatal; three sided (trapezoidal) flap, reflected from the anterior incision working parallel to the margin. Reflection is hard at sinus tracts or eroded cortex.
@@ -41075,7 +41075,7 @@ When cortices and inferior border are destroyed: reconstruct primarily with a st
 | Lesion | Small or accessible | Large ramus, angle, body |
 | Anesthesia | LA, sedation or GA | GA |
 | Special risk | Nerve, teeth, antrum | Marginal mandibular nerve, facial vessels |
-| Source | OMS Reference (p688-689) |  |
+| Source | OMS p688-689 |  |
 
 ### In simple words
 
@@ -41083,7 +41083,7 @@ Enucleation is peeling an egg: the shell lining comes out in one piece. Keep the
 
 ### Remember
 
-- Enucleation lets a mucoperiosteal flap cover the cavity, which fills with clot that organizes into bone (OMS Reference, p687).
+- Enucleation lets a mucoperiosteal flap cover the cavity, which fills with clot that organizes into bone (OMS p687).
 - Intraoral: flap on sound bone, lining eased with concave surface of instrument facing it; separate along nerves, never across (p688).
 - Extraoral: incision 1.5-2 cm below the inferior border, adrenaline saline 1:300,000, protect marginal mandibular nerve (p688-689).
 - Remove 1-2 mm of peripheral bone; Stoelinga: Carnoy's solution to reduce recurrence; drain 48-72 hours if over 4-5 cm (p689-690).
@@ -41292,7 +41292,7 @@ Three workers build a tooth. The groups of tumours come from which worker went w
 
 ### Remember
 
-- Tumor or neoplasm is an abnormal new, uncoordinated growth from excessive, autonomous, purposeless proliferation of cells that continues even after the stimulus stops (OMS Reference, p692).
+- Tumor or neoplasm is an abnormal new, uncoordinated growth from excessive, autonomous, purposeless proliferation of cells that continues even after the stimulus stops (OMS p692).
 - A benign tumor grows slowly, is usually encapsulated, enlarges by peripheral expansion, pushes structures away and does not metastasize, but may be locally aggressive (p692).
 - Benign jaw tumors are odontogenic or nonodontogenic (p692).
 - Odontogenic origins: ectodermal (dental lamina rests of Serres, enamel organ or reduced enamel epithelium, HERS) and mesenchymal (dental papilla, dental sac) (p692).
@@ -41451,7 +41451,7 @@ You do not cut open a parcel that ticks. Put in a needle first, because if brigh
 
 ### Remember
 
-- Duration: prolonged may be congenital; long duration without pain suggests benign; short duration with rapid growth suggests malignancy (OMS Reference, p694).
+- Duration: prolonged may be congenital; long duration without pain suggests benign; short duration with rapid growth suggests malignancy (OMS p694).
 - Inspection and palpation are the main methods; percussion is only for the dentition and auscultation for suspected vascular lesions; large lesions are palpated bimanually (p695).
 - A pulsatile lesion indicates a large vascular component: feel the thrill, listen for the bruit (p695).
 - Aspirate any fluid-containing or intraosseous lesion before surgery with an 18-G needle and 5/10 cc syringe at the most fluctuant point (p696).
@@ -41570,7 +41570,7 @@ A marble in butter can be lifted out, but ink in butter cannot. Tumours with a c
 
 ### Remember
 
-- Goals: complete eradication, preservation of normal tissue, excision with least morbidity, restoration of tissue, form and function, and long-term follow-up (OMS Reference, p696-697).
+- Goals: complete eradication, preservation of normal tissue, excision with least morbidity, restoration of tissue, form and function, and long-term follow-up (OMS p696-697).
 - Gold, Upton and Marx 1991 terms: enucleation, curettage, marsupialization, recontouring, resection without continuity defect, resection with continuity defect, disarticulation (p697).
 - Partial, total and composite resection; disarticulation when the condylar head is removed (p697).
 - Factors: location, aggressiveness, size and confinement, vital structures, maxilla or mandible, reconstruction method (p697).
@@ -41687,7 +41687,7 @@ If a rotten patch does not reach the edge of the plank, cut out the patch and le
 
 ### Remember
 
-- Indicated for benign lesions prone to recur, incompletely encapsulated or growing beyond the apparent capsule, and for recurrence after enucleation (OMS Reference, p698).
+- Indicated for benign lesions prone to recur, incompletely encapsulated or growing beyond the apparent capsule, and for recurrence after enucleation (OMS p698).
 - Jaw continuity is retained, so deformity and secondary cosmetic and prosthetic surgery are avoided (p698).
 - Intraoral: extract one tooth on each side, cut vertically through the sockets buccal to lingual, join with a horizontal cut through normal bone (p698-699).
 - Extraoral peripheral osteotomy relies on the fact that the inferior border, posterior ramus border and condyle are generally spared (p699).
@@ -41823,7 +41823,7 @@ When the front of the jaw is removed, the tongue loses its anchor. Tie it before
 
 ### Remember
 
-- Indications: infiltrative or recurrence-prone lesions, lesions near borders, sinus or nasal cavity, malignancy, recurrent odontogenic tumors, maxillary ameloblastoma, risk of pathologic fracture (OMS Reference, p699).
+- Indications: infiltrative or recurrence-prone lesions, lesions near borders, sinus or nasal cavity, malignancy, recurrent odontogenic tumors, maxillary ameloblastoma, risk of pathologic fracture (OMS p699).
 - Posterior to the mental foramen, ligate the inferior alveolar bundle above the lingula before resection (p700).
 - Intraoral disadvantages: contamination, no dependent drainage, difficult posterior access, maxillary artery risk, 30% infection and graft loss with immediate grafting (p700).
 - Disarticulation: combined postramal (Hinds) and submandibular (Risdon) incision at least 2 cm below the borders; reconstruction plate with condylar prosthesis (p700-701).
@@ -41935,7 +41935,7 @@ To take out a room you need to open the front of the house. Afterwards a plate c
 
 ### Remember
 
-- Access is by the classic Weber-Fergusson incision with temporary tarsorrhaphy; tattoo the vermilion with methylene blue for accurate closure (OMS Reference, p702).
+- Access is by the classic Weber-Fergusson incision with temporary tarsorrhaphy; tattoo the vermilion with methylene blue for accurate closure (OMS p702).
 - Bone cuts: palate near the midline, frontal process, below the infraorbital rim into the zygoma, and pterygoid plate separation with a pterygoid chisel (p703).
 - Split thickness skin graft over the defect, impression compound and a prefabricated surgical obturator wired to the teeth (p703).
 - Orbital floor is removed if the tumor reaches the sinus roof; exenteration if orbit or ethmoid is invaded; premaxilla spared for posterior tumors (p703-704).
@@ -42034,7 +42034,7 @@ If you take out a fence post, the fence sags and grass grows over the hole. Put 
 
 ### Remember
 
-- Hemimandibulectomy causes deviation, altered movements and facial asymmetry (OMS Reference, p704).
+- Hemimandibulectomy causes deviation, altered movements and facial asymmetry (OMS p704).
 - Need: movement and equilibrium, occlusal plane and floor of mouth and tongue position, mastication, esthetics and speech, social acceptance (p704).
 - Immediate reconstruction: single stage, early function, minimal esthetic compromise; risk of recurrence in the graft and loss from infection (p704, p706).
 - Third route for immediate work: extract involved teeth first, wait 6 to 8 weeks, then operate entirely extraorally (p706).
@@ -42191,7 +42191,7 @@ A cyst is a balloon that pushes grass aside. An ameloblastoma is a weed whose ro
 
 ### Remember
 
-- Robinson: usually unicentric, nonfunctional, intermittent in growth, anatomically benign and clinically persistent (OMS Reference, p707).
+- Robinson: usually unicentric, nonfunctional, intermittent in growth, anatomically benign and clinically persistent (OMS p707).
 - About 1% of oral tumors and 18% of odontogenic tumors; average age 36; no sex predilection; mandible to maxilla 5:1; molar-ramus 60% (p707-708).
 - Central 99% (multicystic/solid 86%, unicystic 13%), peripheral 1% (p707).
 - Slow, painless, hard, non-tender ovoid swelling; egg-shell crackling later; not encapsulated, so it invades rather than pushes (p707-708).
@@ -42304,7 +42304,7 @@ It is the same weed with different leaves. Learn the two common patterns first, 
 
 ### Remember
 
-- Nests, strands and cords of ameloblastic epithelium in scanty fibrous stroma, with outer nuclei polarized away from the basement membrane (OMS Reference, p708).
+- Nests, strands and cords of ameloblastic epithelium in scanty fibrous stroma, with outer nuclei polarized away from the basement membrane (OMS p708).
 - Two main patterns: follicular (more common, cysts common) and plexiform (strands like dental lamina); both may coexist (p708).
 - Follicular variants: acanthomatous (squamous metaplasia, keratin pearls), basal cell, granular cell (more aggressive, recurs and may metastasize) (p709-710).
 - Desmoplastic: dense collagen stroma, high recurrence; mural (unicystic) in children and young adults; peripheral in gingiva (p710-711).
@@ -42404,7 +42404,7 @@ If you are not sure you got all the weed, do not plant the new lawn yet. Put a b
 
 ### Remember
 
-- Curettage is never a treatment: recurrence 55 to 100% for intraosseous multicystic and 18 to 25% for unicystic lesions (OMS Reference, p711).
+- Curettage is never a treatment: recurrence 55 to 100% for intraosseous multicystic and 18 to 25% for unicystic lesions (OMS p711).
 - Safe margin of uninvolved bone is about 2 cm for solid and multicystic lesions (p711).
 - Solid/multicystic: en bloc or marginal resection, or segmental resection with continuity defect; include periosteum if cortex is perforated (p711).
 - Under 1 cm of retained inferior border is not practical; support a thin border with a reconstruction plate (p711).
@@ -42529,7 +42529,7 @@ The Pindborg tumour looks like snow falling around a tooth that never came up. T
 
 ### Remember
 
-- CEOT (Pindborg 1955): locally aggressive, polyhedral cells with amyloid and concentric calcifications, 1% of odontogenic tumors, mandibular molar region (OMS Reference, p714).
+- CEOT (Pindborg 1955): locally aggressive, polyhedral cells with amyloid and concentric calcifications, 1% of odontogenic tumors, mandibular molar region (OMS p714).
 - CEOT radiology: driven snow flakes, honeycomb, often round an embedded tooth (50%) (p714).
 - Liesegang rings are the concentric calcifications of CEOT; recurrence about 15% (p714).
 - Squamous odontogenic tumor (Pullon 1975): from rests of Malassez, triangular or semicircular radiolucency beside a root, conservative excision (p714).
@@ -42675,7 +42675,7 @@ These are tumours of young people that mostly behave well. AOT is the polite one
 
 ### Remember
 
-- Ameloblastic fibroma: soft tissue mixed tumor without calcified tooth structure, first two decades, mandibular third molar, enucleation, 20% recurrence (OMS Reference, p715).
+- Ameloblastic fibroma: soft tissue mixed tumor without calcified tooth structure, first two decades, mandibular third molar, enucleation, 20% recurrence (OMS p715).
 - Ameloblastic fibro-odontoma adds enamel and dentin; children; males 3:1; mixed radiolucent-radiopaque; enucleation (p715).
 - Ameloblastic fibrodentinoma forms dentin only; considered a hamartoma; males 2:1 (p715-716).
 - AOT (Philipsen and Birn 1969): 10 to 20 years, females 65%, anterior maxilla 65%, impacted canine in about 74% (p716-717).
@@ -42785,7 +42785,7 @@ An odontoma is a tooth factory that lost its plan. In one kind it makes many tin
 
 ### Remember
 
-- Odontoma is a developmental, hamartomatous composite lesion with epithelial and ectomesenchymal differentiation; not a true neoplasm (OMS Reference, p717).
+- Odontoma is a developmental, hamartomatous composite lesion with epithelial and ectomesenchymal differentiation; not a true neoplasm (OMS p717).
 - Compound: miniature tooth-like structures (bag of marbles), more in maxilla, anterior jaw, canine region 62% (p717-718).
 - Complex: disorderly conglomerate of enamel and dentin, posterior jaw, third molar region; 70% mandibular first and second molar region (p718).
 - Completely calcified odontomas are biologically inert and may be left alone (p718, p720).
@@ -42920,7 +42920,7 @@ The myxoma is jelly that seeps between the bars of the bone, so it is hard to cl
 
 ### Remember
 
-- Central odontogenic fibroma: uncommon, mandible, males, mean age 37, not capsulated; enucleation and curettage (OMS Reference, p720).
+- Central odontogenic fibroma: uncommon, mandible, males, mean age 37, not capsulated; enucleation and curettage (OMS p720).
 - Myxoma: 9.2% of odontogenic tumors, locally infiltrative, gelatinous, unencapsulated; soap bubble, honeycomb or tennis racket (p720-722).
 - Extensive myxoma needs resection with a margin; the nerve is not sacrificed routinely; recurrence high (p722).
 - Cementoblastoma: true neoplasm of cementum fused to the root of a vital premolar or molar, 10 to 20 years; radiopaque with radiolucent rim (p722-723).
@@ -43016,7 +43016,7 @@ One is a stone in the soil and the other is soil turned hard. The first has an e
 
 ### Remember
 
-- Ossifying fibroma arises from undifferentiated cells of the periodontal ligament; third and fourth decades; females 5:1; mandibular premolar-molar (OMS Reference, p723).
+- Ossifying fibroma arises from undifferentiated cells of the periodontal ligament; third and fourth decades; females 5:1; mandibular premolar-molar (OMS p723).
 - Well circumscribed; mostly radiolucent early, dense with a radiolucent rim when mature; downward bowing of the inferior border (p723).
 - Focal osteoblasts on the bone deposits distinguish it from fibrous dysplasia (p723).
 - Enucleation by intraoral approach; it separates easily; recurrence not seen (p723).
@@ -43133,7 +43133,7 @@ A bony lump is usually only a lump. But several on one face are like several smo
 
 ### Remember
 
-- Osteoma: mature compact or cancellous bone, only in the craniofacial skeleton (rarely elsewhere); periosteal or endosteal (OMS Reference, p726).
+- Osteoma: mature compact or cancellous bone, only in the craniofacial skeleton (rarely elsewhere); periosteal or endosteal (OMS p726).
 - Condylar osteoma shifts the occlusion with chin deviation to the unaffected side (p727).
 - Gardner syndrome: autosomal dominant; colonic polyps, multiple osteomas, fibromas, odontomas, cysts; prophylactic colectomy (p728).
 - Benign osteoblastoma: over 2 cm, young males under 25, osteoid with active osteoblasts and giant cells (p728).
@@ -43277,7 +43277,7 @@ In fibrous dysplasia part of the wall has been built with rubber in place of bri
 
 ### Remember
 
-- Fibro-osseous lesion describes a process, not a diagnosis: normal bone replaced by fibrous tissue with newly formed mineralized bone (OMS Reference, p729).
+- Fibro-osseous lesion describes a process, not a diagnosis: normal bone replaced by fibrous tissue with newly formed mineralized bone (OMS p729).
 - Fibrous dysplasia: self-limiting replacement of medullary bone by fibrous tissue with woven bone; monostotic 80 to 85% (p731).
 - McCune-Albright: polyostotic disease, cafe au lait macules and endocrinopathy, chiefly precocious puberty in girls (p731-733).
 - Ground glass or orange peel radiograph with margins that blend into normal bone; serum calcium, phosphorus and alkaline phosphatase normal (p731-732).
@@ -43397,7 +43397,7 @@ These are odd patches in the plaster near the roots, not a leak from the teeth. 
 
 ### Remember
 
-- Commonest fibro-osseous lesions of tooth-bearing jaws; periapical, focal and florid are variants of one process (OMS Reference, p734).
+- Commonest fibro-osseous lesions of tooth-bearing jaws; periapical, focal and florid are variants of one process (OMS p734).
 - Periapical: lower anterior and premolar apices, vital teeth, postmenopausal black women 30 to 50; three stages; no treatment (p734-735).
 - Focal: white females 40 to 50, posterior mandible; cannot be separated from bone, unlike ossifying fibroma (p734).
 - Florid: adult black women, bilateral symmetric, cotton wool; osteomyelitis follows extraction or biopsy (p734, p736).
@@ -43527,7 +43527,7 @@ Different thieves can leave the same footprints. Giant cells turn up in several 
 
 ### Remember
 
-- Cherubism: autosomal dominant, non-neoplastic, male to female 2:1, mandibular angle and rami, usual age 2 to 7 (OMS Reference, p736).
+- Cherubism: autosomal dominant, non-neoplastic, male to female 2:1, mandibular angle and rami, usual age 2 to 7 (OMS p736).
 - Fordyce grades I to IV: posterior mandible; plus tuberosities; extensive with upturned eyes; condyle and coronoid involvement (p736).
 - Progresses to about age 7, plateaus, regresses from puberty; treat by curettage and contouring when needed (p737-738).
 - Central giant cell granuloma: children and young adults, females 2:1, mandible 72%, anterior jaws; nonaggressive and aggressive types (p738).
@@ -43677,7 +43677,7 @@ Most cysts blow up like a balloon. This one digs like a mole: it runs a long way
 
 ### Remember
 
-- WHO 2005 reclassified the odontogenic keratocyst as the keratocystic odontogenic tumor (OMS Reference, p739-740).
+- WHO 2005 reclassified the odontogenic keratocyst as the keratocystic odontogenic tumor (OMS p739-740).
 - 5 to 11% of odontogenic lesions; 2nd to 4th decades; males 2:1; about 10% are part of basal cell nevus syndrome (p740).
 - About 49% involve the mandibular angle; mostly behind the first bicuspid (p740).
 - Grows along the medulla, so expansion is late; a missing tooth with vital neighbours should raise suspicion (p741).
@@ -43804,7 +43804,7 @@ It looks like pus but does not smell, because it is only flakes of keratin, like
 
 ### Remember
 
-- Thin wall, uniform parakeratinized stratified squamous epithelium 5 to 8 cells thick, no rete pegs, palisaded reversed-polarity basal cells (OMS Reference, p743).
+- Thin wall, uniform parakeratinized stratified squamous epithelium 5 to 8 cells thick, no rete pegs, palisaded reversed-polarity basal cells (OMS p743).
 - Satellite (daughter) cysts, weak epithelium-connective tissue interface and budding explain recurrence (p743-744).
 - Recurrence 2.5 to 62%, mostly in 5 to 7 years, sometimes after 10 (p743).
 - PTCH loss lets SMO drive proliferation in the sonic hedgehog pathway; 2-hit mechanism with allelic loss at 9q22 (p744).
@@ -43964,7 +43964,7 @@ If you pull up a weed and a few runners stay in the soil, it returns. So the wal
 
 ### Remember
 
-- No single ideal treatment: options run from decompression and marsupialization to enucleation with adjuncts and resection (OMS Reference, p745).
+- No single ideal treatment: options run from decompression and marsupialization to enucleation with adjuncts and resection (OMS p745).
 - Bramley: enucleate regular lesions (intraoral or extraoral by access); marginally excise scalloped or small multilocular; resect large multilocular (p746).
 - Most accepted: enucleation with cryosurgery; enucleation with Carnoy's and excision of attached mucosa; radical excision for multiple recurrences (p746).
 - Carnoy's penetrates cancellous bone to 1.54 mm in 5 minutes; neurotoxic, protect the nerve; avoid sinus (p746-747).
@@ -44063,7 +44063,7 @@ One of these lesions is bad luck. Several in a young person mean the plan itself
 
 ### Remember
 
-- Autosomal dominant, equal in sexes; first reported by Jarisch (1894), detailed by Gorlin (1965) (OMS Reference, p748).
+- Autosomal dominant, equal in sexes; first reported by Jarisch (1894), detailed by Gorlin (1965) (OMS p748).
 - Face: frontal and temporoparietal bossing, prominent supraorbital ridges, hypertelorism, mandibular prognathism (p748).
 - Skeleton: bifid ribs, occult spina bifida, bridged sella, short metacarpals, calcified falx cerebri (p749).
 - Skin: milia, palmar and plantar dyskeratosis, epidermal cysts, basal cell nevi and carcinomas; multiple KCOTs in about half (p749).
@@ -44227,7 +44227,7 @@ The parotid is a cushion in a tight cover, with the facial nerve running through
 
 ### Remember
 
-- Parotid is the largest salivary gland: serous, 15-30 g, 6 cm x 3 cm, preauricular, pyramidal (OMS Reference, p756).
+- Parotid is the largest salivary gland: serous, 15-30 g, 6 cm x 3 cm, preauricular, pyramidal (OMS p756).
 - 80% overlies masseter and mandible below the external auditory canal; 20% is retromandibular (p756).
 - The facial nerve divides it into superficial and deep lobes joined by an isthmus (p756).
 - Stensen's duct: 4-6 cm long, 1-5 mm wide, 1.5 cm below the zygomatic arch, opens opposite the maxillary second molar (p757-758).
@@ -44374,7 +44374,7 @@ Think of thick syrup that has to climb a long bent straw. That is the submandibu
 
 ### Remember
 
-- Submandibular gland: mixed, predominantly serous; 7-15 g; J-shaped around the posterior border of mylohyoid (OMS Reference, p758-759).
+- Submandibular gland: mixed, predominantly serous; 7-15 g; J-shaped around the posterior border of mylohyoid (OMS p758-759).
 - Wharton's duct: 2-4 mm wide, 5 cm long, opens at the sublingual papilla; the lingual nerve winds round it lateral, then inferior, then medial (p759).
 - Sublingual gland: 3-4 g, predominantly mucous, no capsule; ducts of Rivinus (8-20) and Bartholin's duct (p760).
 - 800 to 1,000 or more minor glands, mostly at the hard and soft palate junction; Ebner's glands are serous (p760).
@@ -44563,7 +44563,7 @@ There are two taps for saliva. One gives plenty of water, for eating; the other 
 
 ### Remember
 
-- Secretion is under neural control, mainly parasympathetic (OMS Reference, p760-761).
+- Secretion is under neural control, mainly parasympathetic (OMS p760-761).
 - Parotid path: inferior salivary nucleus, IX, lesser petrosal nerve, otic ganglion, auriculotemporal nerve (p761).
 - Submandibular and sublingual path: VII, chorda tympani, lingual nerve, submandibular ganglion (p761).
 - Daily output 1-1.5 L (1 cc/min): parotid 45%, submandibular 45%, sublingual and minor 5% each; 98-99.5% water (p761).
@@ -44618,7 +44618,7 @@ Two secretomotor flowcharts: inferior salivary nucleus to otic ganglion to parot
 
 ### Classification (Simple)
 
-(OMS Reference p764, Table 39.3)
+(OMS p764, Table 39.3)
 
 **A. Developmental and congenital:** aplasia (absence of the gland); atresia (absence of the duct); aberrancy (ectopic gland); hyperplasia; congenital fistula.
 
@@ -44640,7 +44640,7 @@ Two secretomotor flowcharts: inferior salivary nucleus to otic ganglion to parot
 
 ### General Classification, Groups 1 to 5
 
-(OMS Reference p763, Table 39.2 A)
+(OMS p763, Table 39.2 A)
 
 1. **Developmental anomalies:** aplasia or agenesis; atresia of ducts; hypoplasia; congenital fistula; aberrancy; accessory ducts and lobes.
 2. **Inflammatory (sialadenitis):** bacterial (acute, chronic, recurrent parotitis of childhood); specific infections; allergic; viral (mumps, salivary inclusion disease); post-irradiation; sialadenitis of minor glands.
@@ -44650,7 +44650,7 @@ Two secretomotor flowcharts: inferior salivary nucleus to otic ganglion to parot
 
 ### General Classification, Group 6: Tumours (Revised WHO)
 
-(OMS Reference p763, Table 39.2)
+(OMS p763, Table 39.2)
 
 **Benign adenomas:** pleomorphic adenoma; myoepithelioma (myoepithelial adenoma); basal cell adenoma; Warthin tumour (adenolymphoma); oncocytoma (oncocytic adenoma); canalicular adenoma; sebaceous adenoma; ductal papilloma (inverted ductal papilloma, intraductal papilloma, sialadenoma papilliferum); cystadenoma (papillary, mucinous).
 
@@ -44741,7 +44741,7 @@ Saliva is the river that washes the town. If it dries up, rubbish collects along
 
 ### Remember
 
-- Two classifications are given: a simple one (Table 39.3) and a general plus etiological one (Table 39.2) (OMS Reference, p762-764).
+- Two classifications are given: a simple one (Table 39.3) and a general plus etiological one (Table 39.2) (OMS p762-764).
 - Sialorrhea is excessive salivation: rabies, heavy metals, lithium, cholinergic agonists, cerebral palsy (p764).
 - Sialorrhea is treated conservatively; atropine; botulinum toxin A worked for only 2 months (p764).
 - Xerostomia is a subjective sensation of dry mouth, commoner in women and the elderly (p764).
@@ -44899,7 +44899,7 @@ A stone in a duct is a cork in a hose. When you eat, the tap opens and the hose 
 
 ### Remember
 
-- Sialolithiasis: formation of salivary stones causing mechanical obstruction of flow; over 50% of major gland disease (OMS Reference, p765).
+- Sialolithiasis: formation of salivary stones causing mechanical obstruction of flow; over 50% of major gland disease (OMS p765).
 - Sites: submandibular 80-94%, parotid 5-18%, sublingual 2% or less; males slightly more (4:3); 3rd to 5th decades (p765).
 - Gout is the only systemic disease known to cause salivary calculi (uric acid) (p765).
 - Meal time syndrome: pain and swelling during and after eating (p766).
@@ -45053,7 +45053,7 @@ If you poke at a marble in a tube it rolls away from you. Tie the tube behind th
 
 ### Remember
 
-- Treatment depends on the number, size and location of the stone (OMS Reference, p766).
+- Treatment depends on the number, size and location of the stone (OMS p766).
 - A small peripheral stone no further than 2 cm from the opening can be milked out with lacrimal probes or dilators (p766).
 - Larger anterior stones: sialolithectomy through an intraoral ductotomy under LA; posterior stones under GA (p767).
 - Multiple, very posterior or failed transoral cases need gland removal by an extraoral approach under GA (p767).
@@ -45222,7 +45222,7 @@ Mumps swells the whole house, and only clear water comes from the tap. In a bact
 
 ### Remember
 
-- Sialadenitis is inflammation of the salivary glands, from retrograde contamination and stasis (OMS Reference, p768).
+- Sialadenitis is inflammation of the salivary glands, from retrograde contamination and stasis (OMS p768).
 - Mumps: paramyxovirus, droplet spread, 75% bilateral parotid, incubation 2-3 weeks (p769).
 - Mumps does not suppurate; serum amylase rises; complications include orchitis in 20% of young men (p769).
 - Acute bacterial: Staphylococcus aureus and streptococci; unilateral tense tender gland with pus at Stensen's duct (p770).
@@ -45370,7 +45370,7 @@ A broken pipe under the lip makes a soft puddle that comes and goes. If the lump
 
 ### Remember
 
-- Salivary gland cysts are called mucoceles (muco: mucous; coele: cavity) (OMS Reference, p771).
+- Salivary gland cysts are called mucoceles (muco: mucous; coele: cavity) (OMS p771).
 - Extravasation type (common): trauma lacerates a duct; wall of granulation tissue, no epithelial lining (p771).
 - Retention type: duct obstruction dilates the duct; may show ductal epithelium (p771-772).
 - Ranula is a floor of mouth mucocele resembling the belly of a frog; plunging ranula herniates through mylohyoid (p774-775).
@@ -45506,7 +45506,7 @@ In the big parotid most lumps are harmless lodgers. The smaller the gland, the m
 
 ### Remember
 
-- 75% of salivary tumours are parotid and 80% of those are benign; 10% are sublingual or minor, of which 60-70% are malignant (OMS Reference, p775).
+- 75% of salivary tumours are parotid and 80% of those are benign; 10% are sublingual or minor, of which 60-70% are malignant (OMS p775).
 - Pleomorphic adenoma: over 50% of all salivary tumours and 90% of benign ones; 90% parotid (p775).
 - 4th to 6th decades, females; painless, firm, encapsulated, mobile, does not ulcerate or paralyse (p775-776).
 - Excise with adequate margins, spare the facial nerve, do not spill; radioresistant (p776).
@@ -45636,7 +45636,7 @@ An ulcer on the palate can wear the mask of cancer and be only a patch of gland 
 
 ### Remember
 
-- Malignant tumours occur at 50-60 years, 10 years later than benign ones (OMS Reference, p776).
+- Malignant tumours occur at 50-60 years, 10 years later than benign ones (OMS p776).
 - Mucoepidermoid carcinoma: low, intermediate and high grade; equal sex ratio; commonest in children (p776).
 - Adenoid cystic carcinoma (cylindroma): perineural invasion; radical excision; radioresistant (p778).
 - Necrotizing sialometaplasia: ischaemic inflammatory lesion of minor glands that mimics cancer (p778).
@@ -45779,7 +45779,7 @@ In Sjogren's the body's own guards attack the taps, so the eyes and the mouth dr
 
 ### Remember
 
-- Sialadenosis: non-inflammatory, non-neoplastic, painless, usually bilateral parotid swelling, commoner in women (OMS Reference, p779).
+- Sialadenosis: non-inflammatory, non-neoplastic, painless, usually bilateral parotid swelling, commoner in women (OMS p779).
 - Sjogren's: primary is dry eyes and dry mouth; secondary adds rheumatoid arthritis, SLE or polyarteritis nodosa (p779).
 - Women over 40; female to male 10:1 (p780).
 - Schirmer test: normal wets 15 mm in 5 minutes; Sjogren's under 5 mm (p781).
@@ -45980,7 +45980,7 @@ Dye in the duct draws the tree. A healthy one has fine branches; in disease they
 
 ### Remember
 
-- First performed by Carpy in 1902 with mercury; used mainly for parotid and submandibular glands (OMS Reference, p783).
+- First performed by Carpy in 1902 with mercury; used mainly for parotid and submandibular glands (OMS p783).
 - Contraindicated in iodine or contrast allergy, acute infection and before thyroid function tests (p783).
 - Three phases: ductal, acinar, postevacuation (p783-784).
 - Contrast: 0.76-1.0 mL parotid, 0.5-0.75 mL submandibular (p785).
@@ -46131,7 +46131,7 @@ Each picture answers a different question: is there a stone, does the gland stil
 
 ### Remember
 
-- Plain radiographs show change only after 30% of mineral content is lost (OMS Reference, p783).
+- Plain radiographs show change only after 30% of mineral content is lost (OMS p783).
 - Radionuclide imaging uses technetium 99m pertechnetate with a gamma camera; three phases (p786-787).
 - CT: displacement of the retromandibular vein shows whether a parotid mass is medial or lateral to the facial nerve (p787).
 - MRI shows the facial nerve directly and early perineural spread; contrast gadolinium-DTPA (p787-788).
@@ -46281,7 +46281,7 @@ Bread dough that has risen is soft all over, while a stone in the dough is hard 
 
 ### Remember
 
-- Sudden painful onset suggests acute inflammation; relation to eating suggests a stone (OMS Reference, p789).
+- Sudden painful onset suggests acute inflammation; relation to eating suggests a stone (OMS p789).
 - Slow mobile lobulated painless swelling suggests pleomorphic adenoma; sudden rapid painless growth suggests high grade malignancy (p790).
 - Palpate bimanually, express the duct and check mobility (p790).
 - Pain on palpation means inflammation; no pain in neoplasms (p790).
@@ -46393,7 +46393,7 @@ The prime concern is to conserve the facial nerve and its branches; in malignanc
 
 ### Parotid Bed After Total Parotidectomy
 
-(OMS Reference p792, Fig. 39.24 legend)
+(OMS p792, Fig. 39.24 legend)
 
 - Auriculotemporal nerve.
 - Styloid process and stylohyoid muscle.
@@ -46426,7 +46426,7 @@ Before you dig in the garden you find the cable. The surgeon looks for the main 
 
 ### Remember
 
-- Commonest indication for superficial parotidectomy is pleomorphic adenoma (OMS Reference, p790).
+- Commonest indication for superficial parotidectomy is pleomorphic adenoma (OMS p790).
 - Extraoral Y-shaped incision; close the fascial sheath, corrugated drain, pressure dressing (p791).
 - Facial nerve trunk: 1-1.5 cm deep and inferior to the tip of the tragal (Conley's) pointer (p792).
 - Retrograde dissection has a 10% higher incidence of nerve injury (p792).
@@ -46560,7 +46560,7 @@ To take out a sink you close the pipe on both sides and mind the wires behind th
 
 ### Remember
 
-- Skin crease incision 4-5 cm long, about 2.5-5 cm below the submandibular border (OMS Reference, p793).
+- Skin crease incision 4-5 cm long, about 2.5-5 cm below the submandibular border (OMS p793).
 - Facial artery is ligated and the lingual nerve dissected off the upper pole; the duct is divided between two ligatures (p794).
 - Most complications are from nerve damage: take informed consent (p794).
 - Frey's syndrome: sweating and flushing over the auriculotemporal area on salivary stimulation (p794).
@@ -46730,7 +46730,7 @@ A cleft is a zip that did not close all the way. Genes and surroundings both hav
 
 ### Remember
 
-- Orofacial clefts are the most frequent craniofacial birth defects and the second commonest birth anomaly after clubfoot (OMS Reference, p799).
+- Orofacial clefts are the most frequent craniofacial birth defects and the second commonest birth anomaly after clubfoot (OMS p799).
 - Overall incidence about 1:700 live births in non-syndromic cases; Vellore survey 1:639 (p800).
 - Left : right : bilateral = 6 : 3 : 1; males to females 3 : 2 (p800).
 - Risk: one affected child 4%, one affected parent 2-4%, two affected children 9%, one child and one parent 14-17% (p800).
@@ -46866,7 +46866,7 @@ The face is built from several pieces that grow towards each other and join, lik
 
 ### Remember
 
-- The face develops between the 4th and 8th weeks of gestation (OMS Reference, p801).
+- The face develops between the 4th and 8th weeks of gestation (OMS p801).
 - Median nasal processes coalesce in the 6th week and form premaxilla, philtrum, columella and primary palate (p801).
 - Palatine shelves appear in the 6th week and become horizontal and fuse in the 7th (p802).
 - Primary and secondary palate meet at the incisive foramen between the 7th and 10th weeks (p802).
@@ -47036,7 +47036,7 @@ Think of a letter Y. The arms are the lip and gum on either side, the stem is th
 
 ### Remember
 
-- Basic description: location (lip, alveolus, palate), completeness, and unilateral or bilateral (OMS Reference, p803).
+- Basic description: location (lip, alveolus, palate), completeness, and unilateral or bilateral (OMS p803).
 - Primary palate ends at the incisive foramen; secondary palate runs from it to the uvula (p804).
 - Davis and Ritchie (1922), Veau (1931), Rome 1967, Kernahan's striped Y and Elsahy's modification (p804-806).
 - Submucous triad: bifid uvula, notched posterior hard palate, muscular diastasis of the velum (p804).
@@ -47161,7 +47161,7 @@ A baby with a cleft palate drinks through a straw with a hole in it. The swallow
 
 ### Remember
 
-- Loss of the orbicularis oris sphincter makes the cleft segments deviate (OMS Reference, p806-807).
+- Loss of the orbicularis oris sphincter makes the cleft segments deviate (OMS p806-807).
 - Recurrent otitis media and hearing loss in 22-88% of patients (p807).
 - The cleft usually runs between the lateral incisor and canine (p807).
 - Sucking fails for want of negative pressure; spoon feeding upright is preferred (p807).
@@ -47277,7 +47277,7 @@ This is a building that takes twenty years. Each trade comes when its part is re
 
 ### Remember
 
-- Aims: acceptable facial aesthetics, intelligible speech and a functional, aesthetic dentition (OMS Reference, p808).
+- Aims: acceptable facial aesthetics, intelligible speech and a functional, aesthetic dentition (OMS p808).
 - Cleft lip can be diagnosed by ultrasound after 16 weeks of pregnancy (p808).
 - Lip repair 10-12 weeks (3-6 months in India); palate repair before 6-12 months (p808).
 - Alveolar bone graft before eruption of the permanent dentition; orthognathic surgery after growth ends (p809).
@@ -47394,7 +47394,7 @@ The cartilage of a newborn is warm clay. In those first weeks a small plate can 
 
 ### Remember
 
-- NAM protocol introduced by Grayson et al. in 1993 (OMS Reference, p809).
+- NAM protocol introduced by Grayson et al. in 1993 (OMS p809).
 - It moulds nasal cartilages and alveolar segments and lengthens the columella (p809).
 - First 2-3 months are ideal: maternal oestrogen keeps hyaluronic acid high and cartilage plastic (p809).
 - Bilateral CLP: columella 0-2 mm at birth becomes 4-7 mm (normal 3.2 mm) (p809).
@@ -47520,7 +47520,7 @@ You lay the soil just before the plant needs it. Bone is put into the gap shortl
 
 ### Remember
 
-- 75% of CLP patients have an anterior alveolar bone defect (OMS Reference, p810).
+- 75% of CLP patients have an anterior alveolar bone defect (OMS p810).
 - Primary grafting before 3 years restricts maxillary growth (p810).
 - Secondary graft at 9-12 years, canine root one third to half formed (p810).
 - Source: iliac crest corticocancellous or cancellous graft (p812, p821).
@@ -47672,7 +47672,7 @@ It is like straightening a crooked curtain. Turn down the side that hangs too hi
 
 ### Remember
 
-- Millard's rule of 10: 10 weeks of age, 10 g of haemoglobin, 10 pounds of weight (OMS Reference, p812).
+- Millard's rule of 10: 10 weeks of age, 10 g of haemoglobin, 10 pounds of weight (OMS p812).
 - Millard (1955): downward rotation of the medial segment and advancement of a lateral flap, preserving Cupid's bow and philtral dimple (p813).
 - Flap C lengthens the columella on the cleft side (p814).
 - Three-layer closure of skin, muscle and mucosa; rebuilding orbicularis oris is the critical step (p813).
@@ -47816,7 +47816,7 @@ The small piece in the middle looks useless, like a button hanging by a thread, 
 
 ### Remember
 
-- Assess completeness, size and position of prolabium and premaxilla, and other anomalies (OMS Reference, p815).
+- Assess completeness, size and position of prolabium and premaxilla, and other anomalies (OMS p815).
 - Prolabium forms the whole vertical length of the middle of the lip; vermilion ridge comes from the lateral segments (p815).
 - Repair both sides simultaneously; stage only for health or anaesthetic risk (p815).
 - In Millard's bilateral repair flap C never crosses the columellar midline, to keep its blood supply (p816-817).
@@ -47966,7 +47966,7 @@ A door that closes the hole but is too short still lets the wind through. The pa
 
 ### Remember
 
-- Palate serves sucking, swallowing and speech; the object of surgery is a long, mobile palate (OMS Reference, p817-819).
+- Palate serves sucking, swallowing and speech; the object of surgery is a long, mobile palate (OMS p817-819).
 - Swedish school: soft palate at 6-12 months, hard palate at 6-8 years; repair at 9-18 months gives hypoplastic maxilla in 25% (p819).
 - Langenbeck's pushback was modified by Veau (1931); Wardill (1933-37) devised the four flap repair (p819).
 - Mucoperiosteal flaps based on the greater palatine vessels; 1-2 cm pushback; three-layer closure (p820).
@@ -48123,7 +48123,7 @@ The sinus is a room with its drain near the ceiling. Water cannot simply run out
 
 ### Remember
 
-- Described in 1651 by Nathaniel Highmore, hence the antrum of Highmore; it is the largest paranasal sinus (OMS Reference, p825).
+- Described in 1651 by Nathaniel Highmore, hence the antrum of Highmore; it is the largest paranasal sinus (OMS p825).
 - Average 3.5 (anteroposterior) x 3.2 (height) x 2.5 cm (width); volume 15-30 mL; ostium 3-6 mm opening into the middle meatus (p825).
 - Pyramid: base is the lateral wall of the nose, apex points into the zygomatic process of the maxilla (p825).
 - Lining is the schneiderian membrane: mucus secreting, pseudostratified, ciliated, columnar epithelium (p826).
@@ -48299,7 +48299,7 @@ The roots of the upper molars stand just under the floor of this room, sometimes
 
 ### Remember
 
-- Roots of the second molar are closest to the floor, then first molar, third molar, second premolar, first premolar and canine (OMS Reference, p826).
+- Roots of the second molar are closest to the floor, then first molar, third molar, second premolar, first premolar and canine (OMS p826).
 - The floor of the sinus is about 1.25 cm below the floor of the nose (p828); the antrostomy section gives about 1.5 cm (p842).
 - Antral puncture: middle meatus in children, inferior meatus in adults (p828).
 - Canine fossa wall is very thin: used for diagnostic aspiration and the Caldwell-Luc operation (p828).
@@ -48444,7 +48444,7 @@ A dark window tells you something is behind it, but not whether it is a curtain,
 
 ### Remember
 
-- Transillumination: the affected sinus transmits less light (OMS Reference, p829).
+- Transillumination: the affected sinus transmits less light (OMS p829).
 - Extraoral views: OM, lateral skull, submentovertex, linear tomography, OPG and CT; intraoral views: occlusal, lateral occlusal and periapical (p829).
 - The 15 degree OM view shows a horizontal fluid level that stays horizontal when the head is tilted (p830).
 - Normal antral lining is 1-2 mm and may increase 10-15 times in sinusitis (p831).
@@ -48565,7 +48565,7 @@ A boil on the ceiling of the flat below can burst into the flat above. The tooth
 
 ### Remember
 
-- Odontogenic sinusitis is inflammation of the mucosa of any paranasal sinus; all or most together is pansinusitis (OMS Reference, p831).
+- Odontogenic sinusitis is inflammation of the mucosa of any paranasal sinus; all or most together is pansinusitis (OMS p831).
 - Maxillary sinusitis is usually odontogenic because of the close relation to the teeth (p831).
 - A blocked ostium traps mucus, and bacterial growth then produces infection (p831).
 - Periapical abscess is the commonest oral source (15-20%) (p831-832).
@@ -48707,7 +48707,7 @@ If the drain is blocked, pouring in more cleaner does not help. Open the drain w
 
 ### Remember
 
-- May be suppurative or non-suppurative (catarrhal) inflammation of the antral mucosa (OMS Reference, p832).
+- May be suppurative or non-suppurative (catarrhal) inflammation of the antral mucosa (OMS p832).
 - Pain is constant and throbbing, worse on bending down, and worse in the morning and evening (p832).
 - Water's view (OM 15 degrees) is the most valuable radiograph (p832).
 - Antral regimen for at least 5-7 days: rest, fluids, oral hygiene, antimicrobials, decongestants, mucolytics, analgesics (p832-833).
@@ -48840,7 +48840,7 @@ If the roof still leaks, repainting the ceiling is a waste. Find the tooth, root
 
 ### Remember
 
-- Causes: persistent dental focus, chronic rhinitis, chronic frontal or ethmoidal infection, allergy (OMS Reference, p833).
+- Causes: persistent dental focus, chronic rhinitis, chronic frontal or ethmoidal infection, allergy (OMS p833).
 - Cacosmia is a fetid odour with bad taste in the mouth; the condition may be silent except in acute exacerbations (p833).
 - Transition to the chronic form occurs after 2 weeks; delay worsens the prognosis (p833).
 - A displaced tooth or root must be retrieved before any other treatment (p833).
@@ -48973,7 +48973,7 @@ A fresh hole in a hedge will close if you leave it alone. If people walk through
 
 ### Remember
 
-- Perforation: unnatural communication between oral cavity and sinus; fistula: an epithelialized, pathological, unnatural communication (OMS Reference, p834).
+- Perforation: unnatural communication between oral cavity and sinus; fistula: an epithelialized, pathological, unnatural communication (OMS p834).
 - Commonest cause: inadvertent opening during extraction of a maxillary tooth (p834).
 - Breaking the palatal root of the upper first molar most often creates the communication (p834).
 - Solitary posterior teeth, impacted teeth, apicoectomy and blind root retrieval are high risk (p834-835).
@@ -49131,7 +49131,7 @@ Water taken by the mouth coming out of the nose is the plainest sign there can b
 
 ### Remember
 
-- Fresh communication, 5 Es: escape of fluids, epistaxis, escape of air, enhanced column of air, excruciating pain (OMS Reference, p835).
+- Fresh communication, 5 Es: escape of fluids, epistaxis, escape of air, enhanced column of air, excruciating pain (OMS p835).
 - Established fistula, 5 Ps: pain (now negligible), persistent purulent discharge, postnasal drip, possible systemic toxaemia, popping out of an antral polyp (p835-836).
 - Nose blowing test confirms patency; never probe a recent extraction site (p837).
 - A perforation over 4 mm wide or a socket over 5 mm deep is likely to persist (p838).
@@ -49295,7 +49295,7 @@ A clean new tear is sewn the same day. A dirty old one is washed first and sewn 
 
 ### Remember
 
-- Aims: protect the sinus, stop escape of fluids, eliminate antral disease, establish drainage through the inferior meatus (OMS Reference, p838).
+- Aims: protect the sinus, stop escape of fluids, eliminate antral disease, establish drainage through the inferior meatus (OMS p838).
 - A tract present for more than 14 days is a chronic fistula (p838).
 - After 24 hours, defer closure until the gingival edges are sound, about 3 weeks (p840).
 - Whitehead's varnish: benzoin, storax, balsam of tolu and iodoform in ether (p839).
@@ -49434,7 +49434,7 @@ You slide a blanket from the cheek side over the hole. If the blanket is short, 
 
 ### Remember
 
-- Closure uses buccal, palatal or combined flaps (OMS Reference, p840).
+- Closure uses buccal, palatal or combined flaps (OMS p840).
 - Buccal advancement flap: Von Rehrmann 1936, using Berger's periosteal release (1939); the most satisfactory method (p840).
 - Excise the tract 3-4 mm from the orifice; two divergent incisions of 2.5 cm into the buccal sulcus (p840).
 - Modified Rehrmann: de-epithelialize 1-2 mm of the flap margin and tuck it under the palatal mucosa for a double layer (p841).
@@ -49542,7 +49542,7 @@ Here the patch comes from the palate and swings round like the hand of a clock. 
 
 ### Remember
 
-- Ashley (1939) devised the palatal flap rotated across the fistula so the suture line rests on buccal bone (OMS Reference, p843).
+- Ashley (1939) devised the palatal flap rotated across the fistula so the suture line rests on buccal bone (OMS p843).
 - The flap is pedicled on the greater palatine artery (p842-843).
 - Palatal tissue is thicker, very vascular and spares the vestibule, but is less elastic and may kink (p843).
 - Kruger: V-shaped excision at the lesser curvature reduces folding (p843).
@@ -49658,7 +49658,7 @@ You cut a window in the front wall of the sinus and look in. It must be big enou
 
 ### Remember
 
-- George Caldwell (New York, 1893) and Henri Luc (Paris, 1897): entry through the canine fossa (OMS Reference, p843-844).
+- George Caldwell (New York, 1893) and Henri Luc (Paris, 1897): entry through the canine fossa (OMS p843-844).
 - Semilunar buccal vestibular incision from canine to second molar, just above the gingival attachment (p844).
 - Bony window about the size of the index finger, well away from the root apices (p844).
 - Protect the infraorbital nerve while raising the flap to the infraorbital ridge (p844).
@@ -49810,7 +49810,7 @@ The old way was to strip the room bare. The new way is to unblock the door and l
 
 ### Remember
 
-- Purpose of FESS: restore normal mucociliary function of the paranasal sinuses (OMS Reference, p844).
+- Purpose of FESS: restore normal mucociliary function of the paranasal sinuses (OMS p844).
 - Messerklinger and Wigand described functional endoscopic dissection in English literature in 1978 (p845).
 - The anterior ethmoid is the key anatomical cause of frequent sinusitis (p845).
 - Anand and Panje classify FESS into Types I to V (p846).
@@ -49895,7 +49895,7 @@ Irrespective of the original source, once the infection has been established wit
 
 ### Pathways of Odontogenic Infection and the Types of Infection
 
-(OMS Reference p852; Fig. 42.1)
+(OMS p852; Fig. 42.1)
 
 Serious dental infection, spreading beyond the tooth socket, is **more common due to pulpal infection than periodontal infection.**
 
@@ -50031,7 +50031,7 @@ Microorganisms from the infected pulp invade periapical tissues, usually through
 | Presence of pus | No | Yes |
 | Degree of seriousness | Greater | Less |
 | Bacteria | Aerobic | Anaerobic/mixed |
-| Source | OMS Reference (p852) |  |
+| Source | OMS p852 |  |
 
 ### Acute Periapical versus Acute Periodontal Abscess (Table 42.2)
 
@@ -50045,7 +50045,7 @@ Microorganisms from the infected pulp invade periapical tissues, usually through
 | Tenderness to percussion | Present | Present |
 | Mobility | Later stages | Early stage |
 | Origin | Arises from pulp | Arises in relation to periodontal pocket |
-| Source | OMS Reference (p854) |  |
+| Source | OMS p854 |  |
 
 ### In simple words
 
@@ -50053,7 +50053,7 @@ Pus in a bag is an abscess; pus and fluid soaked through a sponge is cellulitis.
 
 ### Remember
 
-- Orofacial and neck infections spread by the path of least resistance through connective tissue and along fascial planes; they range from periapical abscess to superficial and deep neck infections (OMS Reference, p851).
+- Orofacial and neck infections spread by the path of least resistance through connective tissue and along fascial planes; they range from periapical abscess to superficial and deep neck infections (OMS p851).
 - General classification by origin: odontogenic (the majority), traumatic, implant surgery, reconstructive surgery, contaminated needle punctures, others (infected antrum, salivary gland afflictions) and secondary to oral malignancies (p851).
 - Odontogenic sources: pulp disease, periodontal disease, secondarily infected cysts or odontomes, remaining root fragment, residual infection and pericoronal infection; they present as periapical, periodontal, infected cyst, residual and pericoronal abscess (p851).
 - Serious dental infection spreading beyond the tooth socket is more common from pulpal infection than from periodontal infection (p852).
@@ -50210,7 +50210,7 @@ Draw the pulp-to-bone pathway of odontogenic infection, the acute and chronic br
 | Habitat | Mouth | Gut |
 | Role in odontogenic infection | Contributes | Rarely seen in the oral cavity; mostly do not cause it |
 | Members | Porphyromonas (P. asacchrolyticus, P. gingivalis, P. endodontalis); Prevotella (P. melaninogenicus, P. buccae, P. intermedius, P. oralis, P. loescheii, P. ruminicola, P. denticola) | B. fragilis, B. vidgatis, B. distasonis, B. thetaiotaomicron, B. ovatis |
-| Source | OMS Reference (p855) |  |
+| Source | OMS p855 |  |
 
 ### Bactericidal versus Bacteriostatic Antibiotics in Orofacial Infection
 
@@ -50219,7 +50219,7 @@ Draw the pulp-to-bone pathway of odontogenic infection, the acute and chronic br
 | Action | Independently destroy the invading organisms | Only prevent multiplication of bacteria |
 | Dependence on host | Not dependent | Depend on host defense mechanisms for eradication |
 | Preference | Preferred | Less preferred |
-| Source | OMS Reference (p863) |  |
+| Source | OMS p863 |  |
 
 ### In simple words
 
@@ -50227,7 +50227,7 @@ You begin with the usual suspects, because waiting for names takes days. Once th
 
 ### Remember
 
-- Aerobes in odontogenic infection are mainly gram-positive cocci, mostly viridans streptococci (Streptococcus milleri, S. sanguis, S. salivarius, S. mutans), also called alpha-hemolytic streptococci, about 80% of the aerobic bacteria (OMS Reference, p855).
+- Aerobes in odontogenic infection are mainly gram-positive cocci, mostly viridans streptococci (Streptococcus milleri, S. sanguis, S. salivarius, S. mutans), also called alpha-hemolytic streptococci, about 80% of the aerobic bacteria (OMS p855).
 - Anaerobes: peptococci (the same as peptostreptococci by DNA probe), oropharyngeal Bacteroides (Porphyromonas and Prevotella) and Fusobacterium; Prevotella intermedius, Porphyromonas gingivalis and P. endodontalis appear the most pathogenic (p855).
 - Gram-negative anaerobic rods are about 25% resistant to penicillin V and nearly 50% resistant to cephalexin and other first generation cephalosporins; Fusobacterium is usually sensitive to penicillin but frequently resistant to erythromycin (p855).
 - Fusobacterium with S. milleri is commonly seen in aggressive infections descending into the lateral pharyngeal and retropharyngeal spaces and the mediastinum (p855).
@@ -50398,7 +50398,7 @@ The fate of a dentoalveolar abscess depends on the **anatomic position of the ro
 | Maxillary molars | Buccally (common site buccal vestibule), palatally (uncommon, long palatal roots) or posteriorly to masticator, pharyngeal and infratemporal spaces |
 | Mandibular incisors and cuspids | Bulging erythematous mass in the labial sulcus; submental space if deeper to mentalis |
 | Mandibular third molars | Pericoronitis; buccal vestibule, buccal space, masticator space, parapharyngeal spaces |
-| Source | OMS Reference (p859) |
+| Source | OMS p859 |
 
 ### In simple words
 
@@ -50406,7 +50406,7 @@ Pus is water looking for the easiest way downhill. Bone, muscle and fascia are t
 
 ### Remember
 
-- Routes of spread: direct continuity through tissues; lymphatics to regional nodes and then bloodstream; bloodstream (thrombophlebitis through emissary veins to the cavernous sinus, bacteremia, septicemia, pyemia with embolic abscesses) (OMS Reference, p857).
+- Routes of spread: direct continuity through tissues; lymphatics to regional nodes and then bloodstream; bloodstream (thrombophlebitis through emissary veins to the cavernous sinus, bacteremia, septicemia, pyemia with embolic abscesses) (OMS p857).
 - General factors: host resistance (humoral: immunoglobulins and complement; cellular: polymorphs, monocytes, lymphocytes, macrophages), virulence of microorganisms, and compromised host defenses (p858).
 - Barriers: alveolar bone first, then periosteum (better developed in the mandible, giving a subperiosteal abscess), then adjacent muscles and fascia (p858).
 - Maxillary incisor and cuspid roots lie closer to the thin labial plate, so infections show as vestibular abscesses; maxillary molar infections exit buccally, palatally or posteriorly, usually in the buccal vestibule (p859).
@@ -50569,7 +50569,7 @@ The **cardinal signs of inflammation** are usually present to some extent:
 
 ### CT Anatomy of the Spaces and CT in Masticator Space Infection
 
-(OMS Reference p862-863; Figs 42.6 and 42.7)
+(OMS p862-863; Figs 42.6 and 42.7)
 
 **Submandibular space, normal axial view** (p862-863)
 
@@ -50597,7 +50597,7 @@ The **cardinal signs of inflammation** are usually present to some extent:
 | Tenderness | Tender | Nontender |
 | Size | Enlarged | Enlarged |
 | Surrounding tissue | Edematous; overlying skin erythematous | Edema may not be present |
-| Source | OMS Reference (p860-861) |  |
+| Source | OMS p860-861 |  |
 
 ### Findings of CT in Masticator Space Infection and the Consequence
 
@@ -50607,7 +50607,7 @@ The **cardinal signs of inflammation** are usually present to some extent:
 | Osteomyelitis | Subperiosteal drainage |
 | Multiple spaces involved | More extensive drainage procedure |
 | Pus confined to the masticator space | Intraoral drainage |
-| Source | OMS Reference (p863) |
+| Source | OMS p863 |
 
 ### In simple words
 
@@ -50615,7 +50615,7 @@ How far the mouth opens and how fast the pulse is tell you more than how big the
 
 ### Remember
 
-- A toxic patient with central nervous system changes and airway compromise needs immediate hospitalization, aggressive medical treatment and aggressive surgical intervention including intubation and tracheostomy (OMS Reference, p859).
+- A toxic patient with central nervous system changes and airway compromise needs immediate hospitalization, aggressive medical treatment and aggressive surgical intervention including intubation and tracheostomy (OMS p859).
 - Pulse rate rises 10 beats per minute for each degree of rise in temperature (p860).
 - Cardinal signs: rubor, tumor, calor, dolor and functio laesa; fever is one of the most consistent signs (normal oral temperature 97.7-99.5 degrees F) (p860).
 - Acute lymphadenopathy: soft, tender, enlarged nodes with edema and erythema; chronic: firm, nontender, enlarged, no edema (p860-861).
@@ -50778,7 +50778,7 @@ Some authors advocate **drainage of all spaces involved by cellulitis or abscess
 
 ### Incision and Drainage of an Abscess: Aims, Technique and Hilton's Method
 
-(OMS Reference p856-857; Figs 42.4A and B)
+(OMS p856-857; Figs 42.4A and B)
 
 **Incision and drainage helps** to: (i) **get rid of toxic purulent material,** (ii) **decompress the edematous tissues,** (iii) **allow better perfusion of blood containing antibiotic and defensive elements,** (iv) **increase oxygenation of the infected area.**
 
@@ -50832,7 +50832,7 @@ The abscess is drained surgically **and dental treatment is instituted simultane
 | Early | Maintenance of airway, patency and extubation; local and systemic signs of recovery |
 | Late | Effectiveness of antibiotic therapy; wound care with frequent irrigation, dressing change and drain removal |
 | No improvement at 48-72 hours | Effectiveness of drainage; antibiotic therapy; search for an undetected source |
-| Source | OMS Reference (p866) |
+| Source | OMS p866 |
 
 ### Needle Decompression: Advantages versus Disadvantages
 
@@ -50841,7 +50841,7 @@ The abscess is drained surgically **and dental treatment is instituted simultane
 | Reduces sudden discharge of pus into the airway | Discomfort to the patient |
 | Redirects pus intraorally or extraorally for suction | Bleeding from the site of puncture |
 | Allows immediate culture specimen |  |
-| Source: OMS Reference (p865) |  |
+| Source: OMS p865 |  |
 
 ### In simple words
 
@@ -50849,7 +50849,7 @@ There are three jobs, in a fixed order: keep the airway open, let the pus out, s
 
 ### Remember
 
-- Management of acute extensive infection: immediate hospitalization, aggressive medical treatment (supportive plus antibiotic) and aggressive surgical intervention including intubation and tracheostomy; surgical management is extraction of the offending tooth, incision and drainage, or both (OMS Reference, p863).
+- Management of acute extensive infection: immediate hospitalization, aggressive medical treatment (supportive plus antibiotic) and aggressive surgical intervention including intubation and tracheostomy; surgical management is extraction of the offending tooth, incision and drainage, or both (OMS p863).
 - Incision and drainage removes toxic pus, decompresses edematous tissue, improves perfusion with antibiotic and defensive elements and increases oxygenation (p856).
 - Hilton's method: topical anesthesia with ethyl chloride spray, stab incision at the point of maximum fluctuation in the most dependent area along skin creases, sinus forceps pushed through deep fascia and opened parallel to vital structures, drain left at least 24 hours (p856-857).
 - Hospital admission criteria: fever over 101 degrees F, dehydration, impending airway compromise, threat to vital structures, deep cervical or masticator space infection, need for general anesthesia, need for inpatient control of systemic disease (p864).
@@ -50939,7 +50939,7 @@ There are three jobs, in a fixed order: keep the airway open, let the pus out, s
 
 ### Potential Spaces and the Cervical Fascia
 
-(OMS Reference p866-867; Fig. 42.9)
+(OMS p866-867; Fig. 42.9)
 
 Odontogenic infections can often be managed by **tooth extraction, endodontic therapy and surgical treatment including drainage with adequate antibiotic coverage,** but they may spread through the fascial planes of the head and neck to compromise vital structures or involve distant structures: reports exist of **intracranial, orbital and mediastinal** involvement. The **more commonly involved region is the airway,** at presentation or secondary to **postsurgical edema.** New antibiotics and diagnostic techniques have reduced morbidity and mortality dramatically; in an acute life-threatening condition, adhere to sound surgical principles and protocols.
 
@@ -50956,7 +50956,7 @@ Odontogenic infections can often be managed by **tooth extraction, endodontic th
 
 ### Grodinsky and Holyoke (1938): Potential Spaces of the Neck
 
-(OMS Reference p867-868; Figs 42.10 and 42.11)
+(OMS p867-868; Figs 42.10 and 42.11)
 
 | Space | Description |
 |---|---|
@@ -51006,7 +51006,7 @@ Between these layers: the **sternal head of the sternocleidomastoid muscle, the 
 | Primary maxillary (direct) | Canine, buccal, infratemporal |
 | Primary mandibular (direct) | Submental, buccal, submandibular, sublingual |
 | Secondary (indirect) | Masseteric, pterygomandibular, superficial and deep temporal, lateral pharyngeal, retropharyngeal, prevertebral, parotid |
-| Source | OMS Reference (p869) |
+| Source | OMS p869 |
 
 ### In simple words
 
@@ -51014,7 +51014,7 @@ The neck is an onion with loose spaces between its layers. Infection does not cu
 
 ### Remember
 
-- Shapiro defined fascial spaces as potential spaces between layers of fascia, normally filled with loose connective tissue and structures; the word space is a misnomer, since none is a real space until pus forms (OMS Reference, p867).
+- Shapiro defined fascial spaces as potential spaces between layers of fascia, normally filled with loose connective tissue and structures; the word space is a misnomer, since none is a real space until pus forms (OMS p867).
 - Cervical fascia: superficial fascia; deep fascia with a superficial (anterior) layer, pretracheal (middle) layer and prevertebral (posterior) layer (p867).
 - Grodinsky and Holyoke (1938): Space 1 superficial and deep to platysma; Space 2 behind the anterior layer of deep cervical fascia; Space 3 pretracheal (mediastinitis); Space 3A viscera-vascular (Lincoln's Highway); Space 4 danger space (p867-868).
 - The danger space lies between the alar and prevertebral fascia and extends from the base of the skull to the posterior mediastinum, as far as the diaphragm (p868).
@@ -51117,7 +51117,7 @@ Infections of the upper lip, incisor and canine area may give **orbital cellulit
 
 ### Canine Fossa (Infraorbital Space) Infection
 
-(OMS Reference p869-870; Figs 42.12 to 42.14)
+(OMS p869-870; Figs 42.12 to 42.14)
 
 **Causes:** odontogenic infections; nasal infections (less frequent). A periapical abscess of cuspids usually presents as **labial sulcus swelling,** less commonly as palatal swelling. A periapical abscess discharging buccally from an upper canine or first premolar may lead to pus in the **canine fossa, deep to the muscles of facial expression moving the upper lip.**
 
@@ -51145,7 +51145,7 @@ Infections of the upper lip, incisor and canine area may give **orbital cellulit
 
 ### Palatal Abscess
 
-(OMS Reference p871; Figs 42.15A to D)
+(OMS p871; Figs 42.15A to D)
 
 **Involvement:** **periodontal abscesses from palatal pockets** and **apical abscesses from the palatal roots of posterior teeth.** Occasionally the **lateral incisor** is the frequent cause, as infection can migrate **posteriorly as far as the soft palate** owing to the more palatal orientation of its roots.
 
@@ -51157,7 +51157,7 @@ Infections of the upper lip, incisor and canine area may give **orbital cellulit
 
 ### Buccal Space Infection
 
-(OMS Reference p871-872; Figs 42.16 to 42.18)
+(OMS p871-872; Figs 42.16 to 42.18)
 
 > **Buccal space:** "Buccal space is the potential space **between buccinator and masseter muscle.**" (OMS Reference p871)
 
@@ -51181,7 +51181,7 @@ Infections of the upper lip, incisor and canine area may give **orbital cellulit
 
 ### Infratemporal Fossa Space Infection
 
-(OMS Reference p872-876; Figs 42.19 and 42.20)
+(OMS p872-876; Figs 42.19 and 42.20)
 
 **Other name:** **"retrozygomatic space"** (Sicher), partly situated behind the zygomatic bone. It is continuous with the upper part of the **pterygomandibular space** anteriorly but **separated from it by the lateral pterygoid muscle** posteriorly; it forms the **upper extremity of the pterygomandibular space.**
 
@@ -51216,7 +51216,7 @@ Infections of the upper lip, incisor and canine area may give **orbital cellulit
 | Key features | Obliterated nasolabial fold; lower eyelid edema; drooping of mouth angle | Gum boil intraorally; swelling from mandibular border to infraorbital margin | Trismus; temporalis bulge; proptosis; tuberosity swelling; temperature up to 104 degrees F |
 | Drainage | Buccal vestibule at lateral incisor and canine; mosquito forceps above caninus | Horizontal mucosal incision in premolar-molar region; penetrate buccinator if lateral | Intraoral opposite second and third molars, or extraoral above hairline at upper posterior temporalis |
 | Serious spread | Chronic fistula near medial canthus | Pterygomandibular, infratemporal, submasseteric | Temporal, pterygomandibular spaces; cavernous sinus via pterygoid plexus |
-| Source | OMS Reference (p869-870) | OMS Reference (p871-872) | OMS Reference (p872-876) |
+| Source | OMS p869-870 | OMS p871-872 | OMS p872-876 |
 
 ### In simple words
 
@@ -51224,7 +51224,7 @@ Each upper tooth has a room next door that it floods first. Around the upper lip
 
 ### Remember
 
-- Upper lip abscess from incisors or canines forms on the oral side of orbicularis oris (vestibular); infection can reach the cavernous sinus via the superior labial venous plexus, anterior facial vein and ophthalmic veins, which lack valves (OMS Reference, p869).
+- Upper lip abscess from incisors or canines forms on the oral side of orbicularis oris (vestibular); infection can reach the cavernous sinus via the superior labial venous plexus, anterior facial vein and ophthalmic veins, which lack valves (OMS p869).
 - Canine fossa (infraorbital space): from maxillary canines, premolars and sometimes the mesiobuccal root of the first molar; nasolabial fold obliterated, lower eyelid edema; drainage through the buccal vestibule above the caninus attachment (p869-870).
 - Palatal abscess: well-defined fluctuant swelling to one side of the palate; AP incision down to bone keeping in mind the greater palatine nerve and vessels (p871).
 - Buccal space lies between buccinator and masseter; contents are the buccal pad of fat, Stenson's duct, facial artery and vein; gum boil if pus is medial to the muscle and extraoral swelling if lateral (p871-872).
@@ -51311,7 +51311,7 @@ Each upper tooth has a room next door that it floods first. Around the upper lip
 
 ### Submental Space
 
-(OMS Reference p876-877; Figs 42.21 to 42.23)
+(OMS p876-877; Figs 42.21 to 42.23)
 
 **Involvement:** most frequently from infections of the **six anterior mandibular teeth,** perforating the cortical plate **below the origin of mentalis labially and of mylohyoid lingually.** The space can be involved secondarily through **submental lymph nodes** after lymphatic spread from **lower incisors, lower lip, skin over the chin, anterior floor of the mouth, tip of the tongue and sublingual tissues.**
 
@@ -51327,7 +51327,7 @@ Each upper tooth has a room next door that it floods first. Around the upper lip
 
 ### Submandibular Space
 
-(OMS Reference p877-879; Figs 42.24 to 42.27)
+(OMS p877-879; Figs 42.24 to 42.27)
 
 > **Submandibular space:** "The space lies **between the anterior and posterior bellies of digastric muscles.**" (OMS Reference p877)
 
@@ -51362,7 +51362,7 @@ Its upper part lies beneath the inferior border of the mandible and its lower pa
 
 ### Sublingual Space
 
-(OMS Reference p879-881; Figs 42.28 to 42.30)
+(OMS p879-881; Figs 42.28 to 42.30)
 
 > **Sublingual space:** "This space is a **V-shaped trough lying lateral to muscles of tongue,** including hyoglossus, genioglossus and geniohyoid." (OMS Reference p879)
 
@@ -51395,7 +51395,7 @@ Its upper part lies beneath the inferior border of the mandible and its lower pa
 | Extraoral | Firm midline swelling; board-like taut skin | Firm swelling below the mandibular border, redness, constitutional symptoms | Little or no swelling; tender nodes |
 | Intraoral | Nonvital or fractured anterior teeth; discomfort on swallowing | Percussion sensitive, mobile teeth; dysphagia; moderate trismus | Raised floor of mouth; tongue pushed up; airway obstruction |
 | Drainage | Transverse incision below symphysis; Kelly or sinus forceps | 1.5-2 cm skin crease incision 2 cm below the border; forceps lingual to the mandible below mylohyoid | Intraoral lateral to the sublingual plica; or through submental or submandibular route |
-| Source | OMS Reference (p876-877) | OMS Reference (p877-879) | OMS Reference (p879-881) |
+| Source | OMS p876-877 | OMS p877-879 | OMS p879-881 |
 
 ### In simple words
 
@@ -51403,7 +51403,7 @@ The mylohyoid muscle is a shelf. Roots ending above the shelf leak into the spac
 
 ### Remember
 
-- Submental space is involved most frequently from the six anterior mandibular teeth perforating below the mentalis origin labially and the mylohyoid lingually; board-like taut skin and midline swelling; transverse skin incision below the symphysis (OMS Reference, p876-877).
+- Submental space is involved most frequently from the six anterior mandibular teeth perforating below the mentalis origin labially and the mylohyoid lingually; board-like taut skin and midline swelling; transverse skin incision below the symphysis (OMS p876-877).
 - Submandibular space lies between the anterior and posterior bellies of digastric, is involved most frequently from mandibular molars (pus through the lingual plate below the mylohyoid attachment); incision 1.5-2 cm long, 2 cm below the lower border of the mandible in skin creases (p877-878).
 - Sublingual space is a V-shaped trough lateral to tongue muscles, involved by incisors, canines, premolars and sometimes first molars (apices above mylohyoid); raised floor of mouth and protrusion of the tongue affected (p879-880).
 - Sublingual intraoral incision is made close to the lingual plate lateral to the sublingual plica; Wharton's duct, sublingual vessels and the lingual nerve lie medial (p880).
@@ -51487,7 +51487,7 @@ The mylohyoid muscle is a shelf. Roots ending above the shelf leak into the spac
 
 ### Temporal Space
 
-(OMS Reference p882; Figs 42.31, 42.32)
+(OMS p882; Figs 42.31, 42.32)
 
 **Involvement:** secondary to the initial involvement of the **pterygopalatine and infratemporal spaces.**
 
@@ -51499,7 +51499,7 @@ The mylohyoid muscle is a shelf. Roots ending above the shelf leak into the spac
 
 ### Parotid Space
 
-(OMS Reference p882-884; Figs 42.33, 42.34)
+(OMS p882-884; Figs 42.33, 42.34)
 
 **Involvement:** the infections are either **blood-borne** or **retrograde through Stenson's duct.** The gland is **strongly attached to its fascial covering (parotid fascia) with very little intervening loose connective tissue,** so extension of odontogenic infection into the parotid space is usually very difficult. **Contiguity:** the gland is contiguous to the **submasseteric, pterygomandibular and lateral pharyngeal spaces;** rarely an odontogenic infection reaches it from one of these.
 
@@ -51513,7 +51513,7 @@ The mylohyoid muscle is a shelf. Roots ending above the shelf leak into the spac
 
 ### Masticatory Spaces
 
-(OMS Reference p884-885; Figs 42.35, 42.36)
+(OMS p884-885; Figs 42.35, 42.36)
 
 The masticatory spaces comprise: (i) **pterygomandibular,** (ii) **submasseteric,** (iii) **temporal (superficial temporal),** (iv) **deep temporal or subtemporal** spaces. All are well differentiated and communicate with other fascial spaces such as the **buccal, submandibular and parapharyngeal** spaces; infection from one compartment may spread to any other. **Of the muscles of mastication, only the outer surface of the masseter and the inner surface of the medial pterygoid are covered by true fascia.**
 
@@ -51547,7 +51547,7 @@ The masseter has **three layers, fused anteriorly but easily separated posterior
 | Source | Secondary to infratemporal and pterygopalatine spaces | Blood-borne or retrograde via Stenson's duct; rarely from adjacent spaces | Lower third molar pericoronitis or distal subperiosteal periapical spread |
 | Features | Pain and trismus; swelling may be absent | Severe pain referred to ear, everted ear lobe, pus from Stenson's duct | Moderate masseteric swelling, angle tenderness, almost complete trismus, no fluctuation |
 | Drainage | Extraoral above hairline, 45 degrees to the arch | Retromandibular external incision with exploration of loculations | Intraoral vertical incision on lower anterior ramus, or extraoral behind the angle (Hilton's) |
-| Source | OMS Reference (p882) | OMS Reference (p882-884) | OMS Reference (p885-886) |
+| Source | OMS p882 | OMS p882-884 | OMS p885-886 |
 
 ### In simple words
 
@@ -51555,7 +51555,7 @@ These are the back rooms, reached through the front ones. Behind a thick muscle 
 
 ### Remember
 
-- Temporal space involvement is secondary to the pterygopalatine and infratemporal spaces; two pouches: superficial (between temporal fascia and temporalis) and deep (deep to temporalis and skull); incision well above the hairline at 45 degrees to the zygomatic arch (OMS Reference, p882).
+- Temporal space involvement is secondary to the pterygopalatine and infratemporal spaces; two pouches: superficial (between temporal fascia and temporalis) and deep (deep to temporalis and skull); incision well above the hairline at 45 degrees to the zygomatic arch (OMS p882).
 - Parotid space infection is blood-borne or retrograde through Stenson's duct; extension from odontogenic infection is difficult because the gland is strongly attached to the parotid fascia; drain by a retromandibular external incision (p882-884).
 - Submasseteric abscess: from lower third molars (pericoronitis of vertical and distoangular teeth or distal subperiosteal spread), moderate masseteric swelling, almost complete trismus, fluctuation cannot be elicited; low-grade osteomyelitis of the lateral cortical plate with sequestrum may follow (p885-886).
 - Drainage: intraoral vertical incision over the lower anterior ramus (may be inefficient) or extraoral incision behind the angle by Hilton's method when the mouth cannot be opened (p886).
@@ -51638,7 +51638,7 @@ These are the back rooms, reached through the front ones. Behind a thick muscle 
 
 ### Pterygomandibular Space
 
-(OMS Reference p886-888; Table 42.4, Figs 42.37, 42.38)
+(OMS p886-888; Table 42.4, Figs 42.37, 42.38)
 
 **Involvement:** most frequently **pericoronitis related to the mandibular third molar;** a **contaminated needle used for an inferior alveolar nerve block;** at times a maxillary third molar after a **posterior superior alveolar nerve block.**
 
@@ -51666,7 +51666,7 @@ These are the back rooms, reached through the front ones. Behind a thick muscle 
 
 ### Lateral Pharyngeal Space: Anatomy and Involvement
 
-(OMS Reference p887-889; Figs 42.39, 42.40)
+(OMS p887-889; Figs 42.39, 42.40)
 
 **Parapharyngeal spaces** include the lateral pharyngeal and retropharyngeal spaces. They are the **major pathways for spread of head and neck infections,** form a **"ring" around the pharynx,** and together form a pathway for spread of orofacial infection into the **neck and mediastinum.** They communicate directly with the **submandibular space anteroinferiorly** and the **retromandibular space posteriorly** (p887).
 
@@ -51722,7 +51722,7 @@ These are the back rooms, reached through the front ones. Behind a thick muscle 
 
 ### Peritonsillar Abscess (Quinsy)
 
-(OMS Reference p890; see Fig. 42.39)
+(OMS p890; see Fig. 42.39)
 
 > **Peritonsillar abscess (quinsy):** "It is a **localized infection in the connective tissue bed between the tonsil and the superior constrictor muscle,** between the anterior and posterior pillars of fauces." (OMS Reference p890)
 
@@ -51742,7 +51742,7 @@ These are the back rooms, reached through the front ones. Behind a thick muscle 
 | Limitation of opening | Extreme | Moderate | Some |
 | External swelling | Little | None | None |
 | Swelling in mouth and throat | Medial aspect of the anterior border of the ramus | Pillars of fauces, little on the superior constrictor | Pillars of fauces and most of the superior constrictor |
-| Source | OMS Reference (p886) | OMS Reference (p886) | OMS Reference (p886) |
+| Source | OMS p886 | OMS p886 | OMS p886 |
 
 ### Anterior versus Posterior Compartment of the Lateral Pharyngeal Space
 
@@ -51751,7 +51751,7 @@ These are the back rooms, reached through the front ones. Behind a thick muscle 
 | Contents | Lymph nodes, ascending pharyngeal and facial arteries, areolar tissue | Carotid sheath, glossopharyngeal, spinal accessory, hypoglossal nerves, cervical sympathetic trunk |
 | Trismus | Marked | Little or none |
 | Picture | Brawny induration above the angle, tonsil pushed to the midline, dysphagia | Dominated by septicemia, slight pain, swelling behind the palatopharyngeal arch |
-| Source | OMS Reference (p888-889) |  |
+| Source | OMS p888-889 |  |
 
 ### In simple words
 
@@ -51759,7 +51759,7 @@ These rooms are close to the throat. Outside you see little, inside the tonsil i
 
 ### Remember
 
-- Pterygomandibular space: most often from pericoronitis of the mandibular third molar, contaminated IANB needle or PSA block; severe trismus, little external swelling, dysphagia, palate midline displaced to the unaffected side; drained intraorally by a 1.5 cm vertical incision at the anterior-medial ramus (OMS Reference, p886-887).
+- Pterygomandibular space: most often from pericoronitis of the mandibular third molar, contaminated IANB needle or PSA block; severe trismus, little external swelling, dysphagia, palate midline displaced to the unaffected side; drained intraorally by a 1.5 cm vertical incision at the anterior-medial ramus (OMS p886-887).
 - Parapharyngeal spaces (lateral pharyngeal and retropharyngeal) form a ring around the pharynx and are the major pathway for neck and mediastinal spread (p887).
 - Lateral pharyngeal space is a cone with its base at the skull base and apex at the greater horn of the hyoid, divided by the styloid process into anterior and posterior compartments; infection is extremely serious because of the carotid sheath (p887).
 - Retropharyngeal space continues into the retroesophageal space to T6 with no midline attachments (p889-890); peritonsillar abscess (quinsy) gives a muffled hot potato voice (p890).
@@ -51878,7 +51878,7 @@ These rooms are close to the throat. Outside you see little, inside the tonsil i
 | Acute | Localized dull pain, swollen red tender pad, pus, fetor oris, cusp indentations, trismus, tender submandibular nodes, fever, malaise, anorexia; spreads to spaces if untreated |
 | Subacute | Localized dull pain, tender gum pad, pus, fetor oris, difficulty in opening, tender nodes |
 | Chronic | Recurrent episodes: asymptomatic, occasional discomfort or bad taste, acute exacerbations |
-| Source | OMS Reference (p891) |
+| Source | OMS p891 |
 
 ### In simple words
 
@@ -51886,7 +51886,7 @@ The flap over a half-erupted tooth is a doormat with crumbs underneath. It swell
 
 ### Remember
 
-- Definition: an inflammatory process involving the soft tissue covering of the crown of partially erupted or unerupted teeth (OMS Reference, p890).
+- Definition: an inflammatory process involving the soft tissue covering of the crown of partially erupted or unerupted teeth (OMS p890).
 - Etiology: teeth prevented from eruption for a prolonged time, such as malpositioned or impacted teeth, mostly mandibular third molars; trauma to the overlying gingiva from opposing cusps is the commonest etiology (p890-891).
 - Stages: acute, subacute and chronic; many pericoronal infections are suppurative and some ulcerative (classical ulcerative pericoronitis is due to Vincent's infection) (p891).
 - Bilateral concurrent pericoronitis predisposes to infectious mononucleosis or Vincent's infection (p891).
@@ -51997,7 +51997,7 @@ Only **bilateral involvement of these spaces** is the classical entity; all othe
 
 ### Clinical Features
 
-(OMS Reference p893-894; Figs 42.42 to 42.44)
+(OMS p893-894; Figs 42.42 to 42.44)
 
 **General:** patient looks **toxic, very ill and dehydrated;** pyrexia, anorexia, chills, malaise; marked pyrexia; **dysphagia;** impaired speech and **hoarseness of voice.**
 
@@ -52012,7 +52012,7 @@ Only **bilateral involvement of these spaces** is the classical entity; all othe
 
 ### Spread and Fate
 
-(OMS Reference p894-895; Figs 42.45)
+(OMS p894-895; Figs 42.45)
 
 **Spread**
 
@@ -52030,7 +52030,7 @@ Only **bilateral involvement of these spaces** is the classical entity; all othe
 | Spaces | Bilateral submandibular, sublingual and submental simultaneously | Any other pattern, however massive |
 | Nature | Brawny, firm cellulitis or induration, rarely fluctuant | Not considered Ludwig's angina |
 | Organism | Streptococci (hyaluronidase) for the true form | Mixed |
-| Source | OMS Reference (p891-892) |  |
+| Source | OMS p891-892 |  |
 
 ### In simple words
 
@@ -52038,7 +52038,7 @@ Both sides under the jaw go as hard as wood and push the tongue up and back. It 
 
 ### Remember
 
-- Ludwig's angina: massive, firm, brawny cellulitis or induration with an acute toxic stage, involving simultaneously the submandibular, sublingual and submental spaces bilaterally; only bilateral involvement is the classical entity (OMS Reference, p891).
+- Ludwig's angina: massive, firm, brawny cellulitis or induration with an acute toxic stage, involving simultaneously the submandibular, sublingual and submental spaces bilaterally; only bilateral involvement is the classical entity (OMS p891).
 - Described by Wilhelm Friedreich von Ludwig (1836); the term was coined by Camerer in 1837; angina from the Latin angere, to choke; three Fs: feared, rarely fluctuant, often fatal (p891).
 - Odontogenic cause in the majority (90% in some studies), most commonly mandibular second and third molars; streptococci, potent hyaluronidase producers, are associated with classical Ludwig's angina (p892).
 - Clinical: toxic dehydrated patient, board-like nonpitting bilateral submandibular and submental swelling extending to the clavicles, raised tongue, trismus, drooling, stridor as an alarming sign; death by asphyxia within 10-24 hours if untreated (p893).
@@ -52206,7 +52206,7 @@ A **combination** is indicated for aggressive management: **penicillin or a deri
 | Gentamicin | 80 mg IM BD | Some resistant staphylococci and pseudomonas |
 | Clindamycin | 300-600 mg IV 8 hourly | Penicillinase-resistant staphylococci, Bacteroides |
 | Metronidazole | 400 mg 8 hourly orally or IV | Anaerobes |
-| Source | OMS Reference (p897) |  |
+| Source | OMS p897 |  |
 
 ### In simple words
 
@@ -52214,7 +52214,7 @@ The patient is holding the door open with their own muscles. If you put them to 
 
 ### Remember
 
-- Treatment is a life-threatening emergency: early diagnosis, patent airway, intense prolonged antibiotics, extraction of offending teeth, surgical drainage or decompression (OMS Reference, p895).
+- Treatment is a life-threatening emergency: early diagnosis, patent airway, intense prolonged antibiotics, extraction of offending teeth, surgical drainage or decompression (OMS p895).
 - Endotracheal intubation under a skilled anesthesiologist with a fiberoptic laryngoscope while the patient is conscious and wide awake; blind intubation avoided; nasoendotracheal preferred; cricothyroidotomy preferred to emergency tracheostomy (p895-896).
 - Tracheal stenosis is observed in 25-50% of cases following tracheostomy (p896).
 - Local anesthesia: infiltration with 2% lidocaine with adrenaline into the skin and superficial tissues of the neck is enough for surgery (p896).
@@ -52332,7 +52332,7 @@ The **carotid sheath** is a fascial condensation surrounding the **internal jugu
 
 ### Mediastinitis and Descending Necrotizing Mediastinitis
 
-(OMS Reference p899-901; Figs 42.46 to 42.50)
+(OMS p899-901; Figs 42.46 to 42.50)
 
 **Mediastinitis:** odontogenic spread to the mediastinum is **rare and an ominous, life-threatening late complication;** suspect it in a patient with **exacerbation of fever associated with substernal pain.** Progressive septicemia, mediastinal abscesses, pleural effusion, empyema, compression of mediastinal veins with decreased venous return, and pericarditis may occur, with death the final step. **A 40% mortality rate persists in the antibiotic era,** often due to **delayed diagnosis and inadequate surgical drainage.**
 
@@ -52353,7 +52353,7 @@ The **mediastinum** is the central portion of the thorax, bounded **bilaterally 
 
 ### Cavernous Sinus Thrombophlebitis
 
-(OMS Reference p901-903; Figs 42.51, 42.52)
+(OMS p901-903; Figs 42.51, 42.52)
 
 **Involvement:** a serious condition of **thrombus formation in the cavernous sinus or its communicating branches;** infection of the head, face and intraoral structures **above the maxilla** particularly leads to it. Two routes:
 
@@ -52377,7 +52377,7 @@ The **mediastinum** is the central portion of the thorax, bounded **bilaterally 
 | Veins | Facial, angular and nasofrontal veins to the superior ophthalmic vein | Pterygoid plexus, inferior orbital fissure, inferior ophthalmic vein |
 | Entry | Superior orbital fissure | Superior orbital fissure; also emissary veins through the foramen of Vesalius, lacerum, ovale |
 | Course | Very rapid, fulminating | Slower, many small twisting passages |
-| Source | OMS Reference (p901-902) |  |
+| Source | OMS p901-902 |  |
 
 ### In simple words
 
@@ -52385,7 +52385,7 @@ Some fires jump: along a vein to the brain, along the big vessels, or down behin
 
 ### Remember
 
-- Carotid sheath involvement: herald bleeds are the most ominous sign; cranial nerves IX, X, XII palsies, Horner's syndrome, enlarging neck hematoma; establish vascular control of the carotid artery before dissecting the lateral pharyngeal space (OMS Reference, p898-899).
+- Carotid sheath involvement: herald bleeds are the most ominous sign; cranial nerves IX, X, XII palsies, Horner's syndrome, enlarging neck hematoma; establish vascular control of the carotid artery before dissecting the lateral pharyngeal space (OMS p898-899).
 - Brain abscess: headache is the most consistent symptom; IV chloramphenicol is the initial antibiotic of choice, with steroids and mannitol for edema, and surgical drainage (p899).
 - Meningitis is the most common neurological complication; Kernig's and Brudzinski's signs; chloramphenicol plus penicillin G until culture; antibiotics for at least a week after fever subsides and CSF returns to normal (p899).
 - Mediastinitis: 40% mortality persists in the antibiotic era; descending necrotizing mediastinitis; male to female ratio 5:1; third to fifth decade (p899-901).
@@ -52507,7 +52507,7 @@ The inflammation may be **acute, subacute or chronic; localized or involving a l
 
 ### Blood Supply of the Mandible and Osteomyelitis in the Maxilla
 
-(OMS Reference p905-906; Figs 43.1, 43.2)
+(OMS p905-906; Figs 43.1, 43.2)
 
 **Blood supply** (p905-906): (1) **Primary supply:** the **inferior alveolar artery,** except the **coronoid process, supplied by temporalis muscle vessels.** (2) **Secondary supply:** the **periosteal supply,** running parallel to the cortical surface, giving nutrient vessels that penetrate cortex and anastomose with branches of the inferior alveolar artery.
 
@@ -52548,7 +52548,7 @@ Most cases are caused by **aerobic streptococci (beta-hemolytic streptococci, St
 | Blood supply | Inferior alveolar artery (coronoid from temporalis) plus periosteal supply; multiple loops from a single vessel | Extensive supply with significant collateral flow |
 | Bone | Dense cortex | Porous membranous bone, thin cortical plates, abundant medullary spaces |
 | Outcome | Pus confined, ischemia, sequestrum | Edema and pus dissipate into soft tissue and paranasal sinuses |
-| Source | OMS Reference (p905-906) |  |
+| Source | OMS p905-906 |  |
 
 ### In simple words
 
@@ -52556,7 +52556,7 @@ The lower jaw is a long house with one water pipe. If the pipe is blocked, the w
 
 ### Remember
 
-- Osteomyelitis (Nelaton coined the word in 1834): an inflammatory condition of bone that begins as an infection of the medullary cavity and haversian systems of the cortex and extends to involve the periosteum (OMS Reference, p904).
+- Osteomyelitis (Nelaton coined the word in 1834): an inflammatory condition of bone that begins as an infection of the medullary cavity and haversian systems of the cortex and extends to involve the periosteum (OMS p904).
 - Etiology: odontogenic infection (commonest), trauma (second leading cause: compound fracture, iatrogenic surgery), orofacial infections (periostitis, infected nodes, peritonsillar abscess) and hematogenous spread (p905).
 - Only the mandible and the calvarium have myeloid compartments in the craniofacial skeleton; mandibular supply is the inferior alveolar artery, except the coronoid (temporalis vessels), plus a periosteal secondary supply (p905-906).
 - Maxillary osteomyelitis is rare: extensive blood supply and collateral flow, porous membranous bone, thin cortical plates and abundant medullary spaces (p906).
@@ -52683,7 +52683,7 @@ The lower jaw is a long house with one water pipe. If the pipe is blocked, the w
 | Acute suppurative (pyogenic) | Chronic sclerosing: focal and diffuse |
 | Chronic suppurative (primary, secondary) | Garre's sclerosing |
 | Infantile | Actinomycotic; radiation OML (ORN); specific infective (tuberculosis, syphilis) |
-| Source: OMS Reference (p907) |  |
+| Source: OMS p907 |  |
 
 ### In simple words
 
@@ -52691,7 +52691,7 @@ To plan a repair you ask how much of the wall is rotten and how strong the owner
 
 ### Remember
 
-- Historically accepted classification by clinical course: acute and chronic, with an arbitrary limit of 1 month (Koorbusch, Marx, Mercuri 1992) (OMS Reference, p907).
+- Historically accepted classification by clinical course: acute and chronic, with an arbitrary limit of 1 month (Koorbusch, Marx, Mercuri 1992) (OMS p907).
 - Vibhagool (1993) by vascular pathogenesis: hematogenous OML; OML secondary to a contiguous focus; OML with or without peripheral vascular disease (p907).
 - Table 43.3: suppurative (acute, chronic primary and secondary, infantile) versus nonsuppurative (chronic sclerosing focal and diffuse, Garre's, actinomycotic, radiation OML or ORN, specific infective: tuberculosis, syphilis) (p907).
 - Cierny and Vibhagool staging: anatomic Stages I to IV (medullary, superficial, localized, diffuse), physiological hosts A, B (Bs, Bl) and C (Table 43.4) (p908).
@@ -52808,7 +52808,7 @@ To plan a repair you ask how much of the wall is rotten and how strong the owner
 | Discharge | None; indurated swelling | Purulent sinuses, intraoral and extraoral; fetid odor |
 | Laboratory | Mild leukocytosis, albuminuria | Moderate leukocytosis, slight ESR rise, anemia, albuminuria |
 | Radiograph | Absent changes | Absent initially |
-| Source | OMS Reference (p908) | OMS Reference (p909) |
+| Source | OMS p908 | OMS p909 |
 
 ### In simple words
 
@@ -52816,7 +52816,7 @@ If the lip goes numb with a deep boring pain, the fire is in the cable duct. In 
 
 ### Remember
 
-- Acute pyogenic (suppurative) OML may look like a typical odontogenic infection; it can be localized or widespread with extensive sequestration and possible pathological fracture (OMS Reference, p907).
+- Acute pyogenic (suppurative) OML may look like a typical odontogenic infection; it can be localized or widespread with extensive sequestration and possible pathological fracture (OMS p907).
 - Commonest organisms in odontogenic OML: Staphylococcus aureus and Streptococcus pyogenes; Vincent's spirochetes and gram-negative bacilli (E. coli) may be present (p907).
 - Etiology: odontogenic infections, local trauma, peritonsillar abscess, furunculosis, hematogenous infections, infected compounded odontoma (Romer 1955) and compound fractures (p907-908).
 - Early cases: high intermittent fever, deep boring pain, intermittent paresthesia or anesthesia of the lower lip (distinguishes it from alveolar abscess), loose percussion-tender teeth, trismus (p908).
@@ -52934,7 +52934,7 @@ Sequestra are often prevented from spontaneous discharge through a sinus by the 
 | Appearance | Sclerosed, highly calcified, prominent; trabecular pattern retained | Fine linear opacity or laminated onion skin; fingerprint or orange-peel |
 | Age | Any age | Marked in children and adolescents, absent in adults |
 | Relation | Lies in granulation tissue and pus | Encloses sequestrum; separated by a radiolucent zone; may be perforated by cloacae |
-| Source | OMS Reference (p911) |  |
+| Source | OMS p911 |  |
 
 ### In simple words
 
@@ -52942,7 +52942,7 @@ An old fire smoulders. Dead pieces of bone lie in it like charred wood, and pus 
 
 ### Remember
 
-- Chronic OML is primary (less virulent organisms) or secondary (after acute OML that was not eradicated); pain is minimal with nonhealing wounds, draining fistulae, wooden bone, mandibular enlargement and possible pathological fracture (OMS Reference, p909).
+- Chronic OML is primary (less virulent organisms) or secondary (after acute OML that was not eradicated); pain is minimal with nonhealing wounds, draining fistulae, wooden bone, mandibular enlargement and possible pathological fracture (OMS p909).
 - Radiographic changes appear only 3 weeks after onset; 30-60% of mineralized bone must be destroyed, requiring a minimum of 4-8 days (p909-910).
 - Early: widening of marrow spaces and Volkmann's canals gives a mottled appearance; established: moth-eaten appearance; later sequestrum (sclerosed, highly calcified) and involucrum (onion skin laminated, fingerprint or orange-peel) (p910-911).
 - Worth (1969): scattered destruction with moth-eaten appearance; sequestra with involucrum separated by radiolucency; stippled densifications by subperiosteal new bone (p911-912).
@@ -53094,7 +53094,7 @@ Dose and duration depend on the severity and response; with **disruption of the 
 | Second | Clindamycin 300-600 mg orally 6-hourly | Wide diffusion in bone; bacteriostatic, pseudomembranous colitis |
 | Third | Cefazolin 500 mg 8-hourly or cephalexin 500 mg 6-hourly | Covers cocci and gram-negative bacilli; moderate anaerobic cover; resistance and superinfection |
 | Fourth | Erythromycin 2 g IV 6-hourly then 500 mg orally 6-hourly | Bacteriostatic; rapid resistance |
-| Source | OMS Reference (p914) |  |
+| Source | OMS p914 |  |
 
 ### In simple words
 
@@ -53102,7 +53102,7 @@ Rubbish without a road to it cannot be cleaned from far away. The antibiotic tra
 
 ### Remember
 
-- Goal of management: attenuate and eradicate proliferating organisms, promote healing and re-establish vascular permeability; principles: early diagnosis, culture and sensitivity, prompt adequate antibiotics, pain control, proper surgery, reconstruction (OMS Reference, p913).
+- Goal of management: attenuate and eradicate proliferating organisms, promote healing and re-establish vascular permeability; principles: early diagnosis, culture and sensitivity, prompt adequate antibiotics, pain control, proper surgery, reconstruction (OMS p913).
 - Marx (1992) Table 43.5: disrupt foci, debride, culture, drain and irrigate, empiric antibiotics by Gram stain, stabilize calcified tissue, adjuncts for microvascular reperfusion (trephination, decortication, vascular flaps, HBO), reconstruction (p913).
 - Penicillin remains the time-honoured empiric choice: aqueous penicillin 2 million units IV 4-hourly or oxacillin 1 g IV 4-hourly, then penicillin V 500 mg with dicloxacillin 250 mg orally 4-hourly for 2-4 weeks after 48-72 hours asymptomatic (p914).
 - Allergy: clindamycin 300-600 mg orally 6-hourly, cephalosporin 250-500 mg 6-hourly (cefazolin 500 mg 8-hourly or cephalexin 500 mg 6-hourly), erythromycin (p914).
@@ -53182,7 +53182,7 @@ Draw Marx's eight-step treatment flow chart and the antibiotic choice ladder for
 
 ### Principle and Mechanism
 
-(OMS Reference p915-916; Fig. 43.12)
+(OMS p915-916; Fig. 43.12)
 
 > **Hyperbaric oxygen (HBO) therapy:** "Hyperbaric oxygen therapy involves the **intermittent, usually daily, inhalation of 100% humidified oxygen under pressure,** greater than one atmospheric absolute pressure (ATA)." (p915)
 
@@ -53231,7 +53231,7 @@ The beneficial effects presumably result from **an increased vascular supply, in
 | Hart and Mainous (1976), Marx (1983) | 2 ATA, 60 sessions (120 hours) or until asymptomatic; ORN: second course 6 months later, 22 hours daily |
 | Marx ORN (1983b) | 30 dives; improving: 60 total; not improving: sequestrectomy then 30 more; dehiscence: resection then 60; 20 more dives 10 weeks after resection before bone graft; fracture, fistula or border resorption: 30 dives before resection |
 | Mansfield (1981) | Alternate 100% O2 with intermittent O2 followed by air to avoid toxicity |
-| Source | OMS Reference (p916) |
+| Source | OMS p916 |
 
 ### In simple words
 
@@ -53239,7 +53239,7 @@ Oxygen under pressure is like pushing more water into a dry field. The plants, o
 
 ### Remember
 
-- HBO: intermittent, usually daily inhalation of 100% humidified oxygen above one atmosphere absolute pressure; each dive 90 minutes, 5 days/week for 30, 60 or more dives, monoplace chamber at 2.4 ATA (OMS Reference, p915).
+- HBO: intermittent, usually daily inhalation of 100% humidified oxygen above one atmosphere absolute pressure; each dive 90 minutes, 5 days/week for 30, 60 or more dives, monoplace chamber at 2.4 ATA (OMS p915).
 - Actions: more dissolved plasma oxygen, reversal of hypoxia, angiogenesis, enhanced leukocyte killing, toxic oxygen free radicals against anaerobes, exotoxins rendered inert (p915).
 - Hart and Mainous (1976) and Marx (1983): 2 ATA for a total of 60 sessions (120 hours) or until asymptomatic; Marx ORN protocol 30 dives, then 60, with further 20 dives 10 weeks after resection (p916).
 - Patients with neoplastic disease should not be treated with HBO (Laskin 1999) (p916).
@@ -53414,7 +53414,7 @@ It should be done in the **subacute or chronic stage,** on the principle that **
 | Sequestrectomy | Removal of the sequestrum (intraoral if small and accessible; extraoral if large) with curettage to healthy bone | Integral part of definitive therapy; after the acute phase; splint first |
 | Saucerization | Excision of necrotic bone margins with a large round bur; buccal cortex reduced to unattached mucosa | For chronic OML; removes formed and forming sequestra; eliminates dead space |
 | Decortication | Removal of infected lateral and inferior cortical plates 1-2 cm beyond involvement, in one piece | Subacute or chronic stage after conservative failure; Obwegeser 1960 |
-| Source | OMS Reference (p918-919) |  |
+| Source | OMS p918-919 |  |
 
 ### Acute Healthy Host versus Acute Compromised Host (Hudson, Table 43.6)
 
@@ -53422,7 +53422,7 @@ It should be done in the **subacute or chronic stage,** on the principle that **
 | --- | --- | --- |
 | Initial step | Conservative decompression and debridement with extractions | Stabilize host and nutrition; aggressive debridement and decompression with periosteal rind disruption |
 | Antibiotic duration | 3-4 weeks | 6-12 weeks |
-| Source | OMS Reference (p924) |  |
+| Source | OMS p924 |  |
 
 ### In simple words
 
@@ -53430,7 +53430,7 @@ You may simply let the pus out, take off the crust, lift out the dead piece, ope
 
 ### Remember
 
-- Surgical modalities: incision and drainage, extraction of loose or offending teeth, debridement, decortication, continuous or intermittent closed catheter irrigation, sequestrectomy, saucerization, resection, trephination, immediate or delayed reconstruction (OMS Reference, p916).
+- Surgical modalities: incision and drainage, extraction of loose or offending teeth, debridement, decortication, continuous or intermittent closed catheter irrigation, sequestrectomy, saucerization, resection, trephination, immediate or delayed reconstruction (OMS p916).
 - Surgery is done under antibiotic cover started at least 1-2 days earlier; hot moist compresses promote localization and cold is contraindicated (p916).
 - Decortication (Obwegeser 1960): remove infected lateral and inferior cortical plates 1-2 cm beyond the involvement, in subacute or chronic stage after conservative failure (p918).
 - Catheter irrigation: two 3-4 mm tubes, 6-10 inches long; one to low-pressure suction, the other for antibiotic instillation; daily saline then antibiotic until cultures are negative; systemic antibiotics 2-3 months after clinical disease ceases (p918).
@@ -53582,7 +53582,7 @@ Treatment should be **prompt and aggressive.**
 | Bones | Usually mandible (jaw) | Several bones: clavicles and ulnae, mandible invariably |
 | Cause | Mild infection or irritation, carious tooth | Presumed infectious (high fever, raised ESR); no bacteria cultured |
 | Course | Persists until the source is removed | Self-limiting; regresses; unaffected by antibiotics |
-| Source | OMS Reference (p925) | OMS Reference (p926) |
+| Source | OMS p925 | OMS p926 |
 
 ### Focal versus Diffuse Chronic Sclerosing Osteomyelitis
 
@@ -53591,7 +53591,7 @@ Treatment should be **prompt and aggressive.**
 | Age and jaw | Under 20; mandible | Maxilla and mandible |
 | Features | Circumscribed radiopaque mass at roots of infected lower molars or premolars | Painful; dense radiopaque masses; no suppuration |
 | Treatment | Endodontic therapy and/or extraction | Debridement, antibiotics, alveolectomy, HBO2 |
-| Source | OMS Reference (p926) |  |
+| Source | OMS p926 |  |
 
 ### In simple words
 
@@ -53599,7 +53599,7 @@ In a child the bone can answer a slow irritation by adding layer upon layer, lik
 
 ### Remember
 
-- Infantile OML (osteomyelitis maxillaries neonatorum): rare, in infants, involving the maxilla; trauma, sinus infection, contaminated nipples, nasal infection or hematogenous invasion; facial cellulitis around the orbit, proptosis; risk of optic damage and cavernous sinus thrombophlebitis (OMS Reference, p921-925).
+- Infantile OML (osteomyelitis maxillaries neonatorum): rare, in infants, involving the maxilla; trauma, sinus infection, contaminated nipples, nasal infection or hematogenous invasion; facial cellulitis around the orbit, proptosis; risk of optic damage and cavernous sinus thrombophlebitis (OMS p921-925).
 - Infantile OML is treated promptly and aggressively with IV penicillins or flucloxacillin for 2-4 weeks, drainage of fluctuant areas and conservative sequestrectomy (p925).
 - Garre's sclerosing OML (Carl Garre 1893): nonsuppurative, peripheral subperiosteal bone deposition from mild irritation, children and young adults, mandible; hard nontender swelling; onion skin appearance (p925-926).
 - Differential diagnosis of Garre's: infantile cortical hyperostosis (Caffey's disease), self-limiting, no bacteria, unaffected by antibiotics, mandible invariably involved (p926).
@@ -53728,7 +53728,7 @@ Draw infantile maxillary OML, onion-skin Garre's periostitis of the mandible and
 | A. bovis | Disease in cattle, rarely in humans |
 | A. baudetti | Diseases in cats and dogs |
 | A. naeslundii, A. propionicus, A. eriksonii | Oral saprophytes; role in disease not established |
-| Source | OMS Reference (p926) |
+| Source | OMS p926 |
 
 ### In simple words
 
@@ -53736,7 +53736,7 @@ This one ignores the walls. It goes slowly straight through everything, with har
 
 ### Remember
 
-- Actinomycosis: chronic infection with granulomatous and suppurative features, usually of soft tissues and occasionally bone; three types: cervicofacial (about two-thirds), thoracic, abdominal (OMS Reference, p926).
+- Actinomycosis: chronic infection with granulomatous and suppurative features, usually of soft tissues and occasionally bone; three types: cervicofacial (about two-thirds), thoracic, abdominal (OMS p926).
 - Actinomyces are Gram-positive, microaerophilic, non-spore-forming, non-acid-fast bacteria, not fungi, sensitive to antibiotics and not antifungals; A. israelii causes human disease (p926).
 - Spread without regard to fascial planes, appearing on cutaneous rather than mucosal surfaces; sulfur granules in serous drainage; patient usually afebrile (p926-927).
 - Diagnosis by culture (aerobic and anaerobic; direct fluorescent antibody specific for A. israelii) and biopsy (p927).
@@ -53841,7 +53841,7 @@ Tuberculous OML of the jaws, once considered rare, is **rising with isolated pre
 
 ### Ten-Point Protocol: Investigations (Points 1 to 7)
 
-(OMS Reference p928-931; Figs 43.24 and 43.25)
+(OMS p928-931; Figs 43.24 and 43.25)
 
 1. **Aspiration for smear and culture:** in closed lesions without an oral septic focus aspiration is a must to differentiate a **cystic lesion, neoplasm, odontogenic infection and cold abscess.** Use a **5 cc syringe and a disposable 18-G needle** with aseptic precautions; the aspirate is sent in a sterile tube; **smear tested for acid-fast bacilli;** culture on **Lowenstein Jensen medium;** colonies take **48 hours to 8 weeks** (p928).
 2. **Radiographs** (p928-929): **orthopantomogram, posteroanterior view of the mandible, posteroanterior view (Water's position), lateral oblique view of the mandible.** Closed lesions: a **small well-defined radiolucency, usually in the ascending ramus with destruction of the buccal or medial cortical plate.** **Chest radiographs (PA and lateral) are a must** to rule out pulmonary involvement; full body radiographs only when a scintigram shows a "hotspot" elsewhere.
@@ -53875,7 +53875,7 @@ Tuberculous OML of the jaws, once considered rare, is **rising with isolated pre
 | Oral septic focus | Usually absent | May or may not be present |
 | Sampling | Aspiration (18-G) for smear and culture | Incisional biopsy of sinus tract and deeper tissue |
 | Treatment | AFB positive: Antikoch's then review at 6-8 weeks; negative: excisional biopsy and debridement | Antikoch's if positive; no immediate surgery to avoid miliary spread; reassess at 6-8 weeks |
-| Source | OMS Reference (p928-931) |  |
+| Source | OMS p928-931 |  |
 
 ### In simple words
 
@@ -53883,7 +53883,7 @@ The jaw is only one room where this lodger is staying, and the main flat is usua
 
 ### Remember
 
-- Tuberculous OML of the jaws: Mycobacterium tuberculosis, an acid-fast bacillus; inoculation by an ulcer of the mucosa, extraction socket or infected fracture, or hematogenous or lymphatic spread (OMS Reference, p928).
+- Tuberculous OML of the jaws: Mycobacterium tuberculosis, an acid-fast bacillus; inoculation by an ulcer of the mucosa, extraction socket or infected fracture, or hematogenous or lymphatic spread (OMS p928).
 - Ramus and body of the mandible, ages about 15-40 years; closed lesions (lumpy jaw: central, swelling only, may mimic parotid swelling or submasseteric abscess) and open lesions (multiple draining sinuses) (p928).
 - Ten-point protocol: aspiration (18-G needle, Lowenstein-Jensen medium, 48 hours to 8 weeks), radiographs, scintigraphy (89-100% sensitivity), CT, Mantoux (5 TU, 0.1 mL, 27-G), sputum AFB, biopsy, surgery, Antikoch's treatment, follow-up (p928-931).
 - Antikoch's: 6-month regimen with four drugs; first 4 months isoniazid, rifampicin, ethambutol and pyrazinamide, continuation isoniazid and rifampicin; ciprofloxacin may be added; liver function tests every 6 weeks (p931).
@@ -54027,7 +54027,7 @@ Clinically ORN may appear as a **sequestrum or dead bone, osteopenic and fibroti
 | Site | Mainly mandible; maxilla extremely rare | Mainly mandible; maxilla rare |
 | Sequestra and involucrum | Late or not at all; severely compromised blood supply | Sequestrum and involucrum develop; involucrum marked in children |
 | Trigger | Extraction in 60-89%; denture ulcer | Odontogenic focus, compound fracture |
-| Source | OMS Reference (p932-936) | OMS Reference (p905-911) |
+| Source | OMS p932-936 | OMS p905-911 |
 
 ### In simple words
 
@@ -54035,7 +54035,7 @@ Radiation turns a green field into dry earth. It looks fine until someone digs, 
 
 ### Remember
 
-- ORN (radiation OML) is the most serious late complication of therapeutic radiotherapy for head and neck cancer; risk rises with total dose of about 6,500-7,000 (printed uGy) or greater to the floor of mouth and mandible, and dose rates above 0.55 (printed uGy/hour) (OMS Reference, p932).
+- ORN (radiation OML) is the most serious late complication of therapeutic radiotherapy for head and neck cancer; risk rises with total dose of about 6,500-7,000 (printed uGy) or greater to the floor of mouth and mandible, and dose rates above 0.55 (printed uGy/hour) (OMS p932).
 - Definition: exposure of nonviable, nonhealing, nonseptic lesion in irradiated bone that fails to heal without intervention; hypocellularity, hypovascularity and hypoxia are the underlying causes (p932).
 - Incidence in the mandible 2-3%; extraction is the trigger in 60-89%; maxilla extremely rare; temporal bone second; mean interval 7.5 years, up to 20 years (p932).
 - Marx (1983) Three H principle: hypocellularity, hypovascularity, hypoxia; radiation causes progressive obliterative endarteritis and fibrosis (p933).
@@ -54193,7 +54193,7 @@ They recommend relying on **clinical observation** rather than a fixed number of
 | II | Stage I nonresponders | Local debridement to induce fresh bleeding, then 10 HBO |
 | III | Stage II nonresponders, or cutaneous fistula, pathological fracture, inferior border resorption | 30 HBO, resection, stabilization by external fixation or IMF |
 | III R | Reconstruction required | 10 HBO, free bone graft, then 10 HBO |
-| Source | OMS Reference (p937) |  |
+| Source | OMS p937 |  |
 
 ### In simple words
 
@@ -54201,7 +54201,7 @@ It is easier to look after a dry field than to repair it. Do the digging well be
 
 ### Remember
 
-- No universally accepted treatment; conservative (antibiotics, rinses, small sequestra, curettage or burring to bleeding bone) versus radical for acute progressive ORN refractory to conservative treatment; recent aim is revascularization by HBO and microvascular free flaps (OMS Reference, p936).
+- No universally accepted treatment; conservative (antibiotics, rinses, small sequestra, curettage or burring to bleeding bone) versus radical for acute progressive ORN refractory to conservative treatment; recent aim is revascularization by HBO and microvascular free flaps (OMS p936).
 - Antibiotics do not penetrate necrotic bone; sequestrectomy and bone resection preferably intraoral because of radiation-damaged skin; pathological fracture needs excision of necrotic ends with a large graft (p936).
 - Modified Marx staging (Royal Adelaide Hospital): Stage I 30 HBO then 10 more; Stage II debridement then 10 HBO; Stage III 30 HBO then resection with stabilization; Stage III R 10 HBO, free bone graft, then 10 HBO (p937).
 - Table 43.8 (Hudson 2000): rule out recurrence, stabilize metabolically, preoperative HBO, debride, postoperative HBO, soft tissue flap support, bony reconstruction (p936).
@@ -54348,7 +54348,7 @@ If the covering of a wire is rubbed off where another cable lies across it, spar
 
 ### Remember
 
-- Definition: sudden, usually unilateral, severe, brief, stabbing, lancinating, paroxysmal, recurring pain in one or more branches of the 5th cranial nerve (OMS Reference, p943).
+- Definition: sudden, usually unilateral, severe, brief, stabbing, lancinating, paroxysmal, recurring pain in one or more branches of the 5th cranial nerve (OMS p943).
 - Nicholaus Andre (1756) coined Tic Douloureux; John Fothergill (1773) gave a detailed description, hence Fothergill's disease (p943).
 - Cause unknown, usually idiopathic; tumours and vascular anomalies compressing the root point to root injury as an initiating factor (p943).
 - Superior cerebellar artery anomaly or loop at the root entry zone is the most blamed vascular cause (p943-944).
@@ -54473,7 +54473,7 @@ It is like a doorbell that gives you an electric shock. It is short and fierce, 
 
 ### Remember
 
-- Rare: about 4 in 100,000; 5th or 6th decade; female 58%; right side 60% (OMS Reference, p944).
+- Rare: about 4 in 100,000; 5th or 6th decade; female 58%; right side 60% (OMS p944).
 - V3 is involved more often than V2; V1 is very rare, about 5%, and only its sensory division (p944).
 - No abnormal neurological deficit: corneal reflex, sensation and muscle power are normal (p944).
 - Pain lasts seconds, rarely crosses the midline, has a refractory period and does not occur during sleep (p944-945).
@@ -54628,7 +54628,7 @@ To find a short circuit you switch off one fuse at a time. Numb one branch after
 
 ### Remember
 
-- Sweet (White and Sweet) 5 criteria: paroxysmal, provoked by light touch, confined to trigeminal distribution, unilateral, normal sensory examination (OMS Reference, p945, Table 44.1).
+- Sweet (White and Sweet) 5 criteria: paroxysmal, provoked by light touch, confined to trigeminal distribution, unilateral, normal sensory examination (OMS p945, Table 44.1).
 - ICHD-II divides TN into classical idiopathic and symptomatic; attacks last a fraction of a second to 2 minutes (p945).
 - Under 35 years of age, suspect an intracranial space occupying lesion or arteriovenous anomaly (p945).
 - Response to carbamazepine is used as a diagnostic indicator; failure to improve questions the diagnosis (p946).
@@ -54778,7 +54778,7 @@ Carbamazepine quietens a nerve that fires too easily, like a tighter spring on a
 
 ### Remember
 
-- Medical treatment comes first; surgery only if it fails. Analgesics, including opiates, do not work (OMS Reference, p947).
+- Medical treatment comes first; surgery only if it fails. Analgesics, including opiates, do not work (OMS p947).
 - Carbamazepine 100 mg three times a day, titrated over 1-5 weeks (p948).
 - Monitor complete blood count, platelets and liver function before treatment, after a month and every 3-4 months, especially at 1,000-1,500 mg/day (p948).
 - Phenytoin 100 mg TDS, oxcarbazepine 1,200 mg/day, valproic acid 600 mg/day, clonazepam 1.5 mg/day, baclofen 10 mg tds (p948).
@@ -54986,7 +54986,7 @@ You can cut the bell wire: no more ringing, but nobody can ring either. And wire
 
 ### Remember
 
-- Alcohol block: 95% absolute alcohol 0.5-2 mL; relief 6-12 months or less (OMS Reference, p949).
+- Alcohol block: 95% absolute alcohol 0.5-2 mL; relief 6-12 months or less (OMS p949).
 - Peripheral neurectomy is the oldest and most effective peripheral destructive technique; infraorbital, inferior alveolar, mental, rarely lingual (p950).
 - Infraorbital: Caldwell-Luc U incision or Braun's transantral approach (1977) with a 3 cm antral window (p950).
 - Dr Ginwalla's incision: inverted Y along the anterior border of the ascending ramus for inferior alveolar neurectomy (p951).
@@ -55159,7 +55159,7 @@ At the ganglion all three branches meet, like a junction box. You can heat it, i
 
 ### Remember
 
-- Three percutaneous procedures: glycerol injection, thermocoagulation and balloon compression, all through the foramen ovale (OMS Reference, p953).
+- Three percutaneous procedures: glycerol injection, thermocoagulation and balloon compression, all through the foramen ovale (OMS p953).
 - Premedication: nil by mouth 4 hours, atropine 0.6 mg IM 1 hour before; methohexitone 1.5-2 mg/kg IV (p954).
 - Glycerol 0.5-0.75 mL or absolute alcohol 0.5 mL in Meckel's cave through a 16 gauge needle; relief about 80% for 6 months to 2 years (p955).
 - Radiofrequency lesion 65-75 degrees C for 30-90 seconds; preserves motor function and avoids corneal denervation (p955-957).
@@ -55284,7 +55284,7 @@ Most of these silence the wire. Microvascular decompression instead puts a small
 
 ### Remember
 
-- Microvascular decompression (Jannetta, 1967-1976) is the commonest intracranial open procedure (OMS Reference, p957).
+- Microvascular decompression (Jannetta, 1967-1976) is the commonest intracranial open procedure (OMS p957).
 - MVD: 75-80% pain free for at least 5 years, mortality 2%, usually good facial sensation (p957).
 - Extradural root section (Frazier 1901) is historical: profound sensory loss, anesthesia dolorosa, keratitis (p958).
 - Current choices: radiofrequency lesioning, microvascular decompression, gamma knife; relief in 80-90% (p958).
@@ -55400,7 +55400,7 @@ A numb lip after a wisdom tooth is a phone line that was tugged. Tell the patien
 
 ### Remember
 
-- Paresthesia is an altered, unpleasant sensation; dysesthesia is an unpleasant painful abnormal sensation, spontaneous or evoked (OMS Reference, p959).
+- Paresthesia is an altered, unpleasant sensation; dysesthesia is an unpleasant painful abnormal sensation, spontaneous or evoked (OMS p959).
 - Allodynia is pain from a stimulus that does not normally provoke pain (p959).
 - Third molar surgery: inferior alveolar nerve injury 1.0-7.1%, lingual nerve 0.02-0.06% (AAOMS 1993, p960).
 - Inferior alveolar, lingual and infraorbital nerves are each at risk from specific procedures (p960).
@@ -55562,7 +55562,7 @@ Pinch a cable and it works again, crush the wires inside a whole cover and they 
 
 ### Remember
 
-- Seddon (1943): neuropraxia, axonotmesis, neurotmesis; Sunderland (1978): five degrees (OMS Reference, p961).
+- Seddon (1943): neuropraxia, axonotmesis, neurotmesis; Sunderland (1978): five degrees (OMS p961).
 - Neuropraxia: conduction block without axonal degeneration, recovery within 4 weeks, no surgery (p961).
 - First degree has three types: anoxia (24 hours), intrafascicular oedema (about 1 week), segmental demyelination (1-2 months) (p961-962).
 - Second degree keeps endoneurium; third breaches endoneurium; fourth breaches perineurium; fifth divides everything (p962-963).
@@ -55683,7 +55683,7 @@ A cut wire tries to grow back, misses the other end and curls up into a ball. Pr
 
 ### Remember
 
-- Neuritis follows tearing, pinching or laceration with infection, osteomyelitis, herpes zoster, arsenic, lead, mercury, alcohol and vitamin deficiency (OMS Reference, p963).
+- Neuritis follows tearing, pinching or laceration with infection, osteomyelitis, herpes zoster, arsenic, lead, mercury, alcohol and vitamin deficiency (OMS p963).
 - Neuromas: amputation or stump, central (in continuity) and eccentric (lateral exophytic, stellate) (p964).
 - Stump neuroma follows fifth degree injury (p964).
 - 80% of painful neuromas are refractory to any treatment (p964).
@@ -55805,7 +55805,7 @@ You test the line with a feather, two points, a pin and something warm. Draw the
 
 ### Remember
 
-- Recovery within 4 weeks suggests neuropraxia, 1-3 months axonotmesis, none by 12 weeks or longer neurotmesis (OMS Reference, p964).
+- Recovery within 4 weeks suggests neuropraxia, 1-3 months axonotmesis, none by 12 weeks or longer neurotmesis (OMS p964).
 - Four tests: static light touch, brush directional discrimination, two-point discrimination, pin pressure nociception (p964).
 - Map the area first with a camel hair brush moving from normal skin towards the affected skin (p964).
 - Semmes-Weinstein filaments test static light touch (p964-965).
@@ -55963,7 +55963,7 @@ Sewing a nerve is joining two ropes strand to strand. If you have to pull to mak
 
 ### Remember
 
-- Indications: observed severance, total anesthesia beyond 3 months, dysesthesia beyond 4 months, severe hypoesthesia without improvement beyond 4 months (OMS Reference, p966).
+- Indications: observed severance, total anesthesia beyond 3 months, dysesthesia beyond 4 months, severe hypoesthesia without improvement beyond 4 months (OMS p966).
 - Neurorrhaphy with 10-0 non-reactive epineurial sutures, without tension, after infection has subsided (p966-967).
 - Gaps of 1-1.5 cm can be closed by mobilization in the lingual nerve only (p967).
 - Donor nerves: great auricular, sural, medial antebrachial cutaneous (p967).
@@ -56092,7 +56092,7 @@ The facial nerve is one cable that leaves the skull behind the ear, runs into th
 
 ### Remember
 
-- Seventh cranial nerve, nerve of the second branchial arch, with a motor and a sensory root (nervus intermedius) (OMS Reference, p971).
+- Seventh cranial nerve, nerve of the second branchial arch, with a motor and a sensory root (nervus intermedius) (OMS p971).
 - Intrapetrous course has three parts and two bends; the first bend (genu) carries the geniculate ganglion (p972).
 - Exits the stylomastoid foramen, about 2 cm deep to the middle of the anterior border of the mastoid process (p972).
 - Terminal branches: temporal, zygomatic, buccal, mandibular, cervical (p973).
@@ -56237,7 +56237,7 @@ The forehead has two power stations and the mouth only one. If the fault is in t
 
 ### Remember
 
-- Lower motor neuron lesion paralyses all facial muscles on the same side; upper motor neuron lesion paralyses only the lower face (OMS Reference, p974).
+- Lower motor neuron lesion paralyses all facial muscles on the same side; upper motor neuron lesion paralyses only the lower face (OMS p974).
 - In supranuclear palsy the frontalis and orbicularis oculi escape (p974).
 - Signs: asymmetry at rest, no forehead creases, eyeball rolls up on attempted closure, mouth triangular on smiling (p974-975).
 - Crocodile tear syndrome: injury proximal to the geniculate ganglion misdirects fibres to the lacrimal gland; treated by dividing the greater petrosal nerve (p975-976).
@@ -56361,7 +56361,7 @@ The cable can be cut, squeezed, infected or put to sleep. If the face drops minu
 
 ### Remember
 
-- Three etiological groups: intracranial, intratemporal and extracranial (OMS Reference, p976).
+- Three etiological groups: intracranial, intratemporal and extracranial (OMS p976).
 - Injuries in TMJ surgery are reported from 1% to 55%, mostly temporary and resolving within 6 months (p976).
 - Permanent motor deficit from surgery is much less than 1%, excluding intentional sacrifice (p976).
 - Pterygomandibular block too far backwards deposits solution in the parotid and paralyses the facial nerve for the duration of anesthesia (p976).
@@ -56501,7 +56501,7 @@ The grades run from a face that looks normal to a mask. The step that matters mo
 
 ### Remember
 
-- Acute onset on waking is typical of Bell's palsy; slow progressive paresis suggests neoplasm (OMS Reference, p977).
+- Acute onset on waking is typical of Bell's palsy; slow progressive paresis suggests neoplasm (OMS p977).
 - Test forehead wrinkling, eyelid closure, forced smile and blowing, nasolabial fold and platysma (p977).
 - Investigations: CT, MRI, EMG, evoked EMG, electroneurography, nerve excitability, transcranial magnetic stimulation (p978).
 - House-Brackmann (1985): grade I normal to grade VI total paralysis (p978).
@@ -56650,7 +56650,7 @@ Within the first months you mend the wire. After a year the bulb itself is dead,
 
 ### Remember
 
-- Immediate primary repair of an open transection gives the best result; 12 months is often the limit for facial nerve repair (OMS Reference, p978).
+- Immediate primary repair of an open transection gives the best result; 12 months is often the limit for facial nerve repair (OMS p978).
 - Donors: hypoglossal, sural (30-40 cm), cervical plexus (9-12 cm, 4-5 branches), great auricular (p978-979).
 - Use a graft about 20% longer than the defect; no tension on the repair (p979).
 - Two, four or six 10.0 nylon epineural sutures; end to end only immediately after sharp injury (p979).
@@ -56813,7 +56813,7 @@ A nerve swells inside a stiff tunnel and strangles itself. Steroids bring down t
 
 ### Remember
 
-- Definition: idiopathic paresis or paralysis of the facial nerve of sudden onset (OMS Reference, p982).
+- Definition: idiopathic paresis or paralysis of the facial nerve of sudden onset (OMS p982).
 - Incidence 15-40 per lakh; 3.3 times commoner in pregnancy, especially third trimester and first week postpartum (p982).
 - Bell's sign: on attempted closure the eyeball rolls up and only sclera shows (p983).
 - 85% begin to recover within 3 weeks; the rest may take up to 6 months (p983).
@@ -57077,7 +57077,7 @@ Leukoplakia is the name you use when all other names have been crossed out: it d
 
 ### Remember
 
-- WHO: a white patch or plaque that cannot be characterized clinically or pathologically as any other disease and is not associated with any physical or chemical agent except tobacco (OMS Reference, p987).
+- WHO: a white patch or plaque that cannot be characterized clinically or pathologically as any other disease and is not associated with any physical or chemical agent except tobacco (OMS p987).
 - Tobacco is the commonest cause; chewed forms transform more often than smoked (p987-988).
 - Prevalence in India 0.2-4.9%; age 35-45 years; males; buccal and vestibular mucosa (p988).
 - Transformation 3-6% overall and 20% in nodular or speckled lesions (p988).
@@ -57195,7 +57195,7 @@ Taking away the tobacco comes first. If the patch is cut out, keep the piece for
 
 ### Remember
 
-- Treatment depends on the risk of malignancy, set by clinical subtype and site (OMS Reference, p989).
+- Treatment depends on the risk of malignancy, set by clinical subtype and site (OMS p989).
 - Homogeneous lesions away from high risk sites: habit counselling and close observation (p989).
 - Heterogeneous, high risk site or dysplastic lesions: excise, with long term follow up (p989-991).
 - Excision includes a few mm of normal tissue, depth about 2-4 mm (p990).
@@ -57297,7 +57297,7 @@ White patches are the amber light and red velvet patches are the red one. If not
 
 ### Remember
 
-- Bright red velvety plaque or patch that cannot be characterized clinically or pathologically as any other disease (OMS Reference, p992).
+- Bright red velvety plaque or patch that cannot be characterized clinically or pathologically as any other disease (OMS p992).
 - Rare, about 0.02%; 6th and 7th decade (p992).
 - Floor of mouth, ventral tongue, soft palate and tonsillar fauces (p992).
 - Histology ranges from severe dysplasia to carcinoma in situ (p992).
@@ -57435,7 +57435,7 @@ The cheeks turn from cloth into leather. First chilli burns more than it should,
 
 ### Remember
 
-- Commonest premalignant condition; first described by Joshi et al. in 1950 (OMS Reference, p992).
+- Commonest premalignant condition; first described by Joshi et al. in 1950 (OMS p992).
 - Areca nut is the main cause: arecoline, tannins, catechins and copper drive subepithelial fibrosis (p993).
 - Affects up to 0.4% of Indians; 3rd and 4th decades; both sexes equally (p993).
 - Starts in both buccal mucosae; blanched marble like mucosa, vertical fibrous bands, trismus (p993-994).
@@ -57545,7 +57545,7 @@ The stages are read off a ruler held between the teeth. The fewer millimetres, t
 
 ### Remember
 
-- Desa (1957): stomatitis and vesiculation, fibrosis, sequelae (OMS Reference, p994).
+- Desa (1957): stomatitis and vesiculation, fibrosis, sequelae (OMS p994).
 - Pindborg (1989): stomatitis, fibrosis, sequelae; leukoplakia in more than 25% (p994).
 - Pindborg and Sirsat (1966): very early, early, moderately advanced, advanced, on histology alone (p994-995).
 - Khanna and Andrade (1995): Groups I, II (26-35 mm), III (15-25 mm), IVA (under 15 mm), IVB (with leukoplakia or carcinoma) (p995-996).
@@ -57654,7 +57654,7 @@ If you cut a tight band and then keep still, it heals tight again. The exercises
 
 ### Remember
 
-- Early disease: conservative and medical; advanced disease: surgery plus long term physiotherapy (OMS Reference, p996).
+- Early disease: conservative and medical; advanced disease: surgery plus long term physiotherapy (OMS p996).
 - Stop areca nut and tobacco, give nutritional support (p996).
 - Intralesional steroid, placental extract, hyaluronidase, interferon gamma, pentoxifylline, chymotrypsin, collagenase and antioxidants give only short term relief (p996).
 - Excision of fibrous bands is the mainstay of surgery, with interposition (p996).
@@ -57803,7 +57803,7 @@ Lichen planus is a lace pattern on both cheeks that comes and goes. If it sits o
 
 ### Remember
 
-- Chronic immunologic inflammatory disease of skin and mucosa; about 1% of people; 40-50% with oral lesions have skin lesions (OMS Reference, p998).
+- Chronic immunologic inflammatory disease of skin and mucosa; about 1% of people; 40-50% with oral lesions have skin lesions (OMS p998).
 - 4th to 6th decade, females; bilateral buccal mucosa commonest (p998).
 - Skin: flat polygonal pruritic papules with Wickham striae; Koebner phenomenon (p998).
 - Oral forms: hypertrophic, atrophic or erosive, bullous (p999).
@@ -57930,7 +57930,7 @@ The cancer appears where the quid lay. If you rub the same spot on a wall every 
 
 ### Remember
 
-- 92% of primary oral malignancies are squamous cell carcinoma (OMS Reference, p1001).
+- 92% of primary oral malignancies are squamous cell carcinoma (OMS p1001).
 - About 300,000 new cases a year worldwide, two-thirds in developing countries; 45,000 deaths a year in India (p1001).
 - Indian oral cancer is gingivo-buccal: buccal mucosa, lower alveolus and retromolar trigone, from chewed tobacco and areca nut (p1001).
 - Tobacco and alcohol are the two most important risk factors and act together (p1002-1003).
@@ -58052,7 +58052,7 @@ It spreads like water, along whatever channel is nearest: tissue, lymph, nerve a
 
 ### Remember
 
-- Spread is by local infiltration, lymphatics and blood (OMS Reference, p1003).
+- Spread is by local infiltration, lymphatics and blood (OMS p1003).
 - Tongue, floor and alveolus drain first to ipsilateral submandibular, jugulodigastric and middle deep cervical nodes (p1003).
 - Midline tongue, lip and floor lesions metastasize bilaterally (p1003).
 - Recent trismus suggests infratemporal fossa invasion; long standing trismus suggests submucous fibrosis (p1004).
@@ -58208,7 +58208,7 @@ T is the size of the fire, N is whether the neighbouring houses have caught it a
 
 ### Remember
 
-- Contrast CT with puffed cheek technique is recommended for early mandibular and sinus bone invasion (OMS Reference, p1004).
+- Contrast CT with puffed cheek technique is recommended for early mandibular and sinus bone invasion (OMS p1004).
 - SPECT has the highest sensitivity (97) for bone but is expensive and not readily available (p1004-1005).
 - FNAC diagnoses neck node metastasis; open biopsy is never performed (p1005).
 - T1 2 cm or less, T2 over 2 and under 4 cm, T3 over 4 cm; T4a and T4b by structures invaded (p1005).
@@ -58324,7 +58324,7 @@ For a small fire one good hose is enough: either surgery or radiation. Radiation
 
 ### Remember
 
-- Stage I and II: single modality; III and IVA: combined; IVB and IVC: palliative (OMS Reference, p1006).
+- Stage I and II: single modality; III and IVA: combined; IVB and IVC: palliative (OMS p1006).
 - Early cancer: surgery and radiotherapy give equal survival, but surgery is the treatment of choice (p1006).
 - Brachytherapy suits lesions under 3 cm, superficial and away from bone; local control T1 86%, T2 80% (p1006).
 - Radiotherapy causes xerostomia, caries and osteoradionecrosis and can usually be given only once (p1006).
@@ -58450,7 +58450,7 @@ When you cut a bad spot from an apple you take some good apple around it. If you
 
 ### Remember
 
-- Margin at least 1 cm in all dimensions; under 0.5 cm is compromised (OMS Reference, p1007).
+- Margin at least 1 cm in all dimensions; under 0.5 cm is compromised (OMS p1007).
 - Approaches: peroral, lip split, pull through, median or paramedian mandibulotomy (p1007).
 - Marginal mandibulectomy: 0.5-1 cm bone margin, keep at least 1 cm of mandible (p1007).
 - Contraindicated in edentulous or irradiated mandible and gross paramandibular spread (p1007).
@@ -58542,7 +58542,7 @@ The front of the jaw is the arch of a bridge: take it away and all of it sags, s
 
 ### Remember
 
-- Reconstruct every excised tissue with similar tissue (OMS Reference, p1012).
+- Reconstruct every excised tissue with similar tissue (OMS p1012).
 - Objectives: primary healing, oral competence, swallowing, no aspiration, speech (p1012, Table 48.6).
 - Fibular osteocutaneous flap is the workhorse, used in over 90% of cases, up to 25 cm of bone (p1012).
 - Anterior mandibular defects need free osteocutaneous flaps (p1012).
@@ -58666,7 +58666,7 @@ Lymph nodes are police posts along the road. Feel them all, in order, and rememb
 
 ### Remember
 
-- Palpate from behind, seated, starting at the base of the posterior triangle (OMS Reference, p1012).
+- Palpate from behind, seated, starting at the base of the posterior triangle (OMS p1012).
 - Levels IA submental, IB submandibular, II to IV upper, middle, lower jugular, V posterior, VI central, VII upper mediastinal (p1013-1014).
 - Oral cavity primaries spread early to levels I, II and III (p1014).
 - Extracapsular spread: skin invasion, fixation, cranial nerve paralysis (p1013).
@@ -58763,7 +58763,7 @@ The question is how much furniture you carry out with the nodes. Everything is r
 
 ### Remember
 
-- Radical: levels I-V with spinal accessory nerve, sternocleidomastoid and internal jugular vein sacrificed (OMS Reference, p1014).
+- Radical: levels I-V with spinal accessory nerve, sternocleidomastoid and internal jugular vein sacrificed (OMS p1014).
 - Modified radical: levels I-V, one or more non-lymphatic structures; the preserved ones are named (p1014).
 - Selective: preserves one or more node groups and SAN, IJV, SCM; SND (I-III) stages oral cancer (p1015).
 - Extended: additional groups or structures such as external carotid artery or level VI (p1015).
@@ -58868,7 +58868,7 @@ After the harvest you go over the field once more for what was missed. And the d
 
 ### Remember
 
-- High risk after surgery: T4, multiple nodes, perinodal extension, positive margins: concurrent chemoradiotherapy (OMS Reference, p1016).
+- High risk after surgery: T4, multiple nodes, perinodal extension, positive margins: concurrent chemoradiotherapy (OMS p1016).
 - Cisplatin 100 mg/m2 every 3 weeks or 30-40 mg/m2 weekly; low risk: radiotherapy 57-60 Gy in 30 fractions over 6 weeks (p1016).
 - Stage at presentation is the most important prognostic factor (p1016).
 - Five year survival: stage I-II 31-100%, stage III-IV 7-41% by site (p1016).
@@ -58981,7 +58981,7 @@ In oral implantology: bone grown right up to the implant surface with no scar ti
 
 ### Natural Tooth and Implant Compared (Figs 49.1, 49.3)
 
-(OMS Reference p1020-1022, read from the figures and captions)
+(OMS p1020-1022, read from the figures and captions)
 
 | Feature | Natural tooth | Implant |
 |---|---|---|
@@ -59004,7 +59004,7 @@ A natural tooth hangs in a hammock and gives a little. An implant is a post set 
 
 ### Remember
 
-- Branemark showed in 1952 that titanium could be structurally integrated into living bone and coined the term osseointegration (OMS Reference, p1019).
+- Branemark showed in 1952 that titanium could be structurally integrated into living bone and coined the term osseointegration (OMS p1019).
 - Osseointegration (GPT 8): apparent direct attachment of osseous tissue to an inert alloplastic material without intervening connective tissue (p1019).
 - Branemark: direct bone contact; Weiss: fibro-osseous ligament with early loading (p1020).
 - Micromotion above a critical threshold gives fibrous encapsulation instead of osseointegration (p1020).
@@ -59120,7 +59120,7 @@ Before you put up a shelf you look at how much wall is missing and what the wall
 
 ### Remember
 
-- Epiosteal rests on bone, endosteal cuts one cortical plate into basal bone, transosteal passes through both (OMS Reference, p1021-1022).
+- Epiosteal rests on bone, endosteal cuts one cortical plate into basal bone, transosteal passes through both (OMS p1021-1022).
 - Endosteal implants are root form or plate (blade) form (p1022).
 - Misch and Judy combine Kennedy-Applegate class with bone divisions A to D (p1022).
 - Division A: height over 10 mm, length over 5-7 mm, crown to implant ratio under 1 (p1022).
@@ -59246,7 +59246,7 @@ A screw in oak holds at once, and a screw in foam does not. In soft bone use mor
 
 ### Remember
 
-- Completely edentulous arch has three segments: anterior, right posterior, left posterior (OMS Reference, p1024).
+- Completely edentulous arch has three segments: anterior, right posterior, left posterior (OMS p1024).
 - D1 dense cortical (oak); D2 porous cortical and coarse trabecular (white pine); D3 thin cortical, fine trabecular (balsa); D4 fine trabecular (styrofoam) (p1024).
 - FP1 crown, FP2 crown and part of root, FP3 crown and gingiva; RP4 implant supported, RP5 implant and tissue supported (p1025).
 - Delayed two stage loading waits 6 months before second stage surgery (p1025).
@@ -59356,7 +59356,7 @@ The part in the bone is rough, so that bone can grip it like a climber on rock. 
 
 ### Remember
 
-- Pure titanium (cpTi) forms a 5-20 micrometre titanium oxide layer that is almost inert, as printed (OMS Reference, p1026).
+- Pure titanium (cpTi) forms a 5-20 micrometre titanium oxide layer that is almost inert, as printed (OMS p1026).
 - Groups: metals and alloys, inert ceramics, bioactive and biodegradable ceramics, polymers (p1026).
 - Surfaces: plasma spray, sand blasting and etching, laser roughening, hydroxyapatite coating (p1026).
 - The neck of the implant is highly polished for a healthy gingival interface (p1026).
@@ -59467,7 +59467,7 @@ It is a plug in the wall, a connector and a lamp. The fixture is the plug, the a
 
 ### Remember
 
-- Implants maintain bone, vertical dimension, facial aesthetics, phonetics, occlusion and chewing, without cutting adjacent teeth (OMS Reference, p1027).
+- Implants maintain bone, vertical dimension, facial aesthetics, phonetics, occlusion and chewing, without cutting adjacent teeth (OMS p1027).
 - Cover screw seals the implant during osseointegration (p1027).
 - Healing abutment, 2-10 mm long, keeps the tissue open at second stage (p1027).
 - Impression post transfers implant position to the cast; analog replicates the implant in it (p1028).
@@ -59602,7 +59602,7 @@ Before you put up a new pillar you test the ground. Bone drugs, radiation, sugar
 
 ### Remember
 
-- Indications of Adell, Zarb and Lindquist: cannot accept or control removable dentures, poor tissue tolerance or abutments, unrealistic expectations, psychology, better function and aesthetics (OMS Reference, p1028-1029).
+- Indications of Adell, Zarb and Lindquist: cannot accept or control removable dentures, poor tissue tolerance or abutments, unrealistic expectations, psychology, better function and aesthetics (OMS p1028-1029).
 - Absolute contraindications include irradiated tissue, bisphosphonates, uncontrolled diabetes, immunocompromise and limited opening from submucous fibrosis (p1029).
 - Relative: smoking, controlled diabetes, stable cardiac disease, anticoagulants, bruxism, chronic sinusitis (p1029).
 - Leave 2 mm on each side between implant and adjacent teeth (p1029).
@@ -59724,7 +59724,7 @@ You decide where the picture should hang before you drill the hole. Plan the cro
 
 ### Remember
 
-- Imaging complements clinical examination and locates the nerve canal, nasal cavity and sinus (OMS Reference, p1030).
+- Imaging complements clinical examination and locates the nerve canal, nasal cavity and sinus (OMS p1030).
 - Periapical films have limited value for bone quantity and density (p1030).
 - CT gives height, width, density, distance to vital structures and implant orientation (p1030).
 - CBCT is taken seated, with less radiation, up to 600 images rebuilt into voxels (p1031).
@@ -59843,7 +59843,7 @@ Drill fast and dry into wood and it smokes. Bone burns too, but you do not see i
 
 ### Remember
 
-- Bone above 47 degrees for more than 1 minute is irreversibly damaged (OMS Reference, p1033).
+- Bone above 47 degrees for more than 1 minute is irreversibly damaged (OMS p1033).
 - Use copious sterile saline, sharp drills, controlled speed and increasing drill diameters (p1033).
 - Primary stability: minimum insertion torque 45 Ncm, Periotest or resonance frequency analysis (p1033).
 - Micromovement up to about 100 micrometres is tolerated; beyond it fibrous encapsulation (p1033).
@@ -59972,7 +59972,7 @@ A guide is the stencil that makes the hole go where it was planned. Working with
 
 ### Remember
 
-- Stents guide mesiodistal and buccolingual position and angulation; bone, tooth or tissue supported (OMS Reference, p1034).
+- Stents guide mesiodistal and buccolingual position and angulation; bone, tooth or tissue supported (OMS p1034).
 - Preoperative: chlorhexidine rinse for 1 minute, 3 g amoxicillin then 5 day course, ibuprofen (p1034-1035).
 - Midcrestal incision is used in most cases (p1035).
 - Papilla: reflect if the site is 7 mm or less; at 8 mm or more a 5-6 mm crestal incision spares it (p1035).
@@ -60093,7 +60093,7 @@ You widen the hole in small steps, like opening a tight bottle, and then turn th
 
 ### Remember
 
-- Round drill perforates the crest, then drills of ascending diameter at low speed (OMS Reference, p1036).
+- Round drill perforates the crest, then drills of ascending diameter at low speed (OMS p1036).
 - About 1 mm of over drilling is better than under drilling (p1037).
 - Room temperature saline; very cold saline risks thermal shock (p1038).
 - Sutures out in 5-7 days; chlorhexidine 0.2% mouthwash (p1038).
@@ -60229,7 +60229,7 @@ The nerve canal is a pipe behind the plaster. If the area is not fully deadened,
 
 ### Remember
 
-- Complications are preoperative conditions, intraoperative, flapless and postoperative (OMS Reference, p1042).
+- Complications are preoperative conditions, intraoperative, flapless and postoperative (OMS p1042).
 - Exposed cover screw: chlorhexidine 0.12-0.2% and change to a healing abutment (p1042).
 - Early failure: poor technique, poor bone, heat from blunt drills, especially beyond 13 mm (p1043).
 - Lip numbness: inferior alveolar or mental nerve; prefer infiltration and plan with CT (p1043).
@@ -60373,7 +60373,7 @@ Peri-implantitis is rot around the foot of a post. A screw that keeps coming loo
 
 ### Remember
 
-- Peri-implantitis is an inflammatory lesion with obvious bone loss (OMS Reference, p1044).
+- Peri-implantitis is an inflammatory lesion with obvious bone loss (OMS p1044).
 - Spiekermann defects: class I horizontal, II bowl shaped, III funnel shaped (p1044).
 - Explant for mobility with advanced bone loss or therapy resistant peri-implantitis (p1044).
 - Peri-implantitis is 75% in the failure cause review (p1045).
@@ -60530,7 +60530,7 @@ A leak is closed in three steps: the pipe squeezes, small bits plug the hole, an
 
 ### Remember
 
-- Hemorrhage denotes the escape of blood from a blood vessel; the word is synonymous with bleeding (OMS Reference, p1049).
+- Hemorrhage denotes the escape of blood from a blood vessel; the word is synonymous with bleeding (OMS p1049).
 - By vessel: arterial (pulsatile, bright red), venous (dark, even stream), capillary (oozing, no bleeding point) (p1049).
 - By time: primary at injury, intermediate within 8 hours of stoppage, secondary after 24 hours to several days (p1049).
 - Four steps of hemostasis: vasoconstriction, platelet plug, clot formation, organization or retraction of clot (p1050).
@@ -60660,7 +60660,7 @@ There are two roads to one village, and from there one road on. The roads are th
 
 ### Remember
 
-- Coagulation can be broken into four reactions: intrinsic (contact) phase, extrinsic pathway, activation of factor X, and prothrombin to thrombin (OMS Reference, p1050-1051).
+- Coagulation can be broken into four reactions: intrinsic (contact) phase, extrinsic pathway, activation of factor X, and prothrombin to thrombin (OMS p1050-1051).
 - PTT screens the intrinsic limb; PT screens the extrinsic limb (p1050-1051).
 - Extrinsic complex: factor VII, calcium and tissue thromboplastin, which activates factor X (p1051).
 - Thrombin converts fibrinogen to fibrin, further activates factors V, VIII and XIII, and helps platelet aggregation and secretion (p1051).
@@ -60793,7 +60793,7 @@ The best test of a boat is whether it has crossed the river before. If an earlie
 
 ### Remember
 
-- Evaluation asks whether the fault lies in the vessel wall, the platelets or coagulation; laboratory tests supplement, never supersede, history and examination (OMS Reference, p1051).
+- Evaluation asks whether the fault lies in the vessel wall, the platelets or coagulation; laboratory tests supplement, never supersede, history and examination (OMS p1051).
 - Bleeding time over 10 minutes means increased risk (p1052).
 - Normal platelet count 150,000-450,000 per cu mm; minor oral surgery is safe above 80,000-100,000 (p1052).
 - Normal PT 12-14 seconds; normal PTT under 45 seconds (p1052).
@@ -60952,7 +60952,7 @@ Press on it and do not peep. Every time you lift the pack to look, you tear off 
 
 ### Remember
 
-- Most surgical bleeding is caused by ineffective local hemostasis; direct control at the site is the best method (OMS Reference, p1052).
+- Most surgical bleeding is caused by ineffective local hemostasis; direct control at the site is the best method (OMS p1052).
 - Pressure is held firmly over a gauze pack for at least five minutes (p1053).
 - Posterior nasopharyngeal bleeding: no. 20 Foley catheter with the balloon inflated with about 30 mL saline (p1053).
 - Large pulsatile arteries: 3-0 black silk; the external carotid needs double transfixion sutures (p1053).
@@ -61133,7 +61133,7 @@ Some dressings are a net for the clot to climb on, some are glue, and blood prod
 
 ### Remember
 
-- Monsel's solution is ferric subsulfate; Mann hemostatic is tannic acid, alum and chlorobutanol (OMS Reference, p1054).
+- Monsel's solution is ferric subsulfate; Mann hemostatic is tannic acid, alum and chlorobutanol (OMS p1054).
 - Gelfoam has no intrinsic hemostatic action; Oxycel is applied dry and inhibits epithelialization; Surgicel does not (p1054-1055).
 - Topical adrenaline 1:1,000 on gauze; injected 1:80,000-1:200,000 with local anesthetic (p1055).
 - One unit of platelet-rich plasma raises the count by about 7,000-10,000 per cu mm (p1055).
@@ -61326,7 +61326,7 @@ If the tap in the kitchen cannot be closed, you turn off the main in the cellar.
 
 ### Remember
 
-- Greater palatine artery: make palatal incisions parallel to it; control with a tie-over pressure pack for 24-48 hours (OMS Reference, p1056).
+- Greater palatine artery: make palatal incisions parallel to it; control with a tie-over pressure pack for 24-48 hours (OMS p1056).
 - Lingual artery is ligated in Lesser's triangle: digastric tendon, posterior border of mylohyoid and hypoglossal nerve (p1056).
 - Facial artery is ligated where it crosses the lower border just anterior to masseter; incision 1-2 cm below the border protects the marginal mandibular nerve (p1056).
 - External carotid can be ligated in the carotid triangle above the superior thyroid artery, or higher in the retromandibular fossa (p1057).
@@ -61495,7 +61495,7 @@ In haemophilia the plug forms, but the cement never sets. So the missing factor 
 
 ### Remember
 
-- Hemophilia A is factor VIII deficiency (70-80% of hereditary coagulopathies); hemophilia B (Christmas disease) is factor IX deficiency (6%) (OMS Reference, p1057).
+- Hemophilia A is factor VIII deficiency (70-80% of hereditary coagulopathies); hemophilia B (Christmas disease) is factor IX deficiency (6%) (OMS p1057).
 - Severity: under 1% severe, 1-5% moderate, above 5% mild (p1057-1058).
 - Factor VIII units = (desired % minus initial %) x weight in kg / 2; half-life 8-12 hours (p1058).
 - For extensive surgery raise factor VIII to 50-75% (p1058).
@@ -61644,7 +61644,7 @@ In von Willebrand disease the platelets have no Velcro, so gums and nose bleed. 
 
 ### Remember
 
-- VWD is an autosomal dominant disorder from a quantitative or qualitative abnormality of von Willebrand factor (OMS Reference, p1059).
+- VWD is an autosomal dominant disorder from a quantitative or qualitative abnormality of von Willebrand factor (OMS p1059).
 - Type I about 70% (mild quantitative); type II qualitative (IIA, IIB, IIM, IIN); type III severe quantitative (p1059).
 - Desmopressin 0.3 microgram/kg gives a mean 3-fold rise; types IIB and III do not respond (p1059).
 - Vitamin K is needed to carboxylate factors II, VII, IX and X; give 10 mg for 1-3 days (p1059).
@@ -61765,7 +61765,7 @@ You can mop up a leaking socket, but you cannot mop up a stroke. So check the IN
 
 ### Remember
 
-- No need to stop aspirin or clopidogrel for single or multiple extractions (OMS Reference, p1060).
+- No need to stop aspirin or clopidogrel for single or multiple extractions (OMS p1060).
 - For major surgery under general anesthesia antiplatelets may be stopped 5-7 days before, after consulting the physician (p1060).
 - INR = (patient PT / control PT) to the power ISI; normal 1.0 (p1060).
 - Therapeutic INR 2.0-3.0 for most indications; 3.0-4.5 for mechanical heart valves (p1060).
@@ -61937,7 +61937,7 @@ Shock is a town where the water pressure has gone. When water is lost, every lit
 
 ### Remember
 
-- Shock is a pathophysiologic condition recognized clinically as inadequate perfusion (OMS Reference, p1061).
+- Shock is a pathophysiologic condition recognized clinically as inadequate perfusion (OMS p1061).
 - Four types: hypovolemic, cardiogenic, septic, neurogenic (p1061).
 - Hypovolemic shock is the commonest in maxillofacial trauma; rapid loss of 30-40% of blood volume causes shock (p1061).
 - Keep urine output above 40 mL per hour (p1062).
@@ -62091,7 +62091,7 @@ The tank may be full and still no water comes, because the pump has failed, or b
 
 ### Remember
 
-- Cardiogenic shock: wedge pressure above 18 mm Hg, cardiac index below 2.0, mean arterial pressure below 60 mm Hg (OMS Reference, p1062).
+- Cardiogenic shock: wedge pressure above 18 mm Hg, cardiac index below 2.0, mean arterial pressure below 60 mm Hg (OMS p1062).
 - Dopamine 5-10 microgram/kg/min is the vasopressor of first choice in cardiogenic shock (p1062).
 - Septic shock: systolic below 90 or mean below 60 mm Hg, altered mental status, organ failure, lactate above 2 mEq/L (p1063).
 - Neurogenic shock is loss of vasomotor tone without blood loss; vasovagal syncope is the dental clinic example (p1063).
@@ -62196,7 +62196,7 @@ Most fires are prevented by the person who checks the stove. Ask about illnesses
 
 ### Remember
 
-- Medical emergency is a sudden unexpected condition demanding urgent attention and treatment (OMS Reference, p1065).
+- Medical emergency is a sudden unexpected condition demanding urgent attention and treatment (OMS p1065).
 - Thorough medical and drug history, taken by the dentist in person, is mandatory (p1065).
 - ASA III and IV patients are at more risk of complications (p1065).
 - Anxious patients are at risk of syncope and hyperventilation (p1065).
@@ -62300,7 +62300,7 @@ The kit is a small fire extinguisher: a few things, always in the same place, ne
 
 ### Remember
 
-- Keep drugs in a crash cart, or a readily transportable tray or box (OMS Reference, p1065).
+- Keep drugs in a crash cart, or a readily transportable tray or box (OMS p1065).
 - Essential list: adrenaline, pheniramine, nitroglycerin, ephedrine, atropine, salbutamol, hydrocortisone, glucose, saline or Ringer's lactate, distilled water (p1066).
 - Optional list for advanced training: esmolol, naloxone, flumazenil, dextrose 50%, glucagon, aspirin, diazepam, aromatic ammonia (p1066).
 - Adrenaline 0.3 mL of 1:1,000 IM for anaphylaxis (p1066).
@@ -62412,7 +62412,7 @@ A tool you have never held is of no use in the dark. Everyone in the clinic shou
 
 ### Remember
 
-- Every clinic should have an automatic external defibrillator (OMS Reference, p1066).
+- Every clinic should have an automatic external defibrillator (OMS p1066).
 - A full E type oxygen cylinder gives 6 L/min for about 2 hours (p1066).
 - Endotracheal tube No. 7 or 8 and laryngeal mask No. 3 or 4 for adults (p1068).
 - Intravenous cannulae 18-22 G, four of different sizes (p1069).
@@ -62567,7 +62567,7 @@ These are the drugs you may need in the first minute. Know what each one opens, 
 
 ### Remember
 
-- Adrenaline in cardiac arrest: 1 mg IV bolus in 10 mL, flush with 20 mL saline, repeat every 3-5 minutes (OMS Reference, p1069).
+- Adrenaline in cardiac arrest: 1 mg IV bolus in 10 mL, flush with 20 mL saline, repeat every 3-5 minutes (OMS p1069).
 - Lack of oxygen is fatal within 5-6 minutes; keep saturation above 90% (p1070).
 - Nasal prongs give 25-40% at 1-4 L/min; face mask 35-70% at 4-15 L/min, never below 4 (p1070).
 - Nitroglycerin 0.4 mg sublingual, up to three times at 5 minute intervals; caution below 90-100 mm Hg systolic (p1070-1071).
@@ -62689,7 +62689,7 @@ Sugar, a brake for the heart, a push for the pressure and two antidotes. An anti
 
 ### Remember
 
-- Glucagon fails if liver glycogen is depleted (OMS Reference, p1071).
+- Glucagon fails if liver glycogen is depleted (OMS p1071).
 - Naloxone 0.4 mg IM or IV reverses opioid respiratory depression (p1071).
 - Flumazenil 0.2 mg IV every 1-2 minutes to a maximum of 1 mg (p1071).
 - Aspirin 150-300 mg chewed and swallowed in evolving myocardial infarction (p1071).
@@ -62800,7 +62800,7 @@ Until the ambulance comes you are the pump and the bellows. The AED talks you th
 
 ### Remember
 
-- 2015 AHA sequence is C-A-B for adults, children and infants, newborns excluded (OMS Reference, p1071).
+- 2015 AHA sequence is C-A-B for adults, children and infants, newborns excluded (OMS p1071).
 - Check the carotid pulse for 5 to not more than 10 seconds (p1072).
 - Compress at least 2 inches in adults and children, 1.5 inches in infants; ratio 30:2 (p1072).
 - Ventricular fibrillation is the commonest cause of adult cardiac arrest (p1073).
@@ -62918,7 +62918,7 @@ One of them has too little blood in the head, so lay them down. The other has bl
 
 ### Remember
 
-- Syncope is sudden, transient loss of consciousness with spontaneous recovery, and the commonest emergency in dental practice (OMS Reference, p1073).
+- Syncope is sudden, transient loss of consciousness with spontaneous recovery, and the commonest emergency in dental practice (OMS p1073).
 - Mechanism: vagus-mediated reflex bradycardia with or without peripheral vasodilatation (p1073).
 - Treatment: supine with legs slightly raised, aromatic ammonia, airway, monitoring, oxygen (p1073-1074).
 - Hyperventilation lowers PaCO2 below 35 mm Hg and can raise pH to 7.55 (p1074).
@@ -63052,7 +63052,7 @@ In asthma the pipes in the chest are tight. In anaphylaxis the pipes everywhere 
 
 ### Remember
 
-- Asthma is increased contractile response of small airway smooth muscle; triggers include anxiety, aerosols, aspirin and NSAIDs (OMS Reference, p1074).
+- Asthma is increased contractile response of small airway smooth muscle; triggers include anxiety, aerosols, aspirin and NSAIDs (OMS p1074).
 - Seat upright, give oxygen 4-6 L/min and salbutamol puffs every minute for 5 minutes (p1074-1075).
 - Anaphylaxis is a type I reaction; epinephrine is the treatment of choice, 0.3 mg IM of 1:1,000 (p1075).
 - Pheniramine maleate 22.5-45 mg IM for slow-onset, mainly skin reactions (p1075).
@@ -63156,7 +63156,7 @@ Low sugar is a lamp going out in minutes, and high sugar is a pot that takes day
 
 ### Remember
 
-- Hypoglycemia is commoner and sudden; hyperglycemia takes days or weeks to develop (OMS Reference, p1075).
+- Hypoglycemia is commoner and sudden; hyperglycemia takes days or weeks to develop (OMS p1075).
 - Hypoglycemic skin is cold and wet; hyperglycemic skin is flushed and dry (p1075).
 - The commonest cause of hypoglycemia is a missed meal (p1076).
 - Conscious: glucose to drink or chew; unconscious: 25-50 mL of 50% dextrose IV or 1 mg glucagon IM (p1076).
@@ -63254,7 +63254,7 @@ In angina the muscle is short of breath and recovers with rest. In an infarct pa
 
 ### Remember
 
-- Angina: chest pain from inadequate blood supply, brief, settling within 5 minutes without permanent damage (OMS Reference, p1076).
+- Angina: chest pain from inadequate blood supply, brief, settling within 5 minutes without permanent damage (OMS p1076).
 - Infarction: clot in a coronary artery with permanent muscle damage and irritable, arrhythmia-prone myocardium (p1076).
 - Pain radiates to shoulders, arm, neck, jaw, upper abdomen (p1076).
 - Nitroglycerin 0.4 mg every 5 minutes, not more than three tablets in 15 minutes; contraindicated with hypotension (p1076).
@@ -63372,7 +63372,7 @@ During a fit you clear the furniture and wait; you do not hold the person down. 
 
 ### Remember
 
-- Dental causes of seizure: epilepsy (most), hypoglycemia, hypoxia, local anesthetic overdose (OMS Reference, p1076).
+- Dental causes of seizure: epilepsy (most), hypoglycemia, hypoxia, local anesthetic overdose (OMS p1076).
 - Active seizure usually lasts 1-2 minutes; do not restrain, put nothing in the mouth, do not ventilate during it (p1076).
 - Status epilepticus: diazepam 10 mg IV over 2 minutes; children 0.2-0.5 mg/kg (p1076).
 - Lidocaine toxicity has no antidote; support airway and circulation (p1077).
@@ -63485,7 +63485,7 @@ Someone who coughs still has air to cough with, so let them. Someone who is sile
 
 ### Remember
 
-- About 90% of swallowed objects pass without complications; sharp ones such as reamers and files need an urgent gastroenterologist (OMS Reference, p1077).
+- About 90% of swallowed objects pass without complications; sharp ones such as reamers and files need an urgent gastroenterologist (OMS p1077).
 - Narrowest airway: glottis in adults, subglottis in children below 5 (p1077).
 - Severe obstruction: weak cough, cannot breathe, speak or cry (p1077).
 - Children under 1 year: back slaps and chest thrusts, head down (p1077).
@@ -63590,7 +63590,7 @@ Pressure in a garden hose depends on the tap and on the width of the hose. If th
 
 ### Remember
 
-- Hypotension is systolic below 90 mm Hg; the commonest dental cause is vasovagal syncope (OMS Reference, p1078).
+- Hypotension is systolic below 90 mm Hg; the commonest dental cause is vasovagal syncope (OMS p1078).
 - Orthostatic hypotension in the elderly: raise the chair slowly (p1078).
 - Atropine 0.5 mg every 5 minutes to 3 mg for hypotension with bradycardia (p1078).
 - Do not lower blood pressure if stroke is suspected (p1078).
@@ -63683,7 +63683,7 @@ A stroke is a power cut in one part of the city. In a TIA the light comes back o
 
 ### Remember
 
-- Stroke and TIA are caused by interruption of blood supply to the brain (OMS Reference, p1079).
+- Stroke and TIA are caused by interruption of blood supply to the brain (OMS p1079).
 - Typical patient: elderly with uncontrolled hypertension, diabetes and atherosclerosis (p1079).
 - TIA symptoms recover spontaneously, usually within 24 hours, and warn of a major stroke (p1079).
 - Stroke: altered consciousness, headache, vomiting, aphasia, facial paralysis, paraesthesia, hemiparesis (p1079).
@@ -63819,7 +63819,7 @@ The pump has stopped, and every minute the city goes further into the dark. Not 
 
 ### Remember
 
-- Cardiac arrest can be broadly defined as inability of the heart to sustain an effective output (OMS Reference, p1080).
+- Cardiac arrest can be broadly defined as inability of the heart to sustain an effective output (OMS p1080).
 - Immediate CPR with defibrillation within 3-5 minutes of sudden VF arrest dramatically improves survival (p1080).
 - Brain damage after about 4 minutes without flow; irreversible after about 7 minutes (p1080).
 - Absent carotid or femoral pulse, no breathing, no heart sounds, dilated sluggish pupils, pallor or cyanosis, unresponsive (p1080-1081).
@@ -63941,7 +63941,7 @@ The tongue is a rug lying over the drain. Lift the chin or the jaw, which is the
 
 ### Remember
 
-- BLS aims to keep lungs, brain and heart oxygenated by rescue breathing and compression before ACLS (OMS Reference, p1081).
+- BLS aims to keep lungs, brain and heart oxygenated by rescue breathing and compression before ACLS (OMS p1081).
 - Triple maneuver: open the mouth and clear the airway, head tilt and chin lift, jaw thrust (p1081).
 - Victim supine on a firm flat surface; rescuer at the side, a body width away, level with the shoulder (p1081).
 - Unconscious patients obstruct from the tongue base and pharyngeal soft tissue (p1081).
@@ -64055,7 +64055,7 @@ Blow up a balloon gently. If you blow hard and fast the air takes the other way,
 
 ### Remember
 
-- Look, listen and auscultate: ear at the mouth, chest movement, breath sounds (OMS Reference, p1082).
+- Look, listen and auscultate: ear at the mouth, chest movement, breath sounds (OMS p1082).
 - Expired air methods: mouth to mouth, mouth to nose, mouth to airway (p1082).
 - Two slow breaths of half to 2 seconds per puff give expansion and reduce gastric distension (p1082).
 - Mouth to nose when the mouth cannot be opened or sealed (p1082).
@@ -64181,7 +64181,7 @@ You are pushing a water pump by hand. Keep the arms straight and use your weight
 
 ### Remember
 
-- The carotid is most easily felt between the trachea and large strap muscles (OMS Reference, p1083).
+- The carotid is most easily felt between the trachea and large strap muscles (OMS p1083).
 - Compress the lower half of the sternum with the heel of one hand over the other, elbows locked, shoulders over hands (p1083-1084).
 - Adult depth about 2 to 2.4 inches; release fully after each compression (p1084).
 - The chapter prints two rates, 100-200 (p1083) and 80-100 (p1084) per minute; the current standard is 100-120.
@@ -64311,7 +64311,7 @@ The heart is a crowd in panic, everyone shouting. The shock is a whistle that si
 
 ### Remember
 
-- ACLS adds ECG monitoring, arrhythmia recognition, defibrillation, IV access and drugs (OMS Reference, p1084).
+- ACLS adds ECG monitoring, arrhythmia recognition, defibrillation, IV access and drugs (OMS p1084).
 - Primary survey: airway, breathing, circulation, defibrillation; secondary: intubation, ventilation, circulatory support, differential diagnosis (p1084-1085).
 - Drugs are secondary to airway, ventilation, compression and defibrillation (p1085).
 - Adrenaline is the drug of choice: 10 microgram/kg repeated every 5 minutes (p1085).
@@ -64419,7 +64419,7 @@ Bringing back the heart is getting the engine to start, but the driver may have 
 
 ### Remember
 
-- Dopamine 5-10 and dobutamine 2-5 microgram/kg (OMS Reference, p1086).
+- Dopamine 5-10 and dobutamine 2-5 microgram/kg (OMS p1086).
 - CPR complications: rib fractures, gastric laceration or rupture, splenic rupture, pneumothorax (p1086).
 - Ischemic injury affects kidney, brain, liver and others (p1086).
 - Arrest under 6 minutes with CPR under 15 minutes gives a satisfactory outcome (p1086).
@@ -64547,7 +64547,7 @@ X-ray shows the building, MRI the rooms and PET where the lights are on. Lights 
 
 ### Remember
 
-- CT shows bone better than soft tissue; DICOM data can build 3D models (OMS Reference, p1089).
+- CT shows bone better than soft tissue; DICOM data can build 3D models (OMS p1089).
 - MRI uses no ionizing radiation and gives excellent soft tissue detail (p1089).
 - FDG is the most widely used PET tracer; it is trapped as 2-deoxyglucose-6-phosphate (p1089).
 - PET/CT combines metabolic and anatomic information on one device (p1090).
@@ -64666,7 +64666,7 @@ A tailor who has a dummy of your exact size can fit the suit while you are away.
 
 ### Remember
 
-- Stereophotogrammetry and laser surface scanning capture the face in 3D, accurate to 0.5 mm (OMS Reference, p1090).
+- Stereophotogrammetry and laser surface scanning capture the face in 3D, accurate to 0.5 mm (OMS p1090).
 - Rapid prototyping creates physical models from medical scan data, layer by layer (p1091).
 - Stereolithography is the most used technology: a laser solidifies ultraviolet sensitive resin (p1091).
 - Surgical guides reproduce the virtual plan and reduce operating time (p1092).
@@ -64762,7 +64762,7 @@ Navigation is the map on your phone: it says where you are and you do the drivin
 
 ### Remember
 
-- Image guided surgery allows smaller incisions, direct access and less invasive procedures (OMS Reference, p1093).
+- Image guided surgery allows smaller incisions, direct access and less invasive procedures (OMS p1093).
 - Fiducial markers are stable landmarks identified on both the virtual and actual patient (p1093).
 - Tracking uses optical or electromagnetic transmitters, one on the patient and one on the instrument (p1093).
 - Robotic surgery: the surgeon controls a robotic arm from a distance (p1093).
@@ -64865,7 +64865,7 @@ Mending a ship through the neck of the bottle leaves the bottle whole. It is eas
 
 ### Remember
 
-- First endoscopic application was sinus surgery; functional endoscopic sinus surgery is standard of care (OMS Reference, p1093).
+- First endoscopic application was sinus surgery; functional endoscopic sinus surgery is standard of care (OMS p1093).
 - Uses: synostosis, brow lift, frontal sinus fracture, orbital decompression, osteotomies, condylar fractures (p1093).
 - Endoscopic condylar fixation: limited transoral incision, invisible scar, minimal facial nerve risk (p1094).
 - Sialoendoscopy removes stones without open surgery and is advised when the stone is not seen radiologically (p1094).
@@ -64983,7 +64983,7 @@ To grow a garden you need seeds, soil and fertiliser, and then water. Here they 
 
 ### Remember
 
-- Three key components: stem cells, resorbable scaffolds and bioactive molecules such as growth factors (OMS Reference, p1094).
+- Three key components: stem cells, resorbable scaffolds and bioactive molecules such as growth factors (OMS p1094).
 - rhBMP-2 is approved as an alternative to autograft for sinus augmentation and extraction socket ridge defects (p1095).
 - Two stem cell types: adult and embryonic; clinical cells are currently autologous adult cells (p1095).
 - Marrow and adipose cells are seeded on CAD/CAM resorbable scaffolds (p1095).
@@ -65090,7 +65090,7 @@ Articaine spreads easily through bone and is broken down quickly in the blood. P
 
 ### Remember
 
-- Articaine: aminoamide, FDA approved 2000, 4% with 1:100,000 or 1:200,000 epinephrine (OMS Reference, p1096).
+- Articaine: aminoamide, FDA approved 2000, 4% with 1:100,000 or 1:200,000 epinephrine (OMS p1096).
 - Maximum dose of 4% articaine 7 mg/kg; as efficient as 2% lidocaine (p1096).
 - Its extra ester group allows metabolism in plasma as well as liver (p1096).
 - Phentolamine mesylate (FDA 2009) reverses soft tissue anesthesia; not below 6 years or under 15 kg (p1096).
@@ -65186,7 +65186,7 @@ If you leave a hole empty it fills with whatever comes, and here that is clot, a
 
 ### Remember
 
-- TMJ arthroscopy and arthrocentesis are minimally invasive with low complication rates (OMS Reference, p1097).
+- TMJ arthroscopy and arthrocentesis are minimally invasive with low complication rates (OMS p1097).
 - Standard arthroscopy uses two portals: arthroscope and blunt probe for lysis and lavage (p1097).
 - One point system: disposable 1.2 mm fiberoptic scope, no larger than an 18 gauge needle (p1097).
 - Buccal pad of fat fills the dead space after gap arthroplasty, through the same preauricular approach (p1097).
@@ -65325,7 +65325,7 @@ New hooks and nails for old jobs: screws for tying the jaws instead of wires, an
 
 ### Remember
 
-- IMF screws have a hole below the head for wire; risk is root injury (OMS Reference, p1098).
+- IMF screws have a hole below the head for wire; risk is root injury (OMS p1098).
 - Rapid IMF is a flexible plastic band around the tooth with elastic chain; holds up to 3 weeks (p1098).
 - Resorbable plates are polylactic and polyglycolic acid; PLLA strongest, PLDA weaker and rapidly degrading (p1098).
 - Complete resorption may take 12-24 months (p1098).
@@ -65467,7 +65467,7 @@ In an ordinary plate the screw pulls the bone up to the plate. In a locking plat
 
 ### Remember
 
-- Self-drilling screws match self-tapping screws in thin bone and give threefold retention in cancellous bone (OMS Reference, p1100).
+- Self-drilling screws match self-tapping screws in thin bone and give threefold retention in cancellous bone (OMS p1100).
 - Locking plates: a double threaded screw locks to bone and plate, a mini internal fixator (p1100).
 - TriLock allows locking within plus or minus 15 degrees, adjustable three times (p1100).
 - Farmand developed the 3D plate in 1992: two miniplates joined by crossbars (p1101).
@@ -65612,7 +65612,7 @@ If a wall leaks because there is no cement, bring something that seals by itself
 
 ### Remember
 
-- Ostene is a water soluble alkylene oxide copolymer replacing bone wax; dissolves within 48 hours (OMS Reference, p1104).
+- Ostene is a water soluble alkylene oxide copolymer replacing bone wax; dissolves within 48 hours (OMS p1104).
 - Gelitacel oxidized cellulose is absorbed in 96 hours (p1104).
 - Chitosan is a positively charged deacetylated chitin that works independently of clotting factors (p1104).
 - Floseal is bovine thrombin with cross linked gelatin granules; needs only functional fibrinogen (p1105).
@@ -65739,7 +65739,7 @@ A gardener who wants to use the hole again does not break its rim. Cut the fibre
 
 ### Remember
 
-- Aim: extract with minimal trauma and maximum preservation of bone for immediate implants (OMS Reference, p1105).
+- Aim: extract with minimal trauma and maximum preservation of bone for immediate implants (OMS p1105).
 - Manual periotome: advance 2-3 mm at a time, proximally, never buccally (p1106).
 - Powered periotome: solenoid driven blade, 10 power settings, 2-4 mm increments (p1106).
 - Easy X-TRAC: corkscrew style screw and lever; each screw used at most three times (p1107).
@@ -65834,7 +65834,7 @@ Ultrasonic tools cut by shaking very fast instead of burning, so less around the
 
 ### Remember
 
-- Harmonic scalpel blade vibrates at 25-55 kHz over 100 micrometres (OMS Reference, p1108).
+- Harmonic scalpel blade vibrates at 25-55 kHz over 100 micrometres (OMS p1108).
 - Plasma dissection works in bipolar mode at 40-70 degrees C (p1108).
 - Plasma sterilizer: hydrogen peroxide radicals at 37-44 degrees C, cycle 55-75 minutes (p1108-1109).
 - By-products are oxygen and water vapour; no aeration is needed, unlike ethylene oxide (p1109).
@@ -66759,56 +66759,56 @@ This page is the pocket card you read in the corridor before the viva. If a line
 
 ### Remember
 
-- Nerve physiology: resting potential -70 to -90 mV; most accepted theory: specific receptor theory (OMS Reference, p181-182).
+- Nerve physiology: resting potential -70 to -90 mV; most accepted theory: specific receptor theory (OMS p181-182).
 - Lignocaine: pKa 7.85, half-life 1.6 h, 2% = 20 mg/mL, 40 mg per Indian 2 mL cartridge; MRD 7.0 mg/kg (max 500 mg) with vasoconstrictor, 4.4 mg/kg (max 300 mg) plain (p184-185).
 - Epinephrine: 0.2 mg healthy, 0.04 mg cardiac (1.6, 2 and 4 cartridges of 1:80,000, 1:100,000 and 1:200,000); felypressin 0.03 IU/mL, maximum 0.27 IU (p188-189).
 - Mandibular blocks: IANB 6-10 mm above the molar occlusal plane; Gow-Gates blocks entire V3; Vazirani-Akinosi is closed mouth and spares the long buccal nerve (p205-211).
 - PSA: 16 mm, up, in, back; 28% need a second infiltration for the mesiobuccal root of the first molar (p198).
 - Persistent paresthesia: vitamin B1, B6, B12, observe 2 months; trismus: Heister jaw stretcher (p1129).
-- Exodontia: Howe's ideal extraction, indications (caries 49%, periodontal 41%) and absolute contraindications (OMS Reference, p287-289).
+- Exodontia: Howe's ideal extraction, indications (caries 49%, periodontal 41%) and absolute contraindications (OMS p287-289).
 - Forceps: maxillary 180 degrees, mandibular right angle; elevator wedge MA 2.5, wheel and axle MA 4.6; apical pressure first (p289-300).
 - Extraction complications: hemorrhage types, dry socket (metronidazole 3-4 days), oroantral communication (2 mm threshold), pressure pack 30 minutes (p301, p1120-1124).
-- Minor surgery (Ch 19): 30-minute rule, order of multiple extractions, flap length no more than twice the base, semilunar flap 5 mm, hemostasis pressure 20-30 s and 5-10 min (OMS Reference, p302-310).
-- Impacted teeth (Ch 20): WHO definition, Winter and Pell and Gregory classes, Winter's lines (red over 5 mm), index 7-10/5-7/3-4, coronectomy at 45 degrees (OMS Reference, p311-342).
-- Surgical endodontics (Ch 21): apicoectomy objective is an apical seal; root tip cut at 30-45 degrees (current bevel 0-10); Ochsenbein-Luebke flap; adrenaline pack 1:1,000 (OMS Reference, p343-346).
-- Maxillofacial trauma (Ch 29): three principles (life, function, appearance); ABCD; soft tissue repair within 6-8 hours; nasal pack with adrenaline 1:1,000 (OMS Reference, p505-508).
+- Minor surgery (Ch 19): 30-minute rule, order of multiple extractions, flap length no more than twice the base, semilunar flap 5 mm, hemostasis pressure 20-30 s and 5-10 min (OMS p302-310).
+- Impacted teeth (Ch 20): WHO definition, Winter and Pell and Gregory classes, Winter's lines (red over 5 mm), index 7-10/5-7/3-4, coronectomy at 45 degrees (OMS p311-342).
+- Surgical endodontics (Ch 21): apicoectomy objective is an apical seal; root tip cut at 30-45 degrees (current bevel 0-10); Ochsenbein-Luebke flap; adrenaline pack 1:1,000 (OMS p343-346).
+- Maxillofacial trauma (Ch 29): three principles (life, function, appearance); ABCD; soft tissue repair within 6-8 hours; nasal pack with adrenaline 1:1,000 (OMS p505-508).
 - Airway (Ch 29): maxillary disimpaction, tongue suture or towel clip, tracheostomy indications, 12-G or 14-G needle in emergency (p506-508).
-- Skeletal injuries (Ch 30): Glasgow coma scale E4 M6 V5; CSF rhinorrhea in LeFort II and III with ring test; immobilization maxilla 3-4, mandible 4-6, condyle 2-3 weeks (OMS Reference, p514-520).
+- Skeletal injuries (Ch 30): Glasgow coma scale E4 M6 V5; CSF rhinorrhea in LeFort II and III with ring test; immobilization maxilla 3-4, mandible 4-6, condyle 2-3 weeks (OMS p514-520).
 - Fixation (Ch 30): 26-G wire cut on a bevel and prestretched 10%; Erich arch bar hooks up on the maxilla; Halo frame (Crewe 1943); Adams suspension 1943; Lesney 1953; miniplate 2 cm x 0.9 mm x 6 mm (p521-540).
-- Midface (Ch 31): three vertical pillars (canine, zygomatic, pterygoid); LeFort I/II/III pterygoid levels; Manson 18/77/5%; binocular diplopia 10-40%; dexamethasone 3 mg/kg every 6 hours for retrobulbar hemorrhage (OMS Reference, p542-560).
-- Midface treatment (Ch 32): skull fixation 6-8 weeks, IMF 3-4 weeks; zygoma surgery postponed 3-5 days (not over 2 weeks); Gillies 1927, Keen 1909; nasal fractures reduced within 7-10 days, pack 3-4 days, splint 5-7 days (OMS Reference, p561-577).
-- Mandible anatomy and classification (Ch 33): angle 110-140 degrees; 44.6-74.4 kg/m to fracture; ratio 6:2:1 (Hang 1983); body 38%, condyle 29%, angle 25% (Olson 1982); Kruger's seven types; Kazanjian and Converse Class I-III; AO FLOSA; grades I-V (OMS Reference, p578-585).
-- Mandibular fracture management (Ch 34): IMF about 6 weeks; Risdon's incision 2 cm below the lower border; 26-G transosseous wire, first hole 0.5 cm from the fracture; miniplate 0.9 mm, 2 mm screws, 1.6 mm drill; symphysis plates 4-5 mm apart; complications up to 40% (OMS Reference, p586-605).
-- Condylar fractures (Ch 35): 5-8% of mandibular fractures; Wassmund 1934 Types I-V (10-45, 45-90 degrees); MacLennan 1952; Lindhal 1977; Thoma 1945; Spiessel and Schroll 1972; soft diet 10-15 days; IMF 2-3 weeks; open reduction 26-G wire, immobilization 15-20 days (OMS Reference, p606-616).
-- Orofacial infections (Ch 42): second and third molar apices lie below the mylohyoid line (submandibular), premolars and first molars above it (sublingual); Hilton's method; drain 24 hours to 2-7 days; admission if fever over 101 F; trismus under 30 mm means difficult intubation; Ludwig's angina is bilateral submandibular, sublingual and submental (OMS Reference, p851-903).
-- Osteomyelitis and ORN (Ch 43): Nelaton 1834; acute versus chronic limit 1 month; radiographic change after 3 weeks and 30-60% mineral loss; penicillin first choice; decortication 1-2 cm (Obwegeser 1960); HBO 90 minutes at 2.4 ATA; Antikoch's four drugs; ORN mandible 2-3%, extraction trigger 60-89%, Marx Three H (OMS Reference, p904-938).
-- Preprosthetic surgery (Ch 36): correct, extend or augment the ridge; EBL up to 1 mm/year, mandible 4 times maxilla; Dean's intraseptal alveoloplasty needs no flap; lip switch needs 15 mm bone; superior border graft under 10 mm, inferior under 5-8 mm; alveolar distraction 5-7 days latency, 1 mm/day, 3-4 months consolidation (OMS Reference, p621-654).
-- Cysts (Ch 37): radicular 75% of jaw cysts; dentigerous 20% of epithelial cysts, follicle over 3-4 mm; primordial recurs 5-62%; pressure 70 cm water; aspirate with 18 gauge needle; marsupialize children, debilitated and near vital structures; glandular cyst recurs 30%, ABC 26-53% (OMS Reference, p657-690).
-- Benign jaw tumors (Ch 38): ameloblastoma 18% of odontogenic tumors, mandible to maxilla 5:1, margin about 2 cm, never curette; AOT anterior maxilla with impacted canine; CEOT driven snow; myxoma tennis racket; fibrous dysplasia ground glass, no radiotherapy; CGCG check calcium and PTH; KCOT lining 5-8 cells, PTCH, Carnoy's 1.54 mm (OMS Reference, p692-751).
-- TMJ (Ch 22): ginglymodiarthrodial joint; disk zones 2, 1, 3 mm; upper space 1.2 mL, lower 0.9 mL; dislocation reduced by downward then backward pressure, barrel bandage 10-14 days; eminence 1.5 cm in front of the meatus; incise temporal fascia within 0.8 cm of the canal (OMS Reference, p351-375).
-- TMJ ankylosis (Ch 23): trauma 26-75%, infection 44-68%; bird face when bilateral; Sawhney I-IV; gap at least 1 cm; Kaban resection 1-1.5 cm and coronoidectomy to 35 mm; costochondral 5th-7th rib (OMS Reference, p376-393).
-- MPDS (Ch 24): 3:1 female, 15-40 years; trigger points and jump sign; opening 40-50 mm, protrusion and lateral 10 mm; no adrenaline in muscle injections; NSAIDs 14-21 days; stabilization splint 12-18 h; arthrocentesis with Ringer lactate to 200 mL; arthroscopy points 10/2 and 20/10 mm (OMS Reference, p394-413).
-- Salivary glands (Ch 39): 1-1.5 L a day; stones 80-94% submandibular; 75% of tumours parotid, 80% of those benign; pleomorphic adenoma 90% of benign tumours, radioresistant; nerve trunk 1-1.5 cm deep and inferior to the tragal pointer (OMS Reference, p755-796).
-- Cleft lip and palate (Ch 40): 1:700; left:right:bilateral 6:3:1; rule of 10 (10 weeks, 10 g, 10 lb); palate before 6-12 months; NAM in the first 2-3 months; alveolar graft 9-12 years from iliac crest (OMS Reference, p799-821).
-- Maxillary sinus (Ch 41): 15-30 mL, ostium 3-6 mm in middle meatus; OAF 5 Es fresh and 5 Ps established; chronic fistula after 14 days; close within 24 hours or defer about 3 weeks; Rehrmann buccal flap, Ashley palatal flap, Caldwell-Luc through canine fossa (OMS Reference, p825-847).
-- Facial palsy (Ch 46): lower motor neuron lesion takes the whole side, supranuclear spares the forehead; Bell's palsy gets prednisolone 1 mg/kg/day within 2-3 weeks plus eye care (OMS Reference, p974-983).
-- Nerve injury (Ch 45): Seddon neuropraxia, axonotmesis, neurotmesis map to Sunderland 1, 2-4, 5; operate for anesthesia beyond 3 months or dysesthesia beyond 4 months (OMS Reference, p959-969).
-- Trigeminal neuralgia (Ch 44): paroxysmal lancinating pain, trigger zones, normal sensation, V3 commonest; Sweet criteria; carbamazepine 100 mg TDS first; then neurectomy, gasserian procedures or microvascular decompression (OMS Reference, p943-958).
-- Oral cancer (Ch 48): 92% squamous cell; margin 1 cm; levels I-III at risk; fibula for mandible; high risk gets cisplatin chemoradiotherapy (OMS Reference, p1001-1016).
-- Premalignancy (Ch 47): erythroplakia up to 50%, speckled leukoplakia 20%, OSMF 7-13%, leukoplakia 3-6%, lichen planus 0.4%; high risk floor of mouth, tongue, lip (OMS Reference, p987-999).
-- Implants (Ch 49): 47 degrees for 1 minute kills bone; torque 45 Ncm; second stage 3 months mandible, 6 months maxilla (OMS Reference, p1019-1045).
-- Hemorrhage and shock (Ch 50): press 5 minutes; platelets above 80,000-100,000 for minor surgery; simple extraction with INR below 3.5; urine output above 40 mL/h in shock (OMS Reference, p1049-1063).
-- Dental emergencies (Ch 51): adrenaline 0.3 mg IM for anaphylaxis; sugar for hypoglycemia; nitroglycerin 0.4 mg for angina; diazepam 10 mg IV in status epilepticus; C-A-B and 30:2 for arrest (OMS Reference, p1065-1079).
-- CPR (Ch 52): brain damage at 4 minutes, irreversible at 7; adult depth 2 to 2.4 inches; current rate 100-120 and ratio 30:2 (the chapter prints older figures) (OMS Reference, p1080-1086).
-- Recent advances (Ch 53): articaine 4% maximum 7 mg/kg; PLLA strongest resorbable polymer; one point scope 1.2 mm; plasma sterilizer 37-44 degrees C (OMS Reference, p1089-1109).
-- Introduction (Ch 1): one of 9 dental specialties in India; MDS 3 years after BDS; a graduate who is not qualified to treat must refer (OMS Reference, p21-23).
-- Diagnosis (Ch 2): platelets 150,000-400,000; PT 12-14 s; biopsy after 15 days; 10% formalin at 10 volumes (OMS Reference, p47-55).
-- Compromised patient (Ch 3): INR above 3.5 delays surgery; no routine care 6 months after MI; PEP within 2 hours; second trimester safest (OMS Reference, p59-77).
-- Instruments (Ch 4): blade 15 for flaps, 11 for stab; push stroke for periosteum; bone file pulls; drains 3-5 days (OMS Reference, p82-104).
-- Sutures (Ch 5): monofilament for contamination; 10-0 polyamide for microsurgery; interrupted bites 3 mm; mucosa out in 5-7 days (OMS Reference, p112-119).
-- Asepsis (Ch 6): 121 C 15 psi 15 min; hot air 160 C 60-120 min; glass beads 220 C 10 s; glutaraldehyde 2% 6-10 h; fumigate with 40% formalin (OMS Reference, p127-136).
-- Infection control (Ch 7): universal precautions for all; HIV needlestick 0.4%, HBV 6-30%; HBIg within 48 h; PEP 28 days; segregate waste by colour (OMS Reference, p147-157).
-- Antimicrobials (Ch 8): course at least 4-5 days; amoxicillin 2 g 1 h before for endocarditis prophylaxis; acyclovir 200 mg 5 times a day; fluconazole for HIV candidiasis (OMS Reference, p162-176).
+- Midface (Ch 31): three vertical pillars (canine, zygomatic, pterygoid); LeFort I/II/III pterygoid levels; Manson 18/77/5%; binocular diplopia 10-40%; dexamethasone 3 mg/kg every 6 hours for retrobulbar hemorrhage (OMS p542-560).
+- Midface treatment (Ch 32): skull fixation 6-8 weeks, IMF 3-4 weeks; zygoma surgery postponed 3-5 days (not over 2 weeks); Gillies 1927, Keen 1909; nasal fractures reduced within 7-10 days, pack 3-4 days, splint 5-7 days (OMS p561-577).
+- Mandible anatomy and classification (Ch 33): angle 110-140 degrees; 44.6-74.4 kg/m to fracture; ratio 6:2:1 (Hang 1983); body 38%, condyle 29%, angle 25% (Olson 1982); Kruger's seven types; Kazanjian and Converse Class I-III; AO FLOSA; grades I-V (OMS p578-585).
+- Mandibular fracture management (Ch 34): IMF about 6 weeks; Risdon's incision 2 cm below the lower border; 26-G transosseous wire, first hole 0.5 cm from the fracture; miniplate 0.9 mm, 2 mm screws, 1.6 mm drill; symphysis plates 4-5 mm apart; complications up to 40% (OMS p586-605).
+- Condylar fractures (Ch 35): 5-8% of mandibular fractures; Wassmund 1934 Types I-V (10-45, 45-90 degrees); MacLennan 1952; Lindhal 1977; Thoma 1945; Spiessel and Schroll 1972; soft diet 10-15 days; IMF 2-3 weeks; open reduction 26-G wire, immobilization 15-20 days (OMS p606-616).
+- Orofacial infections (Ch 42): second and third molar apices lie below the mylohyoid line (submandibular), premolars and first molars above it (sublingual); Hilton's method; drain 24 hours to 2-7 days; admission if fever over 101 F; trismus under 30 mm means difficult intubation; Ludwig's angina is bilateral submandibular, sublingual and submental (OMS p851-903).
+- Osteomyelitis and ORN (Ch 43): Nelaton 1834; acute versus chronic limit 1 month; radiographic change after 3 weeks and 30-60% mineral loss; penicillin first choice; decortication 1-2 cm (Obwegeser 1960); HBO 90 minutes at 2.4 ATA; Antikoch's four drugs; ORN mandible 2-3%, extraction trigger 60-89%, Marx Three H (OMS p904-938).
+- Preprosthetic surgery (Ch 36): correct, extend or augment the ridge; EBL up to 1 mm/year, mandible 4 times maxilla; Dean's intraseptal alveoloplasty needs no flap; lip switch needs 15 mm bone; superior border graft under 10 mm, inferior under 5-8 mm; alveolar distraction 5-7 days latency, 1 mm/day, 3-4 months consolidation (OMS p621-654).
+- Cysts (Ch 37): radicular 75% of jaw cysts; dentigerous 20% of epithelial cysts, follicle over 3-4 mm; primordial recurs 5-62%; pressure 70 cm water; aspirate with 18 gauge needle; marsupialize children, debilitated and near vital structures; glandular cyst recurs 30%, ABC 26-53% (OMS p657-690).
+- Benign jaw tumors (Ch 38): ameloblastoma 18% of odontogenic tumors, mandible to maxilla 5:1, margin about 2 cm, never curette; AOT anterior maxilla with impacted canine; CEOT driven snow; myxoma tennis racket; fibrous dysplasia ground glass, no radiotherapy; CGCG check calcium and PTH; KCOT lining 5-8 cells, PTCH, Carnoy's 1.54 mm (OMS p692-751).
+- TMJ (Ch 22): ginglymodiarthrodial joint; disk zones 2, 1, 3 mm; upper space 1.2 mL, lower 0.9 mL; dislocation reduced by downward then backward pressure, barrel bandage 10-14 days; eminence 1.5 cm in front of the meatus; incise temporal fascia within 0.8 cm of the canal (OMS p351-375).
+- TMJ ankylosis (Ch 23): trauma 26-75%, infection 44-68%; bird face when bilateral; Sawhney I-IV; gap at least 1 cm; Kaban resection 1-1.5 cm and coronoidectomy to 35 mm; costochondral 5th-7th rib (OMS p376-393).
+- MPDS (Ch 24): 3:1 female, 15-40 years; trigger points and jump sign; opening 40-50 mm, protrusion and lateral 10 mm; no adrenaline in muscle injections; NSAIDs 14-21 days; stabilization splint 12-18 h; arthrocentesis with Ringer lactate to 200 mL; arthroscopy points 10/2 and 20/10 mm (OMS p394-413).
+- Salivary glands (Ch 39): 1-1.5 L a day; stones 80-94% submandibular; 75% of tumours parotid, 80% of those benign; pleomorphic adenoma 90% of benign tumours, radioresistant; nerve trunk 1-1.5 cm deep and inferior to the tragal pointer (OMS p755-796).
+- Cleft lip and palate (Ch 40): 1:700; left:right:bilateral 6:3:1; rule of 10 (10 weeks, 10 g, 10 lb); palate before 6-12 months; NAM in the first 2-3 months; alveolar graft 9-12 years from iliac crest (OMS p799-821).
+- Maxillary sinus (Ch 41): 15-30 mL, ostium 3-6 mm in middle meatus; OAF 5 Es fresh and 5 Ps established; chronic fistula after 14 days; close within 24 hours or defer about 3 weeks; Rehrmann buccal flap, Ashley palatal flap, Caldwell-Luc through canine fossa (OMS p825-847).
+- Facial palsy (Ch 46): lower motor neuron lesion takes the whole side, supranuclear spares the forehead; Bell's palsy gets prednisolone 1 mg/kg/day within 2-3 weeks plus eye care (OMS p974-983).
+- Nerve injury (Ch 45): Seddon neuropraxia, axonotmesis, neurotmesis map to Sunderland 1, 2-4, 5; operate for anesthesia beyond 3 months or dysesthesia beyond 4 months (OMS p959-969).
+- Trigeminal neuralgia (Ch 44): paroxysmal lancinating pain, trigger zones, normal sensation, V3 commonest; Sweet criteria; carbamazepine 100 mg TDS first; then neurectomy, gasserian procedures or microvascular decompression (OMS p943-958).
+- Oral cancer (Ch 48): 92% squamous cell; margin 1 cm; levels I-III at risk; fibula for mandible; high risk gets cisplatin chemoradiotherapy (OMS p1001-1016).
+- Premalignancy (Ch 47): erythroplakia up to 50%, speckled leukoplakia 20%, OSMF 7-13%, leukoplakia 3-6%, lichen planus 0.4%; high risk floor of mouth, tongue, lip (OMS p987-999).
+- Implants (Ch 49): 47 degrees for 1 minute kills bone; torque 45 Ncm; second stage 3 months mandible, 6 months maxilla (OMS p1019-1045).
+- Hemorrhage and shock (Ch 50): press 5 minutes; platelets above 80,000-100,000 for minor surgery; simple extraction with INR below 3.5; urine output above 40 mL/h in shock (OMS p1049-1063).
+- Dental emergencies (Ch 51): adrenaline 0.3 mg IM for anaphylaxis; sugar for hypoglycemia; nitroglycerin 0.4 mg for angina; diazepam 10 mg IV in status epilepticus; C-A-B and 30:2 for arrest (OMS p1065-1079).
+- CPR (Ch 52): brain damage at 4 minutes, irreversible at 7; adult depth 2 to 2.4 inches; current rate 100-120 and ratio 30:2 (the chapter prints older figures) (OMS p1080-1086).
+- Recent advances (Ch 53): articaine 4% maximum 7 mg/kg; PLLA strongest resorbable polymer; one point scope 1.2 mm; plasma sterilizer 37-44 degrees C (OMS p1089-1109).
+- Introduction (Ch 1): one of 9 dental specialties in India; MDS 3 years after BDS; a graduate who is not qualified to treat must refer (OMS p21-23).
+- Diagnosis (Ch 2): platelets 150,000-400,000; PT 12-14 s; biopsy after 15 days; 10% formalin at 10 volumes (OMS p47-55).
+- Compromised patient (Ch 3): INR above 3.5 delays surgery; no routine care 6 months after MI; PEP within 2 hours; second trimester safest (OMS p59-77).
+- Instruments (Ch 4): blade 15 for flaps, 11 for stab; push stroke for periosteum; bone file pulls; drains 3-5 days (OMS p82-104).
+- Sutures (Ch 5): monofilament for contamination; 10-0 polyamide for microsurgery; interrupted bites 3 mm; mucosa out in 5-7 days (OMS p112-119).
+- Asepsis (Ch 6): 121 C 15 psi 15 min; hot air 160 C 60-120 min; glass beads 220 C 10 s; glutaraldehyde 2% 6-10 h; fumigate with 40% formalin (OMS p127-136).
+- Infection control (Ch 7): universal precautions for all; HIV needlestick 0.4%, HBV 6-30%; HBIg within 48 h; PEP 28 days; segregate waste by colour (OMS p147-157).
+- Antimicrobials (Ch 8): course at least 4-5 days; amoxicillin 2 g 1 h before for endocarditis prophylaxis; acyclovir 200 mg 5 times a day; fluconazole for HIV candidiasis (OMS p162-176).
 - GA is for pain control, not anxiety control; use it only when LA with or without sedation is not an option (p218).
 - Preanesthetic evaluation: A to G, Mallampati I to IV, thyromental 6.5 cm, ASA I to VI with E (p220-225).
 - Premedication: 10 A's; fasting 2, 4, 6, 8 hours; lithium off 48-72 h, levodopa 24 h (p227-233).

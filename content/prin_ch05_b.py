@@ -12,7 +12,7 @@ CHAPTERS_B = [
         "Suture Needles",
         "10 min read",
         [
-            "Eyed needles drag a double strand (traumatic); swaged needles are atraumatic (OMS Reference, p115).",
+            "Eyed needles drag a double strand (traumatic); swaged needles are atraumatic (OMS p115).",
             "Three parts: eye or swaged end, body, point (p115).",
             "Half circle needles are the commonest in oral surgery (p116).",
             "Cutting needles for keratinized tissue; round needles for soft nonkeratinized tissue (p116).",
@@ -75,8 +75,8 @@ CHAPTERS_B = [
         "Principles of Suturing and Surgical Knots",
         "12 min read",
         [
-            "Needle enters perpendicular and follows its curve; equal depth and distance on both sides (OMS Reference, p116).",
-            "Pass movable to fixed, thinner to thicker, deeper to superficial (p116-p117).",
+            "Needle enters perpendicular and follows its curve; equal depth and distance on both sides (OMS p116).",
+            "Pass movable to fixed, thinner to thicker, deeper to superficial (p116-117).",
             "Never close under tension; knot never on the incision line (p117).",
             "Skin sutures out in 5 days, intraoral in 7, under tension 10 (p117).",
             "Square, surgeon's and granny (slip) knots (p117).",
@@ -88,7 +88,7 @@ CHAPTERS_B = [
             ["Why should sutures be deeper than their distance from the incision?", "Where must the knot not lie?"],
         ),
         [
-            ("Principles", """(`OMS Reference` [p116-p117])
+            ("Principles", """(`OMS Reference` [p116-117])
 
 - Grasp needle about 1/3 from the eye, 2/3 from the point
 - Enter perpendicular to the surface; follow the curve
@@ -136,10 +136,10 @@ Essential to prevent untying; assessed by the force needed to slip or break a kn
         "Suturing Techniques",
         "14 min read",
         [
-            "Interrupted suture: commonest; bites 3 mm from the edges; independent knots (OMS Reference, p118).",
+            "Interrupted suture: commonest; bites 3 mm from the edges; independent knots (OMS p118).",
             "Continuous over and over: rapid, even tension, more watertight (p118).",
             "Continuous locking prevents excessive tightening (p118).",
-            "Mattress: resists muscle pull and everts margins; horizontal for extraction sockets, vertical for deep wounds (p118-p119).",
+            "Mattress: resists muscle pull and everts margins; horizontal for extraction sockets, vertical for deep wounds (p118-119).",
             "Figure of 8: sockets and papilla; subcuticular: cosmetic (p119).",
         ],
         "Interrupted sutures let you open just part of a wound.",
@@ -164,7 +164,7 @@ Passed through both edges at equal depth and distance, **3 mm** from the edges, 
 
 - **Over and over:** one interrupted stitch, then continuous bites, perpendicular below and oblique above; end tied over the loose end. Rapid, uniform tension, more watertight.
 - **Locking:** the suture is withdrawn through its own loop, lying perpendicular to the incision; prevents excessive tightening."""),
-            ("Mattress Sutures", """(`OMS Reference` [p118-p119])
+            ("Mattress Sutures", """(`OMS Reference` [p118-119])
 
 Horizontal or vertical; where tension free closure is impossible; resist muscle pull, evert edges, adapt flaps to bone grafts, tissue grafts, implants, membranes.
 
@@ -199,7 +199,7 @@ Horizontal or vertical; where tension free closure is impossible; resist muscle 
         "Suture Removal and Mechanical Wound Closure",
         "11 min read",
         [
-            "Lift the suture, cut one loop close to the surface, pull out (OMS Reference, p119).",
+            "Lift the suture, cut one loop close to the surface, pull out (OMS p119).",
             "Skin sutures 7-10 days; mucosal 5-7 days (p119).",
             "Staples are contraindicated unless 5 mm from bone and vessels (p120).",
             "Dermabond is 2-octyl cyanoacrylate, 3-4 times stronger than N-butyl (p120).",
@@ -218,7 +218,7 @@ Horizontal or vertical; where tension free closure is impossible; resist muscle 
 3. Pull the suture out
 
 Skin: **7-10 days** by area; mucosa: **5-7 days**. The principles list [p117] says skin 5 days, intraoral 7, tension 10; both are quoted."""),
-            ("Ligating Clips and Staples", """(`OMS Reference` [p119-p120])
+            ("Ligating Clips and Staples", """(`OMS Reference` [p119-120])
 
 - **Clips:** resorbable or not; stainless steel, tantalum, titanium or polydioxanone; ligate tubular structures.
 - **Staples:** skin and abdominal layers; stainless steel; spaced evenly; minimal reaction; not where 5 mm from bone and vessels cannot be kept."""),

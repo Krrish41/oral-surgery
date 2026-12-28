@@ -12,10 +12,10 @@ CHAPTERS = [
         "Dental Anesthesia: Risk and Indications for GA in the Dental Chair",
         "10 min read",
         [
-            "Local anesthesia is safer than GA; GA only for very strong indications (OMS Reference, p267).",
+            "Local anesthesia is safer than GA; GA only for very strong indications (OMS p267).",
             "Estimated mortality: dental anesthesia 1 in 260,000 against 1 in 10,000 for GA (p267).",
             "The dental surgeon must never be operator and anesthetist at once (p267).",
-            "Indications: young children, uncooperative or very apprehensive patients, acute infection, LA allergy, failed LA or sedation (p267-p268).",
+            "Indications: young children, uncooperative or very apprehensive patients, acute infection, LA allergy, failed LA or sedation (p267-268).",
             "Ludwig's angina and floor of mouth edema are exceptions (p267).",
         ],
         "Most claimed local anesthetic allergies are vasovagal faints or adrenaline effects: question carefully.",
@@ -35,7 +35,7 @@ CHAPTERS = [
 - "The dental surgeon should never act as both operator and anesthetist at the same time."
 
 **Role of the anesthesiologist:** protect from pain and stress and preserve homeostasis."""),
-            ("Indications", """(`OMS Reference` [p267-p268])
+            ("Indications", """(`OMS Reference` [p267-268])
 
 1. **Young children**, especially multiple extractions in different quadrants, or extensive conservative work with extractions in one sitting.
 2. **Uncooperative patients:** mentally subnormal or physically infirm, for example spastics.
@@ -69,7 +69,7 @@ CHAPTERS = [
         "Monitoring, Equipment, Day Stay Selection and Preparation",
         "12 min read",
         [
-            "Monitor SpO2, ECG, noninvasive BP, and capnography if intubated; defibrillator always available (OMS Reference, p268).",
+            "Monitor SpO2, ECG, noninvasive BP, and capnography if intubated; defibrillator always available (OMS p268).",
             "Keep two working laryngoscopes, full tube range and emergency drugs ready (p268).",
             "Day stay: ASA I or II, surgery under 1 hour, low complication risk, responsible escort (p268).",
             "Fasting: at least 6 hours even for light meals; clear sips up to 2 hours (p268).",
@@ -104,7 +104,7 @@ CHAPTERS = [
 5. a responsible adult to take them home and suitable home care
 
 Patients with recognized risk factors are admitted."""),
-            ("Preanesthetic Instructions", """(`OMS Reference` [p268-p269])
+            ("Preanesthetic Instructions", """(`OMS Reference` [p268-269])
 
 - Fasting: no light meal within **6 hours**; clear sips up to **2 hours** (especially children).
 - Loose clothing at neck and waist; sleeves that roll above the elbow.
@@ -152,7 +152,7 @@ Chapter 12 gives trimeprazine 3 to 4 mg/kg and intranasal midazolam 0.3 to 0.4 m
         "Dental Chair, Patient Position and Mouth Pack",
         "9 min read",
         [
-            "The chair must go horizontal or head low at once, with a manual release (OMS Reference, p269).",
+            "The chair must go horizontal or head low at once, with a manual release (OMS p269).",
             "Bourne (1957) warned of unrecognized fainting in the upright patient (p269).",
             "Supine position risks airway obstruction, soiling and regurgitation (p269).",
             "Semisupine is commonly adopted: head slightly extended, mandible horizontal (p269).",
@@ -205,7 +205,7 @@ Must lower to horizontal or head low immediately (manual release for power failu
         "Induction, Maintenance and the Laryngeal Mask in Dental Anesthesia",
         "12 min read",
         [
-            "Most patients are 3 to 8 years old; the airway is shared (OMS Reference, p269).",
+            "Most patients are 3 to 8 years old; the airway is shared (OMS p269).",
             "Sevoflurane has largely replaced halothane: up to 8%, maintenance about 2% (p270).",
             "IV induction: propofol 2 to 3 mg/kg preferred; thiopentone 3 to 5 mg/kg (p270).",
             "Maintenance: at least 30% oxygen, nitrous oxide and a volatile agent by nasal mask (p270).",
@@ -218,7 +218,7 @@ Must lower to horizontal or head low immediately (manual release for power failu
             ["Dose of propofol for induction?", "Why is ketamine avoided?", "What is EMLA?"],
         ),
         [
-            ("Induction", """(`OMS Reference` [p269-p270])
+            ("Induction", """(`OMS Reference` [p269-270])
 
 - The biggest challenge is the **shared airway**. Most patients are 3 to 8 years; adults mainly for an abscessed tooth or mental handicap.
 - Inhalation or IV: inhalation for younger children (hard access); older children and adults accept a needle; older children may choose.
@@ -263,7 +263,7 @@ Must lower to horizontal or head low immediately (manual release for power failu
         "Endotracheal Anesthesia, Recovery, Analgesia and Instructions",
         "11 min read",
         [
-            "Intubate the mentally challenged, surgery beyond 15 to 20 minutes, obstructed nose or difficult airway (OMS Reference, p270).",
+            "Intubate the mentally challenged, surgery beyond 15 to 20 minutes, obstructed nose or difficult airway (OMS p270).",
             "Nasotracheal tube preferred; avoid it with known adenoids (p270).",
             "Avoid suxamethonium in ambulant patients because of muscle pain (p270).",
             "Recover in the lateral position, at least 2 hours before discharge (p271).",
@@ -276,7 +276,7 @@ Must lower to horizontal or head low immediately (manual release for power failu
             ["Position during recovery?", "Why avoid suxamethonium?", "Minimum stay in recovery?"],
         ),
         [
-            ("Endotracheal Anesthesia", """(`OMS Reference` [p270-p271])
+            ("Endotracheal Anesthesia", """(`OMS Reference` [p270-271])
 
 - **Indications:** mentally challenged, surgery beyond 15 to 20 minutes, nasal obstruction, difficulty keeping the airway.
 - Intubate under inhalation anesthesia, or IV induction plus **atracurium or vecuronium**. Avoid **suxamethonium** in ambulant patients (muscle pains).
@@ -331,7 +331,7 @@ Use a discharge score (Chapter 15)."""),
         "Airway Complications: Hypoxia, Laryngospasm, Mouth Breathing, Soiling and Apnea",
         "11 min read",
         [
-            "Hypoxia can occur even with 30% oxygen unless the airway is perfect (OMS Reference, p271).",
+            "Hypoxia can occur even with 30% oxygen unless the airway is perfect (OMS p271).",
             "Laryngospasm: stop surgery, suction, 100% oxygen, deepen, ventilate; suxamethonium 0.5 mg/kg if persistent (p271).",
             "Mouth breathing dilutes the gases: seal with the pack (p271).",
             "Teeth, crowns and fillings have been inhaled: protect the airway (p271).",
@@ -359,7 +359,7 @@ Use a discharge score (Chapter 15)."""),
 3. Deepen (preferably IV propofol) and give positive pressure ventilation.
 4. If unresolved, **suxamethonium 0.5 mg/kg**, continue 100% oxygen ventilation.
 5. Intubate if it still does not correct."""),
-            ("Mouth Breathing and Contamination", """(`OMS Reference` [p271-p272])
+            ("Mouth Breathing and Contamination", """(`OMS Reference` [p271-272])
 
 - **Mouth breathing** dilutes the gases, the patient lightens and struggles: seal with the pack; a nasopharyngeal airway may help.
 - **Contamination of trachea:** complete obstruction is catastrophic; teeth, crowns and filling pieces have been retrieved. Aspiration may be more likely semisupine; regurgitation more likely supine, needing an artificial airway."""),
@@ -395,7 +395,7 @@ Use a discharge score (Chapter 15)."""),
         "Fainting, Hypotension, Dysrhythmias, Vomiting and Pollution",
         "11 min read",
         [
-            "Fainting: parasympathetic bradycardia and vasodilatation; head low or legs raised (OMS Reference, p272).",
+            "Fainting: parasympathetic bradycardia and vasodilatation; head low or legs raised (OMS p272).",
             "Unrecognized fainting in the chair can cause brain damage or death (p272).",
             "Halothane gives dysrhythmia in 30%; enflurane and isoflurane about 10% (p272).",
             "LA without adrenaline infiltrated after induction prevents cardiac disturbances (p272).",

@@ -8,7 +8,7 @@ from content.ga_extras import (
 
 
 def _svg_phases():
-    body = _title("Phases of general anesthesia (OMS Reference p250)")
+    body = _title("Phases of general anesthesia (OMS p250)")
     body += '<path d="M30 190 L170 70 L450 70 L610 190" fill="none" stroke="#1e3a8a" stroke-width="3"/>'
     body += _line(30, 190, 610, 190, arrow=True)
     body += _b(30, 200, 170, 44, ["Induction", "IV or inhalation"], _GRN, 10)
@@ -20,7 +20,7 @@ def _svg_phases():
 
 
 def _svg_mac():
-    body = _title("Pathway of an inhaled agent (OMS Reference p251)")
+    body = _title("Pathway of an inhaled agent (OMS p251)")
     for i, (head, sub, pal) in enumerate((("Vaporizer", "oxygen through agent", _AMB), ("Machine", "mixture delivered", _SLT),
                                           ("Alveoli", "MAC measured", _GRN), ("Blood", "blood gas coefficient", _RED), ("Brain", "effect", _BLU))):
         x = 14 + i * 125
@@ -33,7 +33,7 @@ def _svg_mac():
 
 
 def _svg_guedel():
-    body = _title("Guedel stages and planes (OMS Reference p253-p254)")
+    body = _title("Guedel stages and planes (OMS p253-254)")
     rows = [("I Analgesia", "normal pupil", 9, _GRN), ("II Excitement", "dilated, irregular breathing", 14, _AMB),
             ("III plane 1", "conjunctival reflex lost", 9, _BLU), ("III plane 2", "corneal reflex lost", 6, _BLU),
             ("III plane 3", "light reflex lost; intubate", 11, _BLU), ("III plane 4", "apnea near", 15, _RED),
@@ -51,7 +51,7 @@ def _svg_guedel():
 
 
 def _svg_n2o():
-    body = _title("Nitrous oxide: diffusion hypoxia and zones (OMS Reference p257-p258)")
+    body = _title("Nitrous oxide: diffusion hypoxia and zones (OMS p257-258)")
     body += '<circle cx="130" cy="110" r="66" fill="#e0f2fe" stroke="#0369a1" stroke-width="3"/>'
     body += _t(130, 92, "alveolus", 11, "#0f172a", "middle", "bold") + _t(130, 112, "O2 diluted", 10, "#b91c1c", "middle")
     body += _line(250, 130, 180, 124, color="#b91c1c") + _t(280, 134, "N2O floods out of blood", 10, "#b91c1c")
@@ -63,7 +63,7 @@ def _svg_n2o():
 
 
 def _svg_nmj():
-    body = _title("Neuromuscular junction and relaxants (OMS Reference p259-p260)")
+    body = _title("Neuromuscular junction and relaxants (OMS p259-260)")
     body += '<path d="M200 36 Q200 110 320 110 Q440 110 440 36 Z" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/>'
     body += _t(320, 66, "nerve ending releases acetylcholine", 10, "#14532d", "middle", "bold")
     body += '<path d="M150 160 L220 160 L232 182 L246 160 L300 160 L312 182 L326 160 L380 160 L392 182 L406 160 L490 160 L490 210 L150 210 Z" fill="#fecaca" stroke="#b91c1c" stroke-width="2.5"/>'
@@ -104,7 +104,7 @@ _add("ga_ch14_stages", _svg_guedel(), [
     ("III", "Surgical", "Four planes", "p253."),
     ("IV", "Death", "Respiratory arrest", "Resuscitate (p253)."),
 ])
-_add("ga_ch14_ether", _flow("Ether at a glance (OMS Reference p253)", [
+_add("ga_ch14_ether", _flow("Ether at a glance (OMS p253)", [
     ("Physical", "boiling 35 C, MAC 3.04, blood gas 15"), ("Fire", "inflammable in air, explosive with oxygen"),
     ("Airway", "irritant, salivation: give atropine"), ("Heart", "sympathetic stimulation"),
     ("Metabolic", "blood sugar and CSF pressure rise"), ("Recovery", "PONV in 50%"),
@@ -117,7 +117,7 @@ _add("ga_ch14_ether", _flow("Ether at a glance (OMS Reference p253)", [
     ("Fire", "Explosive", "No cautery", "p253."),
     ("Elimination", "Lungs", "85 to 90%", "p253."),
 ])
-_add("ga_ch14_halothane", _flow("Halothane cautions (OMS Reference p254-p255)", [
+_add("ga_ch14_halothane", _flow("Halothane cautions (OMS p254-255)", [
     ("Heart", "bradycardia, hypotension, adrenaline arrhythmia"), ("Liver", "hepatitis 1 in 10,000; 3 month gap"),
     ("Temperature", "malignant hyperthermia"), ("Breathing", "progressive depression"),
     ("Analgesia", "weak: add N2O or opioid"), ("Storage", "amber bottle, thymol 0.01%"),
@@ -130,7 +130,7 @@ _add("ga_ch14_halothane", _flow("Halothane cautions (OMS Reference p254-p255)", 
     ("Type 2 hepatitis", "Fulminant", "Necrosis", "Mortality 30 to 70% (p255)."),
     ("Adrenaline", "Limit", "1 in 100,000", "p255."),
 ])
-_add("ga_ch14_isoflurane_sevoflurane", _flow("Isoflurane and sevoflurane (OMS Reference p255-p256)", [
+_add("ga_ch14_isoflurane_sevoflurane", _flow("Isoflurane and sevoflurane (OMS p255-256)", [
     ("Isoflurane", "pungent; maintenance only"), ("Heart", "no catecholamine sensitization"), ("Brain", "preferred in neurosurgery"),
     ("Sevoflurane", "pleasant; choice for induction"), ("Fluoride", "5% metabolized; kidney concern"), ("Children", "postoperative agitation"),
 ]), [
@@ -151,7 +151,7 @@ _add("ga_ch14_nitrous_oxide", _svg_n2o(), [
     ("Diffusion hypoxia", "Recovery", "Dilutes oxygen", "p257."),
     ("Closed spaces", "Expansion", "20 times faster", "p257."),
 ])
-_add("ga_ch14_nitrous_practice", _flow("Keeping nitrous oxide safe (OMS Reference p257)", [
+_add("ga_ch14_nitrous_practice", _flow("Keeping nitrous oxide safe (OMS p257)", [
     ("Air", "inlets at ceiling, returns at floor"), ("Exchange", "more than 10 per hour"), ("Scavenge", "use a scavenging system"),
     ("Patient", "no mouth breathing or talking"), ("After", "flush with 100% oxygen"), ("Check", "soap test for leaks"),
 ]), [
@@ -163,7 +163,7 @@ _add("ga_ch14_nitrous_practice", _flow("Keeping nitrous oxide safe (OMS Referenc
     ("Practice", "Operator", "Scavenging", "p257."),
     ("Premix", "Cylinder", "2000 psi maximum", "p257."),
 ])
-_add("ga_ch14_iv_agents", _flow("Intravenous induction agents (OMS Reference p258)", [
+_add("ga_ch14_iv_agents", _flow("Intravenous induction agents (OMS p258)", [
     ("Thiopentone", "3-5 mg/kg; avoid in porphyria"), ("Ketamine", "1-2 mg/kg; raises BP and ICP"),
     ("Propofol", "1-2.5 mg/kg; pain, egg allergy"), ("Etomidate", "0.2-0.5 mg/kg; adrenal suppression"),
 ], cols=4), [
@@ -185,7 +185,7 @@ _add("ga_ch14_muscle_relaxants", _svg_nmj(), [
     ("Atracurium", "Nondepolarizing", "30 to 45 min", "Safe in liver and kidney disease (p259)."),
     ("Rocuronium", "Nondepolarizing", "35 to 75 min", "Fast onset (p259)."),
 ])
-_add("ga_ch14_fluids_recovery", _flow("Emergence sequence (OMS Reference p260)", [
+_add("ga_ch14_fluids_recovery", _flow("Emergence sequence (OMS p260)", [
     ("1", "turn off the agent"), ("2", "reverse the relaxant"), ("3", "spontaneous breathing, suction"),
     ("4", "patient wakes and obeys"), ("5", "keep haemodynamics stable"), ("6", "recovery unit or intensive care"),
 ]), [
@@ -202,7 +202,7 @@ GA_COMPARISONS.append({"id": "comp_ga_relaxants", "title": "Depolarizing versus 
                        "table": [["Action", "Acetylcholine mimic", "Competitive antagonist"], ["Reversal", "Not required", "Neostigmine with atropine"]]})
 GA_COMPARISONS.append({"id": "comp_ga_iso_sevo", "title": "Isoflurane versus Sevoflurane",
                        "table": [["Smell", "Pungent", "Pleasant"], ["Inhalation induction", "No", "Yes"]]})
-GA_CHEAT_KEY_POINTS.append("Anesthetic drugs: MAC halothane 0.75, sevoflurane 1.8, N2O 105%; propofol 1-2.5 mg/kg; neostigmine 0.05-0.07 mg/kg (p251-p260).")
+GA_CHEAT_KEY_POINTS.append("Anesthetic drugs: MAC halothane 0.75, sevoflurane 1.8, N2O 105%; propofol 1-2.5 mg/kg; neostigmine 0.05-0.07 mg/kg (p251-260).")
 GA_CHEAT_SECTIONS["ch14"] = {"title": "Ch 14: Induction and Relaxant Doses", "content": """| Drug | Dose |
 |---|---|
 | Thiopentone | 3-5 mg/kg |

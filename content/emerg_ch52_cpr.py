@@ -22,10 +22,10 @@ CHAPTERS = [
         "Cardiac Arrest and CPR: Definition, Pathophysiology, Causes and Diagnosis",
         "10 min read",
         [
-            "Cardiac arrest can be broadly defined as inability of the heart to sustain an effective output (OMS Reference, p1080).",
+            "Cardiac arrest can be broadly defined as inability of the heart to sustain an effective output (OMS p1080).",
             "Immediate CPR with defibrillation within 3-5 minutes of sudden VF arrest dramatically improves survival (p1080).",
             "Brain damage after about 4 minutes without flow; irreversible after about 7 minutes (p1080).",
-            "Absent carotid or femoral pulse, no breathing, no heart sounds, dilated sluggish pupils, pallor or cyanosis, unresponsive (p1080-p1081).",
+            "Absent carotid or femoral pulse, no breathing, no heart sounds, dilated sluggish pupils, pallor or cyanosis, unresponsive (p1080-1081).",
             "Hospital care is BLS plus ACLS plus post-resuscitation life support, called CPCR (p1081).",
         ],
         "Diagnose arrest with your eyes and one hand: unresponsive, not breathing normally, no central pulse. Do not wait for an ECG.",
@@ -74,7 +74,7 @@ CHAPTERS = [
 7. **Electrolyte changes:** IV calcium, raised potassium in diabetic acidosis or renal failure.
 8. **Vagal reflex:** during intubation, surgical stimuli provoking bradycardia.
 9. **Terminal stages of disease:** diabetic coma, malignancy."""),
-            ("Diagnosis", """(`OMS Reference` [p1080-p1081])
+            ("Diagnosis", """(`OMS Reference` [p1080-1081])
 
 | Check | Finding |
 |---|---|
@@ -115,7 +115,7 @@ CHAPTERS = [
         "Basic Life Support: Airway Management and Foreign Body Obstruction",
         "10 min read",
         [
-            "BLS aims to keep lungs, brain and heart oxygenated by rescue breathing and compression before ACLS (OMS Reference, p1081).",
+            "BLS aims to keep lungs, brain and heart oxygenated by rescue breathing and compression before ACLS (OMS p1081).",
             "Triple maneuver: open the mouth and clear the airway, head tilt and chin lift, jaw thrust (p1081).",
             "Victim supine on a firm flat surface; rescuer at the side, a body width away, level with the shoulder (p1081).",
             "Unconscious patients obstruct from the tongue base and pharyngeal soft tissue (p1081).",
@@ -195,7 +195,7 @@ In unconsciousness muscle tone is lost and the **base of the tongue and pharynge
         "Basic Life Support: Breathing and Expired Air Resuscitation",
         "9 min read",
         [
-            "Look, listen and auscultate: ear at the mouth, chest movement, breath sounds (OMS Reference, p1082).",
+            "Look, listen and auscultate: ear at the mouth, chest movement, breath sounds (OMS p1082).",
             "Expired air methods: mouth to mouth, mouth to nose, mouth to airway (p1082).",
             "Two slow breaths of half to 2 seconds per puff give expansion and reduce gastric distension (p1082).",
             "Mouth to nose when the mouth cannot be opened or sealed (p1082).",
@@ -232,7 +232,7 @@ A quick, effective way to give oxygen from the rescuer's expired air.
 5. Let the victim exhale.
 
 **Mouth to airway:** triple maneuver, close the nostrils, seal around the mouth, two slow breaths as above."""),
-            ("Barrier Devices and Mouth to Mask", """(`OMS Reference` [p1082-p1083])
+            ("Barrier Devices and Mouth to Mask", """(`OMS Reference` [p1082-1083])
 
 - **Barrier devices:** masks and face shields. Most masks have a **one-way valve** so exhaled air does not reach the rescuer. They should have **low resistance** or the rescuer tires.
 - Cover mouth and nose with an airtight seal; same sequence and rate.
@@ -269,8 +269,8 @@ A quick, effective way to give oxygen from the rescuer's expired air.
         "Basic Life Support: Circulation Check and External Cardiac Compression",
         "11 min read",
         [
-            "The carotid is most easily felt between the trachea and large strap muscles (OMS Reference, p1083).",
-            "Compress the lower half of the sternum with the heel of one hand over the other, elbows locked, shoulders over hands (p1083-p1084).",
+            "The carotid is most easily felt between the trachea and large strap muscles (OMS p1083).",
+            "Compress the lower half of the sternum with the heel of one hand over the other, elbows locked, shoulders over hands (p1083-1084).",
             "Adult depth about 2 to 2.4 inches; release fully after each compression (p1084).",
             "The chapter prints two rates, 100-200 (p1083) and 80-100 (p1084) per minute; the current standard is 100-120.",
             "Optimal compression produces an adequate carotid pulse (p1084).",
@@ -298,7 +298,7 @@ A quick, effective way to give oxygen from the rescuer's expired air.
 | p1084 | 80-100 |
 
 **Answer: 100-120 per minute**, the current AHA figure (extra, not from the source)."""),
-            ("Hand Position and Posture", """(`OMS Reference` [p1083-p1084])
+            ("Hand Position and Posture", """(`OMS Reference` [p1083-1084])
 
 1. Victim supine on a firm surface.
 2. Locate the lower margin of the rib cage.
@@ -354,8 +354,8 @@ A quick, effective way to give oxygen from the rescuer's expired air.
         "Advanced Cardiac Life Support: Surveys and Drug Therapy",
         "13 min read",
         [
-            "ACLS adds ECG monitoring, arrhythmia recognition, defibrillation, IV access and drugs (OMS Reference, p1084).",
-            "Primary survey: airway, breathing, circulation, defibrillation; secondary: intubation, ventilation, circulatory support, differential diagnosis (p1084-p1085).",
+            "ACLS adds ECG monitoring, arrhythmia recognition, defibrillation, IV access and drugs (OMS p1084).",
+            "Primary survey: airway, breathing, circulation, defibrillation; secondary: intubation, ventilation, circulatory support, differential diagnosis (p1084-1085).",
             "Drugs are secondary to airway, ventilation, compression and defibrillation (p1085).",
             "Adrenaline is the drug of choice: 10 microgram/kg repeated every 5 minutes (p1085).",
             "Lignocaine 1 mg/kg then 0.5 mg/kg then infusion, maximum 3 mg/kg, for VT and ventricular premature contractions (p1085).",
@@ -371,7 +371,7 @@ A quick, effective way to give oxygen from the rescuer's expired air.
 
 - BLS helps restore circulation; **ACLS** evaluates and restores spontaneous circulatory function.
 - Adds adjunctive equipment available in hospital: **ECG monitoring** with arrhythmia recognition, **defibrillation**, **IV access** and drug therapy."""),
-            ("ACLS Surveys", """(`OMS Reference` [p1084-p1085])
+            ("ACLS Surveys", """(`OMS Reference` [p1084-1085])
 
 Continue the ABC of BLS and **defibrillate first**.
 
@@ -395,7 +395,7 @@ Continue the ABC of BLS and **defibrillate first**.
 - **Dose as printed:** adults 0.5 mg IV every 3-5 minutes up to a total of **0.4 mg per kg**; children 0.2 mg per kg, minimum 0.1 mg per kg to a maximum of 0.5 mg per kg.
 
 **Source error (extra, not from the source):** the standard adult total is **0.04 mg/kg (about 3 mg)**, and the standard paediatric dose is **0.02 mg/kg, minimum 0.1 mg, maximum 0.5 mg** per dose. Atropine is no longer used for asystole."""),
-            ("Lignocaine, Calcium and Sodium Bicarbonate", """(`OMS Reference` [p1085-p1086])
+            ("Lignocaine, Calcium and Sodium Bicarbonate", """(`OMS Reference` [p1085-1086])
 
 **Lignocaine (Xylocaine)**
 
@@ -441,7 +441,7 @@ Continue the ABC of BLS and **defibrillate first**.
         "Other CPR Drugs, Post-Arrest Complications and Outcome of Resuscitation",
         "8 min read",
         [
-            "Dopamine 5-10 and dobutamine 2-5 microgram/kg (OMS Reference, p1086).",
+            "Dopamine 5-10 and dobutamine 2-5 microgram/kg (OMS p1086).",
             "CPR complications: rib fractures, gastric laceration or rupture, splenic rupture, pneumothorax (p1086).",
             "Ischemic injury affects kidney, brain, liver and others (p1086).",
             "Arrest under 6 minutes with CPR under 15 minutes gives a satisfactory outcome (p1086).",

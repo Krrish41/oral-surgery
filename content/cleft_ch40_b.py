@@ -21,7 +21,7 @@ CHAPTERS = [
         "Presurgical Nasoalveolar Moulding (NAM)",
         "11 min read",
         [
-            "NAM protocol introduced by Grayson et al. in 1993 (OMS Reference, p809).",
+            "NAM protocol introduced by Grayson et al. in 1993 (OMS p809).",
             "It moulds nasal cartilages and alveolar segments and lengthens the columella (p809).",
             "First 2-3 months are ideal: maternal oestrogen keeps hyaluronic acid high and cartilage plastic (p809).",
             "Bilateral CLP: columella 0-2 mm at birth becomes 4-7 mm (normal 3.2 mm) (p809).",
@@ -61,7 +61,7 @@ CHAPTERS = [
 - Columella **0-2 mm** at birth increases to **4-7 mm** (normal at this age **3.2 mm**). **Overcorrection** offsets postsurgical relapse.
 - A **horizontal prolabial band** joining the two stents stabilises the columellar base and is the fulcrum: stents push the columella envelope up while labial tapes pull the prolabium down.
 - The elongated tissue allows the surgeon to create nasal projection and central lip length."""),
-            ("Technique", """(`OMS Reference` [p809-p810])
+            ("Technique", """(`OMS Reference` [p809-810])
 
 1. Immediately after birth take an impression of the defect in a custom acrylic tray with an **elastomeric** material.
 2. Make a conventional moulding plate in **clear resin**.
@@ -99,7 +99,7 @@ CHAPTERS = [
         "Alveolar Bone Grafting and Orthodontics in Cleft Lip and Palate",
         "13 min read",
         [
-            "75% of CLP patients have an anterior alveolar bone defect (OMS Reference, p810).",
+            "75% of CLP patients have an anterior alveolar bone defect (OMS p810).",
             "Primary grafting before 3 years restricts maxillary growth (p810).",
             "Secondary graft at 9-12 years, canine root one third to half formed (p810).",
             "Source: iliac crest corticocancellous or cancellous graft (p812, p821).",
@@ -129,7 +129,7 @@ CHAPTERS = [
 
 - Highly variable; currently **9 to 12 years**, when the permanent canine is at the height of eruption, high in the alveolus, with **one third to half** of its root formed `[p810]`.
 - Most centres favour grafting in the mixed dentition, **9 to 11 years** `[p821]`: sagittal and transverse growth of the anterior maxilla is complete by 8 years, the lateral incisor erupts at 7-8 years and the canine by 11-12 years."""),
-            ("Surgical Protocol", """(`OMS Reference` [p810-p812, p821])
+            ("Surgical Protocol", """(`OMS Reference` [p810-812, p821])
 
 **Before surgery**
 
@@ -142,7 +142,7 @@ CHAPTERS = [
 **Surgery:** corticocancellous graft from the **iliac crest**; attached gingiva is used as flaps over the gap filled with cancellous bone `[p821]`.
 
 **After surgery:** radiographic review at **15 days, 1 month and 3 months**; orthodontics resumes **6 weeks** later; alignment is started and expansion retained for **6-12 months**."""),
-            ("Closure of the Alveolar Gap in Infancy", """(`OMS Reference` [p819-p821])
+            ("Closure of the Alveolar Gap in Infancy", """(`OMS Reference` [p819-821])
 
 - The alveolar gap is usually closed by a single **nasal layer**; the buccal side is left raw to granulate.
 - **Skoog** used a mucoperiosteal flap over the raw surface and showed radiologically bony fusion and growth of the tooth in the segment.
@@ -168,7 +168,7 @@ CHAPTERS = [
             ("When is expansion completed?", "6 months before grafting (p810)."),
             ("When are teeth near the cleft extracted?", "At least 6 weeks before (p811)."),
             ("Why not derotate anterior teeth first?", "Fenestration and dehiscence (p811)."),
-            ("Antiseptic before surgery?", "Chlorhexidine gel 3 to 4 times a day for 2 days (p811-p812)."),
+            ("Antiseptic before surgery?", "Chlorhexidine gel 3 to 4 times a day for 2 days (p811-812)."),
             ("Radiographic review?", "15 days, 1 month, 3 months (p812)."),
             ("Orthodontics resumes after?", "6 weeks (p812)."),
             ("Retention of expansion?", "6 to 12 months (p812)."),
@@ -181,7 +181,7 @@ CHAPTERS = [
         "Unilateral Cleft Lip Repair: Millard's Rotation Advancement",
         "16 min read",
         [
-            "Millard's rule of 10: 10 weeks of age, 10 g of haemoglobin, 10 pounds of weight (OMS Reference, p812).",
+            "Millard's rule of 10: 10 weeks of age, 10 g of haemoglobin, 10 pounds of weight (OMS p812).",
             "Millard (1955): downward rotation of the medial segment and advancement of a lateral flap, preserving Cupid's bow and philtral dimple (p813).",
             "Flap C lengthens the columella on the cleft side (p814).",
             "Three-layer closure of skin, muscle and mucosa; rebuilding orbicularis oris is the critical step (p813).",
@@ -220,14 +220,14 @@ Parental counselling is very important."""),
 4. Infiltrate lip, ala and cheek with **1:100,000 saline-adrenaline** (printed "1 cc or 5-10 mg per kg body weight can safely be injected"; the dose sentence is unclear in the source, so confirm before quoting). Wait **5 minutes**.
 5. Magnifying loupes **1.5-2.5 times**.
 6. Skin incision with a **no. 15 blade**, completed through muscle and mucosa."""),
-            ("Principle and Markings", """(`OMS Reference` [p812-p814])
+            ("Principle and Markings", """(`OMS Reference` [p812-814])
 
 - Millard (1955): **advance a lateral flap** into the upper part of the lip with **downward rotation of the medial segment**; preserves **Cupid's bow and philtral dimple**, places the tension of closure under the alar base, reduces nasal flare and moulds the alveolus.
 - Points **2, 1, 3** mark Cupid's bow. Incision **3 to 4** allows downward rotation. The distance 3-4 should equal **3'-4'**. Incision **3'-4'** creates the advancement flap; **4'-5'** mobilises it into the rotation gap.
 - The difference in height of the two Cupid's bow peaks on the medial element is exactly the distance the higher peak must be lowered, and the width the interdigitating flap must measure.
 - As printed: "The difference in the vertical height of 2 and 3 = amount of release necessary from incision 3-5 + x = width of the point of flap 8-9 = 10, necessary to fill the rotation gap."
 - The incision may pass well beyond the midbase of the columella, and further to the normal side if needed."""),
-            ("Flap C, Backcut and Muscle", """(`OMS Reference` [p813-p814])
+            ("Flap C, Backcut and Muscle", """(`OMS Reference` [p813-814])
 
 - Rotation incision gives **flap C**, cut free from the lip base on the columella and freed from the membranous septum, to advance the columella, lengthen it and reduce the backcut defect.
 - A **backcut** gives adequate closure without an oblique scar or abnormal lengthening; a standard feature of all cleft lip repairs.
@@ -240,7 +240,7 @@ Parental counselling is very important."""),
 - Flap C into the short side of the columella adds length and contour; its lateral side still forms part of the nostril sill.
 - Free the nasal and lip attachments from the maxilla on the cleft side, radically in wide complete clefts.
 - Upper labial sulcus incision each side with wide undermining and medial mucosal advancement lets the elements meet without tension with a good sulcus."""),
-            ("Suturing Sequence", """(`OMS Reference` [p814-p815])
+            ("Suturing Sequence", """(`OMS Reference` [p814-815])
 
 1. Advance flap C into the columella and fix with **6/0 ethilon** skin sutures.
 2. Suture vermilion parings with **4/0 catgut or vicryl** to line the sulcus over the raw alveolus.
@@ -282,10 +282,10 @@ Parental counselling is very important."""),
         "Bilateral Cleft Lip Repair and Columellar Lengthening",
         "14 min read",
         [
-            "Assess completeness, size and position of prolabium and premaxilla, and other anomalies (OMS Reference, p815).",
+            "Assess completeness, size and position of prolabium and premaxilla, and other anomalies (OMS p815).",
             "Prolabium forms the whole vertical length of the middle of the lip; vermilion ridge comes from the lateral segments (p815).",
             "Repair both sides simultaneously; stage only for health or anaesthetic risk (p815).",
-            "In Millard's bilateral repair flap C never crosses the columellar midline, to keep its blood supply (p816-p817).",
+            "In Millard's bilateral repair flap C never crosses the columellar midline, to keep its blood supply (p816-817).",
             "Banked forked flaps lengthen the columella at 2-3 years (p817).",
         ],
         "However small the prolabium, keep its vermilion and put it in the centre of the lip.",
@@ -320,7 +320,7 @@ There is a lack of good tissue and the segments are widely displaced, so adequat
 14. Prevent collapse of the maxillary processes behind the premaxilla.
 15. Orthodontia.
 16. Bone grafting to stabilise the premaxilla."""),
-            ("One Stage Repair: Steps", """(`OMS Reference` [p815-p816])
+            ("One Stage Repair: Steps", """(`OMS Reference` [p815-816])
 
 Simultaneous lip and nose correction avoids a second anaesthetic and speeds rehabilitation; one side at a time to convert into a unilateral cleft is almost outdated.
 
@@ -332,7 +332,7 @@ Simultaneous lip and nose correction avoids a second anaesthetic and speeds reha
 6. **Bank** the forked flaps in a subalar incision.
 
 Join the alar bases tip to tip; muscle to muscle union in the midline corrects a large defect."""),
-            ("Technique and Markings", """(`OMS Reference` [p816-p817])
+            ("Technique and Markings", """(`OMS Reference` [p816-817])
 
 - Almost all unilateral methods can be used. A **straight line closure** is simplest and can be satisfactory. **Veau's** technique was popular with older surgeons; **Millard's** results are more pleasing.
 - In Millard's bilateral repair, **flap C never crosses the midline of the columella**, to preserve its blood supply.
@@ -365,7 +365,7 @@ The premaxilla is unattached to either maxilla: three components, two equal maxi
             ("When to stage?", "Poor general health or anaesthetic risk (p815)."),
             ("Simplest technique?", "Straight line closure (p816)."),
             ("Position of point B?", "3 mm lateral to point C on the vermilion ridge (p817)."),
-            ("Why flap C stays on its side?", "To preserve columellar blood supply (p816-p817)."),
+            ("Why flap C stays on its side?", "To preserve columellar blood supply (p816-817)."),
             ("Components in a complete bilateral cleft?", "Two maxillae and the premaxilla (p817)."),
             ("Interval if staged?", "3 to 4 months (p817)."),
             ("When are banked flaps used?", "At 2 to 3 years (p817)."),
@@ -378,7 +378,7 @@ The premaxilla is unattached to either maxilla: three components, two equal maxi
         "Cleft Palate Repair: Functions of the Palate, Techniques and Postoperative Care",
         "17 min read",
         [
-            "Palate serves sucking, swallowing and speech; the object of surgery is a long, mobile palate (OMS Reference, p817-p819).",
+            "Palate serves sucking, swallowing and speech; the object of surgery is a long, mobile palate (OMS p817-819).",
             "Swedish school: soft palate at 6-12 months, hard palate at 6-8 years; repair at 9-18 months gives hypoplastic maxilla in 25% (p819).",
             "Langenbeck's pushback was modified by Veau (1931); Wardill (1933-37) devised the four flap repair (p819).",
             "Mucoperiosteal flaps based on the greater palatine vessels; 1-2 cm pushback; three-layer closure (p820).",
@@ -391,7 +391,7 @@ The premaxilla is unattached to either maxilla: three components, two equal maxi
             ["Blood supply of the palatal flaps?", "Mouth gags used?", "Why fracture the hamulus?"],
         ),
         [
-            ("Basic Functions of the Palate", """(`OMS Reference` [p817-p818])
+            ("Basic Functions of the Palate", """(`OMS Reference` [p817-818])
 
 **Sucking:** intraoral negative pressure; lips grasp, soft palate rises, buccinators contract and the oral cavity is closed off from the nasopharynx.
 
@@ -415,7 +415,7 @@ In cleft palate the two cavities are not separated, so repair aims to improve su
 5. Velopharyngeal capability depends on pharyngeal architecture and the size and activity of the velum, not the cleft type.
 
 **Object:** a mechanism to close the pharyngeal isthmus in speech and swallowing, so the aim is a **long and mobile palate**."""),
-            ("Anterior Palate and Alveolus", """(`OMS Reference` [p819-p820])
+            ("Anterior Palate and Alveolus", """(`OMS Reference` [p819-820])
 
 - Anterior palate is usually closed with the lip in the first stage; a single layer is well accepted. A mucosal flap from the cleft side buccal mucosa (**Muir 1966**) can add a buccal layer.
 - The alveolar gap is closed by a single nasal layer, leaving the buccal side raw (**Skoog** covered it with a mucoperiosteal flap)."""),
@@ -438,7 +438,7 @@ In cleft palate the two cavities are not separated, so repair aims to improve su
 - Dissect a cleft uvula and suture the **musculus uvulae**.
 - Lateral donor areas are left to granulate.
 - In very wide clefts, **never sacrifice pushback** for complete closure; an anterior fistula is acceptable and can take an **obturator**."""),
-            ("Langenbeck Palatoplasty (Figure Legends)", """(`OMS Reference` [p819-p820])
+            ("Langenbeck Palatoplasty (Figure Legends)", """(`OMS Reference` [p819-820])
 
 1. Bilateral unipedicled mucoperiosteal flaps on the greater palatine arteries are elevated (legend wording; extra: classical Langenbeck flaps are usually described as bipedicled).
 2. The nasal mucosa is detached from the nasal side of the shelves; the nasal floor is repaired anteriorly by suturing **vomerine mucosa** to the nasal mucosa of the cleft side.
@@ -456,7 +456,7 @@ In cleft palate the two cavities are not separated, so repair aims to improve su
           [["Arm restraint", "2 weeks", "Elbows splinted in extension"], ["Diet", "Spoon feeds 5-7 days", "Strained liquids 10 days"], ["Special care", "Suture line cleaning", "Suction 24 hours, side nursing"]])],
         "palate with a unilateral cleft, lateral releasing incisions, mucoperiosteal flaps on the greater palatine vessels and three-layer midline closure.",
         [
-            ("Three functions of the palate?", "Sucking, swallowing, speech (OMS Reference [p817-p818])."),
+            ("Three functions of the palate?", "Sucking, swallowing, speech (OMS Reference [p817-818])."),
             ("Muscle that opens the eustachian tube?", "Tensor palatini (p818)."),
             ("Swedish school timing?", "Soft palate 6 to 12 months, hard palate 6 to 8 years (p819)."),
             ("Risk of early repair?", "Hypoplastic maxilla in 25% (p819)."),

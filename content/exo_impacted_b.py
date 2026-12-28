@@ -20,10 +20,10 @@ TOPICS = [
         "category": "Exodontia and Minor Oral Surgery",
         "reading_time": "20 min read",
         "key_points": [
-            "Intraoral X-rays need adequate mouth opening and no gagging; extraoral (OPG, lateral oblique, PA Water's, occlusal) for trismus, gagging, aberrant position, associated pathology, IAN or sinus relation; CBCT shows exact proximity of the IAN (OMS Reference, p322).",
+            "Intraoral X-rays need adequate mouth opening and no gagging; extraoral (OPG, lateral oblique, PA Water's, occlusal) for trismus, gagging, aberrant position, associated pathology, IAN or sinus relation; CBCT shows exact proximity of the IAN (OMS p322).",
             "Winter's lines: white (occlusal plane), amber (bone level), red (perpendicular from amber line to the point of elevator application); red line over 5 mm means difficult, each extra mm three times more difficult (p328).",
             "Difficulty index (Table 20.5): very difficult 7-10, moderately difficult 5-7, minimally difficult 3-4; example distoangular 4 + level B 2 + class II 2 = 8 (p328).",
-            "Pell and Gregory 1933, MacGregor WHARFE 1985, Pederson 1988, Parant 1974/1997 scales, Neelima Malik index 2016 (p328-p330).",
+            "Pell and Gregory 1933, MacGregor WHARFE 1985, Pederson 1988, Parant 1974/1997 scales, Neelima Malik index 2016 (p328-330).",
             "Range of difficult extractions in studies: 4.1 to 44.5% (p327).",
             "Larger follicular sac makes extraction easier; tight contact with the second molar needs sectioning (p326).",
             "Radiological signs of IAN injury risk: darkening, narrowing, deflection of the root; interruption of canal lines; narrowing or diversion of the canal (Table 20.4) (p324)."
@@ -69,7 +69,7 @@ TOPICS = [
             },
             {
                 "title": "3. Radiological Prediction of Injury to the Inferior Alveolar Nerve (Table 20.4)",
-                "content": """Depends on the relationship of the root to the canal (`OMS Reference` [p324], Figs 20.18 to 20.21).
+                "content": """Depends on the relationship of the root to the canal (OMS p324, Figs 20.18 to 20.21).
 
 | Related, but not involving the canal | Related to changes in the root | Related with changes in the canal |
 |---|---|---|
@@ -79,11 +79,11 @@ TOPICS = [
 | | **c.** Sudden narrowing of the root where the canal crosses indicates deep grooving or perforation of the root or involvement of the root with the canal | **Diverted canal:** the canal changes direction because of an upward displacement of the canal passing through the root |
 | | **d.** The root may be seen deflected buccally, lingually or mesially/distally when it reaches the canal | |
 
-**CBCT relation of root apex to IAN (Figs 20.20A to E, 20.21A to E):** (A) root apex and canal separated; (B) root in contact with the canal; (C) lingual aspect of the root grooved by the canal; (D) root apex grooved by the canal; (E) root tunnel through the canal. Proximity of roots to the neurovascular bundle increases the possibility of nerve damage; temporary altered lower-lip sensation (paresthesia/anesthesia) can last days to months; a dental scan or CBCT shows the exact location of the nerve (`[p326-p327]`)."""
+**CBCT relation of root apex to IAN (Figs 20.20A to E, 20.21A to E):** (A) root apex and canal separated; (B) root in contact with the canal; (C) lingual aspect of the root grooved by the canal; (D) root apex grooved by the canal; (E) root tunnel through the canal. Proximity of roots to the neurovascular bundle increases the possibility of nerve damage; temporary altered lower-lip sensation (paresthesia/anesthesia) can last days to months; a dental scan or CBCT shows the exact location of the nerve (`[p326-327]`)."""
             },
             {
                 "title": "4. Factors Increasing the Difficulty of Removal",
-                "content": """(`OMS Reference` [p322, p326-p327])
+                "content": """(`OMS Reference` [p322, p326-327])
 | Factor | Effect |
 |---|---|
 | Angulation | See classifications (distoangular most difficult) |
@@ -115,11 +115,11 @@ TOPICS = [
 6. To provide evidence-based information about the degree of difficulty to the patient (equally important for the operator).
 7. To explain the possible complications with the expected difficulty and obtain informed consent.
 
-It is of prime importance for an optimal plan with minimum or no complications; a compilation of **both clinical and radiological information** is a must for a tentative estimate of difficulty and time required (`[p327-p328]`)."""
+It is of prime importance for an optimal plan with minimum or no complications; a compilation of **both clinical and radiological information** is a must for a tentative estimate of difficulty and time required (`[p327-328]`)."""
             },
             {
                 "title": "6. Winter's Lines and the Classic Difficulty Indices (Tables 20.5 to 20.9)",
-                "content": """### Winter's lines (`OMS Reference` [p328], Fig 20.24)
+                "content": """### Winter's lines (OMS p328, Fig 20.24)
 **George Winter (1926)** described three imaginary lines on a standard intraoral periapical X-ray (paralleling technique or positioning devices to avoid distortion, as recommended by **Howe in 1971**). **Howe (1971)** popularized them to determine the difficulty index and introduced them in teaching to determine the position and depth of impaction; they can also be traced on lateral extraoral X-ray or OPG.
 
 | Line | Description |
@@ -181,11 +181,11 @@ Takes into account the technique required for extraction and the difficulty met 
             },
             {
                 "title": "7. New Index Proposed by Neelima Malik (2016), Table 20.10",
-                "content": """(`OMS Reference` [p330, p339-p342])
+                "content": """(`OMS Reference` [p330, p339-342])
 
 Predicting difficulty with traditional scales is useful to a certain extent but not universally applicable; the proposed index uses many **clinical and radiologic variables** and the **surgeon factors,** and is described as a valuable teaching tool so that emphasis moves away from dental variables alone.
 
-### Radiographic variables (periapical X-ray or OPG), scores (`[p339-p341]`)
+### Radiographic variables (periapical X-ray or OPG), scores (`[p339-341]`)
 | Variable | Scores |
 |---|---|
 | **1A. Angulation (Pederson's modified)** | Vertical 1; mesioangular 2; horizontal 3; distoangular 4 |
@@ -207,7 +207,7 @@ Predicting difficulty with traditional scales is useful to a certain extent but 
 | **6. Root proximity to IAN canal** | No contact (more than 2 mm) 0; approximation (under 2 mm, no direct contact) 1; contact/impinging/overlap/touching 2; nerve passing between the roots 3 |
 | **7. Bone density** | Normal 1; thick sclerotic 2 to 3 |
 
-### Clinical assessment: patient variables (`[p341-p342]`)
+### Clinical assessment: patient variables (`[p341-342]`)
 | Variable | Scores |
 |---|---|
 | **Age** | 16-24 years 1; 25-35 years 3; above 35 years 3 |
@@ -268,7 +268,7 @@ Type of anesthesia; surgeon (senior/junior/trainee); surgeon's skill, experience
                     ["Pederson", "1988", "Spatial relationship, depth, ramus space", "Inadequate clinically (Edwards 1998, Yuasa 2002, Akadiri 2009)"],
                     ["Parant (modified)", "1974 / 1997", "Technique: forceps, osteotomy, coronal section, root section", "Intraoperative difficulty"],
                     ["Malik index", "2016", "Radiographic, patient and surgical variables", "Teaching tool"],
-                    ["Source", "OMS Reference [p328-p330]", "", ""]
+                    ["Source", "OMS p328-330", "", ""]
                 ]
             },
             {
@@ -278,7 +278,7 @@ Type of anesthesia; surgeon (senior/junior/trainee); surgeon's skill, experience
                     ["Not involving the canal", "Root close to canal but intervening bone; no disturbance when outlines traced"],
                     ["Changes in the root", "Darkening, dark and bifid root, narrowing, deflection"],
                     ["Changes in the canal", "Interruption of tram lines, converging (hour-glass) canal, diverted canal"],
-                    ["Source", "OMS Reference [p324]"]
+                    ["Source", "OMS p324"]
                 ]
             }
         ],
@@ -288,14 +288,14 @@ Type of anesthesia; surgeon (senior/junior/trainee); surgeon's skill, experience
             "Which extraoral films are used? (Answer: Mandibular: OPG, lateral oblique, mandible views; maxillary: OPG, PA Water's, occlusal; for trismus, gagging, aberrant position, pathology, IAN and sinus relations. [p322])",
             "Why is CBCT superior? (Answer: Shows tooth and root shape, crown/root relationship, inclination and the exact proximity of IAN and canal to the roots. [p322])",
             "What radiological signs predict IAN injury? (Answer: Darkening, narrowing, bifid or deflected root; interruption of tram lines; hour-glass converging canal; diverted canal. [p324])",
-            "List the factors that increase difficulty. (Answer: Angulation, depth, space, bulbous crown, long, curved, divergent, thin or hypercementosed roots, root development under one-third, sclerosed bone, narrow follicle, contact with second molar, IAN proximity, covering tissue, restricted access, large tongue, gag reflex. [p322, p326-p327])",
+            "List the factors that increase difficulty. (Answer: Angulation, depth, space, bulbous crown, long, curved, divergent, thin or hypercementosed roots, root development under one-third, sclerosed bone, narrow follicle, contact with second molar, IAN proximity, covering tissue, restricted access, large tongue, gag reflex. [p322, p326-327])",
             "What is the value of preoperative assessment? (Answer: Treatment plan, referral, choice of anesthesia, day care versus hospitalization, time estimate, evidence-based information and consent. [p327])",
             "Describe Winter's lines. (Answer: White: occlusal plane; amber: bone level; red: perpendicular from amber to the elevator application point; red over 5 mm is difficult, each extra mm three times harder. [p328])",
             "Give the difficulty index grades. (Answer: 7-10 very difficult; 5-7 moderately difficult; 3-4 minimally difficult. [p328])",
             "Calculate the example score. (Answer: Distoangular 4 + Level B 2 + Class II 2 = 8, very difficult. [p328])",
             "State the Pell and Gregory difficulty scoring. (Answer: Angulation mesioangular 1, vertical 2, horizontal/transverse 3, distoangular 4; depth A 1, B 2, C 3; ramus Class I 1, II 2, III 3. [p329])",
             "State the WHARFE categories. (Answer: Winter's classification, height of mandible, angulation, root shape, follicles, exit path (MacGregor 1985). [p329])",
-            "State the Pederson scale and its criticism. (Answer: Spatial relationship, depth, ramus space; found inadequate by Edwards, Yuasa and Akadiri. [p328-p329])",
+            "State the Pederson scale and its criticism. (Answer: Spatial relationship, depth, ramus space; found inadequate by Edwards, Yuasa and Akadiri. [p328-329])",
             "What is the modified Parant scale? (Answer: Level I forceps only; II osteotomy; III osteotomy and coronal section; IV complex including root section. [p329])",
             "What is the Neelima Malik index? (Answer: A 2016 index combining radiographic, clinical patient and surgeon variables to predict difficulty; a teaching tool. [p330])"
         ]
@@ -308,13 +308,13 @@ Type of anesthesia; surgeon (senior/junior/trainee); surgeon's skill, experience
         "category": "Exodontia and Minor Oral Surgery",
         "reading_time": "20 min read",
         "key_points": [
-            "Tomes (1849) first described surgical access: asepsis, anesthesia, flap, bone removal, sectioning, elevation, extraction, debridement, bleeding control, closure, medication, follow-up (OMS Reference, p330).",
+            "Tomes (1849) first described surgical access: asepsis, anesthesia, flap, bone removal, sectioning, elevation, extraction, debridement, bleeding control, closure, medication, follow-up (OMS p330).",
             "Painting: povidone-iodine 5% skin, 1% oral mucosa; chlorhexidine 7.5% skin, 0.2% oral rinse (p330).",
-            "Flap incision with a no. 15 blade; distal releasing incision must not go on the lingual aspect (lingual nerve above the crest in about 17%; normally 2 mm below the crest and 0.5 mm lingual) (p330-p331).",
-            "Bur technique: no. 7/8 round or no. 702/703 fissure carbide bur, 12,000 to 20,000 rpm, with copious saline; Moore Gillbe collar technique makes a buccal gutter (p332-p333).",
+            "Flap incision with a no. 15 blade; distal releasing incision must not go on the lingual aspect (lingual nerve above the crest in about 17%; normally 2 mm below the crest and 0.5 mm lingual) (p330-331).",
+            "Bur technique: no. 7/8 round or no. 702/703 fissure carbide bur, 12,000 to 20,000 rpm, with copious saline; Moore Gillbe collar technique makes a buccal gutter (p332-333).",
             "Lingual split bone technique: Sir William Kelsey Fry 1933, popularized by T Ward (p334).",
             "Sectioning: bur one-half to three-fourths then elevator; top segment bigger than the bottom; fissure bur 1.5 mm diameter, at least 7 mm head length (p335).",
-            "Closure: 3-0 black silk, interrupted, 7 days; 21 or 22 mm half circle or 1.25 mm 5/8 circle cutting needle; distal-to-second-molar suture first, water tight (p336-p337)."
+            "Closure: 3-0 black silk, interrupted, 7 days; 21 or 22 mm half circle or 1.25 mm 5/8 circle cutting needle; distal-to-second-molar suture first, water tight (p336-337)."
         ],
         "clinical_pearl": "Planned sectioning conserves bone, protects neighbouring teeth, avoids jaw fracture, shortens surgery and reduces edema; always section so that the segment at the top is bigger than at the bottom, or the lower segment obstructs elevation.",
         "sections": [
@@ -377,13 +377,13 @@ Good infiltration is a must for **hemostasis and to define the tissue planes:** 
                 "content": """### General (`OMS Reference` [p330])
 The flap must be designed for adequate access, visualization, placement of the retractor and drilling equipment, and removal of obstruction to the path of removal. The incision has an **anterior limb and a posterior limb** with or without an **intermediate limb,** made with a **no. 15 blade** (Figs 20.25A to D).
 
-### Mandibular molars (`OMS Reference` [p330-p332])
+### Mandibular molars (`OMS Reference` [p330-332])
 - **Anterior releasing incision** begins from the vestibule upward toward midway of the CEJ of the second molar at an angle; if the third molar is deep and more bone removal is needed, place it **anterior to the second molar.** It continues in the gingival sulcus (over the alveolar crest if fully embedded) to the distal aspect of the third molar.
 - **Distal releasing incision** starts from the distal-most point of the third molar **across the external oblique ridge into the buccal mucosa.** **Not on the lingual aspect of the ridge:** the **lingual nerve** may lie at or above the crest in about **17%** of the population, immediately beneath the periosteum; its normal position is **2 mm inferior to the crest and 0.5 mm lingual to the lingual cortex** in the third molar region (Figs 20.26A and B). Protect it by careful elevation of the lingual flap with a sharp periosteal elevator and a suitable retractor.
 - Flap length and number of teeth depend on the exposure and the clinician's experience. **Do not extend the incision too far upward distally,** to avoid: brisk bleeding from buccal vessels and anastomosing branches of lingual and facial arteries; postoperative **trismus** from cutting temporalis fibers; **herniation of the buccal pad of fat** into the field.
 - **Elevation:** the sharp point of the periosteal elevator begins at the incision behind the second molar, goes forward around the second molar and down the releasing incision; the flatter end elevates the periosteum posteriorly to the ascending ramus. A **Minnesota retractor** is placed just lateral to the external oblique ridge, stabilized against the lateral mandible, held by a few fingers at its distal end so it does not block the operator's view.
 
-### Maxillary molars (`OMS Reference` [p332], Figs 20.27A to C)
+### Maxillary molars (OMS p332, Figs 20.27A to C)
 Anterior releasing incision starts anterior to the second molar from the vestibule to the mesial interdental papilla of the second molar; follows the gingival sulcus of the second molar and continues over the tuberosity from the distal-most point of the second molar.
 
 ### Maxillary canines (`OMS Reference` [p332])
@@ -400,19 +400,19 @@ Expose/uncover the crown by removing the overlying bone, and remove bone obstruc
 
 Two ways (Figs 20.28A to C): **high-speed, high-torque handpiece and bur** (micromotor **12,000 to 20,000 rpm** preferred for dentoalveolar surgery) and **chisel and mallet.**
 
-### Bur technique (`OMS Reference` [p332-p333])
+### Bur technique (`OMS Reference` [p332-333])
 - **no. 7/8 round bur** or a straight **no. 702 or 703 carbide fissure bur** for bone removal or sectioning, always with **copious saline irrigation** to avoid thermal trauma to bone.
 - **First step:** sweeping motion around the occlusal, buccal and distal aspects of the mandibular third molar crown to expose it and its orientation.
 - **Second step: Moore Gillbe collar technique:** expose the buccal surface of the tooth to the cervical level of the crown contour and create a **buccal trough/gutter/collar in the cancellous bone,** adequate to remove any bony obstruction, especially around the **distal** aspect of the crown. Expose the **distolingual** portion **without cutting through the lingual plate,** to protect the lingual nerve.
 - **For canine removal:** the gutter is created around the crown free from contact with neighboring/overlying teeth, removing bone to the CEJ and exposing the crown beyond its greatest width.
 - **Precautions:** protect soft tissues with a Minnesota or Langenbeck retractor or periosteal elevator; continuous irrigation with **1% povidone-iodine or normal saline** to reduce thermal necrosis.
 
-### Chisel and mallet technique (`OMS Reference` [p333-p334])
+### Chisel and mallet technique (`OMS Reference` [p333-334])
 Historical importance; very rarely used; **less bone necrosis than the bur technique;** can cause inadvertent bone fracture; **support the jaw bone.**
 1. **Vertical stop cut:** a 3 mm or 5 mm chisel placed vertically at the distal aspect of the second molar, **bevel facing posteriorly (5-6 mm height),** to prevent force transmission anterior to the direction of bone removal.
 2. **Oblique cut:** at the base of the stop cut, chisel at **45 degrees, bevel facing upward/occlusally,** to the distal-most point of the third molar, removing a triangular piece of buccal plate distal to the second molar; additional triangular bone at the junction of the vertical and oblique cuts for entry of the elevator tip; finally remove distal bone so there is no obstruction at the distobuccal aspect.
 
-### Lingual split bone technique (`OMS Reference` [p334], Figs 20.29A to I)
+### Lingual split bone technique (OMS p334, Figs 20.29A to I)
 Described by **Sir William Kelsey Fry in 1933,** popularized by **T Ward;** quick and clean; **saucerization of the socket reduces residual blood clot;** used for mandibular third molars, especially lingually placed; support the mandible at the inferior border.
 1. Vertical stop cut with the chisel bevel facing posteriorly, distal to the second molar.
 2. With the bevel downward, a horizontal cut backward from the lower end of the stop cut.
@@ -425,7 +425,7 @@ Described by **Sir William Kelsey Fry in 1933,** popularized by **T Ward;** quic
             },
             {
                 "title": "5. Tooth/Root Sectioning (Odontectomy)",
-                "content": """### Advantages (`OMS Reference` [p335], Figs 20.30, 20.31A to C)
+                "content": """### Advantages (OMS p335, Figs 20.30, 20.31A to C)
 Reduces the amount of bone removal (conserves bone); reduces risk of damage to neighboring teeth/inadvertent luxation; avoids inadvertent jaw fracture; reduces total surgery time; reduces postoperative edema; planned sectioning lets parts be removed separately and atraumatically by creating space.
 
 ### Technique points
@@ -439,7 +439,7 @@ Reduces the amount of bone removal (conserves bone); reduces risk of damage to n
 ### Indications for odontectomy (`OMS Reference` [p335])
 Deep impacted tooth with much bone coverage; large bulbous crown locked under the second molar; unfavorable root anatomy (divergent, dilacerated, hooked, curved, extra roots, hypercementosis); roots close to the IAN; extensively carious tooth; bulbous roots with mesiodistal diameter more than the tooth diameter at the cervical line; narrow periodontal ligament space (difficult elevator placement).
 
-### Sectioning by angulation (`OMS Reference` [p335-p336], Figs 20.32A to D)
+### Sectioning by angulation (OMS p335-336, Figs 20.32A to D)
 | Impaction | Method |
 |---|---|
 | **Horizontal** | Same as distoangular |
@@ -463,7 +463,7 @@ Deep impacted tooth with much bone coverage; large bulbous crown locked under th
 - Round off the socket margins with a large vulcanite round bur or bone file; irrigate again and inspect again.
 - **Control bleeding before suturing.**
 
-### Closure with proper approximation (`OMS Reference` [p336-p337])
+### Closure with proper approximation (`OMS Reference` [p336-337])
 - **3-0 black silk,** interrupted sutures, maintained for **7 days;** **21 mm or 22 mm half circle or 1.25 mm 5/8 circle cutting needle** (Figs 20.33A to G show the complete removal of a lower impacted third molar).
 - For molars, place the suture **distal to the second molar first** and make it **water tight to prevent pocket formation;** use as few sutures as possible.
 - For palatally impacted canines, suture the **incisive papilla** carefully to reduce postoperative bleeding."""
@@ -471,13 +471,13 @@ Deep impacted tooth with much bone coverage; large bulbous crown locked under th
             {
                 "title": "High-Yield Viva Pearls: Examiner Q&A",
                 "content": """* **Who first described surgical access for impacted tooth removal?** John Tomes, 1849 `[p330]`.
-* **Why not take the distal releasing incision on the lingual side?** The lingual nerve may be at or above the crest (about 17%) `[p330-p331]`.
+* **Why not take the distal releasing incision on the lingual side?** The lingual nerve may be at or above the crest (about 17%) `[p330-331]`.
 * **What are the dangers of an excessively high distal incision?** Brisk buccal vessel bleeding, trismus from temporalis, buccal fat pad herniation `[p331]`.
 * **Which burs and speed?** No. 7/8 round or no. 702/703 fissure bur; 12,000 to 20,000 rpm with copious saline `[p332]`.
 * **What is the Moore Gillbe collar technique?** A buccal gutter in cancellous bone to the cervical level, distal aspect cleared, distolingual exposed without cutting the lingual plate `[p333]`.
 * **Lingual split technique by whom?** Sir William Kelsey Fry 1933, popularized by Ward `[p334]`.
 * **Which impaction is most difficult?** Distoangular `[p336]`.
-* **Closure details?** 3-0 black silk interrupted, 7 days; suture distal to the second molar first, water tight `[p336-p337]`."""
+* **Closure details?** 3-0 black silk interrupted, 7 days; suture distal to the second molar first, water tight `[p336-337]`."""
             },
             {
                 "title": "Rapid-Fire One-Liners (Viva Drill)",
@@ -511,7 +511,7 @@ Deep impacted tooth with much bone coverage; large bulbous crown locked under th
                     ["Bone necrosis", "Thermal trauma unless irrigated", "Less than bur"],
                     ["Risk", "Heat, soft-tissue injury", "Can cause inadvertent bone fracture; jaw must be supported"],
                     ["Technique", "No. 7/8 round or 702/703 fissure bur; Moore Gillbe collar", "Vertical stop cut then oblique cut at 45 degrees; lingual split"],
-                    ["Source", "OMS Reference [p332-p333]", "OMS Reference [p333-p334]"]
+                    ["Source", "OMS p332-333", "OMS p333-334"]
                 ]
             },
             {
@@ -522,7 +522,7 @@ Deep impacted tooth with much bone coverage; large bulbous crown locked under th
                     ["Mesioangular", "Distal half of crown sectioned from the buccal groove to CEJ, into the furcation; purchase point at the mesiobuccal line angle", "Straight, then Cryer or crane pick"],
                     ["Vertical", "As mesioangular", "Straight, Cryer"],
                     ["Distoangular", "Most difficult; large distal bone removal; crown sectioned from the roots above the cervical line; divergent roots divided", "Straight elevator for convergent roots"],
-                    ["Source", "OMS Reference [p335-p336]", "OMS Reference [p336]"]
+                    ["Source", "OMS p335-336", "OMS p336"]
                 ]
             }
         ],
@@ -532,16 +532,16 @@ Deep impacted tooth with much bone coverage; large bulbous crown locked under th
             "How is the site isolated? (Answer: Scrub and paint: povidone-iodine 5% skin/1% mucosa, chlorhexidine 7.5% skin/0.2% oral rinse; saline or spirit cleaning; sterile drapes over the upper face. [p330])",
             "What anesthesia is used for lower molars and maxillary canines? (Answer: Pterygomandibular block for lower molars/canines; infraorbital block, incisive canal infiltration and bilateral palatine blocks for maxillary canines; PSA and palatine for maxillary molars. [p330])",
             "Describe the flap for a mandibular third molar. (Answer: Anterior releasing incision from the vestibule toward midway of the second molar CEJ, sulcular incision to the distal of the third molar, distal releasing incision across the external oblique ridge into the buccal mucosa; no 15 blade. [p330])",
-            "Why avoid a lingual distal incision? (Answer: The lingual nerve lies at or above the crest in about 17% (normally 2 mm below and 0.5 mm lingual to the cortex). [p330-p331])",
+            "Why avoid a lingual distal incision? (Answer: The lingual nerve lies at or above the crest in about 17% (normally 2 mm below and 0.5 mm lingual to the cortex). [p330-331])",
             "What are the dangers of extending the incision too far upward? (Answer: Buccal vessel bleeding, postoperative trismus from temporalis fibers, buccal fat herniation. [p331])",
             "Describe flap reflection and retractor placement. (Answer: Sharp end of the periosteal elevator behind the second molar forward and down the release, flat end posteriorly to the ramus; Minnesota retractor lateral to the external oblique ridge held at its distal end. [p332])",
             "Describe flaps for maxillary and mandibular canines. (Answer: Maxillary buccal: releasing, trapezoidal or semilunar; palatal: sulcular from first molar with an oblique release away from the palatine foramen; mandibular buccal: crevicular from midline to first molar protecting the mental nerve; lingual: envelope flap. [p332])",
-            "How is bone removed with a bur? (Answer: No 7/8 round or 702/703 fissure bur at 12,000-20,000 rpm with copious saline; sweeping exposure then Moore Gillbe collar buccal gutter; protect soft tissue and the lingual plate. [p332-p333])",
-            "Describe the chisel and mallet technique. (Answer: Vertical stop cut 3 or 5 mm chisel, bevel posterior, 5-6 mm; oblique cut at 45 degrees; remove triangular buccal plate and distal bone. [p333-p334])",
+            "How is bone removed with a bur? (Answer: No 7/8 round or 702/703 fissure bur at 12,000-20,000 rpm with copious saline; sweeping exposure then Moore Gillbe collar buccal gutter; protect soft tissue and the lingual plate. [p332-333])",
+            "Describe the chisel and mallet technique. (Answer: Vertical stop cut 3 or 5 mm chisel, bevel posterior, 5-6 mm; oblique cut at 45 degrees; remove triangular buccal plate and distal bone. [p333-334])",
             "Describe the lingual split bone technique. (Answer: Stop cut, horizontal cut, remove buccal plate, fracture the distolingual bone inward at 45 degrees, excise the wedge, elevate, remove the lingual plate, smooth, irrigate, suture; Fry 1933. [p334])",
             "State the advantages and indications of sectioning. (Answer: Conserves bone, protects adjacent teeth, avoids fracture, shortens surgery, reduces edema; deep impaction, bulbous crown locked under second molar, unfavorable roots, IAN proximity, caries, narrow ligament space. [p335])",
-            "How is each type of impaction sectioned? (Answer: Horizontal as distoangular; mesioangular distal half of crown with purchase point and Cryer/crane pick; vertical like mesioangular; distoangular crown removed above the cervical line, divergent roots divided. [p335-p336])",
-            "How are debridement and closure done? (Answer: Irrigate, curette follicle, remove fragments, smooth bone with file, control bleeding; 3-0 black silk interrupted for 7 days, distal suture first and watertight, incisive papilla sutured for palatal canines. [p336-p337])"
+            "How is each type of impaction sectioned? (Answer: Horizontal as distoangular; mesioangular distal half of crown with purchase point and Cryer/crane pick; vertical like mesioangular; distoangular crown removed above the cervical line, divergent roots divided. [p335-336])",
+            "How are debridement and closure done? (Answer: Irrigate, curette follicle, remove fragments, smooth bone with file, control bleeding; 3-0 black silk interrupted for 7 days, distal suture first and watertight, incisive papilla sutured for palatal canines. [p336-337])"
         ]
     },
     # ------------------------------------------------------------------ TOPIC 7
@@ -552,7 +552,7 @@ Deep impacted tooth with much bone coverage; large bulbous crown locked under th
         "category": "Exodontia and Minor Oral Surgery",
         "reading_time": "10 min read",
         "key_points": [
-            "Germectomy (lateral trephination, Bowdler Henry): removal of an unerupted wisdom tooth with less than one-third root formation at 9-16 years (OMS Reference, p337).",
+            "Germectomy (lateral trephination, Bowdler Henry): removal of an unerupted wisdom tooth with less than one-third root formation at 9-16 years (OMS p337).",
             "Coronectomy (intentional partial odontectomy): crown removed at 45 degrees below the CEJ, roots reduced 2-4 mm below the cortical crest, for lower third molars close to the IAN, healthy patients 40 years and above (p338).",
             "First proposed by Ecuyer and Debien in 1984; renewed interest since 2005 (p338).",
             "Root migration 14-81% in some studies; 3% migrate away from the IAN in the first 24 months; Pogrel and Renton: roots may erupt away in 2-5 years (p338, p342).",
@@ -582,7 +582,7 @@ Deep impacted tooth with much bone coverage; large bulbous crown locked under th
             },
             {
                 "title": "2. Early Removal or Germectomy: Lateral Trephination Technique",
-                "content": """(`OMS Reference` [p337-p338], Figs 20.34A to C)
+                "content": """(OMS p337-338, Figs 20.34A to C)
 - Described by **Bowdler Henry.**
 - **Removal of the unerupted wisdom tooth with less than one-third root formation (9-16 years of age).**
 - Advocated when interference with the proper development or eruption of the second molar is predicted.
@@ -591,7 +591,7 @@ Deep impacted tooth with much bone coverage; large bulbous crown locked under th
             },
             {
                 "title": "3. Coronectomy (Intentional Partial Odontectomy)",
-                "content": """(`OMS Reference` [p338], Figs 20.35A to C)
+                "content": """(OMS p338, Figs 20.35A to C)
 
 > **Coronectomy (intentional partial odontectomy):** "It involves removal of a crown of mandibular healthy impacted third molar from the roots, in healthy patients (40 years and above). It is also termed as intentional partial odontectomy." (`OMS Reference` [p338])
 
@@ -625,9 +625,9 @@ It is the alternative surgical option for impacted mandibular third molars in **
 - Pocket formation.
 - Sinus tract formation, oroantral fistula, oronasal fistula.
 
-Management of these complications is in the Appendix 1 material given in the exodontia topic on complications (Ch 18, Appendix 1, `OMS Reference` [p1111-p1126]).
+Management of these complications is in the Appendix 1 material given in the exodontia topic on complications (Ch 18, Appendix 1, OMS p1111-1126).
 
-### Points to remember (chapter summary, `OMS Reference` [p342])
+### Points to remember (chapter summary, OMS p342)
 Definition of impacted tooth; various theories of impaction; indications for extraction of impacted tooth; classifications of impacted teeth; factors responsible for increasing surgical difficulty; surgical procedure for removal of impacted tooth; complications."""
             },
             {
@@ -668,7 +668,7 @@ Definition of impacted tooth; various theories of impaction; indications for ext
                     ["Tooth stage", "Under one-third root formation, 9-16 years", "Healthy impacted third molar, patients 40 and above"],
                     ["Procedure", "S-shaped incision, round bur trephines the crypt", "Crown cut at 45 degrees below CEJ; roots reduced 2-4 mm below the crest, left in situ"],
                     ["Key point", "Lower complication rate, quick recovery", "Special consent: infection risk, root walkout, migration"],
-                    ["Source", "OMS Reference [p337-p338]", "OMS Reference [p338, p342]"]
+                    ["Source", "OMS p337-338", "OMS p338, p342"]
                 ]
             }
         ],

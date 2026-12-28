@@ -12,9 +12,9 @@ CHAPTERS_A = [
         "Infection, Cross Infection and the Chain of Infection",
         "9 min read",
         [
-            "Infection is the deposition of organisms in the tissues and their growth resulting in a host reaction (OMS Reference, p142).",
+            "Infection is the deposition of organisms in the tissues and their growth resulting in a host reaction (OMS p142).",
             "Cross infection is transmission of infectious agents among patients and staff within a clinical environment (p142).",
-            "Six pathways of cross infection link patient, practitioner, clinic, family and community (p142-p143).",
+            "Six pathways of cross infection link patient, practitioner, clinic, family and community (p142-143).",
             "Chain of infection: pathogen, exposure portal and susceptible host must all be present (p143).",
             "The likely source is a prodromal or carrier patient who looks healthy (p143).",
         ],
@@ -52,7 +52,7 @@ CHAPTERS_A = [
 > "Cross infection is defined as the transmission of infectious agents among patients and staffs, within a clinical environment."
 
 **Sources in dentistry:** patients with infectious disease, patients in the prodromal stage, healthy carriers."""),
-            ("Pathways, Carriers and Sources", """(`OMS Reference` [p142-p143])
+            ("Pathways, Carriers and Sources", """(`OMS Reference` [p142-143])
 
 **Six pathways**
 
@@ -132,11 +132,11 @@ CHAPTERS_A = [
         "Infections of Concern: Bacteria, Herpes Group and Other Viruses",
         "12 min read",
         [
-            "M. tuberculosis is highly resistant to heat and disinfectants because of its thick lipid coat (OMS Reference, p144).",
+            "M. tuberculosis is highly resistant to heat and disinfectants because of its thick lipid coat (OMS p144).",
             "Legionella multiplies in dental unit water lines; flush before and after use (p144).",
             "90% of orolabial herpes is HSV-1 and 10% HSV-2; herpetic whitlow is the dental worker's risk (p144).",
             "Rubella and CMV are the hazards for nonimmune staff of child bearing age (p145).",
-            "Gloves and masks protect against most of these agents (p144-p145).",
+            "Gloves and masks protect against most of these agents (p144-145).",
         ],
         "A painful vesicular finger in a dentist is herpetic whitlow until proven otherwise.",
         (
@@ -145,7 +145,7 @@ CHAPTERS_A = [
             ["Drug for early herpetic lesions?", "Which virus causes glandular fever?", "Disease caused by HHV-6?"],
         ),
         [
-            ("Tuberculosis, Syphilis, Gonorrhea", """(`OMS Reference` [p143-p144])
+            ("Tuberculosis, Syphilis, Gonorrhea", """(`OMS Reference` [p143-144])
 
 | Disease | Organism | Dental relevance and protection |
 |---|---|---|
@@ -169,7 +169,7 @@ CHAPTERS_A = [
 - Immunocompromised patients (HIV, immunosuppression, cancer therapy) have more frequent, longer episodes and are a common source.
 - Spread by direct contact of abraded skin or intact mucosa with lesions or secretions.
 - **Acyclovir** at premonitory signs lessens symptoms, shedding and possibly recurrences. Gloves protect adequately."""),
-            ("VZV, CMV, EBV, HHV-6", """(`OMS Reference` [p144-p145])
+            ("VZV, CMV, EBV, HHV-6", """(`OMS Reference` [p144-145])
 
 | Virus | Disease | Spread and protection |
 |---|---|---|
@@ -210,7 +210,7 @@ CHAPTERS_A = [
         "Hepatitis B and Hepatitis C",
         "8 min read",
         [
-            "HBV is a DNA virus with an incubation period of 45 to 180 days, mean 75 days (OMS Reference, p145).",
+            "HBV is a DNA virus with an incubation period of 45 to 180 days, mean 75 days (OMS p145).",
             "HBsAg is the main indicator of active infection; HBeAg correlates with high infectivity (p145).",
             "All members of the dental team should be vaccinated against HBV (p145).",
             "HCV is an RNA virus, the major cause of non-A, non-B hepatitis (p145).",
@@ -240,7 +240,7 @@ CHAPTERS_A = [
 - No important dental or oral manifestations.
 - **All dental team members vaccinated and the schedule maintained.** CDC: hepatitis B vaccine for all exposed staff with a booster dose after 3 years (p147).
 - Seroconversion after needlestick with HBV infected blood: **6 to 30%** (p155)."""),
-            ("Hepatitis C Virus", """(`OMS Reference` [p145-p146])
+            ("Hepatitis C Virus", """(`OMS Reference` [p145-146])
 
 - RNA virus; major cause of non-A, non-B hepatitis.
 - Predominantly blood-borne, like HBV; common in injecting drug users and recipients of unscreened blood.
@@ -272,7 +272,7 @@ CHAPTERS_A = [
         "Human Immunodeficiency Virus: Disease and Oral Manifestations",
         "12 min read",
         [
-            "HIV is an RNA retrovirus affecting the T helper cells (CD4) and the central nervous system (OMS Reference, p146).",
+            "HIV is an RNA retrovirus affecting the T helper cells (CD4) and the central nervous system (OMS p146).",
             "Group I oral lesions: candidiasis, hairy leukoplakia, HIV gingivitis, NUG, HIV periodontitis, Kaposi's sarcoma, non-Hodgkin's lymphoma (p146).",
             "Virus survives in dried blood or secretions for several days (p146).",
             "About 30 to 40% of seropositive patients develop AIDS within 7 years (p147).",

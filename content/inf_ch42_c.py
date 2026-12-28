@@ -25,10 +25,10 @@ CHAPTERS = [
         "category": "Orofacial Infections",
         "reading_time": "10 min read",
         "key_points": [
-            "Temporal space involvement is secondary to the pterygopalatine and infratemporal spaces; two pouches: superficial (between temporal fascia and temporalis) and deep (deep to temporalis and skull); incision well above the hairline at 45 degrees to the zygomatic arch (OMS Reference, p882).",
-            "Parotid space infection is blood-borne or retrograde through Stenson's duct; extension from odontogenic infection is difficult because the gland is strongly attached to the parotid fascia; drain by a retromandibular external incision (p882-p884).",
+            "Temporal space involvement is secondary to the pterygopalatine and infratemporal spaces; two pouches: superficial (between temporal fascia and temporalis) and deep (deep to temporalis and skull); incision well above the hairline at 45 degrees to the zygomatic arch (OMS p882).",
+            "Parotid space infection is blood-borne or retrograde through Stenson's duct; extension from odontogenic infection is difficult because the gland is strongly attached to the parotid fascia; drain by a retromandibular external incision (p882-884).",
             "Masticatory spaces: pterygomandibular, submasseteric, superficial temporal and deep temporal, divided by the ramus into lateral and medial compartments (p884).",
-            "Submasseteric abscess: from lower third molars (pericoronitis of vertical and distoangular teeth or distal subperiosteal spread), moderate masseteric swelling, almost complete trismus, fluctuation cannot be elicited; low-grade osteomyelitis of the lateral cortical plate with sequestrum may follow (p885-p886).",
+            "Submasseteric abscess: from lower third molars (pericoronitis of vertical and distoangular teeth or distal subperiosteal spread), moderate masseteric swelling, almost complete trismus, fluctuation cannot be elicited; low-grade osteomyelitis of the lateral cortical plate with sequestrum may follow (p885-886).",
             "Drainage: intraoral vertical incision over the lower anterior ramus (may be inefficient) or extraoral incision behind the angle by Hilton's method when the mouth cannot be opened (p886)."
         ],
         "clinical_pearl": "A submasseteric abscess is not fluctuant because the muscle lies between the pus and the surface; look for angle tenderness, near-total trismus and fever, and drain extraorally behind the angle if the mouth will not open.",
@@ -51,7 +51,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Temporal Space",
-                "content": """(`OMS Reference` [p882]; Figs 42.31, 42.32)
+                "content": """(OMS p882; Figs 42.31, 42.32)
 
 **Involvement:** secondary to the initial involvement of the **pterygopalatine and infratemporal spaces.**
 
@@ -63,7 +63,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Parotid Space",
-                "content": """(`OMS Reference` [p882-p884]; Figs 42.33, 42.34)
+                "content": """(OMS p882-884; Figs 42.33, 42.34)
 
 **Involvement:** the infections are either **blood-borne** or **retrograde through Stenson's duct.** The gland is **strongly attached to its fascial covering (parotid fascia) with very little intervening loose connective tissue,** so extension of odontogenic infection into the parotid space is usually very difficult. **Contiguity:** the gland is contiguous to the **submasseteric, pterygomandibular and lateral pharyngeal spaces;** rarely an odontogenic infection reaches it from one of these.
 
@@ -77,7 +77,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Masticatory Spaces",
-                "content": """(`OMS Reference` [p884-p885]; Figs 42.35, 42.36)
+                "content": """(OMS p884-885; Figs 42.35, 42.36)
 
 The masticatory spaces comprise: (i) **pterygomandibular,** (ii) **submasseteric,** (iii) **temporal (superficial temporal),** (iv) **deep temporal or subtemporal** spaces. All are well differentiated and communicate with other fascial spaces such as the **buccal, submandibular and parapharyngeal** spaces; infection from one compartment may spread to any other. **Of the muscles of mastication, only the outer surface of the masseter and the inner surface of the medial pterygoid are covered by true fascia.**
 
@@ -87,7 +87,7 @@ The masticatory space is formed by **splitting of the investing fascia into supe
             },
             {
                 "title": "5. Submasseteric Space",
-                "content": """(`OMS Reference` [p885-p886])
+                "content": """(`OMS Reference` [p885-886])
 
 The masseter has **three layers, fused anteriorly but easily separated posteriorly.** There is a potential space in the substance of the muscle **between the middle and deep heads;** the bony insertion is firm above and below, but the intermediate fibers have only a loose attachment, so **pus can separate them from bone easily.** Pus **between the ramus of the mandible and the masseter** produces a submasseteric space abscess.
 
@@ -97,7 +97,7 @@ The masseter has **three layers, fused anteriorly but easily separated posterior
 
 **Contents:** masseteric nerve, superficial temporal artery, transverse facial artery; the muscles of mastication (masseter, lateral and medial pterygoids, insertion of temporalis), the ramus and posterior mandible, and branches of the mandibular division (buccal, lingual, inferior alveolar nerves).
 
-**Clinical features** `[p885-p886]`: **moderate external facial swelling confined to the outline of the masseter** (lower border of the mandible to the zygomatic arch; anterior border of masseter to the posterior mandibular border); **tenderness over the angle of the mandible;** **almost complete limitation of mouth opening;** **fluctuation may be absent, and if present cannot be elicited because the muscle lies between pus and surface;** **pyrexia and malaise.** The **ramus depends more on overlying muscle blood supply than the body** (inferior alveolar artery), so bone denuded of periosteum may become ischemic: **low-grade osteomyelitis of the lateral cortical plate with sequestrum formation;** subperiosteal new bone deposition is common; **necrosis of the muscle** can also occur.
+**Clinical features** `[p885-886]`: **moderate external facial swelling confined to the outline of the masseter** (lower border of the mandible to the zygomatic arch; anterior border of masseter to the posterior mandibular border); **tenderness over the angle of the mandible;** **almost complete limitation of mouth opening;** **fluctuation may be absent, and if present cannot be elicited because the muscle lies between pus and surface;** **pyrexia and malaise.** The **ramus depends more on overlying muscle blood supply than the body** (inferior alveolar artery), so bone denuded of periosteum may become ischemic: **low-grade osteomyelitis of the lateral cortical plate with sequestrum formation;** subperiosteal new bone deposition is common; **necrosis of the muscle** can also occur.
 
 **Incision and drainage** `[p886]`
 
@@ -143,14 +143,14 @@ The masseter has **three layers, fused anteriorly but easily separated posterior
                     ["Source", "Secondary to infratemporal and pterygopalatine spaces", "Blood-borne or retrograde via Stenson's duct; rarely from adjacent spaces", "Lower third molar pericoronitis or distal subperiosteal periapical spread"],
                     ["Features", "Pain and trismus; swelling may be absent", "Severe pain referred to ear, everted ear lobe, pus from Stenson's duct", "Moderate masseteric swelling, angle tenderness, almost complete trismus, no fluctuation"],
                     ["Drainage", "Extraoral above hairline, 45 degrees to the arch", "Retromandibular external incision with exploration of loculations", "Intraoral vertical incision on lower anterior ramus, or extraoral behind the angle (Hilton's)"],
-                    ["Source", "OMS Reference [p882]", "OMS Reference [p882-p884]", "OMS Reference [p885-p886]"]
+                    ["Source", "OMS p882", "OMS p882-884", "OMS p885-886"]
                 ]
             }
         ],
         "must_draw": "Draw a coronal section of the face at the ramus showing the submasseteric, pterygomandibular and temporal pouches and the parotid space.",
         "viva_questions": [
             "Describe the temporal spaces and their drainage. (Answer: Superficial and deep temporal pouches around temporalis, communicating below the arch with the infratemporal and pterygopalatine fossae; extraoral incision above the hairline at 45 degrees to the arch with a hemostat above and below temporalis. [p882])",
-            "How does the parotid space become infected? (Answer: Blood-borne or retrograde through Stenson's duct; odontogenic spread is rare because of the tight parotid fascia, but possible from the submasseteric, pterygomandibular or lateral pharyngeal spaces. [p882-p883])",
+            "How does the parotid space become infected? (Answer: Blood-borne or retrograde through Stenson's duct; odontogenic spread is rare because of the tight parotid fascia, but possible from the submasseteric, pterygomandibular or lateral pharyngeal spaces. [p882-883])",
             "Give the boundaries and contents of the parotid space. (Answer: Splitting of the superficial layer of deep cervical fascia, behind the masticatory space, stylomandibular ligament inferiorly; contains the gland, parotid nodes, facial nerve, retromandibular vein, external carotid artery. [p883])",
             "List the clinical features of parotid abscess. (Answer: Severe pain referred to the ear and worse on eating, dehydration, swelling over masseter extending retromandibularly, lifted ear lobe, pus from Stenson's duct on milking. [p884])",
             "How is a parotid abscess drained? (Answer: Retromandibular skin incision from below the ear lobule to above the mandible, blunt dissection with sinus forceps to the parotid fascia and exploration of the gland, rubber drain. [p884])",
@@ -173,10 +173,10 @@ The masseter has **three layers, fused anteriorly but easily separated posterior
         "category": "Orofacial Infections",
         "reading_time": "13 min read",
         "key_points": [
-            "Pterygomandibular space: most often from pericoronitis of the mandibular third molar, contaminated IANB needle or PSA block; severe trismus, little external swelling, dysphagia, palate midline displaced to the unaffected side; drained intraorally by a 1.5 cm vertical incision at the anterior-medial ramus (OMS Reference, p886-p887).",
+            "Pterygomandibular space: most often from pericoronitis of the mandibular third molar, contaminated IANB needle or PSA block; severe trismus, little external swelling, dysphagia, palate midline displaced to the unaffected side; drained intraorally by a 1.5 cm vertical incision at the anterior-medial ramus (OMS p886-887).",
             "Parapharyngeal spaces (lateral pharyngeal and retropharyngeal) form a ring around the pharynx and are the major pathway for neck and mediastinal spread (p887).",
             "Lateral pharyngeal space is a cone with its base at the skull base and apex at the greater horn of the hyoid, divided by the styloid process into anterior and posterior compartments; infection is extremely serious because of the carotid sheath (p887).",
-            "Retropharyngeal space continues into the retroesophageal space to T6 with no midline attachments (p889-p890); peritonsillar abscess (quinsy) gives a muffled hot potato voice (p890).",
+            "Retropharyngeal space continues into the retroesophageal space to T6 with no midline attachments (p889-890); peritonsillar abscess (quinsy) gives a muffled hot potato voice (p890).",
             "Table 42.4: trismus is extreme in pterygomandibular, moderate in lateral pharyngeal and some in peritonsillar space infection (p886)."
         ],
         "clinical_pearl": "Posterior compartment lateral pharyngeal infection shows little trismus and dominant septicemia, while the anterior compartment gives marked trismus; any persistent swelling after drainage of a peritonsillar abscess should alert you to carotid sheath involvement.",
@@ -199,7 +199,7 @@ The masseter has **three layers, fused anteriorly but easily separated posterior
             },
             {
                 "title": "2. Pterygomandibular Space",
-                "content": """(`OMS Reference` [p886-p888]; Table 42.4, Figs 42.37, 42.38)
+                "content": """(OMS p886-888; Table 42.4, Figs 42.37, 42.38)
 
 **Involvement:** most frequently **pericoronitis related to the mandibular third molar;** a **contaminated needle used for an inferior alveolar nerve block;** at times a maxillary third molar after a **posterior superior alveolar nerve block.**
 
@@ -227,13 +227,13 @@ The masseter has **three layers, fused anteriorly but easily separated posterior
             },
             {
                 "title": "3. Lateral Pharyngeal Space: Anatomy and Involvement",
-                "content": """(`OMS Reference` [p887-p889]; Figs 42.39, 42.40)
+                "content": """(OMS p887-889; Figs 42.39, 42.40)
 
 **Parapharyngeal spaces** include the lateral pharyngeal and retropharyngeal spaces. They are the **major pathways for spread of head and neck infections,** form a **"ring" around the pharynx,** and together form a pathway for spread of orofacial infection into the **neck and mediastinum.** They communicate directly with the **submandibular space anteroinferiorly** and the **retromandibular space posteriorly** `[p887]`.
 
 **Lateral pharyngeal space:** a potential **cone-shaped space or cleft, base uppermost at the base of the skull, apex at the greater horn of the hyoid bone.** The **styloid process** divides it into **anterior and posterior compartments.** Infection is **extremely serious** owing to its intimate relationship with the **carotid sheath.**
 
-**Involvement** `[p887-p888]`: from an **abscess extending backwards from the mandibular third molar area;** by **backward spread from sublingual, submandibular and pterygomandibular space infections;** **lateral spread from a tonsillar abscess;** **surgical displacement of a mandibular third molar distally under the lingual flap and backwards into the space,** or a third molar root dislodged through a hole in the lingual plate. The boundary walls do not permit easy communication with adjacent spaces; infection passes most easily between the lateral pharyngeal and submandibular spaces **by tracking along the styloglossus muscle.** A **weak zone in the posterior part of the fascia around the submandibular salivary gland, medial to the stylomandibular ligament,** exists: **rupture of a submandibular abscess into the parapharyngeal space at this point may result in rapid onset of respiratory embarrassment.**
+**Involvement** `[p887-888]`: from an **abscess extending backwards from the mandibular third molar area;** by **backward spread from sublingual, submandibular and pterygomandibular space infections;** **lateral spread from a tonsillar abscess;** **surgical displacement of a mandibular third molar distally under the lingual flap and backwards into the space,** or a third molar root dislodged through a hole in the lingual plate. The boundary walls do not permit easy communication with adjacent spaces; infection passes most easily between the lateral pharyngeal and submandibular spaces **by tracking along the styloglossus muscle.** A **weak zone in the posterior part of the fascia around the submandibular salivary gland, medial to the stylomandibular ligament,** exists: **rupture of a submandibular abscess into the parapharyngeal space at this point may result in rapid onset of respiratory embarrassment.**
 
 **Boundaries** `[p888]`
 
@@ -245,7 +245,7 @@ The masseter has **three layers, fused anteriorly but easily separated posterior
 - **Posteriorly:** styloid muscles, upper part of the carotid sheath, prevertebral fascia, foramen lacerum and jugular foramen.
 - The spaces **separate the muscles of mastication from the muscles of deglutition.** Some surgeons include a downward continuation around the carotid sheath as far as the **thoracic inlet** (inferior constrictor and esophagus medially, lateral lobe of thyroid anteriorly, sternocleidomastoid and superior belly of omohyoid laterally).
 
-**Contents** `[p888-p889]`: **anterior compartment:** lymph nodes, ascending pharyngeal artery, facial artery, loose areolar connective tissue. **Posterior compartment:** **carotid sheath (internal jugular vein, internal carotid artery, vagus nerve), glossopharyngeal nerve, spinal accessory nerve, hypoglossal nerve, cervical sympathetic trunk.**"""
+**Contents** `[p888-889]`: **anterior compartment:** lymph nodes, ascending pharyngeal artery, facial artery, loose areolar connective tissue. **Posterior compartment:** **carotid sheath (internal jugular vein, internal carotid artery, vagus nerve), glossopharyngeal nerve, spinal accessory nerve, hypoglossal nerve, cervical sympathetic trunk.**"""
             },
             {
                 "title": "4. Lateral Pharyngeal Space: Clinical Features, Drainage and Spread",
@@ -266,7 +266,7 @@ The masseter has **three layers, fused anteriorly but easily separated posterior
             },
             {
                 "title": "5. Retropharyngeal Space (Prevertebral Space)",
-                "content": """(`OMS Reference` [p889-p890])
+                "content": """(`OMS Reference` [p889-890])
 
 > **Retropharyngeal space:** "It is a **potential midline space between the pharyngobasilar fascia,** which attaches the pharyngeal constrictors to the base of skull, **and prevertebral fascia.**" (`OMS Reference` [p889])
 
@@ -283,7 +283,7 @@ The masseter has **three layers, fused anteriorly but easily separated posterior
             },
             {
                 "title": "6. Peritonsillar Abscess (Quinsy)",
-                "content": """(`OMS Reference` [p890]; see Fig. 42.39)
+                "content": """(OMS p890; see Fig. 42.39)
 
 > **Peritonsillar abscess (quinsy):** "It is a **localized infection in the connective tissue bed between the tonsil and the superior constrictor muscle,** between the anterior and posterior pillars of fauces." (`OMS Reference` [p890])
 
@@ -298,7 +298,7 @@ The masseter has **three layers, fused anteriorly but easily separated posterior
             {
                 "title": "High-Yield Viva Pearls: Examiner Q&A",
                 "content": """* **Commonest cause of pterygomandibular infection?** Pericoronitis of the mandibular third molar; also contaminated IANB needle `[p886]`.
-* **Hallmark of pterygomandibular infection?** Extreme trismus with little external swelling `[p886-p887]`.
+* **Hallmark of pterygomandibular infection?** Extreme trismus with little external swelling `[p886-887]`.
 * **Parapharyngeal spaces form?** A ring around the pharynx, route to neck and mediastinum `[p887]`.
 * **Lateral pharyngeal shape?** Cone: base at skull base, apex at greater horn of hyoid, split by the styloid process `[p887]`.
 * **Danger in the lateral pharyngeal space?** Carotid sheath proximity `[p887]`.
@@ -315,7 +315,7 @@ The masseter has **three layers, fused anteriorly but easily separated posterior
 * **Tracking route between lateral pharyngeal and submandibular spaces?** *Along the styloglossus* `[p888]`.
 * **Weak zone?** *Posterior fascia around the submandibular gland, medial to the stylomandibular ligament* `[p888]`.
 * **Anterior compartment contents?** *Nodes, ascending pharyngeal artery, facial artery, areolar tissue* `[p888]`.
-* **Posterior compartment contents?** *Carotid sheath, IX, XI, XII and cervical sympathetic trunk* `[p888-p889]`.
+* **Posterior compartment contents?** *Carotid sheath, IX, XI, XII and cervical sympathetic trunk* `[p888-889]`.
 * **Surface landmark for external swelling?** *Between posterior belly of digastric and sternocleidomastoid above the hyoid* `[p889]`.
 * **Dissection end-points?** *Endotracheal tube, transverse processes, carotid sheath* `[p889]`.
 * **Retropharyngeal limit?** *Continuous with retroesophageal space to T6* `[p889]`.
@@ -336,7 +336,7 @@ The masseter has **three layers, fused anteriorly but easily separated posterior
                     ["Limitation of opening", "Extreme", "Moderate", "Some"],
                     ["External swelling", "Little", "None", "None"],
                     ["Swelling in mouth and throat", "Medial aspect of the anterior border of the ramus", "Pillars of fauces, little on the superior constrictor", "Pillars of fauces and most of the superior constrictor"],
-                    ["Source", "OMS Reference [p886]", "OMS Reference [p886]", "OMS Reference [p886]"]
+                    ["Source", "OMS p886", "OMS p886", "OMS p886"]
                 ]
             },
             {
@@ -346,7 +346,7 @@ The masseter has **three layers, fused anteriorly but easily separated posterior
                     ["Contents", "Lymph nodes, ascending pharyngeal and facial arteries, areolar tissue", "Carotid sheath, glossopharyngeal, spinal accessory, hypoglossal nerves, cervical sympathetic trunk"],
                     ["Trismus", "Marked", "Little or none"],
                     ["Picture", "Brawny induration above the angle, tonsil pushed to the midline, dysphagia", "Dominated by septicemia, slight pain, swelling behind the palatopharyngeal arch"],
-                    ["Source", "OMS Reference [p888-p889]", ""]
+                    ["Source", "OMS p888-889", ""]
                 ]
             }
         ],
@@ -358,13 +358,13 @@ The masseter has **three layers, fused anteriorly but easily separated posterior
             "How is the pterygomandibular space drained? (Answer: Intraorally by a 1.5 cm vertical incision at the anterior and medial ramus with sinus forceps; or extraorally below the angle with forceps up and back medial to the ramus. [p887])",
             "How does pterygomandibular infection spread? (Answer: To the infratemporal fossa and beneath the temporal fascia, to the lateral and retropharyngeal spaces, to the buccal space, and to the submandibular space. [p887])",
             "Compare the pterygomandibular, lateral pharyngeal and peritonsillar spaces. (Answer: Trismus extreme, moderate, some; external swelling little, none, none; anatomy between mandible and medial pterygoid, medial pterygoid and superior constrictor, superior constrictor and mucosa. [p886])",
-            "Describe the lateral pharyngeal space. (Answer: Cone with base at the skull base and apex at the greater horn of the hyoid, divided by the styloid process into two compartments; separates masticatory from deglutition muscles; very serious because of the carotid sheath. [p887-p888])",
-            "How does the lateral pharyngeal space become infected? (Answer: Backward extension from the mandibular third molar, spread from sublingual, submandibular or pterygomandibular spaces, tonsillar abscess, displacement of a third molar or its root; weak zone behind the submandibular gland fascia. [p887-p888])",
+            "Describe the lateral pharyngeal space. (Answer: Cone with base at the skull base and apex at the greater horn of the hyoid, divided by the styloid process into two compartments; separates masticatory from deglutition muscles; very serious because of the carotid sheath. [p887-888])",
+            "How does the lateral pharyngeal space become infected? (Answer: Backward extension from the mandibular third molar, spread from sublingual, submandibular or pterygomandibular spaces, tonsillar abscess, displacement of a third molar or its root; weak zone behind the submandibular gland fascia. [p887-888])",
             "List the boundaries of the lateral pharyngeal space. (Answer: Skull base above, hyoid below, pterygomandibular raphe in front, ramus, medial pterygoid and deep parotid lateral, pharyngeal wall medial, styloid muscles, carotid sheath and prevertebral fascia behind. [p888])",
             "Describe the clinical features of lateral pharyngeal space infection. (Answer: Septicemia and laryngeal edema; anterior compartment: brawny induration above the angle, tonsil pushed to the midline, marked trismus, dysphagia; posterior compartment: septicemia, little trismus. [p889])",
             "Describe the extraoral drainage of the lateral pharyngeal space. (Answer: Incision 3-5 cm parallel and above the hyoid or along sternocleidomastoid, through platysma to the deep fascia, dissection behind the posterior belly of digastric superiorly, medially and posteriorly to palpate the tube, transverse processes and carotid sheath, gently. [p889])",
             "How may lateral pharyngeal infection spread? (Answer: Upward through the foramen ovale, lacerum and jugular foramen to brain abscess, meningitis or sinus thrombosis; downward in the carotid sheath to the mediastinum (Lincoln's highway). [p889])",
-            "Describe the retropharyngeal space and its drainage. (Answer: Midline space between pharyngobasilar and prevertebral fascia continuous to T6; suprahyoid drained through the lateral pharyngeal route; infrahyoid by extending the incision along sternocleidomastoid to the visceral fascia; multiple soft drains. [p889-p890])",
+            "Describe the retropharyngeal space and its drainage. (Answer: Midline space between pharyngobasilar and prevertebral fascia continuous to T6; suprahyoid drained through the lateral pharyngeal route; infrahyoid by extending the incision along sternocleidomastoid to the visceral fascia; multiple soft drains. [p889-890])",
             "What is a peritonsillar abscess and how is it drained? (Answer: Infection of the bed between the tonsil and superior constrictor, between the pillars; drained with a guarded knife and sinus forceps at the most fluctuant part of the soft palate. [p890])",
             "Describe the clinical features of quinsy. (Answer: Ill, anoxic, dehydrated patient, one-sided throat pain to the ear, dysphagia, hot potato voice, drooling, tense anterior pillar swelling pushing the uvula, fetor oris. [p890])"
         ]
@@ -377,8 +377,8 @@ The masseter has **three layers, fused anteriorly but easily separated posterior
         "category": "Orofacial Infections",
         "reading_time": "5 min read",
         "key_points": [
-            "Definition: an inflammatory process involving the soft tissue covering of the crown of partially erupted or unerupted teeth (OMS Reference, p890).",
-            "Etiology: teeth prevented from eruption for a prolonged time, such as malpositioned or impacted teeth, mostly mandibular third molars; trauma to the overlying gingiva from opposing cusps is the commonest etiology (p890-p891).",
+            "Definition: an inflammatory process involving the soft tissue covering of the crown of partially erupted or unerupted teeth (OMS p890).",
+            "Etiology: teeth prevented from eruption for a prolonged time, such as malpositioned or impacted teeth, mostly mandibular third molars; trauma to the overlying gingiva from opposing cusps is the commonest etiology (p890-891).",
             "Stages: acute, subacute and chronic; many pericoronal infections are suppurative and some ulcerative (classical ulcerative pericoronitis is due to Vincent's infection) (p891).",
             "Bilateral concurrent pericoronitis predisposes to infectious mononucleosis or Vincent's infection (p891).",
             "Spread: vestibular abscess against the second or third molar, buccal space, submandibular, pterygomandibular and submasseteric spaces (p891)."
@@ -402,7 +402,7 @@ The masseter has **three layers, fused anteriorly but easily separated posterior
             },
             {
                 "title": "2. Definition, Etiology and Stages",
-                "content": """(`OMS Reference` [p890-p891])
+                "content": """(`OMS Reference` [p890-891])
 
 **Word meaning:** "peri" means surrounding, "coronos" pertaining to the crown, "itis" inflammation: **inflammation of the surrounding tissues of the tooth.**
 
@@ -460,14 +460,14 @@ The masseter has **three layers, fused anteriorly but easily separated posterior
                     ["Acute", "Localized dull pain, swollen red tender pad, pus, fetor oris, cusp indentations, trismus, tender submandibular nodes, fever, malaise, anorexia; spreads to spaces if untreated"],
                     ["Subacute", "Localized dull pain, tender gum pad, pus, fetor oris, difficulty in opening, tender nodes"],
                     ["Chronic", "Recurrent episodes: asymptomatic, occasional discomfort or bad taste, acute exacerbations"],
-                    ["Source", "OMS Reference [p891]"]
+                    ["Source", "OMS p891"]
                 ]
             }
         ],
         "must_draw": "Draw a lower third molar with its soft tissue cover and the routes of pericoronal spread.",
         "viva_questions": [
             "Define pericoronitis. (Answer: An inflammatory process involving the soft tissue covering of the crown of partially erupted or unerupted teeth. [p890])",
-            "What is the etiology of pericoronitis? (Answer: Teeth prevented from eruption, malpositioned or impacted, mostly mandibular third molars; trauma to the gingiva by opposing cusps with bacterial invasion. [p890-p891])",
+            "What is the etiology of pericoronitis? (Answer: Teeth prevented from eruption, malpositioned or impacted, mostly mandibular third molars; trauma to the gingiva by opposing cusps with bacterial invasion. [p890-891])",
             "What does bilateral concurrent pericoronitis predispose to? (Answer: Infectious mononucleosis or Vincent's infection. [p891])",
             "Classify pericoronitis. (Answer: Acute, subacute and chronic; suppurative or ulcerative. [p891])",
             "What causes classical ulcerative pericoronitis? (Answer: Vincent's infection; acute herpetic gingivostomatitis may also start around the lower third molar. [p891])",
@@ -486,7 +486,7 @@ The masseter has **three layers, fused anteriorly but easily separated posterior
         "category": "Orofacial Infections",
         "reading_time": "12 min read",
         "key_points": [
-            "Ludwig's angina: massive, firm, brawny cellulitis or induration with an acute toxic stage, involving simultaneously the submandibular, sublingual and submental spaces bilaterally; only bilateral involvement is the classical entity (OMS Reference, p891).",
+            "Ludwig's angina: massive, firm, brawny cellulitis or induration with an acute toxic stage, involving simultaneously the submandibular, sublingual and submental spaces bilaterally; only bilateral involvement is the classical entity (OMS p891).",
             "Described by Wilhelm Friedreich von Ludwig (1836); the term was coined by Camerer in 1837; angina from the Latin angere, to choke; three Fs: feared, rarely fluctuant, often fatal (p891).",
             "Odontogenic cause in the majority (90% in some studies), most commonly mandibular second and third molars; streptococci, potent hyaluronidase producers, are associated with classical Ludwig's angina (p892).",
             "Clinical: toxic dehydrated patient, board-like nonpitting bilateral submandibular and submental swelling extending to the clavicles, raised tongue, trismus, drooling, stridor as an alarming sign; death by asphyxia within 10-24 hours if untreated (p893).",
@@ -512,7 +512,7 @@ The masseter has **three layers, fused anteriorly but easily separated posterior
             },
             {
                 "title": "2. Possible Untoward Complications and Definition of Ludwig's Angina",
-                "content": """(`OMS Reference` [p891-p892])
+                "content": """(`OMS Reference` [p891-892])
 
 **Possible untoward or life-threatening complications of orofacial infection** `[p891]`:
 
@@ -539,7 +539,7 @@ Only **bilateral involvement of these spaces** is the classical entity; all othe
             },
             {
                 "title": "4. Pathology, Microbiology and Involvement",
-                "content": """(`OMS Reference` [p892-p893])
+                "content": """(`OMS Reference` [p892-893])
 
 **Pathology:** the condition is a **cellulitis, a diffuse inflammation of soft tissues** not circumscribed or confined to one area but, in contrast to an abscess, **spreading through tissue spaces and along fascial planes.** Such spread occurs with organisms producing significant amounts of **hyaluronidase and fibrinolysins,** which break down or dissolve **hyaluronic acid and fibrin** respectively. **Streptococci, potent producers of hyaluronidase, are always associated with classical or true Ludwig's angina.**
 
@@ -549,7 +549,7 @@ Only **bilateral involvement of these spaces** is the classical entity; all othe
             },
             {
                 "title": "5. Clinical Features",
-                "content": """(`OMS Reference` [p893-p894]; Figs 42.42 to 42.44)
+                "content": """(OMS p893-894; Figs 42.42 to 42.44)
 
 **General:** patient looks **toxic, very ill and dehydrated;** pyrexia, anorexia, chills, malaise; marked pyrexia; **dysphagia;** impaired speech and **hoarseness of voice.**
 
@@ -560,11 +560,11 @@ Only **bilateral involvement of these spaces** is the classical entity; all othe
 - **Airway obstruction;** raised respiratory rate, shallow breathing with use of accessory muscles; **dilation of alae nasi, raising of the thoracic inlet by the scalenes and sternocleidomastoid, in-drawing of tissues above the clavicle;** **cyanosis** from progressive hypoxia.
 - **Death may occur in an untreated case within 10 to 24 hours due to asphyxia.**
 
-**Intraoral:** rapid swelling of the **sublingual tissues** distending or raising the floor of the mouth; **woody edema of the floor of the mouth and tongue;** tongue raised against the palate; **increased salivation,** stiffness of tongue movements, difficulty swallowing; **backward spread causes edema of the glottis with respiratory obstruction. Stridor is the alarming sign** of this fatal extension needing emergency intervention to keep the airway patent. **Reduced control of muscles and jaw posture,** excessive salivation and drooling; part of the tongue pushed backward making even liquids hard or impossible to swallow; oral opening and jaw movements reduced; **progressive dyspnea until edema of the glottis causes complete respiratory obstruction** `[p893-p894]`."""
+**Intraoral:** rapid swelling of the **sublingual tissues** distending or raising the floor of the mouth; **woody edema of the floor of the mouth and tongue;** tongue raised against the palate; **increased salivation,** stiffness of tongue movements, difficulty swallowing; **backward spread causes edema of the glottis with respiratory obstruction. Stridor is the alarming sign** of this fatal extension needing emergency intervention to keep the airway patent. **Reduced control of muscles and jaw posture,** excessive salivation and drooling; part of the tongue pushed backward making even liquids hard or impossible to swallow; oral opening and jaw movements reduced; **progressive dyspnea until edema of the glottis causes complete respiratory obstruction** `[p893-894]`."""
             },
             {
                 "title": "6. Spread and Fate",
-                "content": """(`OMS Reference` [p894-p895]; Figs 42.45)
+                "content": """(OMS p894-895; Figs 42.45)
 
 **Spread**
 
@@ -573,7 +573,7 @@ Only **bilateral involvement of these spaces** is the classical entity; all othe
 - From the submandibular region **downwards along and beneath the investing layer of deep cervical fascia towards the clavicle and then the mediastinum.**
 - Uncommonly, below and close to the **carotid sheath and pterygopalatine fossa,** leading to **cavernous sinus thrombosis with subsequent meningitis.**
 
-**Fate:** untreated, Ludwig's angina can be **fatal within 12 to 24 hours** from **asphyxia.** Other causes of death: **septicemia or septic shock, mediastinitis and aspiration pneumonia.** With newer antibiotics the **mortality fell from almost 75% to 4%,** but a fatal outcome cannot be ignored `[p894-p895]`."""
+**Fate:** untreated, Ludwig's angina can be **fatal within 12 to 24 hours** from **asphyxia.** Other causes of death: **septicemia or septic shock, mediastinitis and aspiration pneumonia.** With newer antibiotics the **mortality fell from almost 75% to 4%,** but a fatal outcome cannot be ignored `[p894-895]`."""
             },
             {
                 "title": "High-Yield Viva Pearls: Examiner Q&A",
@@ -584,7 +584,7 @@ Only **bilateral involvement of these spaces** is the classical entity; all othe
 * **Organism associated with true Ludwig's angina?** Streptococci (hyaluronidase) `[p892]`.
 * **Sequence of space involvement?** Submandibular, then sublingual on the same side, then submental by lymphatics `[p893]`.
 * **Alarming sign?** Stridor `[p893]`.
-* **Time to death untreated?** 10-24 hours (12-24 hours elsewhere in the chapter) `[p893-p894]`.
+* **Time to death untreated?** 10-24 hours (12-24 hours elsewhere in the chapter) `[p893-894]`.
 * **Mortality now?** About 4%, from almost 75% `[p895]`."""
             },
             {
@@ -613,7 +613,7 @@ Only **bilateral involvement of these spaces** is the classical entity; all othe
                     ["Spaces", "Bilateral submandibular, sublingual and submental simultaneously", "Any other pattern, however massive"],
                     ["Nature", "Brawny, firm cellulitis or induration, rarely fluctuant", "Not considered Ludwig's angina"],
                     ["Organism", "Streptococci (hyaluronidase) for the true form", "Mixed"],
-                    ["Source", "OMS Reference [p891-p892]", ""]
+                    ["Source", "OMS p891-892", ""]
                 ]
             }
         ],
@@ -621,15 +621,15 @@ Only **bilateral involvement of these spaces** is the classical entity; all othe
         "viva_questions": [
             "Define Ludwig's angina. (Answer: A massive, firm, brawny cellulitis or induration with an acute toxic stage involving simultaneously the submandibular, sublingual and submental spaces bilaterally. [p891])",
             "Give the historical background and meaning of the name. (Answer: Described by Wilhelm Friedreich von Ludwig in 1836; the term coined by Camerer in 1837; angina from the Latin angere, to choke. [p891])",
-            "What are the three Fs and other names? (Answer: Feared, rarely fluctuant, often fatal; morbus strangulatorius, angina maligna, garrotillo. [p891-p892])",
+            "What are the three Fs and other names? (Answer: Feared, rarely fluctuant, often fatal; morbus strangulatorius, angina maligna, garrotillo. [p891-892])",
             "List the causes of Ludwig's angina. (Answer: Odontogenic (90% in some studies), iatrogenic contaminated needle, trauma (compound comminuted mandibular fracture, deep lacerations), osteomyelitis, sialadenitis, infected oral malignancy, tonsil or pharyngeal infection, foreign bodies, cervical lymphoid tissue. [p892])",
             "Why do the mandibular second and third molars commonly cause Ludwig's angina? (Answer: Thicker buccal bone, apices below the mylohyoid line so spread goes first to the submandibular space. [p892])",
             "Describe the pathology and microbiology. (Answer: Diffuse cellulitis spreading along fascial planes through hyaluronidase and fibrinolysin; streptococci always associated; mixed aerobic and anaerobic early, mostly anaerobic when putrefaction and localization occur; staphylococci, E. coli, Pseudomonas, Bacteroides, Peptostreptococcus, fusospirochetes. [p892])",
             "Describe the typical sequence of space involvement. (Answer: Submandibular space first, then sublingual on the same side around the deep submandibular gland, then submental by lymphatics; or the converse. [p893])",
             "Describe the extraoral features. (Answer: Board-like nonpitting bilateral submandibular and submental swelling down to the clavicles, trismus, severe tenderness, open mouth with raised tongue, airway obstruction and cyanosis. [p893])",
-            "Describe the intraoral features. (Answer: Raised floor of mouth with woody edema, tongue against the palate, increased salivation, drooling, difficulty swallowing, glottic edema with stridor. [p893-p894])",
+            "Describe the intraoral features. (Answer: Raised floor of mouth with woody edema, tongue against the palate, increased salivation, drooling, difficulty swallowing, glottic edema with stridor. [p893-894])",
             "How does Ludwig's angina spread? (Answer: Along the sublingual artery to the epiglottis, to submasseteric, pterygomandibular, parapharyngeal and paratonsillar spaces, down to the mediastinum, and to the cavernous sinus and meninges. [p894])",
-            "What is the fate of untreated Ludwig's angina? (Answer: Fatal in 12-24 hours from asphyxia; also septic shock, mediastinitis, aspiration pneumonia; mortality has fallen from 75% to 4% with antibiotics. [p894-p895])"
+            "What is the fate of untreated Ludwig's angina? (Answer: Fatal in 12-24 hours from asphyxia; also septic shock, mediastinitis, aspiration pneumonia; mortality has fallen from 75% to 4% with antibiotics. [p894-895])"
         ]
     },
     # ------------------------------------------------------------------ TOPIC 13
@@ -640,8 +640,8 @@ Only **bilateral involvement of these spaces** is the classical entity; all othe
         "category": "Orofacial Infections",
         "reading_time": "12 min read",
         "key_points": [
-            "Treatment is a life-threatening emergency: early diagnosis, patent airway, intense prolonged antibiotics, extraction of offending teeth, surgical drainage or decompression (OMS Reference, p895).",
-            "Endotracheal intubation under a skilled anesthesiologist with a fiberoptic laryngoscope while the patient is conscious and wide awake; blind intubation avoided; nasoendotracheal preferred; cricothyroidotomy preferred to emergency tracheostomy (p895-p896).",
+            "Treatment is a life-threatening emergency: early diagnosis, patent airway, intense prolonged antibiotics, extraction of offending teeth, surgical drainage or decompression (OMS p895).",
+            "Endotracheal intubation under a skilled anesthesiologist with a fiberoptic laryngoscope while the patient is conscious and wide awake; blind intubation avoided; nasoendotracheal preferred; cricothyroidotomy preferred to emergency tracheostomy (p895-896).",
             "Tracheal stenosis is observed in 25-50% of cases following tracheostomy (p896).",
             "Local anesthesia: infiltration with 2% lidocaine with adrenaline into the skin and superficial tissues of the neck is enough for surgery (p896).",
             "Incisions: bilateral submandibular and, if required, a midline submental incision 1 cm below the inferior border of the mandible, dividing deep fascia and mylohyoid; a through-and-through drain (p897).",
@@ -667,7 +667,7 @@ Only **bilateral involvement of these spaces** is the classical entity; all othe
             },
             {
                 "title": "2. Principles of Treatment and General Anesthesia Hazards",
-                "content": """(`OMS Reference` [p895-p896])
+                "content": """(`OMS Reference` [p895-896])
 
 Ludwig's angina is a **life-threatening emergency,** best treated by **aggressive intervention.** Treatment combines: (1) **early diagnosis,** (2) **maintenance of a patent airway,** (3) **intense and prolonged antibiotic therapy,** (4) **extraction of the offending teeth,** (5) **surgical drainage or decompression of fascial spaces.**
 
@@ -683,7 +683,7 @@ Death can occur from **asphyxia rather than the infection itself;** observe for 
 - **Surgical airway** for severe upper respiratory obstruction: **laryngotomy and cricothyroidotomy are always preferred over (emergency) tracheostomy,** because (i) landmarks are difficult to identify with massive edema and tissue distortion, (ii) the additional incision may spread infection to deeper tissues, (iii) high chances of **pneumonia** as a sequel of tracheostomy (Aird 1957), (iv) **tracheal stenosis is observed in 25-50% of cases following tracheostomy.**
 - **Avoid sedatives and narcotic agents** that may deteriorate respiration.
 - Judge respiratory obstruction with a **pulse oximeter and blood gases,** because the clinical picture varies and may mask extreme obstruction.
-- **Anesthesia for surgery:** as a general rule **local anesthesia;** **local infiltration with 2% lidocaine with adrenaline into the skin and superficial tissues of the neck** is sufficient. In already intubated patients general anesthesia can be considered. **Intravenous analgesics** can be supplemented for pain `[p896-p897]`."""
+- **Anesthesia for surgery:** as a general rule **local anesthesia;** **local infiltration with 2% lidocaine with adrenaline into the skin and superficial tissues of the neck** is sufficient. In already intubated patients general anesthesia can be considered. **Intravenous analgesics** can be supplemented for pain `[p896-897]`."""
             },
             {
                 "title": "4. Surgical Intervention: Removal of Cause and Decompression",
@@ -700,7 +700,7 @@ Death can occur from **asphyxia rather than the infection itself;** observe for 
             },
             {
                 "title": "5. Antibiotic Therapy, Hydration and Hydrotherapy",
-                "content": """(`OMS Reference` [p897-p898])
+                "content": """(`OMS Reference` [p897-898])
 
 **Antibiotics play a vital role; usually IV, with proper dosage and frequency.**
 
@@ -786,7 +786,7 @@ A **combination** is indicated for aggressive management: **penicillin or a deri
                     ["Gentamicin", "80 mg IM BD", "Some resistant staphylococci and pseudomonas"],
                     ["Clindamycin", "300-600 mg IV 8 hourly", "Penicillinase-resistant staphylococci, Bacteroides"],
                     ["Metronidazole", "400 mg 8 hourly orally or IV", "Anaerobes"],
-                    ["Source", "OMS Reference [p897]", ""]
+                    ["Source", "OMS p897", ""]
                 ]
             }
         ],
@@ -803,7 +803,7 @@ A **combination** is indicated for aggressive management: **penicillin or a deri
             "Describe the surgical technique of decompression. (Answer: Bilateral submandibular incisions with a submental midline incision 1 cm below the mandibular border, dividing skin, superficial fascia, platysma, investing fascia, geniohyoid and mylohyoid; through-and-through drain; intraoral sublingual drainage if possible. [p897])",
             "Which structures are protected? (Answer: Facial vessels near the angle, lingual nerve and jugular vein. [p897])",
             "List the antibiotics with doses. (Answer: Penicillin G 2-4 million units IV 4-6 hourly, ampicillin or amoxycillin 500 mg, cloxacillin 500 mg 8 hourly, erythromycin 600 mg for allergy, gentamicin 80 mg IM BD, clindamycin 300-600 mg IV 8 hourly, metronidazole 400 mg 8 hourly. [p897])",
-            "Why are patients dehydrated and how is it managed? (Answer: Diminished intake because of pain and dysphagia, and toxic excessive urination and perspiration; frequent liquids and IV fluids. [p897-p898])",
+            "Why are patients dehydrated and how is it managed? (Answer: Diminished intake because of pain and dysphagia, and toxic excessive urination and perspiration; frequent liquids and IV fluids. [p897-898])",
             "Describe the prototype protocol. (Answer: Preoperative airway, etiology, risk, hydration, temperature, chest film, labs; perioperative intubation, cause removal and drainage, antibiotics; postoperative extubation, drain irrigation, culture review, follow-up. [p898])",
             "List the complications of Ludwig's angina. (Answer: Osteomyelitis, maxillary sinusitis, respiratory and digestive disturbances; airway obstruction, septicemia, metastatic foci, mediastinitis, pericarditis, internal jugular thrombosis, meningitis, brain abscess, cavernous sinus thrombosis, carotid erosion, death. [p898])"
         ]
@@ -816,11 +816,11 @@ A **combination** is indicated for aggressive management: **penicillin or a deri
         "category": "Orofacial Infections",
         "reading_time": "11 min read",
         "key_points": [
-            "Carotid sheath involvement: herald bleeds are the most ominous sign; cranial nerves IX, X, XII palsies, Horner's syndrome, enlarging neck hematoma; establish vascular control of the carotid artery before dissecting the lateral pharyngeal space (OMS Reference, p898-p899).",
+            "Carotid sheath involvement: herald bleeds are the most ominous sign; cranial nerves IX, X, XII palsies, Horner's syndrome, enlarging neck hematoma; establish vascular control of the carotid artery before dissecting the lateral pharyngeal space (OMS p898-899).",
             "Brain abscess: headache is the most consistent symptom; IV chloramphenicol is the initial antibiotic of choice, with steroids and mannitol for edema, and surgical drainage (p899).",
             "Meningitis is the most common neurological complication; Kernig's and Brudzinski's signs; chloramphenicol plus penicillin G until culture; antibiotics for at least a week after fever subsides and CSF returns to normal (p899).",
-            "Mediastinitis: 40% mortality persists in the antibiotic era; descending necrotizing mediastinitis; male to female ratio 5:1; third to fifth decade (p899-p901).",
-            "Cavernous sinus thrombophlebitis: external (facial) route is rapid; internal (pterygoid plexus) route is slower; IV chloramphenicol 1 g 6 hourly, heparinization, mannitol, neurosurgical consultation (p901-p903)."
+            "Mediastinitis: 40% mortality persists in the antibiotic era; descending necrotizing mediastinitis; male to female ratio 5:1; third to fifth decade (p899-901).",
+            "Cavernous sinus thrombophlebitis: external (facial) route is rapid; internal (pterygoid plexus) route is slower; IV chloramphenicol 1 g 6 hourly, heparinization, mannitol, neurosurgical consultation (p901-903)."
         ],
         "clinical_pearl": "Persistent swelling after drainage of a peritonsillar abscess, unequal pupils or intermittent bleeding from the nose or pharynx mean carotid sheath involvement: obtain vascular control of the carotid before dissecting the lateral pharyngeal space.",
         "sections": [
@@ -842,7 +842,7 @@ A **combination** is indicated for aggressive management: **penicillin or a deri
             },
             {
                 "title": "2. Involvement of the Carotid Sheath",
-                "content": """(`OMS Reference` [p898-p899])
+                "content": """(`OMS Reference` [p898-899])
 
 The **carotid sheath** is a fascial condensation surrounding the **internal jugular vein, the vagus nerve, and the common and internal carotid arteries.** It lies below the sternocleidomastoid; the part most commonly affected lies **above the posterior belly of the omohyoid.**
 
@@ -874,7 +874,7 @@ The **carotid sheath** is a fascial condensation surrounding the **internal jugu
             },
             {
                 "title": "4. Mediastinitis and Descending Necrotizing Mediastinitis",
-                "content": """(`OMS Reference` [p899-p901]; Figs 42.46 to 42.50)
+                "content": """(OMS p899-901; Figs 42.46 to 42.50)
 
 **Mediastinitis:** odontogenic spread to the mediastinum is **rare and an ominous, life-threatening late complication;** suspect it in a patient with **exacerbation of fever associated with substernal pain.** Progressive septicemia, mediastinal abscesses, pleural effusion, empyema, compression of mediastinal veins with decreased venous return, and pericarditis may occur, with death the final step. **A 40% mortality rate persists in the antibiotic era,** often due to **delayed diagnosis and inadequate surgical drainage.**
 
@@ -895,7 +895,7 @@ The **mediastinum** is the central portion of the thorax, bounded **bilaterally 
             },
             {
                 "title": "5. Cavernous Sinus Thrombophlebitis",
-                "content": """(`OMS Reference` [p901-p903]; Figs 42.51, 42.52)
+                "content": """(OMS p901-903; Figs 42.51, 42.52)
 
 **Involvement:** a serious condition of **thrombus formation in the cavernous sinus or its communicating branches;** infection of the head, face and intraoral structures **above the maxilla** particularly leads to it. Two routes:
 
@@ -904,7 +904,7 @@ The **mediastinum** is the central portion of the thorax, bounded **bilaterally 
 | **External route** | Infection of the face and lip carried by the **facial and angular veins and nasofrontal veins (danger area of the face)** to the **superior ophthalmic vein,** entering the cavernous sinus through the **superior orbital fissure** | **Very rapid, short fulminating course:** large, open system of veins leading directly to the sinus |
 | **Internal route** | Dental infection carried by the **pterygoid plexus** from the posterior maxillary region, through the **inferior orbital fissure** into the terminal part of the **inferior ophthalmic vein,** then through the **superior orbital fissure** into the sinus | **Much slower:** many small, twisting passages |
 
-**Other pathway:** an **emissary vein connecting the cavernous sinus with the pterygoid plexus,** passing through an opening in the greater wing of the sphenoid, the **foramen of Vesalius,** or the fibrocartilage filling the **foramen lacerum or foramen ovale** `[p901-p902]`. Infection usually involves one side first but spreads to the opposite side through the **circular veins.**
+**Other pathway:** an **emissary vein connecting the cavernous sinus with the pterygoid plexus,** passing through an opening in the greater wing of the sphenoid, the **foramen of Vesalius,** or the fibrocartilage filling the **foramen lacerum or foramen ovale** `[p901-902]`. Infection usually involves one side first but spreads to the opposite side through the **circular veins.**
 
 **Why rapid complications from the upper face:** (i) the **short distance from the facial regions to the brain sinuses** through the superiorly draining venous system; (ii) **frequent, complicated anastomoses** leading to direct communication with the sinuses; (iii) **absence of the protective valves** present in other venous systems, significantly absent in the facial vessels. **Microbiology:** streptococci, staphylococci and some gram-negative bacteria.
 
@@ -936,7 +936,7 @@ The **mediastinum** is the central portion of the thorax, bounded **bilaterally 
 * **Cervical film signs?** *Widened retropharyngeal space, lost lordosis, gas in planes* `[p900]`.
 * **DNM treatment?** *Airway, surgery, antibiotics, supportive care, hyperbaric oxygen* `[p901]`.
 * **Danger area of the face veins?** *Facial, angular, nasofrontal to superior ophthalmic vein* `[p901]`.
-* **Emissary path?** *Foramen of Vesalius, lacerum or ovale* `[p901-p902]`.
+* **Emissary path?** *Foramen of Vesalius, lacerum or ovale* `[p901-902]`.
 * **Cavernous sinus eye sign?** *Pulsating exophthalmos, chemosis, abducens palsy* `[p902]`.
 * **Heparin dose?** *20,000 units in 1,500 mL of 5% dextrose* `[p903]`.
 * **Dicumarol?** *200 mg day one then 100 mg daily* `[p903]`.
@@ -955,13 +955,13 @@ The **mediastinum** is the central portion of the thorax, bounded **bilaterally 
                     ["Veins", "Facial, angular and nasofrontal veins to the superior ophthalmic vein", "Pterygoid plexus, inferior orbital fissure, inferior ophthalmic vein"],
                     ["Entry", "Superior orbital fissure", "Superior orbital fissure; also emissary veins through the foramen of Vesalius, lacerum, ovale"],
                     ["Course", "Very rapid, fulminating", "Slower, many small twisting passages"],
-                    ["Source", "OMS Reference [p901-p902]", ""]
+                    ["Source", "OMS p901-902", ""]
                 ]
             }
         ],
         "must_draw": "Draw the two venous routes to the cavernous sinus and the descending route to the mediastinum.",
         "viva_questions": [
-            "What are the signs of carotid sheath involvement? (Answer: Internal jugular thrombosis, chills, fever, neck swelling with pain along the vessels, herald bleeds, IX, X and XII palsies, Horner's syndrome, enlarging hematoma, unequal pupils. [p898-p899])",
+            "What are the signs of carotid sheath involvement? (Answer: Internal jugular thrombosis, chills, fever, neck swelling with pain along the vessels, herald bleeds, IX, X and XII palsies, Horner's syndrome, enlarging hematoma, unequal pupils. [p898-899])",
             "How is carotid sheath involvement managed? (Answer: Establish vascular control of the carotid artery before dissecting the lateral pharyngeal space; incision along the anterior border of sternocleidomastoid above the omohyoid; ligate a thrombosed external jugular vein below its involvement. [p899])",
             "Describe brain abscess of odontogenic origin. (Answer: Bacteremia causing inflammation, edema and septic thrombosis; headache, vomiting, hemiplegia, papilledema, aphasia, convulsions; antibiotics (IV chloramphenicol), steroids, mannitol and surgical drainage. [p899])",
             "Describe meningitis as a complication. (Answer: Commonest neurological complication; headache, fever, neck stiffness, vomiting, Kernig's and Brudzinski's signs; cloudy CSF with polymorphs, high protein, low glucose; chloramphenicol plus penicillin G medically. [p899])",
@@ -970,9 +970,9 @@ The **mediastinum** is the central portion of the thorax, bounded **bilaterally 
             "How does infection reach the mediastinum? (Answer: Descending cervical cellulitis from the submandibular and parapharyngeal spaces; negative intrathoracic pressure draws fascial contents down; polymicrobial gas-producing necrosis (DNM). [p900])",
             "Describe the clinical presentation and investigations of DNM. (Answer: Third to fifth decade, male to female 5:1, predisposing diabetes or alcoholism; high fever, tachycardia, hypotension, chest pain, neck and chest induration with crepitus; widened mediastinum, pneumomediastinum on chest film; widened retropharyngeal space and gas on the neck film; CT shows collections. [p900])",
             "State the treatment of descending necrotizing mediastinitis. (Answer: Early recognition, airway control, aggressive surgical drainage, appropriate antibiotics, supportive care and hyperbaric oxygen when indicated. [p901])",
-            "Describe the routes of infection to the cavernous sinus. (Answer: External: facial, angular and nasofrontal veins to the superior ophthalmic vein, rapid; internal: pterygoid plexus to the inferior ophthalmic vein, slow; also emissary veins through the foramen of Vesalius, lacerum and ovale. [p901-p902])",
+            "Describe the routes of infection to the cavernous sinus. (Answer: External: facial, angular and nasofrontal veins to the superior ophthalmic vein, rapid; internal: pterygoid plexus to the inferior ophthalmic vein, slow; also emissary veins through the foramen of Vesalius, lacerum and ovale. [p901-902])",
             "Why is the face a dangerous area for venous spread? (Answer: Short distance to brain sinuses, complicated anastomoses, no protective valves in the facial veins. [p902])",
-            "List the clinical features of cavernous sinus thrombophlebitis. (Answer: High fluctuating fever, chills, eyelid edema and congestion, conjunctival edema, pulsating exophthalmos, ophthalmoplegia with abducens palsy, ptosis, dilated pupil, absent corneal reflex, papilledema, chemosis, epistaxis, bilateral signs, then meningitis. [p902-p903])",
+            "List the clinical features of cavernous sinus thrombophlebitis. (Answer: High fluctuating fever, chills, eyelid edema and congestion, conjunctival edema, pulsating exophthalmos, ophthalmoplegia with abducens palsy, ptosis, dilated pupil, absent corneal reflex, papilledema, chemosis, epistaxis, bilateral signs, then meningitis. [p902-903])",
             "State the treatment of cavernous sinus thrombophlebitis. (Answer: IV chloramphenicol 1 g 6 hourly, heparinization (20,000 units in 1,500 mL 5% dextrose) or dicumarol 200 mg then 100 mg daily, neurosurgical consultation, mannitol, anticoagulants and surgical drainage. [p903])"
         ]
     }

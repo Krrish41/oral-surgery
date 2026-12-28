@@ -25,9 +25,9 @@ CHAPTERS = [
         "Vasovagal Syncope and Hyperventilation",
         "11 min read",
         [
-            "Syncope is sudden, transient loss of consciousness with spontaneous recovery, and the commonest emergency in dental practice (OMS Reference, p1073).",
+            "Syncope is sudden, transient loss of consciousness with spontaneous recovery, and the commonest emergency in dental practice (OMS p1073).",
             "Mechanism: vagus-mediated reflex bradycardia with or without peripheral vasodilatation (p1073).",
-            "Treatment: supine with legs slightly raised, aromatic ammonia, airway, monitoring, oxygen (p1073-p1074).",
+            "Treatment: supine with legs slightly raised, aromatic ammonia, airway, monitoring, oxygen (p1073-1074).",
             "Hyperventilation lowers PaCO2 below 35 mm Hg and can raise pH to 7.55 (p1074).",
             "Hyperventilation is the only emergency where oxygen is not used; no paper bag (p1074).",
         ],
@@ -50,7 +50,7 @@ CHAPTERS = [
 - Light headedness, dizziness, pallor, nausea, sweating, visual disturbance, fainting.
 - Pulse **slow and feeble** (bradycardia and hypotension).
 - Prevention: stress reduction protocols, good communication, reassurance."""),
-            ("Syncope: Management", """(`OMS Reference` [p1073-p1074])
+            ("Syncope: Management", """(`OMS Reference` [p1073-1074])
 
 1. Position **supine with legs slightly raised**.
 2. Aromatic ammonia as a respiratory stimulant: cerebral perfusion improves and consciousness returns quickly.
@@ -99,8 +99,8 @@ CHAPTERS = [
         "Asthma and Bronchospasm; Allergic Reaction and Anaphylaxis",
         "13 min read",
         [
-            "Asthma is increased contractile response of small airway smooth muscle; triggers include anxiety, aerosols, aspirin and NSAIDs (OMS Reference, p1074).",
-            "Seat upright, give oxygen 4-6 L/min and salbutamol puffs every minute for 5 minutes (p1074-p1075).",
+            "Asthma is increased contractile response of small airway smooth muscle; triggers include anxiety, aerosols, aspirin and NSAIDs (OMS p1074).",
+            "Seat upright, give oxygen 4-6 L/min and salbutamol puffs every minute for 5 minutes (p1074-1075).",
             "Anaphylaxis is a type I reaction; epinephrine is the treatment of choice, 0.3 mg IM of 1:1,000 (p1075).",
             "Pheniramine maleate 22.5-45 mg IM for slow-onset, mainly skin reactions (p1075).",
             "Saline 25-30 mL/kg, hydrocortisone 100 mg after stabilization, cricothyrotomy for refractory laryngeal edema (p1075).",
@@ -120,7 +120,7 @@ CHAPTERS = [
 - Dental triggers: anxiety, aerosolized particulate matter, drugs such as **aspirin and NSAIDs**.
 - Coughing, wheezing, dyspnea, air hunger.
 - Ask known asthmatics to bring their inhaler; prophylactic use is advisable; keep a bronchodilator at the chairside."""),
-            ("Asthma: Management", """(`OMS Reference` [p1074-p1075])
+            ("Asthma: Management", """(`OMS Reference` [p1074-1075])
 
 1. Seat **upright**.
 2. Oxygen **4-6 L/min** by face mask (or nasal cannula).
@@ -191,7 +191,7 @@ CHAPTERS = [
         "Hypoglycemia and Hyperglycemia in the Dental Clinic",
         "8 min read",
         [
-            "Hypoglycemia is commoner and sudden; hyperglycemia takes days or weeks to develop (OMS Reference, p1075).",
+            "Hypoglycemia is commoner and sudden; hyperglycemia takes days or weeks to develop (OMS p1075).",
             "Hypoglycemic skin is cold and wet; hyperglycemic skin is flushed and dry (p1075).",
             "The commonest cause of hypoglycemia is a missed meal (p1076).",
             "Conscious: glucose to drink or chew; unconscious: 25-50 mL of 50% dextrose IV or 1 mg glucagon IM (p1076).",
@@ -258,7 +258,7 @@ A glucometer confirms the diagnosis."""),
         "Angina Pectoris and Acute Myocardial Infarction",
         "9 min read",
         [
-            "Angina: chest pain from inadequate blood supply, brief, settling within 5 minutes without permanent damage (OMS Reference, p1076).",
+            "Angina: chest pain from inadequate blood supply, brief, settling within 5 minutes without permanent damage (OMS p1076).",
             "Infarction: clot in a coronary artery with permanent muscle damage and irritable, arrhythmia-prone myocardium (p1076).",
             "Pain radiates to shoulders, arm, neck, jaw, upper abdomen (p1076).",
             "Nitroglycerin 0.4 mg every 5 minutes, not more than three tablets in 15 minutes; contraindicated with hypotension (p1076).",
@@ -318,7 +318,7 @@ A glucometer confirms the diagnosis."""),
         "Seizures and Drug Overdose Reactions (Lidocaine, Opioid, Benzodiazepine)",
         "12 min read",
         [
-            "Dental causes of seizure: epilepsy (most), hypoglycemia, hypoxia, local anesthetic overdose (OMS Reference, p1076).",
+            "Dental causes of seizure: epilepsy (most), hypoglycemia, hypoxia, local anesthetic overdose (OMS p1076).",
             "Active seizure usually lasts 1-2 minutes; do not restrain, put nothing in the mouth, do not ventilate during it (p1076).",
             "Status epilepticus: diazepam 10 mg IV over 2 minutes; children 0.2-0.5 mg/kg (p1076).",
             "Lidocaine toxicity has no antidote; support airway and circulation (p1077).",
@@ -353,7 +353,7 @@ A glucometer confirms the diagnosis."""),
 3. Afterwards monitor airway and vital signs; oxygen by mask or cannula.
 4. **Status epilepticus:** diazepam **10 mg IV over 2 minutes**; children **0.2-0.5 mg/kg IV**.
 5. Refer to the neurologist for anticonvulsant dose adjustment."""),
-            ("Drug Overdose: Causes and Lidocaine", """(`OMS Reference` [p1076-p1077])
+            ("Drug Overdose: Causes and Lidocaine", """(`OMS Reference` [p1076-1077])
 
 - Causes: excess dose, inadvertent intravascular injection, rapid administration.
 - Seen with local anesthetic; with sedation, opioids and benzodiazepines.
@@ -397,7 +397,7 @@ A glucometer confirms the diagnosis."""),
         "Choking, Foreign Body Aspiration and Cricothyrotomy",
         "11 min read",
         [
-            "About 90% of swallowed objects pass without complications; sharp ones such as reamers and files need an urgent gastroenterologist (OMS Reference, p1077).",
+            "About 90% of swallowed objects pass without complications; sharp ones such as reamers and files need an urgent gastroenterologist (OMS p1077).",
             "Narrowest airway: glottis in adults, subglottis in children below 5 (p1077).",
             "Severe obstruction: weak cough, cannot breathe, speak or cry (p1077).",
             "Children under 1 year: back slaps and chest thrusts, head down (p1077).",
@@ -431,7 +431,7 @@ A glucometer confirms the diagnosis."""),
 3. Severe obstruction: **Heimlich maneuver** and abdominal thrusts.
 4. Under 1 year: **back slaps and chest thrusts**, head down.
 5. If these fail: surgical airway."""),
-            ("Cricothyrotomy", """(`OMS Reference` [p1077-p1078])
+            ("Cricothyrotomy", """(`OMS Reference` [p1077-1078])
 
 > "Cricothyrotomy is the procedure of making an opening in cricothyroid membrane."
 
@@ -472,7 +472,7 @@ Once stable, a pulmonologist removes the object. An object in one bronchus is no
         "Hypotension and Hypertension in the Dental Chair",
         "10 min read",
         [
-            "Hypotension is systolic below 90 mm Hg; the commonest dental cause is vasovagal syncope (OMS Reference, p1078).",
+            "Hypotension is systolic below 90 mm Hg; the commonest dental cause is vasovagal syncope (OMS p1078).",
             "Orthostatic hypotension in the elderly: raise the chair slowly (p1078).",
             "Atropine 0.5 mg every 5 minutes to 3 mg for hypotension with bradycardia (p1078).",
             "Do not lower blood pressure if stroke is suspected (p1078).",
@@ -538,7 +538,7 @@ The source spells the last drug "Phenylnephrine"."""),
         "Cerebrovascular Accident and Transient Ischemic Attack",
         "6 min read",
         [
-            "Stroke and TIA are caused by interruption of blood supply to the brain (OMS Reference, p1079).",
+            "Stroke and TIA are caused by interruption of blood supply to the brain (OMS p1079).",
             "Typical patient: elderly with uncontrolled hypertension, diabetes and atherosclerosis (p1079).",
             "TIA symptoms recover spontaneously, usually within 24 hours, and warn of a major stroke (p1079).",
             "Stroke: altered consciousness, headache, vomiting, aphasia, facial paralysis, paraesthesia, hemiparesis (p1079).",

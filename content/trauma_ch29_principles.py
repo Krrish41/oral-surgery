@@ -32,7 +32,7 @@ CHAPTERS = [
         "category": "Maxillofacial Trauma",
         "reading_time": "9 min read",
         "key_points": [
-            "No fixed protocol governs treatment of an injured individual, but fundamental principles with a sound surgical basis should always be followed: prompt, thorough assessment; life-threatening situations quickly recognised and treated; specialised consultations (OMS Reference, p505).",
+            "No fixed protocol governs treatment of an injured individual, but fundamental principles with a sound surgical basis should always be followed: prompt, thorough assessment; life-threatening situations quickly recognised and treated; specialised consultations (OMS p505).",
             "Three basic principles of treatment of severe maxillofacial injuries: preservation of life, maintenance of function, restoration of appearance (esthetics) (p505).",
             "Early fatality can come from hemorrhage, shock, spinal cord injury, cardiac arrest and airway obstruction; intracranial hemorrhage with skull fracture, rib fracture with pneumothorax or hemothorax, and rupture of spleen or kidney are other immediate dangers (p505).",
             "Do not rush into treating an obvious facial injury before complete evaluation, and do not delay it for an insignificant associated injury; soft tissue injuries should be treated within 6-8 hours or sooner; if possible fix fractures at the time of soft tissue repair, with fracture reduction and fixation done first (p505).",
@@ -192,7 +192,7 @@ Airway (A) is covered in the next topic."""
                 "title": "Priorities: What Comes First in Facial Trauma",
                 "headers": ["Step", "Action", "Source"],
                 "rows": [
-                    ["1", "Immediate general evaluation; airway, bleeding, circulation", "p505-p506"],
+                    ["1", "Immediate general evaluation; airway, bleeding, circulation", "p505-506"],
                     ["2", "Systemic evaluation for head, chest, abdomen, spine injury", "p505"],
                     ["3", "Set priorities; do not rush into facial injury, do not delay for insignificant injury", "p505"],
                     ["4", "Soft tissue repair within 6-8 hours, fracture reduction and fixation first", "p505"],
@@ -226,12 +226,12 @@ Airway (A) is covered in the next topic."""
         "category": "Maxillofacial Trauma",
         "reading_time": "10 min read",
         "key_points": [
-            "Airway patency has priority, since adequate oxygenation is vital to life (OMS Reference, p506).",
+            "Airway patency has priority, since adequate oxygenation is vital to life (OMS p506).",
             "Airway maintenance depends on: no anatomical or mechanical barrier, preserved laryngeal reflex, adequate pulmonary ventilation, integrity of the respiratory center (p506).",
             "Causes of obstruction: inhalation of blood clot, vomit, saliva, mucus, teeth, bone or dentures; posterior tongue displacement after bilateral parasymphysis fracture; oropharynx occluded by soft palate after retroposition of a fractured maxilla (p506).",
             "Nonsurgical measures: positioning, oropharyngeal toilet, suction, anterior traction of the tongue (suture or towel clip), disimpaction of the maxilla, temporary dental wiring of the mandible, mouth-to-mouth breathing, oro- or nasopharyngeal airways, endotracheal intubation (p507).",
             "Tracheostomy indications: lack of tongue control, gross retroposition of the middle third, actual or potential edema of pharynx or glottis, uncontrollable oro- or nasopharyngeal bleeding, respiratory inadequacy (pulmonary or CNS) (p507).",
-            "In dire emergency, a 12-G or 14-G needle through the tracheal lumen gives a life-saving oxygen supply for a short time (p507-p508)."
+            "In dire emergency, a 12-G or 14-G needle through the tracheal lumen gives a life-saving oxygen supply for a short time (p507-508)."
         ],
         "clinical_pearl": "A supine, unconscious patient with a fractured maxilla or bilateral parasymphysis fracture can die from the tongue or soft palate alone: turn the patient, clear the mouth, pull the tongue forward, disimpact the maxilla and reduce the mandible before reaching for a tracheostomy.",
         "sections": [
@@ -319,7 +319,7 @@ Airway (A) is covered in the next topic."""
                 "title": "5. Surgical Treatment: Tracheostomy",
                 "content": """A tracheostomy may be indicated in extensive maxillofacial injuries (Figs 29.5A to D) `[p507]`.
 
-**Indications** `[p507-p508]`:
+**Indications** `[p507-508]`:
 
 1. **Lack of tongue control**.
 2. **Gross retroposition of the middle third** of the facial skeleton.
@@ -327,7 +327,7 @@ Airway (A) is covered in the next topic."""
 4. **Uncontrollable oro- or nasopharyngeal bleeding**.
 5. **Respiratory inadequacy**, pulmonary or central nervous system (CNS).
 
-**Dire emergency** `[p507-p508]`: a life-saving oxygen supply can be delivered by **puncturing the tracheal lumen with a 12-G or 14-G needle** for a short time, till adequate airway management is done.
+**Dire emergency** `[p507-508]`: a life-saving oxygen supply can be delivered by **puncturing the tracheal lumen with a 12-G or 14-G needle** for a short time, till adequate airway management is done.
 
 **Care of the tracheostomised patient** `[p508]`: the airway must be monitored carefully; **secretions should be sucked away frequently**."""
             },
@@ -338,7 +338,7 @@ Airway (A) is covered in the next topic."""
 * **Which fracture occludes the oropharynx with the soft palate?** Fractured maxilla with retroposition `[p506]`.
 * **How is the soft palate position restored?** Disimpaction of the maxilla by fingers hooked behind the soft palate, thumb on the incisor alveolus, strong anterior and downward traction `[p507]`.
 * **What is placed after disimpaction?** One or two lubricated nasopharyngeal tubes `[p507]`.
-* **Needle size for emergency oxygen?** 12-G or 14-G through the tracheal lumen `[p507-p508]`.
+* **Needle size for emergency oxygen?** 12-G or 14-G through the tracheal lumen `[p507-508]`.
 * **Hb level for cyanosis?** May be present with Hb less than 5 g `[p506]`."""
             },
             {
@@ -382,7 +382,7 @@ Airway (A) is covered in the next topic."""
             "What is done for an unfavorable mandibular fracture causing tongue fall? (Answer: Reduce it and stabilise temporarily with dental wiring. [p507])",
             "Name the other nonsurgical airway measures. (Answer: Mouth-to-mouth breathing, oro- or nasopharyngeal airways, endotracheal intubation as soon as possible. [p507])",
             "List the indications of tracheostomy in maxillofacial injuries. (Answer: Lack of tongue control, gross retroposition of the middle third, actual or potential edema of pharynx or glottis, uncontrollable oro- or nasopharyngeal bleeding, respiratory inadequacy (pulmonary or CNS). [p507])",
-            "What is done in a dire emergency when an airway cannot be secured? (Answer: Puncture the tracheal lumen with a 12-G or 14-G needle to deliver oxygen for a short time until adequate airway management. [p507-p508])",
+            "What is done in a dire emergency when an airway cannot be secured? (Answer: Puncture the tracheal lumen with a 12-G or 14-G needle to deliver oxygen for a short time until adequate airway management. [p507-508])",
             "How is a tracheostomised patient cared for? (Answer: Airway monitored carefully; secretions sucked away frequently. [p508])"
         ]
     },
@@ -394,11 +394,11 @@ Airway (A) is covered in the next topic."""
         "category": "Maxillofacial Trauma",
         "reading_time": "12 min read",
         "key_points": [
-            "Thorough wound cleaning, gentle tissue handling and meticulous repair give excellent healing (OMS Reference, p508).",
-            "Repair facial lacerations at the earliest, preferably within 6-8 hours; because of the excellent blood supply, safe primary repair can be done even after 1 or 2 days (p508-p509).",
+            "Thorough wound cleaning, gentle tissue handling and meticulous repair give excellent healing (OMS p508).",
+            "Repair facial lacerations at the earliest, preferably within 6-8 hours; because of the excellent blood supply, safe primary repair can be done even after 1 or 2 days (p508-509).",
             "Prerequisites of repair: meticulous cleansing and hemostasis; betadine-moistened gauze over the wound; clean the skin with warm saline, dilute cetavlon or dilute hydrogen peroxide; never shave the eyebrows (p509).",
-            "Types: abrasion, contusion, hematoma, lacerated, incised, penetrating or punctured, crushed, gunshot (p509-p511).",
-            "Gunshot: penetrating (missile retained), perforating (exit wound), avulsive (large portion destroyed); high velocity gives small entry and large ragged exit (p511-p512).",
+            "Types: abrasion, contusion, hematoma, lacerated, incised, penetrating or punctured, crushed, gunshot (p509-511).",
+            "Gunshot: penetrating (missile retained), perforating (exit wound), avulsive (large portion destroyed); high velocity gives small entry and large ragged exit (p511-512).",
             "Drains (penrose or rubber) removed after 2-4 days; dressings changed in 48 hours; sutures removed on the 5th to 7th day (p512).",
             "Tetanus: booster 1 mL tetanus toxoid in the immunised; passive immunity 1,500 units tetanus antitoxin weekly until three doses (p512)."
         ],
@@ -425,7 +425,7 @@ Airway (A) is covered in the next topic."""
                 "content": """> "Thorough wound cleaning, gentle tissue handling, meticulous repair: will result into excellent healing of facial injury." (`OMS Reference` [p508])
 
 - Facial lacerations should be repaired **at the earliest time as soon as the general condition allows**. Early repair lessens edema and prevents granulation tissue formation and infection, leading to **minimum scar formation** `[p508]`.
-- Preferably repair facial wounds **within 6-8 hours**. Because of the **excellent blood supply** to the face, safe primary repair can be done **even after 1 or 2 days** if necessary `[p508-p509]`."""
+- Preferably repair facial wounds **within 6-8 hours**. Because of the **excellent blood supply** to the face, safe primary repair can be done **even after 1 or 2 days** if necessary `[p508-509]`."""
             },
             {
                 "title": "3. Wound Management: Cleansing, Foreign Bodies, Debridement",
@@ -469,7 +469,7 @@ Gentle handling of the wound is absolutely necessary, and hemostasis is essentia
 - Localised collection of blood in the subcutaneous, intramuscular or submucosal space; deep seated or superficial. Contusions and hematomas may be associated with a **fracture or rupture of a vessel**.
 - Repeat examination; **X-ray essential**. Most are reabsorbed. A persistent hematoma may need **incision and drainage**; it **cannot be aspirated as blood is partly clotted**. **Antibiotic cover** prevents infection.
 
-**Lacerated wounds** `[p510-p511]`
+**Lacerated wounds** `[p510-511]`
 
 - Most frequent soft tissue injury: tearing of mucosa or skin from vehicular accidents, low-velocity missiles (pistol) or bomb splinters. Margins contused and lacerated; in deep wounds muscles lacerated and devitalised; possible injury to vessels, nerves and bone; highly contaminated (dust, mud, grease, tar, glass, bone splinters).
 - Management: thorough cleaning, **minimum debridement**, removal of foreign bodies and proper suturing as early as possible; **closure in multiple layers** (muscle, dermis, epidermis, submucosa and mucosa). CLW means **contused lacerated wounds**.
@@ -488,7 +488,7 @@ Gentle handling of the wound is absolutely necessary, and hemostasis is essentia
             },
             {
                 "title": "5. Gunshot Injuries (High Velocity Missile)",
-                "content": """(`OMS Reference` [p511-p512])
+                "content": """(`OMS Reference` [p511-512])
 
 - In reality **penetrating wounds**, classified separately because of the extensiveness of the wounds and special management problems. Produced by projectiles fired from a gun or fragments of a shell; seen in civilian life or war.
 - Character of the wound varies with the **speed, shape and striking angle** of the projectile.
@@ -540,7 +540,7 @@ Also hampering healing: inaccurate skin repair, dead tissue, foreign body inclus
             },
             {
                 "title": "High-Yield Viva Pearls: Examiner Q&A",
-                "content": """* **When should facial wounds be repaired?** Within 6-8 hours; safe even after 1 or 2 days because of the excellent blood supply `[p508-p509]`.
+                "content": """* **When should facial wounds be repaired?** Within 6-8 hours; safe even after 1 or 2 days because of the excellent blood supply `[p508-509]`.
 * **Which part of the face must never be shaved?** The eyebrows `[p509]`.
 * **How is road tar removed?** Solvents such as ether or benzene `[p509]`.
 * **Why must foreign particles be removed?** To prevent fibrosis or traumatic tattooing `[p509]`.
@@ -579,11 +579,11 @@ Also hampering healing: inaccurate skin repair, dead tissue, foreign body inclus
                     ["Abrasion", "Friction", "Raw bleeding, painful, superficial", "Saline irrigation, soft brush, surgical soap, antibiotic ointment (p509)"],
                     ["Contusion", "Blow or fall on blunt object", "Bruise, ecchymosis, no surface break", "Ice pack; look for fracture (p510)"],
                     ["Hematoma", "Vessel rupture or fracture", "Localised blood collection", "Usually reabsorbed; incision and drainage if persistent; antibiotics (p510)"],
-                    ["Lacerated", "Vehicle, low-velocity missile, bomb splinter", "Contused margins, contaminated", "Minimum debridement, layered closure (p510-p511)"],
+                    ["Lacerated", "Vehicle, low-velocity missile, bomb splinter", "Contused margins, contaminated", "Minimum debridement, layered closure (p510-511)"],
                     ["Incised", "Knife, glass, tin edge", "Clean cut, gaping, little contamination", "Explore, arrest bleeding, primary closure (p511)"],
                     ["Punctured", "Pointed object", "Small outside, deep inside", "Examination, X-ray, special investigation (p511)"],
                     ["Crushed", "Road or machinery accident", "Devitalised muscle, shattered bone", "Highly contaminated; soft and hard tissue loss possible (p511)"],
-                    ["Gunshot", "Gun or shell fragments", "Penetrating, perforating, avulsive", "Primary care then reconstruction (p511-p512)"]
+                    ["Gunshot", "Gun or shell fragments", "Penetrating, perforating, avulsive", "Primary care then reconstruction (p511-512)"]
                 ]
             },
             {
@@ -593,21 +593,21 @@ Also hampering healing: inaccurate skin repair, dead tissue, foreign body inclus
                     ["Entry and exit", "Small entry, large ragged exit", "Distorted on resistance"],
                     ["Tissue effect", "Teeth and bone fragments act as secondary missiles", "Comminution, crushing around the track"],
                     ["Infection risk", "Extensive internal trauma", "Devitalised muscle is a nidus for infection"],
-                    ["Source", "OMS Reference [p512]", "OMS Reference [p512]"]
+                    ["Source", "OMS p512", "OMS p512"]
                 ]
             }
         ],
         "must_draw": "Draw a table of the eight soft tissue wound types with their treatment keys, and a flowchart from cleaning, foreign body removal, debridement, hemostasis, layered closure, dressing, infection prevention, pain control to follow-up.",
         "viva_questions": [
             "What are the three keys to excellent healing of facial injury? (Answer: Thorough wound cleaning, gentle tissue handling, meticulous repair. [p508])",
-            "Within what time should facial wounds be repaired and why can it be delayed? (Answer: Preferably within 6-8 hours; because of the excellent blood supply safe primary repair can be done even after 1 or 2 days. [p508-p509])",
+            "Within what time should facial wounds be repaired and why can it be delayed? (Answer: Preferably within 6-8 hours; because of the excellent blood supply safe primary repair can be done even after 1 or 2 days. [p508-509])",
             "How is a facial wound prepared before repair? (Answer: Betadine-moistened gauze over the wound; skin cleaned with warm saline, dilute cetavlon or dilute hydrogen peroxide away from the margins; males shaved, cosmetics removed; eyebrows never shaved; palpate for foreign bodies; irrigate copiously with saline. [p509])",
             "How are tar, oil, grease or paint removed? (Answer: Solvents such as ether or benzene, with tissue-holding forceps or scalpel for embedded matter. [p509])",
             "What is the danger of leaving foreign particles? (Answer: Fibrosis or traumatic tattooing. [p509])",
             "Define abrasion and describe its treatment. (Answer: Frictional violence between an object and the soft tissue surface, a superficial painful raw area denuding the epidermis; treated by saline irrigation, foreign body removal, gentle soft-brush scrubbing, surgical soap, topical antibiotic ointment and compression dressing. [p509])",
             "What is a contusion and what must be excluded? (Answer: Blood extravasated into subcutaneous or submucous tissue after a blow, without surface break (ecchymosis); an underlying fracture must be sought; ice pack. [p510])",
             "How is a hematoma managed? (Answer: Most are reabsorbed; a persistent one needs incision and drainage because it cannot be aspirated; antibiotic cover; X-ray to exclude fracture. [p510])",
-            "Describe the management of lacerated wounds. (Answer: Thorough cleaning, minimum debridement, foreign body removal, early suturing, multilayer closure. [p510-p511])",
+            "Describe the management of lacerated wounds. (Answer: Thorough cleaning, minimum debridement, foreign body removal, early suturing, multilayer closure. [p510-511])",
             "How are incised wounds treated? (Answer: Cleaned, explored, bleeding arrested and closed by primary intention as early as possible. [p511])",
             "Why are punctured wounds deceptive? (Answer: They appear small externally but may be deep and endanger vital organs; need careful examination and X-ray. [p511])",
             "Classify gunshot wounds. (Answer: Penetrating (missile retained), perforating (exit wound), avulsive (large portion destroyed). [p511])",

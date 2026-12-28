@@ -12,7 +12,7 @@ CHAPTERS = [
         "General Anesthesia: Definitions, Components and Balanced Anesthesia",
         "9 min read",
         [
-            "Greek: an (not) + aisthesis (perception) + logia (study) (OMS Reference, p217).",
+            "Greek: an (not) + aisthesis (perception) + logia (study) (OMS p217).",
             "ASA definition: a drug induced reversible state of unconsciousness in which patients are not arousable even by painful stimulation (p217).",
             "Components: analgesia, amnesia, loss of consciousness and autonomic reflexes, skeletal muscle relaxation (p217).",
             "No single drug achieves all of them without disadvantages, so combinations are used (p217).",
@@ -84,7 +84,7 @@ It takes advantage of each drug's beneficial effects, minimizes adverse qualitie
         "History of Dental Anesthesia, Choice of Technique and Depth of Sedation",
         "11 min read",
         [
-            "Horace Wells is credited with the first general anesthetic for a dental extraction (OMS Reference, p217).",
+            "Horace Wells is credited with the first general anesthetic for a dental extraction (OMS p217).",
             "1846: William Morton showed ether for dental extraction in Massachusetts (p218).",
             "1860: Colton repopularized nitrous oxide; 1884: first scientific description of local anesthetics (p218).",
             "GA is for pain control, not for anxiety control, and only when LA with or without sedation is not an option (p218).",
@@ -97,7 +97,7 @@ It takes advantage of each drug's beneficial effects, minimizes adverse qualitie
             ["Who first showed ether for dental extraction?", "Who pioneered endotracheal anesthesia for maxillofacial surgery?", "When does light general anesthesia begin?"],
         ),
         [
-            ("History", """(`OMS Reference` [p217-p218])
+            ("History", """(`OMS Reference` [p217-218])
 
 Dentistry and anesthesia have a long association, as some early anesthetics were used for extractions.
 
@@ -166,7 +166,7 @@ Office based anesthesia allows care that could not be given under ordinary clini
         "Shortfalls of Dental Chair General Anesthesia and Ambulatory Surgery",
         "8 min read",
         [
-            "The unprotected airway is shared between anesthetist and surgeon (OMS Reference, p218).",
+            "The unprotected airway is shared between anesthetist and surgeon (OMS p218).",
             "Aspiration of blood or mucus can cause laryngospasm; a good throat pack is essential (p218).",
             "Sitting position increases air embolism and worsens a vasovagal attack through reduced venous return (p218).",
             "Dysrhythmias are common from stimulation of the 5th cranial nerve (p218).",

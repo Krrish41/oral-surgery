@@ -12,9 +12,9 @@ CHAPTERS = [
         "Dentofacial Deformity: Definition, Types and Treatment Options",
         "13 min read",
         [
-            "Dentofacial deformity: deviation from normal facial proportions and dental relationships severe enough to bring about esthetic, functional and psychological problems (OMS Reference, p417).",
+            "Dentofacial deformity: deviation from normal facial proportions and dental relationships severe enough to bring about esthetic, functional and psychological problems (OMS p417).",
             "They affect 20% of the population; 5% have major severe skeletal deformities (p417).",
-            "Study them in all three planes of space: anteroposterior, vertical and transverse (p417-p418).",
+            "Study them in all three planes of space: anteroposterior, vertical and transverse (p417-418).",
             "Three options: growth modification, orthodontic camouflage and orthognathic surgery (p425).",
             "Orthognathic surgery corrects a severe skeletal discrepancy after growth has ceased (p425).",
         ],
@@ -125,7 +125,7 @@ Undertake it only after careful patient selection and examination for final faci
         "Mandibular Prognathism and Retrognathism: Facial and Dental Features",
         "10 min read",
         [
-            "Prognathism: prominent chin, concave profile, class III molars, reverse overjet (OMS Reference, p418).",
+            "Prognathism: prominent chin, concave profile, class III molars, reverse overjet (OMS p418).",
             "Retrognathism: convex profile, weak chin, class II molars, increased overjet (p418).",
             "Gonial angle is obtuse in excess and acute in deficiency (p418).",
             "Bird face deformity is the extreme form of mandibular deficiency (p418).",
@@ -138,7 +138,7 @@ Undertake it only after careful patient selection and examination for final faci
             ["What is bird face deformity?", "Gonial angle in prognathism?", "Dental compensation in class III?"],
         ),
         [
-            ("Mandibular Excess (Prognathism)", """(`OMS Reference` [p418], Table 25.1)
+            ("Mandibular Excess (Prognathism)", """(OMS p418, Table 25.1)
 
 **Facial features**
 
@@ -160,7 +160,7 @@ Undertake it only after careful patient selection and examination for final faci
 4. Mandibular anterior teeth may be inclined lingually (nature's dental compensation) or upright.
 5. Maxillary teeth may be protrusive (nature's dental compensation).
 6. An anterior open bite may be seen."""),
-            ("Mandibular Deficiency (Retrognathism, Micrognathism)", """(`OMS Reference` [p418], Table 25.2)
+            ("Mandibular Deficiency (Retrognathism, Micrognathism)", """(OMS p418, Table 25.2)
 
 **Facial features**
 
@@ -205,7 +205,7 @@ Undertake it only after careful patient selection and examination for final faci
         "Maxillary Excess and Deficiency: Vertical Maxillary Excess and VMD",
         "10 min read",
         [
-            "VME is the long face syndrome: tall lower third, gummy smile, narrow alar base, incompetent lips (OMS Reference, p418).",
+            "VME is the long face syndrome: tall lower third, gummy smile, narrow alar base, incompetent lips (OMS p418).",
             "Interlabial gap more than 4 mm at repose in VME (p418).",
             "VME has two variants: with anterior open bite (two-thirds of patients) and without (p418).",
             "VMD: short square face, edentulous appearance, deep overbite, overclosure of lips (p420).",
@@ -217,7 +217,7 @@ Undertake it only after careful patient selection and examination for final faci
             ["Interlabial gap in VME?", "Two variants of VME?", "Chin appearance in VMD?"],
         ),
         [
-            ("Vertical Maxillary Excess (Long Face Syndrome)", """(`OMS Reference` [p418], Table 25.3)
+            ("Vertical Maxillary Excess (Long Face Syndrome)", """(OMS p418, Table 25.3)
 
 **Facial features**
 
@@ -243,7 +243,7 @@ Undertake it only after careful patient selection and examination for final faci
 |---|---|---|
 | With anterior open bite | Excessive posterior maxillary vertical growth; two-thirds of patients have an anterior open bite | Short or normal |
 | Without anterior open bite | Dental compensation with over eruption of incisors | Increased ramus height |"""),
-            ("Vertical Maxillary Deficiency (VMD)", """(`OMS Reference` [p420], Table 25.4)
+            ("Vertical Maxillary Deficiency (VMD)", """(OMS p420, Table 25.4)
 
 **Facial features**
 
@@ -286,7 +286,7 @@ Undertake it only after careful patient selection and examination for final faci
         "Bimaxillary Protrusion and Nasomaxillary Hypoplasia",
         "10 min read",
         [
-            "Bimaxillary protrusion: convex profile, extreme protrusion of upper and lower incisors, lip incompetence (OMS Reference, p420).",
+            "Bimaxillary protrusion: convex profile, extreme protrusion of upper and lower incisors, lip incompetence (OMS p420).",
             "It may occur with or without anterior open bite and with a severe tongue thrusting habit (p420).",
             "Nasomaxillary hypoplasia with prognathic mandible: flat sunken midface, anterior and posterior cross bites (p421).",
             "In cleft cases the mandible only appears prognathic: pseudoprognathism (p421).",
@@ -298,7 +298,7 @@ Undertake it only after careful patient selection and examination for final faci
             ["What is pseudoprognathism?", "Which habit goes with bimaxillary protrusion?", "Lip in nasomaxillary hypoplasia with prognathism?"],
         ),
         [
-            ("Skeletal Bimaxillary Protrusion", """(`OMS Reference` [p420], Table 25.5; with or without anterior open bite)
+            ("Skeletal Bimaxillary Protrusion", """(OMS p420, Table 25.5; with or without anterior open bite)
 
 **Facial features**
 
@@ -316,7 +316,7 @@ Undertake it only after careful patient selection and examination for final faci
 2. Mild to severe crowding or spaces.
 3. May be associated with a severe tongue thrusting habit.
 4. With severe protrusion of maxillary incisors, an accentuated curve of Spee with mandibular incisor crowding and deep bite may be seen."""),
-            ("Nasomaxillary Hypoplasia with Prognathic Mandible", """(`OMS Reference` [p421], Table 25.6)
+            ("Nasomaxillary Hypoplasia with Prognathic Mandible", """(OMS p421, Table 25.6)
 
 **Facial features**
 
@@ -334,7 +334,7 @@ Undertake it only after careful patient selection and examination for final faci
 3. Mandibular incisors upright to the mandibular basal bone.
 4. Mandibular posterior teeth have an exaggerated lingual inclination.
 5. Maxillary posterior teeth tend to lean outwards."""),
-            ("Nasomaxillary Hypoplasia with Cleft Lip and Palate", """(`OMS Reference` [p421], Table 25.7)
+            ("Nasomaxillary Hypoplasia with Cleft Lip and Palate", """(OMS p421, Table 25.7)
 
 **Facial features**
 
@@ -376,7 +376,7 @@ Undertake it only after careful patient selection and examination for final faci
         "Facial Asymmetry: Mandibular Asymmetry and Condylar Hyperplasia",
         "11 min read",
         [
-            "Causes: asymmetric mandibular prognathism, unilateral condylar hyperplasia and hemifacial hypertrophy (rare) (OMS Reference, p421-p423).",
+            "Causes: asymmetric mandibular prognathism, unilateral condylar hyperplasia and hemifacial hypertrophy (rare) (OMS p421-423).",
             "Hemimandibular elongation shifts the chin to the unaffected side (p423).",
             "Hemimandibular hyperplasia enlarges condyle, neck, ramus and body, ending sharply at the symphysis (p423).",
             "Active growth shows increased scintigraphic uptake in the affected condyle (p425).",
@@ -388,12 +388,12 @@ Undertake it only after careful patient selection and examination for final faci
             ["Which investigation shows active condylar growth?", "Where does hemimandibular hyperplasia stop?", "Open bite in asymmetric prognathism?"],
         ),
         [
-            ("Classification of Facial Asymmetry", """(`OMS Reference` [p423], Table 25.8)
+            ("Classification of Facial Asymmetry", """(OMS p423, Table 25.8)
 
 1. Asymmetrical mandibular prognathism: (a) with anterior open bite, (b) without anterior open bite.
 2. Unilateral condylar hyperplasia: (a) hemimandibular elongation, (b) hemimandibular hyperplasia.
 3. Hemifacial hypertrophy (rare)."""),
-            ("Asymmetrical Mandibular Prognathism", """(`OMS Reference` [p421-p423])
+            ("Asymmetrical Mandibular Prognathism", """(`OMS Reference` [p421-423])
 
 **With anterior open bite**
 

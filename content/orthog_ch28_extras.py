@@ -12,7 +12,7 @@ def _bar(x, y, w, fill="#ffffff"):
 
 
 def _svg_phases():
-    body = _title("Phases of distraction (OMS Reference p482)")
+    body = _title("Phases of distraction (OMS p482)")
     for i, (name, sub, gap, pal) in enumerate((("Latency", "3 to 5 days, callus", 6, _AMB), ("Distraction", "1 mm per day", 44, _RED), ("Consolidation", "6 to 12 weeks", 44, _GRN))):
         x = 14 + i * 210
         fill = "#fde68a" if i < 2 else "#cbd5e1"
@@ -25,7 +25,7 @@ def _svg_phases():
 
 
 def _svg_types():
-    body = _title("Monofocal, bifocal, trifocal (OMS Reference p483)")
+    body = _title("Monofocal, bifocal, trifocal (OMS p483)")
     body += _t(14, 58, "Monofocal", 10, "#0f172a", weight="bold")
     body += _bar(130, 40, 200) + _bar(366, 40, 200) + '<rect x="330" y="44" width="36" height="26" fill="#fde68a"/>'
     body += _line(380, 90, 430, 90)
@@ -40,7 +40,7 @@ def _svg_types():
 
 
 def _svg_regenerate():
-    body = _title("Zones of the regenerate (OMS Reference p483-p484)")
+    body = _title("Zones of the regenerate (OMS p483-484)")
     body += '<rect x="40" y="50" width="130" height="90" fill="#e2e8f0" stroke="#475569" stroke-width="1.8"/>'
     body += '<rect x="470" y="50" width="130" height="90" fill="#e2e8f0" stroke="#475569" stroke-width="1.8"/>'
     body += '<rect x="170" y="50" width="90" height="90" fill="#bbf7d0" stroke="#15803d"/>'
@@ -56,7 +56,7 @@ def _svg_regenerate():
 
 
 def _svg_distractor():
-    body = _title("Distractor: nut, bolt and rod (OMS Reference p484)")
+    body = _title("Distractor: nut, bolt and rod (OMS p484)")
     body += '<rect x="60" y="120" width="220" height="70" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>'
     body += '<rect x="360" y="120" width="220" height="70" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>'
     body += '<rect x="280" y="128" width="80" height="54" fill="#fde68a"/>'
@@ -109,7 +109,7 @@ _add("orthog_ch28_devices", _svg_distractor(), [
     ("Internal", "Semi-buried", "Fixed vector", "p485."),
     ("Tooth borne", "Hyrax", "Midsymphysis", "p484."),
 ])
-_add("orthog_ch28_indications", _flow("Where distraction is used (OMS Reference p485-p486)", [
+_add("orthog_ch28_indications", _flow("Where distraction is used (OMS p485-486)", [
     ("Mandible", "advancement beyond 10 mm, ramus height, widening"), ("Maxilla", "advancement beyond 8 mm, cleft"),
     ("Alveolus", "height and width before implants"), ("Defects", "transport disk after tumour or trauma"),
     ("Cranium", "craniosynostosis"), ("Gain", "minimal relapse, no graft"),
@@ -122,7 +122,7 @@ _add("orthog_ch28_indications", _flow("Where distraction is used (OMS Reference 
     ("Maxilla", ">8 mm", "Relapse", "p486."),
     ("Alveolus", "Implant site", "Height and width", "p486."),
 ])
-_add("orthog_ch28_mandibular", _flow("Mandibular distraction (OMS Reference p486-p494)", [
+_add("orthog_ch28_mandibular", _flow("Mandibular distraction (OMS p486-494)", [
     ("Growth deficiency", "syndromic and non-syndromic"), ("Occlusal cant", "Le Fort I distraction or MMF"),
     ("Airway", "sleep apnea, Pierre Robin"), ("Crowding", "midline widening"),
     ("Orthodontics", "from planning stage"), ("Growing child", "asymmetry may recur"),
@@ -135,7 +135,7 @@ _add("orthog_ch28_mandibular", _flow("Mandibular distraction (OMS Reference p486
     ("Airway", "Advance", "Infants", "p490."),
     ("Widening", "Midline", "Crowding", "p490."),
 ])
-_add("orthog_ch28_maxillary", _flow("Midface distraction (OMS Reference p490)", [
+_add("orthog_ch28_maxillary", _flow("Midface distraction (OMS p490)", [
     ("Cleft", "severe maxillary hypoplasia"), ("Syndromes", "Crouzon, Apert"), ("Over 8 mm", "more stable than surgery"),
     ("RED", "Le Fort I, II, III, monoblock"),
 ]), [
@@ -147,7 +147,7 @@ _add("orthog_ch28_maxillary", _flow("Midface distraction (OMS Reference p490)", 
     ("Le Fort III", "Midface", "Crouzon", "p497."),
     ("Monoblock", "Forehead and face", "RED", "p495."),
 ])
-_add("orthog_ch28_cranial", _flow("Cranial distraction (OMS Reference p501)", [
+_add("orthog_ch28_cranial", _flow("Cranial distraction (OMS p501)", [
     ("Fused sutures", "vault cannot grow"), ("Raised pressure", "copper beaten skull, herniation"),
     ("Osteotomy", "parallel to fused sutures"), ("Distract", "vault volume increases"),
 ], cols=4), [

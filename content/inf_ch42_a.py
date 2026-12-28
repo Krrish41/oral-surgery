@@ -23,7 +23,7 @@ CHAPTERS = [
         "category": "Orofacial Infections",
         "reading_time": "10 min read",
         "key_points": [
-            "Orofacial and neck infections spread by the path of least resistance through connective tissue and along fascial planes; they range from periapical abscess to superficial and deep neck infections (OMS Reference, p851).",
+            "Orofacial and neck infections spread by the path of least resistance through connective tissue and along fascial planes; they range from periapical abscess to superficial and deep neck infections (OMS p851).",
             "General classification by origin: odontogenic (the majority), traumatic, implant surgery, reconstructive surgery, contaminated needle punctures, others (infected antrum, salivary gland afflictions) and secondary to oral malignancies (p851).",
             "Odontogenic sources: pulp disease, periodontal disease, secondarily infected cysts or odontomes, remaining root fragment, residual infection and pericoronal infection; they present as periapical, periodontal, infected cyst, residual and pericoronal abscess (p851).",
             "Serious dental infection spreading beyond the tooth socket is more common from pulpal infection than from periodontal infection (p852).",
@@ -76,7 +76,7 @@ Irrespective of the original source, once the infection has been established wit
             },
             {
                 "title": "3. Pathways of Odontogenic Infection and the Types of Infection",
-                "content": """(`OMS Reference` [p852]; Fig. 42.1)
+                "content": """(OMS p852; Fig. 42.1)
 
 Serious dental infection, spreading beyond the tooth socket, is **more common due to pulpal infection than periodontal infection.**
 
@@ -137,7 +137,7 @@ The infection follows the path of least resistance. **The important and deciding
             },
             {
                 "title": "6. Chronic Stage and General Course of an Odontogenic Abscess",
-                "content": """(`OMS Reference` [p853-p854])
+                "content": """(`OMS Reference` [p853-854])
 
 **Chronic stage.** The odontogenic infection can present as:
 
@@ -152,7 +152,7 @@ The infection follows the path of least resistance. **The important and deciding
 | **Early** | **Intrabony collection of pus.** The adjoining soft tissues do not undergo any necrosis |
 | **Intermediate** | **Perforation of the cortex:** the infection progresses; soft tissues become **indurated and brawny.** Subsequently a small area of **central softening** can be palpated: central necrosis due to bacterial propagation and loss of blood supply. It is sometimes difficult to judge whether to do incision and drainage. If there is a **firm, brawny swelling, suppuration usually occurs unless the causative microorganisms are streptococci** |
 
-Some clinicians feel this is the time to intervene surgically, either by **(i) incision and drainage, or (ii) extraction of the offending tooth, while the soft tissues are still soft and doughy to touch.** The intervention **removes the source of infection;** the soft tissues may not progress to suppuration and may undergo resolution `[p853-p854]`.
+Some clinicians feel this is the time to intervene surgically, either by **(i) incision and drainage, or (ii) extraction of the offending tooth, while the soft tissues are still soft and doughy to touch.** The intervention **removes the source of infection;** the soft tissues may not progress to suppuration and may undergo resolution `[p853-854]`.
 
 **If untreated or improperly treated, acute or chronic infection can lead to** `[p854]`: focal osteomyelitis; widespread osteomyelitis; fistulous tract (intraoral or extraoral) formation; intraoral or cutaneous soft tissue abscess; cellulitis; bacteremia-septicemia; deep facial space infection; ascending facial cerebral infection."""
             },
@@ -172,7 +172,7 @@ Microorganisms from the infected pulp invade periapical tissues, usually through
             },
             {
                 "title": "8. Acute Dentoalveolar Abscess and Acute Periodontal Abscess (Table 42.2)",
-                "content": """(`OMS Reference` [p854-p855])
+                "content": """(`OMS Reference` [p854-855])
 
 **Acute dentoalveolar abscess** is **a continuation of periapical abscess** `[p854]`.
 
@@ -244,7 +244,7 @@ Microorganisms from the infected pulp invade periapical tissues, usually through
                     ["Presence of pus", "No", "Yes"],
                     ["Degree of seriousness", "Greater", "Less"],
                     ["Bacteria", "Aerobic", "Anaerobic/mixed"],
-                    ["Source", "OMS Reference [p852]", ""]
+                    ["Source", "OMS p852", ""]
                 ]
             },
             {
@@ -259,7 +259,7 @@ Microorganisms from the infected pulp invade periapical tissues, usually through
                     ["Tenderness to percussion", "Present", "Present"],
                     ["Mobility", "Later stages", "Early stage"],
                     ["Origin", "Arises from pulp", "Arises in relation to periodontal pocket"],
-                    ["Source", "OMS Reference [p854]", ""]
+                    ["Source", "OMS p854", ""]
                 ]
             }
         ],
@@ -275,7 +275,7 @@ Microorganisms from the infected pulp invade periapical tissues, usually through
             "Differentiate acute periapical from acute dentoalveolar abscess. (Answer: Periapical remains within alveolar bone; dentoalveolar has crossed the bone and is localized in neighboring soft tissue. [p853])",
             "Which spaces are involved by the second and third molars versus the premolars and first molars, and why? (Answer: Submandibular space, as the apices lie below the mylohyoid line; sublingual space, as the apices lie above it. [p853])",
             "Describe the chronic stage of an odontogenic infection. (Answer: Chronic fistulous tract or sinus, chronic osteomyelitis, cervicofacial actinomycosis; an extraoral sinus leaves a thickened, puckered, depressed scar. [p853])",
-            "Describe the general course of an odontogenic abscess. (Answer: Early: intrabony pus; intermediate: cortical perforation, brawny induration, central softening; intervention by incision and drainage or extraction while tissue is still doughy. [p853-p854])",
+            "Describe the general course of an odontogenic abscess. (Answer: Early: intrabony pus; intermediate: cortical perforation, brawny induration, central softening; intervention by incision and drainage or extraction while tissue is still doughy. [p853-854])",
             "What can untreated infection lead to? (Answer: Focal or widespread osteomyelitis, fistulous tract, soft tissue abscess, cellulitis, bacteremia-septicemia, deep facial space infection, ascending facial cerebral infection. [p854])",
             "Give the causes of infective necrosis of the pulp. (Answer: Carious involvement, contaminated traumatic exposure, sterile necrosis from torn apical vessels, chemical or thermal damage. [p854])",
             "Through what routes do pulp organisms reach the periapical tissue? (Answer: Apical foramina, accessory canals, endodontic perforation, opening in the floor of a primary molar pulp chamber, surface resorption, root fracture. [p854])",
@@ -291,7 +291,7 @@ Microorganisms from the infected pulp invade periapical tissues, usually through
         "category": "Orofacial Infections",
         "reading_time": "9 min read",
         "key_points": [
-            "Aerobes in odontogenic infection are mainly gram-positive cocci, mostly viridans streptococci (Streptococcus milleri, S. sanguis, S. salivarius, S. mutans), also called alpha-hemolytic streptococci, about 80% of the aerobic bacteria (OMS Reference, p855).",
+            "Aerobes in odontogenic infection are mainly gram-positive cocci, mostly viridans streptococci (Streptococcus milleri, S. sanguis, S. salivarius, S. mutans), also called alpha-hemolytic streptococci, about 80% of the aerobic bacteria (OMS p855).",
             "Anaerobes: peptococci (the same as peptostreptococci by DNA probe), oropharyngeal Bacteroides (Porphyromonas and Prevotella) and Fusobacterium; Prevotella intermedius, Porphyromonas gingivalis and P. endodontalis appear the most pathogenic (p855).",
             "Gram-negative anaerobic rods are about 25% resistant to penicillin V and nearly 50% resistant to cephalexin and other first generation cephalosporins; Fusobacterium is usually sensitive to penicillin but frequently resistant to erythromycin (p855).",
             "Fusobacterium with S. milleri is commonly seen in aggressive infections descending into the lateral pharyngeal and retropharyngeal spaces and the mediastinum (p855).",
@@ -354,7 +354,7 @@ Microorganisms from the infected pulp invade periapical tissues, usually through
             },
             {
                 "title": "4. Choice of Antibiotic",
-                "content": """(`OMS Reference` [p855-p856])
+                "content": """(`OMS Reference` [p855-856])
 
 - **Initially always empirical** selection, based on knowledge of the microbiology of the oral infection flora. Later, **culture and sensitivity** results decide a **specific antibiotic.**
 - **Penicillin** has been the empirical drug of choice for many decades. Studies now show that **beta-lactamase producing organisms such as Bacteroides are insensitive to penicillin; about 30% of the microorganisms are reported resistant.**
@@ -417,7 +417,7 @@ Microorganisms from the infected pulp invade periapical tissues, usually through
                     ["Habitat", "Mouth", "Gut"],
                     ["Role in odontogenic infection", "Contributes", "Rarely seen in the oral cavity; mostly do not cause it"],
                     ["Members", "Porphyromonas (P. asacchrolyticus, P. gingivalis, P. endodontalis); Prevotella (P. melaninogenicus, P. buccae, P. intermedius, P. oralis, P. loescheii, P. ruminicola, P. denticola)", "B. fragilis, B. vidgatis, B. distasonis, B. thetaiotaomicron, B. ovatis"],
-                    ["Source", "OMS Reference [p855]", ""]
+                    ["Source", "OMS p855", ""]
                 ]
             },
             {
@@ -427,7 +427,7 @@ Microorganisms from the infected pulp invade periapical tissues, usually through
                     ["Action", "Independently destroy the invading organisms", "Only prevent multiplication of bacteria"],
                     ["Dependence on host", "Not dependent", "Depend on host defense mechanisms for eradication"],
                     ["Preference", "Preferred", "Less preferred"],
-                    ["Source", "OMS Reference [p863]", ""]
+                    ["Source", "OMS p863", ""]
                 ]
             }
         ],
@@ -442,7 +442,7 @@ Microorganisms from the infected pulp invade periapical tissues, usually through
             "What does medical therapy consist of? (Answer: Hydration, soft or liquid high-protein diet, analgesics and antiseptic mouthwashes. [p855])",
             "When can an abscess be treated without antibiotics? (Answer: In a noncompromised patient with a well localized abscess, by surgical drainage and dental therapy. [p855])",
             "When is antibiotic cover mandatory? (Answer: Poorly localized extensive abscess, diffuse cellulitis, compromised patients, and systemic signs such as trismus, airway compromise, fever; also diabetics, immunosuppressed, alcoholics, IV drug abusers, renal dialysis. [p855])",
-            "Why may penicillin fail? (Answer: Beta-lactamase producing organisms such as Bacteroides are insensitive; about 30% are resistant; metronidazole can supplement penicillin. [p855-p856])",
+            "Why may penicillin fail? (Answer: Beta-lactamase producing organisms such as Bacteroides are insensitive; about 30% are resistant; metronidazole can supplement penicillin. [p855-856])",
             "Which other antibiotics are useful orally and parenterally? (Answer: Oral clindamycin, amoxicillin-clavulanic acid, 1st and 2nd generation cephalosporins; parenterally in compromised patients clindamycin alone or with gentamycin, or cephalosporins. [p856])",
             "List the indications for antibiotics. (Answer: Acute onset, diffuse infection, compromised host defenses, fascial space involvement, severe pericoronitis, osteomyelitis. [p863])",
             "On what basis is the antibiotic selected? (Answer: Empiric if no culture is available; Gram stain of pus smear; bactericidal preferred; narrowest effective spectrum. [p863])",
@@ -458,7 +458,7 @@ Microorganisms from the infected pulp invade periapical tissues, usually through
         "category": "Orofacial Infections",
         "reading_time": "10 min read",
         "key_points": [
-            "Routes of spread: direct continuity through tissues; lymphatics to regional nodes and then bloodstream; bloodstream (thrombophlebitis through emissary veins to the cavernous sinus, bacteremia, septicemia, pyemia with embolic abscesses) (OMS Reference, p857).",
+            "Routes of spread: direct continuity through tissues; lymphatics to regional nodes and then bloodstream; bloodstream (thrombophlebitis through emissary veins to the cavernous sinus, bacteremia, septicemia, pyemia with embolic abscesses) (OMS p857).",
             "General factors: host resistance (humoral: immunoglobulins and complement; cellular: polymorphs, monocytes, lymphocytes, macrophages), virulence of microorganisms, and compromised host defenses (p858).",
             "Barriers: alveolar bone first, then periosteum (better developed in the mandible, giving a subperiosteal abscess), then adjacent muscles and fascia (p858).",
             "Maxillary incisor and cuspid roots lie closer to the thin labial plate, so infections show as vestibular abscesses; maxillary molar infections exit buccally, palatally or posteriorly, usually in the buccal vestibule (p859).",
@@ -524,7 +524,7 @@ Some infections progress more rapidly into deep fascial spaces than others, beca
             },
             {
                 "title": "5. Local Factors: Barriers and Pathways of Dental Infection",
-                "content": """(`OMS Reference` [p858-p859])
+                "content": """(`OMS Reference` [p858-859])
 
 Once the balance between host resistance and bacterial pathogenicity is lost in favor of the invading organisms, spread progresses. The **intact anatomical barriers** are:
 
@@ -599,7 +599,7 @@ The fate of a dentoalveolar abscess depends on the **anatomic position of the ro
                     ["Maxillary molars", "Buccally (common site buccal vestibule), palatally (uncommon, long palatal roots) or posteriorly to masticator, pharyngeal and infratemporal spaces"],
                     ["Mandibular incisors and cuspids", "Bulging erythematous mass in the labial sulcus; submental space if deeper to mentalis"],
                     ["Mandibular third molars", "Pericoronitis; buccal vestibule, buccal space, masticator space, parapharyngeal spaces"],
-                    ["Source", "OMS Reference [p859]"]
+                    ["Source", "OMS p859"]
                 ]
             }
         ],
@@ -614,7 +614,7 @@ The fate of a dentoalveolar abscess depends on the **anatomic position of the ro
             "List causes of compromised host defenses. (Answer: Uremia, alcoholism, malnutrition, severe diabetes; leukemia, lymphoma, malignant tumors; chemotherapeutic and immunosuppressive drugs. [p858])",
             "Name the anatomical barriers to spread in order. (Answer: Alveolar bone, periosteum, adjacent muscles and fascia. [p858])",
             "What is the role of the periosteum? (Answer: Better developed in the mandible; delays spread and leads to a subperiosteal abscess, but offers little resistance. [p858])",
-            "Describe the pathways of a dental infection once it crosses the apex. (Answer: Focal osteomyelitis if confined, widespread osteomyelitis into medullary spaces, fistulous tracts through alveolar bone into soft tissue. [p858-p859])",
+            "Describe the pathways of a dental infection once it crosses the apex. (Answer: Focal osteomyelitis if confined, widespread osteomyelitis into medullary spaces, fistulous tracts through alveolar bone into soft tissue. [p858-859])",
             "What anatomical factors influence the direction of spread? (Answer: Site of source in the jaw, point where pus escapes (labiolingual or buccopalatal), and natural barriers such as fascia, muscle and bone. [p859])",
             "How do maxillary incisor and cuspid infections present? (Answer: As vestibular submucosal abscesses or fistulae in the labial sulcus, as the roots are close to the thin labial plate. [p859])",
             "Describe the spread of maxillary molar infection. (Answer: Buccal vestibule commonly, palatal uncommon, posterior spread to masticator, pharyngeal and infratemporal spaces; sinus involvement is not common. [p859])",
@@ -630,12 +630,12 @@ The fate of a dentoalveolar abscess depends on the **anatomic position of the ro
         "category": "Orofacial Infections",
         "reading_time": "11 min read",
         "key_points": [
-            "A toxic patient with central nervous system changes and airway compromise needs immediate hospitalization, aggressive medical treatment and aggressive surgical intervention including intubation and tracheostomy (OMS Reference, p859).",
+            "A toxic patient with central nervous system changes and airway compromise needs immediate hospitalization, aggressive medical treatment and aggressive surgical intervention including intubation and tracheostomy (OMS p859).",
             "Pulse rate rises 10 beats per minute for each degree of rise in temperature (p860).",
             "Cardinal signs: rubor, tumor, calor, dolor and functio laesa; fever is one of the most consistent signs (normal oral temperature 97.7-99.5 degrees F) (p860).",
-            "Acute lymphadenopathy: soft, tender, enlarged nodes with edema and erythema; chronic: firm, nontender, enlarged, no edema (p860-p861).",
+            "Acute lymphadenopathy: soft, tender, enlarged nodes with edema and erythema; chronic: firm, nontender, enlarged, no edema (p860-861).",
             "Radiographs: intraoral periapical, OPG, lateral oblique mandible, AP and lateral neck for soft tissue (retropharyngeal space) (p861).",
-            "CT is the gold standard in head and neck imaging and the most widely used advanced modality for fascial infections; submandibular lymph nodes are homogeneous, nonenhancing and never exceed 1.5 cm (p861-p862).",
+            "CT is the gold standard in head and neck imaging and the most widely used advanced modality for fascial infections; submandibular lymph nodes are homogeneous, nonenhancing and never exceed 1.5 cm (p861-862).",
             "In masticator space infection CT shows cellulitis without pus (no drainage), osteomyelitis (subperiosteal drainage), multiple spaces (extensive drainage) or confined pus (intraoral drainage) (p863)."
         ],
         "clinical_pearl": "Measure the interincisal opening and the vital signs at the first visit: they are the baseline for progression, and a patient who is toxic, has CNS changes or airway compromise goes straight to hospital.",
@@ -658,7 +658,7 @@ The fate of a dentoalveolar abscess depends on the **anatomic position of the ro
             },
             {
                 "title": "2. Quick Assessment and History",
-                "content": """(`OMS Reference` [p859-p860])
+                "content": """(`OMS Reference` [p859-860])
 
 Patients present with signs and symptoms ranging from unimportant to extremely serious; a **quick assessment** is a must. If the patient is **(i) toxic, (ii) exhibits central nervous system changes, and (iii) has airway compromise,** then: **immediate hospitalization; aggressive medical treatment; aggressive surgical intervention (including intubation and tracheostomy).**
 
@@ -694,7 +694,7 @@ The basic principles of evaluation must be followed: **complete history, physica
             },
             {
                 "title": "4. Clinical Features: Signs of Infection",
-                "content": """(`OMS Reference` [p860-p861])
+                "content": """(`OMS Reference` [p860-861])
 
 The **cardinal signs of inflammation** are usually present to some extent:
 
@@ -733,13 +733,13 @@ The **cardinal signs of inflammation** are usually present to some extent:
 
 **CT findings in fascial space involvement:** edema and ill-definition of muscles (**myositis**) and fascial planes (**fasciitis**); **airway displacement** or deformity of soft tissues; **air from gas-forming pathogens;** enhancing inflammatory masses; **fluid collection within the involved space;** **abscess formation shown as a hypodense area of exudate or necrotic tissue surrounded by an enhancing wall;** and **osteomyelitis** of the involved bone.
 
-**Interventional procedures** `[p861-p862]`: **fine needle aspiration cytology (FNAC)** of fluid collection to obtain material for microbial analysis; **abscess drainage and drain placement** can be done under CT guidance."""
+**Interventional procedures** `[p861-862]`: **fine needle aspiration cytology (FNAC)** of fluid collection to obtain material for microbial analysis; **abscess drainage and drain placement** can be done under CT guidance."""
             },
             {
                 "title": "7. CT Anatomy of the Spaces and CT in Masticator Space Infection",
-                "content": """(`OMS Reference` [p862-p863]; Figs 42.6 and 42.7)
+                "content": """(OMS p862-863; Figs 42.6 and 42.7)
 
-**Submandibular space, normal axial view** `[p862-p863]`
+**Submandibular space, normal axial view** `[p862-863]`
 
 - **Submandibular space proper:** the **superficial lobe of the submandibular gland** is a well-defined soft tissue density, usually surrounded by a flat plane.
 - **Submandibular lymph nodes:** **homogeneous, nonenhancing, never exceeding 1.5 cm in diameter.**
@@ -762,7 +762,7 @@ The **cardinal signs of inflammation** are usually present to some extent:
                 "content": """* **Triad needing immediate hospitalization?** Toxic, CNS changes, airway compromise `[p859]`.
 * **Pulse change with fever?** 10 beats per minute per degree `[p860]`.
 * **Normal oral temperature?** 97.7 to 99.5 degrees F `[p860]`.
-* **Acute versus chronic nodes?** Soft, tender, edema versus firm, nontender `[p860-p861]`.
+* **Acute versus chronic nodes?** Soft, tender, edema versus firm, nontender `[p860-861]`.
 * **Uvula in tonsillar pillar swelling?** Deviated away from the affected side `[p860]`.
 * **Gold standard imaging?** CT `[p861]`.
 * **Normal submandibular node size?** Not more than 1.5 cm, homogeneous, nonenhancing `[p862]`.
@@ -770,7 +770,7 @@ The **cardinal signs of inflammation** are usually present to some extent:
             },
             {
                 "title": "Rapid-Fire One-Liners (Viva Drill)",
-                "content": """* **History items?** *Onset, toothache, headache, chills, previous hospitalization, trauma, recurrent infection, swelling rate, airway difficulty* `[p859-p860]`.
+                "content": """* **History items?** *Onset, toothache, headache, chills, previous hospitalization, trauma, recurrent infection, swelling rate, airway difficulty* `[p859-860]`.
 * **Dolor mechanisms?** *Pressure on nerve endings, kinins, histamine, bradykinin, loss of tonicity, functio laesa* `[p860]`.
 * **Fever mimics?** *Rheumatoid arthritis, thyrotoxicosis, lymphoma, postoperative state* `[p860]`.
 * **Chills indicate?** *Bacteremia and pyogenic abscesses* `[p860]`.
@@ -797,7 +797,7 @@ The **cardinal signs of inflammation** are usually present to some extent:
                     ["Tenderness", "Tender", "Nontender"],
                     ["Size", "Enlarged", "Enlarged"],
                     ["Surrounding tissue", "Edematous; overlying skin erythematous", "Edema may not be present"],
-                    ["Source", "OMS Reference [p860-p861]", ""]
+                    ["Source", "OMS p860-861", ""]
                 ]
             },
             {
@@ -808,26 +808,26 @@ The **cardinal signs of inflammation** are usually present to some extent:
                     ["Osteomyelitis", "Subperiosteal drainage"],
                     ["Multiple spaces involved", "More extensive drainage procedure"],
                     ["Pus confined to the masticator space", "Intraoral drainage"],
-                    ["Source", "OMS Reference [p863]"]
+                    ["Source", "OMS p863"]
                 ]
             }
         ],
         "must_draw": "Draw the evaluation flow chart for an orofacial infection from quick assessment to CT, with the CT findings of a fascial space abscess.",
         "viva_questions": [
             "How is a patient with orofacial infection assessed quickly? (Answer: Toxic, CNS changes and airway compromise mean immediate hospitalization, aggressive medical treatment and aggressive surgical intervention including intubation and tracheostomy. [p859])",
-            "What does the history of an orofacial infection include? (Answer: Present illness and onset, toothache, headache, chills, previous hospitalization, previous trauma, recurrent infections, rate of swelling increase, airway difficulty. [p859-p860])",
+            "What does the history of an orofacial infection include? (Answer: Present illness and onset, toothache, headache, chills, previous hospitalization, previous trauma, recurrent infections, rate of swelling increase, airway difficulty. [p859-860])",
             "What is included in the general examination? (Answer: Thorax, abdomen, extremities, heart and murmurs, vital signs; pulse rises 10 per minute per degree of temperature. [p860])",
             "Describe the extraoral examination. (Answer: Inspection of skin, swelling, injuries, fixation of skin or mucosa, sinus or fistula; palpation of size, tenderness, temperature, fluctuation, bone, salivary glands and regional nodes. [p860])",
             "Describe the intraoral examination. (Answer: Oropharynx with tongue depressed for tonsillar pillar swelling and uvula deviation, interincisal opening for trismus, teeth, swelling and fistulae, percussion, heat and cold and electric pulp tests, Stenson's and Wharton's ducts, soft palate and tonsillar fossa. [p860])",
             "Explain the cardinal signs of inflammation. (Answer: Rubor from vasodilation, tumor from exudate or pus, calor from warm blood and increased metabolism, dolor from nerve pressure and kinins, functio laesa as loss of function. [p860])",
             "What conditions cause fever other than infection? (Answer: Rheumatoid arthritis, thyrotoxicosis, lymphoma and the postoperative state. [p860])",
-            "Distinguish acute from chronic lymphadenopathy. (Answer: Acute: soft, tender, edema and erythema; chronic: firm, nontender, no edema. [p860-p861])",
+            "Distinguish acute from chronic lymphadenopathy. (Answer: Acute: soft, tender, edema and erythema; chronic: firm, nontender, no edema. [p860-861])",
             "List the symptoms of possible life-threatening infection. (Answer: Respiratory impairment, difficulty swallowing, impaired vision or eye movement, change in voice quality, lethargy, decreased consciousness, agitation from hypoxia. [p861])",
             "List the signs of toxicity. (Answer: Pallor, rapid respiration, throbbing pulse, fever, shivering, ill appearance, lethargy, diaphoresis. [p861])",
             "What CNS changes may accompany infection? (Answer: Decreased consciousness, meningeal irritation (severe headache, stiff neck, vomiting), eyelid edema and abnormal eye signs. [p861])",
             "Which radiographs are used? (Answer: Intraoral periapical, OPG, lateral oblique mandible, AP and lateral neck for retropharyngeal infection. [p861])",
             "What does CT show in fascial space infection? (Answer: Extent and epicenter of inflammation, myositis-fasciitis versus abscess, airway status, nodes, osseous involvement, gas, fluid, hypodense abscess with enhancing wall. [p861])",
-            "Describe the CT anatomy of the submandibular space. (Answer: Superficial lobe of the gland, nodes homogeneous and under 1.5 cm, mylohyoid band or sling, genioglossus with lingual septum, low density space between mandible and mylohyoid. [p862-p863])",
+            "Describe the CT anatomy of the submandibular space. (Answer: Superficial lobe of the gland, nodes homogeneous and under 1.5 cm, mylohyoid band or sling, genioglossus with lingual septum, low density space between mandible and mylohyoid. [p862-863])",
             "What can CT show in masticator space infection? (Answer: Cellulitis without pus (no drainage), osteomyelitis (subperiosteal drainage), multiple spaces (extensive drainage), confined pus (intraoral drainage). [p863])"
         ]
     }

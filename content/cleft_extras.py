@@ -53,7 +53,7 @@ def _add(tid, svg, cards, preset_title, types):
 
 
 def _svg_risk():
-    body = _title("Recurrence risk and side ratio (OMS Reference p800)")
+    body = _title("Recurrence risk and side ratio (OMS p800)")
     rows = [("One affected child", "4%", 4), ("One affected parent", "2-4%", 4), ("Two affected children", "9%", 9),
             ("One child and one parent", "14-17%", 17)]
     for i, (name, val, w) in enumerate(rows):
@@ -81,7 +81,7 @@ _add("cleft_ch40_incidence_etiology", _svg_risk(), [
 
 
 def _svg_embryo():
-    body = _title("Facial processes and the palate (OMS Reference p801-p802)")
+    body = _title("Facial processes and the palate (OMS p801-802)")
     body += _p("M70,60 C90,30 230,30 250,60 C255,95 210,105 160,105 C110,105 65,95 70,60 Z", "#e0f2fe")
     body += _lab(160, 56, "frontonasal prominence", "middle", bold=True)
     for x in (118, 178):
@@ -121,7 +121,7 @@ _add("cleft_ch40_embryology", _svg_embryo(), [
 
 
 def _svg_striped_y():
-    body = _title("Kernahan's striped Y (OMS Reference p805)")
+    body = _title("Kernahan's striped Y (OMS p805)")
     blocks = [
         ("1", "M180,40 h50 v40 h-50 Z", 205, 64), ("2", "M180,80 h50 v40 h-50 Z", 205, 104),
         ("3", "M180,120 L230,120 L320,160 L320,200 C250,200 180,170 180,120 Z", 232, 160),
@@ -158,7 +158,7 @@ _add("cleft_ch40_classification_syndromes", _svg_striped_y(), [
 
 
 def _svg_problems():
-    return _flow("What the cleft disturbs (OMS Reference p806-p808)", [
+    return _flow("What the cleft disturbs (OMS p806-808)", [
         ("Lip and nose", "lost orbicularis sphincter; flared low ala; short columella"),
         ("Feeding", "no negative pressure; spoon feed upright and burp"),
         ("Hearing", "tube fails to open; otitis media 22-88%"),
@@ -182,7 +182,7 @@ _add("cleft_ch40_problems_feeding_speech", _svg_problems(), [
 
 
 def _svg_timeline():
-    return _flow("Cleft care by age (OMS Reference p808-p809)", [
+    return _flow("Cleft care by age (OMS p808-809)", [
         ("16 weeks in utero", "ultrasound diagnosis"),
         ("Birth to 3 months", "counselling, hearing test, NAM"),
         ("10-12 weeks", "lip repair and tip rhinoplasty"),
@@ -208,7 +208,7 @@ _add("cleft_ch40_management_protocol", _svg_timeline(), [
 
 
 def _svg_nam():
-    body = _title("Nasoalveolar moulding appliance (OMS Reference p809-p810)")
+    body = _title("Nasoalveolar moulding appliance (OMS p809-810)")
     body += _p("M150,220 C150,90 230,56 320,56 C410,56 490,90 490,220 L440,220 C440,130 390,104 320,104 C250,104 200,130 200,220 Z", _PAL)
     body += _p("M284,56 L306,56 L312,106 L292,108 Z", _GAP, _GAP)
     body += _p("M176,220 C176,112 240,82 320,82 C400,82 464,112 464,220", stroke="#1d4ed8", width=12)
@@ -238,7 +238,7 @@ _add("cleft_ch40_nam", _svg_nam(), [
 
 
 def _svg_graft():
-    body = _title("Secondary alveolar bone graft (OMS Reference p810-p812)")
+    body = _title("Secondary alveolar bone graft (OMS p810-812)")
     body += _p("M80,80 C200,52 440,52 560,80 L540,150 C430,130 210,130 100,150 Z", "#f5e6c8")
     body += _p("M414,60 L452,63 L444,143 L420,141 Z", "#bbf7d0", "#15803d")
     for x in (114, 156, 198, 240, 282, 328, 376, 462, 506):
@@ -271,7 +271,7 @@ def _lip_base(body):
 
 
 def _svg_millard():
-    body = _title("Millard's rotation advancement: markings (OMS Reference p812-p814)")
+    body = _title("Millard's rotation advancement: markings (OMS p812-814)")
     body = _lip_base(body)
     body += _p("M194,149 C206,120 204,96 176,82", stroke=_CUT, width=2.4)
     body += _p("M300,156 C296,126 294,104 306,86 C318,74 340,70 352,78", stroke=_CUT, width=2.4)
@@ -302,7 +302,7 @@ _add("cleft_ch40_unilateral_lip_repair", _svg_millard(), [
 
 
 def _svg_bilateral():
-    body = _title("Bilateral cleft lip: parts and marking points (OMS Reference p815-p817)")
+    body = _title("Bilateral cleft lip: parts and marking points (OMS p815-817)")
     body += _p("M90,58 C130,44 180,48 204,70 C212,110 210,140 196,158 C160,150 120,160 90,196 C70,170 68,90 90,58 Z", _SKIN)
     body += _p("M550,58 C510,44 460,48 436,70 C428,110 430,140 444,158 C480,150 520,160 550,196 C570,170 572,90 550,58 Z", _SKIN)
     body += _p("M278,52 C300,44 340,44 362,52 C378,100 376,136 360,156 C340,166 300,166 280,156 C264,136 262,100 278,52 Z", _SKIN)
@@ -336,7 +336,7 @@ _add("cleft_ch40_bilateral_lip_repair", _svg_bilateral(), [
 
 
 def _svg_palate():
-    body = _title("Palatal repair on greater palatine flaps (OMS Reference p819-p820)")
+    body = _title("Palatal repair on greater palatine flaps (OMS p819-820)")
     for ox, closed in ((0, False), (320, True)):
         body += _p(f"M{60+ox},236 C{60+ox},90 {100+ox},42 {160+ox},42 C{220+ox},42 {260+ox},90 {260+ox},236 Z", _PAL)
         for x, y in ((70, 190), (74, 154), (86, 118), (106, 86), (214, 86), (234, 118), (246, 154), (250, 190)):
@@ -379,7 +379,7 @@ CLEFT_COMPARISONS.extend([
 
 CLEFT_CHEAT_KEY_POINTS.append(
     "Cleft lip and palate (Ch 40): 1:700; left:right:bilateral 6:3:1; rule of 10 (10 weeks, 10 g, 10 lb); "
-    "palate before 6-12 months; NAM in the first 2-3 months; alveolar graft 9-12 years from iliac crest (OMS Reference, p799-p821).")
+    "palate before 6-12 months; NAM in the first 2-3 months; alveolar graft 9-12 years from iliac crest (OMS p799-821).")
 
 CLEFT_CHEAT_SECTIONS["ch40"] = {
     "title": "Cleft Lip and Palate (Ch 40): Numbers and Names",
@@ -388,11 +388,11 @@ CLEFT_CHEAT_SECTIONS["ch40"] = {
 | Incidence | **1:700** non-syndromic; Vellore **1:639** `[p800]` |
 | Recurrence risk | Child **4%**, two children **9%**, child and parent **14-17%** `[p800]` |
 | Palate development | Shelves **6th** week, fuse **7th** week `[p802]` |
-| Classifications | Davis and Ritchie **1922**, Veau **1931**, Rome **1967**, Kernahan Y `[p804-p805]` |
+| Classifications | Davis and Ritchie **1922**, Veau **1931**, Rome **1967**, Kernahan Y `[p804-805]` |
 | Commonest syndrome | **Van der Woude's** `[p806]` |
 | NAM | Grayson **1993**; first **2-3 months** `[p809]` |
 | Rule of 10 | **10 weeks, 10 g Hb, 10 lb** `[p812]` |
 | Lip technique | Millard rotation advancement **1955** `[p813]` |
 | Palate | Langenbeck, Veau **1931**, Wardill **1933-37** `[p819]` |
-| Alveolar graft | **9-12 years**, iliac crest `[p810-p812]` |""",
+| Alveolar graft | **9-12 years**, iliac crest `[p810-812]` |""",
 }

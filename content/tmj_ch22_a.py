@@ -20,7 +20,7 @@ CHAPTERS = [
         "Anatomy of the Temporomandibular Joint: Bony Components, Capsule, Ligaments and Articular Disk",
         "14 min read",
         [
-            "The TMJ (craniomandibular joint) is the articulation between the squamous temporal bone and the mandibular condyle: a bilateral diarthrodial, complex joint of two synovial joints that must function together (OMS Reference, p351).",
+            "The TMJ (craniomandibular joint) is the articulation between the squamous temporal bone and the mandibular condyle: a bilateral diarthrodial, complex joint of two synovial joints that must function together (OMS p351).",
             "Components: mandibular (glenoid) fossa, articular eminence, condyle, separating disk, fibrous capsule and extracapsular check ligaments (p351).",
             "Condyle: mediolateral 13-25 mm, anteroposterior 5.5-16 mm; 58% slightly convex, 25% flat, 12% pointed or angular, 3% rounded; covered by fibrocartilage, not hyaline cartilage (p352).",
             "Lateral (temporomandibular) ligament is the check ligament: limits anterior excursion and prevents posterior dislocation; accessory ligaments are sphenomandibular and stylomandibular (p353).",
@@ -49,7 +49,7 @@ The articulation consists of a mandibular (glenoid) fossa, an articular eminence
 - Occlusion of the teeth.
 
 Function is governed by sensory and motor branches of the **mandibular nerve** (third division of the trigeminal) and a few fibres of the facial nerve. Normally most of the masticatory force is borne by the dentition, but with **occlusal disharmony** a great deal of force can be shifted to the joint."""),
-            ("Cranial Component: Mandibular (Glenoid) Fossa", """(`OMS Reference` [p351-p352])
+            ("Cranial Component: Mandibular (Glenoid) Fossa", """(`OMS Reference` [p351-352])
 
 | Structure | Description and significance |
 |---|---|
@@ -110,7 +110,7 @@ The articular part is an **ovoid condylar process (head)** on a narrow mandibula
 |---|---|---|
 | **Sphenomandibular** | Flat band from the sphenoid spine and petrotympanic fissure, down and medial to the capsule, to the **lingula** | Remnant of **Meckel's cartilage**; important surgical landmark, as the **internal maxillary artery and auriculotemporal nerve** lie between it and the mandibular neck |
 | **Stylomandibular** | Dense thick band of **deep cervical fascia** from the styloid process to the mandibular angle | Accessory support only |"""),
-            ("Articular Disk (Meniscus)", """(`OMS Reference` [p353-p354])
+            ("Articular Disk (Meniscus)", """(`OMS Reference` [p353-354])
 
 The meniscus divides the articular space into two compartments; the two movements occur in separate compartments and one joint cannot operate without the other.
 
@@ -181,11 +181,11 @@ The thin intermediate zone between two thicker zones gives flexibility and lets 
         "TMJ: Blood Supply, Nerve Supply, Movements and Distinctive Features",
         "10 min read",
         [
-            "Nerve supply is from the mandibular nerve: auriculotemporal (largest), masseteric and a branch of the posterior deep temporal (OMS Reference, p355).",
+            "Nerve supply is from the mandibular nerve: auriculotemporal (largest), masseteric and a branch of the posterior deep temporal (OMS p355).",
             "Ginglymodiarthrodial joint: rotation in the lower space, translation of the condyle-disk complex in the upper space (p356).",
             "Opening is dominated by the digastric with the lateral pterygoid as trigger; closure by masseter, medial pterygoid and temporalis (p356).",
             "Retrusion is by the posterior fibres of temporalis; protrusion needs equal simultaneous contraction of both pterygoids (p356).",
-            "Classified as a complex, multiaxial, synovial, bicondylar, ginglymodiarthrodial joint, and the only joint with a rigid end point of closure (p356-p357).",
+            "Classified as a complex, multiaxial, synovial, bicondylar, ginglymodiarthrodial joint, and the only joint with a rigid end point of closure (p356-357).",
         ],
         "The lower compartment rotates and the upper compartment translates: every question on clicking, locking and dislocation starts from that one sentence.",
         (
@@ -211,7 +211,7 @@ The **mandibular nerve** (third division of the fifth cranial nerve) sends three
 1. **Auriculotemporal nerve**, the largest: posterior, medial and lateral parts of the joint.
 2. **Masseteric nerve.**
 3. A branch from the **posterior deep temporal nerve:** anterior parts of the joint."""),
-            ("Range and Determinants of Movement", """(`OMS Reference` [p355-p356])
+            ("Range and Determinants of Movement", """(`OMS Reference` [p355-356])
 
 The mandible can be **depressed, elevated, protruded or retruded**, and lateral excursions can be carried out. Normal patterns vary between individuals because of:
 
@@ -253,7 +253,7 @@ Muscle tone coordinates jaw movement; abnormal contraction of any one muscle dis
 | **Protrusion** | Equal and simultaneous contracture of lateral and medial pterygoids |
 | **Retrusion** | Posterior fibres of temporalis, assisted by middle and deep masseter, digastric and geniohyoid |
 | **Lateral movements** | Unilateral contracture of medial and lateral pterygoid of each side, acting alternately |"""),
-            ("Distinctive Characteristics of the TMJ", """(`OMS Reference` [p356-p357])
+            ("Distinctive Characteristics of the TMJ", """(`OMS Reference` [p356-357])
 
 The TMJ is classified as a **complex, multiaxial, synovial, bicondylar, ginglymodiarthrodial** joint.
 
@@ -299,7 +299,7 @@ The clinician must recognise these differences when contemplating corrective or 
         "Classification of Temporomandibular Joint Disorders and Trismus",
         "8 min read",
         [
-            "TMJ disorders are intra-articular (intrinsic) or extra-articular (extrinsic) in origin (OMS Reference, p357).",
+            "TMJ disorders are intra-articular (intrinsic) or extra-articular (extrinsic) in origin (OMS p357).",
             "Extrinsic: masticatory muscle disorders (splinting, MPD syndrome, myositis) and problems from extrinsic trauma (p357).",
             "Trismus is restriction of normal mouth opening from extra-articular causes; it is also called false ankylosis (p357).",
             "Classic iatrogenic trismus follows inferior alveolar nerve block: medial pterygoid hematoma and fibrosis, usually resolving in 1 to 2 weeks (p358).",
@@ -351,7 +351,7 @@ Because of these extra-articular factors, the function of the TMJ may be hampere
 It is brought about by extra-articular causes and is also labelled **false ankylosis**.
 
 > **Trismus:** "is also defined as a condition in which muscle spasm or contracture prevents opening of the mouth (due to infection or other conditions which alter muscle structure)." (`OMS Reference` [p357])"""),
-            ("Causes of Trismus", """(`OMS Reference` [p357-p358])
+            ("Causes of Trismus", """(`OMS Reference` [p357-358])
 
 | Cause | Details |
 |---|---|

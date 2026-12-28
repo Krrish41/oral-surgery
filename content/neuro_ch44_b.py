@@ -18,7 +18,7 @@ CHAPTERS = [
         "Surgical Treatment of Trigeminal Neuralgia: Peripheral Injections, Neurectomy, Cryotherapy and Radiofrequency",
         "15 min read",
         [
-            "Alcohol block: 95% absolute alcohol 0.5-2 mL; relief 6-12 months or less (OMS Reference, p949).",
+            "Alcohol block: 95% absolute alcohol 0.5-2 mL; relief 6-12 months or less (OMS p949).",
             "Peripheral neurectomy is the oldest and most effective peripheral destructive technique; infraorbital, inferior alveolar, mental, rarely lingual (p950).",
             "Infraorbital: Caldwell-Luc U incision or Braun's transantral approach (1977) with a 3 cm antral window (p950).",
             "Dr Ginwalla's incision: inverted Y along the anterior border of the ascending ramus for inferior alveolar neurectomy (p951).",
@@ -65,7 +65,7 @@ CHAPTERS = [
 - Cauterize the cut end, or redirect and suture it into viable muscle, periosteum or bone, to prevent neuroma.
 - Plug the bony foramen with non-absorbable material or bone.
 - Carry out under general anesthesia to ensure successful avulsion."""),
-            ("Infraorbital Neurectomy", """(`OMS Reference` [p950-p951])
+            ("Infraorbital Neurectomy", """(`OMS Reference` [p950-951])
 
 **1. Intraoral conventional approach**
 
@@ -90,7 +90,7 @@ For intractable V2 neuralgia because of direct access and visualization; the key
 9. Reposition and suture the flap.
 
 **Complications:** inadvertent section of vessels in the pterygopalatine fossa; section of branches of the sphenopalatine ganglion or the vidian nerve."""),
-            ("Anatomy Shown for the Maxillary Nerve Approach", """(`OMS Reference` [p950-p951])
+            ("Anatomy Shown for the Maxillary Nerve Approach", """(`OMS Reference` [p950-951])
 
 **Contents of the pterygomaxillary fossa (Fig. 44.6 legend)**
 
@@ -106,7 +106,7 @@ For intractable V2 neuralgia because of direct access and visualization; the key
 10. Foramen rotundum.
 
 **Branches labelled on the course of the maxillary nerve (Fig. 44.3):** meningeal, zygomatic (with zygomaticofacial and temporal), lacrimal communication to the lacrimal gland, pterygopalatine ganglion, posterior superior alveolar with branches to the gums, palpebral, nasal, labial and the end of the septal branch of the anterior superior alveolar nerve."""),
-            ("Inferior Alveolar Neurectomy", """(`OMS Reference` [p951-p953])
+            ("Inferior Alveolar Neurectomy", """(`OMS Reference` [p951-953])
 
 The intraoral approach is preferred: simpler and more cosmetic.
 
@@ -170,10 +170,10 @@ The intraoral approach is preferred: simpler and more cosmetic.
         "Gasserian Ganglion Procedures: Hartel's Points, Glycerol, Radiofrequency and Balloon Compression",
         "15 min read",
         [
-            "Three percutaneous procedures: glycerol injection, thermocoagulation and balloon compression, all through the foramen ovale (OMS Reference, p953).",
+            "Three percutaneous procedures: glycerol injection, thermocoagulation and balloon compression, all through the foramen ovale (OMS p953).",
             "Premedication: nil by mouth 4 hours, atropine 0.6 mg IM 1 hour before; methohexitone 1.5-2 mg/kg IV (p954).",
             "Glycerol 0.5-0.75 mL or absolute alcohol 0.5 mL in Meckel's cave through a 16 gauge needle; relief about 80% for 6 months to 2 years (p955).",
-            "Radiofrequency lesion 65-75 degrees C for 30-90 seconds; preserves motor function and avoids corneal denervation (p955-p957).",
+            "Radiofrequency lesion 65-75 degrees C for 30-90 seconds; preserves motor function and avoids corneal denervation (p955-957).",
             "Balloon compression: 4FG Fogarty catheter, contrast up to 0.75 mL, pear shaped balloon for 1 minute (p957).",
         ],
         "In radiofrequency lesioning keep the patient awake for stimulation: the current must be felt exactly where the neuralgia pain is.",
@@ -197,7 +197,7 @@ The intraoral approach is preferred: simpler and more cosmetic.
 - **Methohexitone** (Brevital), ultrashort acting barbiturate, IV **1.5-2 mg/kg** in increments, for unconsciousness during painful parts such as penetrating the foramen ovale.
 - Monitor pulse oximetry, oxygen saturation, blood pressure, respiratory rate, pulse and ECG throughout.
 - Duration usually **1 hour**; give intranasal oxygen and intravenous fluids."""),
-            ("Hartel's Three Points and Needle Path", """(`OMS Reference` [p954-p955])
+            ("Hartel's Three Points and Needle Path", """(`OMS Reference` [p954-955])
 
 Patient lies with the neck well extended; the foramen ovale is best seen with the X-ray tube in a submentovertex position. Infiltrate skin and cheek with local anesthetic on the affected side.
 
@@ -220,7 +220,7 @@ Patient lies with the neck well extended; the foramen ovale is best seen with th
 - Keep head extended for **2 hours** on the ward.
 - Pain relief in around **80%**, lasting **6 months to 2 years**; repeatable; avoids gross facial sensory loss; **spares the ophthalmic division and motor root**.
 - Under local anesthesia it needs patient cooperation."""),
-            ("Controlled Radiofrequency Thermocoagulation: Advantages and Indications", """(`OMS Reference` [p955-p956])
+            ("Controlled Radiofrequency Thermocoagulation: Advantages and Indications", """(`OMS Reference` [p955-956])
 
 **Advantages**
 
@@ -241,7 +241,7 @@ Patient lies with the neck well extended; the foramen ovale is best seen with th
 - Elderly patients.
 - Medically compromised patients.
 - Recurrence after intracranial surgery or neurectomy."""),
-            ("Radiofrequency Procedure", """(`OMS Reference` [p956-p957])
+            ("Radiofrequency Procedure", """(`OMS Reference` [p956-957])
 
 1. Approach through the foramen ovale with a **22 gauge** probe under fluoroscopy, middle cranial fossa centred on the screen.
 2. The probe has an insulated shaft and a bore for the radiofrequency electrode.
@@ -291,7 +291,7 @@ Patient lies with the neck well extended; the foramen ovale is best seen with th
         "Intracranial Procedures: Microvascular Decompression, Root Section, Tractotomy and Gamma Knife",
         "10 min read",
         [
-            "Microvascular decompression (Jannetta, 1967-1976) is the commonest intracranial open procedure (OMS Reference, p957).",
+            "Microvascular decompression (Jannetta, 1967-1976) is the commonest intracranial open procedure (OMS p957).",
             "MVD: 75-80% pain free for at least 5 years, mortality 2%, usually good facial sensation (p957).",
             "Extradural root section (Frazier 1901) is historical: profound sensory loss, anesthesia dolorosa, keratitis (p958).",
             "Current choices: radiofrequency lesioning, microvascular decompression, gamma knife; relief in 80-90% (p958).",

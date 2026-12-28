@@ -26,7 +26,7 @@ CHAPTERS = [
         "category": "Maxillofacial Trauma",
         "reading_time": "12 min read",
         "key_points": [
-            "Middle third: bounded superiorly by a line across the skull from the zygomaticofrontal suture of one side across the frontonasal and frontomaxillary sutures to the opposite zygomaticofrontal suture; inferiorly by the occlusal plane of the upper teeth (or upper alveolar ridge); posteriorly by the sphenoethmoidal junction, including the free margin of the pterygoid laminae (OMS Reference, p542).",
+            "Middle third: bounded superiorly by a line across the skull from the zygomaticofrontal suture of one side across the frontonasal and frontomaxillary sutures to the opposite zygomaticofrontal suture; inferiorly by the occlusal plane of the upper teeth (or upper alveolar ridge); posteriorly by the sphenoethmoidal junction, including the free margin of the pterygoid laminae (OMS p542).",
             "Eight paired and two unpaired bones: two maxillae, palatines, zygomatic bones, zygomatic processes of temporal bones, nasal, lacrimal, inferior conchae, pterygoid plates; ethmoid with conchae and vomer unpaired (p542).",
             "The midface acts as a cushion, like a matchbox in front of the cranium, dissipating force to protect the brain (p543).",
             "The frontal bone and sphenoid body form an inclined plane at about 45 degrees to the occlusal plane; fractured midface is displaced backward slightly and downward markedly, giving premature gagging, anterior open bite and a lengthened face (p543).",
@@ -80,7 +80,7 @@ CHAPTERS = [
                 "title": "4. Applied Anatomy, Pillars and Maxilla",
                 "content": """**Reinforcements** `[p544]`: the skeleton is mostly **wafer-thin cortical sheets** with stronger reinforcement by: the **palate and alveolar process**; the **lateral rim of the pyriform aperture extending upward via the canine fossa to the medial orbital rim and then to the glabella**; the **zygomatic buttress** with connections to the inferior and lateral orbital margins and the zygomatic arch; the **orbital rims**; the **pterygoid plates**. The bulk of the strength lies in the facial surfaces; interconnected laminae give an excellent **cross-braced** structure.
 
-**The maxilla** `[p544]`: the composite of the maxillary and palatine bones, the largest part of the middle third, forming part of the **orbit, nasal cavities and hard palate**; the body is hollowed by the **maxillary sinus**. **Four processes: frontal, zygomatic, palatine, alveolar.** Stability is obtained by **bracing against the anterior cranial base**. Load distribution is by the **arched palate** and the abutments against the **frontomaxillary, zygomaticomaxillary and maxillary ethmoidal sutures**. **Posteriorly** a strong buttress is the junction of the **pyramidal process of the palatine bone and the pterygoid laminae of the sphenoid**. Further support: the **vomer and vertical plate of the ethmoid**. The **zygomatic bone** redistributes load to the frontal bone via the zygomaticofrontal suture and to a lesser extent to the temporal bone `[p544]`. The maxillary and ethmoidal air sinuses give the **honeycomb** formation, seen on coronal section, with delicate laminae aligned vertically along the lines of principal stress (Fig. 31.5: 1 cribriform plate; 2 frontal bone; 3 ethmoid air cells; 4 lamina papyracea) `[p544-p545]`.
+**The maxilla** `[p544]`: the composite of the maxillary and palatine bones, the largest part of the middle third, forming part of the **orbit, nasal cavities and hard palate**; the body is hollowed by the **maxillary sinus**. **Four processes: frontal, zygomatic, palatine, alveolar.** Stability is obtained by **bracing against the anterior cranial base**. Load distribution is by the **arched palate** and the abutments against the **frontomaxillary, zygomaticomaxillary and maxillary ethmoidal sutures**. **Posteriorly** a strong buttress is the junction of the **pyramidal process of the palatine bone and the pterygoid laminae of the sphenoid**. Further support: the **vomer and vertical plate of the ethmoid**. The **zygomatic bone** redistributes load to the frontal bone via the zygomaticofrontal suture and to a lesser extent to the temporal bone `[p544]`. The maxillary and ethmoidal air sinuses give the **honeycomb** formation, seen on coronal section, with delicate laminae aligned vertically along the lines of principal stress (Fig. 31.5: 1 cribriform plate; 2 frontal bone; 3 ethmoid air cells; 4 lamina papyracea) `[p544-545]`.
 
 **Supporting vertical and horizontal pillars** `[p545]`:
 
@@ -136,7 +136,7 @@ CHAPTERS = [
 * **Maxilla sensitive to?** *Horizontal impact* `[p543]`.
 * **Paper-thin bones?** *Orbital floor and medial wall* `[p543]`.
 * **Cribriform plate comminution?** *Access to the anterior cranial fossa, CSF leak* `[p543]`.
-* **CSF flow increases with?** *Sitting up head forward, coughing, straining, jugular compression* `[p543-p544]`.
+* **CSF flow increases with?** *Sitting up head forward, coughing, straining, jugular compression* `[p543-544]`.
 * **Four processes of the maxilla?** *Frontal, zygomatic, palatine, alveolar* `[p544]`.
 * **Posterior buttress?** *Pyramidal process of palatine with the pterygoid laminae* `[p544]`.
 * **Nerve supply?** *Second division of the trigeminal* `[p545]`.
@@ -159,7 +159,7 @@ CHAPTERS = [
                     ["Anterior (canine)", "Alveolar process of the canine", "Lateral boundary of the anterior nasal aperture, frontal process of the maxilla, frontal bone"],
                     ["Middle (zygomatic)", "Region of the first molar", "Zygomaticoalveolar crest, zygomatic process of maxilla, frontal process of zygoma, zygomatic process of frontal bone"],
                     ["Posterior (pterygoid)", "Pterygoid process of the sphenoid", "Pyramidal process of the palatine bone anchored to it"],
-                    ["Source", "OMS Reference [p545]", ""]
+                    ["Source", "OMS p545", ""]
                 ]
             }
         ],
@@ -174,7 +174,7 @@ CHAPTERS = [
             "Describe the vertical pillars. (Answer: Anterior canine pillar to the frontal bone; middle zygomatic pillar from the first molar to the zygomatic process of the frontal bone; posterior pterygoid pillar with the palatine pyramidal process; braced by orbital rims and the zygomatic arch. [p545])",
             "List the horizontal pillars. (Answer: Supraorbital rims with frontal bone, infraorbital rims, alveolar process. [p545])",
             "Describe the maxilla and its load distribution. (Answer: Largest bone, four processes, braced against the anterior cranial base, load by the arched palate and the frontomaxillary, zygomaticomaxillary and maxillary ethmoidal sutures. [p544])",
-            "What is the nerve supply and its injury effects? (Answer: Maxillary division; infraorbital nerve injury gives cheek, lower lid, side of nose and upper lip anesthesia or paresthesia, recovery up to 2 years. [p545-p546])",
+            "What is the nerve supply and its injury effects? (Answer: Maxillary division; infraorbital nerve injury gives cheek, lower lid, side of nose and upper lip anesthesia or paresthesia, recovery up to 2 years. [p545-546])",
             "Which vessel causes life-threatening bleeding? (Answer: The third part of the maxillary artery or its greater palatine branch near the pterygomaxillary fissure or pterygopalatine canal; postnasal pack for 24 hours and adequate reduction. [p545])",
             "How is ocular level maintained and lost? (Answer: Lockwood's suspensory ligament from the lacrimal bone to Whitnall's tubercle; separation at or above this junction lowers the globe with hooding of the eyelid. [p546])",
             "What follows an orbital floor fracture? (Answer: Herniation of orbital contents into the maxillary sinus, entrapment of inferior rectus and oblique, diplopia, enophthalmos. [p546])",
@@ -189,7 +189,7 @@ CHAPTERS = [
         "category": "Maxillofacial Trauma",
         "reading_time": "10 min read",
         "key_points": [
-            "Classification is mainly helpful for communication (OMS Reference, p547).",
+            "Classification is mainly helpful for communication (OMS p547).",
             "LeFort (1901, Paris): cadaver experiments divided fractures into LeFort I, II, III (p547).",
             "Erich (1942): horizontal, pyramidal, transverse; subzygomatic versus suprazygomatic; low, mid, high level (p547).",
             "Rowe and Williams (1985): fractures not involving, or involving, the teeth and alveolus; central and lateral regions (p548, p551).",
@@ -273,7 +273,7 @@ Fig. 31.11 `[p547]`: **1 horizontal or Guerin or LeFort I; 2 pyramidal or LeFort
 * **Marciani year and addition?** 1993; LeFort IV with cranial base `[p551]`.
 * **LeFort IV?** LeFort II or III plus cranial base fracture `[p551]`.
 * **Dentoalveolar fracture fixation?** Horizontal Erich arch bar or arch wiring `[p551]`.
-* **Purpose of classification?** Communication; planning reduction and fixation `[p547-p548]`."""
+* **Purpose of classification?** Communication; planning reduction and fixation `[p547-548]`."""
             },
             {
                 "title": "Rapid-Fire One-Liners (Viva Drill)",
@@ -302,13 +302,13 @@ Fig. 31.11 `[p547]`: **1 horizontal or Guerin or LeFort I; 2 pyramidal or LeFort
                     ["Erich, 1942", "Direction of fracture line; relation to zygoma; level", "Horizontal, pyramidal, transverse; subzygomatic, suprazygomatic; low, mid, high"],
                     ["Rowe and Williams, 1985", "Dentoalveolar involvement and region", "Central, lateral; central with teeth, combined central and lateral"],
                     ["Marciani, 1993", "LeFort with NOE, nasal and cranial base components", "I/Ia, II/IIa/IIb, III/IIIa/IIIb, IV/IVa/IVb/IVc"],
-                    ["Source", "OMS Reference [p547-p551]", ""]
+                    ["Source", "OMS p547-551", ""]
                 ]
             }
         ],
         "must_draw": "Draw the three LeFort lines on a frontal midface outline and a table of Marciani's subtypes.",
         "viva_questions": [
-            "Why classify midface fractures? (Answer: Mainly for communication; the lines help plan reduction and fixation though clean single lines are rarely seen. [p547-p548])",
+            "Why classify midface fractures? (Answer: Mainly for communication; the lines help plan reduction and fixation though clean single lines are rarely seen. [p547-548])",
             "Who described the fracture lines and how? (Answer: Rene LeFort in 1901 in Paris by experimental trauma to cadaver heads with soft tissues removed. [p547])",
             "State Erich's classification. (Answer: Horizontal, pyramidal and transverse fractures (1942); subzygomatic or suprazygomatic; low, mid or high level. [p547])",
             "State the Rowe and Williams classification. (Answer: A not involving teeth: central (nasal, frontal process, nasoethmoid, fronto-orbito-nasal) and lateral (zygomaticomaxillary); B involving teeth: central (dentoalveolar, LeFort I and II) and combined central and lateral (LeFort III with or without midline split and orbital roof or frontal fracture). [p548, p551])",
@@ -327,9 +327,9 @@ Fig. 31.11 `[p547]`: **1 horizontal or Guerin or LeFort I; 2 pyramidal or LeFort
         "category": "Maxillofacial Trauma",
         "reading_time": "13 min read",
         "key_points": [
-            "LeFort I (low-level, subzygomatic, horizontal, Guerin, floating): pterygomaxillary disjunction; fracture line above the apices; pterygoid laminae fractured at the junction of lower third and upper two-thirds; usually bilateral; 'cracked cup' sound on percussion (OMS Reference, p548).",
-            "LeFort II (pyramidal): force from anterior direction from glabella to alveolar margin; line below the frontonasal suture, across the lacrimal bones, inferior orbital margin, below the zygomatic buttress; pterygoid laminae fractured midway from the base; ballooning or moon face, black eye, bilateral subconjunctival hemorrhage in the medial half of the eye, depressed nasal bridge, CSF leak possible (p548-p549).",
-            "LeFort III (transverse, suprazygomatic, high-level, craniofacial disjunction): force from the lateral side; separation of the entire middle third from the cranial base; panda facies, raccoon eyes, dish face, CSF rhinorrhea; mobility of the whole skeleton as one block (p549-p550).",
+            "LeFort I (low-level, subzygomatic, horizontal, Guerin, floating): pterygomaxillary disjunction; fracture line above the apices; pterygoid laminae fractured at the junction of lower third and upper two-thirds; usually bilateral; 'cracked cup' sound on percussion (OMS p548).",
+            "LeFort II (pyramidal): force from anterior direction from glabella to alveolar margin; line below the frontonasal suture, across the lacrimal bones, inferior orbital margin, below the zygomatic buttress; pterygoid laminae fractured midway from the base; ballooning or moon face, black eye, bilateral subconjunctival hemorrhage in the medial half of the eye, depressed nasal bridge, CSF leak possible (p548-549).",
+            "LeFort III (transverse, suprazygomatic, high-level, craniofacial disjunction): force from the lateral side; separation of the entire middle third from the cranial base; panda facies, raccoon eyes, dish face, CSF rhinorrhea; mobility of the whole skeleton as one block (p549-550).",
             "Midline separation: a natural line of weakness at the sutural interface between the palatine bones of the maxilla, usually with high-level impact; associated zygomatic fractures (p550)."
         ],
         "clinical_pearl": "To distinguish levels clinically: LeFort I moves only the tooth-bearing segment; LeFort II moves the pyramid with nasal bridge and infraorbital margin (step at the infraorbital rim); LeFort III moves the whole midface as one block with frontozygomatic separation, so grip the upper teeth with the head stabilised and the eyes/nasal root move.",
@@ -374,7 +374,7 @@ Fig. 31.11 `[p547]`: **1 horizontal or Guerin or LeFort I; 2 pyramidal or LeFort
             },
             {
                 "title": "3. LeFort II Fracture (Pyramidal)",
-                "content": """(`OMS Reference` [p548-p549])
+                "content": """(`OMS Reference` [p548-549])
 
 - **Violent force, usually from an anterior direction**, on the central region of the middle third **from the glabella to the alveolar margin**, giving a **pyramidal** fracture; the force may be delivered at the level of the nasal bones (Fig. 31.13).
 
@@ -397,11 +397,11 @@ Fig. 31.11 `[p547]`: **1 horizontal or Guerin or LeFort I; 2 pyramidal or LeFort
             },
             {
                 "title": "4. LeFort III Fracture (Transverse, Suprazygomatic, High-level)",
-                "content": """(`OMS Reference` [p549-p550])
+                "content": """(`OMS Reference` [p549-550])
 
 - Also **high-level fracture** (Fig. 31.14); the fracture line extends **above the zygomatic bones on both sides** from trauma over a wider area at the **orbital level**, usually from the **lateral direction** with severe impact. The initial impact is taken by the zygomatic bone (depressed fracture); with severe impact the **entire middle third hinges about the fragile ethmoid** and the impact is transmitted to the contralateral side, causing a **laterally displaced zygomatic fracture on the opposite side (craniofacial disjunction)**.
 
-**Fracture line** `[p549-p550]`: commences near the **frontonasal suture**, dislocating the nasal bones and disrupting the **cribriform plate** with **dural tear and CSF rhinorrhea**; crosses both nasal bones and the **frontal process of the maxilla** near the frontonasal and frontomaxillary sutures, then the **upper limit of the lacrimal bones**; posteriorly across the thin **orbital plate of the ethmoid** (medial orbital wall; comminution). Because the **optic foramen** is surrounded by dense bone the line is **deflected downward and laterally** to the medial aspect of the posterior limit of the **inferior orbital fissure**; from there it descends across the upper posterior maxillae in the **sphenopalatine fossa** region and the upper limit of the **pterygomaxillary fissures**, fracturing the **roots of the pterygoid laminae at their base**.
+**Fracture line** `[p549-550]`: commences near the **frontonasal suture**, dislocating the nasal bones and disrupting the **cribriform plate** with **dural tear and CSF rhinorrhea**; crosses both nasal bones and the **frontal process of the maxilla** near the frontonasal and frontomaxillary sutures, then the **upper limit of the lacrimal bones**; posteriorly across the thin **orbital plate of the ethmoid** (medial orbital wall; comminution). Because the **optic foramen** is surrounded by dense bone the line is **deflected downward and laterally** to the medial aspect of the posterior limit of the **inferior orbital fissure**; from there it descends across the upper posterior maxillae in the **sphenopalatine fossa** region and the upper limit of the **pterygomaxillary fissures**, fracturing the **roots of the pterygoid laminae at their base**.
 
 - The **inferior orbital fissure** is a natural line of weakness; from its anterior and lateral end a line crosses the **lateral orbital wall** near the junction of the **zygomatic bone with the greater wing of the sphenoid**, separates the zygomatic bone from the frontal bone near the suture, then runs downward across the infratemporal surface, joining the medial wall line. The entire middle third is detached from the cranial base; the occlusal plane tilts downward and backward: **gagging with anterior open bite**.
 
@@ -444,7 +444,7 @@ Fig. 31.11 `[p547]`: **1 horizontal or Guerin or LeFort I; 2 pyramidal or LeFort
                 "content": """* **LeFort I line starts?** *Lateral margin of the anterior nasal aperture* `[p548]`.
 * **Typical LeFort I laterality?** *Bilateral, with lower third of the nasal septum fractured* `[p548]`.
 * **Impacted LeFort I?** *Telescopic, with anterior open bite* `[p548]`.
-* **LeFort II crosses?** *Nasal bones, frontal process, lacrimal bones, infraorbital margin, zygomaticomaxillary suture region* `[p548-p549]`.
+* **LeFort II crosses?** *Nasal bones, frontal process, lacrimal bones, infraorbital margin, zygomaticomaxillary suture region* `[p548-549]`.
 * **LeFort II separates through?** *Nasal septum* `[p549]`.
 * **LeFort II face length?** *Shortened if impacted; lengthened if displaced down and back* `[p549]`.
 * **Surgical emphysema?** *Crackling from air escaping from the paranasal sinuses* `[p549]`.
@@ -470,7 +470,7 @@ Fig. 31.11 `[p547]`: **1 horizontal or Guerin or LeFort I; 2 pyramidal or LeFort
                     ["Pterygoid laminae", "Lower third and upper two-thirds junction", "About midway from the base", "At the base"],
                     ["Face", "Slight edema; no disfigurement", "Ballooning, moon face, black eye, flat nose", "Panda facies, raccoon eyes, dish face"],
                     ["Other", "Cracked cup sound, open bite", "Step at infraorbital margins, CSF leak possible", "Frontozygomatic separation, CSF rhinorrhea, mobile as a single block"],
-                    ["Source", "OMS Reference [p548]", "OMS Reference [p548-p549]", "OMS Reference [p549-p550]"]
+                    ["Source", "OMS p548", "OMS p548-549", "OMS p549-550"]
                 ]
             }
         ],
@@ -479,9 +479,9 @@ Fig. 31.11 `[p547]`: **1 horizontal or Guerin or LeFort I; 2 pyramidal or LeFort
             "Describe the LeFort I fracture line. (Answer: From the lateral margin of the anterior nasal aperture above the nasal floor and canine fossa, through the lateral antral wall, below the zygomatic buttress, across the pterygomaxillary fissure to the pterygoid laminae at the junction of lower third and upper two-thirds; also along the lateral nasal wall to join behind the tuberosity. [p548])",
             "List the signs of LeFort I. (Answer: Slight lower face and lip swelling, vestibular ecchymosis, lip and mucosal lacerations, bilateral epistaxis, mobile dentoalveolar portion, disturbed occlusion, pain on speaking and moving the jaw, possible impacted telescopic fracture with open bite, cracked cup percussion note. [p548])",
             "Why is LeFort I called a floating fracture? (Answer: The whole dentoalveolar part is separated (pterygomaxillary disjunction) and held only by soft tissue. [p548])",
-            "Describe the LeFort II fracture line. (Answer: Below the frontonasal suture, across the frontal process of the maxilla and lacrimal bones anterior to the nasolacrimal canal, the inferior orbital margin near the zygomaticomaxillary suture, the lateral antral wall medial to that suture, beneath the zygomatic buttress and the pterygoid laminae midway, with the block separated through the nasal septum. [p548-p549])",
+            "Describe the LeFort II fracture line. (Answer: Below the frontonasal suture, across the frontal process of the maxilla and lacrimal bones anterior to the nasolacrimal canal, the inferior orbital margin near the zygomaticomaxillary suture, the lateral antral wall medial to that suture, beneath the zygomatic buttress and the pterygoid laminae midway, with the block separated through the nasal septum. [p548-549])",
             "List the signs of LeFort II. (Answer: Ballooning or moon face, black eye, medial subconjunctival hemorrhage, depressed nasal bridge, shortening or lengthening of the face with open bite, epistaxis, loss of occlusion, airway obstruction, surgical emphysema, CSF leak, infraorbital step deformity, cheek paresthesia. [p549])",
-            "Describe LeFort III. (Answer: High-level craniofacial disjunction from lateral severe impact; the zygomatic bone takes the first impact; the middle third hinges on the ethmoid; line from the frontonasal suture through the lacrimal bones and orbital plate of the ethmoid, deflected around the optic foramen, through the inferior orbital fissure and lateral orbital wall to the pterygoid base. [p549-p550])",
+            "Describe LeFort III. (Answer: High-level craniofacial disjunction from lateral severe impact; the zygomatic bone takes the first impact; the middle third hinges on the ethmoid; line from the frontonasal suture through the lacrimal bones and orbital plate of the ethmoid, deflected around the optic foramen, through the inferior orbital fissure and lateral orbital wall to the pterygoid base. [p549-550])",
             "How do you recognise LeFort III clinically? (Answer: The whole middle third moves as a single block on gripping the teeth with the head stabilised; panda facies, raccoon eyes, frontozygomatic tenderness and separation, lengthened face, hooding, dish face, CSF rhinorrhea. [p550])",
             "What is midline separation of the maxilla? (Answer: A natural weakness at the palatine suture with high-level impact; zygomatic fractures accompany it. [p550])",
             "What causes CSF rhinorrhea in LeFort III? (Answer: Disruption of the cribriform plate with dural tear. [p549])",
@@ -496,11 +496,11 @@ Fig. 31.11 `[p547]`: **1 horizontal or Guerin or LeFort I; 2 pyramidal or LeFort
         "category": "Maxillofacial Trauma",
         "reading_time": "14 min read",
         "key_points": [
-            "Zygomatic complex (zygomaticomaxillary or tripod fracture); 'tetrapod' is more accurate because four sutures are disrupted: zygomaticotemporal, zygomaticomaxillary, frontozygomatic, zygomaticosphenoid (OMS Reference, p551).",
+            "Zygomatic complex (zygomaticomaxillary or tripod fracture); 'tetrapod' is more accurate because four sutures are disrupted: zygomaticotemporal, zygomaticomaxillary, frontozygomatic, zygomaticosphenoid (OMS p551).",
             "The zygoma is like a four-pointed star (frontal, temporal, medial orbital rim, buttress) and articulates with frontal, sphenoid, maxillary and temporal bones (p552).",
             "Rowe: displacement by rotation about the vertical axis and the longitudinal axis (p552).",
-            "Rowe and Killey (1968): types I to VIII; Rowe's modified (1985): groups A, B, C (p552-p553).",
-            "Manson (1990): low-energy 18%, medium-energy 77%, high-energy 5% (p553-p554).",
+            "Rowe and Killey (1968): types I to VIII; Rowe's modified (1985): groups A, B, C (p552-553).",
+            "Manson (1990): low-energy 18%, medium-energy 77%, high-energy 5% (p553-554).",
             "Zing (1992): types A, B, C; Ogata (2013): shear versus greenstick at the zygomaticofrontal area (p555).",
             "Signs: flattening of the cheek, circumorbital ecchymosis, subconjunctival hemorrhage at the outer canthus, step deformity, diplopia, trismus; occipitomental view best (p556)."
         ],
@@ -573,7 +573,7 @@ In **1985** Rowe changed this classification to stable and unstable varieties, s
 
 **Zygomatic arch alone** (not involving the orbit) `[p553]` (Figs 31.18A and B): minimum or no displacement; **V-type in fracture**; comminuted fracture.
 
-**Manson et al. (1990)**: based on segmentation and displacement of the zygomaticomalar complex and **3D CT**, correlated with mechanism of energy and surgical exposure `[p553-p554]`:
+**Manson et al. (1990)**: based on segmentation and displacement of the zygomaticomalar complex and **3D CT**, correlated with mechanism of energy and surgical exposure `[p553-554]`:
 
 | Energy | Percentage and features |
 |---|---|
@@ -620,7 +620,7 @@ In **1985** Rowe changed this classification to stable and unstable varieties, s
 * **Rowe's axes?** Vertical (frontozygomatic suture to buttress) and longitudinal (infraorbital foramen level) `[p552]`.
 * **Rowe and Killey types?** I to VIII `[p552]`.
 * **Rowe 1985?** Group A stable no intervention; B unstable reduction and fixation; C stable reduction without fixation `[p553]`.
-* **Manson energies?** Low 18%, medium 77%, high 5% `[p553-p554]`.
+* **Manson energies?** Low 18%, medium 77%, high 5% `[p553-554]`.
 * **Zing?** Types A, B (classical tetrapod), C `[p555]`.
 * **Ogata?** Shear versus greenstick at ZF; lateral versus medial at the infraorbital rim `[p555]`.
 * **Best view?** Occipitomental `[p556]`.
@@ -655,7 +655,7 @@ In **1985** Rowe changed this classification to stable and unstable varieties, s
                     ["Frequency", "18%", "77%", "5%"],
                     ["Pattern", "Incomplete, one or more articulations; ZF suture unaffected", "Complete fractures of all articulations, mild-to-moderate displacement", "Comminution of lateral orbit, extensive posterior and lateral displacement, arch segmentation"],
                     ["Treatment", "No reduction (stable)", "ORIF of anterior buttresses via eyelid and intraoral incisions; align greater wing of sphenoid", "Coronal exposure to restore facial width and sphenoid wing alignment; panfacial or LeFort association"],
-                    ["Source", "OMS Reference [p553]", "OMS Reference [p554]", "OMS Reference [p554]"]
+                    ["Source", "OMS p553", "OMS p554", "OMS p554"]
                 ]
             },
             {
@@ -665,7 +665,7 @@ In **1985** Rowe changed this classification to stable and unstable varieties, s
                     ["Shear (gap or deviation)", "Medial or lateral", "High-energy; two point fixation with plates including ZF (flowchart: 2 or 3 point at ZF)"],
                     ["Greenstick (no gap)", "Medial", "Risk of setback; at least one point plate fixation (ZF or infraorbital)"],
                     ["Greenstick (no gap)", "Lateral", "Reduction only, no plating"],
-                    ["Source", "OMS Reference [p555]", ""]
+                    ["Source", "OMS p555", ""]
                 ]
             }
         ],
@@ -678,7 +678,7 @@ In **1985** Rowe changed this classification to stable and unstable varieties, s
             "Give Rowe and Killey's classification. (Answer: Type I no displacement; II arch; III vertical axis rotation; IV longitudinal axis rotation; V en bloc; VI orbitoantral partition; VII orbital rim segments; VIII complex comminuted. [p552])",
             "Give Rowe's modified classification. (Answer: Group A stable, no intervention; B unstable with frontozygomatic disruption or comminution, reduction and fixation; C stable, reduction without fixation. [p553])",
             "Classify isolated zygomatic arch fractures. (Answer: Minimum or no displacement, V-type in-fracture, comminuted. [p553])",
-            "Describe Manson's classification. (Answer: Low-energy 18% incomplete, no reduction; medium-energy 77% complete with ORIF via eyelid and intraoral incisions aligning the sphenoid wing; high-energy 5% comminuted, panfacial or LeFort, coronal exposure. [p553-p554])",
+            "Describe Manson's classification. (Answer: Low-energy 18% incomplete, no reduction; medium-energy 77% complete with ORIF via eyelid and intraoral incisions aligning the sphenoid wing; high-energy 5% comminuted, panfacial or LeFort, coronal exposure. [p553-554])",
             "Describe Zing's classification. (Answer: Type A isolated component (arch, lateral orbital wall, infraorbital rim); Type B complete monofragment tetrapod; Type C multifragment comminuted. [p555])",
             "Describe Ogata's classification and treatment. (Answer: 3D CT: shear or greenstick at the zygomaticofrontal area, lateral or medial at the infraorbital rim; shear needs two (or 2-3) point fixation including ZF; greenstick medial needs one point fixation; greenstick lateral needs reduction alone. [p555])",
             "List the clinical signs of a zygomatic complex fracture. (Answer: Flattened cheek, unilateral epistaxis, circumorbital ecchymosis, subconjunctival hemorrhage at the outer canthus, lowered ocular level, proptosis, diplopia, cheek anesthesia, emphysema, infraorbital step, limited mandibular movement, buccal sulcus ecchymosis, enophthalmos. [p556])",
@@ -694,7 +694,7 @@ In **1985** Rowe changed this classification to stable and unstable varieties, s
         "category": "Maxillofacial Trauma",
         "reading_time": "11 min read",
         "key_points": [
-            "Diplopia: a blurred, double vision, temporary or permanent; distinguish monocular from binocular (OMS Reference, p556).",
+            "Diplopia: a blurred, double vision, temporary or permanent; distinguish monocular from binocular (OMS p556).",
             "Monocular diplopia (one eye with the other closed) needs immediate ophthalmologist attention: detached lens or globe injury (p556).",
             "Binocular diplopia occurs in approximately 10-40% of zygomatic injuries (p556).",
             "Causes: physical interference, functional interference, neurological causes (p556).",
@@ -739,7 +739,7 @@ In **1985** Rowe changed this classification to stable and unstable varieties, s
 | **Functional interference** | Orbital floor fracture displacing the globe through disturbance to inferior rectus and inferior oblique; **enophthalmos and globe ptosis** with marked displacement |
 | **Neurological causes** | Paralysis due to neuromuscular injury or edema; **supranuclear impairments of the 3rd, 4th and 6th cranial nerves**; superior orbital fissure or intraorbital damage; intracranial infranuclear injuries leading to paresis or paralysis (late serious complication) |
 
-Diplopia is common early, mainly from **edema and hemorrhage** around the extraocular muscles; usually temporary, but with actual damage to the muscles or their nerves recovery is less certain `[p556]`. It can also be caused by **enophthalmos** when orbital fat herniates through the fractured floor into the maxillary sinus (**an isolated orbital floor fracture is a blowout fracture**); at the time of injury it need not be a concern but must be followed closely after reduction. Any alteration of the eye level alters the visual axis and the lines of action of the extraocular muscles, causing diplopia `[p556-p557]`."""
+Diplopia is common early, mainly from **edema and hemorrhage** around the extraocular muscles; usually temporary, but with actual damage to the muscles or their nerves recovery is less certain `[p556]`. It can also be caused by **enophthalmos** when orbital fat herniates through the fractured floor into the maxillary sinus (**an isolated orbital floor fracture is a blowout fracture**); at the time of injury it need not be a concern but must be followed closely after reduction. Any alteration of the eye level alters the visual axis and the lines of action of the extraocular muscles, causing diplopia `[p556-557]`."""
             },
             {
                 "title": "4. Ocular Level, Lockwood's Ligament and Whitnall's Tubercle",
@@ -752,7 +752,7 @@ Diplopia is common early, mainly from **edema and hemorrhage** around the extrao
             },
             {
                 "title": "5. Testing the Motions of the Eye; Hess Chart",
-                "content": """(`OMS Reference` [p557-p558])
+                "content": """(`OMS Reference` [p557-558])
 
 - Hold a **finger or object at least an arm's length** in front of the eyes; examine eye movement in **all nine positions of gaze** (Fig. 31.20; the ninth is the frontal gaze); the patient reports double vision as the finger moves; ocular level is checked at the same time.
 - The degree of diplopia is most accurately recorded by the **Hess chart**, which shows **which extraocular muscle is functioning abnormally**; repeating it **every alternate day** monitors progress. **Rapid improvement** shows **temporary muscle edema**; if **unchanged in the first week**, **more permanent damage** is suspected and treatment decisions are made.
@@ -761,7 +761,7 @@ Diplopia is common early, mainly from **edema and hemorrhage** around the extrao
             },
             {
                 "title": "6. Differentiating Etiology; Forced Duction Test",
-                "content": """**Differentiating points** `[p557-p558]`:
+                "content": """**Differentiating points** `[p557-558]`:
 
 - Diplopia in the **extreme upward and downward gaze** is generally due to **general edema of the orbit**; diplopia of **edema or hemorrhage origin resolves in 5-7 days**.
 - **Complete lack of eye movement in one direction** is due to **mechanical interference or neuromuscular injury (muscle entrapment)**; if uncorrected it can cause **permanent persistent diplopia, seen in 3-15% of patients**, due to **scar contracture and adhesions** within or between ocular muscles and other structures.
@@ -811,7 +811,7 @@ Diplopia is common early, mainly from **edema and hemorrhage** around the extrao
                     ["Cause", "Detached lens or globe injury", "Edema, muscle entrapment, fat herniation, nerve injury, change in orbital shape"],
                     ["Action", "Immediate ophthalmologist", "Hess chart, forced duction, reduction and fixation"],
                     ["Frequency", "Not stated", "10-40% of zygomatic injuries"],
-                    ["Source", "OMS Reference [p556]", "OMS Reference [p556]"]
+                    ["Source", "OMS p556", "OMS p556"]
                 ]
             },
             {
@@ -821,7 +821,7 @@ Diplopia is common early, mainly from **edema and hemorrhage** around the extrao
                     ["Pattern", "Extreme upward and downward gaze; general orbital edema", "Complete lack of movement in one direction (neural: upward and lateral gaze)"],
                     ["Course", "Resolves in 5-7 days; Hess improves rapidly", "Hess unchanged in the first week; permanent in 3-15%"],
                     ["Forced duction", "Distinguished from entrapment by this test (result not stated for edema)", "Cannot rotate the globe superiorly"],
-                    ["Source", "OMS Reference [p557-p558]", "OMS Reference [p557-p558]"]
+                    ["Source", "OMS p557-558", "OMS p557-558"]
                 ]
             }
         ],
@@ -849,10 +849,10 @@ Diplopia is common early, mainly from **edema and hemorrhage** around the extrao
         "category": "Maxillofacial Trauma",
         "reading_time": "7 min read",
         "key_points": [
-            "Enophthalmos: inward sinking of the eye; causes: loss or decrease of orbital content volume, increased bony orbital volume, loss of ligament support, post-traumatic fibrosis, scar contraction and fat atrophy, or a combination (OMS Reference, p558).",
+            "Enophthalmos: inward sinking of the eye; causes: loss or decrease of orbital content volume, increased bony orbital volume, loss of ligament support, post-traumatic fibrosis, scar contraction and fat atrophy, or a combination (OMS p558).",
             "Initially difficult to diagnose because soft tissue edema produces relative enophthalmos (p558).",
             "Clinical features: accentuated hooding of the upper eyelid; reduced anterior projection of the globe seen from above (p559).",
-            "Correct surgically as soon as possible; secondary correction is difficult because of fibrosis; use space-occupying material behind the globe (glass beads, silicone, sponges, hydroxyapatite, Teflon beads) or cartilage grafts (p559-p560).",
+            "Correct surgically as soon as possible; secondary correction is difficult because of fibrosis; use space-occupying material behind the globe (glass beads, silicone, sponges, hydroxyapatite, Teflon beads) or cartilage grafts (p559-560).",
             "Blindness: retrobulbar hemorrhage or optic nerve laceration or hemorrhage; damage to the retinal artery or optic nerve gives permanent blindness (p560).",
             "Conservative treatment of retrobulbar hemorrhage: ice, sedative, bed rest, IV mannitol, dexamethasone 3 mg/kg every 6 hours (p560)."
         ],
@@ -891,7 +891,7 @@ Initially enophthalmos is **difficult to diagnose in acute cases**, because adja
             },
             {
                 "title": "3. Management of Enophthalmos",
-                "content": """(`OMS Reference` [p559-p560])
+                "content": """(`OMS Reference` [p559-560])
 
 - Correct by **surgical intervention as soon as possible**; there is always difficulty correcting it **secondarily because of fibrosis**.
 - Even after restoration of the orbital rims and floor, **defects posteriorly along the medial or lateral wall or both are common and frequently overlooked**.
@@ -914,7 +914,7 @@ Related earlier points: **retrobulbar hemorrhage causes temporary blindness and 
 * **Why delayed diagnosis?** Soft tissue edema gives relative enophthalmos `[p558]`.
 * **How to detect?** Increased hooding, reduced anterior globe projection viewed from above `[p559]`.
 * **Best time to correct?** As soon as possible; secondary correction hard because of fibrosis `[p559]`.
-* **Materials?** Glass beads, silicone sheets and sponges, hydroxyapatite, Teflon beads; cartilage grafts more popular `[p559-p560]`.
+* **Materials?** Glass beads, silicone sheets and sponges, hydroxyapatite, Teflon beads; cartilage grafts more popular `[p559-560]`.
 * **Retrobulbar hemorrhage signs?** Proptosis, increasing swelling, pain, dilated pupil, ophthalmoplegia `[p560]`.
 * **Drug regimen?** IV mannitol and dexamethasone 3 mg/kg every 6 hours, ice, sedative, bed rest `[p560]`.
 * **Permanent blindness?** Retinal artery or optic nerve damage `[p560]`."""
@@ -944,7 +944,7 @@ Related earlier points: **retrobulbar hemorrhage causes temporary blindness and 
                     ["Cause", "Orbital volume loss, enlarged bony orbit, lost ligament support, fibrosis and fat atrophy", "Hemorrhage behind the globe"],
                     ["Vision", "May have diplopia", "Temporary blindness or reduced vision; pain, dilated pupil, ophthalmoplegia"],
                     ["Treatment", "Early surgery: space-occupying material or cartilage graft", "Ice, sedative, bed rest, IV mannitol, dexamethasone 3 mg/kg every 6 hours"],
-                    ["Source", "OMS Reference [p558-p560]", "OMS Reference [p560]"]
+                    ["Source", "OMS p558-560", "OMS p560"]
                 ]
             }
         ],
@@ -953,7 +953,7 @@ Related earlier points: **retrobulbar hemorrhage causes temporary blindness and 
             "Define enophthalmos and list its causes. (Answer: Inward sinking of the eye; from loss of orbital content volume, increased bony orbital volume, loss of ligament support, post-traumatic fibrosis, scar contraction and fat atrophy, or a combination. [p558])",
             "Why is acute enophthalmos hard to diagnose? (Answer: Adjacent soft tissue edema produces relative enophthalmos. [p558])",
             "What are the clinical features? (Answer: Accentuated hooding of the upper eyelid and reduced anterior projection of the globe seen from above. [p559])",
-            "How is enophthalmos managed? (Answer: Early surgery to reduce orbital volume with a space-occupying material behind the globe (glass beads, silicone sheets and sponges, hydroxyapatite, Teflon beads) or, more popularly, cartilage grafts; secondary correction is difficult because of fibrosis. [p559-p560])",
+            "How is enophthalmos managed? (Answer: Early surgery to reduce orbital volume with a space-occupying material behind the globe (glass beads, silicone sheets and sponges, hydroxyapatite, Teflon beads) or, more popularly, cartilage grafts; secondary correction is difficult because of fibrosis. [p559-560])",
             "What problems follow alloplastic materials? (Answer: Extrusion, migration and infection. [p560])",
             "What causes diminished vision or blindness? (Answer: Retrobulbar hemorrhage, optic nerve laceration or hemorrhage into the nerve; retinal artery or optic nerve damage gives permanent blindness. [p560])",
             "What are the signs of retrobulbar hemorrhage? (Answer: Proptosis, increasing periorbital swelling, retrobulbar pain, dilated pupil, ophthalmoplegia, temporary blindness. [p560])",

@@ -22,7 +22,7 @@ CHAPTERS = [
         "Hemorrhage: Definition, Types and Steps of Hemostasis",
         "9 min read",
         [
-            "Hemorrhage denotes the escape of blood from a blood vessel; the word is synonymous with bleeding (OMS Reference, p1049).",
+            "Hemorrhage denotes the escape of blood from a blood vessel; the word is synonymous with bleeding (OMS p1049).",
             "By vessel: arterial (pulsatile, bright red), venous (dark, even stream), capillary (oozing, no bleeding point) (p1049).",
             "By time: primary at injury, intermediate within 8 hours of stoppage, secondary after 24 hours to several days (p1049).",
             "Four steps of hemostasis: vasoconstriction, platelet plug, clot formation, organization or retraction of clot (p1050).",
@@ -77,7 +77,7 @@ The chapter heading also names **reactionary bleeding**, but the chapter text do
 | **Primary hemorrhage** | Hemorrhage at the time of surgery |
 | **Reactionary hemorrhage** | Hemorrhage within few hours after surgery, when vasoconstriction of damaged blood vessels has ceased |
 | **Secondary hemorrhage** | Hemorrhage up to 14 days postoperatively, as a result of infection |"""),
-            ("Internal, External and Spontaneous Bleeding", """(`OMS Reference` [p1049-p1050])
+            ("Internal, External and Spontaneous Bleeding", """(`OMS Reference` [p1049-1050])
 
 1. **Internal or concealed bleeding:** confined within a body cavity and not apparent on the surface.
 2. **External bleeding:** blood escaping through a wound in the skin or mucosa.
@@ -133,8 +133,8 @@ The chapter heading also names **reactionary bleeding**, but the chapter text do
         "Coagulation Factors and the Coagulation Cascade",
         "9 min read",
         [
-            "Coagulation can be broken into four reactions: intrinsic (contact) phase, extrinsic pathway, activation of factor X, and prothrombin to thrombin (OMS Reference, p1050-p1051).",
-            "PTT screens the intrinsic limb; PT screens the extrinsic limb (p1050-p1051).",
+            "Coagulation can be broken into four reactions: intrinsic (contact) phase, extrinsic pathway, activation of factor X, and prothrombin to thrombin (OMS p1050-1051).",
+            "PTT screens the intrinsic limb; PT screens the extrinsic limb (p1050-1051).",
             "Extrinsic complex: factor VII, calcium and tissue thromboplastin, which activates factor X (p1051).",
             "Thrombin converts fibrinogen to fibrin, further activates factors V, VIII and XIII, and helps platelet aggregation and secretion (p1051).",
             "Vitamin K is the cofactor for factors II, VII, IX and X (p1059); the printed Table 50.1 does not agree with this and is flagged.",
@@ -146,7 +146,7 @@ The chapter heading also names **reactionary bleeding**, but the chapter text do
             ["Which test screens the intrinsic pathway?", "Which factors depend on vitamin K?", "What stabilizes fibrin?"],
         ),
         [
-            ("The Four Reactions", """(`OMS Reference` [p1050-p1051])
+            ("The Four Reactions", """(`OMS Reference` [p1050-1051])
 
 | Reaction | Name | Events | Screening test |
 |---|---|---|---|
@@ -225,7 +225,7 @@ The chapter heading also names **reactionary bleeding**, but the chapter text do
         "Evaluation of the Bleeding Patient and Screening Tests (BT, Platelets, PT, PTT)",
         "10 min read",
         [
-            "Evaluation asks whether the fault lies in the vessel wall, the platelets or coagulation; laboratory tests supplement, never supersede, history and examination (OMS Reference, p1051).",
+            "Evaluation asks whether the fault lies in the vessel wall, the platelets or coagulation; laboratory tests supplement, never supersede, history and examination (OMS p1051).",
             "Bleeding time over 10 minutes means increased risk (p1052).",
             "Normal platelet count 150,000-450,000 per cu mm; minor oral surgery is safe above 80,000-100,000 (p1052).",
             "Normal PT 12-14 seconds; normal PTT under 45 seconds (p1052).",
@@ -238,7 +238,7 @@ The chapter heading also names **reactionary bleeding**, but the chapter text do
             ["Normal platelet count?", "What prolongs bleeding time?", "What prolongs PT?"],
         ),
         [
-            ("History", """(`OMS Reference` [p1051-p1052])
+            ("History", """(`OMS Reference` [p1051-1052])
 
 The evaluation seeks to place the abnormality in: (1) the vessel walls, (2) the platelets or (3) the process of coagulation.
 
@@ -318,7 +318,7 @@ The evaluation seeks to place the abnormality in: (1) the vessel walls, (2) the 
         "Local Hemostasis: Mechanical and Thermal Methods",
         "12 min read",
         [
-            "Most surgical bleeding is caused by ineffective local hemostasis; direct control at the site is the best method (OMS Reference, p1052).",
+            "Most surgical bleeding is caused by ineffective local hemostasis; direct control at the site is the best method (OMS p1052).",
             "Pressure is held firmly over a gauze pack for at least five minutes (p1053).",
             "Posterior nasopharyngeal bleeding: no. 20 Foley catheter with the balloon inflated with about 30 mL saline (p1053).",
             "Large pulsatile arteries: 3-0 black silk; the external carotid needs double transfixion sutures (p1053).",
@@ -331,7 +331,7 @@ The evaluation seeks to place the abnormality in: (1) the vessel walls, (2) the 
             ["How long should pressure be applied?", "What size Foley catheter is used for nasopharyngeal packing?", "What is the major risk of embolization?"],
         ),
         [
-            ("Principles", """(`OMS Reference` [p1052-p1053])
+            ("Principles", """(`OMS Reference` [p1052-1053])
 
 - With normal coagulation, control depends on vessel contraction, retraction and clot formation.
 - **Complete hemostasis must be achieved before closure** of the wound.
@@ -390,7 +390,7 @@ Non-absorbable material in an infected wound can lead to extrusion or sinus trac
 
 - Vessels usually catheterized for oral and perioral lesions: **facial, lingual, transverse facial and internal maxillary** arteries.
 - **Major risk:** stray particles reaching normal territories through transcranial collaterals, including the internal carotid and vertebral systems. Careful mapping and superselective technique reduce it."""),
-            ("Thermal Methods", """(`OMS Reference` [p1053-p1054])
+            ("Thermal Methods", """(`OMS Reference` [p1053-1054])
 
 | Method | Key facts |
 |---|---|
@@ -430,8 +430,8 @@ Non-absorbable material in an infected wound can lead to extrusion or sinus trac
         "Chemical Local Hemostatics and Systemic Agents (Blood Products)",
         "13 min read",
         [
-            "Monsel's solution is ferric subsulfate; Mann hemostatic is tannic acid, alum and chlorobutanol (OMS Reference, p1054).",
-            "Gelfoam has no intrinsic hemostatic action; Oxycel is applied dry and inhibits epithelialization; Surgicel does not (p1054-p1055).",
+            "Monsel's solution is ferric subsulfate; Mann hemostatic is tannic acid, alum and chlorobutanol (OMS p1054).",
+            "Gelfoam has no intrinsic hemostatic action; Oxycel is applied dry and inhibits epithelialization; Surgicel does not (p1054-1055).",
             "Topical adrenaline 1:1,000 on gauze; injected 1:80,000-1:200,000 with local anesthetic (p1055).",
             "One unit of platelet-rich plasma raises the count by about 7,000-10,000 per cu mm (p1055).",
             "FFP unit 150 mL contains all coagulation factors; cryoprecipitate 15 mL contains factor VIII, fibrinogen, factor XIII and VWF (p1055).",
@@ -471,7 +471,7 @@ Non-absorbable material in an infected wound can lead to extrusion or sinus trac
 - Works by its large surface area in contact with blood; swells, exerts pressure and acts as a scaffold for the fibrin network.
 - Absorbed by phagocytosis.
 - Moisten in saline or thrombin before application and remove all air from the interstices."""),
-            ("Oxycel, Surgicel and Fibrin Glue", """(`OMS Reference` [p1054-p1055])
+            ("Oxycel, Surgicel and Fibrin Glue", """(`OMS Reference` [p1054-1055])
 
 | Feature | Oxycel | Surgicel |
 |---|---|---|
@@ -559,7 +559,7 @@ Both are of **doubtful efficacy**.
         "Control of Hemorrhage from Major Arteries and Arterial Ligation",
         "15 min read",
         [
-            "Greater palatine artery: make palatal incisions parallel to it; control with a tie-over pressure pack for 24-48 hours (OMS Reference, p1056).",
+            "Greater palatine artery: make palatal incisions parallel to it; control with a tie-over pressure pack for 24-48 hours (OMS p1056).",
             "Lingual artery is ligated in Lesser's triangle: digastric tendon, posterior border of mylohyoid and hypoglossal nerve (p1056).",
             "Facial artery is ligated where it crosses the lower border just anterior to masseter; incision 1-2 cm below the border protects the marginal mandibular nerve (p1056).",
             "External carotid can be ligated in the carotid triangle above the superior thyroid artery, or higher in the retromandibular fossa (p1057).",
@@ -572,7 +572,7 @@ Both are of **doubtful efficacy**.
             ["Where is the facial artery palpated?", "What are the boundaries of Lesser's triangle?", "Name the branches of the external carotid artery."],
         ),
         [
-            ("General Principles", """(`OMS Reference` [p1055-p1056])
+            ("General Principles", """(`OMS Reference` [p1055-1056])
 
 - Best control is directly at the injured site; local measures suffice in most cases.
 - Always be prepared to tie off a major vessel in a planned surgical manner.
@@ -612,7 +612,7 @@ Both are of **doubtful efficacy**.
 - It can also be ligated at its origin from the external carotid.
 - Even external carotid ligation may not stop bleeding, because of rich venous supply and anastomoses from the opposite side.
 - An expanding hematoma can compromise the airway; tracheostomy is sometimes needed."""),
-            ("Ligation of Facial, Maxillary and Superficial Temporal Arteries", """(`OMS Reference` [p1056-p1057])
+            ("Ligation of Facial, Maxillary and Superficial Temporal Arteries", """(`OMS Reference` [p1056-1057])
 
 **Facial artery**
 

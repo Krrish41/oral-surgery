@@ -15,7 +15,7 @@ CHAPTERS_B = [
         "Suturing Instruments, Tissue Forceps, Bandage Scissors and Suction",
         "12 min read",
         [
-            "Mayo-Hegar needle holder: cross hatched beaks with one vertical serration; usual length 6 inch or 15 cm (OMS Reference, p95).",
+            "Mayo-Hegar needle holder: cross hatched beaks with one vertical serration; usual length 6 inch or 15 cm (OMS p95).",
             "Held by ring finger and thumb, index and middle fingers support (p95).",
             "Adson toothed forceps hold tough tissue and are never used on skin (p96).",
             "Frazier suction tip has a hole to control suction; No. 4 or 5 commonly used (p97).",
@@ -33,7 +33,7 @@ CHAPTERS_B = [
 - Straight, short stout tip; **blade shorter and stronger than a hemostat**; cross hatched serrations with a single vertical serration; hatching stops the needle twisting.
 - Beak length equals box joint length; handle with catch; **6 inch (15 cm)** usual.
 - Held between ring finger and thumb; index and middle support it."""),
-            ("Suture Cutting and Tissue Forceps", """(`OMS Reference` [p95-p96])
+            ("Suture Cutting and Tissue Forceps", """(`OMS Reference` [p95-96])
 
 - **Dean's scissors:** straight or curved, angled or not; long delicate handles, short cutting edge; some have a hook on one blade to engage the suture.
 - **Tissue forceps** (Micro Adson, Gillie's, Adson's), plain or toothed; hold tissue in dissection or suturing.
@@ -47,7 +47,7 @@ The book lists facial skin under the plain forceps and says toothed forceps are 
             ("Lister Bandage Scissors", """(`OMS Reference` [p96])
 
 One blade shorter, the long one blunt tipped so it slides under a bandage without hurting; cuts gauze, bandages and tape."""),
-            ("Suction Apparatus, Tips and Tubing", """(`OMS Reference` [p96-p97])
+            ("Suction Apparatus, Tips and Tubing", """(`OMS Reference` [p96-97])
 
 - **Apparatus:** vacuum pump, electric motor, trolley mounted, one or two bottles.
 - **Tips** (Frazier, printed "Nuober"): remove blood, irrigant, debris, cyst fluid, pus, secretions. Frazier has a flange in the handle and a hole to control suction speed; stilette clears clogging; straight or angled; **No. 4 or 5**.
@@ -77,7 +77,7 @@ One blade shorter, the long one blunt tipped so it slides under a bandage withou
         "Tracheostomy Armamentarium",
         "10 min read",
         [
-            "Set: tracheostomy tube, sharp hook, blunt hook, tracheal dilator (OMS Reference, p97).",
+            "Set: tracheostomy tube, sharp hook, blunt hook, tracheal dilator (OMS p97).",
             "Jackson's tube: outer cannula with flange, inner cannula, obturator (p98).",
             "Metal tube not left more than 48 hours, as printed; Portex disposable tubes can stay indefinitely (p98).",
             "Prolonged cuff inflation causes pressure necrosis of the trachea (p98).",
@@ -104,7 +104,7 @@ A curved tube (Jackson's) placed in the tracheostomy stoma to let air or oxygen 
 - As printed: "A metal tracheostomy tube cannot be left in position for more than 48 hours."
 - Portex tubes are disposable and can be kept indefinitely; the cuff stabilizes the tube, especially under GA; long inflation causes **pressure necrosis**.
 - Withdraw when there is no further airway obstruction."""),
-            ("Parts", """(`OMS Reference` [p98-p99])
+            ("Parts", """(`OMS Reference` [p98-99])
 
 | Part | Function |
 |---|---|
@@ -143,7 +143,7 @@ The curve avoids damage to the trachea; rings at the base of the inner tube pull
         "Instruments for Maxillofacial Trauma",
         "14 min read",
         [
-            "Rowe's forceps: straight blade in nostril, curved blade on palate; disimpacts Le Fort fractures (OMS Reference, p100).",
+            "Rowe's forceps: straight blade in nostril, curved blade on palate; disimpacts Le Fort fractures (OMS p100).",
             "Hayton-William's engages behind the tuberosity and is used with Rowe's (p100).",
             "Walsham's manipulates nasal fragments; Asche's aligns the septum (p100).",
             "26 G wire is usual (p100).",
@@ -165,7 +165,7 @@ The curve avoids damage to the trachea; rings at the base of the inner tube pull
 
 - **Walsham's:** padded and unpadded curved blades; unpadded up the nostril, nasal bone and frontal process of maxilla held between it and padded blade outside.
 - **Asche's septal forceps:** long narrow blades on either side of septum; irons out vomer and perpendicular plate of ethmoid; repositions septal cartilage into vomer groove; for nasal bone, one blade inside and one outside."""),
-            ("Wire Instruments and Plates", """(`OMS Reference` [p100-p101])
+            ("Wire Instruments and Plates", """(`OMS Reference` [p100-101])
 
 - **Wire holder:** like a needle holder with heavy tip, may lack vertical serrations.
 - **Wire cutter** and **26 G** wire: stabilize dentoalveolar fractures; intermaxillary ligation; splint arch bar; transosseous and suspension wiring.
@@ -173,7 +173,7 @@ The curve avoids damage to the trachea; rings at the base of the inner tube pull
             ("Erich's Arch Bar", """(`OMS Reference` [p101])
 
 Thin malleable stainless steel strip with hooks, adapted to the arch and wired to teeth: stabilizes dentoalveolar fractures and jaw fractures for closed reduction; provides intermaxillary ligation."""),
-            ("Nerve Hook, Aneurysm Needle, Bone Awl", """(`OMS Reference` [p101-p102])
+            ("Nerve Hook, Aneurysm Needle, Bone Awl", """(`OMS Reference` [p101-102])
 
 | Instrument | Tip | Use |
 |---|---|---|
@@ -205,7 +205,7 @@ Thin malleable stainless steel strip with hooks, adapted to the arch and wired t
         "Instruments for Orthognathic Surgery",
         "7 min read",
         [
-            "Trauma instruments also serve orthognathic surgery, since osteotomies are fixed like fractures (OMS Reference, p102).",
+            "Trauma instruments also serve orthognathic surgery, since osteotomies are fixed like fractures (OMS p102).",
             "Sigmoid retractor sits in the sigmoid notch to depress the ramus in extraoral subsigmoid osteotomy (p102).",
             "Channel retractor: sagittal split; nasal septum separator: Le Fort osteotomy (p103).",
             "Smith's bone spreader has three blades (p103).",
@@ -217,7 +217,7 @@ Thin malleable stainless steel strip with hooks, adapted to the arch and wired t
             ["Retractor for genioplasty.", "Instrument for Le Fort I down fracture."],
         ),
         [
-            ("Retractors", """(`OMS Reference` [p102-p103])
+            ("Retractors", """(`OMS Reference` [p102-103])
 
 | Instrument | Use |
 |---|---|
@@ -257,10 +257,10 @@ Osteotomies are intentional sectioning of jaw bones and are fixed like fractures
         "Surgical Drains, Nasogastric Tube and Catheters",
         "14 min read",
         [
-            "Drainage: removal of unwanted harmful contents such as pus or blood by mechanical means (OMS Reference, p103).",
+            "Drainage: removal of unwanted harmful contents such as pus or blood by mechanical means (OMS p103).",
             "Penrose drain cannot drain against gravity and output cannot be measured (p104).",
             "Corrugated and infant feeding tube drains stay 3-5 days (p104).",
-            "Foley catheter balloon takes 5 mL distilled water; size 16 male, 14 female (p104-p105).",
+            "Foley catheter balloon takes 5 mL distilled water; size 16 male, 14 female (p104-105).",
             "Ryle's tube 105-110 cm with marks at 40, 50, 60, 70 cm (p105).",
             "Hemovac is a closed negative pressure drain, bag 800 mL (p105).",
         ],
@@ -271,7 +271,7 @@ Osteotomies are intentional sectioning of jaw bones and are fixed like fractures
             ["Define drainage.", "Markings of Ryle's tube."],
         ),
         [
-            ("Definition, Need, Indications", """(`OMS Reference` [p103-p104])
+            ("Definition, Need, Indications", """(`OMS Reference` [p103-104])
 
 > **Surgical drainage:** "Surgical drainage is the provision of removal of unwanted harmful contents—pus, blood or other fluids of body organs, cavities or tissues by mechanical means."
 
@@ -293,7 +293,7 @@ Osteotomies are intentional sectioning of jaw bones and are fixed like fractures
 - **Penrose:** simple rubber tube open both ends; abscess, hematoma; sutured; no drainage against gravity, output not measurable.
 - **Infant feeding tube:** nontoxic radiopaque PVC, blunt tip with multiple openings, stopper at the other end; brought out through the incision or preferably a separate one; negative pressure with a 20 cc syringe, emptied regularly; sutured; removed in 3-5 days; can instil antibiotics.
 - **Corrugated:** rubber sheet with corrugations and holes to prevent blockage; after abscess drainage; sutured, 3-5 days."""),
-            ("Foley's Catheter", """(`OMS Reference` [p104-p105])
+            ("Foley's Catheter", """(`OMS Reference` [p104-105])
 
 - Self retaining by a balloon; wide tube drains urine, narrow one inflates with **5 mL distilled water**; aspirate before removal; position confirmed by urine flow. Male **16**, female **14**.
 
@@ -316,7 +316,7 @@ Osteotomies are intentional sectioning of jaw bones and are fixed like fractures
 Passed through the nostril; confirm by pushing air and listening with a stethoscope before feeding; fixed to nose with plaster.
 
 **Uses:** feeding; postoperative lavage of swallowed blood and fluid; aspiration and lavage in poisoning."""),
-            ("Closed Wound Suction (Hemovac, Romovac, Readyvac)", """(`OMS Reference` [p105-p106])
+            ("Closed Wound Suction (Hemovac, Romovac, Readyvac)", """(`OMS Reference` [p105-106])
 
 - Negative pressure self suction: **800 mL** bag, tubing, clamp, perforated catheter.
 - Placed where postoperative blood or inflammatory fluid is expected; patient may go home with it.
@@ -347,7 +347,7 @@ Passed through the nostril; confirm by pushing air and listening with a stethosc
         "Surgical Diathermy and Cryosurgery",
         "14 min read",
         [
-            "Monopolar: generator above 20,000 Hz, regulator, foot control, indifferent and active electrodes (OMS Reference, p106).",
+            "Monopolar: generator above 20,000 Hz, regulator, foot control, indifferent and active electrodes (OMS p106).",
             "Small active tip gives high current density and heat (p107).",
             "Coagulation for capillaries and arterioles; large arteries and thin veins must be ligated (p107).",
             "Bipolar: forceps tips are the electrodes; coagulation only; less risk to pacemakers (p107).",
@@ -386,7 +386,7 @@ The large plate acts as earth; the fine active tip concentrates current and heat
             ("Bipolar Diathermy", """(`OMS Reference` [p107])
 
 AC generator with foot switch; **no indifferent electrode**; low power; forceps tips are both electrodes, giving a localized current. **Coagulation only.** Less risk of burns, less interference with ECG and pacemakers, less spark ignition of gases."""),
-            ("Cryosurgery", """(`OMS Reference` [p107-p108])
+            ("Cryosurgery", """(`OMS Reference` [p107-108])
 
 > "It is the technique of using extreme rapid cooling to freeze and thereby destroy tissues."
 

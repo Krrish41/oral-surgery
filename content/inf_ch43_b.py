@@ -25,7 +25,7 @@ CHAPTERS = [
         "category": "Orofacial Infections",
         "reading_time": "13 min read",
         "key_points": [
-            "Surgical modalities: incision and drainage, extraction of loose or offending teeth, debridement, decortication, continuous or intermittent closed catheter irrigation, sequestrectomy, saucerization, resection, trephination, immediate or delayed reconstruction (OMS Reference, p916).",
+            "Surgical modalities: incision and drainage, extraction of loose or offending teeth, debridement, decortication, continuous or intermittent closed catheter irrigation, sequestrectomy, saucerization, resection, trephination, immediate or delayed reconstruction (OMS p916).",
             "Surgery is done under antibiotic cover started at least 1-2 days earlier; hot moist compresses promote localization and cold is contraindicated (p916).",
             "Decortication (Obwegeser 1960): remove infected lateral and inferior cortical plates 1-2 cm beyond the involvement, in subacute or chronic stage after conservative failure (p918).",
             "Catheter irrigation: two 3-4 mm tubes, 6-10 inches long; one to low-pressure suction, the other for antibiotic instillation; daily saline then antibiotic until cultures are negative; systemic antibiotics 2-3 months after clinical disease ceases (p918).",
@@ -62,7 +62,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Incision and Drainage, Extraction and Debridement",
-                "content": """(`OMS Reference` [p916-p918])
+                "content": """(`OMS Reference` [p916-918])
 
 **Incision and drainage:** **as soon as possible;** it relieves **pressure and pain** from pus; evacuation **lessens absorption of toxic products and prevents further spread in the bone,** helping localization. Abscesses are incised **intraorally or extraorally** depending on location; the **consistency, color and odor of the pus** may give clues to diagnosis and initial treatment `[p916]`.
 
@@ -93,7 +93,7 @@ It should be done in the **subacute or chronic stage,** on the principle that **
             },
             {
                 "title": "5. Sequestrectomy",
-                "content": """(`OMS Reference` [p918-p919])
+                "content": """(`OMS Reference` [p918-919])
 
 **Sequestrectomy** is **an integral part of definitive therapy;** it helps **establish local microvascular proliferation.** It is done through an **intraoral incision** or an **extraoral (submandibular) approach,** depending on the site.
 
@@ -185,7 +185,7 @@ It should be done in the **subacute or chronic stage,** on the principle that **
                     ["Sequestrectomy", "Removal of the sequestrum (intraoral if small and accessible; extraoral if large) with curettage to healthy bone", "Integral part of definitive therapy; after the acute phase; splint first"],
                     ["Saucerization", "Excision of necrotic bone margins with a large round bur; buccal cortex reduced to unattached mucosa", "For chronic OML; removes formed and forming sequestra; eliminates dead space"],
                     ["Decortication", "Removal of infected lateral and inferior cortical plates 1-2 cm beyond involvement, in one piece", "Subacute or chronic stage after conservative failure; Obwegeser 1960"],
-                    ["Source", "OMS Reference [p918-p919]", ""]
+                    ["Source", "OMS p918-919", ""]
                 ]
             },
             {
@@ -194,7 +194,7 @@ It should be done in the **subacute or chronic stage,** on the principle that **
                 "rows": [
                     ["Initial step", "Conservative decompression and debridement with extractions", "Stabilize host and nutrition; aggressive debridement and decompression with periosteal rind disruption"],
                     ["Antibiotic duration", "3-4 weeks", "6-12 weeks"],
-                    ["Source", "OMS Reference [p924]", ""]
+                    ["Source", "OMS p924", ""]
                 ]
             }
         ],
@@ -206,7 +206,7 @@ It should be done in the **subacute or chronic stage,** on the principle that **
             "Define and describe decortication. (Answer: Removal of infected lateral and inferior cortical plates 1-2 cm beyond involvement (Obwegeser 1960), in the subacute or chronic stage after conservative failure; shortens healing. [p918])",
             "List the steps of decortication. (Answer: Buccal flap by crestal incision, mucoperiosteal reflection to the inferior border, tooth removal, one-piece removal of cortical plates with a chisel, debridement, primary closure with pressure bandage, irrigation tubes with closed suction. [p918])",
             "Describe closed catheter irrigation. (Answer: Two 3-4 mm tubes, 6-10 inches long, against the bone through separate skin incisions: one on low-pressure suction, one for antibiotic instillation; saline then antibiotic daily until negative culture; systemic antibiotics 2-3 months. [p918])",
-            "Describe sequestrectomy. (Answer: Integral to definitive therapy; intraoral for small accessible sequestra, submandibular for large; splint first; remove teeth; window if enclosed by involucrum; curette to healthy bone; partial closure with drain if suppuration, otherwise complete closure and 2 weeks of antibiotics. [p918-p919])",
+            "Describe sequestrectomy. (Answer: Integral to definitive therapy; intraoral for small accessible sequestra, submandibular for large; splint first; remove teeth; window if enclosed by involucrum; curette to healthy bone; partial closure with drain if suppuration, otherwise complete closure and 2 weeks of antibiotics. [p918-919])",
             "Describe saucerization. (Answer: Excision of necrotic bone margins with a large round bur so the buccal cortex is reduced to unattached mucosa and soft tissue eliminates dead space; done after the acute phase. [p919])",
             "What is trephination? (Answer: Bony holes or windows through the cortex next to the infection to decompress the medulla and allow vascular communication between periosteum and medulla. [p919])",
             "When is resection and reconstruction indicated? (Answer: When extensive bone is involved; reconstruction maintains continuity, prevents fracture and deformity and gives soft tissue attachment; iliac crest with vitallium or titanium mesh, or a reconstruction plate as spacer. [p919])",
@@ -222,9 +222,9 @@ It should be done in the **subacute or chronic stage,** on the principle that **
         "category": "Orofacial Infections",
         "reading_time": "10 min read",
         "key_points": [
-            "Infantile OML (osteomyelitis maxillaries neonatorum): rare, in infants, involving the maxilla; trauma, sinus infection, contaminated nipples, nasal infection or hematogenous invasion; facial cellulitis around the orbit, proptosis; risk of optic damage and cavernous sinus thrombophlebitis (OMS Reference, p921-p925).",
+            "Infantile OML (osteomyelitis maxillaries neonatorum): rare, in infants, involving the maxilla; trauma, sinus infection, contaminated nipples, nasal infection or hematogenous invasion; facial cellulitis around the orbit, proptosis; risk of optic damage and cavernous sinus thrombophlebitis (OMS p921-925).",
             "Infantile OML is treated promptly and aggressively with IV penicillins or flucloxacillin for 2-4 weeks, drainage of fluctuant areas and conservative sequestrectomy (p925).",
-            "Garre's sclerosing OML (Carl Garre 1893): nonsuppurative, peripheral subperiosteal bone deposition from mild irritation, children and young adults, mandible; hard nontender swelling; onion skin appearance (p925-p926).",
+            "Garre's sclerosing OML (Carl Garre 1893): nonsuppurative, peripheral subperiosteal bone deposition from mild irritation, children and young adults, mandible; hard nontender swelling; onion skin appearance (p925-926).",
             "Differential diagnosis of Garre's: infantile cortical hyperostosis (Caffey's disease), self-limiting, no bacteria, unaffected by antibiotics, mandible invariably involved (p926).",
             "Chronic sclerosing OML: focal (condensing osteitis, under 20, lower molars/premolars, pulp infection) and diffuse (multiple condensing osteitis, both jaws, pain, no suppuration) (p926)."
         ],
@@ -248,11 +248,11 @@ It should be done in the **subacute or chronic stage,** on the principle that **
             },
             {
                 "title": "2. Infantile Osteomyelitis: Etiology and Clinical Features",
-                "content": """(`OMS Reference` [p921-p925])
+                "content": """(`OMS Reference` [p921-925])
 
 **Infantile OML (OML maxillaries neonatorum, maxillitis of infancy):** a **rare type seen in infants involving the maxilla.** Described comprehensively by **Wilensky (1932);** later cases by Hitchin and Naylor (1957), Cavanagh (1960) and Norgaard and Pindborg (1959). It deserves mention for its **seriousness and potential for facial deformities** from delayed or inappropriate treatment `[p921]`.
 
-**Etiology** `[p921-p922]`: (1) **trauma:** access through a break in the mucosa, **perinatal trauma to the oral mucosa during delivery** (obstetrician's finger in the child's mouth, or a **mucous suction bulb** used to clear the airway after birth); (2) **infection of the maxillary sinus;** (3) **contaminated human or artificial nipples;** (4) **infection from the nose** (Paunz 1926; Ramon 1977); (5) **hematogenous invasion by streptococci and pneumococci.**
+**Etiology** `[p921-922]`: (1) **trauma:** access through a break in the mucosa, **perinatal trauma to the oral mucosa during delivery** (obstetrician's finger in the child's mouth, or a **mucous suction bulb** used to clear the airway after birth); (2) **infection of the maxillary sinus;** (3) **contaminated human or artificial nipples;** (4) **infection from the nose** (Paunz 1926; Ramon 1977); (5) **hematogenous invasion by streptococci and pneumococci.**
 
 **Clinical features** `[p922, p925]`: seen **a few weeks after birth;** variable severity; **sudden onset and acute course,** or slow onset and chronic course. **Acute stage:** severe pain and high fever; **chronic course:** moderate pain and slight fever. **Constitutional:** pyrexia, anorexia, dehydration, convulsions or vomiting. **Extraoral:** **facial cellulitis centered around the orbit;** inner canthal swelling, palpebral edema, closure of the eye, conjunctivitis, proptosis. **Intraoral:** **maxilla usually affected, especially the molar region;** **subperiosteal abscesses in the alveolar region** seen as buccal or palatal swellings; **fluctuation often present;** fistulae or draining tracts in the alveolar mucosa.
 
@@ -278,7 +278,7 @@ Treatment should be **prompt and aggressive.**
             },
             {
                 "title": "4. Garre's Sclerosing Osteomyelitis",
-                "content": """(`OMS Reference` [p925-p926])
+                "content": """(`OMS Reference` [p925-926])
 
 **Other names:** **chronic nonsuppurative sclerosing OML, chronic OML with proliferative periostitis, periostitis ossificans.** First described by **Carl Garre (1893)** as irritation-induced focal thickening of the periosteum and cortical bone of the tibia. A **nonsuppurative inflammatory process with peripheral subperiosteal bone deposition caused by mild irritation and infection.**
 
@@ -286,7 +286,7 @@ Treatment should be **prompt and aggressive.**
 
 **Clinical features:** (i) **localized hard, nontender bony swelling of the lateral and inferior aspects of the mandible;** (ii) lymphadenopathy, hyperpyrexia and leukocytosis usually **not** found.
 
-**Radiography:** a focal area of well-calcified bone proliferation, smooth, often **laminated or "onion skin"** in appearance; condensation of cortical bone and overgrowth of bone beneath the periosteum. The bone increase is due to: (i) **mild toxic stimulation of fibroblasts by attenuated infection,** (ii) **compensatory thickening as a mechanical adaptation** to reinforce weakened bone, (iii) **an exuberant attempt at repair.** When no dental disease exists or the lesion persists after treatment of dental pathology, **biopsy** should be considered `[p925-p926]`.
+**Radiography:** a focal area of well-calcified bone proliferation, smooth, often **laminated or "onion skin"** in appearance; condensation of cortical bone and overgrowth of bone beneath the periosteum. The bone increase is due to: (i) **mild toxic stimulation of fibroblasts by attenuated infection,** (ii) **compensatory thickening as a mechanical adaptation** to reinforce weakened bone, (iii) **an exuberant attempt at repair.** When no dental disease exists or the lesion persists after treatment of dental pathology, **biopsy** should be considered `[p925-926]`.
 
 **Differential diagnosis** `[p926]`: **infantile cortical hyperostosis (Caffey's disease):** young infants, several bones (**clavicles and ulnae usually, mandible invariably**); Caffey (1950) thought it infectious because of high fever and raised ESR, but **no bacteria can be cultured, it is uninfluenced by antibiotics, is usually self-limiting and regresses.**
 
@@ -308,8 +308,8 @@ Treatment should be **prompt and aggressive.**
             },
             {
                 "title": "High-Yield Viva Pearls: Examiner Q&A",
-                "content": """* **Infantile OML site?** Maxilla, a few weeks after birth `[p921-p922]`.
-* **Causes in infants?** Perinatal mucosal trauma, sinus or nasal infection, contaminated nipples, hematogenous spread `[p921-p922]`.
+                "content": """* **Infantile OML site?** Maxilla, a few weeks after birth `[p921-922]`.
+* **Causes in infants?** Perinatal mucosal trauma, sinus or nasal infection, contaminated nipples, hematogenous spread `[p921-922]`.
 * **Eye signs?** Orbital cellulitis, canthal swelling, closed eye, proptosis `[p922]`.
 * **Cause of death?** Spread to brain: cavernous sinus thrombophlebitis `[p925]`.
 * **Antibiotic and duration?** IV penicillin or flucloxacillin for 2-4 weeks `[p925]`.
@@ -344,7 +344,7 @@ Treatment should be **prompt and aggressive.**
                     ["Bones", "Usually mandible (jaw)", "Several bones: clavicles and ulnae, mandible invariably"],
                     ["Cause", "Mild infection or irritation, carious tooth", "Presumed infectious (high fever, raised ESR); no bacteria cultured"],
                     ["Course", "Persists until the source is removed", "Self-limiting; regresses; unaffected by antibiotics"],
-                    ["Source", "OMS Reference [p925]", "OMS Reference [p926]"]
+                    ["Source", "OMS p925", "OMS p926"]
                 ]
             },
             {
@@ -354,14 +354,14 @@ Treatment should be **prompt and aggressive.**
                     ["Age and jaw", "Under 20; mandible", "Maxilla and mandible"],
                     ["Features", "Circumscribed radiopaque mass at roots of infected lower molars or premolars", "Painful; dense radiopaque masses; no suppuration"],
                     ["Treatment", "Endodontic therapy and/or extraction", "Debridement, antibiotics, alveolectomy, HBO2"],
-                    ["Source", "OMS Reference [p926]", ""]
+                    ["Source", "OMS p926", ""]
                 ]
             }
         ],
         "must_draw": "Draw infantile maxillary OML, onion-skin Garre's periostitis of the mandible and focal condensing osteitis.",
         "viva_questions": [
             "Describe infantile osteomyelitis. (Answer: Rare maxillary OML in infants, described by Wilensky 1932; serious with risk of facial deformity from delayed treatment. [p921])",
-            "What is the etiology of infantile osteomyelitis? (Answer: Perinatal mucosal trauma (obstetrician's finger, suction bulb), maxillary sinus infection, contaminated nipples, nasal infection, hematogenous streptococcal and pneumococcal invasion. [p921-p922])",
+            "What is the etiology of infantile osteomyelitis? (Answer: Perinatal mucosal trauma (obstetrician's finger, suction bulb), maxillary sinus infection, contaminated nipples, nasal infection, hematogenous streptococcal and pneumococcal invasion. [p921-922])",
             "Describe its clinical features. (Answer: A few weeks after birth; sudden acute or slow chronic course; pyrexia, anorexia, dehydration, convulsions; facial cellulitis around the orbit, proptosis; maxillary molar subperiosteal abscesses, fluctuation, fistulae. [p922, p925])",
             "What are the risks and the differential diagnosis? (Answer: Optic damage, neurological complications, loss of tooth buds and bone, cavernous sinus thrombophlebitis; differentials dacryocystitis neonatorum, orbital cellulitis, ophthalmia neonatorum, infantile cortical hyperostosis. [p925])",
             "Describe its treatment. (Answer: IV penicillin, flucloxacillin or broad spectrum for 2-4 weeks, culture, drainage of fluctuant areas, irrigation, supportive care, conservative sequestrectomy, orthodontic follow-up. [p925])",
@@ -380,9 +380,9 @@ Treatment should be **prompt and aggressive.**
         "category": "Orofacial Infections",
         "reading_time": "8 min read",
         "key_points": [
-            "Actinomycosis: chronic infection with granulomatous and suppurative features, usually of soft tissues and occasionally bone; three types: cervicofacial (about two-thirds), thoracic, abdominal (OMS Reference, p926).",
+            "Actinomycosis: chronic infection with granulomatous and suppurative features, usually of soft tissues and occasionally bone; three types: cervicofacial (about two-thirds), thoracic, abdominal (OMS p926).",
             "Actinomyces are Gram-positive, microaerophilic, non-spore-forming, non-acid-fast bacteria, not fungi, sensitive to antibiotics and not antifungals; A. israelii causes human disease (p926).",
-            "Spread without regard to fascial planes, appearing on cutaneous rather than mucosal surfaces; sulfur granules in serous drainage; patient usually afebrile (p926-p927).",
+            "Spread without regard to fascial planes, appearing on cutaneous rather than mucosal surfaces; sulfur granules in serous drainage; patient usually afebrile (p926-927).",
             "Diagnosis by culture (aerobic and anaerobic; direct fluorescent antibody specific for A. israelii) and biopsy (p927).",
             "Penicillin is the drug of choice: 10-20 million units daily for 3-4 months, or 3 million units IV 4-hourly for 2 weeks or longer, then probenecid 0.5 g four times daily (p927)."
         ],
@@ -422,7 +422,7 @@ Treatment should be **prompt and aggressive.**
             },
             {
                 "title": "3. Clinical Features, Diagnosis and Management",
-                "content": """(`OMS Reference` [p926-p927])
+                "content": """(`OMS Reference` [p926-927])
 
 **Clinical features** `[p927]`
 
@@ -484,7 +484,7 @@ Treatment should be **prompt and aggressive.**
                     ["A. bovis", "Disease in cattle, rarely in humans"],
                     ["A. baudetti", "Diseases in cats and dogs"],
                     ["A. naeslundii, A. propionicus, A. eriksonii", "Oral saprophytes; role in disease not established"],
-                    ["Source", "OMS Reference [p926]"]
+                    ["Source", "OMS p926"]
                 ]
             }
         ],
@@ -509,9 +509,9 @@ Treatment should be **prompt and aggressive.**
         "category": "Orofacial Infections",
         "reading_time": "11 min read",
         "key_points": [
-            "Tuberculous OML of the jaws: Mycobacterium tuberculosis, an acid-fast bacillus; inoculation by an ulcer of the mucosa, extraction socket or infected fracture, or hematogenous or lymphatic spread (OMS Reference, p928).",
+            "Tuberculous OML of the jaws: Mycobacterium tuberculosis, an acid-fast bacillus; inoculation by an ulcer of the mucosa, extraction socket or infected fracture, or hematogenous or lymphatic spread (OMS p928).",
             "Ramus and body of the mandible, ages about 15-40 years; closed lesions (lumpy jaw: central, swelling only, may mimic parotid swelling or submasseteric abscess) and open lesions (multiple draining sinuses) (p928).",
-            "Ten-point protocol: aspiration (18-G needle, Lowenstein-Jensen medium, 48 hours to 8 weeks), radiographs, scintigraphy (89-100% sensitivity), CT, Mantoux (5 TU, 0.1 mL, 27-G), sputum AFB, biopsy, surgery, Antikoch's treatment, follow-up (p928-p931).",
+            "Ten-point protocol: aspiration (18-G needle, Lowenstein-Jensen medium, 48 hours to 8 weeks), radiographs, scintigraphy (89-100% sensitivity), CT, Mantoux (5 TU, 0.1 mL, 27-G), sputum AFB, biopsy, surgery, Antikoch's treatment, follow-up (p928-931).",
             "Antikoch's: 6-month regimen with four drugs; first 4 months isoniazid, rifampicin, ethambutol and pyrazinamide, continuation isoniazid and rifampicin; ciprofloxacin may be added; liver function tests every 6 weeks (p931).",
             "Open lesions: biopsy, start Antikoch's, and no immediate surgery to prevent miliary spread; reassess after 6-8 weeks (p931)."
         ],
@@ -535,7 +535,7 @@ Treatment should be **prompt and aggressive.**
             },
             {
                 "title": "2. Background and Resurgence",
-                "content": """(`OMS Reference` [p927-p928])
+                "content": """(`OMS Reference` [p927-928])
 
 Tuberculosis, "the king of diseases," was rampant in the Third World in the early 1900s, the single most common cause of death. It fell in the **1980s** (chemotherapy, **BCG vaccination,** public health and nutrition) but **resurged in the 1990s.** According to the **WHO survey in 1998, one-third of the world's population has tuberculosis; 10 to 12 million new cases every year, about 2 to 2.5 million in India.** Now the **musculoskeletal system is more commonly affected than the respiratory system** (Lachenauer and Constentinos 1991).
 
@@ -562,10 +562,10 @@ Tuberculous OML of the jaws, once considered rare, is **rising with isolated pre
             },
             {
                 "title": "4. Ten-Point Protocol: Investigations (Points 1 to 7)",
-                "content": """(`OMS Reference` [p928-p931]; Figs 43.24 and 43.25)
+                "content": """(OMS p928-931; Figs 43.24 and 43.25)
 
 1. **Aspiration for smear and culture:** in closed lesions without an oral septic focus aspiration is a must to differentiate a **cystic lesion, neoplasm, odontogenic infection and cold abscess.** Use a **5 cc syringe and a disposable 18-G needle** with aseptic precautions; the aspirate is sent in a sterile tube; **smear tested for acid-fast bacilli;** culture on **Lowenstein Jensen medium;** colonies take **48 hours to 8 weeks** `[p928]`.
-2. **Radiographs** `[p928-p929]`: **orthopantomogram, posteroanterior view of the mandible, posteroanterior view (Water's position), lateral oblique view of the mandible.** Closed lesions: a **small well-defined radiolucency, usually in the ascending ramus with destruction of the buccal or medial cortical plate.** **Chest radiographs (PA and lateral) are a must** to rule out pulmonary involvement; full body radiographs only when a scintigram shows a "hotspot" elsewhere.
+2. **Radiographs** `[p928-929]`: **orthopantomogram, posteroanterior view of the mandible, posteroanterior view (Water's position), lateral oblique view of the mandible.** Closed lesions: a **small well-defined radiolucency, usually in the ascending ramus with destruction of the buccal or medial cortical plate.** **Chest radiographs (PA and lateral) are a must** to rule out pulmonary involvement; full body radiographs only when a scintigram shows a "hotspot" elsewhere.
 3. **Scintigraphy:** indicates **metabolic changes within bone that precede radiographic changes;** not specific but sensitive: **89 to 100% sensitivity;** **full body scan with technetium-99m diphosphonate;** increased activity appears as **"hot spots"** `[p929]`.
 4. **Computed tomography:** accurate; shows bone and soft tissue. Advantages: **extent of disease can be accurately determined; medullary involvement identified; a medial rotation of the mandible can visualize the medial cortex** (often the site of closed lesions); **diagnosis of subperiosteal abscess, muscle and lymph node involvement** `[p929]`.
 5. **Mantoux testing:** intradermal **5 tuberculin units (5 TU) in a 0.1 mL solution of purified protein derivative with a 27-G needle;** positive after **48 hours** as erythema and induration **greater than 5-10 mm.** A negative Mantoux does not exclude tuberculosis; a positive is not confirmatory `[p929]`.
@@ -574,9 +574,9 @@ Tuberculous OML of the jaws, once considered rare, is **rising with isolated pre
             },
             {
                 "title": "5. Ten-Point Protocol: Treatment (Points 8 to 10)",
-                "content": """(`OMS Reference` [p929-p932])
+                "content": """(`OMS Reference` [p929-932])
 
-**8. Surgical treatment** `[p929-p931]`
+**8. Surgical treatment** `[p929-931]`
 
 - **a. Closed lesions** (usually no oral septic focus):
     - **i. Aspirate positive for AFB:** start a suitable Antikoch's regimen; **after 6 to 8 weeks review clinically and radiographically** for the need for surgical debridement.
@@ -585,7 +585,7 @@ Tuberculous OML of the jaws, once considered rare, is **rising with isolated pre
 
 **9. Antikoch's treatment** `[p931]`: depends on severity and body weight; usually a **6 month regimen with four drugs.** **Intensive phase: first 4 months, all four drugs: isoniazid, rifampicin, ethambutol and pyrazinamide** (note: the source calls this a 6 month regimen yet gives 4 months for each phase; uncertain, not corrected). **Continuation phase: isoniazid and rifampicin for the next 4 months.** **Ciprofloxacin may be added** (extremely effective in bone tuberculosis). **High protein and carbohydrate diet;** drugs are **hepatotoxic:** monitor for hepatotoxicity with **liver function tests every 6 weeks.**
 
-**10. Long-term follow-up** `[p931-p932]`: ensure **patient compliance;** periodic clinical and radiographic monitoring; **adjustments in the Antikoch's regimen** accordingly; follow for **recurrence.**"""
+**10. Long-term follow-up** `[p931-932]`: ensure **patient compliance;** periodic clinical and radiographic monitoring; **adjustments in the Antikoch's regimen** accordingly; follow for **recurrence.**"""
             },
             {
                 "title": "High-Yield Viva Pearls: Examiner Q&A",
@@ -602,11 +602,11 @@ Tuberculous OML of the jaws, once considered rare, is **rising with isolated pre
             {
                 "title": "Rapid-Fire One-Liners (Viva Drill)",
                 "content": """* **WHO 1998 estimate?** *One-third of the world; 10-12 million new cases yearly; 2-2.5 million in India* `[p927]`.
-* **Resurgence causes?** *Population growth, incomplete therapy, no new drugs and resistance, AIDS* `[p927-p928]`.
+* **Resurgence causes?** *Population growth, incomplete therapy, no new drugs and resistance, AIDS* `[p927-928]`.
 * **Acid-fast stain?** *Carbol fuchsin retained after acid, alcohol or both* `[p928]`.
 * **Age and site?** *15-40 years; ramus and body of the mandible* `[p928]`.
 * **Aspiration needle?** *18-G with a 5 cc syringe* `[p928]`.
-* **Views?** *OPG, PA mandible, Water's, lateral oblique* `[p928-p929]`.
+* **Views?** *OPG, PA mandible, Water's, lateral oblique* `[p928-929]`.
 * **Sputum?** *Early morning on three consecutive days* `[p929]`.
 * **Biopsy types?** *Incisional for open cases; aspiration for closed* `[p929]`.
 * **Aspirate negative?** *Excisional biopsy and debridement* `[p931]`.
@@ -628,22 +628,22 @@ Tuberculous OML of the jaws, once considered rare, is **rising with isolated pre
                     ["Oral septic focus", "Usually absent", "May or may not be present"],
                     ["Sampling", "Aspiration (18-G) for smear and culture", "Incisional biopsy of sinus tract and deeper tissue"],
                     ["Treatment", "AFB positive: Antikoch's then review at 6-8 weeks; negative: excisional biopsy and debridement", "Antikoch's if positive; no immediate surgery to avoid miliary spread; reassess at 6-8 weeks"],
-                    ["Source", "OMS Reference [p928-p931]", ""]
+                    ["Source", "OMS p928-931", ""]
                 ]
             }
         ],
         "must_draw": "Draw the ten-point protocol with the closed and open lesion branches.",
         "viva_questions": [
             "What is the etiopathogenesis of tuberculous osteomyelitis of the jaws? (Answer: M. tuberculosis, an acid-fast bacillus spread by droplets; reaches bone by mucosal ulcer, extraction socket or fracture, or hematogenous or lymphatic spread; tubercle in the marrow, caseation, subperiosteal abscess, cold abscess and tuberculous sinus. [p928])",
-            "Why has tuberculosis resurged? (Answer: Poor sanitation from population growth, incomplete Antikoch's therapy, no new drugs and resistant strains, and AIDS. [p927-p928])",
+            "Why has tuberculosis resurged? (Answer: Poor sanitation from population growth, incomplete Antikoch's therapy, no new drugs and resistant strains, and AIDS. [p927-928])",
             "Describe the clinical presentation. (Answer: Ramus and body of the mandible, 15-40 years; closed lesions (lumpy jaw, central swelling, mimics parotid swelling or submasseteric abscess) and open lesions (multiple sinuses with mucopurulent discharge). [p928])",
             "How is aspiration done and cultured? (Answer: 5 cc syringe and 18-G needle; smear for acid-fast bacilli; Lowenstein Jensen culture taking 48 hours to 8 weeks. [p928])",
-            "What radiographs are used? (Answer: OPG, PA and Water's views, lateral oblique, chest PA and lateral; closed lesions show a small well-defined ramus radiolucency with cortical destruction. [p928-p929])",
+            "What radiographs are used? (Answer: OPG, PA and Water's views, lateral oblique, chest PA and lateral; closed lesions show a small well-defined ramus radiolucency with cortical destruction. [p928-929])",
             "What are the roles of scintigraphy and CT? (Answer: Scintigraphy shows early metabolic change (89-100% sensitivity, whole body Tc-99m); CT gives extent, medullary and medial cortex involvement and muscle and node status. [p929])",
             "Describe the Mantoux test. (Answer: 5 TU of PPD in 0.1 mL by a 27-G needle intradermally; read at 48 hours as erythema and induration over 5-10 mm; neither a negative nor a positive result is decisive. [p929])",
             "How is sputum tested? (Answer: Early morning samples on three consecutive days for AFB smear and culture; fluorescent microscopy is more sensitive; nasopharyngeal swab if needed. [p929])",
             "What does biopsy show? (Answer: Tuberculoma, early caseation, Langhans giant cells and lymphoid activity, pathognomonic; sent in saline for culture and 5% formalin for histology. [p929])",
-            "Describe the surgical plan for closed lesions. (Answer: AFB-positive aspirate: Antikoch's, review at 6-8 weeks for debridement; AFB-negative: complete excisional biopsy and debridement for histology. [p929-p931])",
+            "Describe the surgical plan for closed lesions. (Answer: AFB-positive aspirate: Antikoch's, review at 6-8 weeks for debridement; AFB-negative: complete excisional biopsy and debridement for histology. [p929-931])",
             "Why are open lesions not operated immediately? (Answer: To prevent dissemination, that is miliary spread by the hematogenous route; start Antikoch's and reassess at 6-8 weeks. [p931])",
             "Describe Antikoch's therapy. (Answer: Six-month regimen: isoniazid, rifampicin, ethambutol and pyrazinamide first, then isoniazid and rifampicin; ciprofloxacin may be added; high protein diet; liver function tests every 6 weeks. [p931])"
         ]
@@ -656,11 +656,11 @@ Tuberculous OML of the jaws, once considered rare, is **rising with isolated pre
         "category": "Orofacial Infections",
         "reading_time": "12 min read",
         "key_points": [
-            "ORN (radiation OML) is the most serious late complication of therapeutic radiotherapy for head and neck cancer; risk rises with total dose of about 6,500-7,000 (printed uGy) or greater to the floor of mouth and mandible, and dose rates above 0.55 (printed uGy/hour) (OMS Reference, p932).",
+            "ORN (radiation OML) is the most serious late complication of therapeutic radiotherapy for head and neck cancer; risk rises with total dose of about 6,500-7,000 (printed uGy) or greater to the floor of mouth and mandible, and dose rates above 0.55 (printed uGy/hour) (OMS p932).",
             "Definition: exposure of nonviable, nonhealing, nonseptic lesion in irradiated bone that fails to heal without intervention; hypocellularity, hypovascularity and hypoxia are the underlying causes (p932).",
             "Incidence in the mandible 2-3%; extraction is the trigger in 60-89%; maxilla extremely rare; temporal bone second; mean interval 7.5 years, up to 20 years (p932).",
             "Marx (1983) Three H principle: hypocellularity, hypovascularity, hypoxia; radiation causes progressive obliterative endarteritis and fibrosis (p933).",
-            "Clinical: severe deep boring pain, swelling, draining sinuses, exposed bone, trismus, fetid odor, pyrexia, pathological fracture; sequestra and involucra occur late or not at all (p934-p936)."
+            "Clinical: severe deep boring pain, swelling, draining sinuses, exposed bone, trismus, fetid odor, pyrexia, pathological fracture; sequestra and involucra occur late or not at all (p934-936)."
         ],
         "clinical_pearl": "In ORN microorganisms are secondary invaders, not the cause: the lesion is a hypocellular, hypovascular, hypoxic wound, so the mandible (single inferior alveolar supply) is far more affected than the maxilla, and post-radiation extraction is the commonest trigger.",
         "sections": [
@@ -717,7 +717,7 @@ Clinically ORN may appear as a **sequestrum or dead bone, osteopenic and fibroti
             },
             {
                 "title": "5. Factors Involved in ORN and Clinical Features",
-                "content": """(`OMS Reference` [p933-p934])
+                "content": """(`OMS Reference` [p933-934])
 
 **Problems caused by irradiation of tumors** `[p933]`
 
@@ -726,7 +726,7 @@ Clinically ORN may appear as a **sequestrum or dead bone, osteopenic and fibroti
 - **Mucositis:** poor oral hygiene and periodontal infection; impaired integrity and resistance of the oral mucosa, especially gingivae; **loss of the bone-forming and protective function of periosteum** if destroyed; **denture pressure** may ulcerate and expose bone that is subject to infection and sequestration.
 - **Secondary candidiasis.**
 - **Skin:** dermatitis (extremely painful), destruction of hair follicles with partial baldness; subcutaneous tissue breakdown similar to mucosa.
-- With modern RT, ORN is less frequent: (i) **megavoltage has replaced orthovoltage** (thought bone-sparing), (ii) **dose fractionation,** (iii) **meticulous collimation,** (iv) **shielding of normal tissues,** (v) **maintaining pre- and postirradiation dental health** `[p933-p934]`.
+- With modern RT, ORN is less frequent: (i) **megavoltage has replaced orthovoltage** (thought bone-sparing), (ii) **dose fractionation,** (iii) **meticulous collimation,** (iv) **shielding of normal tissues,** (v) **maintaining pre- and postirradiation dental health** `[p933-934]`.
 
 **Clinical features** `[p934]`: varied clinical and radiographic presentation; **no single diagnostic sign or test.** ORN is **painful, debilitating and frequently refractory:** (1) **severe, deep, boring pain for weeks or months,** (2) **swelling of the face when infection develops,** (3) **soft tissue abscesses and persistently draining sinuses,** (4) **exposed bone with intraoral or extraoral fistulae** (Figs 43.26 to 43.30), (5) **trismus,** (6) **fetid odor,** (7) **pyrexia,** (8) **pathological fracture.**
 
@@ -740,7 +740,7 @@ Clinically ORN may appear as a **sequestrum or dead bone, osteopenic and fibroti
 * **Marx's Three H?** Hypocellularity, hypovascularity, hypoxia `[p933]`.
 * **Mandibular incidence?** 2-3% `[p932]`.
 * **Commonest trigger?** Tooth extraction (60-89%) `[p932]`.
-* **Maxilla?** Extremely rare (multiple blood supply) `[p932-p933]`.
+* **Maxilla?** Extremely rare (multiple blood supply) `[p932-933]`.
 * **Second bone?** Temporal bone, spontaneous, long latency `[p932]`.
 * **Mean latency?** 7.5 years; up to 20 years `[p932]`.
 * **Skin sign?** Glabrous skin suggests underlying sequestrum `[p932]`.
@@ -751,11 +751,11 @@ Clinically ORN may appear as a **sequestrum or dead bone, osteopenic and fibroti
                 "content": """* **Dose threshold in the source?** *About 6,500-7,000 (printed uGy) or more; dose rate over 0.55 (printed uGy/hour)* `[p932]`.
 * **Tumor stages with higher doses?** *T2, T3, T4* `[p932]`.
 * **Salivary flow fall?** *83% or more* `[p932]`.
-* **Radiation caries site?** *Smooth surfaces; cervical margins* `[p932-p933]`.
+* **Radiation caries site?** *Smooth surfaces; cervical margins* `[p932-933]`.
 * **Vessel change?** *Progressive obliterative endarteritis, hyalinization, fibrosis, thrombosis* `[p933]`.
 * **Why the mandible?** *Main arterial supply is the inferior alveolar artery* `[p933]`.
 * **Preradiation delay?** *7-10 days after extractions* `[p933]`.
-* **Modern RT sparing factors?** *Megavoltage, fractionation, collimation, shielding, dental health* `[p933-p934]`.
+* **Modern RT sparing factors?** *Megavoltage, fractionation, collimation, shielding, dental health* `[p933-934]`.
 * **Pain character?** *Severe, deep, boring, for weeks or months* `[p934]`.
 * **Radiographic early picture?** *Little change; moth-eaten, nonsclerotic borders* `[p934]`.
 * **Sequestra?** *Late or absent due to poor blood supply* `[p936]`."""
@@ -774,7 +774,7 @@ Clinically ORN may appear as a **sequestrum or dead bone, osteopenic and fibroti
                     ["Site", "Mainly mandible; maxilla extremely rare", "Mainly mandible; maxilla rare"],
                     ["Sequestra and involucrum", "Late or not at all; severely compromised blood supply", "Sequestrum and involucrum develop; involucrum marked in children"],
                     ["Trigger", "Extraction in 60-89%; denture ulcer", "Odontogenic focus, compound fracture"],
-                    ["Source", "OMS Reference [p932-p936]", "OMS Reference [p905-p911]"]
+                    ["Source", "OMS p932-936", "OMS p905-911"]
                 ]
             }
         ],
@@ -791,7 +791,7 @@ Clinically ORN may appear as a **sequestrum or dead bone, osteopenic and fibroti
             "What preradiation measures are advised? (Answer: Extract neglected teeth in the field in one session under antibiotics, delay irradiation 7-10 days, alveoloplasty to remove sharp margins and septa. [p933])",
             "List the clinical features of ORN. (Answer: Severe deep boring pain, swelling, abscesses and draining sinuses, exposed bone with fistulae, trismus, fetid odor, pyrexia, pathological fracture; slow sequestration of a large piece. [p934])",
             "Describe the radiological features. (Answer: Little early change; radiolucent moth-eaten bone with indefinite nonsclerotic borders and occasional radiopacities; sequestra and involucra late or absent; Tc-99m scans assess perfusion. [p934, p936])",
-            "Why has ORN become less frequent? (Answer: Megavoltage replaced orthovoltage, dose fractionation, meticulous collimation, shielding and maintaining pre- and postirradiation dental health. [p933-p934])"
+            "Why has ORN become less frequent? (Answer: Megavoltage replaced orthovoltage, dose fractionation, meticulous collimation, shielding and maintaining pre- and postirradiation dental health. [p933-934])"
         ]
     },
     # ------------------------------------------------------------------ TOPIC 12
@@ -802,7 +802,7 @@ Clinically ORN may appear as a **sequestrum or dead bone, osteopenic and fibroti
         "category": "Orofacial Infections",
         "reading_time": "11 min read",
         "key_points": [
-            "No universally accepted treatment; conservative (antibiotics, rinses, small sequestra, curettage or burring to bleeding bone) versus radical for acute progressive ORN refractory to conservative treatment; recent aim is revascularization by HBO and microvascular free flaps (OMS Reference, p936).",
+            "No universally accepted treatment; conservative (antibiotics, rinses, small sequestra, curettage or burring to bleeding bone) versus radical for acute progressive ORN refractory to conservative treatment; recent aim is revascularization by HBO and microvascular free flaps (OMS p936).",
             "Antibiotics do not penetrate necrotic bone; sequestrectomy and bone resection preferably intraoral because of radiation-damaged skin; pathological fracture needs excision of necrotic ends with a large graft (p936).",
             "Modified Marx staging (Royal Adelaide Hospital): Stage I 30 HBO then 10 more; Stage II debridement then 10 HBO; Stage III 30 HBO then resection with stabilization; Stage III R 10 HBO, free bone graft, then 10 HBO (p937).",
             "Table 43.8 (Hudson 2000): rule out recurrence, stabilize metabolically, preoperative HBO, debride, postoperative HBO, soft tissue flap support, bony reconstruction (p936).",
@@ -856,7 +856,7 @@ Clinically ORN may appear as a **sequestrum or dead bone, osteopenic and fibroti
             },
             {
                 "title": "3. Staging and Treatment Algorithm (Flowchart 43.1)",
-                "content": """(`OMS Reference` [p937-p938])
+                "content": """(`OMS Reference` [p937-938])
 
 A **dynamic process,** with staging and treatment decisions on **clinical response grounds;** the number of HBO treatments is a **recommended minimum** and more are given if the response is slow (**Royal Adelaide Hospital, Australia, modification of the Marx protocol**). Staging proposed by **Vudiniabola, Goss et al.** (as printed) on clinical presentation and progression, or on presentation plus response to HBO with or without surgery.
 
@@ -869,7 +869,7 @@ A **dynamic process,** with staging and treatment decisions on **clinical respon
 
 They recommend relying on **clinical observation** rather than a fixed number of treatments.
 
-**Daland (1949)** advised: (i) **electrocoagulation of exposed bone** to expedite sequestration, (ii) **drainage of subcutaneous abscesses** to prevent skin sloughing, preferably intraorally, (iii) **control of pain** by judicious analgesics; **alcohol block of the nerve** in severe pain `[p937-p938]`.
+**Daland (1949)** advised: (i) **electrocoagulation of exposed bone** to expedite sequestration, (ii) **drainage of subcutaneous abscesses** to prevent skin sloughing, preferably intraorally, (iii) **control of pain** by judicious analgesics; **alcohol block of the nerve** in severe pain `[p937-938]`.
 
 **Further notes on osteomyelitis after radiotherapy** `[p938]`: (i) may follow **months or years after RT, but 30% of cases develop within 6 months;** (ii) heralded by **pain and swelling;** (iii) the bone area involved is often small (**less than 2 cm in diameter**); (iv) with antibiotics the inflammatory signs may subside within weeks; (v) **complete resolution takes 2 or more years** despite intensive antimicrobial treatment."""
             },
@@ -917,7 +917,7 @@ They recommend relying on **clinical observation** rather than a fixed number of
 * **Hudson step 1?** *Rule out recurrence of neoplastic disease* `[p936]`.
 * **Stage II?** *Local debridement then 10 HBO* `[p937]`.
 * **Stage III R?** *10 HBO, free bone graft, 10 HBO* `[p937]`.
-* **Daland 1949?** *Electrocoagulation of bone, drain abscesses intraorally, analgesics, alcohol block* `[p937-p938]`.
+* **Daland 1949?** *Electrocoagulation of bone, drain abscesses intraorally, analgesics, alcohol block* `[p937-938]`.
 * **Topical fluoride regimen?** *0.4% stannous fluoride gel or 1% acidulated fluorophosphate gel, 15 minutes twice daily for 2 weeks then daily* `[p938]`.
 * **Chlorhexidine?** *0.2% aqueous mouthwash* `[p938]`.
 * **Extractions after RT?** *One or two per visit, atraumatic, antibiotic prophylaxis* `[p938]`.
@@ -937,7 +937,7 @@ They recommend relying on **clinical observation** rather than a fixed number of
                     ["II", "Stage I nonresponders", "Local debridement to induce fresh bleeding, then 10 HBO"],
                     ["III", "Stage II nonresponders, or cutaneous fistula, pathological fracture, inferior border resorption", "30 HBO, resection, stabilization by external fixation or IMF"],
                     ["III R", "Reconstruction required", "10 HBO, free bone graft, then 10 HBO"],
-                    ["Source", "OMS Reference [p937]", ""]
+                    ["Source", "OMS p937", ""]
                 ]
             }
         ],
@@ -951,7 +951,7 @@ They recommend relying on **clinical observation** rather than a fixed number of
             "State the rationale of HBO with surgery. (Answer: Raises tissue oxygen tension, revascularizes irradiated tissue and improves fibroblastic density, limiting nonviable tissue to be removed. [p936])",
             "State Hudson's treatment of radionecrotic wounds (Table 43.8). (Answer: Rule out recurrence, metabolic stabilization, preoperative HBO, debridement, postoperative HBO, soft tissue flap support, bony reconstruction. [p936])",
             "Describe the staging and algorithm of the modified Marx protocol. (Answer: Stage I 30 HBO then 10; Stage II debridement then 10 HBO; Stage III 30 HBO, resection, stabilization; Stage III R 10 HBO, free graft, 10 HBO; guided by clinical response. [p937])",
-            "What did Daland advise? (Answer: Electrocoagulation of exposed bone, intraoral drainage of subcutaneous abscesses, judicious analgesics and alcohol nerve block. [p937-p938])",
+            "What did Daland advise? (Answer: Electrocoagulation of exposed bone, intraoral drainage of subcutaneous abscesses, judicious analgesics and alcohol nerve block. [p937-938])",
             "Describe preirradiation dental care. (Answer: Extract nonrestorable and periodontally diseased teeth in the beam, delay RT 10-14 days, trim sharp margins, leave deeply buried teeth, restore the rest, topical fluoride gel 15 minutes twice daily for 2 weeks, 0.2% chlorhexidine, hygienist cleaning, diet advice. [p938])",
             "Describe postirradiation dental care. (Answer: No dentures for 1 year, oral hygiene, topical fluoride, saliva substitutes, antibiotic cover for endodontics, extraction only as a last resort, 1-2 teeth per visit atraumatically under antibiotic prophylaxis. [p938])",
             "What are the risk data on ORN? (Answer: Postradiation extractions 26.5% and spontaneous exposure from dental disease 22.8%; risk highest 4-12 months after RT but lifelong; HBO prophylaxis proposed by Marx but limited by cost. [p938])"

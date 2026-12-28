@@ -23,7 +23,7 @@ CHAPTERS = [
         "Advances in Imaging: Digital Radiography, CT, MRI, PET and PET/CT",
         "11 min read",
         [
-            "CT shows bone better than soft tissue; DICOM data can build 3D models (OMS Reference, p1089).",
+            "CT shows bone better than soft tissue; DICOM data can build 3D models (OMS p1089).",
             "MRI uses no ionizing radiation and gives excellent soft tissue detail (p1089).",
             "FDG is the most widely used PET tracer; it is trapped as 2-deoxyglucose-6-phosphate (p1089).",
             "PET/CT combines metabolic and anatomic information on one device (p1090).",
@@ -54,7 +54,7 @@ CHAPTERS = [
 - Head and neck malignancies, TMJ pathology, vascular lesions.
 - MR angiograms help differentiate **high flow from low flow** vascular malformations.
 - MRI DICOM data can also produce stereolithographic models."""),
-            ("PET: Principle", """(`OMS Reference` [p1089-p1090])
+            ("PET: Principle", """(`OMS Reference` [p1089-1090])
 
 > **PET:** "The PET is used to study in vivo metabolic processes by using physiologically active compounds labeled with short-acting positron emitting isotopes."
 
@@ -111,7 +111,7 @@ Malignant cells are detected because of **increased glucose metabolism**."""),
         "3D Surface Imaging, Rapid Prototyping, Stereolithography, Surgical Guides and Custom Implants",
         "10 min read",
         [
-            "Stereophotogrammetry and laser surface scanning capture the face in 3D, accurate to 0.5 mm (OMS Reference, p1090).",
+            "Stereophotogrammetry and laser surface scanning capture the face in 3D, accurate to 0.5 mm (OMS p1090).",
             "Rapid prototyping creates physical models from medical scan data, layer by layer (p1091).",
             "Stereolithography is the most used technology: a laser solidifies ultraviolet sensitive resin (p1091).",
             "Surgical guides reproduce the virtual plan and reduce operating time (p1092).",
@@ -124,7 +124,7 @@ Malignant cells are detected because of **increased glucose metabolism**."""),
             ["What is rapid prototyping?", "Name the technologies used.", "How is a mirror image useful?"],
         ),
         [
-            ("3D Surface Imaging", """(`OMS Reference` [p1090-p1091])
+            ("3D Surface Imaging", """(`OMS Reference` [p1090-1091])
 
 | Technique | How it works |
 |---|---|
@@ -157,7 +157,7 @@ Malignant cells are detected because of **increased glucose metabolism**."""),
 - Wax replacement of avulsed structures or mirror image structures.
 - **Prebending osteosynthesis plates**, fabricating templates, choosing stock alloplasts.
 - Surgical guides and tissue engineering scaffolds."""),
-            ("Surgical Guides and Custom Implants", """(`OMS Reference` [p1091-p1092])
+            ("Surgical Guides and Custom Implants", """(`OMS Reference` [p1091-1092])
 
 - CT or CBCT data becomes a virtual 3D model.
 - Virtual planning for orthognathic surgery, distraction osteogenesis, implants.
@@ -191,7 +191,7 @@ Malignant cells are detected because of **increased glucose metabolism**."""),
         "Intraoperative Navigation and Robotic Surgery",
         "8 min read",
         [
-            "Image guided surgery allows smaller incisions, direct access and less invasive procedures (OMS Reference, p1093).",
+            "Image guided surgery allows smaller incisions, direct access and less invasive procedures (OMS p1093).",
             "Fiducial markers are stable landmarks identified on both the virtual and actual patient (p1093).",
             "Tracking uses optical or electromagnetic transmitters, one on the patient and one on the instrument (p1093).",
             "Robotic surgery: the surgeon controls a robotic arm from a distance (p1093).",
@@ -204,7 +204,7 @@ Malignant cells are detected because of **increased glucose metabolism**."""),
             ["Define fiducial markers.", "Which tracking sources are used?", "Advantages of TORS."],
         ),
         [
-            ("Why Navigation", """(`OMS Reference` [p1092-p1093])
+            ("Why Navigation", """(`OMS Reference` [p1092-1093])
 
 - Cranial surgery has complex anatomy, high-risk structures and high functional and esthetic demands.
 - Conventionally the surgeon transfers the plan by spatial sense and experience.
@@ -251,7 +251,7 @@ Also used in neurosurgery, endoscopic sinus surgery and some orthopedic procedur
         "Minimally Invasive Surgery and Endoscopy in the Maxillofacial Region",
         "9 min read",
         [
-            "First endoscopic application was sinus surgery; functional endoscopic sinus surgery is standard of care (OMS Reference, p1093).",
+            "First endoscopic application was sinus surgery; functional endoscopic sinus surgery is standard of care (OMS p1093).",
             "Uses: synostosis, brow lift, frontal sinus fracture, orbital decompression, osteotomies, condylar fractures (p1093).",
             "Endoscopic condylar fixation: limited transoral incision, invisible scar, minimal facial nerve risk (p1094).",
             "Sialoendoscopy removes stones without open surgery and is advised when the stone is not seen radiologically (p1094).",
@@ -318,11 +318,11 @@ Also used in neurosurgery, endoscopic sinus surgery and some orthopedic procedur
         "Tissue Engineering and Regeneration: BMP, Stem Cells and Scaffolds",
         "12 min read",
         [
-            "Three key components: stem cells, resorbable scaffolds and bioactive molecules such as growth factors (OMS Reference, p1094).",
+            "Three key components: stem cells, resorbable scaffolds and bioactive molecules such as growth factors (OMS p1094).",
             "rhBMP-2 is approved as an alternative to autograft for sinus augmentation and extraction socket ridge defects (p1095).",
             "Two stem cell types: adult and embryonic; clinical cells are currently autologous adult cells (p1095).",
             "Marrow and adipose cells are seeded on CAD/CAM resorbable scaffolds (p1095).",
-            "The central problem is generating a blood supply within the construct (p1095-p1096).",
+            "The central problem is generating a blood supply within the construct (p1095-1096).",
         ],
         "Cells, scaffold, signal: and then blood. A graft that cannot be perfused cannot fight infection or remodel.",
         (
@@ -354,7 +354,7 @@ Also used in neurosurgery, endoscopic sinus surgery and some orthopedic procedur
 - Problems before embryonic cells can be used: culture without animal proteins, avoiding **teratoma** formation and immune rejection.
 - Marrow and fat harvest is not morbid; mesenchymal cells become osteoblasts, then osteocytes laying lamellar bone.
 - The source uses the word dedifferentiate for this step; the usual term is **differentiate** (extra)."""),
-            ("Scaffold, Stimulation and Limits", """(`OMS Reference` [p1095-p1096])
+            ("Scaffold, Stimulation and Limits", """(`OMS Reference` [p1095-1096])
 
 - Cells seed a **resorbable CAD/CAM scaffold** of the exact size of the missing segment.
 - Stimulation: magnetic or galvanic, ultrasound, hypoxic or hyperoxic gradients, **TGF beta-1, BMPs, VEGF**.
@@ -393,7 +393,7 @@ Also used in neurosurgery, endoscopic sinus surgery and some orthopedic procedur
         "Advances in Local Anesthesia: Articaine, Phentolamine Reversal and Delivery Devices",
         "10 min read",
         [
-            "Articaine: aminoamide, FDA approved 2000, 4% with 1:100,000 or 1:200,000 epinephrine (OMS Reference, p1096).",
+            "Articaine: aminoamide, FDA approved 2000, 4% with 1:100,000 or 1:200,000 epinephrine (OMS p1096).",
             "Maximum dose of 4% articaine 7 mg/kg; as efficient as 2% lidocaine (p1096).",
             "Its extra ester group allows metabolism in plasma as well as liver (p1096).",
             "Phentolamine mesylate (FDA 2009) reverses soft tissue anesthesia; not below 6 years or under 15 kg (p1096).",
@@ -429,7 +429,7 @@ Also used in neurosurgery, endoscopic sinus surgery and some orthopedic procedur
 - Adults and children; **not below 6 years or under 15 kg**.
 - **Alpha-adrenergic antagonist:** vasodilatation speeds diffusion of the anesthetic into the vessels.
 - Injected in the **same volume** as the local anesthetic."""),
-            ("Delivery Devices", """(`OMS Reference` [p1096-p1097])
+            ("Delivery Devices", """(`OMS Reference` [p1096-1097])
 
 - Fear of the needle and injection pain are the main problems.
 - New devices reduce pain and failure and give a more precise anesthetized area.

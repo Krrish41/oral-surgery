@@ -25,12 +25,12 @@ CHAPTERS = [
         "category": "Maxillofacial Trauma",
         "reading_time": "9 min read",
         "key_points": [
-            "Principles: reduction and fixation of the fractured bones to one another and to the skull; restoration of occlusion is a must; restore the bony framework and buttresses; as early as possible (OMS Reference, p561).",
+            "Principles: reduction and fixation of the fractured bones to one another and to the skull; restoration of occlusion is a must; restore the bony framework and buttresses; as early as possible (OMS p561).",
             "Minibone plates have largely replaced conservative methods; both methods splint both jaws when the maxillary alveolar process is involved (p561).",
             "Immobilization to the skull about 6-8 weeks; IMF 3-4 weeks; no IMF needed after miniplate osteosynthesis (p561).",
             "Manual reduction in fresh, non-impacted fractures after arch bars; the lower jaw is the template (p561).",
             "Dingman and Harding 1951: dental compound in an impression tray; Propescu and Burlibasa 1966: rubber catheters or rubber dam strips for impacted maxillae (p561).",
-            "Rowe's disimpaction forceps (right and left, in pairs; one prong in the nasal floor, one on the hard palate); Hayton Williams forceps for a split palate (p561-p562).",
+            "Rowe's disimpaction forceps (right and left, in pairs; one prong in the nasal floor, one on the hard palate); Hayton Williams forceps for a split palate (p561-562).",
             "Elastic traction (intraoral or extraoral) for delayed fractures 10-14 days old (p562)."
         ],
         "clinical_pearl": "The mandible is the template for the maxilla: apply arch bars first, then reduce manually or with Rowe's forceps and check the occlusion against the lower jaw; use traction only when the fracture is 10-14 days old and no longer mobile.",
@@ -69,7 +69,7 @@ CHAPTERS = [
 3. **Propescu and Burlibasa (1966)**: reduction by **rubber dam sheets, long ribbon or strip gauze, or rubber catheters**; for an **impacted maxilla** when simple manual mobilization is not possible and sophisticated instruments are unavailable. A rubber catheter end is passed from the nostril into the oropharynx, grasped with a hemostat and brought out of the mouth; the same on the other side; with **all four ends** grasped and the head stabilised, the maxilla is **rocked into normal occlusion**.
 4. **Special instruments**: specially constructed **disimpaction forceps** take a firm grasp of the maxilla.
     - **Rowe's maxillary disimpaction forceps**: **right and left, always used in pairs**; **two pronged**, one prong in the **nasal floor** and the other on the **hard palate**.
-    - **Hayton Williams forceps**: for **anterior traction in a split palate**; applied to the **buccal aspect of the alveolar process**, with **medial compression** until the two halves of the upper jaw are approximated; a **screw top** prevents crushing of the bone. Can be combined with Rowe's forceps; the stabilised maxillary block is then **disimpacted and drawn forward** (Fig. 32.1) `[p561-p562]`."""
+    - **Hayton Williams forceps**: for **anterior traction in a split palate**; applied to the **buccal aspect of the alveolar process**, with **medial compression** until the two halves of the upper jaw are approximated; a **screw top** prevents crushing of the bone. Can be combined with Rowe's forceps; the stabilised maxillary block is then **disimpacted and drawn forward** (Fig. 32.1) `[p561-562]`."""
             },
             {
                 "title": "4. Reduction by Traction",
@@ -118,7 +118,7 @@ CHAPTERS = [
                     ["Propescu and Burlibasa (1966)", "Impacted, no instruments", "Rubber catheter through the nostrils, four ends"],
                     ["Rowe and Hayton Williams forceps", "Impacted; split palate", "Paired prongs in the nasal floor and palate; buccal compression"],
                     ["Elastic traction", "Fracture 10-14 days old, partly consolidated", "Intraoral or extraoral; replaced by IMF"],
-                    ["Source", "OMS Reference [p561-p562]", ""]
+                    ["Source", "OMS p561-562", ""]
                 ]
             }
         ],
@@ -130,7 +130,7 @@ CHAPTERS = [
             "Describe Dingman and Harding's method. (Answer: Dental compound in an impression tray gripped to the maxillary arch and the handle used to rock the maxilla, for fractures with fibrosis from delay. [p561])",
             "Describe the catheter method. (Answer: Propescu and Burlibasa: a rubber catheter from each nostril brought out through the mouth with a hemostat, all four ends grasped, head stabilised, the maxilla rocked into occlusion. [p561])",
             "Describe Rowe's disimpaction forceps. (Answer: Right and left two-pronged forceps used in pairs, one prong in the nasal floor and one on the hard palate. [p561])",
-            "What are Hayton Williams forceps for? (Answer: Anterior traction in a split palate: applied to the buccal alveolar process with medial compression until the halves approximate, a screw top preventing crushing; combined with Rowe's forceps. [p561-p562])",
+            "What are Hayton Williams forceps for? (Answer: Anterior traction in a split palate: applied to the buccal alveolar process with medial compression until the halves approximate, a screw top preventing crushing; combined with Rowe's forceps. [p561-562])",
             "When is traction used? (Answer: Partly consolidated fractures or failed manual reduction, mainly fractures 10-14 days old, intraorally or extraorally, then IMF once occlusion is right. [p562])"
         ]
     },
@@ -142,10 +142,10 @@ CHAPTERS = [
         "category": "Maxillofacial Trauma",
         "reading_time": "10 min read",
         "key_points": [
-            "Conservative treatment when surgery is not possible (poor general condition) or with extensive comminution and tissue loss; also supplementary to surgery (OMS Reference, p562).",
+            "Conservative treatment when surgery is not possible (poor general condition) or with extensive comminution and tissue loss; also supplementary to surgery (OMS p562).",
             "Supervised spontaneous healing: slight mobility with undisturbed occlusion; avoid chewing 2-3 weeks, liquid or semisolid diet (p562).",
             "Monomaxillary fixation: arch bar or palatal acrylic plate; maintained 6 weeks; IMF 3-4 weeks (p562).",
-            "LeFort I: zygomatic arch suspension (plus piriform aperture if needed); LeFort II: zygomatic arch or frontal bone suspension, intraosseous wiring at infraorbital margins; LeFort III: intraosseous wiring at the zygomaticofrontal sutures and bilateral frontomalar suspension (p562-p563).",
+            "LeFort I: zygomatic arch suspension (plus piriform aperture if needed); LeFort II: zygomatic arch or frontal bone suspension, intraosseous wiring at infraorbital margins; LeFort III: intraosseous wiring at the zygomaticofrontal sutures and bilateral frontomalar suspension (p562-563).",
             "Open reduction: endotracheal anesthesia with nasal intubation; intraoral vestibular incision first molar to first molar; osteotome in old fractures; temporary IMF; intraosseous wiring or minibone plates (p563).",
             "Bicoronal incision for extensive high-level fractures; nine incisions listed (p563).",
             "Manson's table (maxillary fractures): low energy 9%, medium 85%, high 6% (p563)."
@@ -184,7 +184,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Fixation According to the LeFort Level",
-                "content": """(`OMS Reference` [p562-p563])
+                "content": """(`OMS Reference` [p562-563])
 
 | Fracture | Fixation |
 |---|---|
@@ -220,7 +220,7 @@ For **extensive high-level fractures** of the midface a **bicoronal incision** c
 | Movement | No maxillary movement | | |
 | Treatment | **IMF and elastics** | **ORIF** | |
 
-Abbreviations: IMF, intermaxillary fixation; ORIF, open reduction and internal fixation `[p563]`. (Compare the zygomatic energy figures of the same author in Chapter 31, `OMS Reference` [p553-p554].)"""
+Abbreviations: IMF, intermaxillary fixation; ORIF, open reduction and internal fixation `[p563]`. (Compare the zygomatic energy figures of the same author in Chapter 31, OMS p553-554.)"""
             },
             {
                 "title": "High-Yield Viva Pearls: Examiner Q&A",
@@ -261,7 +261,7 @@ Abbreviations: IMF, intermaxillary fixation; ORIF, open reduction and internal f
                     ["Monomaxillary fixation", "Unilateral or higher fractures, tooth-bearing segment intact", "6 weeks"],
                     ["IMF", "Occlusal control", "3-4 weeks"],
                     ["Wire suspension", "Added support above the fracture line", "Skull fixation about 6-8 weeks"],
-                    ["Source", "OMS Reference [p561-p562]", ""]
+                    ["Source", "OMS p561-562", ""]
                 ]
             }
         ],
@@ -272,7 +272,7 @@ Abbreviations: IMF, intermaxillary fixation; ORIF, open reduction and internal f
             "What is monomaxillary fixation? (Answer: Using the intact tooth-bearing maxilla as the fixation point with an arch bar or palatal acrylic plate for unilateral fractures or higher fractures without occlusal discrepancy, for 6 weeks. [p562])",
             "Describe internal skeletal wire suspension. (Answer: Craniomaxillary or craniomandibular suspension from a stable point above the fracture, after arch bars and closed reduction with occlusion checked, then tightening of the wires and IMF; minor surgery. [p562])",
             "How is an edentulous patient managed? (Answer: With the available prosthesis or a Gunning splint. [p562])",
-            "Give the fixation for LeFort I, II and III. (Answer: I: zygomatic arch suspension, piriform aperture if needed. II: arch or frontal bone suspension with infraorbital intraosseous wiring. III: zygomaticofrontal intraosseous wiring and bilateral frontomalar suspension, plus infraorbital wiring for step deformity. [p562-p563])",
+            "Give the fixation for LeFort I, II and III. (Answer: I: zygomatic arch suspension, piriform aperture if needed. II: arch or frontal bone suspension with infraorbital intraosseous wiring. III: zygomaticofrontal intraosseous wiring and bilateral frontomalar suspension, plus infraorbital wiring for step deformity. [p562-563])",
             "Describe open reduction of the midface. (Answer: Nasal endotracheal anesthesia, vestibular incision first molar to first molar, mucoperiosteal flap, osteotome in old fractures, disimpaction forceps, temporary IMF, intraosseous wires or minibone plates under direct vision; bicoronal incision for extensive high-level fractures. [p563])",
             "List the incisions for the midface skeleton. (Answer: Supraorbital eyebrow, subciliary, median lower eyelid, infraorbital, transconjunctival, zygomatic arch, transverse nasal, vertical nasal, medial orbital. [p563])",
             "State Manson's energy categories of maxillary fractures. (Answer: Low 9% buckle fracture treated by IMF and elastics; medium 85% with posterior wall and pterygoid fracture, often LeFort I and II, treated by ORIF; high 6% comminuted, extreme displacement, most unstable. [p563])"
@@ -286,7 +286,7 @@ Abbreviations: IMF, intermaxillary fixation; ORIF, open reduction and internal f
         "category": "Maxillofacial Trauma",
         "reading_time": "5 min read",
         "key_points": [
-            "True blow-out fracture: direct trauma to the orbit by an object larger than the globe (cricket ball); hydraulic pressure rise in the orbit plus forces on the bone (OMS Reference, p564).",
+            "True blow-out fracture: direct trauma to the orbit by an object larger than the globe (cricket ball); hydraulic pressure rise in the orbit plus forces on the bone (OMS p564).",
             "The orbital floor gives way into the maxillary sinus; orbital fat and sometimes inferior rectus and inferior oblique prolapse like a hernia; the infraorbital rim remains intact (p564).",
             "May go unnoticed because of edema, hematoma and the intact rim; enophthalmos, restricted extraocular movement, diplopia (p564).",
             "Diagnosis: forced duction test; hanging drop appearance on the PA Waters view; CT (p564).",
@@ -354,7 +354,7 @@ Abbreviations: IMF, intermaxillary fixation; ORIF, open reduction and internal f
                     ["Rim", "Infraorbital rim intact"],
                     ["Diagnosis", "Forced duction; hanging drop on Waters view; CT"],
                     ["Treatment", "Exploration and silastic or bone graft; balloon or gauze pack"],
-                    ["Source", "OMS Reference [p564]"]
+                    ["Source", "OMS p564"]
                 ]
             }
         ],
@@ -377,13 +377,13 @@ Abbreviations: IMF, intermaxillary fixation; ORIF, open reduction and internal f
         "category": "Maxillofacial Trauma",
         "reading_time": "14 min read",
         "key_points": [
-            "Early operation is advisable unless ophthalmic or cranial complications exist; with gross periorbital edema postpone 3-5 days but not more than 2 weeks (OMS Reference, p564).",
+            "Early operation is advisable unless ophthalmic or cranial complications exist; with gross periorbital edema postpone 3-5 days but not more than 2 weeks (OMS p564).",
             "Stable fractures: simple elevation sufficient; unstable fractures need open reduction with transosseous wiring or plating (p564).",
-            "Approaches: temporal fossa (Gilles et al. 1927), buccal sulcus (Keen 1909), lateral coronoid (Quinn 1977), percussion hook or Carroll-Girard screw, intranasal transantral, towel clip (Todd and Carter 2005), endoscopic (2008), modified Gillies (Swanson 2012), coronal (p565-p567).",
-            "Gillies: 2-2.5 cm incision at 45 degrees to the zygomatic arch in the temporal region; Bristow's elevator between temporal fascia and muscle; snap sound on reduction (p567-p568).",
+            "Approaches: temporal fossa (Gilles et al. 1927), buccal sulcus (Keen 1909), lateral coronoid (Quinn 1977), percussion hook or Carroll-Girard screw, intranasal transantral, towel clip (Todd and Carter 2005), endoscopic (2008), modified Gillies (Swanson 2012), coronal (p565-567).",
+            "Gillies: 2-2.5 cm incision at 45 degrees to the zygomatic arch in the temporal region; Bristow's elevator between temporal fascia and muscle; snap sound on reduction (p567-568).",
             "Keen: intraoral vestibular incision in the first and second molar region behind the zygomatic buttress; Monks' curved elevator (p568).",
-            "Zygomaticofrontal separation: extraoral incision 1 cm above the outer canthus; holes 0.5 cm from the fracture ends; 26-gauge double wire or two-hole miniplate (p570-p571).",
-            "Malunion: cosmetic, neurological (observe 6-12 months), antral, masticatory, ophthalmic (p572-p573)."
+            "Zygomaticofrontal separation: extraoral incision 1 cm above the outer canthus; holes 0.5 cm from the fracture ends; 26-gauge double wire or two-hole miniplate (p570-571).",
+            "Malunion: cosmetic, neurological (observe 6-12 months), antral, masticatory, ophthalmic (p572-573)."
         ],
         "clinical_pearl": "For a depressed zygoma without gross frontozygomatic separation the Gillies temporal approach (elevator between temporal fascia and muscle, with a gauze pad protecting the skull) usually suffices; a snap on reduction and a 5-7 day period of no pressure on the cheek complete the treatment.",
         "sections": [
@@ -409,11 +409,11 @@ Abbreviations: IMF, intermaxillary fixation; ORIF, open reduction and internal f
 
 - In the majority of cases **early operation is advisable**, provided there are **no ophthalmic or cranial complications**. With **gross periorbital edema and ecchymosis**, operation can be **postponed 3-5 days**, but **not more than 2 weeks**.
 - **Stable fractures**: **simple elevation** is sufficient because of high stability from the **integrity of the temporal fascia and interdigitation of the fracture lines**; **no additional fixation** is required after reduction. **Type 1**: no treatment; **Type 2**: unless vertically displaced; **Types 3 and 4(a)**: open reduction may be required and transosseous wiring is advisable.
-- **Unstable fractures** need **open reduction and transosseous wiring or bone plating**: **Type 4(b)**; **Types 5, 6, 7, 8**. (Types refer to Rowe and Killey, Chapter 31, `OMS Reference` [p552].)"""
+- **Unstable fractures** need **open reduction and transosseous wiring or bone plating**: **Type 4(b)**; **Types 5, 6, 7, 8**. (Types refer to Rowe and Killey, Chapter 31, OMS p552.)"""
             },
             {
                 "title": "3. Operative Approaches",
-                "content": """**Reduction of the zygomatic fracture by** `[p565-p567]`:
+                "content": """**Reduction of the zygomatic fracture by** `[p565-567]`:
 
 1. **Temporal fossa approach (Gilles et al., 1927)**.
 2. **Buccal sulcus approach (Keen, 1909)**.
@@ -429,7 +429,7 @@ The approach of **Gillies, Kilner and Stone (1927)** is popular for reduction of
             },
             {
                 "title": "4. Gillies Temporal Approach",
-                "content": """(`OMS Reference` [p567-p568])
+                "content": """(`OMS Reference` [p567-568])
 
 - The **temporal fascia** attaches to the zygomatic arch; the **temporal muscle** passes downward medial to the fascia to the **coronoid process**; between them is a **natural space** into which an instrument can be inserted to **elevate the displaced zygoma or arch**.
 
@@ -450,7 +450,7 @@ Many operators have modified elevators; the tip direction can be changed with th
                 "title": "5. Intraoral and Other Methods",
                 "content": """**Keen's approach (1909)** `[p568]`: **intraoral buccal vestibular incision in the first and second molar region behind the zygomatic buttress**; a **pointed curved elevator (Monks' pattern)** is passed **supraperiosteally up beneath the zygomatic bone**; the depressed bone is elevated with an **upward, forward and outward** movement (Figs 32.15, 32.16).
 
-**Alternatives** `[p568-p570]`: **intranasal elevation via intranasal antrostomy** or **oroantral elevation** by opening at the **inferior meatus** with a **curved urethral sound**, applying firm upward and downward pressure; **direct extraoral elevation** by inserting a **sharp curved hook directly through the skin** below and above the prominence of the zygomatic bone (Figs 32.17, 32.18); **towel clip** reduction (Fig. 32.18).
+**Alternatives** `[p568-570]`: **intranasal elevation via intranasal antrostomy** or **oroantral elevation** by opening at the **inferior meatus** with a **curved urethral sound**, applying firm upward and downward pressure; **direct extraoral elevation** by inserting a **sharp curved hook directly through the skin** below and above the prominence of the zygomatic bone (Figs 32.17, 32.18); **towel clip** reduction (Fig. 32.18).
 
 **Temporary support after reduction**: **antral pack or inflatable balloon** `[p570]`.
 
@@ -458,7 +458,7 @@ Many operators have modified elevators; the tip direction can be changed with th
             },
             {
                 "title": "6. Fixation of Specific Types",
-                "content": """**Gross separation of the zygomaticofrontal suture [Types 4(a), 4(b), 5(a), (b) and (c)]** `[p570-p571]`: **extraoral incision in the wrinkles 1 cm above the outer canthus**, or along the outer aspect of the eyebrow; **holes drilled approximately 0.5 cm away from the fracture ends** of the frontal and zygomatic bones; a **periosteal elevator on the medial aspect protects the eye**; a **26 gauge double wire** is passed through both holes and twisted after approximating the fragments; **2-hole miniplates** can replace wire; close in layers (Figs 32.20, 32.21).
+                "content": """**Gross separation of the zygomaticofrontal suture [Types 4(a), 4(b), 5(a), (b) and (c)]** `[p570-571]`: **extraoral incision in the wrinkles 1 cm above the outer canthus**, or along the outer aspect of the eyebrow; **holes drilled approximately 0.5 cm away from the fracture ends** of the frontal and zygomatic bones; a **periosteal elevator on the medial aspect protects the eye**; a **26 gauge double wire** is passed through both holes and twisted after approximating the fragments; **2-hole miniplates** can replace wire; close in layers (Figs 32.20, 32.21).
 
 **Comminution of the orbital floor [Type 6(a)]** `[p571]`: **antral pack or balloon catheter** (described earlier) (Figs 32.22A to G).
 
@@ -470,7 +470,7 @@ Many operators have modified elevators; the tip direction can be changed with th
                 "title": "7. Malunion of the Zygomaticomaxillary Complex",
                 "content": """Signs and symptoms are **cosmetic, neurological, antral, masticatory, ophthalmic** `[p572]`.
 
-| Problem | Detail and management (`OMS Reference` [p572-p573]) |
+| Problem | Detail and management (`OMS Reference` [p572-573]) |
 |---|---|
 | **Cosmetic** | Loss of contour or prominence of the cheek; **surgical refracturing** or **camouflage by onlay bone grafting or alloplastic material such as hydroxylapatite blocks** |
 | **Neurological** | **Paresthesia, dysesthesia or anesthesia**; observe infraorbital nerve recovery for **6-12 months**, otherwise **surgical exploration** |
@@ -483,8 +483,8 @@ Many operators have modified elevators; the tip direction can be changed with th
                 "content": """* **Timing?** Early; postpone 3-5 days for gross edema, not over 2 weeks `[p564]`.
 * **Stable fracture treatment?** Simple elevation, no fixation `[p564]`.
 * **Unstable?** Open reduction with transosseous wiring or plates `[p564]`.
-* **Gillies plane?** Between temporal fascia and temporalis muscle, using a Bristow's elevator `[p567-p568]`.
-* **Gillies incision?** 2-2.5 cm at 45 degrees to the arch, avoiding superficial temporal vessels `[p567-p568]`.
+* **Gillies plane?** Between temporal fascia and temporalis muscle, using a Bristow's elevator `[p567-568]`.
+* **Gillies incision?** 2-2.5 cm at 45 degrees to the arch, avoiding superficial temporal vessels `[p567-568]`.
 * **Sign of reduction?** A snap `[p568]`.
 * **After Gillies?** No pressure 5-7 days; do not sleep on the operated side `[p568]`.
 * **Keen's approach?** Intraoral vestibular incision behind the buttress, Monks' elevator `[p568]`.
@@ -522,7 +522,7 @@ Many operators have modified elevators; the tip direction can be changed with th
                     ["Plane and instrument", "Between temporal fascia and muscle; Bristow's elevator", "Supraperiosteal; Monks' pointed curved elevator"],
                     ["Movement", "Upward, forward and outward; snap on reduction", "Upward, forward and outward"],
                     ["Aftercare", "No pressure 5-7 days; not on the operated side", "Temporary antral pack or balloon support"],
-                    ["Source", "OMS Reference [p567-p568]", "OMS Reference [p568, p570]"]
+                    ["Source", "OMS p567-568", "OMS p568, p570"]
                 ]
             }
         ],
@@ -530,17 +530,17 @@ Many operators have modified elevators; the tip direction can be changed with th
         "viva_questions": [
             "What is the timing of zygomatic fracture treatment? (Answer: Early unless ophthalmic or cranial complications exist; with gross edema postpone 3-5 days but not beyond 2 weeks. [p564])",
             "How do stable and unstable fractures differ in treatment? (Answer: Stable: simple elevation without fixation (types 1, 2, 3, 4a as listed); unstable (4b, 5, 6, 7, 8): open reduction with transosseous wiring or plating. [p564])",
-            "List the approaches to reduce a zygomatic fracture. (Answer: Temporal fossa (Gilles), buccal sulcus (Keen), lateral coronoid (Quinn), percutaneous hook or Carroll-Girard screw, intranasal transantral, towel clip, endoscopic, modified Gillies, coronal or bicoronal. [p565-p567])",
-            "Describe the Gillies approach. (Answer: Shave the temporal area, plug the ear, a 2-2.5 cm incision at 45 degrees to the arch, expose the temporal fascia, pass a Bristow's elevator between fascia and muscle medial to the fragment, protect the skull with a gauze pad, lift upward, forward and outward until a snap, close in layers. [p567-p568])",
+            "List the approaches to reduce a zygomatic fracture. (Answer: Temporal fossa (Gilles), buccal sulcus (Keen), lateral coronoid (Quinn), percutaneous hook or Carroll-Girard screw, intranasal transantral, towel clip, endoscopic, modified Gillies, coronal or bicoronal. [p565-567])",
+            "Describe the Gillies approach. (Answer: Shave the temporal area, plug the ear, a 2-2.5 cm incision at 45 degrees to the arch, expose the temporal fascia, pass a Bristow's elevator between fascia and muscle medial to the fragment, protect the skull with a gauze pad, lift upward, forward and outward until a snap, close in layers. [p567-568])",
             "What precautions follow Gillies? (Answer: No pressure on the area for 5-7 days; sleep supine or not on the operated side. [p568])",
             "Describe Keen's approach. (Answer: Intraoral vestibular incision in the first and second molar region behind the zygomatic buttress, a Monks' curved elevator passed supraperiosteally under the zygoma, elevated upward, forward and outward. [p568])",
-            "What other elevation methods exist? (Answer: Intranasal antrostomy or oroantral elevation at the inferior meatus with a curved urethral sound; extraoral sharp hook through the skin; towel clip. [p568-p571])",
+            "What other elevation methods exist? (Answer: Intranasal antrostomy or oroantral elevation at the inferior meatus with a curved urethral sound; extraoral sharp hook through the skin; towel clip. [p568-571])",
             "How is the reduction supported? (Answer: Antral pack or an inflatable balloon. [p570])",
             "Which approaches expose the infraorbital rim? (Answer: Existing laceration, infraorbital rim, subtarsal, subciliary or blepharoplasty, and transconjunctival incisions; the lateral rim by eyebrow or upper lid incision. [p570])",
-            "How is a zygomaticofrontal separation fixed? (Answer: Extraoral incision 1 cm above the outer canthus, holes 0.5 cm from the fracture ends, elevator protecting the eye, a 26 gauge double wire twisted or a two-hole miniplate, layered closure. [p570-p571])",
+            "How is a zygomaticofrontal separation fixed? (Answer: Extraoral incision 1 cm above the outer canthus, holes 0.5 cm from the fracture ends, elevator protecting the eye, a 26 gauge double wire twisted or a two-hole miniplate, layered closure. [p570-571])",
             "How are orbital floor comminution and orbital rim displacement treated? (Answer: Floor: antral pack or balloon catheter; rim: direct figure-of-eight wiring through an infraorbital incision or a semilunar orbital plate. [p571])",
             "What is done for a detached coronoid process? (Answer: No separate treatment unless completely detached and limiting opening after reduction, then excision intraorally. [p572])",
-            "List the problems of malunion and their treatment. (Answer: Cosmetic (refracture or onlay grafting), neurological (observe 6-12 months then explore), antral (Caldwell-Luc), masticatory (coronal exposure, refracture, direct fixation), ophthalmic (difficult secondary correction). [p572-p573])"
+            "List the problems of malunion and their treatment. (Answer: Cosmetic (refracture or onlay grafting), neurological (observe 6-12 months then explore), antral (Caldwell-Luc), masticatory (coronal exposure, refracture, direct fixation), ophthalmic (difficult secondary correction). [p572-573])"
         ]
     },
     # ------------------------------------------------------------------ TOPIC 5
@@ -551,12 +551,12 @@ Many operators have modified elevators; the tip direction can be changed with th
         "category": "Maxillofacial Trauma",
         "reading_time": "11 min read",
         "key_points": [
-            "Incidence is high because of the prominent position of the nose; usually direct injury; repair within 7-10 days; children treated conservatively with closed reduction (OMS Reference, p574, p576).",
-            "Anterior (smash) injuries: nasal bones, frontal process of the maxilla, lacrimal bones, septum; telecanthus; lateral injuries: 'open book' fracture (p574-p575).",
+            "Incidence is high because of the prominent position of the nose; usually direct injury; repair within 7-10 days; children treated conservatively with closed reduction (OMS p574, p576).",
+            "Anterior (smash) injuries: nasal bones, frontal process of the maxilla, lacrimal bones, septum; telecanthus; lateral injuries: 'open book' fracture (p574-575).",
             "Diagnosis: history, bleeding, pain, swelling, obstruction, loss of smell, depressed bridge; X-rays: lateral nasal bones, 15 or 30 degree occipitomental, small dental film; CT for higher fractures (p576).",
             "Closed reduction under local anesthesia with or without sedation or GA, never intravenous sedation alone (laryngeal spasm risk) (p576).",
             "Instruments: Walsham's forceps (nasal bones), Asche's septal forceps, Howarth's periosteal elevator (p576).",
-            "Internal pack: half inch ribbon gauze with antibiotic ointment, both nostrils, removed after 3-4 days; external splint 5-7 days (p576-p577).",
+            "Internal pack: half inch ribbon gauze with antibiotic ointment, both nostrils, removed after 3-4 days; external splint 5-7 days (p576-577).",
             "In associated maxillofacial injuries, treat the nose after stabilising other fractures with miniplates so IMF is not required (p577)."
         ],
         "clinical_pearl": "Never reduce a nasal fracture under intravenous sedation alone: bleeding trickling near the glottis can provoke dangerous laryngeal spasm; use local anesthesia with a posterior nasal pack (with a retrieval suture) or general anesthesia, and reduce bone first, then the septum.",
@@ -579,11 +579,11 @@ Many operators have modified elevators; the tip direction can be changed with th
             },
             {
                 "title": "2. Introduction and Types of Nasal Injury",
-                "content": """(`OMS Reference` [p574-p575])
+                "content": """(`OMS Reference` [p574-575])
 
 - **Incidence is quite high** because of the **prominent position of the nose**; usually **direct injury**; isolated or combined with other facial fractures. Fractures of the nasal bones and septal cartilage cause **cosmetic deformity and functional disturbance**. Early treatment prevents functional disturbance; if delayed, **malunion requires more extensive surgical repair**. **Children**: generally **conservative, closed reduction**, because of growth potential. Nasal fractures are **often overlooked** in multiple facial injuries. **Nasal symmetry, appearance and an adequate nasal airway** are important (Figs 32.24 to 32.28).
 
-**Anterior injuries** `[p574-p575]`: direct, violent, anterior force may cause **smash fractures of the nasal bones, the frontal process of the maxilla, the lacrimal bones and the septum**. Comminuted fragments may be driven **laterally into the orbit or upward into the ethmoid region**. **Splayed** nasal fractures may be associated with damage to the **nasolacrimal ducts, perpendicular plate of the ethmoid, ethmoid sinuses, cribriform plate and orbital parts of the frontal bone**. **Widening of the intercanthal distance is traumatic telecanthus**; **buckling of the septum** may be seen.
+**Anterior injuries** `[p574-575]`: direct, violent, anterior force may cause **smash fractures of the nasal bones, the frontal process of the maxilla, the lacrimal bones and the septum**. Comminuted fragments may be driven **laterally into the orbit or upward into the ethmoid region**. **Splayed** nasal fractures may be associated with damage to the **nasolacrimal ducts, perpendicular plate of the ethmoid, ethmoid sinuses, cribriform plate and orbital parts of the frontal bone**. **Widening of the intercanthal distance is traumatic telecanthus**; **buckling of the septum** may be seen.
 
 **Lateral injuries** `[p575]`: force from the side may involve **only one nasal bone with medial displacement**, but most commonly in adults a violent side blow fractures **both nasal bones and the septum with lateral shifting of the entire bony framework: the "open book" fracture**. In the most severe injuries the **septum may be fractured or displaced from the maxillary crest, the vomerine groove or the anterior nasal spine**, into the adjacent airway. **Septal fractures occur in the vertical plane**; **telescoping or overlapping** may be seen."""
             },
@@ -599,7 +599,7 @@ Many operators have modified elevators; the tip direction can be changed with th
             },
             {
                 "title": "4. Management: Closed Reduction",
-                "content": """(`OMS Reference` [p576-p577])
+                "content": """(`OMS Reference` [p576-577])
 
 - **Closed reduction is the treatment of choice** for most nasal bone and/or septal fractures, **repaired within 7-10 days**.
 - Under **local anesthesia with or without sedation, or general anesthesia**; **never under intravenous sedation alone**: reduction provokes bleeding and **blood trickling near the glottis may provoke dangerous laryngeal spasm**.
@@ -631,7 +631,7 @@ Many operators have modified elevators; the tip direction can be changed with th
 * **Airway protection?** Posterior pack soaked in local anesthetic with vasoconstrictor, suture attached `[p576]`.
 * **Instruments?** Walsham's, Asche's, Howarth's elevator `[p576]`.
 * **Order of reduction?** Bones first, then septum `[p576]`.
-* **Pack and splint duration?** Pack 3-4 days; splint 5-7 days `[p576-p577]`."""
+* **Pack and splint duration?** Pack 3-4 days; splint 5-7 days `[p576-577]`."""
             },
             {
                 "title": "Rapid-Fire One-Liners (Viva Drill)",
@@ -642,7 +642,7 @@ Many operators have modified elevators; the tip direction can be changed with th
 * **Asche's forceps?** *Septal realignment, upward and forward* `[p576]`.
 * **Pack material?** *Half inch ribbon gauze with antibiotic ointment, both nostrils* `[p576]`.
 * **Dressing?** *Butterfly adhesive tape to the forehead* `[p576]`.
-* **Splints?** *Impression compound, plaster of Paris, metal, lead plate, acrylic, Denver* `[p576-p577]`.
+* **Splints?** *Impression compound, plaster of Paris, metal, lead plate, acrylic, Denver* `[p576-577]`.
 * **X-rays?** *Lateral nasal bones, 15 or 30 degree occipitomental, dental film; CT* `[p576]`.
 * **Open reduction?** *Open sky or bicoronal approach* `[p577]`."""
             },
@@ -659,7 +659,7 @@ Many operators have modified elevators; the tip direction can be changed with th
                     ["Force", "Direct, violent, anterior", "From the side"],
                     ["Bones", "Nasal bones, frontal process of maxilla, lacrimal bones, septum; fragments into orbit or ethmoid", "One nasal bone medially, or both nasal bones and septum with lateral shift ('open book')"],
                     ["Associated", "Nasolacrimal ducts, ethmoid, cribriform plate; telecanthus; septal buckling", "Septum displaced from the maxillary crest, vomerine groove or anterior nasal spine; vertical septal fractures"],
-                    ["Source", "OMS Reference [p574-p575]", "OMS Reference [p575]"]
+                    ["Source", "OMS p574-575", "OMS p575"]
                 ]
             },
             {
@@ -669,21 +669,21 @@ Many operators have modified elevators; the tip direction can be changed with th
                     ["Walsham's forceps", "Laterally displaced nasal bones: unpadded blade in the nose, padded blade on the skin"],
                     ["Howarth's periosteal elevator", "Inferiorly or medially displaced bones lifted upward and laterally"],
                     ["Asche's septal forceps", "Realign the septum in the vomer groove; elevate the nasal bridge"],
-                    ["Source", "OMS Reference [p576]"]
+                    ["Source", "OMS p576"]
                 ]
             }
         ],
         "must_draw": "Draw Walsham's forceps blades, Howarth's elevator and Asche's septal forceps with the sequence of reduction, packing and splinting.",
         "viva_questions": [
             "Why is the incidence of nasal fractures high and how are they overlooked? (Answer: The nose is prominent; they are often overlooked in multiple facial injuries. [p574])",
-            "Describe anterior nasal injuries. (Answer: Smash fractures of the nasal bones, frontal process of the maxilla, lacrimal bones and septum with fragments driven into the orbit or ethmoid, possible nasolacrimal, ethmoid and cribriform damage, telecanthus and septal buckling. [p574-p575])",
+            "Describe anterior nasal injuries. (Answer: Smash fractures of the nasal bones, frontal process of the maxilla, lacrimal bones and septum with fragments driven into the orbit or ethmoid, possible nasolacrimal, ethmoid and cribriform damage, telecanthus and septal buckling. [p574-575])",
             "What is the open book fracture? (Answer: A side blow fracturing both nasal bones and septum with lateral shift of the entire bony framework. [p575])",
             "How is a nasal fracture diagnosed? (Answer: History of prior deformity and trauma, complaints of bleeding, pain, swelling, obstruction and loss of smell, depressed or deviated bridge, edema, hematoma, emphysema, CSF rhinorrhea, crepitus; lateral nasal, occipitomental and dental film radiographs; CT for higher fractures. [p576])",
             "When should reduction be done and under what anesthesia? (Answer: Within 7-10 days under local with or without sedation or general anesthesia, never intravenous sedation alone because of laryngeal spasm. [p576])",
             "How is the airway protected? (Answer: A posterior nasal ribbon gauze pack soaked in anesthetic and vasoconstrictor with a retrieval suture. [p576])",
             "Describe the reduction. (Answer: Bones first: Howarth's elevator for inferior or medial displacement, Walsham's forceps or digital pressure for lateral displacement with traction and rotation; then Asche's forceps for the septum, upward and forward. [p576])",
-            "How is the reduction stabilised? (Answer: Both nostrils packed with half inch ribbon gauze and antibiotic ointment, superior vault first, removed after 3-4 days; butterfly tape dressing and an external splint for 5-7 days. [p576-p577])",
-            "List the external splints. (Answer: Dental impression compound mold, plaster of Paris, metal splints, lead plates, acrylic or prefabricated splints such as the Denver splint. [p576-p577])",
+            "How is the reduction stabilised? (Answer: Both nostrils packed with half inch ribbon gauze and antibiotic ointment, superior vault first, removed after 3-4 days; butterfly tape dressing and an external splint for 5-7 days. [p576-577])",
+            "List the external splints. (Answer: Dental impression compound mold, plaster of Paris, metal splints, lead plates, acrylic or prefabricated splints such as the Denver splint. [p576-577])",
             "How are nasal fractures in maxillofacial injury managed? (Answer: After stabilising other fractures with miniplates so IMF is not needed and the oral airway is available; extensive unstable fractures by open sky or bicoronal approach with grafting and direct fixation. [p577])"
         ]
     }

@@ -21,7 +21,7 @@ TOPICS = [
         "category": "Exodontia and Minor Oral Surgery",
         "reading_time": "14 min read",
         "key_points": [
-            "Impaction comes from the Latin impactus (wedged); the third molar is the most frequently impacted tooth, 16.7% to 68.6% (Queck et al. 2003) (OMS Reference, p311).",
+            "Impaction comes from the Latin impactus (wedged); the third molar is the most frequently impacted tooth, 16.7% to 68.6% (Queck et al. 2003) (OMS p311).",
             "WHO: an impacted tooth is unable to fully erupt in its normal functional occlusion/location by its expected age of eruption, because it is blocked by overlying soft tissue or bone or another tooth (p311).",
             "Durbeck (1943), Archer (1975): cessation of eruption by a physical barrier or ectopic position; failed to erupt completely with eruption potential lost (p311).",
             "Insufficient space distal to the second molar is currently the most significant reason; theories: Durbeck orthodontic, Phylogenic (Nodine 1943), Disuse, Mendelian (p313).",
@@ -68,7 +68,7 @@ TOPICS = [
             },
             {
                 "title": "3. Commonly Used Terminologies",
-                "content": """(`OMS Reference` [p311-p312])
+                "content": """(`OMS Reference` [p311-312])
 
 | Term | Definition as given |
 |---|---|
@@ -107,7 +107,7 @@ The causes are not clearly understood and appear **multifactorial.** Currently *
             },
             {
                 "title": "5. Mandibular Third Molar Facts and the Retain-or-Remove Decision",
-                "content": """(`OMS Reference` [p313-p314])
+                "content": """(`OMS Reference` [p313-314])
 - Mandibular third molars erupt at **17 to 25 years,** hence "**wisdom teeth**"; eruption can continue beyond 25, even into the 3rd decade. In **9-25%** they never erupt.
 - Impaction is **more frequent in the mandible than maxilla,** with significantly **higher frequency in females.** **Hellman's theory:** the jaws of females stop growing when third molars just begin to erupt, whereas in males jaw growth continues beyond the eruption time.
 - **80%** of adolescents and young adults have four third molars; **19.7-25.9%** of third molars show **agenesis.** **One out of four** individuals has a maxillary third molar impacted.
@@ -159,7 +159,7 @@ The causes are not clearly understood and appear **multifactorial.** Currently *
                     ["Encasement", "Completely encased in the jaw bone", "Not completely encased"],
                     ["Oral communication", "None", "Has communication with the oral cavity"],
                     ["Pericoronitis risk", "Low", "At risk (operculum, food entrapment)"],
-                    ["Source", "OMS Reference [p311]", "OMS Reference [p311, p316]"]
+                    ["Source", "OMS p311", "OMS p311, p316"]
                 ]
             },
             {
@@ -169,7 +169,7 @@ The causes are not clearly understood and appear **multifactorial.** Currently *
                     ["Orthodontic", "Durbeck", "Growth interference gives a small jaw and decreased space"],
                     ["Phylogenic / Disuse", "Nodine 1943", "Jaws smaller than ape-like ancestors; soft processed food gives less stimulation"],
                     ["Mendelian", "n/a", "Small jaw from one parent, large teeth from the other"],
-                    ["Source", "OMS Reference [p313]", "OMS Reference [p313]"]
+                    ["Source", "OMS p313", "OMS p313"]
                 ]
             }
         ],
@@ -188,7 +188,7 @@ The causes are not clearly understood and appear **multifactorial.** Currently *
             "List the systemic causes of impaction. (Answer: Prenatal heredity; postnatal rickets, anemia, TB, congenital syphilis, malnutrition; endocrine disorders; hereditary syndromes such as Down's, Hurler's, osteopetrosis, cleidocranial dysostosis, Gardner. [p314])",
             "What is Hellman's theory? (Answer: Female jaws stop growing when third molars begin to erupt, while male jaw growth continues, explaining more impaction in females. [p313])",
             "Give the Dodson (2012) figures. (Answer: 12% disease and symptomatic; 0.6% symptomatic no disease; 51% asymptomatic with disease; 37% asymptomatic no disease. [p314])",
-            "What is the universal recommendation for asymptomatic impacted third molars? (Answer: Consider each case on individual merits and demerits, balancing benefits and risks; if retained, educate the patient and follow up clinically and radiographically. [p313-p314])"
+            "What is the universal recommendation for asymptomatic impacted third molars? (Answer: Consider each case on individual merits and demerits, balancing benefits and risks; if retained, educate the patient and follow up clinically and radiographically. [p313-314])"
         ]
     },
     # ------------------------------------------------------------------ TOPIC 2
@@ -199,11 +199,11 @@ The causes are not clearly understood and appear **multifactorial.** Currently *
         "category": "Exodontia and Minor Oral Surgery",
         "reading_time": "8 min read",
         "key_points": [
-            "Supernumerary: extra tooth beyond the normal permanent or deciduous series; hyperdontia is the condition (OMS Reference, p312).",
+            "Supernumerary: extra tooth beyond the normal permanent or deciduous series; hyperdontia is the condition (OMS p312).",
             "Mesiodens between or just posterior to central incisors; paramolars buccal or palatal to molars; distomolars distal to third molars (p312).",
             "Prevalence 0.1-3.8% permanent, 0.3-0.6% deciduous; single in 76-86%, double 12-23%, multiple under 1%; premaxilla 79.0-88.9%; male predominance 2:1 (p312).",
             "Most accepted theory: development from epithelial remnants of the dental lamina (p312).",
-            "Order of frequency of impacted supernumeraries: mesiodens, upper central incisors, premolars, upper lateral incisors, fourth molars/paramolars (p312-p313).",
+            "Order of frequency of impacted supernumeraries: mesiodens, upper central incisors, premolars, upper lateral incisors, fourth molars/paramolars (p312-313).",
             "Table 20.1: mandibular third molars 17-32%; maxillary canine 3.58-8.80%; mandibular premolar 2.0-2.7%; mandibular canine 0.3% (p313)."
         ],
         "clinical_pearl": "Conical supernumeraries are peg shaped and tuberculate ones are barrel shaped; eumorphic (normal morphology) extra teeth are supplementary teeth, while dysmorphic ones are rudimentary or differently shaped.",
@@ -264,7 +264,7 @@ Genetic plus environmental factors; **atavism, dichotomy, dental lamina hyperact
             },
             {
                 "title": "4. Order of Frequency and Indications for Extraction of Supernumerary Teeth",
-                "content": """### Impacted supernumerary teeth in order of frequency (`OMS Reference` [p312-p313])
+                "content": """### Impacted supernumerary teeth in order of frequency (`OMS Reference` [p312-313])
 Multiple supernumeraries appear in the premolar or premaxillary zone:
 1. Mesiodens
 2. Upper central incisors
@@ -286,7 +286,7 @@ Fifth, sixth and seventh molars are also mentioned in the literature but are rar
             },
             {
                 "title": "5. Frequency of Other Impacted Teeth (Table 20.1)",
-                "content": """(`OMS Reference` [p313], order of frequency)
+                "content": """(OMS p313, order of frequency)
 
 | Tooth | Incidence (%) |
 |---|---|
@@ -333,7 +333,7 @@ Fifth, sixth and seventh molars are also mentioned in the literature but are rar
                     ["Mesiodens", "Between or just posterior to the central incisors", "Commonest impacted supernumerary"],
                     ["Paramolar", "Buccal or palatal to molars", "Maxillary molar region frequent"],
                     ["Distomolar", "Distal to the third molars", "Fourth molar"],
-                    ["Source", "OMS Reference [p312]", "OMS Reference [p312-p313]"]
+                    ["Source", "OMS p312", "OMS p312-313"]
                 ]
             }
         ],
@@ -347,7 +347,7 @@ Fifth, sixth and seventh molars are also mentioned in the literature but are rar
             "Give the number distribution. (Answer: Single 76-86%, double 12-23%, multiple less than 1%. [p312])",
             "Where and in whom are they commonest? (Answer: Premaxilla (79.0-88.9%), maxillary anterior and molar region; males 2:1. [p312])",
             "State the etiology. (Answer: Genetic and environmental; atavism, dichotomy, dental lamina hyperactivity; most accepted: epithelial remnants of the dental lamina. [p312])",
-            "State the order of frequency of impacted supernumerary teeth. (Answer: Mesiodens, upper central incisors, premolars, upper lateral incisors, fourth molars/paramolars. [p312-p313])",
+            "State the order of frequency of impacted supernumerary teeth. (Answer: Mesiodens, upper central incisors, premolars, upper lateral incisors, fourth molars/paramolars. [p312-313])",
             "List the indications for extraction of supernumerary teeth. (Answer: Delayed or ectopic eruption of adjacent teeth, crowding, incomplete orthodontic space closure, root resorption/dilaceration, migration to nose/palate/sinus, cyst, esthetics, traumatic bite/caries/periodontal problems, developmental disorders. [p313])",
             "Give the incidence of impacted mandibular third molars and maxillary canines. (Answer: 17-32% and 3.58-8.80%. [p313])",
             "What are prenatal teeth? (Answer: Extra teeth seen in infants. [p312])"
@@ -361,9 +361,9 @@ Fifth, sixth and seventh molars are also mentioned in the literature but are rar
         "category": "Exodontia and Minor Oral Surgery",
         "reading_time": "12 min read",
         "key_points": [
-            "Pericoronitis develops in 27-34% of patients with impacted third molars (OMS Reference, p314).",
+            "Pericoronitis develops in 27-34% of patients with impacted third molars (OMS p314).",
             "Distal pocket of 5 mm or more with a partially erupted third molar is difficult to manage; 25% of asymptomatic third molars show increased probing depth and attachment loss (p314).",
-            "Caries of the impacted crown/adjacent tooth 3-28%; root resorption of the second molar distal root 7-24% at 21-30 years (p314-p315).",
+            "Caries of the impacted crown/adjacent tooth 3-28%; root resorption of the second molar distal root 7-24% at 21-30 years (p314-315).",
             "Cystic change 1-5%; tumors 0.1-0.2% from dental follicle under 40 years (p315).",
             "Sagittal split: lower third molars out at least 1 to 2 months before; maxillary third molars removed with LeFort I (p315).",
             "Pericoronitis frequency by angulation: vertical 23%, mesioangular 15%, distoangular 8%, horizontal 3%; microbes Peptostreptococcus, Fusobacterium, Bacteroides (Porphyromonas) (p316).",
@@ -397,7 +397,7 @@ Fifth, sixth and seventh molars are also mentioned in the literature but are rar
             },
             {
                 "title": "3. Indications for Removal of Impacted Third Molars",
-                "content": """(`OMS Reference` [p314-p316])
+                "content": """(`OMS Reference` [p314-316])
 
 | Indication | Details |
 |---|---|
@@ -439,7 +439,7 @@ Spread of pericoronal abscess, cellulitis, **Ludwig's angina,** etc.
             },
             {
                 "title": "5. Risk and Benefit of Nonintervention versus Intervention",
-                "content": """(`OMS Reference` [p316-p317])
+                "content": """(`OMS Reference` [p316-317])
 
 | Category | Items |
 |---|---|
@@ -484,9 +484,9 @@ Spread of pericoronal abscess, cellulitis, **Ludwig's angina,** etc.
                 "title": "Risks of Intervention for Impacted Third Molars",
                 "headers": ["Category", "Examples", "Source"],
                 "rows": [
-                    ["Minor transient", "Sensory nerve alteration, alveolitis, trismus, infection, hemorrhage, dentoalveolar fracture, tooth displacement", "OMS Reference [p316]"],
-                    ["Minor permanent", "Periodontal injury, adjacent tooth injury, TMJ injury", "OMS Reference [p316]"],
-                    ["Major", "Altered sensation, vital organ infection, mandibular/tuberosity fracture, injury and litigation", "OMS Reference [p316]"]
+                    ["Minor transient", "Sensory nerve alteration, alveolitis, trismus, infection, hemorrhage, dentoalveolar fracture, tooth displacement", "OMS p316"],
+                    ["Minor permanent", "Periodontal injury, adjacent tooth injury, TMJ injury", "OMS p316"],
+                    ["Major", "Altered sensation, vital organ infection, mandibular/tuberosity fracture, injury and litigation", "OMS p316"]
                 ]
             },
             {
@@ -495,7 +495,7 @@ Spread of pericoronal abscess, cellulitis, **Ludwig's angina,** etc.
                 "rows": [
                     ["Risks", "Crowding, resorption/periodontal problems, infection, cyst, tumor", "Transient, permanent and major complications"],
                     ["Benefits", "Avoids risk, preserves functional teeth and residual ridge", "Less morbidity in the young; local measures against alveolitis, pain, swelling, trismus"],
-                    ["Source", "OMS Reference [p316-p317]", "OMS Reference [p316-p317]"]
+                    ["Source", "OMS p316-317", "OMS p316-317"]
                 ]
             }
         ],
@@ -508,9 +508,9 @@ Spread of pericoronal abscess, cellulitis, **Ludwig's angina,** etc.
             "Describe the clinical features. (Answer: Pain, tenderness, redness, retromolar swelling, difficult mastication, trismus, radiating pain, halitosis, extraoral angle swelling, lymphadenopathy, fever. [p316])",
             "What are the complications? (Answer: Pericoronal abscess, cellulitis, Ludwig's angina. [p316])",
             "How is pericoronitis treated? (Answer: Antibiotics, anti-inflammatory drugs, irrigation and debridement, chlorhexidine/hydrogen peroxide gargles; extraction of the impinging maxillary third molar or operculectomy; surgical extraction of the lower third molar if recurrent. [p316])",
-            "List the indications for removal of impacted third molars. (Answer: Recurrent pericoronitis, periodontal defect, caries and root resorption, before orthodontics, cyst/tumor, angle fracture prevention, orthognathic surgery, preprosthetic, buccoversion trauma, transplantation, unexplained pain, prophylaxis in transplant/chemotherapy/radiation patients. [p314-p316])",
+            "List the indications for removal of impacted third molars. (Answer: Recurrent pericoronitis, periodontal defect, caries and root resorption, before orthodontics, cyst/tumor, angle fracture prevention, orthognathic surgery, preprosthetic, buccoversion trauma, transplantation, unexplained pain, prophylaxis in transplant/chemotherapy/radiation patients. [p314-316])",
             "What are the periodontal figures for impacted third molars? (Answer: 25% of asymptomatic third molars show increased probing depth and attachment loss; a pocket of 5 mm or more distal to a partially erupted tooth is hard to manage. [p314])",
-            "Give the incidence of caries and resorption related to impacted third molars. (Answer: Cervical caries 3-28%; second molar distal root resorption 7-24%, at 21-30 years. [p314-p315])",
+            "Give the incidence of caries and resorption related to impacted third molars. (Answer: Cervical caries 3-28%; second molar distal root resorption 7-24%, at 21-30 years. [p314-315])",
             "What is the chance of cyst and tumor formation? (Answer: 1-5% cystic change; 0.1-0.2% tumors from the follicle, under 40 years. [p315])",
             "When are third molars removed in orthognathic surgery? (Answer: Lower third molars at least 1 to 2 months before sagittal split; maxillary third molars during LeFort I. [p315])",
             "Which preprosthetic impacted teeth should be removed? (Answer: Those covered by only soft tissue or 1 to 2 mm of bone, to avoid ulceration or dehiscence under the denture. [p315])",
@@ -525,13 +525,13 @@ Spread of pericoronal abscess, cellulitis, **Ludwig's angina,** etc.
         "category": "Exodontia and Minor Oral Surgery",
         "reading_time": "15 min read",
         "key_points": [
-            "Modified AAOMS: soft-tissue impaction, partial bony impaction, complete bony impaction, complete bony impaction with unusual surgical complication (OMS Reference, p317).",
+            "Modified AAOMS: soft-tissue impaction, partial bony impaction, complete bony impaction, complete bony impaction with unusual surgical complication (OMS p317).",
             "Winter (1926) angulation: mesioangular, horizontal, vertical, distoangular, transverse, inverted; with buccal version, lingual version, torsoversion (p317).",
             "Winter depth: Position A, B, C relative to the occlusal line and cervical level of the second molar (p318).",
             "Pell and Gregory (1933): Class I, II, III by space between the ascending ramus and the distal of the second molar (p318).",
             "Quek (2003) angulation: vertical 10 to -10 degrees; mesioangular 11-79; horizontal 80-100; distoangular -11 to -79; others 111 to -80 (p319).",
             "Maxillary third molar: sinus approximation (SA) versus no sinus approximation (NSA, 2 mm or more bone) (p319).",
-            "Maxillary canine: labial or palatal; Class I palatal, II labial, III both, IV alveolar process between incisors and first premolar, V edentulous maxilla (p319-p322)."
+            "Maxillary canine: labial or palatal; Class I palatal, II labial, III both, IV alveolar process between incisors and first premolar, V edentulous maxilla (p319-322)."
         ],
         "clinical_pearl": "The deeper the impacted tooth, the more overlying bone and the more its angulation deviates from parallel to the long axis of the adjacent tooth, the more difficult its removal; classifications help communication, record keeping, diagnostic coding, billing and treatment planning.",
         "sections": [
@@ -569,7 +569,7 @@ Spread of pericoronal abscess, cellulitis, **Ludwig's angina,** etc.
                 "title": "3. Classification of Impacted Third Molars: Winter (1926)",
                 "content": """Maxillary and mandibular impacted third molars are traditionally classified radiographically by **angulation, depth and arch length,** or (mandibular) by the relationship to the anterior aspect of the ascending ramus, from periapical or more commonly panoramic radiographs (`OMS Reference` [p317]).
 
-### Angulation (`OMS Reference` [p317], Figs 20.5A to G)
+### Angulation (OMS p317, Figs 20.5A to G)
 According to the position of the impacted third molar to the **long axis of the second molar:**
 1. **Mesioangular**
 2. **Horizontal**
@@ -580,7 +580,7 @@ According to the position of the impacted third molar to the **long axis of the 
 
 These may occur simultaneously with: **a. buccal version, b. lingual version, c. torsoversion.**
 
-### Depth (`OMS Reference` [p318], Figs 20.6A to C)
+### Depth (OMS p318, Figs 20.6A to C)
 Relationship to the occlusal surface of the adjoining second molar:
 | Position | Highest position of the tooth |
 |---|---|
@@ -592,7 +592,7 @@ Relationship to the occlusal surface of the adjoining second molar:
             },
             {
                 "title": "4. Pell and Gregory (1933) and Depth from the Point of Elevation",
-                "content": """### Pell and Gregory classification (`OMS Reference` [p318], Figs 20.7A and B)
+                "content": """### Pell and Gregory classification (OMS p318, Figs 20.7A and B)
 Relationship of the impacted lower third molar to the **ramus of the mandible and the second molar** (space available distal to the second molar):
 | Class | Description |
 |---|---|
@@ -607,7 +607,7 @@ Pell and Gregory also use depth as in Winter's classification (Position A, B, C)
             },
             {
                 "title": "5. Quek et al. (2003) Angulation and Maxillary Third Molar Classification",
-                "content": """### Quek et al. (2003): measurement of angulation (`OMS Reference` [p319], Fig 20.9)
+                "content": """### Quek et al. (2003): measurement of angulation (OMS p319, Fig 20.9)
 The angle formed between the intersected long axes of the second and third molars is measured with a protractor:
 | Type | Angle (degrees) |
 |---|---|
@@ -627,7 +627,7 @@ The angle formed between the intersected long axes of the second and third molar
             },
             {
                 "title": "6. Classification of Impacted Maxillary and Mandibular Canines",
-                "content": """### Maxillary canines (`OMS Reference` [p319-p322], Figs 20.13A to E, 20.14A to H)
+                "content": """### Maxillary canines (OMS p319-322, Figs 20.13A to E, 20.14A to H)
 - **Labial or palatal** placement.
 - **Intermediate position:** crown between the lateral incisor and premolar; crown above the root tip with labial/palatal orientation of the lateral incisor or premolar.
 - **Aberrant position:** impacted maxillary canines lying in the maxillary sinus or nasal cavity.
@@ -687,7 +687,7 @@ Fig 13: impacted canine positions: palatally placed; labially placed; partly lab
                     ["I", "Sufficient for eruption", "Crown fully accommodated"],
                     ["II", "Less than the mesiodistal crown width", "Distal crown covered by ramus bone"],
                     ["III", "Absolute lack of space", "Totally embedded in ramus bone"],
-                    ["Source", "OMS Reference [p318]", "OMS Reference [p318]"]
+                    ["Source", "OMS p318", "OMS p318"]
                 ]
             },
             {
@@ -721,7 +721,7 @@ Fig 13: impacted canine positions: palatally placed; labially placed; partly lab
             "What is depth from the point of elevation? (Answer: Length of the perpendicular from the distal CEJ of the second molar to the point of elevator application; mesial CEJ for mesioangular/horizontal, bifurcation for vertical/distoangular; coronal third easy, middle moderate, apical difficult. [p319])",
             "State Quek et al.'s angulation measurement. (Answer: Protractor angle between long axes of second and third molars: vertical 10 to -10; mesioangular 11-79; horizontal 80-100; distoangular -11 to -79; others 111 to -80. [p319])",
             "Classify the maxillary third molar in relation to the sinus. (Answer: Sinus approximation (no or thin bone) and no sinus approximation (2 mm or more bone). [p319])",
-            "Classify impacted maxillary canines. (Answer: Labial/palatal; intermediate; aberrant; Class I palatal, II labial, III both, IV between incisors and first premolar, V edentulous maxilla. [p319-p322])",
+            "Classify impacted maxillary canines. (Answer: Labial/palatal; intermediate; aberrant; Class I palatal, II labial, III both, IV between incisors and first premolar, V edentulous maxilla. [p319-322])",
             "Classify impacted mandibular canines. (Answer: Labial (vertical, oblique, horizontal) and aberrant (at the inferior border, on the opposite side). [p322])",
             "Which factors make an impacted tooth more difficult? (Answer: Greater depth, more overlying bone, angulation deviating from parallel to the adjacent tooth. [p318])",
             "Give examples of complete bony impaction. (Answer: Lower third molars, maxillary canines, transmigrated mandibular canines, paramolars. [p317])"

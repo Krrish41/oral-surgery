@@ -20,7 +20,7 @@ CHAPTERS = [
         "Buccal Advancement Flap (Rehrmann) and Intranasal Antrostomy",
         "15 min read",
         [
-            "Closure uses buccal, palatal or combined flaps (OMS Reference, p840).",
+            "Closure uses buccal, palatal or combined flaps (OMS p840).",
             "Buccal advancement flap: Von Rehrmann 1936, using Berger's periosteal release (1939); the most satisfactory method (p840).",
             "Excise the tract 3-4 mm from the orifice; two divergent incisions of 2.5 cm into the buccal sulcus (p840).",
             "Modified Rehrmann: de-epithelialize 1-2 mm of the flap margin and tuck it under the palatal mucosa for a double layer (p841).",
@@ -67,7 +67,7 @@ Originally described by **Von Rehrmann in 1936**; the most satisfactory method, 
 - Avoid sneezing; do not explore the wound with the tongue or suck air or fluid through it.
 - No nose blowing early: back pressure strains the sutures and causes **surgical emphysema** into the cheek.
 - Remove sutures at **7-10 days**; review clinically and radiologically."""),
-            ("Modified Rehrmann's Flap (Figs 41.14 and 41.15)", """(`OMS Reference` [p841-p842])
+            ("Modified Rehrmann's Flap (Figs 41.14 and 41.15)", """(`OMS Reference` [p841-842])
 
 - After mobilizing the flap and making the periosteal releasing incision, remove **1-2 mm** of mucosa along the free end, keeping the submucosa (**de-epithelialization**).
 - Pull the denuded margin **under the palatal mucosal edge** with a few **vertical mattress** sutures.
@@ -115,8 +115,8 @@ Originally described by **Von Rehrmann in 1936**; the most satisfactory method, 
         "Palatal Rotation Advancement Flap (Ashley) and Combined Flaps",
         "15 min read",
         [
-            "Ashley (1939) devised the palatal flap rotated across the fistula so the suture line rests on buccal bone (OMS Reference, p843).",
-            "The flap is pedicled on the greater palatine artery (p842-p843).",
+            "Ashley (1939) devised the palatal flap rotated across the fistula so the suture line rests on buccal bone (OMS p843).",
+            "The flap is pedicled on the greater palatine artery (p842-843).",
             "Palatal tissue is thicker, very vascular and spares the vestibule, but is less elastic and may kink (p843).",
             "Kruger: V-shaped excision at the lesser curvature reduces folding (p843).",
             "Combined buccal and palatal flaps give two layer closure for large or previously failed defects (p843).",
@@ -128,7 +128,7 @@ Originally described by **Von Rehrmann in 1936**; the most satisfactory method, 
             ["Which artery supplies the palatal flap?", "What is Kruger's modification?"],
         ),
         [
-            ("Basis, Advantages and Disadvantages", """(`OMS Reference` [p842-p843])
+            ("Basis, Advantages and Disadvantages", """(`OMS Reference` [p842-843])
 
 - Technically slightly more difficult than the buccal flap.
 - **Greater palatine arteries** emerge from the greater palatine foramen and run forwards about midway between gingival margin and midline.
@@ -153,7 +153,7 @@ Originally described by **Von Rehrmann in 1936**; the most satisfactory method, 
 7. **Rotate and advance** the palatal flap to the buccal margin; interrupted sutures.
 
 **Fig. 41.17:** (A) circular excision around the fistula; (B) rotation flap on the greater palatine vessels, dark area showing Kruger's excision; (C) final closure, raw palatal area protected with an **iodoform gauze pack**."""),
-            ("Combination of Buccal and Palatal Flaps", """(`OMS Reference` [p843-p844])
+            ("Combination of Buccal and Palatal Flaps", """(`OMS Reference` [p843-844])
 
 - Closing larger defects with a single local flap often fails.
 - Mobilizing both flaps gives a **two layered closure**.
@@ -186,7 +186,7 @@ Originally described by **Von Rehrmann in 1936**; the most satisfactory method, 
         "Caldwell-Luc Operation: Indications, Technique and Aftercare",
         "15 min read",
         [
-            "George Caldwell (New York, 1893) and Henri Luc (Paris, 1897): entry through the canine fossa (OMS Reference, p843-p844).",
+            "George Caldwell (New York, 1893) and Henri Luc (Paris, 1897): entry through the canine fossa (OMS p843-844).",
             "Semilunar buccal vestibular incision from canine to second molar, just above the gingival attachment (p844).",
             "Bony window about the size of the index finger, well away from the root apices (p844).",
             "Protect the infraorbital nerve while raising the flap to the infraorbital ridge (p844).",
@@ -199,7 +199,7 @@ Originally described by **Von Rehrmann in 1936**; the most satisfactory method, 
             ["Which nerve is at risk?", "When is the pack removed?"],
         ),
         [
-            ("History", """(`OMS Reference` [p843-p844])
+            ("History", """(`OMS Reference` [p843-844])
 
 - **George Caldwell in 1893**, from New York, described entry into the maxillary sinus **via the canine fossa with nasal antrostomy**.
 - **Henri Luc in 1897**, from Paris, reported the same procedure as his own.
@@ -260,11 +260,11 @@ Originally described by **Von Rehrmann in 1936**; the most satisfactory method, 
         "Functional Endoscopic Sinus Surgery: History, Indications, Anand and Panje Types and Technique",
         "15 min read",
         [
-            "Purpose of FESS: restore normal mucociliary function of the paranasal sinuses (OMS Reference, p844).",
+            "Purpose of FESS: restore normal mucociliary function of the paranasal sinuses (OMS p844).",
             "Messerklinger and Wigand described functional endoscopic dissection in English literature in 1978 (p845).",
             "The anterior ethmoid is the key anatomical cause of frequent sinusitis (p845).",
             "Anand and Panje classify FESS into Types I to V (p846).",
-            "First step is medial reflection of the middle turbinate, then infundibulectomy and uncinectomy (p846-p847).",
+            "First step is medial reflection of the middle turbinate, then infundibulectomy and uncinectomy (p846-847).",
         ],
         "FESS clears the drainage pathway and leaves the lining to recover; Caldwell-Luc removes it.",
         (
@@ -273,7 +273,7 @@ Originally described by **Von Rehrmann in 1936**; the most satisfactory method, 
             ["What is the aim of FESS?", "What is Type III FESS?"],
         ),
         [
-            ("Purpose and Historical Background", """(`OMS Reference` [p844-p845])
+            ("Purpose and Historical Background", """(`OMS Reference` [p844-845])
 
 > **Functional endoscopic sinus surgery (FESS):** "The purpose of functional endoscopic sinus surgery (FESS) is to restore normal paranasal air sinuses mucociliary function."
 
@@ -332,7 +332,7 @@ Based on extent of sinus disease before surgery and the underlying medical condi
 | III | Type II plus maxillary antrostomy through the **natural ostium** | Type II with maxillary sinusitis (thickening or opacification) or stenotic or oedematous ostium |
 | IV | Type III plus complete **posterior ethmoidectomy** | Type III with total ethmoid involvement; nasal polyposis with extensive ethmoidal and maxillary disease; failure of medical therapy (e.g. polyps despite steroids and antibiotics); failed type I or II FESS |
 | V | Type IV plus **sphenoidectomy** and stripping of mucosa | Type IV with sphenoid sinusitis, pansinusitis and rhinitis |"""),
-            ("Surgical Technique", """(`OMS Reference` [p846-p847])
+            ("Surgical Technique", """(`OMS Reference` [p846-847])
 
 - LA or GA (general endotracheal preferred by some otorhinolaryngologists).
 - Supine, **15 degree reverse Trendelenburg**.

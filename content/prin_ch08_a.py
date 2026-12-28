@@ -12,7 +12,7 @@ CHAPTERS_A = [
         "Antimicrobials: Definitions, Classification and Mechanisms of Action",
         "9 min read",
         [
-            "An antibiotic is produced by a microorganism and inhibits or kills others in dilute solution (OMS Reference, p159).",
+            "An antibiotic is produced by a microorganism and inhibits or kills others in dilute solution (OMS p159).",
             "A chemotherapeutic agent is made entirely by chemical synthesis, such as sulfonamides and trimethoprim (p159).",
             "Antibiotics are classified by source, family, spectrum, effect, Gram action and body system (p159).",
             "Bacteriostatic: erythromycin, tetracycline, sulfonamide; bactericidal: penicillins, cephalosporins (p159).",
@@ -93,7 +93,7 @@ The term chemotherapy is now also used for drug treatment of malignant neoplasms
         "Principles of Antibiotic Therapy: Selection of the Drug",
         "11 min read",
         [
-            "Confirm a susceptible infection; never use antibiotics as nonspecific antipyretics (OMS Reference, p160).",
+            "Confirm a susceptible infection; never use antibiotics as nonspecific antipyretics (OMS p160).",
             "Take pus, saliva, blood and urine for culture and sensitivity whenever possible (p160).",
             "Safe in pregnancy: penicillins, cephalosporins, erythromycin (not estolate), lincomycin, clindamycin, azithromycin, probably short-term sulfonamides (p160).",
             "Bactericidal drugs are essential in infective endocarditis and immunocompromise (p160).",
@@ -157,7 +157,7 @@ The term chemotherapy is now also used for drug treatment of malignant neoplasms
         "Combinations, Prophylaxis, Dosage, Duration and Orofacial Organisms",
         "14 min read",
         [
-            "Routine combination of 2 to 3 antimicrobials is not recommended (OMS Reference, p161).",
+            "Routine combination of 2 to 3 antimicrobials is not recommended (OMS p161).",
             "A bacteriostatic drug added to a bactericidal one may antagonize it (p161).",
             "Courses run at least 4 to 5 days, judged at 48 to 72 hours, continued 48 to 72 hours after resolution (p162).",
             "All sources of infection must be dealt with: extraction or endodontics, drainage, removal of sequestra (p161).",
@@ -204,7 +204,7 @@ Do not combine unless sensitivity testing documents it and antagonism is exclude
 - Successful prophylaxis needs pathogens sensitive to the drug (p162).
 
 **Bacterial resistance:** natural or acquired."""),
-            ("Removal of the Source", """(`OMS Reference` [p161-p162])
+            ("Removal of the Source", """(`OMS Reference` [p161-162])
 
 - Antimicrobials are **not a substitute for surgery**.
 - Extract or endodontically treat the offending tooth; drain pus; remove foreign bodies and infected nonvital tissue such as sequestra.
@@ -261,9 +261,9 @@ The table lists organisms and conditions in columns; the pairing by row (for exa
         "Beta-lactam Antibiotics: Penicillins",
         "14 min read",
         [
-            "Beta-lactams inhibit cell wall synthesis, mainly in the growth phase (OMS Reference, p162).",
+            "Beta-lactams inhibit cell wall synthesis, mainly in the growth phase (OMS p162).",
             "Penicillin was discovered in 1929, trials 1940, from Penicillium notatum (p163).",
-            "Allergy is the commonest side effect; anaphylaxis is life threatening (p163-p164).",
+            "Allergy is the commonest side effect; anaphylaxis is life threatening (p163-164).",
             "Clavulanic acid from Streptomyces clavuligerus inhibits beta-lactamase (p163).",
             "First choice antibiotic in pregnancy is amoxicillin (p164).",
         ],
@@ -274,7 +274,7 @@ The table lists organisms and conditions in columns; the pairing by row (for exa
             ["How many IU equal 250 mg penicillin?", "Which penicillin is preferred in lactation?", "Effect of atropine on oral absorption?"],
         ),
         [
-            ("Beta-lactam Group", """(`OMS Reference` [p162-p163])
+            ("Beta-lactam Group", """(`OMS Reference` [p162-163])
 
 - Members: penicillins, semisynthetic penicillins, cephalosporins.
 - **Structure:** nucleus of two fused rings, one the **beta-lactam ring**.
@@ -308,7 +308,7 @@ The table lists organisms and conditions in columns; the pairing by row (for exa
 - From *Streptomyces clavuligerus*; inhibits beta-lactamase; with amoxicillin widens the spectrum to beta-lactamase producers (staphylococci, nonhemolytic streptococci including *S. faecalis*, *Haemophilus*, *E. coli*, *Klebsiella*, *Proteus*).
 - Potency standardized in 1944 on crystalline sodium penicillin G, in international units.
 - **250 mg penicillin is about 400,000 IU.**"""),
-            ("Adverse Effects", """(`OMS Reference` [p163-p164])
+            ("Adverse Effects", """(`OMS Reference` [p163-164])
 
 - Remarkably non-toxic even in large long courses.
 - Hypersensitivity: allergy, anaphylaxis; possible cross allergy to other penicillins and some cephalosporins.
@@ -350,7 +350,7 @@ The table lists organisms and conditions in columns; the pairing by row (for exa
         "Cephalosporins",
         "9 min read",
         [
-            "Cephalosporins are bactericidal cell wall inhibitors with a structure like penicillin but another source (OMS Reference, p164).",
+            "Cephalosporins are bactericidal cell wall inhibitors with a structure like penicillin but another source (OMS p164).",
             "Not to be used with bacteriostatic protein synthesis inhibitors (p164).",
             "An alternative when penicillin is contraindicated, including endocarditis prophylaxis (p164).",
             "Grouped into generations by spectrum; third generation is stronger against Enterobacteriaceae (p164).",

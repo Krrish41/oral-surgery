@@ -20,7 +20,7 @@ CHAPTERS = [
         "Premalignant Lesions and Conditions: Definitions, WHO Classification and Risk",
         "9 min read",
         [
-            "Premalignant lesion: a morphologically altered tissue in which oral cancer is more likely to occur than its apparently normal counterpart (OMS Reference, p987).",
+            "Premalignant lesion: a morphologically altered tissue in which oral cancer is more likely to occur than its apparently normal counterpart (OMS p987).",
             "Premalignant condition: a generalized state associated with significantly increased risk of cancer (p987).",
             "Progression of premalignant lesions to invasive squamous cell carcinoma: 2.7-17.5% (p987).",
             "Erythroplakia is more ominous than leukoplakia, up to 50% transformation (p987).",
@@ -62,7 +62,7 @@ Premalignant lesions are those in which carcinoma may develop. Premalignant cond
 - Overall progression to invasive squamous cell carcinoma: **2.7-17.5%**.
 - Erythroplakia is more ominous than leukoplakia, with transformation as high as **50%**.
 - High risk sites for dysplasia and carcinoma in situ (Waldron and colleagues): **floor of mouth, tongue and lip**."""),
-            ("Malignant Transformation at a Glance", """(`OMS Reference` [p988-p999])
+            ("Malignant Transformation at a Glance", """(`OMS Reference` [p988-999])
 
 | Entity | Transformation rate |
 |---|---|
@@ -95,8 +95,8 @@ Premalignant lesions are those in which carcinoma may develop. Premalignant cond
         "Leukoplakia: Definition, Etiology, Clinical Types and Histopathology",
         "14 min read",
         [
-            "WHO: a white patch or plaque that cannot be characterized clinically or pathologically as any other disease and is not associated with any physical or chemical agent except tobacco (OMS Reference, p987).",
-            "Tobacco is the commonest cause; chewed forms transform more often than smoked (p987-p988).",
+            "WHO: a white patch or plaque that cannot be characterized clinically or pathologically as any other disease and is not associated with any physical or chemical agent except tobacco (OMS p987).",
+            "Tobacco is the commonest cause; chewed forms transform more often than smoked (p987-988).",
             "Prevalence in India 0.2-4.9%; age 35-45 years; males; buccal and vestibular mucosa (p988).",
             "Transformation 3-6% overall and 20% in nodular or speckled lesions (p988).",
             "Proliferative verrucous leukoplakia: rapid multisite, female, little tobacco, HPV and Candida, high transformation (p989).",
@@ -113,7 +113,7 @@ Premalignant lesions are those in which carcinoma may develop. Premalignant cond
 The term literally means a "white patch". It is widely regarded as one of the most common precancerous lesions of the oral cavity and cannot be rubbed, dislodged or scraped off easily.
 
 > **Leukoplakia (WHO):** a "white patch or plaque that cannot be characterized clinically or pathologically as any other disease, and which is not associated with any physical or chemical agent except the use of tobacco"."""),
-            ("Etiology", """(`OMS Reference` [p987-p988])
+            ("Etiology", """(`OMS Reference` [p987-988])
 
 - **Tobacco abuse** is the most common factor. Smoking causes more cases than chewing, but transformation is more frequent in chewing related leukoplakia (reported **3-6%**).
 - **Local factors:** chronic trauma, alcohol, candidiasis, syphilis, human papilloma and Epstein-Barr virus, electrogalvanism (unlike restorative metals), ultraviolet radiation, xerostomia.
@@ -155,7 +155,7 @@ Long term behaviour may be:
 **Differential diagnosis:** white sponge nevus, hyperplastic candidiasis, lichen planus, leukoedema, traumatic keratosis.
 
 **Investigations:** exfoliative cytology, brush biopsy, incisional biopsy, excisional biopsy."""),
-            ("Histopathology (Box 47.1)", """(`OMS Reference` [p988-p989])
+            ("Histopathology (Box 47.1)", """(`OMS Reference` [p988-989])
 
 | Grade | Features |
 |---|---|
@@ -189,9 +189,9 @@ Long term behaviour may be:
         "Management of Leukoplakia: Medical Therapy and Surgical Removal",
         "12 min read",
         [
-            "Treatment depends on the risk of malignancy, set by clinical subtype and site (OMS Reference, p989).",
+            "Treatment depends on the risk of malignancy, set by clinical subtype and site (OMS p989).",
             "Homogeneous lesions away from high risk sites: habit counselling and close observation (p989).",
-            "Heterogeneous, high risk site or dysplastic lesions: excise, with long term follow up (p989-p991).",
+            "Heterogeneous, high risk site or dysplastic lesions: excise, with long term follow up (p989-991).",
             "Excision includes a few mm of normal tissue, depth about 2-4 mm (p990).",
             "Vitamin A analogues may give remission but do not prevent dysplasia or malignant transformation (p991).",
         ],
@@ -229,7 +229,7 @@ Long term behaviour may be:
 - **Antioxidants:** vitamin A and analogues (tretinoin, isotretinoin, etretinate), beta carotene, vitamin E, lycopene.
 - Vitamin A analogues give variable clinical remission but **do not prevent dysplasia or malignant transformation**.
 - **Anticancer and other agents:** bleomycin, human fibroblast interferon, fluorouracil."""),
-            ("Surgical Management", """(`OMS Reference` [p990-p992])
+            ("Surgical Management", """(`OMS Reference` [p990-992])
 
 **Indications:** heterogeneous leukoplakia; high risk sites (floor of mouth, tongue, lip); dysplasia on histopathology.
 
@@ -265,7 +265,7 @@ Long term behaviour may be:
         "Erythroplakia",
         "6 min read",
         [
-            "Bright red velvety plaque or patch that cannot be characterized clinically or pathologically as any other disease (OMS Reference, p992).",
+            "Bright red velvety plaque or patch that cannot be characterized clinically or pathologically as any other disease (OMS p992).",
             "Rare, about 0.02%; 6th and 7th decade (p992).",
             "Floor of mouth, ventral tongue, soft palate and tonsillar fauces (p992).",
             "Histology ranges from severe dysplasia to carcinoma in situ (p992).",

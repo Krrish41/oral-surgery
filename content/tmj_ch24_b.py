@@ -21,7 +21,7 @@ CHAPTERS = [
         "Internal Derangement of the TMJ: Disk Displacement with and without Reduction",
         "12 min read",
         [
-            "Internal derangement is a disruption inside the TMJ with an abnormal relationship between disk and condyle, fossa and eminence (OMS Reference, p401).",
+            "Internal derangement is a disruption inside the TMJ with an abnormal relationship between disk and condyle, fossa and eminence (OMS p401).",
             "Etiology: microtrauma (bruxism, parafunction, hypermobility) and macrotrauma (p401).",
             "Anteromedial displacement is commonest and prevalence rises with age (p402).",
             "With reduction: reciprocal clicking, louder on opening. Without reduction: closed lock with deviation to the painful side (p402).",
@@ -119,7 +119,7 @@ A **closed lock:** the disk blocks condylar translation and the patient cannot o
         "Management of MPDS: Objectives, Diagnostic Blocks, Medication, Physiotherapy and Stress Control",
         "16 min read",
         [
-            "Definitive therapy always removes the underlying cause (occlusal discrepancy, stress) (OMS Reference, p403).",
+            "Definitive therapy always removes the underlying cause (occlusal discrepancy, stress) (OMS p403).",
             "Muscle injections must not contain a vasoconstrictor: use plain lignocaine or bupivacaine (p403).",
             "Auriculotemporal block: 27 or 26 G needle, 1 cm deep behind the condyle, 1.5 mL; joint pain should ease within 5 minutes (p403).",
             "NSAIDs for 14 to 21 days; muscle relaxants only for short periods (p404).",
@@ -223,7 +223,7 @@ Each modality helps reduce pain and increase range of motion along with medicati
         "TMJ Intra-articular Injection, Occlusal Splints and Arthrocentesis",
         "14 min read",
         [
-            "Intra-articular hydrocortisone is not for routine use; selectively once a month (OMS Reference, p404).",
+            "Intra-articular hydrocortisone is not for routine use; selectively once a month (OMS p404).",
             "Stabilization splint: maxillary acrylic, 12 to 18 hours a day for up to 4 to 6 months, reviewed every 2 weeks (p405).",
             "Relaxation splint: on maxillary incisors, short term up to 4 weeks (p406).",
             "Arthrocentesis lavages the upper joint space with Ringer lactate through two 19 or 18 G needles, up to 200 mL (p407).",
@@ -240,7 +240,7 @@ Each modality helps reduce pain and increase range of motion along with medicati
 
 - **Hydrocortisone** treats inflammation within the joint; **0.5 cc of 2% lignocaine** can be mixed with it for pain.
 - Not for routine use; selectively **once a month** with other supportive and corrective treatment."""),
-            ("Intra-articular Injection Technique", """(`OMS Reference` [p404-p405])
+            ("Intra-articular Injection Technique", """(`OMS Reference` [p404-405])
 
 1. Prepare the preauricular area aseptically.
 2. Ask the patient to open and close while palpating the joint; place a mouth prop between the last posterior teeth to keep the mouth wide open, making the cavity accessible.
@@ -249,7 +249,7 @@ Each modality helps reduce pain and increase range of motion along with medicati
 5. Withdraw about half a centimetre, aspirate and inject **1 mL slowly into the upper joint cavity**.
 6. Redirect further downward and inject the rest into the **lower cavity**.
 7. Cover with antibiotic and anti-inflammatory regime."""),
-            ("Occlusal Splints: Uses", """(`OMS Reference` [p405-p406])
+            ("Occlusal Splints: Uses", """(`OMS Reference` [p405-406])
 
 - Temporarily disengage the teeth.
 - Create balanced joint-tooth stabilisation of the mandible.
@@ -258,7 +258,7 @@ Each modality helps reduce pain and increase range of motion along with medicati
 - Serve as a safety or protective appliance.
 
 Two types are mostly used; both are **removed while eating**."""),
-            ("Stabilization and Relaxation Splints", """(`OMS Reference` [p405-p406])
+            ("Stabilization and Relaxation Splints", """(`OMS Reference` [p405-406])
 
 **Stabilization splint**
 
@@ -270,7 +270,7 @@ Two types are mostly used; both are **removed while eating**."""),
 - Prefabricated resilient splints are available against trauma or bruxing forces.
 
 **Relaxation splint:** disengages teeth for a short period (up to **4 weeks**); made over the maxillary incisors with a platform that disengages the mandibular anteriors."""),
-            ("Arthrocentesis: Rationale, Objectives and Indication", """(`OMS Reference` [p406-p407])
+            ("Arthrocentesis: Rationale, Objectives and Indication", """(`OMS Reference` [p406-407])
 
 Arthrocentesis (lavage or irrigation of the upper joint cavity) is a simple treatment for limited opening with severe pain. Earlier, closed lock was treated conservatively and then by surgical contouring and repositioning of the disk; later arthroscopic lysis and lavage and hydraulic pressure in the upper compartment proved effective. Simple arthrocentesis needs no arthroscope.
 
@@ -288,7 +288,7 @@ Arthrocentesis (lavage or irrigation of the upper joint cavity) is a simple trea
 7. Fill a **10 cc** syringe with **Ringer lactate**, connect to the first needle and distend the space; fluid should flow freely from the second needle **like a fountain**; adjust needles until it does.
 8. Outflow is first blood tinged or turbid, then clear as up to **200 mL** is passed.
 9. At the end inject **1 mL hydrocortisone**, then remove the needles."""),
-            ("Hypothesis, Aftercare, Results and Advantages", """(`OMS Reference` [p407-p408])
+            ("Hypothesis, Aftercare, Results and Advantages", """(`OMS Reference` [p407-408])
 
 **Hypothesis:** lavage washes out **prostaglandin E2 and leukotriene B**. Synovitis may make the disk adhere to the fossa (increased synovial fluid viscosity or a vacuum effect); distension lets the disk slide and restores maximal mouth opening.
 
@@ -325,9 +325,9 @@ Arthrocentesis (lavage or irrigation of the upper joint cavity) is a simple trea
         "TMJ Arthroscopy and Surgical Treatment of Temporomandibular Joint Dysfunction",
         "18 min read",
         [
-            "Arthroscopy was popularised by Ohnishi in 1975 with a 1.7 mm needle arthroscope (OMS Reference, p408).",
+            "Arthroscopy was popularised by Ohnishi in 1975 with a 1.7 mm needle arthroscope (OMS p408).",
             "First puncture: 10 mm anterior to the tragus and 2 mm below the canthus-tragus line; second: 20 mm anterior and 10 mm below (p410).",
-            "Single puncture is for diagnosis; double puncture allows anterior space examination, lavage and surgery (p410-p411).",
+            "Single puncture is for diagnosis; double puncture allows anterior space examination, lavage and surgery (p410-411).",
             "Surgery is only for failure of all noninvasive conservative therapy; open surgery was introduced by Humphrey in 1956 (p412).",
             "Condylectomy gave mixed results with open bite, malocclusion and deviation (p413).",
         ],
@@ -372,7 +372,7 @@ Popularised by **Ohnishi (1975)** with a **1.7 mm** needle type arthroscope.
 3. **Second point:** **20 mm anterior** to mid-tragus, **10 mm below** the line: peak of the eminence, for double puncture.
 
 **Joint injection:** about **1 to 3 cc** local anesthetic with adrenaline into the superior space with an **18 or 19 G, 1.5 inch** needle, from inferior, posterior and lateral, aiming at the middle of the posterior slope of the eminence: anesthesia, hemostasis and distension."""),
-            ("Single Puncture Technique", """(`OMS Reference` [p410-p411])
+            ("Single Puncture Technique", """(`OMS Reference` [p410-411])
 
 1. Sharp trocar in cannula, inserted at the first mark.
 2. Keep perpendicular to the skin, directed **anterosuperiorly at 10 degrees** to the horizontal, aiming at the roof of the fossa; depth about **5 to 10 mm**.
@@ -395,7 +395,7 @@ A second entry at the second mark takes the arthroscope, operating instruments o
 - Facial paralysis.
 - Instrument breakage.
 - Iatrogenic damage to the disk."""),
-            ("Arthroscopic Anatomy and Postoperative Care", """(`OMS Reference` [p411-p412])
+            ("Arthroscopic Anatomy and Postoperative Care", """(`OMS Reference` [p411-412])
 
 Place the scope at maximum permissible depth and withdraw gradually; horizontal sweeping shows the disk; an angled scope rotates through 360 degrees.
 
@@ -409,7 +409,7 @@ Place the scope at maximum permissible depth and withdraw gradually; horizontal 
 **Zones:** (1) anterior: synovium, anterior slope of eminence, anterior disk; (2) intermediate (avascular): cartilage of eminence and meniscus; (3) posterior: synovium and glenoid fossa. Examination **starts in the posterior zone** with the condyle forward: look for synovitis, adhesions, edema, perforation or prolapse of the disk.
 
 **Postoperative care:** antibiotic ointment and small adhesive dressing; analgesics, anti-inflammatory and muscle relaxants; remove dressing after **24 hours** and start physiotherapy."""),
-            ("Surgical Treatment of TMJ Dysfunction", """(`OMS Reference` [p412-p413])
+            ("Surgical Treatment of TMJ Dysfunction", """(`OMS Reference` [p412-413])
 
 - First introduced by **Humphrey (1956)**; only after all noninvasive conservative therapy fails.
 - Some operations bypass the obstacle (high condylectomy); others remove or correct it (partial or total discectomy, disk recontouring and repositioning, eminectomy). All have had considerably high success rates.

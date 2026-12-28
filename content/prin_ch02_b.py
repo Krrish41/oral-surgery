@@ -14,7 +14,7 @@ CHAPTERS_B = [
         "Tomography, CT, 3D CT and DentaScan",
         "14 min read",
         [
-            "Conventional tomography: tube and film move in opposite directions about a fixed fulcrum; the fulcrum layer is sharp (OMS Reference, p34).",
+            "Conventional tomography: tube and film move in opposite directions about a fixed fulcrum; the fulcrum layer is sharp (OMS p34).",
             "Hounsfield's first practical scanner was used clinically in 1971 (p34).",
             "CT is considered the gold standard today: no superimposition and high soft tissue discrimination (p35).",
             "Axial acquisition: 5 mm slices with 4 mm feed from mandibular angle to squamous temporal bone, gantry at zero degrees (p35).",
@@ -84,7 +84,7 @@ Two categories: **conventional** and **computed**.
 
 - Structures: hyoid, mylohyoid, mandible, medial pterygoid, masseter, lateral pterygoid, temporalis, parotid gland.
 - Regions and spaces: masseteric, medial pterygoid, superficial temporal, deep temporal, parotid space, parapharyngeal, sublingual, submandibular, adipose tissue lateral to masseter."""),
-            ("3D Imaging", """(`OMS Reference` [p35-p36])
+            ("3D Imaging", """(`OMS Reference` [p35-36])
 
 2D slices stacked **layer upon layer** form a 3D matrix; images can be rotated, split, anatomic structures separated and tissue types displayed. Data come from high resolution axial CT; reconstruction takes about 20 minutes; four contours (frontal, rear, both laterals). Rotating the data 0 to 90 degrees gives oblique views of otherwise inaccessible regions.
 
@@ -132,11 +132,11 @@ Two categories: **conventional** and **computed**.
         "Magnetic Resonance Imaging and Ultrasonography",
         "14 min read",
         [
-            "MRI uses radiofrequency radiation in controlled magnetic fields; no ionizing radiation (OMS Reference, p39).",
+            "MRI uses radiofrequency radiation in controlled magnetic fields; no ionizing radiation (OMS p39).",
             "MRI has superseded CT for TMJ and tumors of nasopharynx, parapharyngeal area, salivary glands, tongue and oropharynx (p39).",
             "TMJ disk deformities are its best application; usual plane sagittal (p39).",
             "MRI cannot image cortical bone (p39).",
-            "Ultrasonography uses the echo principle; good for fluid, solid versus cystic masses and guided aspiration (p41-p42).",
+            "Ultrasonography uses the echo principle; good for fluid, solid versus cystic masses and guided aspiration (p41-42).",
             "Ultrasound is operator dependent and bone does not transmit sound (p42).",
         ],
         "Bone and emergencies: think CT. Soft tissue and disk: think MRI. Fluid and neck swelling at the bedside: think ultrasound.",
@@ -198,12 +198,12 @@ Two categories: **conventional** and **computed**.
 | Less expensive | Expensive machine |
 | Few restrictions | Restrictions: metal implants, pacemakers, intraocular foreign bodies, ferromagnetic clips, neurostimulator units |
 | | Motion spoils the image |"""),
-            ("Ultrasonography: Principle", """(`OMS Reference` [p39, p41-p42])
+            ("Ultrasonography: Principle", """(`OMS Reference` [p39, p41-42])
 
 - A refinement of the wartime naval **sonar**. Used in CNS, cardiovascular and internal organ studies (kidney, spleen); 3D sonography and **colour Doppler** assess flow in large vessels.
 - Uses high frequencies and a large transducer. The **transducer converts electrical energy into high frequency sound**; waves reflect from tissues of different densities back to the transducer and become an image on a monitor (echo principle).
 - Sensitive for **fluid collection**."""),
-            ("Ultrasonography: Uses and Limits", """(`OMS Reference` [p41-p42])
+            ("Ultrasonography: Uses and Limits", """(`OMS Reference` [p41-42])
 
 **Advantages:** noninvasive, economical, painless, quick, no adverse reaction, mobile (bedside), easy to repeat, low storage cost.
 
@@ -216,7 +216,7 @@ Two categories: **conventional** and **computed**.
 - Differentiating solid from cystic masses
 - Guided aspiration and biopsy
 
-**Figure legends [p41-p42]:** a parotid intraglandular cyst appears as a **sharply bordered echo free area**; MRI may show a soft tissue growth that CT reports as negative (a retromolar squamous cell carcinoma, confirmed by biopsy)."""),
+**Figure legends [p41-42]:** a parotid intraglandular cyst appears as a **sharply bordered echo free area**; MRI may show a soft tissue growth that CT reports as negative (a retromolar squamous cell carcinoma, confirmed by biopsy)."""),
         ],
         [("MRI versus CT versus ultrasound", ["Feature", "MRI", "CT", "Ultrasound"],
           [["Energy", "Radiofrequency and magnet", "X-ray", "Sound"], ["Best for", "Soft tissue, disk", "Bone, trauma", "Fluid, neck masses"], ["Weakness", "Cortical bone, cost", "Dose", "Operator dependent"]])],
@@ -243,7 +243,7 @@ Two categories: **conventional** and **computed**.
         "Scintigraphy (Radionuclide Bone Scan)",
         "11 min read",
         [
-            "Common radiopharmaceuticals: 99mTc methylene diphosphonate and 67Gallium (OMS Reference, p42).",
+            "Common radiopharmaceuticals: 99mTc methylene diphosphonate and 67Gallium (OMS p42).",
             "Hot area: increased uptake and vascular activity; cold area: reduced vascularity, such as cyst or necrosis (p44).",
             "High sensitivity, low specificity; one scan covers the whole skeleton (p44).",
             "Half of the dose is deposited in bone in one hour; hydrate and image at two to four hours (p44).",
@@ -278,7 +278,7 @@ High sensitivity and **low specificity**. Detects silent lesions not seen on rad
 - Patient drinks several glasses of water and voids often: less radiation, faster soft tissue clearance, better image at **two to four hours**.
 - Uptake recorded with a gamma, **SPECT** (single photon emission computed tomography) or scintillation camera. SPECT detectors rotate 360 degrees, up to 128 images; 3D displays possible.
 - Accuracy now compared with MRI, at very low cost."""),
-            ("Indications", """(`OMS Reference` [p44-p45])
+            ("Indications", """(`OMS Reference` [p44-45])
 
 - Growth assessment of the facial skeleton (dynamic; compare paired structures)
 - Early skeletal metastases; survey for occult lesions; extent of multiple osseous lesions
@@ -334,7 +334,7 @@ High sensitivity and **low specificity**. Detects silent lesions not seen on rad
         "Sialography, Arthrography, Angiography and Electrocardiography",
         "8 min read",
         [
-            "Sialography images ducts and acini of major salivary glands, especially parotid and submandibular (OMS Reference, p45).",
+            "Sialography images ducts and acini of major salivary glands, especially parotid and submandibular (OMS p45).",
             "Arthrography outlines upper and lower TMJ compartments and the disk; contraindicated in acute infection and contrast sensitivity (p45).",
             "Angiography: contrast into the carotid or vertebral artery; used for AV malformations and embolization (p45).",
             "ECG is advised above 40 years and in known heart, renal or thyroid disorders (p45).",
@@ -411,7 +411,7 @@ ECG records changes in electrical potential with contraction of the heart. It de
         "Hematological Investigations and Coagulation Tests",
         "14 min read",
         [
-            "Hemoglobin: females 12-16 g%, males 14-18 g%; below 12 g% in adults is anemia (OMS Reference, p46).",
+            "Hemoglobin: females 12-16 g%, males 14-18 g%; below 12 g% in adults is anemia (OMS p46).",
             "WBC 5,000-10,000/mm3; children under 7 years 6,000-15,000 (p46).",
             "Differential: neutrophils 50-70%, lymphocytes 25-40%, monocytes 3-8%, eosinophils 1-8%, basophils 0-1% (p46).",
             "Platelets 150,000-400,000/mm3; ESR females 0-20, males 0-10 mm/hour (Wintrobe) (p47).",
@@ -499,7 +499,7 @@ Physiological WBC rise: pregnancy, heat and cold, muscular exercise, emotional s
         "Biochemical, Specific and Urine Investigations, Culture and Sensitivity",
         "14 min read",
         [
-            "BUN 10-20 mg/100 mL; creatinine 0.7-1.4 mg/100 mL, the more sensitive index of filtration (OMS Reference, p47).",
+            "BUN 10-20 mg/100 mL; creatinine 0.7-1.4 mg/100 mL, the more sensitive index of filtration (OMS p47).",
             "Sodium 135-145, potassium 3.2-5.5, chloride 95-105 mEq/L (p47).",
             "Calcium 8.5-10.5 and phosphorus 2.5-4.5 mg/100 mL (p48).",
             "Fasting glucose 65-110, postprandial 120-160 mg/100 mL (p48).",
@@ -551,7 +551,7 @@ Physiological WBC rise: pregnancy, heat and cold, muscular exercise, emotional s
 
 - **ELISA for HIV 1 and 2 antibodies:** screening test; **two positive tests by different methods** confirm infection.
 - **Australia antigen test:** presence or absence of hepatitis B virus; positive indicates a carrier."""),
-            ("Urine Analysis", """(`OMS Reference` [p48-p49])
+            ("Urine Analysis", """(`OMS Reference` [p48-49])
 
 Usually 100 mL of the first morning sample in a sterile container. **Normal:** straw yellow and clear (turbidity indicates cells and casts); specific gravity 1.001-1.035; pH 4.6-8.0.
 

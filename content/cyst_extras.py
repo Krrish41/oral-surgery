@@ -38,7 +38,7 @@ def _box3(y, items, w=200):
 
 
 def _svg_classification():
-    body = _title("Cysts of the jaws and soft tissues (OMS Reference p657-p658)")
+    body = _title("Cysts of the jaws and soft tissues (OMS p657-658)")
     body += _b(230, 28, 180, 26, ["Cysts"], _SLT, 10)
     body += _line(300, 54, 165, 70) + _line(340, 54, 505, 70)
     body += _b(70, 70, 190, 26, ["Intraosseous"], _AMB, 10) + _b(410, 70, 190, 26, ["Soft tissue"], _BLU, 10)
@@ -55,7 +55,7 @@ def _svg_classification():
 
 
 def _svg_enlargement():
-    body = _title("How a cyst enlarges (OMS Reference p659-p660)")
+    body = _title("How a cyst enlarges (OMS p659-660)")
     body += _p("M20,40 L320,40 L320,240 L20,240 Z", _BONE)
     body += _p("M170,62 C260,62 290,100 290,140 C290,190 240,218 170,218 C100,218 50,190 50,140 C50,100 80,62 170,62 Z", "#fde68a")
     body += _p("M170,80 C244,80 270,110 270,140 C270,180 232,200 170,200 C108,200 70,180 70,140 C70,110 96,80 170,80 Z", _FLUID, _CUT)
@@ -72,7 +72,7 @@ def _svg_enlargement():
 
 
 def _svg_primordial():
-    body = _title("Primordial cyst (OMS Reference p660-p662)")
+    body = _title("Primordial cyst (OMS p660-662)")
     body += _p("M20,70 L200,70 C220,70 236,50 240,30 L290,34 L278,150 C270,170 250,176 220,176 L20,176 Z", _BONE)
     body += _tooth(52, 40) + _tooth(84, 40)
     body += _p("M140,96 C160,82 190,104 214,90 C250,70 270,100 254,132 C236,164 150,166 136,136 C128,118 130,104 140,96 Z", _FLUID, _CUT)
@@ -94,7 +94,7 @@ def _dent(x, path, label):
 
 
 def _svg_dentigerous():
-    body = _title("Dentigerous cyst: three patterns (OMS Reference p662-p663)")
+    body = _title("Dentigerous cyst: three patterns (OMS p662-663)")
     body += _dent(20, "M78,108 C50,90 56,42 90,40 C124,42 130,90 102,108 Z", "Circumferential")
     body += _p("M80,106 L100,106", stroke=_CUT, width=3)
     body += _dent(220, "M298,82 C340,64 360,120 300,110 Z", "Lateral")
@@ -104,7 +104,7 @@ def _svg_dentigerous():
 
 
 def _svg_periodontal_group():
-    body = _title("Cysts beside vital teeth and on the ridge (OMS Reference p664-p665, p677-p678)")
+    body = _title("Cysts beside vital teeth and on the ridge (OMS p664-665, p677-678)")
     body += _p("M20,100 L300,100 L300,180 L20,180 Z", _BONE)
     for x in (50, 110, 170, 230):
         body += _tooth(x, 70)
@@ -125,7 +125,7 @@ def _svg_periodontal_group():
 
 
 def _svg_gorlin():
-    body = _title("Calcifying odontogenic cyst lining (OMS Reference p667)")
+    body = _title("Calcifying odontogenic cyst lining (OMS p667)")
     body += _p("M20,40 L360,40 L360,190 L20,190 Z", "#fde68a")
     for i in range(20):
         body += _p(f"M{26+i*16},156 L{36+i*16},156 L{36+i*16},184 L{26+i*16},184 Z", "#fecaca", _CUT, 1)
@@ -143,7 +143,7 @@ def _svg_gorlin():
 
 
 def _svg_radicular():
-    body = _title("Radicular cyst: from dead pulp to cyst (OMS Reference p667-p668)")
+    body = _title("Radicular cyst: from dead pulp to cyst (OMS p667-668)")
     for i, (r, label) in enumerate(((0, "caries, necrotic pulp"), (10, "periapical granuloma"), (26, "cyst: lining and fluid"))):
         x = 100 + i * 220
         body += _p(f"M{x-70},80 L{x+70},80 L{x+70},180 L{x-70},180 Z", _BONE)
@@ -159,7 +159,7 @@ def _svg_radicular():
 
 
 def _svg_fissural():
-    body = _title("Sites of developmental cysts, palatal view (OMS Reference p669-p672, p678)")
+    body = _title("Sites of developmental cysts, palatal view (OMS p669-672, p678)")
     body += _p("M80,230 C60,20 380,20 360,230 Z", "#fde8e8")
     for x, y in ((92, 180), (100, 142), (116, 106), (142, 78), (178, 60), (216, 60), (262, 60), (298, 78), (324, 106), (340, 142), (348, 180)):
         body += _c(x, y, 13)
@@ -176,7 +176,7 @@ def _svg_fissural():
 
 
 def _svg_pseudocysts():
-    body = _title("Solitary bone cyst versus Stafne cavity (OMS Reference p672-p674)")
+    body = _title("Solitary bone cyst versus Stafne cavity (OMS p672-674)")
     body += _p("M30,70 L540,70 C570,70 590,40 596,30 L620,36 L608,170 C600,190 560,196 520,196 L30,196 Z", _BONE)
     body += _p("M40,150 C200,144 420,146 600,110", stroke="#ca8a04", width=6)
     for x in (110, 150, 190, 230):
@@ -190,7 +190,7 @@ def _svg_pseudocysts():
 
 
 def _svg_abc():
-    body = _title("Aneurysmal bone cyst: blown out cortex (OMS Reference p674-p677)")
+    body = _title("Aneurysmal bone cyst: blown out cortex (OMS p674-677)")
     body += _p("M20,90 L140,90 C170,30 300,30 330,90 L440,90 L440,140 L330,140 C300,210 170,210 140,140 L20,140 Z", _BONE)
     for x, y, r in ((190, 82, 22), (240, 74, 26), (284, 96, 20), (178, 128, 22), (228, 130, 30), (284, 142, 22)):
         body += _c(x, y, r, "#fca5a5", _CUT)
@@ -202,7 +202,7 @@ def _svg_abc():
 
 
 def _svg_ranula():
-    body = _title("Coronal floor of mouth: ranula (OMS Reference p679)")
+    body = _title("Coronal floor of mouth: ranula (OMS p679)")
     body += _p("M60,70 Q160,30 260,70 Q250,100 160,102 Q70,100 60,70 Z", _MUC)
     body += _p("M20,60 Q10,150 50,180 L76,176 Q48,140 52,66 Z", _BONE) + _p("M300,60 Q310,150 270,180 L244,176 Q272,140 268,66 Z", _BONE)
     body += _p("M60,140 Q160,168 196,152 M220,142 L262,136", stroke=_CUT, width=4)
@@ -216,7 +216,7 @@ def _svg_ranula():
 
 
 def _svg_neck():
-    body = _title("Midline and lateral developmental cysts (OMS Reference p679-p681)")
+    body = _title("Midline and lateral developmental cysts (OMS p679-681)")
     body += _p("M100,40 C220,40 260,70 250,110 C240,120 200,118 196,140 L196,240 L80,240 C90,200 80,170 60,150 C30,120 40,40 100,40 Z", "#fde8e8")
     body += _p("M90,100 Q150,80 210,100", stroke=_INK, width=2)
     body += _p("M104,128 L214,122", stroke=_CUT, width=4) + _p("M110,142 L206,142", stroke=_CUT, width=3, dash=True)
@@ -232,7 +232,7 @@ def _svg_neck():
 
 
 def _svg_diagnosis():
-    return _flow("Work up of a jaw cyst (OMS Reference p682-p684)", [
+    return _flow("Work up of a jaw cyst (OMS p682-684)", [
         ("1 History and signs", "swelling, missing or tilted tooth, egg shell crackling, fluctuation"),
         ("2 Vitality tests", "all related teeth, before and after surgery"),
         ("3 Radiographs", "periapical, occlusal, OPG, PA mandible, Water's, CT, contrast"),
@@ -243,7 +243,7 @@ def _svg_diagnosis():
 
 
 def _svg_marsupialization():
-    body = _title("Marsupialization (Partsch I) and second stage (OMS Reference p684-p687)")
+    body = _title("Marsupialization (Partsch I) and second stage (OMS p684-687)")
     for i, label in enumerate(("cyst under pressure", "window, lining sutured to mucosa", "smaller cavity, bone fill")):
         x = 14 + i * 210
         body += _p(f"M{x},70 L{x+192},70 L{x+192},180 L{x},180 Z", _BONE)
@@ -261,7 +261,7 @@ def _svg_marsupialization():
 
 
 def _svg_enucleation():
-    body = _title("Enucleation: intraoral flap and extraoral incision (OMS Reference p687-p690)")
+    body = _title("Enucleation: intraoral flap and extraoral incision (OMS p687-690)")
     body += _p("M20,100 L300,100 L300,200 L20,200 Z", _BONE)
     for x in (60, 100, 140, 180, 220):
         body += _tooth(x, 72)
@@ -307,9 +307,9 @@ _add("initiation_enlargement_bone_resorption_regression", _svg_enlargement(),
       ("Bone resorbing prostanoids?", "PGE2 and PGI2 (OMS Reference [p660])."),
       ("How does a cyst regress?", "Removal of stimulus or marsupialization (OMS Reference [p660]).")],
      "Cyst Growth",
-     [("Osmotic", "Volume", "Protein and water", "Autolysis raises osmolarity (p659-p660)."),
+     [("Osmotic", "Volume", "Protein and water", "Autolysis raises osmolarity (p659-660)."),
       ("Mural growth", "Surface area", "Epithelial division", "Keratocysts grow multicentrically (p660)."),
-      ("Resorption", "Space", "Osteoclasts", "Prostaglandins, leukotrienes, OAF (p659-p660).")])
+      ("Resorption", "Space", "Osteoclasts", "Prostaglandins, leukotrienes, OAF (p659-660).")])
 
 _add("primordial_cyst", _svg_primordial(),
      [("Who popularized the term?", "Robinson 1945 (OMS Reference [p660])."),
@@ -338,10 +338,10 @@ _add("lateral_periodontal_botryoid_glandular_gingival_cysts", _svg_periodontal_g
       ("Glandular cyst recurrence?", "30% (OMS Reference [p665])."),
       ("Newborn palatal cysts?", "Epstein's pearls (OMS Reference [p677]).")],
      "Gingival and Periodontal Cysts",
-     [("Lateral periodontal", "0.7%", "Vital teeth", "Enucleate (p664-p665)."),
+     [("Lateral periodontal", "0.7%", "Vital teeth", "Enucleate (p664-665)."),
       ("Botryoid", "Variant", "Multicompartment", "1-2 cell lining with plaques (p665)."),
       ("Glandular", "Aggressive", "30% recurrence", "May need en bloc resection (p665)."),
-      ("Gingival", "Soft tissue", "Excision or none", "Adult excised; newborn rupture (p677-p678).")])
+      ("Gingival", "Soft tissue", "Excision or none", "Adult excised; newborn rupture (p677-678).")])
 
 _add("calcifying_odontogenic_gorlin_cyst", _svg_gorlin(),
      [("Only calcifying cyst?", "Calcifying odontogenic cyst (OMS Reference [p665])."),
@@ -371,9 +371,9 @@ _add("fissural_nasopalatine_nasolabial_cysts", _svg_fissural(),
       ("Normal fossa width?", "Under 6 mm (OMS Reference [p671])."),
       ("Soft tissue fissural cyst under ala?", "Nasolabial (OMS Reference [p678]).")],
      "Developmental Cysts",
-     [("Nasopalatine", "1% of people", "Heart-shaped", "Palatal flap enucleation (p671-p672)."),
+     [("Nasopalatine", "1% of people", "Heart-shaped", "Palatal flap enucleation (p671-672)."),
       ("Globulomaxillary", "2 and 3", "Inverted pear", "Roots diverge (p671)."),
-      ("Median palatal", "Midpalate", "Occlusal view", "Enucleation (p670-p671)."),
+      ("Median palatal", "Midpalate", "Occlusal view", "Enucleation (p670-671)."),
       ("Nasolabial", "Soft tissue", "Under ala", "Intraoral removal (p678).")])
 
 _add("solitary_bone_cyst_and_stafne_cavity", _svg_pseudocysts(),
@@ -393,7 +393,7 @@ _add("aneurysmal_bone_cyst", _svg_abc(),
      "ABC Treatment",
      [("Curettage", "First choice", "26-53% recurrence if incomplete", "Cryotherapy lowers recurrence (p676)."),
       ("Calcitonin and steroid", "Injection", "Unpredictable", "Long repeated course (p676)."),
-      ("Embolization", "Preoperative", "Glue", "Then resect and reconstruct (p676-p677).")])
+      ("Embolization", "Preoperative", "Glue", "Then resect and reconstruct (p676-677).")])
 
 _add("antral_cysts_mucocele_and_ranula", _svg_ranula(),
      [("Ranula source gland?", "Sublingual (OMS Reference [p679])."),
@@ -412,7 +412,7 @@ _add("dermoid_branchial_thyroglossal_hygroma_parasitic", _svg_neck(),
       ("Transilluminant infant swelling?", "Cystic hygroma (OMS Reference [p681])."),
       ("Lymphoid tissue in wall?", "Branchial cyst (OMS Reference [p680]).")],
      "Neck Cysts",
-     [("Dermoid", "Midline floor", "Dough-like", "Excision (p679-p680)."),
+     [("Dermoid", "Midline floor", "Dough-like", "Excision (p679-680)."),
       ("Branchial", "Lateral neck", "Fluctuant", "Complete excision (p680)."),
       ("Thyroglossal", "Midline", "Moves", "Excise tract and hyoid centre (p681)."),
       ("Hygroma", "Infant", "Transilluminates", "Early excision (p681).")])
@@ -434,9 +434,9 @@ _add("marsupialization_partsch_and_modifications", _svg_marsupialization(),
       ("Pack time?", "7 to 14 days (OMS Reference [p686])."),
       ("Main drawback?", "Pathologic tissue left (OMS Reference [p685]).")],
      "Marsupialization",
-     [("Partsch I", "Window", "Pack and plug", "Lining sutured to mucosa (p685-p686)."),
+     [("Partsch I", "Window", "Pack and plug", "Lining sutured to mucosa (p685-686)."),
       ("Partsch II", "Two stage", "Later enucleation", "All tissue examined (p686)."),
-      ("Into antrum or nose", "Primary oral closure", "Antrostomy", "Respiratory lining (p686-p687).")])
+      ("Into antrum or nose", "Primary oral closure", "Antrostomy", "Respiratory lining (p686-687).")])
 
 _add("enucleation_complications_follow_up", _svg_enucleation(),
      [("Enucleation indications?", "Primordial and recurrent cysts (OMS Reference [p687])."),
@@ -444,9 +444,9 @@ _add("enucleation_complications_follow_up", _svg_enucleation(),
       ("Peripheral bone removal?", "1 to 2 mm (OMS Reference [p689])."),
       ("IML after reconstruction?", "4 to 6 weeks (OMS Reference [p690]).")],
      "Enucleation",
-     [("With packing", "Infected", "Open healing", "Also for dehiscence (p687-p688)."),
+     [("With packing", "Infected", "Open healing", "Also for dehiscence (p687-688)."),
       ("Primary closure", "Intraoral", "Interdental sutures", "Lining removed whole (p688)."),
-      ("Extraoral", "Large", "Drain 48-72 h", "Beyond 4-5 cm (p689-p690)."),
+      ("Extraoral", "Large", "Drain 48-72 h", "Beyond 4-5 cm (p689-690)."),
       ("With reconstruction", "Border lost", "Plate or graft", "IML 4-6 weeks (p690).")])
 
 CYST_COMPARISONS.extend([
@@ -459,7 +459,7 @@ CYST_COMPARISONS.extend([
 ])
 
 CYST_CHEAT_KEY_POINTS.extend([
-    "Cysts (Ch 37): radicular 75% of jaw cysts; dentigerous 20% of epithelial cysts, follicle over 3-4 mm; primordial recurs 5-62%; pressure 70 cm water; aspirate with 18 gauge needle; marsupialize children, debilitated and near vital structures; glandular cyst recurs 30%, ABC 26-53% (OMS Reference, p657-p690).",
+    "Cysts (Ch 37): radicular 75% of jaw cysts; dentigerous 20% of epithelial cysts, follicle over 3-4 mm; primordial recurs 5-62%; pressure 70 cm water; aspirate with 18 gauge needle; marsupialize children, debilitated and near vital structures; glandular cyst recurs 30%, ABC 26-53% (OMS p657-690).",
 ])
 
 CYST_CHEAT_SECTIONS["ch37"] = {
@@ -468,7 +468,7 @@ CYST_CHEAT_SECTIONS["ch37"] = {
 |---|---|
 | Hydrostatic pressure | About **70 cm water** `[p659]` |
 | Primordial cyst | **5-10%**; lining **5-8** cells; recurrence **5-62%** `[p661]` |
-| Dentigerous cyst | Paget **1863**; **20%**; follicle over **3-4 mm** `[p662-p663]` |
+| Dentigerous cyst | Paget **1863**; **20%**; follicle over **3-4 mm** `[p662-663]` |
 | Lateral periodontal / adult gingival | **0.7%** / **0.5%** of oral cysts `[p664, p677]` |
 | Glandular odontogenic cyst | Recurrence **30%** `[p665]` |
 | Radicular cyst | **75%** of jaw cysts; 3rd-4th decade `[p667]` |
@@ -477,7 +477,7 @@ CYST_CHEAT_SECTIONS["ch37"] = {
 | Thyroglossal cyst | Remove central **1-2 cm** of hyoid `[p681]` |
 | Aspiration | **18 gauge**, 5 or 10 mL `[p684]` |
 | Aspirate protein | Dentigerous over **4**, keratocyst under **5**, periodontal **5-11** g/100 mL `[p683]` |
-| Marsupialization | Window **1 cm**; pack **7-14 days** `[p685-p686]` |
+| Marsupialization | Window **1 cm**; pack **7-14 days** `[p685-686]` |
 | Extraoral incision | **1.5-2 cm** below border; adrenaline **1:300,000** `[p688]` |
 | Primordial follow up | Up to **8 years** `[p690]` |""",
 }

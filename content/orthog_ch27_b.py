@@ -12,7 +12,7 @@ CHAPTERS = [
         "Extraoral Subcondylar (Subsigmoid) Vertical Ramus Osteotomy",
         "13 min read",
         [
-            "First proposed by Caldwell-Letterman in 1954 (OMS Reference, p461).",
+            "First proposed by Caldwell-Letterman in 1954 (OMS p461).",
             "Indications: set back more than 10 mm, asymmetric set back, reoperation (p461).",
             "Behrman's bump marks the lingula and mandibular foramen on the lateral ramus (p462).",
             "Proximal (condylar) segment overlaps the distal segment laterally (p462).",
@@ -35,7 +35,7 @@ First proposed by **Caldwell-Letterman (1954)**.
 3. Reoperation of a previously operated case.
 
 The ramus is approached through a **postramal or submandibular** incision and sectioned from the **sigmoid notch to the lower border just ahead of the angle**. The mandibular foramen stays on the **distal** fragment, avoiding nerve injury; the condyle stays with the **proximal** segment."""),
-            ("Technique", """(`OMS Reference` [p461-p462])
+            ("Technique", """(`OMS Reference` [p461-462])
 
 1. Cut through the pterygomasseteric sling; expose the angle and inferior border.
 2. Reflect subperiosteally from the lateral ramus; expose the sigmoid notch and coronoid process.
@@ -47,7 +47,7 @@ The ramus is approached through a **postramal or submandibular** incision and se
 8. Repeat on the other side; place proximal fragments **over** the distal ones; assistant applies temporary **IMF** in the planned occlusion.
 9. **Decorticate** the lateral aspect of the distal segment in the overlap and the medial aspect of the proximal one.
 10. Fix the proximal segment lateral to the distal one with intraosseous wires or plates."""),
-            ("Variations", """(`OMS Reference` [p462-p463])
+            ("Variations", """(`OMS Reference` [p462-463])
 
 - **Subsigmoid oblique subcondylar osteotomy** (Robinson and Hinds, 1955): cut from the sigmoid notch to the **posterior border**.
 - **C-shaped or arching osteotomy:** curve the cut above the level of the foramen to the **anterior border** instead of the sigmoid notch.
@@ -89,7 +89,7 @@ The ramus is approached through a **postramal or submandibular** incision and se
         "Intraoral Vertical Ramus Osteotomy (IVRO)",
         "8 min read",
         [
-            "First described by Winstanley in 1968; used for mandibular excess set back (OMS Reference, p464).",
+            "First described by Winstanley in 1968; used for mandibular excess set back (OMS p464).",
             "Faster and simpler than SSRO with less inferior alveolar nerve injury (p464).",
             "Also indicated with TMJ complaints (p464).",
             "Cut with a 120 degree bevelled reciprocating saw from sigmoid notch to angle region (p464).",
@@ -146,8 +146,8 @@ The section heading also names the **inverted L osteotomy**; the chapter gives n
         "Bilateral Sagittal Split Osteotomy (BSSO)",
         "17 min read",
         [
-            "The most popular and versatile ramus and body procedure; set back or advancement (OMS Reference, p464).",
-            "Obwegeser and Trauner; modified by Dal Pont, Hunsuck and Epker (p464-p465).",
+            "The most popular and versatile ramus and body procedure; set back or advancement (OMS p464).",
+            "Obwegeser and Trauner; modified by Dal Pont, Hunsuck and Epker (p464-465).",
             "Medial cut about 2 mm above the neurovascular bundle, just posterior to the lingula (p466).",
             "Vertical buccal cut by the second molar for set back, premolar region for major advancement (p466).",
             "Only drawback: needs high operative skill and experience (p465).",
@@ -159,7 +159,7 @@ The section heading also names the **inverted L osteotomy**; the chapter gives n
             ["Where is the medial cut?", "What did Dal Pont change?", "What did Hunsuck change?"],
         ),
         [
-            ("Features and Advantages", """(`OMS Reference` [p464-p465])
+            ("Features and Advantages", """(`OMS Reference` [p464-465])
 
 - Very popular and the **most versatile** procedure on the ramus and body; splits them **sagittally**, allowing set back or advancement.
 - First described by **Obwegeser and Trauner**, later modified by **Dal Pont, Hunsuck and Epker**.
@@ -175,7 +175,7 @@ The section heading also names the **inverted L osteotomy**; the chapter gives n
 | 1961 | Dal Pont | Lower horizontal cut changed to a **vertical buccal cut between first and second molars**: broader contact, minimal muscle displacement, better access |
 | 1968 | Hunsuck | **Shorter horizontal medial cut**, just behind the lingula instead of to the posterior border; less dissection; vertical cut as Dal Pont |
 | 1977 | Epker | **Minimal masseter stripping** and limited medial dissection: less swelling, edema, hemorrhage |"""),
-            ("Incision and Dissection", """(`OMS Reference` [p465-p466])
+            ("Incision and Dissection", """(`OMS Reference` [p465-466])
 
 1. Bite block on the opposite side for access and to project the ramus forward.
 2. Incision on the lateral side of the anterior border of the ramus over the external oblique ridge, from **midway up the ramus** (to avoid the buccal pad of fat) down into the vestibule to the **first molar**.
@@ -189,7 +189,7 @@ The section heading also names the **inverted L osteotomy**; the chapter gives n
 4. **Vertical buccal cut:** lateral to the **second molar** for set back; forward in the **premolar** region for major advancement. Lateral cortex only, but **both cortices at the inferior border**.
 5. Check all cuts with an osteotome, lever apart with **two osteotomes**, finish with a spreader.
 6. Repeat on the other side."""),
-            ("Repositioning and Fixation", """(`OMS Reference` [p466-p467])
+            ("Repositioning and Fixation", """(`OMS Reference` [p466-467])
 
 - **Advancement:** check interferences, advance the distal fragment and lock into the desired occlusion.
 - **Set back:** push the distal fragment back; the proximal fragment overlaps in the molar region; cut off the excess with another vertical cut distal to the first, **on the proximal fragment only**.

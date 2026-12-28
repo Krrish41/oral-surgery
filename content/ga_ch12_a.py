@@ -12,7 +12,7 @@ CHAPTERS_A = [
         "Preanesthetic Preparation, Counselling, Skin Test and Consent",
         "11 min read",
         [
-            "Basic plan: counselling, premedication, preoperative instructions on fasting and current drugs (OMS Reference, p226).",
+            "Basic plan: counselling, premedication, preoperative instructions on fasting and current drugs (OMS p226).",
             "Good psychological preparation is often as effective as pharmacological preparation (p226).",
             "Box 12.1: local anesthetic toxicity begins with tingling and numbness around the lips and may reach seizures (p226).",
             "Skin test: 1 mm intradermal bleb of 1:100, then 1:10, then 1 mL undiluted subcutaneously (p226).",
@@ -50,7 +50,7 @@ Consider the requirements of surgery, the technique (local or general) and the u
 - Dysarthria
 - Confusion
 - Seizures"""),
-            ("Hypersensitivity and Skin Test", """(`OMS Reference` [p226-p227])
+            ("Hypersensitivity and Skin Test", """(`OMS Reference` [p226-227])
 
 Reactions may be **allergy, anaphylaxis, toxicity or idiosyncrasy**. Allergy and idiosyncrasy are extremely rare with amides (lignocaine, bupivacaine); additives and preservatives can cause allergy, disastrous in the dental chair. All patients for LA should ideally have a skin test, at a preoperative visit or on the day, with at least **2 to 3 hours** before the procedure.
 
@@ -99,7 +99,7 @@ Reactions may be **allergy, anaphylaxis, toxicity or idiosyncrasy**. Allergy and
         "Premedication: Definition, 10 A's and Selection",
         "9 min read",
         [
-            "Premedication is preliminary medication given from a couple of hours to a couple of minutes before surgery (OMS Reference, p227).",
+            "Premedication is preliminary medication given from a couple of hours to a couple of minutes before surgery (OMS p227).",
             "Table 12.1 lists the objectives as 10 A's (p227).",
             "Selection and dose depend on age, weight, physical status, anesthesia, anxiety and medical conditions (p227).",
             "Timing depends on onset, peak, duration and route (p227).",
@@ -166,9 +166,9 @@ Reactions may be **allergy, anaphylaxis, toxicity or idiosyncrasy**. Allergy and
         "Routes of Premedication",
         "8 min read",
         [
-            "Enteral: oral, sublingual, rectal; parenteral: intranasal, IM, IV (OMS Reference, p227, Table 12.2).",
+            "Enteral: oral, sublingual, rectal; parenteral: intranasal, IM, IV (OMS p227, Table 12.2).",
             "Oral is the commonest, easiest, safest and cheapest but cannot be titrated (p227).",
-            "Sublingual and intranasal avoid first pass metabolism and need concentrated solutions (p227-p228).",
+            "Sublingual and intranasal avoid first pass metabolism and need concentrated solutions (p227-228).",
             "Rectal is very useful in young children who spit out oral drugs (p228).",
             "IM is rapid and reliable but painful and needs trained staff (p228).",
         ],
@@ -198,7 +198,7 @@ Commonest route, popular in children: tablets, capsules, syrups, linctuses, gels
 | | Cannot titrate drug level |
 | | Cannot alter sedation on demand |
 | | May be prolonged |"""),
-            ("Sublingual, Rectal and Intranasal", """(`OMS Reference` [p227-p228])
+            ("Sublingual, Rectal and Intranasal", """(`OMS Reference` [p227-228])
 
 | Route | Points | Drugs named |
 |---|---|---|
@@ -238,9 +238,9 @@ Commonest route, popular in children: tablets, capsules, syrups, linctuses, gels
         "Premedicant Groups, Benzodiazepines, Flumazenil and Barbiturates",
         "13 min read",
         [
-            "Benzodiazepines are anxiolytic, sedative and amnestic but not analgesic (OMS Reference, p228).",
+            "Benzodiazepines are anxiolytic, sedative and amnestic but not analgesic (OMS p228).",
             "Midazolam is water soluble, 3 to 5 times as potent as diazepam and causes no phlebitis (p228).",
-            "Diazepam is the gold standard; organic solvent makes injection painful (p228-p229).",
+            "Diazepam is the gold standard; organic solvent makes injection painful (p228-229).",
             "Flumazenil 0.1 to 0.5 mg reverses benzodiazepines and is short acting (p229).",
             "Barbiturates give no analgesia, may be antianalgesic and are avoided in porphyria (p229).",
         ],
@@ -282,7 +282,7 @@ Sedative, anxiolytic, excellent amnestic; **water soluble**, rapidly metabolized
 | Intranasal | 0.3 to 0.4 mg/kg |
 | Oral or sublingual (printed "Oral: Sublingual") | 0.5 to 0.7 mg/kg |
 | Rectal | 0.5 to 0.75 mg/kg |"""),
-            ("Diazepam", """(`OMS Reference` [p228-p229])
+            ("Diazepam", """(`OMS Reference` [p228-229])
 
 - The **"gold standard"** for comparison; anxiolytic, amnestic, sedative.
 - 90% of an oral dose absorbed in 30 to 60 minutes in adults, 15 to 30 minutes in children.

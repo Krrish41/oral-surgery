@@ -12,11 +12,11 @@ CHAPTERS_A = [
         "Phases of General Anesthesia, Classification of Agents and the Ideal Agent",
         "11 min read",
         [
-            "Three phases: induction, maintenance, recovery (OMS Reference, p250).",
+            "Three phases: induction, maintenance, recovery (OMS p250).",
             "Induction is usually intravenous or inhalational; IV for older children and adults, inhalation for small children (p250).",
             "Flowchart 14.1 divides agents into inhalational (gas, volatile liquids) and intravenous (p250).",
             "IV gives faster onset and avoids the excitatory phase (p251).",
-            "An ideal agent serves patient, surgeon and anesthetist (p250-p251).",
+            "An ideal agent serves patient, surgeon and anesthetist (p250-251).",
         ],
         "Most dental cases are day care, so short acting drugs are preferred.",
         (
@@ -63,7 +63,7 @@ CHAPTERS_A = [
 | Faster onset | Where IV access is difficult |
 | Avoids the excitatory phase of anesthesia | Anticipated difficult intubation |
 | | Patient preference (children) |"""),
-            ("Ideal Anesthetic Agent", """(`OMS Reference` [p250-p251])
+            ("Ideal Anesthetic Agent", """(`OMS Reference` [p250-251])
 
 **For the patient:** pleasant, nonirritating, no nausea or vomiting; fast induction and recovery without after effects.
 
@@ -102,7 +102,7 @@ CHAPTERS_A = [
         "Inhalational Anesthesia, MAC and Comparison of Volatile Agents",
         "13 min read",
         [
-            "Inhalational induction depends on inspired concentration, alveolar ventilation, blood gas partition coefficient and cardiac output (OMS Reference, p251).",
+            "Inhalational induction depends on inspired concentration, alveolar ventilation, blood gas partition coefficient and cardiac output (OMS p251).",
             "Low blood solubility gives faster onset (p251).",
             "MAC: alveolar concentration that abolishes reflex response to skin incision in 50% of patients (p251).",
             "Table 14.1: MAC nitrous oxide 1.04, halothane 0.75, isoflurane 1.17, sevoflurane 1.8 (p252).",
@@ -202,7 +202,7 @@ Key: up or down 1 = increase or decrease; 2 = moderate; 3 = significant; NC = no
         "Guedel's Stages and Planes of Anesthesia",
         "13 min read",
         [
-            "Stages: I analgesia, II excitement, III surgical anesthesia in four planes, IV death (OMS Reference, p253).",
+            "Stages: I analgesia, II excitement, III surgical anesthesia in four planes, IV death (OMS p253).",
             "Described with ether anesthesia (p253).",
             "Stage II: dilated pupils, divergent eyes, irregular breathing, aspiration risk (p253).",
             "Plane 3 is ideal for intubation and needs positive pressure respiration (p253).",
@@ -284,7 +284,7 @@ Key: up or down with 1, 2 or 3 for degree.
         "Ether (Diethyl Ether)",
         "7 min read",
         [
-            "Prepared in 1540 by Valerius Cordus as sweet oil of vitriol (OMS Reference, p253).",
+            "Prepared in 1540 by Valerius Cordus as sweet oil of vitriol (OMS p253).",
             "Boiling point 35 deg C, blood gas coefficient 15, MAC 3.04 (p253).",
             "Inflammable in air, explosive with oxygen: no cautery (p253).",
             "Stimulates sympathetic system and salivation; atropine is essential (p253).",

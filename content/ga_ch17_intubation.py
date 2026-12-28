@@ -12,7 +12,7 @@ CHAPTERS = [
         "Tracheal Intubation: Definition, Purpose and Indications",
         "10 min read",
         [
-            "Tracheal intubation is placement of a specially fabricated tube into the trachea (OMS Reference, p273).",
+            "Tracheal intubation is placement of a specially fabricated tube into the trachea (OMS p273).",
             "It gives the most reliable oxygenation and ventilation and the greatest protection against regurgitation and aspiration (p273).",
             "Indications: multiple extractions or minor procedures, mentally challenged or very uncooperative, all extensive maxillofacial surgery, children (p273).",
             "Reasons it is mandatory: shared airway, blood and foreign bodies, gastric aspiration, long surgery (p273).",
@@ -79,8 +79,8 @@ CHAPTERS = [
         "Airway Assessment and Armamentarium for Intubation",
         "10 min read",
         [
-            "Assess cardiac and respiratory status, past difficult intubation and aspiration risk (OMS Reference, p273).",
-            "Laryngoscope blades for a right-handed person are straight or curved, in four sizes (p273-p274).",
+            "Assess cardiac and respiratory status, past difficult intubation and aspiration risk (OMS p273).",
+            "Laryngoscope blades for a right-handed person are straight or curved, in four sizes (p273-274).",
             "Endotracheal tubes are numbered 0 to 11, neonate to adult; plain or cuffed (p274).",
             "Working suction is a must before laryngoscopy (p274).",
             "Check machine and circuits for leaks; give 100% oxygen by tight mask and reservoir bag first (p274).",
@@ -97,7 +97,7 @@ CHAPTERS = [
 - Apart from the airway, assess the patient's **cardiac and respiratory status**.
 - Ask about **prior difficulty in intubation**.
 - Assess the **potential for aspiration** of gastric contents into the lung."""),
-            ("Laryngoscope and Tubes", """(`OMS Reference` [p273-p274])
+            ("Laryngoscope and Tubes", """(`OMS Reference` [p273-274])
 
 **Laryngoscope:** needed to visualise the vocal cords. Blades in common use for the right-handed person are **straight** or **curved**, in **four sizes**, chosen by size and age (Figs 13.3 and 13.4, Chapter 13).
 
@@ -137,7 +137,7 @@ CHAPTERS = [
         "Induction, Position and Orotracheal or Nasotracheal Intubation",
         "14 min read",
         [
-            "Two routes of access: after induction of GA (oral or nasal) or awake (blind oral, blind nasal, retrograde, fiberoptic) (OMS Reference, p274).",
+            "Two routes of access: after induction of GA (oral or nasal) or awake (blind oral, blind nasal, retrograde, fiberoptic) (OMS p274).",
             "Preoxygenate about 3 minutes; sedative hypnotic, opioid, induction agent, then muscle relaxant (p274).",
             "Position: cervical spine flexion 35 degrees, atlanto-occipital extension 15 degrees (p274).",
             "Depth at incisors: about 23 cm in males, 21 cm in females, tip 4 cm above carina; whole attempt within 30 seconds (p275).",
@@ -209,7 +209,7 @@ CHAPTERS = [
         "Submental Oroendotracheal Intubation",
         "12 min read",
         [
-            "A tube is passed through a surgically created opening in the submental region (OMS Reference, p275).",
+            "A tube is passed through a surgically created opening in the submental region (OMS p275).",
             "Used in craniomaxillofacial trauma: frees the occlusion and nasal pyramid for simultaneous fracture treatment (p275).",
             "1.5 to 2 cm incision parallel and medial to the inferior border, lateral to anterior digastric; right side preferred (p276).",
             "Pilot balloon is pulled through first, then the tube (p276).",
@@ -245,7 +245,7 @@ CHAPTERS = [
 9. Intraorally the tube lies in the **sublingual sulcus**, between tongue and mandible, away from the field; allows intraoperative maxillomandibular fixation.
 
 Usually takes **5 to 10 minutes** with minimal blood loss. No additional problems are usual in passing the tube through the floor of the mouth."""),
-            ("Closure and Complications", """(`OMS Reference` [p276-p277])
+            ("Closure and Complications", """(`OMS Reference` [p276-277])
 
 **At the end:** convert back to orotracheal intubation, or pull the reinforced tube out through the tunnel. Close the submental skin not too tightly with interrupted sutures. The intraoral wound heals secondarily, but closing it with **3-0 or 4-0 interrupted coated vicryl** is advisable.
 
@@ -275,7 +275,7 @@ Usually takes **5 to 10 minutes** with minimal blood loss. No additional problem
         "Retromolar Intubation",
         "6 min read",
         [
-            "Avoids the invasiveness and complications of submental intubation in selected cases (OMS Reference, p277).",
+            "Avoids the invasiveness and complications of submental intubation in selected cases (OMS p277).",
             "For when nasotracheal intubation is contraindicated and teeth must be occluded for temporary intermaxillary fixation (p277).",
             "Flexometallic tube lies behind the last erupted teeth (p277).",
             "Fixed to first or second molar in figure of eight fashion (p277).",
@@ -327,7 +327,7 @@ Usually takes **5 to 10 minutes** with minimal blood loss. No additional problem
         "Awake Intubation, Sedation and Airway Preparation",
         "10 min read",
         [
-            "Indicated when mouth opening is restricted or the larynx cannot be visualised (OMS Reference, p277).",
+            "Indicated when mouth opening is restricted or the larynx cannot be visualised (OMS p277).",
             "Examples: TMJ ankylosis, large oral cysts or tumors, marked mandibular hypoplasia, post burn or trauma deformity (p277).",
             "Sedation: benzodiazepines, fentanyl or propofol infusion, never deep; keep spontaneous breathing (p277).",
             "Antisialagogue: atropine or glycopyrrolate (p277).",
@@ -355,7 +355,7 @@ Explain the process and its necessity beforehand to gain maximum cooperation."""
 - **Benzodiazepines** (diazepam, midazolam), short acting narcotic **fentanyl**, or **propofol infusion**.
 - **Avoid deep sedation:** cooperation is mandatory.
 - With anticipated airway difficulty, keep **spontaneous breathing** until the airway is secured and the tube position confirmed."""),
-            ("Airway Preparation", """(`OMS Reference` [p277-p278])
+            ("Airway Preparation", """(`OMS Reference` [p277-278])
 
 Optimum preparation is the key to success; control of secretions is of utmost importance (clear field and patient cooperation). The same preparation applies to **all** types of awake intubation.
 
@@ -394,7 +394,7 @@ Optimum preparation is the key to success; control of secretions is of utmost im
         "Blind Nasal, Retrograde and Fiberoptic Intubation",
         "14 min read",
         [
-            "Blind nasal intubation is guided by breath sounds, ideally with spontaneous breathing (OMS Reference, p278).",
+            "Blind nasal intubation is guided by breath sounds, ideally with spontaneous breathing (OMS p278).",
             "Its problems: nasal bleeding and a false passage in the posterior pharyngeal wall (p278).",
             "Retrograde (rail-road) intubation needs access to the cricothyroid membrane (p278).",
             "Fiberoptic intubation is the new gold standard awake technique; only one with the tube inserted under vision (p278).",
@@ -419,7 +419,7 @@ Optimum preparation is the key to success; control of secretions is of utmost im
             ("Retrograde Method (Rail-road)", """(`OMS Reference` [p278])
 
 Where the **cricothyroid membrane** is accessible, the retrograde method in the conscious or sedated patient, using **catheters or wires**, may give a simple solution whenever intubation is difficult (Figs 17.5, 17.6)."""),
-            ("Retrograde Nasal Intubation: Steps in Figures", """(`OMS Reference` [p279-p280], Figs 17.6A-R)
+            ("Retrograde Nasal Intubation: Steps in Figures", """(OMS p279-280, Figs 17.6A-R)
 
 1. Inspect patency of the nostril (A).
 2. Pack the nostril with roller gauze soaked in **LA with adrenaline** (B).
@@ -476,7 +476,7 @@ Where the **cricothyroid membrane** is accessible, the retrograde method in the 
         "Trauma and Graded Complications of Laryngoscopy and Intubation",
         "12 min read",
         [
-            "Direct trauma: lips, tongue, teeth, pharynx, submucosal bleeding and vocal cords; turbinates and epistaxis with nasal tubes (OMS Reference, p280).",
+            "Direct trauma: lips, tongue, teeth, pharynx, submucosal bleeding and vocal cords; turbinates and epistaxis with nasal tubes (OMS p280).",
             "Dental complications are quoted as 1 in 1000 (p281).",
             "Unrecognised esophageal intubation causes death from cerebral and cardiac anoxia (p281).",
             "Table 17.1 grades complications from minor to life threatening and permanent (p281).",
@@ -489,7 +489,7 @@ Where the **cricothyroid membrane** is accessible, the retrograde method in the 
             ["Incidence of dental complications?", "Cause of death in esophageal intubation?", "Source of severe nasal bleeding?"],
         ),
         [
-            ("Direct Trauma", """(`OMS Reference` [p280-p281])
+            ("Direct Trauma", """(`OMS Reference` [p280-281])
 
 - Bruised or lacerated **lips and tongue**; **chipped teeth**, inadvertent **extraction** or **luxation**; lacerations of the pharynx; submucosal hemorrhage; tears of the **vocal cords**.
 - **Nasal intubation:** trauma to the turbinates then **epistaxis**; careful suction and packing of the nostrils if needed.
@@ -498,7 +498,7 @@ Where the **cricothyroid membrane** is accessible, the retrograde method in the 
 - Nasal route hemorrhage: extensive bleeding **needing transfusion** may follow damage to the **middle turbinate**; gentle, patient manipulation prevents it.
 - **Eye:** cornea rubbed by the operator's hand or laryngoscope handle (ointment and cover with tape).
 - **Pyriform fossa** mucosal tear: surgical emphysema of neck and mediastinum, and **tension pneumothorax** when ventilated by mask."""),
-            ("Table 17.1: Laryngoscopy and Intubation", """(`OMS Reference` [p281], Table 17.1)
+            ("Table 17.1: Laryngoscopy and Intubation", """(OMS p281, Table 17.1)
 
 | Grade as headed in the table | Complications |
 |---|---|
@@ -544,7 +544,7 @@ Where the **cricothyroid membrane** is accessible, the retrograde method in the 
         "Complications by Phase: Tube Position, Extubation and Recovery",
         "12 min read",
         [
-            "Malposition: esophageal, endobronchial, cuff displaced or in larynx, unintended extubation (OMS Reference, p278).",
+            "Malposition: esophageal, endobronchial, cuff displaced or in larynx, unintended extubation (OMS p278).",
             "During intubation: obstruction by biting, kinking or blockage; tracheal or bronchial rupture; tube fire in laser surgery (p282).",
             "Early recovery (0 to 24 hours): laryngospasm, negative pressure edema, sore throat, edema, hoarseness, cord paralysis (p279).",
             "Intermediate (24 to 72 hours): infection (p279).",
@@ -570,7 +570,7 @@ Where the **cricothyroid membrane** is accessible, the retrograde method in the 
 - **Obstruction of the tube:** biting in light planes or just before extubation; **kinking** (very common with recycled tubes); lumen blocked by blood clot, tissue, dried secretions, dried lubricant, foreign bodies.
 - **Rupture of trachea or bronchus:** sharply bevelled tubes or sharp stylets, cuff overinflation, excessive force, repeated attempts.
 - **Ignition of the tube** in laser surgery."""),
-            ("At Extubation and During Recovery", """(`OMS Reference` [p279-p280])
+            ("At Extubation and During Recovery", """(`OMS Reference` [p279-280])
 
 | Phase | Complications |
 |---|---|
@@ -578,7 +578,7 @@ Where the **cricothyroid membrane** is accessible, the retrograde method in the 
 | Early, 0 to 24 h | Laryngospasm; negative pressure pulmonary edema; sore throat; nerve damage; glottic, supraglottic, subglottic or tracheal edema or stenosis; retroarytenoid edema; hoarseness and voice change (cord granuloma or paralysis); vocal cord paralysis |
 | Intermediate, 24 to 72 h | Infection |
 | Late, 72 h and beyond | Laryngeal ulcer, granuloma, polyp; synechia of vocal cords, laryngotracheal membranes and webs; laryngeal fibrosis; tracheal stenosis; stricture of nostrils; mouth and pharyngeal damage; associated non-airway damage |"""),
-            ("Following Intubation", """(`OMS Reference` [p281-p282])
+            ("Following Intubation", """(`OMS Reference` [p281-282])
 
 - **Nasal intubation** trauma to the nasopharynx may lead to **retropharyngeal abscess** or **mediastinitis**.
 

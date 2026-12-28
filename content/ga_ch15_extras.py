@@ -8,7 +8,7 @@ from content.ga_extras import (
 
 
 def _svg_levels():
-    body = _title("Levels of sedation (OMS Reference p261)")
+    body = _title("Levels of sedation (OMS p261)")
     for i, (name, resp, air, pal) in enumerate((("Minimal", "responds normally", "airway own", _GRN),
                                                  ("Moderate", "purposeful to voice", "airway own", _BLU),
                                                  ("Deep", "repeated or pain", "may need help", _AMB),
@@ -21,7 +21,7 @@ def _svg_levels():
 
 
 def _svg_iv():
-    body = _title("Titrating midazolam to the endpoint (OMS Reference p262)")
+    body = _title("Titrating midazolam to the endpoint (OMS p262)")
     body += _line(50, 200, 610, 200) + _line(50, 200, 50, 40)
     body += '<path d="M50 200 H130 V170 H210 V140 H290 V110 H370 V90 H600" fill="none" stroke="#1e3a8a" stroke-width="3"/>'
     body += _line(50, 90, 600, 90, arrow=False, color="#b91c1c", dash=True)
@@ -32,7 +32,7 @@ def _svg_iv():
 
 
 def _svg_mask():
-    body = _title("Inhalational sedation set-up (OMS Reference p264-p265)")
+    body = _title("Inhalational sedation set-up (OMS p264-265)")
     body += _b(20, 50, 110, 44, ["Oxygen", "5 L per min"], _GRN, 10) + _b(20, 110, 110, 44, ["Nitrous oxide", "10% upward"], _BLU, 10)
     body += _b(190, 72, 140, 60, ["Fail safe mixer", "never 100% N2O"], _SLT, 10)
     body += _line(130, 72, 190, 92) + _line(130, 132, 190, 112)
@@ -47,7 +47,7 @@ def _svg_mask():
 
 
 def _svg_score():
-    body = _title("Discharge scores (OMS Reference p266, Tables 15.1 and 15.2)")
+    body = _title("Discharge scores (OMS p266, Tables 15.1 and 15.2)")
     for x, head, items, pal in ((30, "Modified Aldrete", ["Activity", "Respiration", "Circulation", "Consciousness", "O2 saturation"], _BLU),
                                 (340, "PADSS", ["Vital signs", "Ambulation", "Nausea, vomiting", "Pain", "Surgical bleeding"], _GRN)):
         body += _b(x, 34, 270, 30, [head], pal, 11)
@@ -76,7 +76,7 @@ _add("ga_ch15_iv_sedation", _svg_iv(), [
     ("Diazepam", "Older", "Active metabolites", "Painful injection (p262)."),
     ("Methohexitone", "Older", "Ultralight anesthesia", "Cardiorespiratory risk (p262)."),
 ])
-_add("ga_ch15_propofol_ketamine", _flow("Propofol and ketamine (OMS Reference p262-p263)", [
+_add("ga_ch15_propofol_ketamine", _flow("Propofol and ketamine (OMS p262-263)", [
     ("Propofol", "infusion, rapid clear recovery, antiemetic"), ("Ketamine", "analgesia, airway open, delayed recovery"),
     ("Ketamine risks", "BP, heart rate, ICP, eye pressure"), ("Cover", "midazolam blunts pressor and dreams"),
     ("Low dose", "0.1-0.5 mg/kg IV"), ("Together", "stable, less respiratory depression"),
@@ -86,10 +86,10 @@ _add("ga_ch15_propofol_ketamine", _flow("Propofol and ketamine (OMS Reference p2
     ("Ketamine avoided in", "Hypertension and ischemic heart disease"),
 ], "Sedatives", [
     ("Propofol", "Hypnotic", "Titratable", "p262."),
-    ("Ketamine", "Dissociative", "Analgesic", "p262-p263."),
+    ("Ketamine", "Dissociative", "Analgesic", "p262-263."),
     ("Mixture", "Balanced", "Stable", "p263."),
 ])
-_add("ga_ch15_drug_combinations", _flow("Sedative combinations (OMS Reference p263)", [
+_add("ga_ch15_drug_combinations", _flow("Sedative combinations (OMS p263)", [
     ("Fentanyl plus hypnotic", "1-2 micrograms per kg; 30-45 min"), ("Neurolept analgesia", "droperidol plus fentanyl; too long"),
     ("Pethidine plus promethazine", "abandoned; 60-90 min"),
 ]), [
@@ -110,7 +110,7 @@ _add("ga_ch15_inhalation_sedation", _svg_mask(), [
     ("Contraindication", "Airway", "Blocked nose, COPD", "p264."),
     ("Staff safety", "Scavenge", "Leak test", "p264."),
 ])
-_add("ga_ch15_n2o_technique", _flow("Nitrous oxide titration (OMS Reference p264-p265)", [
+_add("ga_ch15_n2o_technique", _flow("Nitrous oxide titration (OMS p264-265)", [
     ("1 Prepare", "fasting, void, remove lenses"), ("2 Oxygen", "5 L per min nasal mask"), ("3 Nitrous", "10%, raise slowly"),
     ("4 Signs", "tingling, tinnitus: reduce slightly"), ("5 Treat", "local anesthetic; 35-40% or less"), ("6 End", "100% O2 3-5 min; escort"),
 ]), [
@@ -122,7 +122,7 @@ _add("ga_ch15_n2o_technique", _flow("Nitrous oxide titration (OMS Reference p264
     ("Titrate", "Nitrous", "Sensory signs", "p265."),
     ("Finish", "Oxygen", "Prevent hypoxia", "p265."),
 ])
-_add("ga_ch15_special_situations", _flow("Sedation in special situations (OMS Reference p265)", [
+_add("ga_ch15_special_situations", _flow("Sedation in special situations (OMS p265)", [
     ("Heart", "nitrous oxide sedation; slow IV"), ("Asthma", "sevoflurane, propofol, ketamine"),
     ("Epilepsy", "midazolam; nitrous safe without hypoxia"), ("Liver", "nitrous safe; no halothane"),
 ], cols=4), [
@@ -141,12 +141,12 @@ _add("ga_ch15_oversedation_discharge", _svg_score(), [
 ], "Scores", [
     ("Aldrete", "Recovery", "Five items", "p266."),
     ("PADSS", "Home readiness", "Five items", "p266."),
-    ("Oversedation", "Warning", "Slurred, giddy, obstructed", "p265-p266."),
+    ("Oversedation", "Warning", "Slurred, giddy, obstructed", "p265-266."),
 ])
 
 GA_COMPARISONS.append({"id": "comp_ga_sedation_route", "title": "Inhalational versus Intravenous Sedation",
                        "table": [["Venipuncture", "Not needed", "Needed"], ["Titration", "Breath to breath", "Increments"], ["Recovery", "Fast", "May be delayed"]]})
-GA_CHEAT_KEY_POINTS.append("Sedation: midazolam 0.03-0.05 mg/kg to slurred speech; N2O 35-40% or less; Aldrete and PADSS 9 or more to discharge (p262-p266).")
+GA_CHEAT_KEY_POINTS.append("Sedation: midazolam 0.03-0.05 mg/kg to slurred speech; N2O 35-40% or less; Aldrete and PADSS 9 or more to discharge (p262-266).")
 GA_CHEAT_SECTIONS["ch15"] = {"title": "Ch 15: Levels of Sedation", "content": """| Level | Response | Airway |
 |---|---|---|
 | Minimal | Normal | Unaffected |

@@ -15,9 +15,9 @@ CHAPTERS_B = [
         "Neurological Disorders, Blood Disorders and the Hemophiliac",
         "14 min read",
         [
-            "Neurological aim: adequate cerebral perfusion and seizure control (OMS Reference, p68).",
+            "Neurological aim: adequate cerebral perfusion and seizure control (OMS p68).",
             "Anticonvulsant is continued till the morning of surgery, with sips of water (p68).",
-            "Factor VIII is raised to at least 50-70% before surgery in a hemophiliac (p69-p70).",
+            "Factor VIII is raised to at least 50-70% before surgery in a hemophiliac (p69-70).",
             "Hemophilia A is factor VIII, B is factor IX deficiency; sex linked recessive (p69).",
             "Avoid block anesthesia in hemophilia; use infiltration (p70).",
             "Operate a leukemic patient in remission (p69).",
@@ -41,7 +41,7 @@ CHAPTERS_B = [
 **Investigations:** skull radiographs PA and lateral, CT or MRI brain, EEG, liver function tests.
 
 **Care:** control seizures before; anticonvulsant till the morning, with sips of water; IV anticonvulsant during surgery; return to normal dose early; avoid hypotension and hypoxia."""),
-            ("Hemopoietic Disorders and Flowchart 3.1", """(`OMS Reference` [p68-p69])
+            ("Hemopoietic Disorders and Flowchart 3.1", """(`OMS Reference` [p68-69])
 
 Groups: **anemias** (iron deficiency, thalassemia, sickle cell), **leukocyte disorders** (leukocytosis, agranulocytosis), **coagulation factor abnormalities** (hemophilia).
 
@@ -79,7 +79,7 @@ Groups: **anemias** (iron deficiency, thalassemia, sickle cell), **leukocyte dis
 - Avoid drugs that worsen the condition, especially in agranulocytosis
 
 Donor blood is compulsorily tested for HIV, hepatitis B and hepatitis C; transfusion is still decided judiciously."""),
-            ("Management of a Hemophiliac", """(`OMS Reference` [p69-p70])
+            ("Management of a Hemophiliac", """(`OMS Reference` [p69-70])
 
 - **Hemophilia A:** factor VIII. **Hemophilia B:** factor IX. Sex linked recessive; about 50% of female offspring carriers, 50% of males affected; easy bruising and prolonged bleeding.
 - Normal antihemophilic globulin **50-100%**. As printed: "for good hemostasis, the factor level must be 20% above normal, though a normal level is also acceptable."
@@ -117,7 +117,7 @@ Donor blood is compulsorily tested for HIV, hepatitis B and hepatitis C; transfu
         "Immunocompromised and Autoimmune Patients; Oral Lesions of HIV",
         "12 min read",
         [
-            "Immunocompromised patients need broad spectrum antibiotic cover (OMS Reference, p70).",
+            "Immunocompromised patients need broad spectrum antibiotic cover (OMS p70).",
             "Autoimmune patients: operate in remission, protect against adrenal insufficiency (p70).",
             "Scleroderma restricts mouth opening and chest expansion (p70).",
             "EEC workshop (Amsterdam, August 1990) grouped oral HIV lesions into three by strength of association (p71).",
@@ -150,7 +150,7 @@ Highly susceptible to infection: broad spectrum antibiotics.
 - Long term corticosteroids: prevent adrenal insufficiency.
 - Stiff chest and neck joints make intubation and ventilation difficult. **Scleroderma:** restricted oral opening and chest wall expansion.
 - Collagen disorders: delayed healing."""),
-            ("HIV: Context", """(`OMS Reference` [p70-p71])
+            ("HIV: Context", """(`OMS Reference` [p70-71])
 
 - The book states India has the 3rd highest number of HIV infected people (UN report).
 - Two tasks: prevent further transmission; protect health care providers, dental staff in particular.
@@ -209,7 +209,7 @@ Highly susceptible to infection: broad spectrum antibiotics.
         "HIV Testing, Counseling and Postexposure Prophylaxis",
         "14 min read",
         [
-            "ELISA sensitivity almost 100%, specificity 99% or more; rapid tests take 10-20 minutes (OMS Reference, p71).",
+            "ELISA sensitivity almost 100%, specificity 99% or more; rapid tests take 10-20 minutes (OMS p71).",
             "A positive diagnosis needs a preliminary enzyme immunoassay and a confirmatory Western blot (p72).",
             "HIV is killed at 56 degrees C for 30 minutes and by 0.5-1% sodium hypochlorite (p72).",
             "Start PEP within 2 hours; not recommended after 72 hours (p73).",
@@ -223,7 +223,7 @@ Highly susceptible to infection: broad spectrum antibiotics.
             ["Latest time to start PEP?", "Risk after a needle stick?"],
         ),
         [
-            ("Antibody Assays", """(`OMS Reference` [p71-p72])
+            ("Antibody Assays", """(`OMS Reference` [p71-72])
 
 Early diagnosis controls spread and is the first step into medical care.
 
@@ -257,7 +257,7 @@ HIV is very fragile.
 
 - Heat: **56 degrees C for 30 minutes**, or boiling for a few seconds
 - Sodium hypochlorite 0.5-1%, ethanol 70%, glutaraldehyde 2%, acetone, ether, beta propiolactone 1:400, sodium hydroxide 40 mmol/L"""),
-            ("Immediate Steps and Reporting", """(`OMS Reference` [p72-p73])
+            ("Immediate Steps and Reporting", """(`OMS Reference` [p72-73])
 
 Risk depends on the amount of blood, the source viral load and whether PEP was taken in time.
 
@@ -317,7 +317,7 @@ Report to the authority and treat as emergency. **Start PEP within 2 hours**; in
         "Treating the HIV Positive Patient: Dental Protocol and Operating Theatre Precautions",
         "14 min read",
         [
-            "CD4 count predicts dental complications better than clinical stage (OMS Reference, p73).",
+            "CD4 count predicts dental complications better than clinical stage (OMS p73).",
             "CD4 above 500 and asymptomatic: any treatment including implants; symptomatic below 200: emergency surgery only, with prophylaxis (p73).",
             "Post the patient at the end of the operating list (p74).",
             "Spillage: cover with 1% sodium hypochlorite for 30 minutes (p75).",
@@ -338,7 +338,7 @@ Two main considerations: **CD4 T lymphocyte count or percentage** and **viral lo
 |---|---|
 | Asymptomatic, CD4 above 500 cells/mm3 | Any dental treatment, including oral or implant surgery |
 | Symptomatic, CD4 below 200 cells/mm3 | Only emergency surgery, after antibiotic prophylaxis and assessment of hemostasis, opportunistic infections and drugs; physician consultation mandatory |"""),
-            ("Care in AIDS", """(`OMS Reference` [p73-p74])
+            ("Care in AIDS", """(`OMS Reference` [p73-74])
 
 Patients with AIDS (below 200 or 14% CD4, clinical categories C1 to C3):
 
@@ -360,7 +360,7 @@ Patients with AIDS (below 200 or 14% CD4, clinical categories C1 to C3):
 - Start in adults at CD4 **500 cells/mm3 or less**
 - Treat irrespective of CD4: children under 5, pregnant and breastfeeding women, HIV positive partners of uninfected persons, those with active tuberculosis or hepatitis B
 - Single fixed dose pill once daily: **tenofovir + lamivudine (or emtricitabine) + efavirenz**"""),
-            ("Theatre and Personnel", """(`OMS Reference` [p74-p75])
+            ("Theatre and Personnel", """(`OMS Reference` [p74-75])
 
 Protocol headings: theatre, personnel, spillage, instruments, sharps, laboratory specimens, radiation therapy patients.
 
@@ -422,7 +422,7 @@ Protocol headings: theatre, personnel, spillage, instruments, sharps, laboratory
         "The Patient Undergoing Radiation Therapy",
         "14 min read",
         [
-            "Mucositis subsides in 2-3 weeks; taste recovers in 2-4 months, usually never above 6,000 cGy (OMS Reference, p75).",
+            "Mucositis subsides in 2-3 weeks; taste recovers in 2-4 months, usually never above 6,000 cGy (OMS p75).",
             "Salivation falls within a week; radiation caries starts 2 to 10 months after (p76).",
             "Osteoradionecrosis mainly above 6,000 cGy, mandible and floor of mouth; about 30% of osteomyelitis within 6 months (p76).",
             "Trismus from fibrosis appears 3 to 6 months after (p76).",
@@ -436,7 +436,7 @@ Protocol headings: theatre, personnel, spillage, instruments, sharps, laboratory
             ["Interval between extraction and radiotherapy?", "When to give dentures?"],
         ),
         [
-            ("Mucositis, Taste, Saliva", """(`OMS Reference` [p75-p76])
+            ("Mucositis, Taste, Saliva", """(`OMS Reference` [p75-76])
 
 - **Mucositis:** when the field includes mucosa; depends on type, dose, duration; discomfort and dysphagia; subsides in **2 to 3 weeks**.
 - **Loss of taste (hypogeusia):** taste bud damage, also xerostomia; recovery in **2 to 4 months**; above **6,000 cGy** usually permanent.
@@ -463,7 +463,7 @@ Protocol headings: theatre, personnel, spillage, instruments, sharps, laboratory
 - 0.2% chlorhexidine mouthwash; benzydamine rinse or saliva substitute (carboxymethyl cellulose)
 - Trismus: jaw opening exercise with **Heister's jaw stretcher three times a day**
 - **Nystatin** suspension 100,000 U/mL as mouthwash or pastilles four times a day"""),
-            ("After Radiotherapy", """(`OMS Reference` [p76-p77])
+            ("After Radiotherapy", """(`OMS Reference` [p76-77])
 
 - Continue hygiene and prevention; manage mucositis as above
 - Unavoidable extraction: minimal trauma and periosteal elevation, remove sharp bone, careful suturing, **prophylactic antibiotics for 2 to 3 weeks**
@@ -497,7 +497,7 @@ Protocol headings: theatre, personnel, spillage, instruments, sharps, laboratory
         "Chemotherapy, Pregnancy, Lactation and FDA Drug Categories",
         "14 min read",
         [
-            "Chemotherapy causes leukocytopenia: all procedures under antibiotic cover (OMS Reference, p77).",
+            "Chemotherapy causes leukocytopenia: all procedures under antibiotic cover (OMS p77).",
             "Local anesthesia procedures are safe in the second trimester (p77).",
             "General anesthesia is contraindicated in the third trimester unless life saving (p77).",
             "Avoid tetracyclines, salicylates, chloramphenicol; amoxicillin, cloxacillin, ampicillin, paracetamol are safe (p77).",
@@ -535,7 +535,7 @@ Immunosuppressant drugs cause **leukocytopenia**: do all procedures under antibi
 | C | Animal studies show adverse effect, no controlled human studies; benefit may make use acceptable |
 | D | Evidence of human risk; use may be acceptable in some circumstances |
 | X | Risk clearly outweighs benefit |"""),
-            ("Table 3.6 Analgesics and Antibiotics", """(`OMS Reference` [p77-p78])
+            ("Table 3.6 Analgesics and Antibiotics", """(`OMS Reference` [p77-78])
 
 | Drug | FDA | Pregnancy | Nursing | Possible effect |
 |---|---|---|---|---|

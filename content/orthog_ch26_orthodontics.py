@@ -12,7 +12,7 @@ CHAPTERS = [
         "Combined Surgical Orthodontics: Phases and the Logic of Decompensation",
         "11 min read",
         [
-            "Three phases: presurgical orthodontics, surgery, postsurgical orthodontic detailing (OMS Reference, p440).",
+            "Three phases: presurgical orthodontics, surgery, postsurgical orthodontic detailing (OMS p440).",
             "Presurgical orthodontics removes nature's dental compensations and deliberately worsens the occlusion (p439).",
             "It is called reversed orthodontics: objectives, extraction patterns and mechanics are opposite to conventional treatment (p439).",
             "Presurgical orthodontics takes 3 to 12 months; postsurgical 3 to 6 months (p440).",
@@ -103,9 +103,9 @@ Thirty years ago most orthodontists completed all tooth movement before surgery;
         "Presurgical Objectives, Relief of Crowding and Extraction Patterns",
         "12 min read",
         [
-            "Treat the upper and lower arches independently (OMS Reference, p440).",
+            "Treat the upper and lower arches independently (OMS p440).",
             "Extract if arch length deficiency is greater than 6 mm; a first premolar gives 7 mm (p440).",
-            "Class II: no upper extraction or upper second premolar, and lower first premolars (p440-p441).",
+            "Class II: no upper extraction or upper second premolar, and lower first premolars (p440-441).",
             "Class III: upper first and lower second premolars (p441).",
             "Stripping 0.25 mm mesially and distally on six anteriors gains 3 mm (p441).",
         ],
@@ -145,12 +145,12 @@ Treat upper and lower arches **separately**; align teeth with inclination and an
 | Vertical | Maximize presurgical orthodontics in open bite; minimize presurgical mechanics in deep bite |
 
 This avoids adverse dental relapse and maximizes speed and efficiency."""),
-            ("Relief of Crowding", """(`OMS Reference` [p440-p441])
+            ("Relief of Crowding", """(`OMS Reference` [p440-441])
 
 - If arch length deficiency is **greater than 6 mm**, extract teeth. First premolar extraction gives **7 mm**.
 - Where the basal bone limit permits, relieve crowding with multiloop wires, **014 or 016 Australian Wilcock premium plus** wire (**4 to 5 mm** space gain).
 - A further **3 mm** by interproximal stripping of **0.25 mm** from the mesial and distal surfaces of the six anterior teeth."""),
-            ("Extraction Patterns", """(`OMS Reference` [p440-p441])
+            ("Extraction Patterns", """(`OMS Reference` [p440-441])
 
 There is a definite difference between patterns for camouflage and for presurgical orthodontics.
 
@@ -202,7 +202,7 @@ There is a definite difference between patterns for camouflage and for presurgic
         "Decompensation in the Anteroposterior and Transverse Planes",
         "11 min read",
         [
-            "Class II: upright the proclined lower incisors and procline the upper to maximize overjet (OMS Reference, p442).",
+            "Class II: upright the proclined lower incisors and procline the upper to maximize overjet (OMS p442).",
             "Class III: upright both sets to maximize reverse overjet (p442).",
             "Orthodontic expansion limit: 2-3 mm per side, 4-6 mm total (p444).",
             "Isolated skeletal transverse discrepancy: surgically assisted rapid palatal expansion (p444).",
@@ -214,7 +214,7 @@ There is a definite difference between patterns for camouflage and for presurgic
             ["Limit of orthodontic expansion?", "Elastics used in class II decompensation?", "Choice for isolated transverse deficiency?"],
         ),
         [
-            ("Anteroposterior Objectives", """(`OMS Reference` [p442-p443])
+            ("Anteroposterior Objectives", """(`OMS Reference` [p442-443])
 
 Remove nature's compensation by giving the incisors ideal axial inclination.
 
@@ -229,7 +229,7 @@ Remove nature's compensation by giving the incisors ideal axial inclination.
 - **Ultimate goal:** enough overjet or reverse overjet to establish a class I canine relation on the model before surgery and in the patient at operation.
 - An ideal incisor overjet and overbite produces better chin-lip balance.
 - In class II, class III elastics upright or retract the lower incisors and help procline the upper incisors or hold them; the reverse in class III."""),
-            ("Transverse Plane: Analysis", """(`OMS Reference` [p443-p444])
+            ("Transverse Plane: Analysis", """(`OMS Reference` [p443-444])
 
 - Defects are usually of **arch width**, commonly maxillary: unilateral or bilateral posterior cross bites, often with AP and vertical problems, sometimes mandibular deviation in centric occlusion.
 - Treated by **buccal tipping or bodily movement** of posterior teeth.
@@ -268,7 +268,7 @@ Remove nature's compensation by giving the incisors ideal axial inclination.
         "Vertical Plane Preparation, Root Paralleling and Completing the Phase",
         "12 min read",
         [
-            "Do not close an anterior open bite before surgery (OMS Reference, p444).",
+            "Do not close an anterior open bite before surgery (OMS p444).",
             "Short face deep bite: do not level the lower curve of Spee presurgically (p445).",
             "Leave at least 3-4 mm of extraction space for segmental cuts (p445).",
             "Stabilizing passive rectangular wire with lugs at least 3 weeks before surgery (p447).",
@@ -281,7 +281,7 @@ Remove nature's compensation by giving the incisors ideal axial inclination.
             ["When is the curve of Spee not levelled?", "Why leave extraction space?", "When is the stabilizing wire placed?"],
         ),
         [
-            ("Open Bite and VME", """(`OMS Reference` [p444-p445])
+            ("Open Bite and VME", """(`OMS Reference` [p444-445])
 
 VME with anterior open bite shows a typical **step behind the maxillary canine (a rainbow curve)**: the anterior occlusal plane is higher than the posterior in the maxilla.
 
@@ -336,7 +336,7 @@ Three types: short face, average face, long face.
         "Postsurgical Orthodontic Phase",
         "6 min read",
         [
-            "Rest 4 to 6 weeks after surgery (OMS Reference, p447).",
+            "Rest 4 to 6 weeks after surgery (OMS p447).",
             "Splint and stabilizing wires are replaced by light wires after healing is confirmed (p447).",
             "Box or rectangular light interdental elastics including canines and premolars (p447).",
             "The retention phase reorients oral musculature to prevent relapse (p447).",
@@ -388,7 +388,7 @@ Three types: short face, average face, long face.
         "Model (Mock) Surgery, Marking the Casts and the Wafer Splint",
         "13 min read",
         [
-            "Model surgery remains key: cephalometric tracings cannot give a 3D view of the dental arches (OMS Reference, p447).",
+            "Model surgery remains key: cephalometric tracings cannot give a 3D view of the dental arches (OMS p447).",
             "Reposition the anterior maxillary segment first and keep the mandibular model fixed in two-jaw surgery (p448).",
             "Base line 35 mm above the maxillary canine tips and 25 mm above the first molar cusp tips (p448).",
             "Models are mounted in class I and an acrylic wafer splint 2-3 mm is made (p448).",
@@ -422,7 +422,7 @@ Casts are held by hand in various occlusal positions:
 - to ascertain transverse discrepancies;
 - to find the ideal site for interdental osteotomy;
 - to determine the number of segments needed for the desired occlusion."""),
-            ("Preparation and Simulation", """(`OMS Reference` [p447-p448])
+            ("Preparation and Simulation", """(`OMS Reference` [p447-448])
 
 1. First do clinical examination, cephalometric analysis and model evaluation, make the diagnosis and a tentative plan.
 2. After presurgical orthodontics, before the stabilizing wire, take fresh impressions and cast; check by hand articulation.

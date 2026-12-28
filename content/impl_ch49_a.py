@@ -22,7 +22,7 @@ CHAPTERS = [
         "Dental Implants: History, Definitions and Osseointegration",
         "15 min read",
         [
-            "Branemark showed in 1952 that titanium could be structurally integrated into living bone and coined the term osseointegration (OMS Reference, p1019).",
+            "Branemark showed in 1952 that titanium could be structurally integrated into living bone and coined the term osseointegration (OMS p1019).",
             "Osseointegration (GPT 8): apparent direct attachment of osseous tissue to an inert alloplastic material without intervening connective tissue (p1019).",
             "Branemark: direct bone contact; Weiss: fibro-osseous ligament with early loading (p1020).",
             "Micromotion above a critical threshold gives fibrous encapsulation instead of osseointegration (p1020).",
@@ -50,7 +50,7 @@ CHAPTERS = [
 | 1970 | Robert and Roberts, ramus frame implants |
 
 Branemark coined "osseointegration", probably from Latin "os" (bone) and integration. It has also been called "ankylotic bond"; the source says osteointegration would be a more logical name."""),
-            ("Definitions", """(`OMS Reference` [p1019-p1020])
+            ("Definitions", """(`OMS Reference` [p1019-1020])
 
 > **Implantation:** "insertion of any object or material, which is alloplastic in nature, either partially or completely into the body for therapeutic, experimental, diagnostic or prosthetic purpose."
 
@@ -82,7 +82,7 @@ In oral implantology: bone grown right up to the implant surface with no scar ti
 - Prolonged adverse stimuli and overload can damage the interface and cause failure.
 - **Absence of micromotion** is necessary; above a critical threshold **fibrous encapsulation** occurs.
 - Branemark stated the implant should not be loaded during the healing period."""),
-            ("Natural Tooth and Implant Compared (Figs 49.1, 49.3)", """(`OMS Reference` [p1020-p1022], read from the figures and captions)
+            ("Natural Tooth and Implant Compared (Figs 49.1, 49.3)", """(OMS p1020-1022, read from the figures and captions)
 
 | Feature | Natural tooth | Implant |
 |---|---|---|
@@ -115,7 +115,7 @@ Levels in Fig. 49.3: gingival margin; sulcus depth down to the coronal junctiona
         "Implant Rationale and Classification by Placement and Bone Volume",
         "13 min read",
         [
-            "Epiosteal rests on bone, endosteal cuts one cortical plate into basal bone, transosteal passes through both (OMS Reference, p1021-p1022).",
+            "Epiosteal rests on bone, endosteal cuts one cortical plate into basal bone, transosteal passes through both (OMS p1021-1022).",
             "Endosteal implants are root form or plate (blade) form (p1022).",
             "Misch and Judy combine Kennedy-Applegate class with bone divisions A to D (p1022).",
             "Division A: height over 10 mm, length over 5-7 mm, crown to implant ratio under 1 (p1022).",
@@ -138,7 +138,7 @@ Levels in Fig. 49.3: gingival margin; sulcus depth down to the coronal junctiona
 - Anatomical consequences of edentulism.
 - Conservation of adjacent tooth structure and bone.
 - Predictable long term results."""),
-            ("By Placement in the Tissues", """(`OMS Reference` [p1021-p1022])
+            ("By Placement in the Tissues", """(`OMS Reference` [p1021-1022])
 
 | Type | Definition |
 |---|---|
@@ -150,7 +150,7 @@ Endosteal forms:
 
 - **Root form:** for a vertical column of bone (printed "vertical collar"); cylindrical or press fit, screw, or combination.
 - **Plate or blade form (Fig. 49.4):** for a horizontal column of bone, flat and narrow faciolingually."""),
-            ("Misch and Judy: Partially Edentulous Bone Volume", """(`OMS Reference` [p1022-p1023])
+            ("Misch and Judy: Partially Edentulous Bone Volume", """(`OMS Reference` [p1022-1023])
 
 Each Kennedy-Applegate class is divided into four divisions of bone volume. Class I is the example used.
 
@@ -160,7 +160,7 @@ Each Kennedy-Applegate class is divided into four divisions of bone volume. Clas
 | B (Fig. 49.6) | Moderate width 2.5-5 mm, height more than 10 mm, length more than 15 mm, ratio less than 1, load within 20 degrees of implant axis | Osteoplasty, small diameter implants, augmentation |
 | C (Fig. 49.7) | Inadequate for endosteal implants: too little width (C-w), length, height (C-h) or load angulation (C-a); crown height more than 15 mm; ratio more than 1 | C-w: osteoplasty, augmentation. C-h: subperiosteal implants, augmentation. Root form after augmentation and/or nerve repositioning |
 | D (Fig. 49.8) | Severely resorbed, involving basal or cortical supporting bone; ratio more than 5 (as printed) | Augmentation usually needed first (Fig. 49.9) |"""),
-            ("Combined Arch Notation", """(`OMS Reference` [p1023-p1024])
+            ("Combined Arch Notation", """(`OMS Reference` [p1023-1024])
 
 The source gives the combined notation for both arches:
 
@@ -191,7 +191,7 @@ The source gives the combined notation for both arches:
         "Bone Density, Prosthetic Options and Loading Protocols",
         "14 min read",
         [
-            "Completely edentulous arch has three segments: anterior, right posterior, left posterior (OMS Reference, p1024).",
+            "Completely edentulous arch has three segments: anterior, right posterior, left posterior (OMS p1024).",
             "D1 dense cortical (oak); D2 porous cortical and coarse trabecular (white pine); D3 thin cortical, fine trabecular (balsa); D4 fine trabecular (styrofoam) (p1024).",
             "FP1 crown, FP2 crown and part of root, FP3 crown and gingiva; RP4 implant supported, RP5 implant and tissue supported (p1025).",
             "Delayed two stage loading waits 6 months before second stage surgery (p1025).",
@@ -207,7 +207,7 @@ The source gives the combined notation for both arches:
             ("Segments of the Edentulous Arch (Fig. 49.10)", """(`OMS Reference` [p1024])
 
 Misch divided each completely edentulous arch into three segments: **anterior** (between the mental foramina in the mandible), **right posterior** and **left posterior** (the patient's right and left)."""),
-            ("Bone Density (Table 49.1, Figs 49.11, 49.12)", """(`OMS Reference` [p1024-p1025])
+            ("Bone Density (Table 49.1, Figs 49.11, 49.12)", """(`OMS Reference` [p1024-1025])
 
 | Density | Description | Tactile analogue | Typical site |
 |---|---|---|---|
@@ -238,7 +238,7 @@ Fig. 49.11 shows the four classes: dense compact with little cancellous; dense c
 | FP3 | Fixed; replaces crown and gingiva, often denture teeth with acrylic gingiva, or metal or porcelain |
 | RP4 | Removable overdenture supported completely by implants, front and back; in the mandible the bar is often cantilevered from implants between the mental foramina; maxilla uses more implants and little or no cantilever |
 | RP5 | Removable, mainly anterior implant support with posterior soft tissue support; fewer implants, less grafting |"""),
-            ("Loading Protocols", """(`OMS Reference` [p1025-p1026])
+            ("Loading Protocols", """(`OMS Reference` [p1025-1026])
 
 **Conventional, delayed or two stage:**
 
@@ -274,7 +274,7 @@ Fig. 49.11 shows the four classes: dense compact with little cancellous; dense c
         "Implant Materials and Titanium Surfaces",
         "10 min read",
         [
-            "Pure titanium (cpTi) forms a 5-20 micrometre titanium oxide layer that is almost inert, as printed (OMS Reference, p1026).",
+            "Pure titanium (cpTi) forms a 5-20 micrometre titanium oxide layer that is almost inert, as printed (OMS p1026).",
             "Groups: metals and alloys, inert ceramics, bioactive and biodegradable ceramics, polymers (p1026).",
             "Surfaces: plasma spray, sand blasting and etching, laser roughening, hydroxyapatite coating (p1026).",
             "The neck of the implant is highly polished for a healthy gingival interface (p1026).",
@@ -344,7 +344,7 @@ The rough surface helps osseointegration but is unsuitable for the gingival cuff
         "Advantages of Implants and Parts of an Implant System",
         "12 min read",
         [
-            "Implants maintain bone, vertical dimension, facial aesthetics, phonetics, occlusion and chewing, without cutting adjacent teeth (OMS Reference, p1027).",
+            "Implants maintain bone, vertical dimension, facial aesthetics, phonetics, occlusion and chewing, without cutting adjacent teeth (OMS p1027).",
             "Cover screw seals the implant during osseointegration (p1027).",
             "Healing abutment, 2-10 mm long, keeps the tissue open at second stage (p1027).",
             "Impression post transfers implant position to the cast; analog replicates the implant in it (p1028).",
@@ -370,7 +370,7 @@ The rough surface helps osseointegration but is unsuitable for the gingival cuff
 - No need to alter adjacent teeth.
 - More permanent replacement.
 - Better psychological health and comfort."""),
-            ("Components in the Mouth (Figs 49.15 to 49.18)", """(`OMS Reference` [p1027-p1028])
+            ("Components in the Mouth (Figs 49.15 to 49.18)", """(`OMS Reference` [p1027-1028])
 
 | Part | Also called | Function |
 |---|---|---|
@@ -418,7 +418,7 @@ The rough surface helps osseointegration but is unsuitable for the gingival cuff
         "Patient Selection, Contraindications and Clinical Examination",
         "14 min read",
         [
-            "Indications of Adell, Zarb and Lindquist: cannot accept or control removable dentures, poor tissue tolerance or abutments, unrealistic expectations, psychology, better function and aesthetics (OMS Reference, p1028-p1029).",
+            "Indications of Adell, Zarb and Lindquist: cannot accept or control removable dentures, poor tissue tolerance or abutments, unrealistic expectations, psychology, better function and aesthetics (OMS p1028-1029).",
             "Absolute contraindications include irradiated tissue, bisphosphonates, uncontrolled diabetes, immunocompromise and limited opening from submucous fibrosis (p1029).",
             "Relative: smoking, controlled diabetes, stable cardiac disease, anticoagulants, bruxism, chronic sinusitis (p1029).",
             "Leave 2 mm on each side between implant and adjacent teeth (p1029).",
@@ -431,7 +431,7 @@ The rough surface helps osseointegration but is unsuitable for the gingival cuff
             ["Name two relative contraindications.", "What is bone sounding?", "Space needed between tooth and implant?"],
         ),
         [
-            ("Indications (Adell, Zarb and Lindquist)", """(`OMS Reference` [p1028-p1029])
+            ("Indications (Adell, Zarb and Lindquist)", """(`OMS Reference` [p1028-1029])
 
 Selection needs an extensive medical and dental examination.
 
@@ -461,7 +461,7 @@ Printed at the end of the examination list, and reading as further indications: 
 | Ischemic heart disease | |
 | Musculoskeletal disorders | |
 | Limited mouth opening from oral submucous fibrosis | |"""),
-            ("Examination of the Partially Edentulous Patient", """(`OMS Reference` [p1029-p1030])
+            ("Examination of the Partially Edentulous Patient", """(`OMS Reference` [p1029-1030])
 
 - Length of edentulous span; periodontal health.
 - Access: fixture mount connector plus handpiece = **4 cm**.

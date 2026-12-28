@@ -25,13 +25,13 @@ CHAPTERS = [
         "category": "Orofacial Infections",
         "reading_time": "11 min read",
         "key_points": [
-            "Osteomyelitis (Nelaton coined the word in 1834): an inflammatory condition of bone that begins as an infection of the medullary cavity and haversian systems of the cortex and extends to involve the periosteum (OMS Reference, p904).",
+            "Osteomyelitis (Nelaton coined the word in 1834): an inflammatory condition of bone that begins as an infection of the medullary cavity and haversian systems of the cortex and extends to involve the periosteum (OMS p904).",
             "Predisposing factors: conditions affecting host resistance, compromised vascular integrity and perfusion of the host bone, and virulence of microorganisms (p904).",
             "Etiology: odontogenic infection (commonest), trauma (second leading cause: compound fracture, iatrogenic surgery), orofacial infections (periostitis, infected nodes, peritonsillar abscess) and hematogenous spread (p905).",
-            "Only the mandible and the calvarium have myeloid compartments in the craniofacial skeleton; mandibular supply is the inferior alveolar artery, except the coronoid (temporalis vessels), plus a periosteal secondary supply (p905-p906).",
+            "Only the mandible and the calvarium have myeloid compartments in the craniofacial skeleton; mandibular supply is the inferior alveolar artery, except the coronoid (temporalis vessels), plus a periosteal secondary supply (p905-906).",
             "Maxillary osteomyelitis is rare: extensive blood supply and collateral flow, porous membranous bone, thin cortical plates and abundant medullary spaces (p906).",
             "Pus increases intramedullary pressure causing vascular collapse, venous stasis and ischemia; sequestrum is necrotic bone separated by granulation tissue, involucrum is the new bone sheath and cloacae the channels through the involucrum (p906).",
-            "Established acute osteomyelitis is polymicrobial; aerobic and anaerobic streptococci, Peptostreptococci, Fusobacteria and Bacteroides predominate in tooth-bearing bone, not S. aureus (p906-p907)."
+            "Established acute osteomyelitis is polymicrobial; aerobic and anaerobic streptococci, Peptostreptococci, Fusobacteria and Bacteroides predominate in tooth-bearing bone, not S. aureus (p906-907)."
         ],
         "clinical_pearl": "The mandible is the typical site because it has a myeloid cavity and a single dominant arterial supply: pus raises intramedullary pressure, collapses the microcirculation and the ischemic bone becomes a sequestrum, whereas the well-vascularized thin-plated maxilla dissipates pus into soft tissue and sinuses.",
         "sections": [
@@ -86,9 +86,9 @@ The inflammation may be **acute, subacute or chronic; localized or involving a l
             },
             {
                 "title": "4. Blood Supply of the Mandible and Osteomyelitis in the Maxilla",
-                "content": """(`OMS Reference` [p905-p906]; Figs 43.1, 43.2)
+                "content": """(OMS p905-906; Figs 43.1, 43.2)
 
-**Blood supply** `[p905-p906]`: (1) **Primary supply:** the **inferior alveolar artery,** except the **coronoid process, supplied by temporalis muscle vessels.** (2) **Secondary supply:** the **periosteal supply,** running parallel to the cortical surface, giving nutrient vessels that penetrate cortex and anastomose with branches of the inferior alveolar artery.
+**Blood supply** `[p905-906]`: (1) **Primary supply:** the **inferior alveolar artery,** except the **coronoid process, supplied by temporalis muscle vessels.** (2) **Secondary supply:** the **periosteal supply,** running parallel to the cortical surface, giving nutrient vessels that penetrate cortex and anastomose with branches of the inferior alveolar artery.
 
 **Venous drainage:** two routes: (1) via the **inferior alveolar vein,** running upwards and joining the **pharyngeal plexus;** (2) running **downwards** to join the **external jugular veins.**
 
@@ -113,7 +113,7 @@ The process begins with **acute inflammation, hyperemia, increased capillary per
             },
             {
                 "title": "6. Microbiology",
-                "content": """(`OMS Reference` [p906-p907])
+                "content": """(`OMS Reference` [p906-907])
 
 In the past OML was attributed to skin bacteria: **S. aureus, to a lesser extent S. epidermidis or hemolytic streptococci.** The picture of **S. aureus as primary pathogen does not hold for OML of tooth-bearing bone;** **sinus tract culture results in the jaws are often misleading** because they are contaminated with Staphylococcus organisms.
 
@@ -159,7 +159,7 @@ Most cases are caused by **aerobic streptococci (beta-hemolytic streptococci, St
                     ["Blood supply", "Inferior alveolar artery (coronoid from temporalis) plus periosteal supply; multiple loops from a single vessel", "Extensive supply with significant collateral flow"],
                     ["Bone", "Dense cortex", "Porous membranous bone, thin cortical plates, abundant medullary spaces"],
                     ["Outcome", "Pus confined, ischemia, sequestrum", "Edema and pus dissipate into soft tissue and paranasal sinuses"],
-                    ["Source", "OMS Reference [p905-p906]", ""]
+                    ["Source", "OMS p905-906", ""]
                 ]
             }
         ],
@@ -170,13 +170,13 @@ Most cases are caused by **aerobic streptococci (beta-hemolytic streptococci, St
             "List the predisposing factors. (Answer: Conditions affecting host resistance, compromised vascular perfusion of bone, and virulence of microorganisms, plus noncompliance, metabolic compromise and inaccessibility to care (Table 43.1). [p904])",
             "Which systemic conditions lower host defence and which reduce bone vascularity? (Answer: Diabetes, agranulocytosis, leukemia, anemia, malnutrition, drug abuse, alcoholism, sickle cell disease, typhoid; irradiation, osteoporosis, Paget's disease, fibrous dysplasia, bone malignancy, metallic bone necrosis. [p904])",
             "Give the etiology of osteomyelitis of the jaws. (Answer: Odontogenic infection, trauma (compound fracture, iatrogenic), orofacial infections (periostitis, infected nodes, lacerations, peritonsillar abscess) and hematogenous spread. [p905])",
-            "Describe the blood supply and venous drainage of the mandible. (Answer: Inferior alveolar artery with the coronoid from temporalis vessels; secondary periosteal supply; veins to the pharyngeal plexus above and the external jugular below. [p905-p906])",
+            "Describe the blood supply and venous drainage of the mandible. (Answer: Inferior alveolar artery with the coronoid from temporalis vessels; secondary periosteal supply; veins to the pharyngeal plexus above and the external jugular below. [p905-906])",
             "State the findings of Waldron and Waldvogel. (Answer: Waldron: multiple arterial loops from a single major vessel make large areas susceptible to necrosis; Waldvogel: vascular channels act as end organs, with plugging by bacteria or microthrombi. [p906])",
             "Why is osteomyelitis rare in the maxilla? (Answer: Extensive blood supply and collateral flow, porous membranous bone, thin cortical plates and abundant medullary spaces. [p906])",
             "Describe the pathogenesis of pus and sequestrum formation. (Answer: Acute inflammation, necrosis, pus, raised intramedullary pressure, vascular collapse, subperiosteal pus through haversian canals, neurovascular compression, paresthesia, sequestrum. [p906])",
             "Define sequestrum, involucrum and cloacae. (Answer: Necrotic bone separated from viable bone; new bone sheath around it; channels through the involucrum for pus escape. [p906])",
             "Why does the sequestrum look denser? (Answer: Ischemia raises CO2 and changes pH, attracting calcium that mineralizes it more than the surrounding vital bone. [p906])",
-            "Describe the microbiology of jaw osteomyelitis. (Answer: Mostly aerobic and anaerobic streptococci, Peptostreptococci, Fusobacteria, Bacteroides; sometimes Klebsiella, Pseudomonas, Proteus; specific forms by M. tuberculosis, T. pallidum, Actinomyces; polymicrobial; S. aureus not primary in tooth-bearing bone. [p906-p907])"
+            "Describe the microbiology of jaw osteomyelitis. (Answer: Mostly aerobic and anaerobic streptococci, Peptostreptococci, Fusobacteria, Bacteroides; sometimes Klebsiella, Pseudomonas, Proteus; specific forms by M. tuberculosis, T. pallidum, Actinomyces; polymicrobial; S. aureus not primary in tooth-bearing bone. [p906-907])"
         ]
     },
     # ------------------------------------------------------------------ TOPIC 2
@@ -187,7 +187,7 @@ Most cases are caused by **aerobic streptococci (beta-hemolytic streptococci, St
         "category": "Orofacial Infections",
         "reading_time": "6 min read",
         "key_points": [
-            "Historically accepted classification by clinical course: acute and chronic, with an arbitrary limit of 1 month (Koorbusch, Marx, Mercuri 1992) (OMS Reference, p907).",
+            "Historically accepted classification by clinical course: acute and chronic, with an arbitrary limit of 1 month (Koorbusch, Marx, Mercuri 1992) (OMS p907).",
             "Vibhagool (1993) by vascular pathogenesis: hematogenous OML; OML secondary to a contiguous focus; OML with or without peripheral vascular disease (p907).",
             "Table 43.3: suppurative (acute, chronic primary and secondary, infantile) versus nonsuppurative (chronic sclerosing focal and diffuse, Garre's, actinomycotic, radiation OML or ORN, specific infective: tuberculosis, syphilis) (p907).",
             "Cierny and Vibhagool staging: anatomic Stages I to IV (medullary, superficial, localized, diffuse), physiological hosts A, B (Bs, Bl) and C (Table 43.4) (p908)."
@@ -281,7 +281,7 @@ Most cases are caused by **aerobic streptococci (beta-hemolytic streptococci, St
                     ["Acute suppurative (pyogenic)", "Chronic sclerosing: focal and diffuse"],
                     ["Chronic suppurative (primary, secondary)", "Garre's sclerosing"],
                     ["Infantile", "Actinomycotic; radiation OML (ORN); specific infective (tuberculosis, syphilis)"],
-                    ["Source: OMS Reference [p907]", ""]
+                    ["Source: OMS p907", ""]
                 ]
             }
         ],
@@ -305,9 +305,9 @@ Most cases are caused by **aerobic streptococci (beta-hemolytic streptococci, St
         "category": "Orofacial Infections",
         "reading_time": "8 min read",
         "key_points": [
-            "Acute pyogenic (suppurative) OML may look like a typical odontogenic infection; it can be localized or widespread with extensive sequestration and possible pathological fracture (OMS Reference, p907).",
+            "Acute pyogenic (suppurative) OML may look like a typical odontogenic infection; it can be localized or widespread with extensive sequestration and possible pathological fracture (OMS p907).",
             "Commonest organisms in odontogenic OML: Staphylococcus aureus and Streptococcus pyogenes; Vincent's spirochetes and gram-negative bacilli (E. coli) may be present (p907).",
-            "Etiology: odontogenic infections, local trauma, peritonsillar abscess, furunculosis, hematogenous infections, infected compounded odontoma (Romer 1955) and compound fractures (p907-p908).",
+            "Etiology: odontogenic infections, local trauma, peritonsillar abscess, furunculosis, hematogenous infections, infected compounded odontoma (Romer 1955) and compound fractures (p907-908).",
             "Early cases: high intermittent fever, deep boring pain, intermittent paresthesia or anesthesia of the lower lip (distinguishes it from alveolar abscess), loose percussion-tender teeth, trismus (p908).",
             "Established cases: purulent sinuses, fetid odor, regional lymphadenopathy; moderate leukocytosis, slightly elevated ESR, anemia, albuminuria; radiological changes absent initially (p909)."
         ],
@@ -330,7 +330,7 @@ Most cases are caused by **aerobic streptococci (beta-hemolytic streptococci, St
             },
             {
                 "title": "2. Microbiology and Etiology of Acute Pyogenic OML",
-                "content": """(`OMS Reference` [p907-p908])
+                "content": """(`OMS Reference` [p907-908])
 
 **Acute pyogenic (suppurative) OML** `[p907]`: may have the appearance of a typical odontogenic infection; it can be **localized and widespread, with extensive sequestration and possible pathological fracture.**
 
@@ -347,7 +347,7 @@ Most cases are caused by **aerobic streptococci (beta-hemolytic streptococci, St
             },
             {
                 "title": "3. Clinical Features: Early and Established Cases",
-                "content": """(`OMS Reference` [p908-p909])
+                "content": """(`OMS Reference` [p908-909])
 
 **Occurrence:** in adults more common in the **mandible:** alveolar process, angle, posterior ramus and coronoid process. OML of the **condyle is reportedly rare** (Linsey 1953).
 
@@ -403,7 +403,7 @@ Most cases are caused by **aerobic streptococci (beta-hemolytic streptococci, St
                     ["Discharge", "None; indurated swelling", "Purulent sinuses, intraoral and extraoral; fetid odor"],
                     ["Laboratory", "Mild leukocytosis, albuminuria", "Moderate leukocytosis, slight ESR rise, anemia, albuminuria"],
                     ["Radiograph", "Absent changes", "Absent initially"],
-                    ["Source", "OMS Reference [p908]", "OMS Reference [p909]"]
+                    ["Source", "OMS p908", "OMS p909"]
                 ]
             }
         ],
@@ -427,11 +427,11 @@ Most cases are caused by **aerobic streptococci (beta-hemolytic streptococci, St
         "category": "Orofacial Infections",
         "reading_time": "10 min read",
         "key_points": [
-            "Chronic OML is primary (less virulent organisms) or secondary (after acute OML that was not eradicated); pain is minimal with nonhealing wounds, draining fistulae, wooden bone, mandibular enlargement and possible pathological fracture (OMS Reference, p909).",
-            "Radiographic changes appear only 3 weeks after onset; 30-60% of mineralized bone must be destroyed, requiring a minimum of 4-8 days (p909-p910).",
-            "Early: widening of marrow spaces and Volkmann's canals gives a mottled appearance; established: moth-eaten appearance; later sequestrum (sclerosed, highly calcified) and involucrum (onion skin laminated, fingerprint or orange-peel) (p910-p911).",
-            "Worth (1969): scattered destruction with moth-eaten appearance; sequestra with involucrum separated by radiolucency; stippled densifications by subperiosteal new bone (p911-p912).",
-            "PET shows bone change as early as 3 days after onset; Tc-99m bone scanning has poor resolution; CT shows cortical disruptions (p912-p913).",
+            "Chronic OML is primary (less virulent organisms) or secondary (after acute OML that was not eradicated); pain is minimal with nonhealing wounds, draining fistulae, wooden bone, mandibular enlargement and possible pathological fracture (OMS p909).",
+            "Radiographic changes appear only 3 weeks after onset; 30-60% of mineralized bone must be destroyed, requiring a minimum of 4-8 days (p909-910).",
+            "Early: widening of marrow spaces and Volkmann's canals gives a mottled appearance; established: moth-eaten appearance; later sequestrum (sclerosed, highly calcified) and involucrum (onion skin laminated, fingerprint or orange-peel) (p910-911).",
+            "Worth (1969): scattered destruction with moth-eaten appearance; sequestra with involucrum separated by radiolucency; stippled densifications by subperiosteal new bone (p911-912).",
+            "PET shows bone change as early as 3 days after onset; Tc-99m bone scanning has poor resolution; CT shows cortical disruptions (p912-913).",
             "Diagnosis: presence of sequestra; suppuration in the tooth-bearing area not responding to debridement; regional or systemic compromise (p913)."
         ],
         "clinical_pearl": "A normal radiograph in the first week does not exclude osteomyelitis: 30-60% of the mineral must be lost before changes show, so diagnosis rests on history and clinical features, while PET detects change within 3 days.",
@@ -462,7 +462,7 @@ Chronic OML is (a) **primary,** resulting from **less virulent organisms,** or (
             },
             {
                 "title": "3. Radiographic Findings",
-                "content": """(`OMS Reference` [p909-p912])
+                "content": """(`OMS Reference` [p909-912])
 
 **A. Conventional radiography:** changes occur only **3 weeks after initiation** of OML `[p909]`. **30 to 60% of mineralized bone must be destroyed** before significant radiographic change, requiring a **minimum of 4 to 8 days** after onset of acute OML; in early stages **history and clinical features are the sole data** for diagnosis `[p910]`.
 
@@ -475,7 +475,7 @@ Chronic OML is (a) **primary,** resulting from **less virulent organisms,** or (
 
 Sequestra are often prevented from spontaneous discharge through a sinus by the enveloping involucrum, lying in granulation tissue and pus between the involucrum and surviving mandible: **risk of pathological fracture** `[p911]`.
 
-**Worth (1969): once OML is well established, radiographs show one of these sets** `[p911-p912]` (Figs 43.6 to 43.9):
+**Worth (1969): once OML is well established, radiographs show one of these sets** `[p911-912]` (Figs 43.6 to 43.9):
 
 1. **Scattered areas of bone destruction** separated by variable distances: increased radiolucency, uniform or patchy; **moth-eaten** from enlarged medullary spaces and widened Volkmann's canals.
 2. **Bone destruction of varied extent with "sequestra"** having a trabecular pattern and marrow spaces; a sheath of new bone, **"involucrum,"** often separated from the sequestra by a zone of radiolucency (the radiopaque areas inside the radiolucency are unresorbed bone islands, the sequestrum).
@@ -483,7 +483,7 @@ Sequestra are often prevented from spontaneous discharge through a sinus by the 
             },
             {
                 "title": "4. Specialized Imaging",
-                "content": """(`OMS Reference` [p912-p913])
+                "content": """(`OMS Reference` [p912-913])
 
 - **Computerized tomography (CT):** a more definitive picture of calcified tissue involvement, especially **disruptions of cortical plates** `[p912]`.
 - **Radioisotope scanning:** **Tc-99m methylene diphosphonate bone scanning** can identify occult areas and margins of calcified tissue involvement; because of **poor resolution** it has not proved effective `[p913]`.
@@ -495,7 +495,7 @@ Sequestra are often prevented from spontaneous discharge through a sinus by the 
                 "title": "High-Yield Viva Pearls: Examiner Q&A",
                 "content": """* **Primary versus secondary chronic OML?** Less virulent organisms versus after inadequately treated acute OML `[p909]`.
 * **Chronic features?** Minimal pain, nonhealing wounds, fistulae, wooden bone, mandibular enlargement `[p909]`.
-* **Radiographs change after?** 3 weeks; 30-60% mineral loss, 4-8 days minimum `[p909-p910]`.
+* **Radiographs change after?** 3 weeks; 30-60% mineral loss, 4-8 days minimum `[p909-910]`.
 * **Early sign?** Mottled appearance (widened marrow spaces, Volkmann's canals) `[p910]`.
 * **Established sign?** Moth-eaten appearance `[p911]`.
 * **Involucrum sign?** Onion skin laminations; fingerprint or orange-peel `[p911]`.
@@ -529,7 +529,7 @@ Sequestra are often prevented from spontaneous discharge through a sinus by the 
                     ["Appearance", "Sclerosed, highly calcified, prominent; trabecular pattern retained", "Fine linear opacity or laminated onion skin; fingerprint or orange-peel"],
                     ["Age", "Any age", "Marked in children and adolescents, absent in adults"],
                     ["Relation", "Lies in granulation tissue and pus", "Encloses sequestrum; separated by a radiolucent zone; may be perforated by cloacae"],
-                    ["Source", "OMS Reference [p911]", ""]
+                    ["Source", "OMS p911", ""]
                 ]
             }
         ],
@@ -537,12 +537,12 @@ Sequestra are often prevented from spontaneous discharge through a sinus by the 
         "viva_questions": [
             "Define primary and secondary chronic osteomyelitis. (Answer: Primary from less virulent organisms; secondary after acute OML where treatment failed to eliminate infection. [p909])",
             "List the clinical features of chronic osteomyelitis. (Answer: Minimal pain, nonhealing wounds with induration, draining fistulae, wooden bone, mandibular enlargement by subperiosteal bone, pathological fracture, loose tender teeth. [p909])",
-            "When do radiographic changes appear and why? (Answer: About 3 weeks; 30-60% of mineralized bone must be destroyed, at least 4-8 days after onset. [p909-p910])",
-            "Describe the early and established radiographic appearances. (Answer: Early mottled from widened marrow spaces and Volkmann's canals; established moth-eaten from granulation between living and dead bone. [p910-p911])",
+            "When do radiographic changes appear and why? (Answer: About 3 weeks; 30-60% of mineralized bone must be destroyed, at least 4-8 days after onset. [p909-910])",
+            "Describe the early and established radiographic appearances. (Answer: Early mottled from widened marrow spaces and Volkmann's canals; established moth-eaten from granulation between living and dead bone. [p910-911])",
             "Describe the radiographic sequestrum. (Answer: An infarcted cortical island separated by peripheral resorption; sclerosed, highly calcified and prominent. [p911])",
             "Describe the involucrum. (Answer: Subperiosteal new bone seen as linear or laminated onion-skin opacities, fingerprint or orange-peel, marked in children and absent in adults. [p911])",
-            "State Worth's three radiographic patterns. (Answer: Scattered moth-eaten destruction; sequestra with involucrum separated by radiolucency; stippled densifications from subperiosteal new bone. [p911-p912])",
-            "What is the role of CT, radioisotope scan and PET? (Answer: CT shows cortical disruption; Tc-99m scan finds occult areas but has poor resolution; PET shows change from day 3 and guides antibiotic duration and relapse. [p912-p913])",
+            "State Worth's three radiographic patterns. (Answer: Scattered moth-eaten destruction; sequestra with involucrum separated by radiolucency; stippled densifications from subperiosteal new bone. [p911-912])",
+            "What is the role of CT, radioisotope scan and PET? (Answer: CT shows cortical disruption; Tc-99m scan finds occult areas but has poor resolution; PET shows change from day 3 and guides antibiotic duration and relapse. [p912-913])",
             "On what basis is the diagnosis of osteomyelitis made? (Answer: Sequestra, suppuration in the tooth-bearing area unresponsive to debridement, and regional or systemic immune or microvascular compromise. [p913])"
         ]
     },
@@ -554,11 +554,11 @@ Sequestra are often prevented from spontaneous discharge through a sinus by the 
         "category": "Orofacial Infections",
         "reading_time": "11 min read",
         "key_points": [
-            "Goal of management: attenuate and eradicate proliferating organisms, promote healing and re-establish vascular permeability; principles: early diagnosis, culture and sensitivity, prompt adequate antibiotics, pain control, proper surgery, reconstruction (OMS Reference, p913).",
+            "Goal of management: attenuate and eradicate proliferating organisms, promote healing and re-establish vascular permeability; principles: early diagnosis, culture and sensitivity, prompt adequate antibiotics, pain control, proper surgery, reconstruction (OMS p913).",
             "Marx (1992) Table 43.5: disrupt foci, debride, culture, drain and irrigate, empiric antibiotics by Gram stain, stabilize calcified tissue, adjuncts for microvascular reperfusion (trephination, decortication, vascular flaps, HBO), reconstruction (p913).",
             "Penicillin remains the time-honoured empiric choice: aqueous penicillin 2 million units IV 4-hourly or oxacillin 1 g IV 4-hourly, then penicillin V 500 mg with dicloxacillin 250 mg orally 4-hourly for 2-4 weeks after 48-72 hours asymptomatic (p914).",
             "Allergy: clindamycin 300-600 mg orally 6-hourly, cephalosporin 250-500 mg 6-hourly (cefazolin 500 mg 8-hourly or cephalexin 500 mg 6-hourly), erythromycin (p914).",
-            "Complications: squamous cell carcinoma in 0.2-1.5%, discontinuity defects and progressive diffuse sclerosis (p914-p915)."
+            "Complications: squamous cell carcinoma in 0.2-1.5%, discontinuity defects and progressive diffuse sclerosis (p914-915)."
         ],
         "clinical_pearl": "Penicillin is the empirical first choice; clindamycin diffuses well into bone but is bacteriostatic and causes pseudomembranous colitis, cephalosporins give broad coverage that raises resistance and superinfection, and erythromycin is bacteriostatic with rapidly resistant strains.",
         "sections": [
@@ -605,7 +605,7 @@ Sequestra are often prevented from spontaneous discharge through a sinus by the 
             },
             {
                 "title": "3. Conservative Management",
-                "content": """(`OMS Reference` [p913-p914])
+                "content": """(`OMS Reference` [p913-914])
 
 **A. Conservative management includes:** (1) **complete bed rest,** (2) **supportive therapy,** (3) **hydration,** (4) **blood transfusion,** (5) **control of pain,** (6) **IV antimicrobial agents,** (7) **postoperative care,** (8) **hyperbaric oxygen (HBO) therapy,** (9) **special treatment for specific needs** `[p913]`.
 
@@ -638,7 +638,7 @@ Dose and duration depend on the severity and response; with **disruption of the 
             },
             {
                 "title": "5. Complications",
-                "content": """(`OMS Reference` [p914-p915])
+                "content": """(`OMS Reference` [p914-915])
 
 1. **Neoplastic transformation:** with chronic OML, **neoplastic conversion of inflammatory metaplasia to squamous cell carcinoma;** the reported incidence is **0.2 to 1.5%.**
 2. **Discontinuity defects:** (a) **spontaneous** or (b) **surgically induced,** necessitating **jaw reconstruction** once infection is resolved (Figs 43.11A to D).
@@ -684,7 +684,7 @@ Dose and duration depend on the severity and response; with **disruption of the 
                     ["Second", "Clindamycin 300-600 mg orally 6-hourly", "Wide diffusion in bone; bacteriostatic, pseudomembranous colitis"],
                     ["Third", "Cefazolin 500 mg 8-hourly or cephalexin 500 mg 6-hourly", "Covers cocci and gram-negative bacilli; moderate anaerobic cover; resistance and superinfection"],
                     ["Fourth", "Erythromycin 2 g IV 6-hourly then 500 mg orally 6-hourly", "Bacteriostatic; rapid resistance"],
-                    ["Source", "OMS Reference [p914]", ""]
+                    ["Source", "OMS p914", ""]
                 ]
             }
         ],
@@ -693,13 +693,13 @@ Dose and duration depend on the severity and response; with **disruption of the 
             "What are the principles of successful treatment of osteomyelitis? (Answer: Early diagnosis, culture and sensitivity, adequate prompt antibiotics, pain control, proper surgical intervention and reconstruction where indicated. [p913])",
             "State Marx's treatment guidelines (Table 43.5). (Answer: Disrupt foci, debride, culture, drain and irrigate, empiric antibiotics by Gram stain, stabilize calcified tissue, adjuncts for reperfusion (trephination, decortication, vascular flaps, HBO), then reconstruction. [p913])",
             "How do you recognize necrotic from vital cortex? (Answer: Necrotic is dirty-white; vital is yellowish with tiny red bleeding spots when cut. [p913])",
-            "List the conservative measures. (Answer: Bed rest, nutrition with high protein and multivitamins, hydration, transfusion, analgesia, IV antimicrobials, postoperative care, HBO, specific treatment for systemic needs. [p913-p914])",
+            "List the conservative measures. (Answer: Bed rest, nutrition with high protein and multivitamins, hydration, transfusion, analgesia, IV antimicrobials, postoperative care, HBO, specific treatment for systemic needs. [p913-914])",
             "Which antibiotics are effective in osteomyelitis? (Answer: Penicillins, penicillinase-resistant penicillins, clindamycin, cephalosporins, erythromycins; newer metronidazole, ticarcillin, clavulanic acid, vancomycin, fluoroquinolones. [p914])",
             "Describe Regimen I. (Answer: Aqueous penicillin 2 million units IV 4-hourly or oxacillin 1 g IV 4-hourly; after 48-72 hours asymptomatic, penicillin V 500 mg with dicloxacillin 250 mg orally 4-hourly for 2-4 weeks. [p914])",
             "Describe Regimen II and the penicillin-allergy options. (Answer: Penicillinase-resistant penicillins by culture; for allergy clindamycin, then cephalosporin (cefazolin or cephalexin), then erythromycin. [p914])",
             "Why are clindamycin, cephalosporins and erythromycin not first choice? (Answer: Clindamycin is bacteriostatic with pseudomembranous colitis; cephalosporins give moderate anaerobic cover and broad spectrum complications; erythromycin is bacteriostatic and resistance develops fast. [p914])",
             "Which special measures apply to specific infective forms? (Answer: Tuberculosis, syphilis and actinomycosis are treated like chronic OML plus specific drugs; tuberculosis up to a year, actinomycosis 2-3 months. [p914])",
-            "List the complications of jaw osteomyelitis. (Answer: Squamous cell carcinoma in 0.2-1.5%, spontaneous or surgical discontinuity defects, progressive diffuse sclerosis; also pathological fracture and TMJ ankylosis. [p914-p915])"
+            "List the complications of jaw osteomyelitis. (Answer: Squamous cell carcinoma in 0.2-1.5%, spontaneous or surgical discontinuity defects, progressive diffuse sclerosis; also pathological fracture and TMJ ankylosis. [p914-915])"
         ]
     },
     # ------------------------------------------------------------------ TOPIC 6
@@ -710,7 +710,7 @@ Dose and duration depend on the severity and response; with **disruption of the 
         "category": "Orofacial Infections",
         "reading_time": "9 min read",
         "key_points": [
-            "HBO: intermittent, usually daily inhalation of 100% humidified oxygen above one atmosphere absolute pressure; each dive 90 minutes, 5 days/week for 30, 60 or more dives, monoplace chamber at 2.4 ATA (OMS Reference, p915).",
+            "HBO: intermittent, usually daily inhalation of 100% humidified oxygen above one atmosphere absolute pressure; each dive 90 minutes, 5 days/week for 30, 60 or more dives, monoplace chamber at 2.4 ATA (OMS p915).",
             "Actions: more dissolved plasma oxygen, reversal of hypoxia, angiogenesis, enhanced leukocyte killing, toxic oxygen free radicals against anaerobes, exotoxins rendered inert (p915).",
             "Hart and Mainous (1976) and Marx (1983): 2 ATA for a total of 60 sessions (120 hours) or until asymptomatic; Marx ORN protocol 30 dives, then 60, with further 20 dives 10 weeks after resection (p916).",
             "Patients with neoplastic disease should not be treated with HBO (Laskin 1999) (p916).",
@@ -736,7 +736,7 @@ Dose and duration depend on the severity and response; with **disruption of the 
             },
             {
                 "title": "2. Principle and Mechanism",
-                "content": """(`OMS Reference` [p915-p916]; Fig. 43.12)
+                "content": """(OMS p915-916; Fig. 43.12)
 
 > **Hyperbaric oxygen (HBO) therapy:** "Hyperbaric oxygen therapy involves the **intermittent, usually daily, inhalation of 100% humidified oxygen under pressure,** greater than one atmospheric absolute pressure (ATA)." `[p915]`
 
@@ -752,7 +752,7 @@ HBO has emerged as (i) **a potent alternative to surgical reperfusion** and (ii)
 4. **Tissue hypoxia is intermittently reversed,** mimicking tissue level during wound healing.
 5. **Positive enhancement of neoangiogenesis** in the aerobic portion of the proliferative phase of wound healing.
 
-The beneficial effects presumably result from **an increased vascular supply, increased O2 perfusion to ischemic areas of infection, and bactericidal or bacteriostatic action of increased O2 levels** (Bornside 1967; Gottlieb and Pakman 1968). Adequate tissue oxygen tension also facilitates **fibroblast proliferation, new capillary formation (Hunt 1975), osteogenesis (Makley 1967; Penttinen 1971) and optimal PMN function (Mandell 1974).** The therapeutic and detrimental effects result from (i) **mechanical effects of increased pressure** and (ii) **physiological effects of hyperoxia** (Grim 1990); improved oxygenation comes from increased arterial oxygen tension and dissolved plasma oxygen; there is also **vasoconstriction of arteries related to the degree of pressure** (Ricci and Calogero 1988) `[p915-p916]`.
+The beneficial effects presumably result from **an increased vascular supply, increased O2 perfusion to ischemic areas of infection, and bactericidal or bacteriostatic action of increased O2 levels** (Bornside 1967; Gottlieb and Pakman 1968). Adequate tissue oxygen tension also facilitates **fibroblast proliferation, new capillary formation (Hunt 1975), osteogenesis (Makley 1967; Penttinen 1971) and optimal PMN function (Mandell 1974).** The therapeutic and detrimental effects result from (i) **mechanical effects of increased pressure** and (ii) **physiological effects of hyperoxia** (Grim 1990); improved oxygenation comes from increased arterial oxygen tension and dissolved plasma oxygen; there is also **vasoconstriction of arteries related to the degree of pressure** (Ricci and Calogero 1988) `[p915-916]`.
 
 **Clinical effects** `[p916]`: aids healing of draining sinuses, improves osteogenesis in lytic areas, reduces destruction of bone and soft tissue, **sequestra undergo rapid dissolution without suppuration,** and healing frequently eliminates the need for surgery."""
             },
@@ -812,7 +812,7 @@ The beneficial effects presumably result from **an increased vascular supply, in
                     ["Hart and Mainous (1976), Marx (1983)", "2 ATA, 60 sessions (120 hours) or until asymptomatic; ORN: second course 6 months later, 22 hours daily"],
                     ["Marx ORN (1983b)", "30 dives; improving: 60 total; not improving: sequestrectomy then 30 more; dehiscence: resection then 60; 20 more dives 10 weeks after resection before bone graft; fracture, fistula or border resorption: 30 dives before resection"],
                     ["Mansfield (1981)", "Alternate 100% O2 with intermittent O2 followed by air to avoid toxicity"],
-                    ["Source", "OMS Reference [p916]"]
+                    ["Source", "OMS p916"]
                 ]
             }
         ],

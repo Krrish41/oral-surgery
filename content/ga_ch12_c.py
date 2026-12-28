@@ -12,7 +12,7 @@ CHAPTERS_C = [
         "Premedication Protocols and ASA Fasting Guidelines",
         "11 min read",
         [
-            "Day surgery: atropine or glycopyrrolate 30 minutes before, diazepam 0.25 mg/kg the night before (OMS Reference, p232).",
+            "Day surgery: atropine or glycopyrrolate 30 minutes before, diazepam 0.25 mg/kg the night before (OMS p232).",
             "Maxillofacial surgery: add pethidine 50 mg with promethazine 25 mg (p232).",
             "Children: anticholinergic is mandatory, after oral or nasal sedation (p232).",
             "Fasting: clear fluid 2 h, breast milk 4 h, other milk, formula and light meal 6 h, heavy meal 8 h (p232).",
@@ -86,7 +86,7 @@ The latest ASA guidelines, accepted universally, essentially the same for adults
         "Pre-existing Drug Therapy Before Anesthesia",
         "13 min read",
         [
-            "Continue antihypertensives (except MAO inhibitors), angina drugs and anticonvulsants (OMS Reference, p232-p233).",
+            "Continue antihypertensives (except MAO inhibitors), angina drugs and anticonvulsants (OMS p232-233).",
             "Lithium stops 48 to 72 hours before; MAO inhibitors 2 to 3 weeks before (p233).",
             "Levodopa is omitted 24 hours before and restarted early (p233).",
             "Oral antidiabetics stop on the day; use insulin on a sliding scale (p233).",
@@ -103,7 +103,7 @@ The latest ASA guidelines, accepted universally, essentially the same for adults
 
 - **Antihypertensives:** all except MAO inhibitors continue till the day of surgery; morning dose with a sip of water, resume with orals. If oral route unavailable, give another route or drug in consultation with the physician. Sudden withdrawal can cause a hypertensive episode.
 - **Angina drugs:** continue, or ischemia may follow. If no oral route, a glyceryl trinitrate transdermal patch on chest or forehead, lasting almost 24 hours."""),
-            ("Psychotropic and Neurological Drugs", """(`OMS Reference` [p232-p233])
+            ("Psychotropic and Neurological Drugs", """(`OMS Reference` [p232-233])
 
 | Drug | Problem | Action |
 |---|---|---|
@@ -160,7 +160,7 @@ The table and text differ: MAO inhibitor **1 week** (table) against **2 to 3 wee
         "Hormones, Smoking and Other Preoperative Instructions",
         "8 min read",
         [
-            "Stop estrogen pills at least 4 weeks before major elective surgery; continue for minor surgery (OMS Reference, p234).",
+            "Stop estrogen pills at least 4 weeks before major elective surgery; continue for minor surgery (OMS p234).",
             "HRT and progesterone postponement pills need no change (p234).",
             "Ideally stop smoking 4 to 6 weeks before surgery (p234).",
             "Remove dentures, artificial eyes, contact lenses and artificial limbs; keep hearing aids (p234).",
